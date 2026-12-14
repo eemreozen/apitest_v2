@@ -1,0 +1,1202 @@
+{
+  "status": "ok",
+  "totalResults": 92,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+      "description": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26a…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T23:30:00Z",
+      "content": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental… [+1508 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Bill Toulas",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "description": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/10/09/robot-hacker.jpg",
+      "publishedAt": "2026-12-08T22:26:09Z",
+      "content": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution.\r\nThe campaign … [+3291 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Re: Reducing the number of Windows configurations for which we do continuous integration builds",
+      "description": "Posted by Guy Harris via tcpdump-workers on Dec 08Very little.\n\nI think all the builds are done *solely* with Visual Studio 2026. Given that Npcap is built with Visual Studio 2022, \nI'd say libpcap should be built with that as one of its builds. (Sadly, as in…",
+      "url": "https://seclists.org/tcpdump/2026/q4/77",
+      "urlToImage": "https://seclists.org/images/tcpdump-img.png",
+      "publishedAt": "2026-12-08T22:04:05Z",
+      "content": "tcpdump\r\nmailing list archives\r\nFrom: Guy Harris via tcpdump-workers &lt;tcpdump-workers () lists tcpdump org&gt;Date: Tue, 8 Dec 2026 14:03:04 -0800\r\nOn Dec 8, 2026, at 1:42PM, Denis Ovsienko via tc… [+1051 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Protocolis.co"
+      },
+      "author": "vahagnb",
+      "title": "Show HN: A browser engine that tells the agent when its click did nothing",
+      "description": "3.4× faster per completed task than Browser Use, same model. The just-in-time web compiler for AI agents: patent-pending, in production with paying customers. Pay per finished task.",
+      "url": "https://protocolis.co/",
+      "urlToImage": "https://protocolis.co/media/og-card-v2.jpg",
+      "publishedAt": "2026-12-08T22:00:31Z",
+      "content": "Sixteen capabilities, compared product by product. Matches the defined capabilityPartial: related support with limits Not established in reviewed sourcesPatent pendingDocumentation review · 5 Novembe… [+19395 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "Ammalgam",
+      "title": "AI, Not Quantum, Just Moved Crypto's Deadline",
+      "description": "For a decade the threat model for Bitcoin and bank encryption was a large quantum computer running Shor's algorithm. A new analysis argues the deadline just moved for a different reason: AI models that got good at math.\n\nThe hardware clock is still slow. Goog…",
+      "url": "https://slashdot.org/submission/17352858/ai-not-quantum-just-moved-cryptos-deadline",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T21:40:08Z",
+      "content": "For a decade the threat model for Bitcoin and bank encryption was a large quantum computer running Shor's algorithm. A new analysis argues the deadline just moved for a different reason: AI models th… [+2083 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Omgubuntu.co.uk"
+      },
+      "author": "Joey Sneddon",
+      "title": "OpenShot 4.3 released with GPU accelerated video effects",
+      "description": "A new version of open source video editor OpenShot is out with GPU-accelerated video effects via Vulkan, which should make working with them much faster. OpenShot 4.3 can accelerate 35 effects and 24 blend modes on your graphics card, rather than your CPU as …",
+      "url": "https://www.omgubuntu.co.uk/2026/12/openshot-4-3-vulkan-gpu-acceleration",
+      "urlToImage": "https://www.omgubuntu.co.uk/wp-content/uploads/2026/12/openshot-43-gpu-vulkan.webp",
+      "publishedAt": "2026-12-08T21:36:38Z",
+      "content": "A new version of open source video editor OpenShot is out with GPU-accelerated video effects via Vulkan, which should make working with them much faster.\r\nOpenShot 4.3 can accelerate 35 effects and 2… [+2221 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "RyderAsKing",
+      "title": "Show HN: PiChamber, one Pi coding agent session on desktop, browser and phone",
+      "description": "I use Pi for pretty much everything, and I kept wanting to take the same session with me when I left the machine. Start a long run on my homelab, check on it from my phone, answer its question, then pick it up again at my desk. The Pi web UIs I tried either d…",
+      "url": "https://github.com/RyderAsKing/PiChamber",
+      "urlToImage": "https://repository-images.githubusercontent.com/1329993771/7ec79f53-5cd8-4543-9bb2-f4dde29f8b29",
+      "publishedAt": "2026-12-08T20:48:21Z",
+      "content": "The same Pi session on desktop, browser, and phone. Extensions, skills, and credentials stay on your machine.\r\nWebsite ·\r\n Download ·\r\n Demo video ·\r\n Docs ·\r\n What's new in 1.1 ·\r\n Discord\r\nPiChambe… [+5322 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Agentcommerceratings.com"
+      },
+      "author": "mathieu_aithos",
+      "title": "Show HN: Agent Commerce Ratings",
+      "description": "Most online shops aren't ready for agentic commerce yet.With a few exceptions, especially those built on Shopify.We're on a mission to help e-commerce businesses get ready for this shift. *Agentic Commerce Ratings* ranks 30K+ e-commerce websites worldwide bas…",
+      "url": "https://agentcommerceratings.com/",
+      "urlToImage": "https://agentcommerceratings.com/og/default.png",
+      "publishedAt": "2026-12-08T20:29:53Z",
+      "content": "Independent ratings for agentic commerce\r\nCan ChatGPT, Claude or Perplexity find, understand and buy from your store? Free, public, updated after every scan."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Meet z86, the Open-Source Out-of-Order x86 FPGA Core That Out-Divides a Real Pentium Pro",
+      "description": "After a vintage Dell OptiPlex GXpro landed on his desk, the creator of nand2mario spent three months writing clean-room microcode and SystemVerilog to boot Windows 98 SE, NT 4.0, and Linux 6.18 on a $250 Kria KV260.",
+      "url": "https://lockergnome.com/z86-open-source-out-of-order-x86-fpga-beats-pentium-pro/",
+      "urlToImage": "https://lockergnome.com/_astro/z86-open-source-out-of-order-x86-fpga-beats-pentium-pro.Cd0Ai28s_1DNc4J.jpg",
+      "publishedAt": "2026-12-08T20:25:07Z",
+      "content": "TL;DR\r\nThe developer behind z86 built an Apache-2.0, 3-wide superscalar out-of-order IA-32 processor core for Xilinx UltraScale+ FPGAs, complete with clean-room microcode and a companion PC platform … [+5377 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "hardex",
+      "title": "Show HN: Warpgate 0.32 – open-source bastion with post-quantum TLS and SSH",
+      "description": "Backwards-incompatible and behavioral changes are marked ⚠️\n\nMajor new features\nPost-quantum cryptography\nThis release adds per-target and global post-quantum crypto policies that let you gradually...",
+      "url": "https://github.com/warp-tech/warpgate/releases/tag/v0.32.0",
+      "urlToImage": "https://opengraph.githubassets.com/05c90c456e1f65b8a075a91f5b20ed58c36368633c8937a8c2d7f0a791e32648/warp-tech/warpgate/releases/tag/v0.32.0",
+      "publishedAt": "2026-12-08T20:08:06Z",
+      "content": "Backwards-incompatible and behavioral changes are marked \r\nMajor new features\r\nPost-quantum cryptography\r\nThis release adds per-target and global post-quantum crypto policies that let you gradually a… [+2948 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Hackernoon Product Updates",
+      "title": "Real-Time Notifications, Profile Badges, and Open-Source AI Tools: HackerNoon’s Latest Upgrades",
+      "description": "Inside HackerNoon’s latest upgrades: real-time notifications, profile badges, terminal newsletters, homepage Top Writers rankings, AI triage & new tech tools.",
+      "url": "https://hackernoon.com/real-time-notifications-profile-badges-and-open-source-ai-tools-hackernoons-latest-upgrades",
+      "urlToImage": "https://hackernoon.imgix.net/images/zhLunuihpBhk4IjuH4amrounSwE2-l283drf.png",
+      "publishedAt": "2026-12-08T20:00:30Z",
+      "content": "HackerNoon’s latest product update is here!  We’ve been shipping fast across the site - from near real-time notifications and profile badges to a \"hacker terminal\" newsletter redesign, revamped compa… [+15175 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "coding_coffee",
+      "title": "Show HN: BureauCat – Self hosted task manager with workflows, audit logs and MCP",
+      "description": "️️⏰ Open-source Jira, Linear, Monday, ClickUp, Plane alternative. BureauCat is a modern AI native project management platform that ships as a single binary. Run it on a laptop, a server or a full...",
+      "url": "https://github.com/bureaucatorg/bureaucat",
+      "urlToImage": "https://opengraph.githubassets.com/6ecb91b6b23947e65d1983292006ea82b08f644dc512229c09d9187cf8f692a8/bureaucatorg/bureaucat",
+      "publishedAt": "2026-12-08T19:51:48Z",
+      "content": "Open-source Jira, Linear, Monday, ClickUp, Plane alternative.\r\n BureauCat is a modern AI native project management platform that ships as a\r\n single binary. Run it on a laptop, a server or a fully ai… [+6622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "1broseidon",
+      "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+      "description": "Hi HN, I’m George, I like to build (relatively) beautiful things.This is yet another agent team, like Grok bot, but it’s my take on it. It’s self hosted, supports a lot of complex features like: an agent gets it’s own browser, it’s own computer (separate repo…",
+      "url": "https://github.com/1broseidon/hotline",
+      "urlToImage": "https://opengraph.githubassets.com/00b2e87dbb20282a93d62a4635f3ee80a0a7e6b4a761e2d5c138dc15c0b76d62/1broseidon/hotline",
+      "publishedAt": "2026-12-08T19:39:22Z",
+      "content": "A room for your agents, on your machine.Open source · self-hosted · any model\r\nWebsite ·\r\n Install ·\r\n Docs ·\r\n Download\r\nMost AI coding tools give you one chat, with one assistant, welded to one\r\nco… [+2507 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Research Special Operations",
+      "title": "Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)",
+      "description": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild.Microsoft patched 1323 CVEs in its December …",
+      "url": "https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/december-2026-patch-tuesday.png",
+      "publishedAt": "2026-12-08T19:03:40Z",
+      "content": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, withfourzero-days, including two that were exploite… [+18892 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "Korg’s ‘logue SDK Renaissance: AI And Community Developers Expanding Platform’s Options",
+      "description": "AI-assisted effects, Pure Data converters and ports of open-source synth engines are expanding what musicians can create for Korg’s ‘logue-compatible instruments, as community developers find new ways to build and share custom sounds.… Read More Korg’s ‘logue…",
+      "url": "https://www.synthtopia.com/content/2026/12/08/korgs-logue-sdk-renaissance-ai-and-community-developers-expanding-platforms-options/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2024/01/korg-microkorg2-synthesizer.jpg",
+      "publishedAt": "2026-12-08T19:02:21Z",
+      "content": "The Korg logue SDK ecosystem is entering a new phase, as AI-assisted coding, visual programming tools and open-source projects make it easier to create new oscillators and effects for the companys sy… [+5978 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Open-Source Terminal Ghostty Dodges a 1 KiB macOS Kernel Cap to Tear Through 150 MB in 566 Milliseconds",
+      "description": "After seven months and 2,889 commits from 172 contributors, the non-profit Mac and Linux terminal also drops hidden-tab GPU memory to 18 MiB and fixes blurry fractional scaling on Linux.",
+      "url": "https://lockergnome.com/ghostty-dodges-macos-kernel-cap-terminal-speed/",
+      "urlToImage": "https://lockergnome.com/_astro/ghostty-dodges-macos-kernel-cap-terminal-speed.YETTzOXk_2w0PKi.jpg",
+      "publishedAt": "2026-12-08T18:58:26Z",
+      "content": "TL;DR\r\nGhostty split macOS pseudo-terminal reads and VT parsing onto separate threads after its maintainers caught the kernel capping every pty read at about 1 KiB. That workaround pushes macOS I/O t… [+5881 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "kottke.org"
+      },
+      "author": "Jason Kottke",
+      "title": "OpenMono is a new open source mono-spaced typeface that...",
+      "description": "OpenMono is a new open source mono-spaced typeface that you can use for free in an editor, terminal, desktop, mobile device, or as a web font. OpenMono Nerd (for use in the terminal) contains almost 1",
+      "url": "https://kottke.org/26/12/0050118-openmono",
+      "urlToImage": "https://kottke.org/images/unfurls/thumb-50118-eba7ad80.png",
+      "publishedAt": "2026-12-08T18:20:00Z",
+      "content": "This site is made possible by member support. \r\nBig thanks to Arcustech for hosting the site and offering amazing tech support.\r\nWhen you buy through links on kottke.org, I may earn an affiliate comm… [+126 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yikes.sh"
+      },
+      "author": "signalbright",
+      "title": "Show HN: Open-source macOS app that blocks unknown programs from your SSH keys",
+      "description": "A free, open-source Mac app that watches sensitive files (keychain, SSH keys, browser sessions and cookies) and alerts you when a suspicious program tries to read them.",
+      "url": "https://yikes.sh",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T18:13:02Z",
+      "content": "node from Terminal\r\nNot signed\r\nwants to read your Chrome cookies\r\nWhoever has them is signed in as you on Gmail, GitHub, AWS and every other site. No password or 2FA needed.\r\nStarted bynpm install c… [+24 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Soundonsound.com"
+      },
+      "author": "Luke Wood",
+      "title": "1010music announce Plugin SDK",
+      "description": "1010music have introduced an official software development kit that makes it possible for users to create their own plug-ins for two of their popular hardware units.",
+      "url": "https://www.soundonsound.com/news/1010music-announce-plugin-sdk",
+      "urlToImage": "https://dt7v1i9vyp3mf.cloudfront.net/styles/news_large/s3/imagelibrary/1/1010music_blackbox2_01a-DgjIs6hy77bvJm1veYk0jqTeMoL3NLvX.jpg",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "content": "Encouraged by recent upsurge of interest in open music hardware platforms, 1010music have introduced an official software development kit that makes it possible for users to create their own plug-ins… [+1489 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Promptpost.io"
+      },
+      "author": "Rishav Mandal",
+      "title": "Laravel AI SDK for Beginners: Build Your First Agent in Laravel",
+      "description": "A beginner Laravel AI SDK tutorial: install laravel/ai, configure providers, create an agent, return structured output, stream replies and test with fakes.",
+      "url": "https://promptpost.io/posts/laravel-ai-sdk-beginner-guide",
+      "urlToImage": "https://promptpost.io/storage/posts/27/c424b258-53e7-473c-8e8e-cda0d3841b51/schema-wide-f610cc1990.webp",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "content": "Key takeaways\r\n<ul><li>The Laravel AI SDK (laravel/ai) is Laravel's official package for talking to AI providers such as OpenAI, Anthropic and Gemini through one consistent API.\r\n</li><li>You build f… [+6914 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Rob LeFebvre",
+      "title": "An open-source Mac app is taking on an entire category of paid software",
+      "description": "Vorssaint does most of what Mac users pay for in small utilities, and it's free.",
+      "url": "https://www.makeuseof.com/an-open-source-mac-app-is-taking-on-an-entire-category-of-paid-software/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/vorssaint-on-macbook-air.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-08T17:30:18Z",
+      "content": "Every Mac power user has the same menu bar: one app for screenshots, one for snapping windows, one for system stats, one for per-app volume, and one to hide all the others. Every one of them is usefu… [+5858 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "pavelstegnii",
+      "title": "Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux",
+      "description": "Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet and serial, SFTP panel and commander, tunnels, X11, built-in RDP tab, VNC via your viewer. Rust ...",
+      "url": "https://github.com/adramelech/MyXterm",
+      "urlToImage": "https://opengraph.githubassets.com/708835705eda6184974395db24efa39394def7238f7d8ac2a56d0098fb8d6111/adramelech/MyXterm",
+      "publishedAt": "2026-12-08T17:25:45Z",
+      "content": "A free, open-source SSH client and connection manager for macOS, Windows and Linux.\r\nSaved sessions, tabbed terminals, SFTP, tunnels, serial consoles, Telnet, RDP/VNC launchers and a network toolbox … [+10893 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "thfeed",
+      "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
+      "description": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187005733",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T17:14:04Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "claude42",
+      "title": "Show HN: Tangsible – An Interactive Debugger for Ansible",
+      "description": "tangsible is a small TUI tool that lets you single step through playbooks and roles, set breakpoints, watch variables / expressions.It shows all variables for a host (including where they've been defined and their order of precedence) as well as registered ta…",
+      "url": "https://github.com/claude42/tangsible",
+      "urlToImage": "https://opengraph.githubassets.com/848c72c0a697898747d8168cbb7eb91031a33e3a30750fbb6d1f2de7b39f5d79/claude42/tangsible",
+      "publishedAt": "2026-12-08T17:04:01Z",
+      "content": "An interactive TUI workbench for Ansible.\r\nWhy did that task fail? Where did that variable come from? What is Ansible about to do on this host? Why does this template not render as expected? And what… [+19934 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "Mark Tyson",
+      "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
+      "description": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/mVqGg4z9rqtVT8b8wFP3EE-1920-80.jpg",
+      "publishedAt": "2026-12-08T17:00:07Z",
+      "content": "Open source software legend Eric S. Raymond (ESR) has penned a lengthy social media post asserting that the very public takedown of Jensen Huang wasn't about national security or chips smuggling at a… [+6887 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "description": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_tex…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "content": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Comp… [+1696 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Alibaba’s Free Qwen4 AI Now Runs at a Blistering 710 Tokens per Second on an RTX 5090, While Even the RTX 3060 Manages 77",
+      "description": "Just days after Alibaba's Qwen4-35B-A3B made its debut, the freely available AI model has already received a substantial performance boost courtesy of Magnitude, an open-source local AI inference engine. The latest update nearly triples text generation speeds…",
+      "url": "https://wccftech.com/alibabas-free-qwen4-ai-now-runs-at-a-blistering-710-tokens-per-second-on-an-rtx-5090-while-even-the-rtx-3060-manages-77/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Image.jpg",
+      "publishedAt": "2026-12-08T16:51:51Z",
+      "content": "Just days after Alibaba's Qwen4-35B-A3B made its debut, the freely available AI model has already received a substantial performance boost courtesy of Magnitude, an open-source local AI inference eng… [+3495 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Barbero.tech"
+      },
+      "author": "Mikaël Barbero",
+      "title": "Report Eclipse vulnerabilities to the projects, not to sorona.xyz",
+      "description": "A website called sorona.xyz is offering cash rewards for security bugs in open source software. Its list of “programs” includes three Eclipse Foundation projects: Eclipse Jetty, Eclipse Mosquitto and Eclipse ThreadX.\nWe want to be clear with the security rese…",
+      "url": "https://mikael.barbero.tech/blog/post/2026-12-08-sorona.xyz-not-authorized-disclosure-channel/",
+      "urlToImage": "https://mikael.barbero.tech/blog/post/2026-12-08-sorona.xyz-not-authorized-disclosure-channel/thumbnail.jpg",
+      "publishedAt": "2026-12-08T16:30:00Z",
+      "content": "A website called sorona.xyz is offering cash rewards for security bugs in open source software. Its list of “programs” includes three Eclipse Foundation projects: Eclipse Jetty, Eclipse Mosquitto and… [+1412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Harold Fritts",
+      "title": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio",
+      "description": "AMD has acquired Robotec.ai, a Warsaw, Poland-based developer of robotics and autonomous vehicle simulation software, adding a simulation layer to its physical AI portfolio. Robotec.ai’s stack connects open-source and commercial simulation tools into a single…",
+      "url": "https://www.storagereview.com/news/amd-acquires-robotec-ai-robotics-simulation-physical-ai",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Storagereview-amdrobotec.jpg",
+      "publishedAt": "2026-12-08T16:27:51Z",
+      "content": "AMD has acquired Robotec.ai, a Warsaw, Poland-based developer of robotics and autonomous vehicle simulation software, adding a simulation layer to its physical AI portfolio. Robotec.ai’s stack connec… [+2663 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Igor Kulakov",
+      "title": "Your Agent’s Agent",
+      "description": "Under the Hood of IntelliJ IDEA’s Debugger At JetBrains, we’re constantly evaluating how our tools can help developers and now also their agents. Runtime information is especially valuable because agents often lack it: They can’t infer it from source code alo…",
+      "url": "https://blog.jetbrains.com/idea/2026/12/your-agent-s-agent/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/IJ-social-BlogSocialShare-1280x720-1-1.png",
+      "publishedAt": "2026-12-08T16:17:21Z",
+      "content": "IntelliJ IDEAUnder the Hood of IntelliJ IDEAs Debugger\r\nAt JetBrains, we’re constantly evaluating how our tools can help developers and now also their agents. Runtime information is especially valuab… [+10080 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gadgeteer.co.za"
+      },
+      "author": "Danie",
+      "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+      "description": "“LibreOffice has been around for over a decade now, giving people an alternative to proprietary tech and document formats. While it has enjoyed a loyal, passionate user base over the years, it appears a dam has broken, causing record-breaking numbers of peopl…",
+      "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
+      "urlToImage": "https://gadgeteer.co.za/wp-content/uploads/2026/12/LibreOffice.webp",
+      "publishedAt": "2026-12-08T16:11:31Z",
+      "content": "LibreOffice has been around for over a decade now, giving people an alternative to proprietary tech and document formats. While it has enjoyed a loyal, passionate user base over the years, it appears… [+1700 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Documentfoundation.org"
+      },
+      "author": "Italo Vignoli",
+      "title": "LibreOffice breaks download and donation records",
+      "description": "The announcement of LibreOffice 26.8 marked a turning point for the project. The slow but steady growth in downloads and donations, which had been ongoing for years, experienced a surge that was in some ways unexpected, yet in others entirely consistent with …",
+      "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "urlToImage": "https://blog.documentfoundation.org/wp-content/uploads/2026/12/downloads-202611-1024x678.png",
+      "publishedAt": "2026-12-08T16:11:31Z",
+      "content": "The announcement of LibreOffice 26.8 marked a turning point for the project. The slow but steady growth in downloads and donations, which had been ongoing for years, experienced a surge that was in s… [+2631 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "This free open-source app gives Android and Windows a shared clipboard - MakeUseOf",
+      "description": "This free open-source app gives Android and Windows a shared clipboard  MakeUseOf",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQUl3eDd0SFdaQjZweVloOXJERFVJR1R4LWNiMUU4bjVPYkRvRWk1U3dNVGdKdWI2RHV1SWprbXZWZGFhUWw0ZC1xQlRjS3c3RVFTMW55M3VBUk1lTzdUOXNHZ1ZVRVdIbmxhMzlCa0xOTm92X3c?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDJp_mVM7DtBcOgQZiuAn6CT5rcXRvdaWLZnAnulY9r584n8eGpBsGdLp8RQ8Z54uVquv1uu7mwFqJoBSWuRiTLvaMA6Kvk",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T16:00:18Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Windows Central"
+      },
+      "author": "c.cale.hunt@gmail.com (Cale Hunt) , Cale Hunt",
+      "title": "Windows 11 version of open-source NVIDIA driver enters development",
+      "description": "Sick of NVIDIA's official drivers? Ready to test out something free and open-source, without limitations? The developer behind the Linux-based nvdriver is now working on a Windows 11 version, but it's not quite ready for prime time.",
+      "url": "https://www.windowscentral.com/hardware/nvidia/nvdriver-windows-nvidia-gpus",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/ch6p7e4WEMqvqHMbFnh7DD-1134-80.jpg",
+      "publishedAt": "2026-12-08T16:00:12Z",
+      "content": "There's a new GitHub project worth paying attention to, and this time, it aims to give Windows 11 users something that NVIDIA has never offered: an open-source GPU driver that anyone can read and mod… [+3425 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "donald_pinckney",
+      "title": "Show HN: Sectr – Open-source LangSmith Deployment alternative for any framework",
+      "description": "Stores, streams and resumes AI agent conversations: the database and coordinator between your agent&#39;s frontend and its compute. Durable sessions, streaming and human approvals for OpenAI Agents...",
+      "url": "https://github.com/sectr-dev/sectr",
+      "urlToImage": "https://repository-images.githubusercontent.com/1443292940/e7e2033e-52d0-4839-b4c9-a523a841fde5",
+      "publishedAt": "2026-12-08T15:53:43Z",
+      "content": "Docs ·\r\n Website ·\r\n Discord ·\r\n Walkthrough video ·\r\n Try it without an account\r\nSectr is the missing database and coordinator between an AI agent's frontend\r\nand its compute. Keep the agent you wro… [+6562 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Darkthread.net"
+      },
+      "author": "Jeffrey Lee",
+      "title": "自己寫 MCP Server - 使用 ASP.NET Core",
+      "description": "終於，有機會寫個 MCP Server 來玩玩~\n先前研究 MS Agent Framework (MAF) 時知道微軟針對開發 MCP 有提供 MCP C# SDK，是有 .NET 基礎且想保留人機協作彈性開發者的首選，也是我這次練習的主題。\n近期我的第一線 AI 工具以 Claude 為主，想讓... Read More",
+      "url": "https://blog.darkthread.net/blog/build-mcp-server-w-aspnetcore/",
+      "urlToImage": "https://images.pexels.com/photos/2381463/pexels-photo-2381463.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260",
+      "publishedAt": "2026-12-08T15:53:37Z",
+      "content": "MCP Server ~\r\nMS Agent Framework (MAF) MCP MCP C# SDK .NET \r\n AI Claude AI \r\nClaude AppSkill MCP Server AI Agent MCP Server Cloudflare Tunnel IP HTTPS Anthropic IP ( Claude Anthropic IP MCP IP 160.79… [+2755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Armstr.ng"
+      },
+      "author": "Casey Liss",
+      "title": "Why Bother with Hardware When Software Exists?",
+      "description": "On a private Slack I’m a part of, there’s a #home-networking channel, and\nsomeone posted a fascinating link there the other day. It was to\nan open-source project called Keystone. If you’re a UniFi Protect user,\nthis should be of interest to you.\nKeystone is a…",
+      "url": "https://keystone.armstr.ng/",
+      "urlToImage": "https://keystone.armstr.ng/og.png",
+      "publishedAt": "2026-12-08T15:45:00Z",
+      "content": "Any Linux computer (Home Assistant OS, Docker, Proxmox LXC, Unraid, Debian/Ubuntu) or Mac (macOS 15+ via Homebrew, Apple Silicon or Intel) on the same network as Protect. Search and third-party camer… [+717 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "nupize",
+      "title": "Show HN: EvalShift, a CLI to regression-test your agent before swapping models",
+      "description": "Open-source LLM migration and regression testing for AI agents. Compare models, detect tool-call regressions, and gate model changes in CI. - evalshift/evalshift-cli",
+      "url": "https://github.com/evalshift/evalshift-cli",
+      "urlToImage": "https://repository-images.githubusercontent.com/1233794315/3c075f76-6ad3-4575-86aa-295972d821b2",
+      "publishedAt": "2026-12-08T15:40:29Z",
+      "content": "Open-source LLM migration and regression testing for AI agents.\r\nWatch the 4-minute getting-started video on YouTube\r\nThe SDK captures what your agent really did. The CLI replays it against a\r\ncandid… [+14367 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Afam Onyimadu",
+      "title": "The EU's new cybersecurity law isn't as bad for open source as you might think",
+      "description": "Most open-source developers owe the EU nothing under this law.",
+      "url": "https://www.makeuseof.com/eu-open-source-cyber-resilience-act/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/sponsorware-in-the-open-source-community.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-08T15:30:18Z",
+      "content": "In 2022, when the EU proposed the Cyber Resilience Act, open-source developers could only see a threat to how they work. The main fear was the liability a volunteer sharing code for free could face, … [+5081 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Onwrite.app"
+      },
+      "author": "rogix",
+      "title": "Show HN: Quadro – A drop-in image editor for any web app",
+      "description": "Open-source JavaScript image editor SDK with an embeddable UI for cropping, rotating, resizing, filters, annotations and PNG export.",
+      "url": "https://quadro.onwrite.app/",
+      "urlToImage": "https://quadro.onwrite.app/og.png",
+      "publishedAt": "2026-12-08T15:29:22Z",
+      "content": "Quick Start\r\nInstall @onwrite/quadro, give the editor a container with an explicit height\r\n (minimum 620px, or 360px for a crop-only editor), and call mountEditor with an onExport callback.\r\n No CSS … [+15352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Nasir Qureshi, Ajay Tandon",
+      "title": "MongoDB Backend for MLflow: Store Prompts, Experiments, Runs, Traces, and More in MongoDB",
+      "description": "As generative AI (gen AI) applications move into production, more teams are using MLflow to track experiments and prompt versions, and to trace the actions their agents take. Many of those same teams already run their applications on MongoDB.Today, we're intr…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/backend-for-mlflow-store-prompts-experiments-runs-traces-and-more",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltea666ef4b7a7db8b/6b16b6343aa68545fac53563/MLflow_Blog_Meta.png",
+      "publishedAt": "2026-12-08T15:00:00Z",
+      "content": "As\r\n generative AI (gen AI) applications move into production, more teams are using MLflow to track experiments and prompt versions, and to trace the actions their agents take. Many of those same tea… [+6440 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Mohammadnajm",
+      "title": "Show HN: WatchLog – open-source monitoring that tells you why an alert fired",
+      "description": "Open-source monitoring for Kubernetes, Docker and Linux servers. One agent finds your databases, queues and web servers, says in one sentence why something broke, and alerts from day one. Self-host...",
+      "url": "https://github.com/watchlog-light/watchlog",
+      "urlToImage": "https://opengraph.githubassets.com/29cf5b186438fb3a00b9edd853ee9fc976453184e6e83ef14dd4c5706f478d50/watchlog-light/watchlog",
+      "publishedAt": "2026-12-08T14:57:53Z",
+      "content": "Open-source monitoring for Kubernetes, Docker and Linux servers. Install one agent and see every node, pod, container, systemd service and process, and the network between them, in about five minutes… [+9589 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Timbeaux's 2D Inventory Toolkit by Timbeaux",
+      "description": "Add a Bag, equipment slots, Quick Access, chests and weighted loot to your 2D Unity game. Includes reusable views, editor tools and a playable pixel-art demo.Build your inventory around the items players find, wear and use. Timbeaux's 2D Inventory Toolkit inc…",
+      "url": "https://assetstore.unity.com/packages/tools/game-toolkits/timbeaux-s-2d-inventory-toolkit-430412",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/659685e7-70f9-46c8-98cd-59f2cfbcb481.jpg",
+      "publishedAt": "2026-12-08T14:40:12Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Apple Newsroom"
+      },
+      "author": "satviksinha2002",
+      "title": "Show HN: Dictate, an open-source on-device dictation keyboard for iPhone",
+      "description": "Say it out loud. Get it in writing.\n\nDictate turns what you say into a message that reads as if you typed it. It removes stutters and repeated words, keeps the number you corrected yourself to, fixes punctuation, and lays out lists, menu paths, and web addres…",
+      "url": "https://apps.apple.com/us/app/dictate-on-device-dictation/id6843225770",
+      "urlToImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/65/86/6865861f-3eb2-9926-98ba-0d75e24fc601/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1200x630wa.png",
+      "publishedAt": "2026-12-08T14:22:01Z",
+      "content": "The developer, Satvik Sinha, indicated that the apps privacy practices may include handling of data as described below. This information has not been verified by Apple. For more information, see the … [+26 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "Database firm pgEdge taps Iceberg to bring writable historical data to PostgreSQL",
+      "description": "Open-source enterprise database company pgEdge Inc. today announced the general availability of ColdFront 1.0, a technology that automatically moves older PostgreSQL data to low-cost object storage while keeping it accessible and writable through existing dat…",
+      "url": "https://siliconangle.com/2026/12/08/database-firm-pgedge-taps-iceberg-to-bring-writable-historical-data-to-postgresql/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/PostgreSQL-to-Iceberg-Data-Flow.png",
+      "publishedAt": "2026-12-08T14:17:09Z",
+      "content": "Open-source enterprise database company pgEdge Inc. today announced the general availability of ColdFront 1.0, a technology that automatically moves older PostgreSQL data to low-cost object storage w… [+5894 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "dhadmin",
+      "title": "Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
+      "description": "Randomwaves Drumboy Pro firmware 1.10 adds ten sample-or-synth layers, five drum and five melodic engines, expanded routing, new effects and deeper sequencing to the open-source DIY drum machine.… Read More Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Ex…",
+      "url": "https://www.synthtopia.com/content/2026/12/08/drumboy-pro-firmware-1-10-adds-10-synth-engines-expanded-routing/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/01/randomwaves-drumboy-pro-drum-machine.jpg",
+      "publishedAt": "2026-12-08T14:00:19Z",
+      "content": "Randomwaves has released firmware 1.10 for the Drumboy Pro, adding ten synthesizer engines alongside expanded sound routing, effects and sequencing features.\r\nThe update is free for owners of the ope… [+1582 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Open-electronics.org"
+      },
+      "author": "oeadmin",
+      "title": "Open-source golf shot tracker with ESP32-S3 and GPS",
+      "description": "A handheld open-source golf shot tracker built on a SparkFun Thing Plus ESP32-S3 with a NEO-M9N GPS and a 1.3-inch Qwiic OLED. It measures shot distances in yards, stores every shot in flash and exports rounds over USB as GeoJSON or CSV.\nThe post Open-source …",
+      "url": "https://www.open-electronics.org/open-source-golf-shot-tracker-with-esp32-s3-and-gps/",
+      "urlToImage": "https://www.open-electronics.org/wp-content/uploads/2026/11/ei-106212.webp",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "content": "An open-source golf shot tracker that fits in one hand: you pick the club with a rotary knob, click on the starting point and then on the landing point, and the screen returns the distance in yards. … [+3532 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openchannels.fm"
+      },
+      "author": "Bob Dunn",
+      "title": "Open Channels FM: A 23MB Open Source Video Editor and Offline AI Show the Desktop Still Matters",
+      "description": "AWS previews a DuckDB engine for Athena, Robbie Tilton releases the open source Editroom editor, and an LM Studio test shows local AI on a laptop.",
+      "url": "https://openchannels.fm/a-23mb-open-source-video-editor-and-offline-ai-show-the-desktop-still-matters/",
+      "urlToImage": "https://i0.wp.com/openchannels.fm/wp-content/uploads/2026/07/Open-Channels-News-Podcast-Cover.png?fit=1500%2C1500&quality=80&ssl=1",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "content": "Robert JacobiWelcome to Open Channels News. I’m your host, Robert Jacobi. Today, an open source database gets a bigger stage at Amazon. A Mac video editor weighs in at twenty-three megs. And a deskto… [+4458 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "piotrkulpinski",
+      "title": "Show HN: Slype, an open source link shortener in one Docker container",
+      "description": "Article URL: https://github.com/slypeio/slype\nComments URL: https://news.ycombinator.com/item?id=50808092\nPoints: 2\n# Comments: 0",
+      "url": "https://github.com/slypeio/slype",
+      "urlToImage": "https://repository-images.githubusercontent.com/1448436585/fab1ec0d-b848-424d-b5a7-30d87bdabf42",
+      "publishedAt": "2026-12-08T13:37:57Z",
+      "content": "Slype is an open source link shortener. Self-hosting is the first-class option: one Docker container plus Postgres, with no Cloudflare, Stripe or Google account needed.\r\nWebsite · Self-hosting · Rele… [+3323 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Woo to Automatically Enable Klarna Flexible Payments for WooPayments Merchants",
+      "description": "Woo, the company behind open-source commerce solution WooCommerce, and Klarna have signed a new agreement in which Klarna’s flexible payment options will be automatically enabled for all eligible existing WooPayments merchants. Currently, and until the new ag…",
+      "url": "https://www.pymnts.com/bnpl/2026/woo-to-automatically-enable-klarna-flexible-payments-for-woopayments-merchants/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/05/Klarna-ChatGPT-1.jpg",
+      "publishedAt": "2026-12-08T13:30:30Z",
+      "content": "Woo, the company behind open-source commerce solution WooCommerce, and Klarna have signed a new agreement in which Klarnas flexible payment options will be automatically enabled for all eligible exis… [+2106 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "iannacl",
+      "title": "Show HN: Callhome – Open-source, zero-auth MCP callback server in Go",
+      "description": "Unauthenticated, MCP-first out-of-band (OOB) callback and webhook testing service (HTTP/HTTPS + authoritative DNS) - casco-hq/callhome",
+      "url": "https://github.com/casco-hq/callhome",
+      "urlToImage": "https://opengraph.githubassets.com/a1ed5854658e15249db04771cd75041dcf0f22ad2fef4ac079595aef574ec134/casco-hq/callhome",
+      "publishedAt": "2026-12-08T13:08:42Z",
+      "content": "Unauthenticated, MCP-first out-of-band (OOB) callback and webhook testing service (HTTP, wildcard HTTPS with JA4 fingerprinting, and authoritative DNS) with a Streamable HTTP MCP server and REST/SSE … [+6984 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Maplesoft Maple 2026.2.1",
+      "description": "Description: Maple 2026 combines significant enhancements to core functionality with the thoughtful integration of AI and an unprecedented collection of new benefits for Elite Maintenance Program (EMP) members, so you can do more with math, faster. What is Ma…",
+      "url": "https://post.rlsbb.cc/maplesoft-maple-2026-2-1/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:43:25Z",
+      "content": "Description: Maple 2026 combines significant enhancements to core functionality with the thoughtful integration of AI and an unprecedented collection of new benefits for Elite Maintenance Program (EM… [+1557 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "EJ Technologies Install4j 13.2",
+      "description": "Description: The Powerful Multi-Platform Java Installer Builder. install4j is a powerful multi-platform Java installer builder that generates native installers and application launchers for Java applications. install4j excels in its ease of use, its extensive…",
+      "url": "https://post.rlsbb.cc/ej-technologies-install4j-13-2/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:42:10Z",
+      "content": "Description: The Powerful Multi-Platform Java Installer Builder. install4j is a powerful multi-platform Java installer builder that generates native installers and application launchers for Java appl… [+3148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "miguellima",
+      "title": "Show HN: I built an open source CV tailor that does not hallucinates",
+      "description": "Free, local-first, open-source desktop app for macOS &amp; Windows that tailors, previews, and exports your CV for every job, without ever inventing qualifications or experience. - vmiguellima/pape...",
+      "url": "https://github.com/vmiguellima/paperpuff",
+      "urlToImage": "https://opengraph.githubassets.com/bbefafd7c2c5f8c99939c4e575a761a669e8c5d10d2f4842247b1344bb255e55/vmiguellima/paperpuff",
+      "publishedAt": "2026-12-08T12:42:03Z",
+      "content": "A calm, local-first desktop app for tailoring CVs to job vacancies - without ever inventing qualifications or experience.\r\nDownload ·\r\n Screenshots ·\r\n Features ·\r\n Docs ·\r\n Development ·\r\n Support\r\n… [+5655 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "KanhaiyaPanjiya",
+      "title": "Show HN: ScriptForge – In-Browser compiler for handwritten notes and diagrams",
+      "description": "Offline declarative sketchnote, 2D math & engineering diagram compiler — handwritten notes, diagrams and PDFs in the browser. - shyler-web/scriptforge-handwriting",
+      "url": "https://github.com/shyler-web/scriptforge-handwriting",
+      "urlToImage": "https://opengraph.githubassets.com/17f563f4ec8e2b54077b7a908e46550d43390346c55e6deb23b0a2b17fed198a/shyler-web/scriptforge-handwriting",
+      "publishedAt": "2026-12-08T12:30:37Z",
+      "content": "ScriptForge is a browser-native compiler for handwritten notebook pages. You write a\r\ncompact, declarative document prose, LaTeX-style mathematics, diagrams and 2D sketch\r\nscenes and ScriptForge turn… [+23305 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Infosecurity Magazine"
+      },
+      "author": "Kevin Poireault",
+      "title": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
+      "description": "The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands",
+      "url": "https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/",
+      "urlToImage": "https://assets.infosecurity-magazine.com/webpage/og/90fb5aa6-ba91-4272-96b8-33c7264adbf6.jpg",
+      "publishedAt": "2026-12-08T12:15:00Z",
+      "content": "A cyber threat actor was observed trying to gain access to three companies by compromising Apereo Central Authentication Service (CAS), a free, open-source Java single sign-on (SSO) and identity prov… [+4581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "fakiolinho",
+      "title": "Show HN: Pq-doctor, check a server from the inside for post quantum readiness",
+      "description": "I built this open-source tool with Rust to help teams identify which parts of their infra and traffic are not protected regarding post Quantum key exchange. No root or internet access required.\n\nComments URL: https://news.ycombinator.com/item?id=50807224\nPoin…",
+      "url": "https://github.com/fakiolinho/pq-doctor",
+      "urlToImage": "https://repository-images.githubusercontent.com/1484860669/830ba0c4-9873-4240-b157-beaa578c50e3",
+      "publishedAt": "2026-12-08T12:14:04Z",
+      "content": "Is your stack post-quantum? Every layer, measured, in one table, with a fix plan for every red row.\r\nDocumentation ·\r\n Quickstart ·\r\n Coverage guide ·\r\n Releases\r\nText version\r\n pq-doctor 0.17.0\r\n po… [+25446 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "description": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938).…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "content": "View CSAF\r\nSummary\r\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, comm… [+7666 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "description": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applicatio…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "content": "10 Affected Products\r\nEnergy Management System Plus All Versions\r\nProduct Status: fixed, known_affected\r\nRemediations\r\nMitigationSchneider Electric is working on a remediation and will update this se… [+5484 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "description": "View CSAF\nSummary\nSiemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of t…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "content": "View CSAF\r\nSummary\r\nSiemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware.… [+7937 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Siemens Industrial Edge",
+      "description": "View CSAF\nSummary\nSiemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products whe…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "content": "25 Affected Products\r\nIndustrial Edge Cloud Device (IECD)\r\nProduct Status: known_affected, known_not_affected\r\nRemediations\r\nMitigationAvoid the use of SSI and mirror directives, and do not use varia… [+6590 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Trailofbits.com"
+      },
+      "author": "Trail of Bits",
+      "title": "A patching playbook built from 500+ merged fixes",
+      "description": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. …",
+      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "urlToImage": "https://blog.trailofbits.com/blog-banner-ptp-dither-dark.png",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "content": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today were sharing a patching playbook that helps you build, test, and review fixes more quickly, leading… [+9851 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Afam Onyimadu",
+      "title": "A new open-source office suite is taking LibreOffice in a different direction",
+      "description": "Its compatibility notes admit what still hasn't been tested yet.",
+      "url": "https://www.makeuseof.com/this-new-office-suite-is-rethinking-libreoffice/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/06/libreoffice-running-on-windows-11.JPG?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-08T11:30:16Z",
+      "content": "For several years, I've recommended LibreOffice to my friends. It's free, open source, and opens Word files. However, I always include the same warning: it looks dated. After some time using it, a fe… [+5369 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openchannels.fm"
+      },
+      "author": "Bob Dunn",
+      "title": "Open Channels FM: It Was Never About the Language",
+      "description": "Zach Stepek and Carl Alexander talk Laravel Rust, cloud coding agents, security pressure and why open source projects are about ethos, not language.",
+      "url": "https://openchannels.fm/it-was-never-about-the-language/",
+      "urlToImage": "https://i0.wp.com/openchannels.fm/wp-content/uploads/2026/04/Open-Web-Conversations-on-Open-Channels-FM-Podcast-Network.jpg?fit=1500%2C1500&quality=89&ssl=1",
+      "publishedAt": "2026-12-08T11:28:47Z",
+      "content": "Zach StepekHey, so we’re here for another month, huh?\r\nCarl AlexanderYeah, yeah, yeah, a bit delayed. You know, it was American Thanksgiving last week, so…\r\nZach StepekIt was, yeah.\r\nCarl AlexanderYo… [+52654 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Eclipse.org"
+      },
+      "author": "Natalia Loungou",
+      "title": "Eclipse Foundation launches vendor-neutral AI Registry to bring transparency and trust to the AI agent ecosystem",
+      "description": "Eclipse Foundation launches vendor-neutral AI Registry to bring transparency and trust to the AI agent ecosystem\n\nNatalia Loungou\n\nTue, 2026-12-08 06:00\n\n\n BRUSSELS – 8 December 2026 – The Eclipse Foundation\r\n, one of the world’s largest open source software …",
+      "url": "https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-vendor-neutral-ai-registry-bring-transparency-and",
+      "urlToImage": "https://www.eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-foundation-400x400.png",
+      "publishedAt": "2026-12-08T11:00:00Z",
+      "content": "BRUSSELS 8 December 2026  The Eclipse Foundation\r\n, one of the worlds largest open source software foundations, today announced the beta launch of AI Registry\r\n, a new open source, vendor-neutral reg… [+12831 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "thfeed",
+      "title": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
+      "description": "Engineers at CA outfit Pure Engineering built a RISC-V core in Minecraft, but instead of placing blocks by hand, they followed a typical EDA workflow with a custom compiler.\n                                                                                     …",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187001863",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T10:53:30Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "Jake Roach",
+      "title": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
+      "description": "Engineers at CA outfit Pure Engineering built a RISC-V core in Minecraft, but instead of placing blocks by hand, they followed a typical EDA workflow with a custom compiler.",
+      "url": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/gTpVonT43djgW7LxwhmA4A-1600-80.jpg",
+      "publishedAt": "2026-12-08T10:50:00Z",
+      "content": "There have been plenty of AI experiments in Minecraft, but a small outfit from California took a different approach. Engineers from fabless design firm Pure Engineering have designed a working RISC-V… [+2841 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pgedge.com"
+      },
+      "author": "Jimmy Angelakos",
+      "title": "Jimmy Angelakos: pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really)",
+      "description": "I'm excited to announce release 1.0.0\r\n of ColdFront\r\n: transparent hot and cold data tiering for PostgreSQL.I started building ColdFront because I wanted to move cold data out of Postgres and into an open lakehouse format without taking on a sprawling stack …",
+      "url": "https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres",
+      "urlToImage": "https://a.storyblok.com/f/187930/1200x630/e31b85a4c9/social-image.png",
+      "publishedAt": "2026-12-08T09:53:58Z",
+      "content": "I'm excited to announce release 1.0.0\r\n of ColdFront\r\n: transparent hot and cold data tiering for PostgreSQL.\r\nI started building ColdFront because I wanted to move cold data out of Postgres and into… [+20581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Doctor and open source advocate dumped from NHS project over critical social media posts",
+      "description": "Freelancer needed Subject Access Request to learn why his work ended, and quango still isn't saying who made the call",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187001163",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T09:32:05Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pgedge.com"
+      },
+      "author": "Phillip Merrick",
+      "title": "Phillip Merrick: pgEdge ColdFront Unites AI, Analytical and Transactional Workloads With One Single Postgres Interface",
+      "description": "pgEdge ColdFront 1.0, now in GA, makes historical data easily accessible by agents and analytics software by unifying hot and cold storage tiers in a single logical Postgres database, all while reducing storage costs.From the earliest days of database managem…",
+      "url": "https://www.pgedge.com/blog/pgedge-coldfront-unites-ai-analytical-and-transactional-workloads-with-one-single-postgres-interface",
+      "urlToImage": "https://a.storyblok.com/f/187930/1200x630/e31b85a4c9/social-image.png",
+      "publishedAt": "2026-12-08T09:14:31Z",
+      "content": "pgEdge ColdFront 1.0, now in GA, makes historical data easily accessible by agents and analytics software by unifying hot and cold storage tiers in a single logical Postgres database, all while reduc… [+3930 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Lindsay Clark",
+      "title": "Doctor and open source advocate dumped from NHS project over critical social media posts",
+      "description": "Freelancer needed Subject Access Request to learn why his work ended, and quango still isn't saying who made the call",
+      "url": "https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278",
+      "urlToImage": "https://image.theregister.com/?imageId=260005&width=1200",
+      "publishedAt": "2026-12-08T09:04:00Z",
+      "content": "A doctor and open source software advocate is looking for answers after the NHS directed third-party providers to stop offering it his services following criticisms he made about the health service's… [+3927 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": null,
+      "title": "The CertiRocq Verified Compiler",
+      "description": "CertiRocq is a compiler for programs written in the Rocq proof assistant.",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "urlToImage": "https://zoep.github.io/assets/img/certirocq-pipeline-card-v2.png",
+      "publishedAt": "2026-12-08T08:16:49Z",
+      "content": "December 04, 2026\r\nCertiRocq is a compiler for\r\nprograms written in the Rocq proof\r\nassistant.\r\nIt compiles Rocq programs to C, and it comes with a machine-checked\r\nproof that the C code computes the… [+20653 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Phpdeveloper.org"
+      },
+      "author": "byChris Cornutt",
+      "title": "Community News: Latest PECL Releases (12.08.2026)",
+      "description": "Latest PECL Releases:<ul><li>bsdiff 0.3.0\n- Relicense under BSD-3-Clause (the bundled bsdiff library stays BSD-2-Clause).\r\n\n<ul>\n<li>Support PHP 8.6.</li>\n<li>bsdiff_patch(): reject diff files that do not fit in memory (fixes a heap overflow on 32-bit platfor…",
+      "url": "http://www.phpdeveloper.org/news/27881",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T08:05:23Z",
+      "content": "redis 6.4.0RC3--- Sponsors ---\r\nA-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BV\r\nAvtandil Kikabidze - https://github.com/akalongman\r\nBoring Observability - https://github.com… [+5185 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Invntr.dev"
+      },
+      "author": "yashodhanmohan",
+      "title": "Show HN: Invntr – Sandboxed engineering lab and blind AI peer review (Rust)",
+      "description": "Invntr is an open-source sandboxed verification kernel and package registry for autonomous agents. Every instrument passes known-answer physics before it may run, every reading traces to a journaled run ID, and an adversarial reviewer tries to break every cla…",
+      "url": "https://invntr.dev",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T07:42:37Z",
+      "content": "<ol><li>An agent writes an instrument\r\nA folder with a program and a short manifest: what goes in, what comes out, in which units.\r\n</li><li>It has to get known answers right\r\nTextbook formulas, exac… [+2238 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Vast.ai: 276-entry assessment, 17 Critical returned as P4 or Duplicate, no fix confirmed on day 46",
+      "description": "Posted by security on Dec 07An external assessment of Vast.ai's open source release chain and its tenant\nisolation was submitted on 2026-10-19: 276 catalogued entries, 111 independent\nroot causes, 17 rated Critical.\n\nThe open source surface matters here becau…",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/17",
+      "urlToImage": "https://seclists.org/images/fulldisclosure-img.png",
+      "publishedAt": "2026-12-08T07:15:34Z",
+      "content": "From: security () voidrelic orgDate: Fri, 4 Dec 2026 20:33:06 +0000\r\nAn external assessment of Vast.ai's open source release chain and its tenant\r\nisolation was submitted on 2026-10-19: 276 catalogue… [+2535 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bhanuj.ai"
+      },
+      "author": "thisisbhanuj",
+      "title": "Show HN: AIGP – Open-Source AI Governance Platform",
+      "description": "The platform governs the AI agents, workflows, and decisions your teams operate across frameworks and model providers. Doesn't replace your AI stack. It makes AI change versioned, governed, explainable, auditable and replayable.\n\nComments URL: https://news.yc…",
+      "url": "https://governance.bhanuj.ai/",
+      "urlToImage": "https://governance.bhanuj.ai/brand_image_dark_bg.png",
+      "publishedAt": "2026-12-08T07:15:32Z",
+      "content": "Constrain authorized actions; preserve evidence for review.\r\nFor operations integrated with its policy-enforcement point, AIGP can check identity, scoped delegation, requested action, resource and ar… [+636 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Livemint"
+      },
+      "author": "Rahul Matthan",
+      "title": "An AI system that does what Lean did for math could transform law—here's how",
+      "description": "A programming language called Lean makes mathematical proofs verifiable. Building a similar system with AI to make law similarly verifiable could ensure consistency in the application of law and avoid the vagaries of human judgement.",
+      "url": "https://www.livemint.com/opinion/online-views/an-ai-system-that-does-what-lean-did-for-math-could-transform-law-heres-how-11796642440027.html",
+      "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/2-0-951741682-509557490-0_1679732730804_1796672203148_OiFe_a0c96186-1fd3-4a48-97a3-3ba1db9c213a_ySwJ.jpg",
+      "publishedAt": "2026-12-08T07:01:04Z",
+      "content": "Lean is based on axiomsfoundational rules of logic from which mathematical proofs are derived. For nearly a decade, the Lean community has amassed a library of almost 300,000 theorems proved either f… [+4920 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Turn a 2GB Raspberry Pi 5 Into an Auto-Booting Xbox for GTA VI With the Open-Source Greenlight Streaming App",
+      "description": "Magazine editor Lucy Hattersley solves the single-TV household standoff by letting the living-room console handle rendering while a tiny Linux computer wakes it from sleep.",
+      "url": "https://lockergnome.com/raspberry-pi-5-auto-booting-xbox-gta-vi-greenlight/",
+      "urlToImage": "https://lockergnome.com/_astro/raspberry-pi-5-auto-booting-xbox-gta-vi-greenlight.CuFbCvXV_eQqjs.jpg",
+      "publishedAt": "2026-12-08T06:54:58Z",
+      "content": "TL;DR\r\nA Raspberry Pi walkthrough shows how to install the open-source Greenlight client via Flatpak on a 2GB Raspberry Pi 5, pair a Bluetooth gamepad, and configure autostart so the board boots stra… [+5057 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "TinyDVD Shrinks DVDs by 75% Without Evicting the Interactive Menus or Director Commentaries",
+      "description": "Built for macOS and Linux, the open-source ripper replaces bloated MPEG2 disc images with H.264 video pointers so you can stream full optical extras from a home server over Tailscale.",
+      "url": "https://lockergnome.com/tinydvd-shrinks-dvds-75-percent-keeps-menus/",
+      "urlToImage": "https://lockergnome.com/_astro/tinydvd-shrinks-dvds-75-percent-keeps-menus.D_-m2fFm_Z29qBT7.jpg",
+      "publishedAt": "2026-12-08T06:54:58Z",
+      "content": "TL;DR\r\nTinyDVD packs an entire disc, interactive buttons, bonus features, and commentary tracks into a roughly 2GB .tdvd archive that plays natively or in a browser.\r\nIllustration: LockerGnome\r\nMost … [+5144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Prague Firefighters Parked an Air-Gapped Prusa 3D Printer Next to Their Trucks and Flame-Test 95%-Cheaper Gear",
+      "description": "What started as one firefighter's home hobby turned into a Czech cyber-compliant station shop that swaps open-source rescue mounts across regional brigades.",
+      "url": "https://lockergnome.com/prague-firefighters-air-gapped-prusa-3d-printer-custom-gear/",
+      "urlToImage": "https://lockergnome.com/_astro/prague-firefighters-air-gapped-prusa-3d-printer-custom-gear.Cs78vPJ8_Z1AcI7y.jpg",
+      "publishedAt": "2026-12-08T06:54:58Z",
+      "content": "TL;DR\r\nThe Fire Rescue Service of Prague runs a Prusa CORE One L right beside its engines to fabricate helmet brackets, wet-tile door wedges, pocket elevator keys, and dry-suit leak-test plugs in hig… [+6062 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thedailywtf.com"
+      },
+      "author": "Ellis Morning",
+      "title": "Monitoring the Colorful Situation",
+      "description": "IT has way more to do with psychology than most people realize. Fortunately, Chops was up to the challenge.\n\n\nWe were writing software that drove images on some custom monitors.\n\n\r\nThese were not ordinary monitors that one would simply buy at one's local stor…",
+      "url": "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
+      "urlToImage": "https://ellismorning.com/img/ellis2.jpeg",
+      "publishedAt": "2026-12-08T06:30:00Z",
+      "content": "IT has way more to do with psychology than most people realize. Fortunately, Chops was up to the challenge.We were writing software that drove images on some custom monitors.\r\nThese were not ordinary… [+1895 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackclub.com"
+      },
+      "author": "zachlatta",
+      "title": "Show HN: Actually good self-hosted Heroku / Railway",
+      "description": "Orchard is an open-source, self-hosted platform as a service from Hack Club. One command installs it on a Linux server, then you deploy apps from Git with Postgres, HTTPS, logs and an MCP server.",
+      "url": "https://orchard.hackclub.com/",
+      "urlToImage": "https://orchard.hackclub.com/og.png",
+      "publishedAt": "2026-12-08T06:02:09Z",
+      "content": "An open-source platform as a service that runs on your own servers. Connect a repo, and\r\nOrchard builds it, runs it, and gives it a URL.\r\n<ol><li>1Pick a repoChoose a repo and a branch. Orchard figur… [+182 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Willow Tohi",
+      "title": "Intrigue in Sydney: Accountant charged with spying for Beijing",
+      "description": "Australian Federal Police arrested 40-year-old accountant Yixin Shen in Sydney on charges of spying for China’s Ministry of State Security. Shen allegedly gathered open-source intelligence on senior Australian officials, religious leaders and pro-Hong Kong de…",
+      "url": "https://www.naturalnews.com/2026-12-08-sydney-accountant-charged-with-spying-for-beijing.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/Police-Man-Vest-Crowd.jpg",
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "content": "<ul><li>Australian Federal Police arrested 40-year-old accountant Yixin Shen in Sydney on charges of spying for Chinas Ministry of State Security.</li><li>Shen allegedly gathered open-source intellig… [+4537 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Greycard.org"
+      },
+      "author": "mikael",
+      "title": "greycard: a raw photo editor",
+      "description": "greycard is a free, open-source raw photo editor with a scene-referred, color-managed pipeline, for Linux, macOS, and Windows.",
+      "url": "https://greycard.org/",
+      "urlToImage": "https://greycard.org/images/social.png?v=56603d413f",
+      "publishedAt": "2026-12-08T05:47:01Z",
+      "content": "Version 0.14.0 · 2026-12-06\r\nFree, for Linux, macOS and Windows. Tested with Canon, Fujifilm GFX and X-Trans, Sony, Panasonic, Nikon, Olympus and OM System, Pentax, Leica, Ricoh, Samsung, and Hasselb… [+1460 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techreport.com"
+      },
+      "author": "Krishi Chowdhary",
+      "title": "Web3Auth still holds about $5.6 million in recovery wallets, with no public plan to return it",
+      "description": "Web3Auth is still recovering assets from wallets hit by a flaw in its SDK, with about $5.6 million in company-controlled wallets and no public return plan.\nThe post Web3Auth still holds about $5.6 million in recovery wallets, with no public plan to return it …",
+      "url": "https://techreport.com/news/software/web3auth-5-6m-recovery-wallets-no-return-plan/",
+      "urlToImage": "https://techreport.com/wp-content/uploads/2026/12/cover-3597699-1796703961964.jpg",
+      "publishedAt": "2026-12-08T04:26:10Z",
+      "content": "Web3Auth is still moving assets out of wallets exposed by a flaw in its software kit, and about $5.6 million now sits in wallets the company controls.\r\nThat is the picture from an update on its site … [+2425 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": "Dr Johannes B. Ullrich",
+      "title": "Agentic AI Attacks; Exchange 0-Day; Stolen HashiCorp Keys; p7zip Vulnerabilities (Dec 08th, 2026)",
+      "description": "Johannes discusses Kevin Tackett's ISC diary on why agentic AI attacks are mostly the same old attacks done faster, the exploited Exchange Server zero-day CVE-2026-145693 in Outlook Web Access, the stolen HashiCorp release keys, and six memory-safety bugs in …",
+      "url": "https://isc.sans.edu/podcastdetail/10208",
+      "urlToImage": "https://isc.sans.edu/images/podcast1400.jpg",
+      "publishedAt": "2026-12-08T02:00:02Z",
+      "content": "Johannes discusses Kevin Tackett's ISC diary on why agentic AI attacks are mostly the same old attacks done faster, the exploited Exchange Server zero-day CVE-2026-145693 in Outlook Web Access, the s… [+2850 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "kimoupro",
+      "title": "Show HN: Vesper, an open source coding agent for terminal and desktop",
+      "description": "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama. - Kernel-Hunter/vesper",
+      "url": "https://github.com/Kernel-Hunter/vesper",
+      "urlToImage": "https://opengraph.githubassets.com/a051a4b44673baf0a227b39d65432e597860876c5249985e19e1f576c41a8fec/Kernel-Hunter/vesper",
+      "publishedAt": "2026-12-08T01:14:01Z",
+      "content": "macOS and Linux:\r\ncurl -fsSL https://raw.githubusercontent.com/Kernel-Hunter/vesper/main/install.sh | bash\r\nWindows (PowerShell):\r\nirm https://raw.githubusercontent.com/Kernel-Hunter/vesper/main/inst… [+43221 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "Xbox 360 Games Get Surprisingly Playable on Android With Xendroid+",
+      "description": "Xbox 360 emulation on Android has come a long way in just a few months. Emulation in general seems to be on an upward swing lately, with both PS5 and Nintendo Switch 2 emulation making big strides. However, if you're into something slightly older, the Xendroi…",
+      "url": "https://www.techpowerup.com/355568/xbox-360-games-get-surprisingly-playable-on-android-with-xendroid",
+      "urlToImage": "https://www.techpowerup.com/img/vCrrbHFJBuMEK3pI.jpg",
+      "publishedAt": "2026-12-08T01:13:52Z",
+      "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 142.… [+9 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": null,
+      "title": "Red Hat Brings Autonomous AI Agents Under Enterprise Control with Red Hat AI 3.6",
+      "description": "Red Hat, the world’s leading provider of open source solutions, today announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, ex…",
+      "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+      "urlToImage": "https://www.redhat.com/profiles/rh/themes/redhatdotcom/img/logo-rh-og-image.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "RALEIGH, N.C. - December 8, 2026\r\nRed Hat, the worlds leading provider of open source solutions, today announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under … [+9823 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Javascriptweekly.com"
+      },
+      "author": null,
+      "title": "Why ESLint isn't being rewritten in Rust",
+      "description": "<table>\n <tr><td>\n \n <table><tr>\n<td>#​814 — December 8, 2026\r\n</td>\n<td>Read on the Web\r\n</td>\n</tr></table>\n\n<table><tr><td></td></tr></table>\n \n <table><tr><td>JavaScript Weekly\r\n</td></tr></table>\n<table><tr><td>\n \n</td></tr></table>\n\n<table><tr><td>\n \n W…",
+      "url": "https://javascriptweekly.com/issues/814",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "On the same open model, CodeAF solved more DeepSWE issues than Codex, Claude Code and OpenCode, at the lowest cost per fix of all ten.\r\nBuild, customize, and embed powerful interactive JavaScript rep… [+199 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": null,
+      "title": "NAISS and Bull Select Red Hat as the Cloud-Native AI Foundation for Sweden AI Factory",
+      "description": "Red Hat, the world's leading provider of open source solutions, today announced that Red Hat OpenShift will serve as the cloud-native software foundation for the Sweden AI Factory (AIF), hosted and operated by the National Academic Infrastructure for Supercom…",
+      "url": "https://www.redhat.com/en/about/press-releases/naiss-and-bull-select-red-hat-cloud-native-ai-foundation-sweden-ai-factory",
+      "urlToImage": "https://www.redhat.com/profiles/rh/themes/redhatdotcom/img/logo-rh-og-image.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "STOCKHOLM - December 8, 2026\r\nRed Hat, the world's leading provider of open source solutions, today announced that Red Hat OpenShift will serve as the cloud-native software foundation for the Sweden … [+4118 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ruby-lang.org"
+      },
+      "author": null,
+      "title": "Ruby 4.1.0-preview2 Released",
+      "description": "We are pleased to announce the release of Ruby 4.1.0-preview2.\nRuby 4.0 introduces Ractor local GC, Windows support of YJIT, autoload_relative,\nand adds many improvements.\n\nRactor improvements\n\nA lot of work has gone into making Ractors more stable, performan…",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/",
+      "urlToImage": "https://www.ruby-lang.org/images/og-image.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "Posted by naruse on 8 Dec 2026\r\nWe are pleased to announce the release of Ruby 4.1.0-preview2.\r\nRuby 4.0 introduces Ractor local GC, Windows support of YJIT, autoload_relative,\r\nand adds many improve… [+25270 chars]"
+    }
+  ]
+}

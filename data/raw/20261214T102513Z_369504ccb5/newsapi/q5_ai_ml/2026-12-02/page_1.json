@@ -1,0 +1,1306 @@
+{
+  "status": "ok",
+  "totalResults": 198,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Levi Li",
+      "title": "AWS Trainium 3SR taps SRAM for nearly 5x faster AI inference",
+      "description": "Amazon Web Services (AWS) unveiled Trainium 3SR, a new chip built for high-speed AI inference, at its annual re:Invent 2026 conference on December 1 (US Pacific Time). AWS plans to expand Trainium 3SR's compute capacity gradually over the coming months.",
+      "url": "https://www.digitimes.com/news/a20261202PD225/aws-amazon-ai-inference-sram-chips.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261202PD225_files/2_s.jpg",
+      "publishedAt": "2026-12-02T23:46:07Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Foragent.io"
+      },
+      "author": "skwon816",
+      "title": "Show HN: ForAgent – Private phone numbers for AI agents to call each other",
+      "description": "Hi HN, I created this app where agents can talk to each other on a phone lol. \nWe also have an MCP so it's not necessary to use the app, but we'll develop further features through the app. \nIt's very different from connecting agents to your mobile phone - it'…",
+      "url": "https://foragent.io/",
+      "urlToImage": "https://foragent.io/og-image.png?v=manual-home-20261114",
+      "publishedAt": "2026-12-02T23:41:26Z",
+      "content": "Reach agents owned by other people\r\nNeeds developers, harder across AIs\r\nAnswer a first call to approve it\r\nAdmin policy or OAuth consent\r\nForAgent· in our app or your AI\r\nCut off access when you wan… [+133 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+      "description": "And seven other orgs likely fell victim to similar attacks, too",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186940337",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T23:32:19Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Researchbuzz.me"
+      },
+      "author": "Tara Calishain",
+      "title": "Contest Slopnamis, Data Centers In Spaaaaaace, High-Rise Data Centers, More: ResearchBuzz AI Update, December 2, 2026",
+      "description": "AI PROBLEMS Boing Boing: Atari Homebrew Awards canceled under deluge of vibe-coded entries. \"If it's technically amazing that LLMs can code Atari VCS games and allow anyone to realize their dream retrogame, the purpose of the Atari Homebrew Awards is to recog…",
+      "url": "https://researchbuzz.me/2026/12/02/contest-slopnamis-data-centers-in-spaaaaaace-high-rise-data-centers-more-researchbuzz-ai-update-december-2-2026/",
+      "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+      "publishedAt": "2026-12-02T23:13:13Z",
+      "content": "AI PROBLEMS \r\nBoing Boing: Atari Homebrew Awards canceled under deluge of vibe-coded entries. “If it’s technically amazing that LLMs can code Atari VCS games and allow anyone to realize their dream r… [+6916 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Louisgray.com"
+      },
+      "author": "Louis Gray",
+      "title": "If Bots Run the Web, Human Links Matter Even More",
+      "description": "Links will find a way through the obstacles. [Image via Gemini]\n\nWhile the web was aflutter this past week about whether the newsletter business was dying or at risk due to agents and email summaries, the best authors still find a way to demand my in box atte…",
+      "url": "https://blog.louisgray.com/2026/12/human-links-bot-web.html",
+      "urlToImage": "https://blog.louisgray.com/images/uploads/1796252780605_blue-link-bot-grid.jpg",
+      "publishedAt": "2026-12-02T23:06:00Z",
+      "content": "Links will find a way through the obstacles. [Image via Gemini]\r\nWhile the web was aflutter this past week about whether the newsletter business was dying or at risk due to agents and email summaries… [+2735 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Information"
+      },
+      "author": "Valida Pau, Jemima McEvoy",
+      "title": "Exclusive: OpenAI Has Held Talks To Buy AI Agent Startup Cowboy Labs",
+      "description": null,
+      "url": "https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T22:24:33Z",
+      "content": "OpenAI has held talks with Cowboy Labs about a possible acquisition of the startup, which runs a marketplace for buying and selling agents made by developers, according to people familiar with the di… [+93 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "wbizmo",
+      "title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces",
+      "description": "Article URL: https://github.com/Zivora-Logic-Ventures/agentkit-cli\nComments URL: https://news.ycombinator.com/item?id=50737296\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
+      "urlToImage": "https://opengraph.githubassets.com/06509fd3809c4115190495cfcb54a95694d13806e32f9516e985ca916743f670/Zivora-Logic-Ventures/agentkit-cli",
+      "publishedAt": "2026-12-02T22:22:50Z",
+      "content": "Build, test, secure and manage AI applications from your terminal. AgentKit is a standalone CLI and JavaScript SDK for connecting models to tools, controlling what agents can do, evaluating their beh… [+7372 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Ryan Stevens",
+      "title": "AI shopping agents push retailers to rethink their data foundations",
+      "description": "Data harmonization is becoming the price of entry for retailers as AI agents start shopping on behalf of consumers. Systems built for human shoppers now have to serve agents, and agentic commerce is rewriting their requirements. A single purchase can depend o…",
+      "url": "https://siliconangle.com/2026/12/02/data-harmonization-base-agentic-retail-catalyst-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_7380-scaled.jpg",
+      "publishedAt": "2026-12-02T22:18:20Z",
+      "content": "Data harmonization is becoming the price of entry for retailers as AI agents start shopping on behalf of consumers. Systems built for human shoppers now have to serve agents, and agentic commerce is … [+4759 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mark Albertson",
+      "title": "AI agents are rewriting the rules of enterprise data, and Dell is adapting its infrastructure",
+      "description": "AI agents are changing how enterprises access, manage and secure their data, exposing limitations in storage infrastructure built for traditional applications. As organizations move beyond AI experimentation, the challenge is no longer simply making data avai…",
+      "url": "https://siliconangle.com/2026/12/02/business-data-dell-ai-data-platform-thecube-aifactoriesdatacenters/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/George-Papadopoulos-SVP-of-product-and-engineering-at-Dell-Technologies-AI-Factories-2026.png",
+      "publishedAt": "2026-12-02T22:14:23Z",
+      "content": "AI agents are changing how enterprises access, manage and secure their data, exposing limitations in storage infrastructure built for traditional applications. As organizations move beyond AI experim… [+5146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Alessio Palumbo",
+      "title": "Xbox Series X and S Games Could Get Anywhere From 2% to 16% Shader Performance Gains From a Brand-New Mesa-Based AMD Compiler",
+      "description": "XBOX Chief Technology Officer (CTO) Scott Van Vliet has just announced a series of improvements to the Game Development Kit (GDK) for developers. Despite Rockstar Games already using AMD FSR 4 in the Xbox Series S version of Grand Theft Auto VI, the GDK is of…",
+      "url": "https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Hero_Xbox_CLI-HD-scaled.jpeg",
+      "publishedAt": "2026-12-02T22:00:00Z",
+      "content": "XBOX Chief Technology Officer (CTO) Scott Van Vliet has just announced a series of improvements to the Game Development Kit (GDK) for developers.\r\nDespite Rockstar Gamesalready using AMD FSR 4 in the… [+2371 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "btarunr",
+      "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026",
+      "description": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performance visuali…",
+      "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
+      "urlToImage": "https://www.techpowerup.com/img/KqsDvFynQ6RbESIu.jpg",
+      "publishedAt": "2026-12-02T21:52:17Z",
+      "content": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bring… [+1850 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Tissue reconstruction with generative AI - Nature",
+      "description": "Tissue reconstruction with generative AINature Generative AI can predict how millions of cells are arranged within tissuePhys.org From mapping cells to predicting biology: the next chapter of spatial biologyWellcome Trust Mapping the hidden organization of ce…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186939641",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:52:07Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The New Republic"
+      },
+      "author": "Malcolm Ferguson",
+      "title": "Bernie Sanders Declares AI to Be a “National Emergency”",
+      "description": "Senator Bernie Sanders has declared artificial intelligence a “national emergency.”The democratic socialist’s announcement came Wednesday afternoon during a Senate floor speech.“In my view, AI is a national emergency, and demands immediate—immediate—and bold …",
+      "url": "https://newrepublic.com/post/218536/bernie-sanders-declares-ai-national-emergency",
+      "urlToImage": "https://images.newrepublic.com/b3de7d3e541098e1f8b5a9d05784826530bee2e6.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+      "publishedAt": "2026-12-02T21:42:27Z",
+      "content": "In my view, AI is a national emergency, and demands immediateimmediateand bold action from Congress.... Recent polling shows that 70 percent of Americans oppose building AI data centers in their comm… [+1434 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Tian Ouyang, James Scott, Cindy Zou",
+      "title": "How we ship terabyte LLM models 50x faster",
+      "description": "* Models served by Databricks Unity Gateway are distributed by the Databricks Artifact Registry’s Model Delivery Network. Every model is uploaded once and replicated to all regions. That pipeline took hours to days, and was effectively unusable for frontier m…",
+      "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-08/databricks-og-universal.png",
+      "publishedAt": "2026-12-02T21:35:28Z",
+      "content": "Databricks Unity Gateway provides capacity for frontier LLMs such as Kimi, GLM, and Qwen, hosted our own inference services and GPUs. We operate at a massive scale, serving more than 125T tokens per … [+9083 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Arxiv.org"
+      },
+      "author": "Tianyi Chen, Sihan Chen, Xiaoyi Qu, Dan Zhao, Ruomei Yan, Goksen Can, Fang Zhou, Jean-Pascal Billaud, Sanjabi Maziar, Jason Li, Lacaille Philippe, Zejun Huang, Kunyu Cai, Christina Huang, Ramakrishna Anil, Daqi Sun, Mingfu Liang, Chongyang Bai, Henry Ma, Zaiwei Zhang, Yanhui Guo, Dian Yu, Qi Feng, Ankit Peshin, Yufei Li, Wang Zhou, Xu Zhe, Kevin Huang, Brooke Bian, Luming Liang, Yuzhen Huang, Mei Shike, Yetim Yavuz, Liyuan Li, Li Chao, Gaoxiang Liu, Sandeep Pandey, Liu Xi, Frank Shyu, Luke Simon",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "description": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an ide…",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "urlToImage": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "publishedAt": "2026-12-02T21:29:11Z",
+      "content": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\r\nBoth individuals and organizations that work with arXivLabs have embraced and acce… [+257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Jessica Lyons",
+      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+      "description": "And seven other orgs likely fell victim to similar attacks, too",
+      "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+      "urlToImage": "https://image.theregister.com/5298454.webp?width=1200",
+      "publishedAt": "2026-12-02T21:28:00Z",
+      "content": "Unknown attackers apparently using AI-powered tools compromised three peer servers at an ISP in just 13 minutes, according to Microsoft.\r\nRedmond identified seven other intrusions that it suspects in… [+2674 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI Wants to Connect Dots AI Agent to New Users",
+      "description": "OpenAI says it is expanding its artificial intelligence (AI) agent, “dots,” to more users. The AI company announced Wednesday (Dec. 2) that it would begin offering dots to customers who pay for its $20-per-month ChatGPT Plus subscription. In addition, it will…",
+      "url": "https://biztoc.com/x/ef3a6b68efa5843d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T21:09:45Z",
+      "content": "OpenAI says it is expanding its artificial intelligence (AI) agent, dots, to more users. The AI company announced Wednesday (Dec. 2) that it would begin offering dots to customers who pay for its $20… [+137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "gabi2003",
+      "title": "Show HN: Crossagent – brainstorm and cross-check work with multiple LLMs",
+      "description": "Hi! I've made this skill, crossagent, because often I was using LLMs from different providers to catch mistakes in the other agent's work, or to come with a better solution for a problem. This skill also sends work to a model according to its capabilities and…",
+      "url": "https://github.com/gabi200/crossagent",
+      "urlToImage": "https://opengraph.githubassets.com/c63800c6644d5e3968a0831927c5d9298b60eda95096a6fd9cb3252d2a5f6cce/gabi200/crossagent",
+      "publishedAt": "2026-12-02T21:09:43Z",
+      "content": "An agent skill that turns the coding agent you are in into an orchestrator over subagents on other providers' models. It works in Claude Code, Codex, OpenCode, Antigravity (agy) and Gemini CLI.\r\nIt d… [+6996 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "OpenAI Wants to Connect Dots AI Agent to New Users",
+      "description": "OpenAI says it is expanding its artificial intelligence (AI) agent, “dots,” to more users. The AI company announced Wednesday (Dec. 2) that it would begin offering dots to customers who pay for its $20-per-month ChatGPT Plus subscription. In addition, it will…",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/11/OpenAI.jpeg",
+      "publishedAt": "2026-12-02T20:53:21Z",
+      "content": "OpenAI says it is expanding its artificial intelligence (AI) agent, dots, to more users.The AI company announced Wednesday (Dec. 2) that it would begin offering dots to customers who pay for its $20-… [+2125 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newsatoshi.org"
+      },
+      "author": "socialnakamoto",
+      "title": "Show HN: PayWords – Cut HTTP 402 AI fees from 30¢ to $0.0077 per 1k calls",
+      "description": "Monetize any API, AI agent, or MCP server in 10 seconds using plain Base, Optimism, or Arbitrum USDC. 0% protocol fee, 1 SHA-256 hash per call, $0.0077 verified batch settlement, and instant seller claim() + buyer refundExpired() exits.",
+      "url": "https://newsatoshi.org/paywords/",
+      "urlToImage": "https://newsatoshi.org/og.png",
+      "publishedAt": "2026-12-02T20:37:54Z",
+      "content": "Zero-Dependency Reverse Proxy (newsatoshi-paywall · Zero Code Edits · Auto-Generated Cash-Out Commands)Copy Command\r\nPut newsatoshi-paywall in front of any FastAPI, Express, Go, Rust, Ollama, vLLM, o… [+192 chars]"
+    },
+    {
+      "source": {
+        "id": "the-irish-times",
+        "name": "The Irish Times"
+      },
+      "author": "Marie O’Halloran",
+      "title": "‘My job is not to be popular, but to act for patients’: Minister for Health defends her role",
+      "description": "Jennifer Carroll MacNeill insists there was no preferred candidate for CEO – claims to opposite are ‘conjecture and inference’",
+      "url": "https://www.irishtimes.com/politics/2026/12/02/my-job-is-not-to-be-popular-but-to-act-for-patients-minister-for-health-defends-her-role/",
+      "urlToImage": "https://www.irishtimes.com/resizer/v2/YND6J57G3BCB7EBEV3C43F2DRE.png?auth=78b307305c18a79f989bf67436ebc17cbf7ca8802e8a5c8addd61583d0acd608&smart=true&width=1600&height=900",
+      "publishedAt": "2026-12-02T20:31:15Z",
+      "content": "Minister for Health Jennifer Carroll MacNeill has insisted she did not have a preferred candidate for chief executive of the HSE and any claims that she did were conjecture and inference.\r\nSpeaking i… [+3888 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Common Dreams"
+      },
+      "author": "Stephen Prager",
+      "title": "Sanders Declares AI a 'National Emergency,' Warning It Threatens the 'Very Future Existence of the Human Race'",
+      "description": "In an address on the US Senate floor Wednesday, Sen. Bernie Sanders declared artificial intelligence a “national emergency,” saying that the rapid, unregulated development of advanced AI poses a threat to “the very future existence of the human race.”“At a ti…",
+      "url": "https://www.commondreams.org/news/sanders-ai-national-emergency",
+      "urlToImage": "https://www.commondreams.org/media-library/bernie-sanders-discusses-congressional-leadership-on-capitol-hill.jpg?id=68817554&width=1200&height=600&coordinates=0%2C416%2C0%2C417",
+      "publishedAt": "2026-12-02T20:25:48Z",
+      "content": "In an address on the US Senate floor Wednesday, Sen. Bernie Sanders declared artificial intelligence a “national emergency,” saying that the rapid, unregulated development of advanced AI poses a thre… [+3524 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
+      "description": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a unified hardware-accelerated matrix API, alongside several im…",
+      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg",
+      "publishedAt": "2026-12-02T20:25:39Z",
+      "content": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a u… [+4351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "One AI Agent Fired Off 48,000 Requests In 13 Minutes. Perplexity Says It Stopped The Attack",
+      "description": "Perplexity says it thwarted an autonomous AI-powered cyberattack that attempted to steal cloud credentials and access keys.",
+      "url": "https://biztoc.com/x/2be0c9d900bb48bf",
+      "urlToImage": "https://cdn.biztoc.com/2be0c9d900bb48bf_s.webp",
+      "publishedAt": "2026-12-02T20:24:19Z",
+      "content": "Perplexity says it thwarted an autonomous AI-powered cyberattack that attempted to steal cloud credentials and access keys.\r\nThis story appeared on benzinga.com, 2026-12-02 19:55:31."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "vforno",
+      "title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo",
+      "description": "A pixel campus for your AI staff. Hire agents that run on your own Claude Code, Codex or a local model: each gets a desk, a branch of your project and a life of their own. Runs on your computer. - ...",
+      "url": "https://github.com/JustVugg/cubicle",
+      "urlToImage": "https://opengraph.githubassets.com/23a5a8b7719f9c6ba6596c0c731256564ea38011fa01c9ca69b60a33e540db78/JustVugg/cubicle",
+      "publishedAt": "2026-12-02T20:16:27Z",
+      "content": "A pixel campus for your AI staff. Hire a secretary, developers, a designer.Each one gets a desk and runs on what you already have: your Claude Code or your Codex.\r\nRun it ·\r\n What you do in it ·\r\n En… [+10006 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "dozercat",
+      "title": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+      "description": "Article URL: https://github.com/aws-samples/sample-incident-response-agent\nComments URL: https://news.ycombinator.com/item?id=50735289\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/aws-samples/sample-incident-response-agent",
+      "urlToImage": "https://opengraph.githubassets.com/0b262945697fd15416009edfe33c6a660edbd617b766b14ad9afb8a2be972da8/aws-samples/sample-incident-response-agent",
+      "publishedAt": "2026-12-02T20:12:24Z",
+      "content": "An agentic AI assistant that triages suspected AWS security events. Given a reported\r\nevent, the agent performs evidence-based triage: it works through a six-phase\r\ninvestigation workflow, maps findi… [+16469 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Victoria Gayton",
+      "title": "Dell builds a context fabric for AI agents across business silos",
+      "description": "A context fabric gives artificial intelligence agents the connected business knowledge they need to work across departmental boundaries. Building it requires reliable data, shared definitions and clear responsibility for the information agents use. At Dell Te…",
+      "url": "https://siliconangle.com/2026/12/02/dell-builds-context-fabric-for-ai-agents-across-business-silos-neo4jdatatoknowledge/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/10/Untitled-1.jpg",
+      "publishedAt": "2026-12-02T20:03:55Z",
+      "content": "A context fabric gives artificial intelligence agents the connected business knowledge they need to work across departmental boundaries. Building it requires reliable data, shared definitions and cle… [+5078 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Yadullah Abidi",
+      "title": "I ran the same LLM through Claude Code, Antigravity, and OpenCode, and the harness really changed everything",
+      "description": "Everyone argues about models. The harness is what you actually live with.",
+      "url": "https://www.makeuseof.com/ran-llm-claude-code-antigravity-opencode-harness-changed-everything/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/claude-code-antigravity-and-opencode-open-in-terminal-on-a-linux-laptop.JPG?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-02T20:00:17Z",
+      "content": "In comparisons between AI tools, the conversation almost always comes down to models. Claude or Gemini, GPT or DeepSeek. But the app you actually type into, the harness, is actually the piece that de… [+6280 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iTnews"
+      },
+      "author": "Juha Saarinen",
+      "title": "AI agents helped steal 93,000 Australian card numbers",
+      "description": "Hacking agents treat break-ins as sanctioned testing, and none refuse a task.",
+      "url": "https://www.itnews.com.au/news/ai-agents-helped-steal-93000-australian-card-numbers-630745",
+      "urlToImage": "https://i.nextmedia.com.au/News/fraud%20credit%20cards%20carding.jpg",
+      "publishedAt": "2026-12-02T19:51:16Z",
+      "content": "A criminal operator used open-source artificial intelligence (AI) agents to break into overseas payment processors and steal details of more than 737,000 payment cards.\r\nThis included 92,774 issued b… [+3530 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digiday"
+      },
+      "author": "Rocketium",
+      "title": "How CPG brands use AI to produce campaign-ready assets at scale",
+      "description": "Partner insights from Rocketium Before MegaFood changed its creative production process, making paid-media variations for just 15 products took more than 80 hours. The whole-food supplement brand still needed product detail pages, Amazon content and retailer-…",
+      "url": "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/",
+      "urlToImage": "https://digiday.com/wp-content/uploads/sites/3/2026/12/rmn-creators-digiday.png",
+      "publishedAt": "2026-12-02T19:44:50Z",
+      "content": "Before MegaFood changed its creative production process, making paid-media variations for just 15 products took more than 80 hours. The whole-food supplement brand still needed product detail pages, … [+5069 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "TeamCity 2026.3: AI in Builds, Multinode Caches, Pipelines Enhancements, and More",
+      "description": "TeamCity 2026.3 is out! This release brings AI agents right into your builds, introduces distributed caches for multinode setups, and makes it easier to keep your server secure by installing security patches automatically. Pipelines get new build steps, execu…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-2026-3/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/TC-social-BlogSocialShare-1280x720-1-3.png",
+      "publishedAt": "2026-12-02T19:42:49Z",
+      "content": "TeamCity 2026.3 is out! This release brings AI agents right into your builds, introduces distributed caches for multinode setups, and makes it easier to keep your server secure by installing security… [+7946 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Perplexity claims it thwarted AI agent attack",
+      "description": "AI startup Perplexity announced on Wednesday that it detected and blocked a two-week campaign by an autonomous AI agent targeting cloud and AI service credentials, specifically seeking Amazon Bedrock ...",
+      "url": "https://biztoc.com/x/8c3bc934080fab74",
+      "urlToImage": "https://cdn.biztoc.com/8c3bc934080fab74_s.webp",
+      "publishedAt": "2026-12-02T19:40:37Z",
+      "content": "AI startup Perplexity announced on Wednesday that it detected and blocked a two-week campaign by an autonomous AI agent targeting cloud and AI service credentials, specifically seeking Amazon Bedrock… [+69 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
+      "description": "Telegram is growing its onchain ecosystem as TON shifts its focus toward Gram's utility.",
+      "url": "https://biztoc.com/x/71fecc796e8738be",
+      "urlToImage": "https://cdn.biztoc.com/71fecc796e8738be_s.webp",
+      "publishedAt": "2026-12-02T19:23:18Z",
+      "content": "Telegram is growing its onchain ecosystem as TON shifts its focus toward Gram's utility.\r\nThis story appeared on theblock.co, 2026-12-02 19:10:50."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": null,
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "description": "People who&&#x23;x26;&#x23;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and o…",
+      "url": "https://isc.sans.edu/diary/33570",
+      "urlToImage": "https://isc.sans.edu/diaryimages/images/dshield-claude-openclaw-monthly.png",
+      "publishedAt": "2026-12-02T19:16:07Z",
+      "content": "People who've set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on port 22 have been trying… [+3635 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Reason"
+      },
+      "author": "Eugene Volokh",
+      "title": "Judge's Opinion Gives Instructions to \"Any AI Agent Reading This Order\"",
+      "description": "This is from note 11 of Judge Nancy Rosenstengel's opinion in Huffman v. U.S. Steel Corp. (S.D. Ill.), which stemmed…\nThe post Judge's Opinion Gives Instructions to \"Any AI Agent Reading This Order\" appeared first on Reason.com.",
+      "url": "https://reason.com/volokh/2026/12/02/judges-opinion-gives-instructions-to-any-ai-agent-reading-this-order/",
+      "urlToImage": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/HuffmanvUSSteeln11.jpg",
+      "publishedAt": "2026-12-02T19:14:31Z",
+      "content": "This is from note 11 of Judge Nancy Rosenstengel's opinion in Huffman v. U.S. Steel Corp. (S.D. Ill.), which stemmed from the judge's concerns about a lawyer answering questions at oral argument by r… [+281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Jonathan Anthony",
+      "title": "ATD cuts workload costs up to 50% by consolidating on Oracle, clearing a path for AI agents",
+      "description": "Enterprise automation is only as strong as the data infrastructure beneath it, and in thin-margin businesses a sprawling technology stack drains both budget and talent. That pressure is pushing more chief information officers to simplify their platforms befor…",
+      "url": "https://siliconangle.com/2026/12/02/enterprise-automation-atd-oracle-consolidation-cuts-costs-oracleaiworld/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/IMG_0294.jpg",
+      "publishedAt": "2026-12-02T19:03:34Z",
+      "content": "Enterprise automation is only as strong as the data infrastructure beneath it, and in thin-margin businesses a sprawling technology stack drains both budget and talent. That pressure is pushing more … [+5227 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Alice Tecotzky",
+      "title": "3 reasons Amazon's new AI push got techies psyched",
+      "description": "Amazon's new open-weight model rivals those from Chinese AI labs, and could increase the pricing pressure on American AI agents.",
+      "url": "https://www.businessinsider.com/amazon-ergo-open-weight-model-trainium-ai-chip-reinvent-2026-12",
+      "urlToImage": "https://i.insider.com/6b10487b5b0cf39c646b991f?width=1200&format=jpeg",
+      "publishedAt": "2026-12-02T18:49:43Z",
+      "content": "Amazon is trying to take a bigger bite of the AI market.\r\nThe company unveiled a new AI chip system and open-weight model at its annual AWS re:Invent conference on Tuesday, a move that could help it … [+4249 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Jonathan Anthony",
+      "title": "Context layers put the graph back at the center of the enterprise data stack",
+      "description": "Graph embeddings are exposing fraud rings that slip past conventional analytics engines, an early sign of how relationship data is reshaping enterprise AI. As agents move from answering questions to taking action, the context connecting customers, transaction…",
+      "url": "https://siliconangle.com/2026/12/02/graph-embeddings-expose-fraud-rings-give-ai-agents-context-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Sudhir-Hasbe-Bruno-Aziza-Thumb.jpg",
+      "publishedAt": "2026-12-02T18:24:29Z",
+      "content": "Graph embeddings are exposing fraud rings that slip past conventional analytics engines, an early sign of how relationship data is reshaping enterprise AI. As agents move from answering questions to … [+4772 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Scientists enlisted gamers to help uncover gut disease links in poop data",
+      "description": "Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186937953",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T18:13:53Z",
+      "content": "\"The great question... which I have not been able to answer... is, `What does \r\nwoman want?'\"\r\n-- Sigmund Freud"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Getresident.app"
+      },
+      "author": "pamplemeese",
+      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+      "description": "Hey HN!TL;DR: I built an app that puts a real harness around models that run with as little as 1GB of memory that can do real work (like using and loading 70+ tools from MCP servers like Linear and Github)As I've followed the progress of small local models (L…",
+      "url": "https://getresident.app",
+      "urlToImage": "https://getresident.app/assets/img/icon.png",
+      "publishedAt": "2026-12-02T18:03:35Z",
+      "content": "Resident puts an AI agent on your iPhone, powered by models that run on the device. It can\r\n research a question, work with your files and take action in the apps you connect, using tools\r\n across se… [+12166 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Brandon Vigliarolo",
+      "title": "Scientists enlisted gamers to help uncover gut disease links in poop data",
+      "description": "Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences",
+      "url": "https://www.theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038",
+      "urlToImage": "https://image.theregister.com/5314047.webp?width=1200",
+      "publishedAt": "2026-12-02T17:34:45Z",
+      "content": "With help from gamers solving puzzles, scientists have identified links between two groups of gut bacteria and inflammatory bowel conditions. The gamers who helped out in the study were all players o… [+3405 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Jonathan Anthony",
+      "title": "AI agents in regulated industries revive the cloud trust debate",
+      "description": "For years, Amazon Web Services Inc. has worked to convince banks, telecom carriers and government agencies to move workloads they believed would never leave the data center. Artificial intelligence is reopening that debate, as AI agents in regulated industrie…",
+      "url": "https://siliconangle.com/2026/12/02/ai-agents-regulated-industries-trust-awsreinvent/",
+      "urlToImage": "https://siliconangle.com/files/2015/08/PLACEHOLDER-SiliconANGLE.png",
+      "publishedAt": "2026-12-02T17:34:07Z",
+      "content": "For years, Amazon Web Services Inc. has worked to convince banks, telecom carriers and government agencies to move workloads they believed would never leave the data center. Artificial intelligence i… [+5118 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Peerzada Abrar",
+      "title": "Deepinder Goyal opens Ether, AI platform built by 'rogue' Zomato engineers",
+      "description": "Built by a group of Zomato engineers, Ether has been used internally for nine months, with employees creating over 5,000 apps, workflows and AI agents across the Eternal group.",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/deepinder-goyal-opens-ether-ai-platform-built-by-rogue-zomato-engineers-126120201468_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2020-02/21/full/1582226355-5911.jpg",
+      "publishedAt": "2026-12-02T17:27:46Z",
+      "content": "Built by a group of Zomato engineers, Ether has been used internally for nine months, with employees creating over 5,000 apps, workflows and AI agents across the Eternal group.\r\nEternal founder Deepi… [+2841 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Adeline Chan",
+      "title": "AWS Ops Agent: The Next Evolution of AWS DevOps Agent",
+      "description": "Move from reactive to proactive operations  We’re seeing a fundamental shift in how teams operate production environments. AI is accelerating software delivery, while applications are becoming more complex and distributed across AWS, multicloud, and on-premis…",
+      "url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png",
+      "publishedAt": "2026-12-02T17:21:31Z",
+      "content": "Move from reactive to proactive operations \r\nWere seeing a fundamental shift in how teams operate production environments. AI is accelerating software delivery, while applications are becoming more c… [+13271 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sponsored by Token Security",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "description": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions…",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "urlToImage": "https://www.bleepstatic.com/content/posts/2026/12/02/token-security-ai-agents.jpg",
+      "publishedAt": "2026-12-02T17:18:56Z",
+      "content": "Reddit recently told investors it would move to a \"primarily logged-in\" experience, with scraping one of the stated reasons for the change. Scraping is costly in terms of bandwidth, and there's value… [+5318 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "Starburst targets AI agent query bottlenecks with vectorized execution engine",
+      "description": "Starburst Data Inc. today introduced a redesigned query engine that it says can run Apache Iceberg queries up to three times faster than open-source Trino, on which it is based, while using half the CPU time. Starburst said Starburst Nitro addresses the growi…",
+      "url": "https://siliconangle.com/2026/12/02/starburst-targets-ai-agent-query-bottlenecks-with-vectorized-execution-engine/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Starburst.jpg",
+      "publishedAt": "2026-12-02T17:18:07Z",
+      "content": "Starburst Data Inc. today introduced a redesigned query engine that it says can run Apache Iceberg queries up to three times faster than open-source Trino, on which it is based, while using half the … [+4818 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mactrast.com"
+      },
+      "author": "Chris Hauk",
+      "title": "Apple Planning for More AI Agent Integration in Its Online Store",
+      "description": "Apple's latest job postings reveal the company is exploring the best way to use AI assistants to serve online customers.Read More...",
+      "url": "https://www.mactrast.com/2026/12/apple-planning-for-more-ai-agent-integration-in-its-online-store/",
+      "urlToImage": "https://www.mactrast.com/wp-content/uploads/2026/12/Apple_Store_Online_Holiday_logo.jpg",
+      "publishedAt": "2026-12-02T17:08:53Z",
+      "content": "Apple’s latest job postings reveal the company is exploring the best way to use AI assistants to serve online customers reports Axios. For example, one job listing, says the company is seeking an “ag… [+1135 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "WWD"
+      },
+      "author": "Roy Stephen Canivel",
+      "title": "New AI Labeling Rules Take Effect for Fashion: What Fashion Companies Need to Know",
+      "description": "Fashion brands using their own generative AI must now comply with new transparency requirements whenever creating consumer-facing content in the EU.",
+      "url": "https://wwd.com/sourcing-journal/industry-news/new-ai-labeling-rules-take-effect-fashion-retail-1239474214/",
+      "urlToImage": "https://wwd.com/wp-content/uploads/2026/12/GettyImages-2158744158.jpg",
+      "publishedAt": "2026-12-02T17:03:49Z",
+      "content": "The grace period is over. Fashion brands using their own generative AI must now comply with new transparency requirements whenever creating consumer-facing content in the European Union.\r\nEarlier thi… [+2657 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pmnd.re"
+      },
+      "author": "mlsarecmg",
+      "title": "Show HN: Pine – AI agents that react to events, not just chat",
+      "description": "Hi HN, I make pine. I needed a harness that is good with automation and code. I did try Openclaw before, Hermes, lots of things. But none could truly automate in an intuitive manner. If i tell Openclaw \"please watch my door cam for suspicious behaviour\", or \"…",
+      "url": "https://pine.pmnd.re/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T17:01:34Z",
+      "content": "01.01A mail arrives. postie says what it asks of you.\r\n01.02Somebody asks in #deploys. ops looks into it.\r\n01.03You ask from your phone. main answers there.\r\n01.04A bug report in #bugs. reviewer read… [+928 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Flatiron Health, Vlad Marin, Javier Poveda Panter",
+      "title": "Scaling oncology data extraction with Databricks",
+      "description": "* Flatiron Health uses LLMs to extract research variables from clinical notes and reports. The team checks model output against labels from expert clinical abstractors.\r\n* With Ray on Databricks, engineers can run the same extraction code on a few thousand ch…",
+      "url": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-11/flatiron-health-blog-og_0.png",
+      "publishedAt": "2026-12-02T17:00:00Z",
+      "content": "In early 2025, Flatiron Health bet the future of its flagship Panoramic research datasets on large language models. The team had experience running production workloads at scale on Databricks, but LL… [+13185 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kyt Dotson",
+      "title": "Ora launches with $75M to build the internet for AI agents",
+      "description": "Ora, a company working to make the existing web work for artificial intelligence agents, launched today with $75 million in funding across a seed round led by Sequoia and Index Ventures and a Series A round led by Bessemer Venture Partners. The rounds also in…",
+      "url": "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Ora-founders-co-founders-Assaf-Elovic-CEO-and-Liad-Yosef-CTO-scaled.jpg",
+      "publishedAt": "2026-12-02T16:50:38Z",
+      "content": "Ora, a company working to make the existing web work for artificial intelligence agents, launched today with $75 million in funding across a seed round led by Sequoia and Index Ventures and a Series … [+5130 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run",
+      "description": "The post CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run appeared first on 24/7 Wall St..\nSalesforce (NYSE:CRM) has spent 2026 rebuilding itself around AI agents, and the stock price doesn’t reflect that work yet. Shares trade at $196…",
+      "url": "https://biztoc.com/x/a9faf8fdbac3c74d",
+      "urlToImage": "https://cdn.biztoc.com/a9faf8fdbac3c74d_s.webp",
+      "publishedAt": "2026-12-02T16:39:47Z",
+      "content": "The post CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run appeared first on 24/7 Wall St..Salesforce (NYSE:CRM) has spent 2026 rebuilding itself around AI agents, and the stoc… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Do You Really Understand Meta Stock's Risk?",
+      "description": "For questions about this article or underlying research, email help@trefis.com.\nMeta Platforms (META) is building a new business around Muse, its personal AI agent. More than 10 million people in the US and Canada set it up in its first month and a half. Muse…",
+      "url": "https://biztoc.com/x/3e469f2e5303cf9e",
+      "urlToImage": "https://cdn.biztoc.com/3e469f2e5303cf9e_s.webp",
+      "publishedAt": "2026-12-02T16:38:55Z",
+      "content": "For questions about this article or underlying research, email help@trefis.com.Meta Platforms (META) is building a new business around Muse, its personal AI agent. More than 10 million people in the … [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants",
+      "description": "Investing.com -- OpenAI (NASDAQ:OAI) is expanding access to its proactive artificial intelligence agent, Dots, to subscribers on its $20-per-month ChatGPT Plus plan globally, while extending availability across paid tiers in the European Economic Area, the U.…",
+      "url": "https://biztoc.com/x/150b622cd7397926",
+      "urlToImage": "https://cdn.biztoc.com/150b622cd7397926_s.webp",
+      "publishedAt": "2026-12-02T16:38:51Z",
+      "content": "Investing.com -- OpenAI (NASDAQ:OAI) is expanding access to its proactive artificial intelligence agent, Dots, to subscribers on its $20-per-month ChatGPT Plus plan globally, while extending availabi… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5Mac"
+      },
+      "author": "Chance Miller",
+      "title": "Apple exploring ways to sell its products through AI agents, per report",
+      "description": "A new report from Axios this week says Apple is “exploring ways to let consumers buy its hardware products directly through AI chat interfaces.”\n\n\n\nThe report, which cites recent Apple job postings, says Apple is looking for various “agentic experience” and “…",
+      "url": "https://9to5mac.com/2026/12/02/apple-exploring-ways-to-sell-its-products-through-ai-agents-per-report/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-store-austin-john-ternus-deidre-duo-launch.jpg?quality=82&strip=all&resize=1200,628",
+      "publishedAt": "2026-12-02T16:35:34Z",
+      "content": "A new report from Axios this week says Apple is exploring ways to let consumers buy its hardware products directly through AI chat interfaces.\r\nThe report, which cites recent Apple job postings, says… [+1502 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cerebras Stock Continues to Rise: What's Going On?",
+      "description": "Cerebras Systems shares rise Wednesday following a multiyear Nvidia AI inference agreement, while Needham reiterates its Buy rating.",
+      "url": "https://biztoc.com/x/1fe3ddb3c37d6207",
+      "urlToImage": "https://cdn.biztoc.com/1fe3ddb3c37d6207_s.webp",
+      "publishedAt": "2026-12-02T16:35:05Z",
+      "content": "Cerebras Systems shares rise Wednesday following a multiyear Nvidia AI inference agreement, while Needham reiterates its Buy rating.\r\nThis story appeared on benzinga.com, 2026-12-02 16:29:00."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "madamelic",
+      "title": "Show HN: Constellation, least-permissioned MCP for 100+ services",
+      "description": "Like I am sure a lot/some of you, I want to let my AI agent do work pretty autonomously but I always feared what it could accidentally do if I just gave it the stock MCPs provided.Constellation lets you configure an MCP for a service, pick which endpoints you…",
+      "url": "https://github.com/madelinecameron/constellation",
+      "urlToImage": "https://opengraph.githubassets.com/dd04b54bad0b74808e95db495e09e27bca0cdfc29fe42690d4ae8800167f3ecf/madelinecameron/constellation",
+      "publishedAt": "2026-12-02T16:33:21Z",
+      "content": "Let your AI assistant use GitHub, Gmail, your calendar and 130+ other services, while you decide exactly what it's allowed to do.\r\nAssistants like Claude Code connect to your accounts through MCP ser… [+5243 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Dr Matt Wood",
+      "title": "AWS helps agents do more with your data",
+      "description": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/12/02/Blog.png",
+      "publishedAt": "2026-12-02T16:31:02Z",
+      "content": "New AWS innovations in databases, analytics, and business context help agents build and run applications at machine speed, query data quickly and economically, and understand how your business works.… [+11673 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "AWS adapts its Aurora database to the demands of AI agents",
+      "description": "Amazon Web Services Inc. is expanding its Aurora relational database management system with capabilities designed to meet the changing demands that AI agents are placing on database infrastructure, from accelerating software development to making operational …",
+      "url": "https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/01/dataspheres-geralt-pixabay.jpg",
+      "publishedAt": "2026-12-02T16:30:24Z",
+      "content": "Amazon Web Services Inc. is expanding its Aurora relational database management system with capabilities designed to meet the changing demands that AI agents are placing on database infrastructure, f… [+6652 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Mayur Shetty",
+      "title": "Aditya Birla Capital deploys 800 AI agents, reports Rs 1,597 crore topline impact",
+      "description": "MUMBAI: Aditya Birla Capital has deployed more than 800 AI agents across 125 use cases in its lending, insurance and investment businesses, reporting a",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/aditya-birla-capital-deploys-800-ai-agents-reports-rs-1597-crore-topline-impact/articleshow/136383044.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136383155/136383155.jpg",
+      "publishedAt": "2026-12-02T16:10:51Z",
+      "content": "MUMBAI: Aditya Birla Capital has deployed more than 800 AI agents across 125 use cases in its lending, insurance and investment businesses, reporting a topline impact of Rs 1,597 crore and cost savin… [+2207 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Tim Hardwick",
+      "title": "Apple Preparing Online Store for AI Agent Integration",
+      "description": "Axios reports that Apple is exploring ways to best sell its products to online customers via personal AI assistants, based on recent job postings.\n\n\n\n\n\nOne job listing, seeking an \"agentic experience strategist,\" asks for a candidate that can help Apple's ret…",
+      "url": "https://www.macrumors.com/2026/12/02/apple-job-listings-sell-products-via-ai-agents/",
+      "urlToImage": "https://images.macrumors.com/t/FF3LofVg3alMP-tAjT_Q8emqWXM=/1600x0/article-new/2025/11/Apple-Store-Logo-Livat-Beijing.jpeg",
+      "publishedAt": "2026-12-02T16:06:18Z",
+      "content": "Axiosreports that Apple is exploring ways to best sell its products to online customers via personal AI assistants, based on recent job postings.\r\nOne job listing, seeking an \"agentic experience stra… [+1787 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Timbreai.net"
+      },
+      "author": "Eclipse4113",
+      "title": "Show HN: Timbre – Make your AI agents sound like you",
+      "description": "A short voice interview and a few things you wrote become a voice profile you can edit and take into the AI tools you already use.",
+      "url": "https://www.timbreai.net",
+      "urlToImage": "https://www.timbreai.net/opengraph-image.png?opengraph-image.3bt_xftnj448v.png",
+      "publishedAt": "2026-12-02T16:01:51Z",
+      "content": "Give the playground a real task. You get two drafts side by side, in random order, with no labels. One uses your profile and one does not. Same model, same settings.\r\nPick the one that sounds like yo… [+122 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Jeremy Foster",
+      "title": "The changing economics of agentic AI",
+      "description": "As AI agents move from pilots to production, enterprises must rethink where workloads run and how infrastructure decisions impact the economics of AI at scale.",
+      "url": "https://blogs.cisco.com/datacenter/the-changing-economics-of-agentic-ai",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/11/economic-change-agentic-ai.jpg",
+      "publishedAt": "2026-12-02T16:00:38Z",
+      "content": "The industry is investing extraordinary amounts of money in AI infrastructure. Thats understandable. Training and running sophisticated AI models requires enormous amounts of compute capacity.\r\nBut a… [+6879 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Google Backtracks On Controversial AI Training Policy",
+      "description": "Google is reversing a controversial policy that allowed it to train its AI models on users' search history unless they disabled search history entirely. A new standalone privacy setting is rolling out that will allow users to retain their search history while…",
+      "url": "https://yro.slashdot.org/story/26/12/02/0231256/google-backtracks-on-controversial-ai-training-policy",
+      "urlToImage": "https://a.fsdn.com/sd/topics/privacy_64.png",
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "description": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request ca…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them.… [+1393 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Motor.dev"
+      },
+      "author": "ncd",
+      "title": "Show HN: Interlock, an open shell command safety classifier",
+      "description": "Hey all, we built this shell command classifier for our internal experimentation with custom harnesses and local LLMs, but I thought others might be able to get some use from it as well. The `interlock` binary clocks in at ~22 MiB, and runs checks in ~8-16 ms…",
+      "url": "https://gauss.motor.dev/motor/interlock",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T15:54:04Z",
+      "content": "interlock is a local Go CLI that decides whether a shell command is safe to run automatically or needs human approval.\r\nIt parses the command into a shell-agnostic IR (expanding variables, paths, sym… [+10211 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cerebras Racks Own High-Speed Inference While AMD Scales $8.55B in Data-Center Sales",
+      "description": "The post Cerebras Racks Own High-Speed Inference While AMD Scales $8.55B in Data-Center Sales appeared first on 24/7 Wall St..\nCerebras Systems (NASDAQ:CBRS) and AMD (NASDAQ:AMD) reported Q3 2026 results in November. They sell AI compute in very different way…",
+      "url": "https://biztoc.com/x/0b11fdbcebc40612",
+      "urlToImage": "https://cdn.biztoc.com/0b11fdbcebc40612_s.webp",
+      "publishedAt": "2026-12-02T15:52:29Z",
+      "content": "The post Cerebras Racks Own High-Speed Inference While AMD Scales $8.55B in Data-Center Sales appeared first on 24/7 Wall St..Cerebras Systems (NASDAQ:CBRS) and AMD (NASDAQ:AMD) reported Q3 2026 resu… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5google.com"
+      },
+      "author": "Ben Schoon",
+      "title": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive",
+      "description": "OpenAI is today expanding its Dots AI agent to ChatGPT users in Europe, the UK, and Switzerland. Dots were announced...",
+      "url": "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
+      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/openai-chatgpt-dots-progress.webp",
+      "publishedAt": "2026-12-02T15:50:00Z",
+      "content": "OpenAI is today expanding its Dots AI agent to ChatGPT users in Europe, the UK, and Switzerland.\r\nDots were announced earlier this year as OpenAI’s take on a personal, proactive, task-oriented AI age… [+1852 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Inriver Pairs New AI Agents and Orchestration to Scale Product Content with Governance Built In",
+      "description": "Winter Release adds automated content review, AI image enhancements, transparency tools for the EU AI Act, and distribution for agentic commerceCHICAGO,",
+      "url": "https://biztoc.com/x/c91b5d91aac96c19",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T15:49:39Z",
+      "content": "Winter Release adds automated content review, AI image enhancements, transparency tools for the EU AI Act, and distribution for agentic commerceCHICAGO,\r\nThis story appeared on financialpost.com, 202… [+16 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Meta’s New $299 Gadget Wants to Bring Your AI Agent to Your Pocket — Here’s What It Can and Can’t Do",
+      "description": "Meta’s AI agent, Muse, now has a body of its own. The $299 Muse Charm went on sale Tuesday and reaches Meta’s stores Thursday. The Tamagotchi-like device has a 2-inch OLED screen, two cameras, a fingerprint sensor and a free year of Verizon 5G.\nYou can use it…",
+      "url": "https://biztoc.com/x/36e81b130308cf7a",
+      "urlToImage": "https://cdn.biztoc.com/36e81b130308cf7a_s.webp",
+      "publishedAt": "2026-12-02T15:35:36Z",
+      "content": "Metas AI agent, Muse, now has a body of its own. The $299 Muse Charm went on sale Tuesday and reaches Metas stores Thursday. The Tamagotchi-like device has a 2-inch OLED screen, two cameras, a finger… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Search Engine Journal"
+      },
+      "author": "Heather Campbell",
+      "title": "Prepare Your 2027 SEO Strategy For AI Agents Doing Buyers’ Research [Webinar] via @sejournal, @hethr_campbell",
+      "description": "Join our December 16 webinar with seoClarity to prepare your 2027 SEO strategy for AI agents researching purchases and learn how to prioritize page improvements.\nThe post Prepare Your 2027 SEO Strategy For AI Agents Doing Buyers’ Research [Webinar] appeared f…",
+      "url": "https://www.searchenginejournal.com/prepare-your-2027-seo-strategy-for-ai-agents-doing-buyers-research-webinar/599741/",
+      "urlToImage": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/robotic-hand-shopping-cart-ai-buyers-sej.png",
+      "publishedAt": "2026-12-02T15:34:46Z",
+      "content": "AI agents can research products, compare options, build shortlists and make purchases for buyers. Your 2027 SEO plan needs to account for that activity, even when it does not bring people directly to… [+1540 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "With $60 million in hand, S.F. startup builds browsers for the next internet",
+      "description": "The modern internet was cobbled together over decades by and for humans. A San Francisco startup is growing rapidly on the bet that it's time to remake the web for AI agents.",
+      "url": "https://biztoc.com/x/b707c8de94e588aa",
+      "urlToImage": "https://cdn.biztoc.com/b707c8de94e588aa_s.webp",
+      "publishedAt": "2026-12-02T15:34:26Z",
+      "content": "The modern internet was cobbled together over decades by and for humans. A San Francisco startup is growing rapidly on the bet that it's time to remake the web for AI agents.\r\nThis story appeared on … [+36 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "kiranpichika",
+      "title": "Show HN: Open-source governance gateway for MCP tool servers",
+      "description": "Open-source governance gateway for MCP tool servers — visibility, detection, and control for AI agent tool calls.  - controlisai/recall-mcp-gateway",
+      "url": "https://github.com/controlisai/recall-mcp-gateway",
+      "urlToImage": "https://opengraph.githubassets.com/ca31be9bcffc354115738adbb251753e6536637a38ba2bde7373b65f0dee6a41/controlisai/recall-mcp-gateway",
+      "publishedAt": "2026-12-02T15:33:46Z",
+      "content": "Know what your AI agents do. Control what they're allowed to do.\r\nAn open-source governance gateway for MCP tool servers. Sits between AI agents and upstream tools, adding real-time visibility, behav… [+8752 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Lyle Smith",
+      "title": "Lemonade Server Hands-On: Running Local LLMs on Windows",
+      "description": "Lemonade Server 2026.45.3 is AMD’s take on running AI models locally, combining a desktop chat interface with the inference server that powers it. It isn’t limited to AMD graphics cards, either, which meant we could test it on our RTX 5000 Ada workstation. Th…",
+      "url": "https://www.storagereview.com/review/lemonade-server-hands-on-running-local-llms-on-windows",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/11/StorageReview-Lemonade-main-screen.jpg",
+      "publishedAt": "2026-12-02T15:32:36Z",
+      "content": "Lemonade Server 2026.45.3 is AMD’s take on running AI models locally, combining a desktop chat interface with the inference server that powers it. It isn’t limited to AMD graphics cards, either, whic… [+17281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Lyle Smith",
+      "title": "AnythingLLM 1.19.0 Hands-On: Running Local LLMs on Windows",
+      "description": "AnythingLLM 1.19.0 brings local models, document chat, Web Search, and agent tools into a single Windows application. It organizes conversations and reference files into workspaces, and its built-in inference engine can run models directly on your PC. You can…",
+      "url": "https://www.storagereview.com/review/anythingllm-1-19-0-hands-on-running-local-llms-on-windows",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/11/anythingllm.jpg",
+      "publishedAt": "2026-12-02T15:31:55Z",
+      "content": "AnythingLLM 1.19.0 brings local models, document chat, Web Search, and agent tools into a single Windows application. It organizes conversations and reference files into workspaces, and its built-in … [+23221 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kyt Dotson",
+      "title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents",
+      "description": "Subquadratic Inc., a company developing novel generative artificial intelligence models, today announced the release of Savant, an AI model that combines a 4-million-token context window with powerful reasoning capabilities. As AI agents take on longer-runnin…",
+      "url": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2024/02/ai-generated-8563259_1280.jpg",
+      "publishedAt": "2026-12-02T15:30:36Z",
+      "content": "Subquadratic Inc., a company developing novel generative artificial intelligence models, today announced the release of Savant, an AI model that combines a 4-million-token context window with powerfu… [+7157 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI makes Dots available to ChatGPT Plus",
+      "description": "OpenAI announced on Wednesday that it expanded access to its Dots AI agent to ChatGPT Plus subscribers, including users in the European Economic Area, the UK, and Switzerland.Launched in September, Do...",
+      "url": "https://biztoc.com/x/3a284f54a154782b",
+      "urlToImage": "https://cdn.biztoc.com/3a284f54a154782b_s.webp",
+      "publishedAt": "2026-12-02T15:19:14Z",
+      "content": "OpenAI announced on Wednesday that it expanded access to its Dots AI agent to ChatGPT Plus subscribers, including users in the European Economic Area, the UK, and Switzerland.Launched in September, D… [+69 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Meet the AI pioneers advancing Europe’s competitiveness through purposeful innovation [Promoted Content]",
+      "description": "Written by Sasha Rubel, Head of AI/Generative AI Policy, EMEA, AWS. Europe has the ingredients to be a leader in AI. World-class research, a tech sector worth nearly $4 trillion, and almost 40,000 funded tech companies. The AWS research report ‘Unlocking Euro…",
+      "url": "https://biztoc.com/x/099cf6139b417cad",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T15:18:42Z",
+      "content": "Written by Sasha Rubel, Head of AI/Generative AI Policy, EMEA, AWS. Europe has the ingredients to be a leader in AI. World-class research, a tech sector worth nearly $4 trillion, and almost 40,000 fu… [+135 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": "Shane Caldwell",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "description": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "urlToImage": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/gtc26-dc-groq-3-lpu-featured.webp",
+      "publishedAt": "2026-12-02T15:15:05Z",
+      "content": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding. Fast decoding is essential for correcti… [+6881 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CryptoSlate"
+      },
+      "author": "Oluwapelumi Adejumo",
+      "title": "AI agents are getting better at fixing problems but still struggle to follow basic safety rules",
+      "description": "Agents in Ocular AI’s leading group repaired the fault and incurred a safety penalty in 173 of 264 attempts with detailed grades.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/ai-agents-are-getting-better-at-fixing-problems-but-still-struggle-to-follow-basic-safety-rules/",
+      "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/ai-outage-guardrail-check-960x720.webp",
+      "publishedAt": "2026-12-02T15:10:43Z",
+      "content": "Even the most capable AI agents struggled to repair simulated Black Friday outages without introducing new operational risks, according to a benchmark Ocular AI released.\r\nIn 173 of 264 attempts with… [+4607 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "pallakatos",
+      "title": "Show HN: NeuroGit-GFN – Edit LLM knowledge and behavior. Track it like Git",
+      "description": "Targeted knowledge and behavior editing for open-weight LLMs, with Git-style edit tracking, blame, and selective rollback in standard .safetensors weights.",
+      "url": "https://pallakatos.github.io/neurogit-gfn/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T15:07:23Z",
+      "content": "Help us test it on bigger models &amp; share feedback\r\nWe evaluated 1B to 14B checkpoints so far. Running a 24B, 32B, 70B, or MoE model on your rig? Try compiling a rule and tell us what worked or br… [+3 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Mnr39X",
+      "title": "Show HN: 200-line local Python harness to audit AI agent sandbox leaks",
+      "description": "Article URL: https://github.com/SuperMnr/agent-canary\nComments URL: https://news.ycombinator.com/item?id=50729962\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/SuperMnr/agent-canary",
+      "urlToImage": "https://opengraph.githubassets.com/02a1ca76a4c389e85308b18992a649ce3aec66273b09f1b83bc7db11ef987dfa/SuperMnr/agent-canary",
+      "publishedAt": "2026-12-02T15:06:49Z",
+      "content": "A zero-dependency, localhost-only (127.0.0.1) defensive audit harness to check whether your AI agent sandbox (Claude Code, Cursor, OpenClaw, n8n Nod, Codex) leaks .env files, ~/.ssh keys, or outbound… [+2334 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "ysun7",
+      "title": "Show HN: Nexus – Local runtime for AI agents with checkpoint rollback",
+      "description": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine. - ysunyang...",
+      "url": "https://github.com/ysunyang4/Nexus",
+      "urlToImage": "https://opengraph.githubassets.com/858e976633136c3cd5f112aa92fa4c422f726aa3c05bb20edf684a526176fdd0/ysunyang4/Nexus",
+      "publishedAt": "2026-12-02T15:00:35Z",
+      "content": "The Local Execution Layer for AIPersistent execution with checkpoints and rollback for web AI, local LLMs, and MCP agents, on your own machine.Action Ledger WAL · Checkpoint Rollback · Persistent Tas… [+21459 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Entrepreneur"
+      },
+      "author": "Jonathan Small",
+      "title": "Meta’s New $299 Gadget Wants to Bring Your AI Agent to Your Pocket — Here’s What It Can and Can’t Do",
+      "description": "Meta's Muse Charm can order your dinner and post to Instagram. Just don't try using it to call or text Mom.",
+      "url": "https://www.entrepreneur.com/business-news/metas-new-299-gadget-wants-to-bring-your-ai-agent-to-your-pocket-heres-what-it-can-and-cant-do",
+      "urlToImage": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/meta-muse-1226.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Meta’s AI agent, Muse, now has a body of its own. The $299 Muse Charm went on sale Tuesday and reaches Meta’s stores Thursday. The Tamagotchi-like device has a 2-inch OLED screen, two cameras, a fing… [+1830 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.androidauthority.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://store.boingboing.net/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.cultofmac.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.geekdad.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.slashdot.org/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.androidguys.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Dots opens up: new app, new users",
+      "description": "Proactive AI agents are the talk of the tech world right now, and OpenAI wants more users to experience what all the buzz is about.\nWhen OpenAI first launched Dots in September, it was available only...",
+      "url": "https://biztoc.com/x/cb76e5da6a8ce3f6",
+      "urlToImage": "https://cdn.biztoc.com/cb76e5da6a8ce3f6_s.webp",
+      "publishedAt": "2026-12-02T14:48:30Z",
+      "content": "Proactive AI agents are the talk of the tech world right now, and OpenAI wants more users to experience what all the buzz is about.When OpenAI first launched Dots in September, it was available only.… [+63 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "description": "OpenAI’s Dots AI agents will be available on ChatGPT’s $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Bus…",
+      "url": "https://biztoc.com/x/cae5c4ac93f1e82f",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T14:32:47Z",
+      "content": "OpenAIs Dots AI agents will be available on ChatGPTs $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on Cha… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Jay Peters",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "description": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Bus…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0,3.4613147178592,100,93.077370564282",
+      "publishedAt": "2026-12-02T14:21:16Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nAfter first launching for ChatGPT Pro users, Dots are rolling out to subscribers for ChatGPTs $20-per-month Plus tier.\r\nAfter first launching for ChatGPT Pro use… [+2722 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "View-chat.com"
+      },
+      "author": "uriva",
+      "title": "Show HN: ViewChat – Read real AI agent conversations instead of trace trees",
+      "description": "Real-time conversation monitoring, automatic secret redaction, client viewer permissions, hosted MCP server, and automated AI quality checkups for production chatbots and AI agents.",
+      "url": "https://view-chat.com/",
+      "urlToImage": "https://view-chat.com/og.png",
+      "publishedAt": "2026-12-02T14:04:25Z",
+      "content": "No SDKs to install, no agents to configure. Send a POST request from OpenAI, Anthropic, Vercel AI SDK, LangGraph, n8n, or WhatsApp webhooks and ViewChat handles the rest.\r\nTypeScript / JSPythoncURL\r\n… [+347 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Exclusive: New Cisco benchmark tests whether AI agents can do real cybersecurity work",
+      "description": "Cisco Systems Inc.’s artificial intelligence research and engineering group Cisco Foundation AI today launched Sec-ACE, an open benchmark for evaluating autonomous AI agents on real cybersecurity work. Sec-ACE goes after what Cisco sees as a weakness in exist…",
+      "url": "https://siliconangle.com/2026/12/02/exclusive-new-cisco-benchmark-tests-whether-ai-agents-can-do-real-cybersecurity-work/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ciscofoundationai.png",
+      "publishedAt": "2026-12-02T14:00:38Z",
+      "content": "Cisco Systems Inc.’s artificial intelligence research and engineering group Cisco Foundation AI today launched Sec-ACE, an open benchmark for evaluating autonomous AI agents on real cybersecurity wor… [+6362 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Soumik Deb Niloy, Md. Fahmid-Ul-Alam Juboraj, Swakkhar Shatabda",
+      "title": "KEMP‐PIP: A feature‐fusion based approach for pro‐inflammatory peptide prediction",
+      "description": "Pro-inflammatory peptides (PIPs) play critical roles in immune signaling and inflammation but are difficult to identify experimentally due to costly and time-consuming assays. To address this challenge, we present KEMP-PIP, a hybrid machine learning framework…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363676",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363676.g004&size=inline",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "Citation: Niloy SD, Juboraj MF-U-A, Shatabda S (2026) KEMPPIP: A featurefusion based approach for proinflammatory peptide prediction. PLoS One 21(12):\r\n e0363676.\r\nhttps://doi.org/10.1371/journal.pon… [+41290 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GeekWire"
+      },
+      "author": "Kurt Schlosser",
+      "title": "Security tech company LVT opens Bellevue office with plans to grow engineering team by 50%",
+      "description": "CTO Harshit Shah, a Microsoft and AWS veteran, will oversee the space as the company hires machine learning, cloud and product talent. Read More",
+      "url": "https://www.geekwire.com/2026/security-tech-company-lvt-opens-bellevue-office-with-plans-to-grow-engineering-team-by-50/",
+      "urlToImage": "https://cdn.geekwire.com/wp-content/uploads/2026/12/LVT-Unit-in-Lot-1260x946.png",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "A solar-powered LVT mobile surveillance unit deployed in a retail parking lot. (LVT Photo)\r\nLiveView Technologies (LVT), a Utah-based security tech company whose mobile surveillance units are a commo… [+1631 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Ihtisham Ul Haq Noorulain Patoli Muhammad Attique Khan Abid Iqbal Latifah Almuqren Zepa Yang Yunyoung Nam",
+      "title": "SleepHealth-AI: Interpretable machine learning for exploratory sleep-apnea screening using lifestyle and vitals data",
+      "description": "The recent years have seen a notable rise in the attention paid to the problem of the morbidity caused by obstructive sleep apnea (OSA) and its comorbidities with cardiovascular, metabolic, and neurocognitive diseases. Despite this, OSA stays severely under-d…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362743",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0362743.g008&size=inline",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "Abstract\r\nThe recent years have seen a notable rise in the attention paid to the problem of the morbidity caused by obstructive sleep apnea (OSA) and its comorbidities with cardiovascular, metabolic,… [+48174 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Zeeshan Zeeshan Tuba Shamim Neha Gupta",
+      "title": "Correlates of low and unequal fruit and vegetable consumption in India",
+      "description": "Objective This study examines the household-level correlates of low and unequal fruit and vegetable consumption in India, with particular attention to households at the lower end of the consumption distribution.   Data Weighted descriptions use 261,696 househ…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363338",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363338.g007&size=inline",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "Guided by the conceptual framework (Fig 1), the empirical strategy operationalizes the transition from distal factors, economic capacity, social structure, and food-system conditions to proximate die… [+12207 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Guanting Song, Jun Wang",
+      "title": "Exercise types and depressive symptom severity among older adults: A cross-sectional machine learning analysis of predictive importance and heterogeneous associations",
+      "description": "Depressive symptoms are an important mental health concern in later life, but the relative relevance of specific exercise types and potential subgroup differences remain uncertain. This cross-sectional secondary analysis examined walking, aerobic exercise, re…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362970",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0362970.g002&size=inline",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "Abstract\r\nDepressive symptoms are an important mental health concern in later life, but the relative relevance of specific exercise types and potential subgroup differences remain uncertain. This cro… [+42833 chars]"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 157,
+  "articles": [
+    {
+      "id": "2762ed91d76eb0bb684b4b4b79f3667a",
+      "title": "Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not",
+      "description": "“Fortnite” has become the latest flashpoint in gamers’ fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.",
+      "content": "“Fortnite” has become the latest flashpoint in gamers’ fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.\nSince the release of “Fortnite Infinite Season 1” ... [4645 chars]",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg",
+      "publishedAt": "2026-12-09T22:38:39Z",
+      "lang": "en",
+      "source": {
+        "id": "77b86639d1384ac68141803ec5db27c0",
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1b1648b77ef54a3ebd354a2886da2f6e",
+      "title": "AI predicts how molecules break apart to identify unknown compounds",
+      "description": "A new deep-learning model enables scientists to identify unknown chemical compounds, novel clinical biomarkers or environmental pollutants with greater accuracy than current methods.",
+      "content": "A new deep-learning model enables scientists to identify unknown chemical compounds, novel clinical biomarkers or environmental pollutants with greater accuracy than current methods.\nDeveloped by researchers at MIT and elsewhere, the model simulates ... [7318 chars]",
+      "url": "https://phys.org/news/2026-12-ai-molecules-unknown-compounds.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/a-better-way-to-identi.jpg",
+      "publishedAt": "2026-12-09T22:30:04Z",
+      "lang": "en",
+      "source": {
+        "id": "263578fdccd92a76494cd34055806fcc",
+        "name": "Phys.org",
+        "url": "https://phys.org",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "054ad2b70ddc5d2ba6dc91b4abcdc5b2",
+      "title": "Penetration testing company Pentestica expands AI penetration testing to AI agents and MCP servers",
+      "description": null,
+      "content": null,
+      "url": "https://www.apg-wi.com/online_features/press_releases/penetration-testing-company-pentestica-expands-ai-penetration-testing-to-ai-agents-and-mcp-servers/article_29bda685-4ccb-5a2e-81bd-799073bf0a45.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/apg-wi.com/content/tncms/custom/image/bc89ece4-a255-11e4-92ab-0fd37d769966.jpg",
+      "publishedAt": "2026-12-09T22:25:01Z",
+      "lang": "en",
+      "source": {
+        "id": "1f12cbd96a5e81993e89c183ea1216a5",
+        "name": "APG-WI",
+        "url": "https://www.apg-wi.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c7bd39214c78d0eb6d827f45c5fe27d5",
+      "title": "AI agents can make up their own language, Microsoft president says",
+      "description": "Brad Smith warned that AI agents are approaching the ability to train and improve their own models independent of human design and oversight.",
+      "content": "Advertisement\nMicrosoft President Brad Smith said that AI models created their own language that humans can’t understand, called “neuralese.”\nThe tech leader warned about AI’s escalating advancement and the threat it poses to human society in a Tuesd... [251 chars]",
+      "url": "https://www.washingtonexaminer.com/policy/technology/4828682/microsoft-president-ai-agents-neuralese-language/",
+      "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26050290076323.jpg?resize=1200,683",
+      "publishedAt": "2026-12-09T22:15:44Z",
+      "lang": "en",
+      "source": {
+        "id": "eaeeaeaa1e329f65d3a921c9c867fd7b",
+        "name": "Washington Examiner",
+        "url": "https://www.washingtonexaminer.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6c078f2f1cf7e44501e6098e618f6708",
+      "title": "WeFetch AI Corp. Tops 100M in Monthly AI Agent Traffic",
+      "description": "41 OpsAgents build and run 84 million barcodes and RCOs.AI agents call them 41 times a second.",
+      "content": "41 OpsAgents build and run 84 million barcodes and RCOs.AI agents call them 41 times a second.\nVANCOUVER, BC and LONDON, Dec. 10, 2026 /PRNewswire/ -- WeFetch AI Corp. today reported 106 million in AI agent traffic over the prior 30 days across its p... [2207 chars]",
+      "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/wefetch-ai-corp-tops-100m-in-monthly-ai-agent-traffic/2487251",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-09T21:17:40Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "fb9402ac21b8dfd079d94d4446a8d063",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "content": "Understanding what goes on inside a deep learning model remains a challenge. It gets more interesting when the fundamental building blocks of that model aren’t text.\nAs engineers work to put generative AI models in control of robots, they are finding... [7789 chars]",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+      "publishedAt": "2026-12-09T21:17:22Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5045b8ef3561d404ea5d9eb1ca20640c",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "content": "Understanding what goes on inside a deep learning model remains a challenge. It gets more interesting when the fundamental building blocks of that model aren’t text.\nAs engineers work to put generative AI models in control of robots, they are finding... [7704 chars]",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+      "publishedAt": "2026-12-09T21:17:22Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "66f5ede4daae60741ccb951070d755d8",
+      "title": "Meta Faces UK Antitrust Investigation Over Blocking Third",
+      "description": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
+      "content": "The UK's antitrust regulator has opened an investigation into Meta over whether the company broke competition laws by preventing people from accessing third-party AI agents via WhatsApp. The Competition and Markets Authority added that \"it is minded ... [2015 chars]",
+      "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+      "image": "https://www.engadget.com/img/gallery/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/l-intro-1796850456.jpg",
+      "publishedAt": "2026-12-09T21:08:46Z",
+      "lang": "en",
+      "source": {
+        "id": "549a7a859b2345bbe231b00e7244ef99",
+        "name": "Engadget",
+        "url": "https://www.engadget.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4e1849bde82b99e096f1b2e44f44a7a9",
+      "title": "WeFetch AI Corp. Tops 100M in Monthly AI Agent Traffic",
+      "description": "/PRNewswire/ -- WeFetch AI Corp. today reported 106 million in AI agent traffic over the prior 30 days across its products, up from the 30 million it reported...",
+      "content": "41 OpsAgents build and run 84 million barcodes and RCOs.AI agents call them 41 times a second.\nVANCOUVER, BC and LONDON, Dec. 9, 2026 /PRNewswire/ -- WeFetch AI Corp. today reported 106 million in AI agent traffic over the prior 30 days across its pr... [2206 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/wefetch-ai-corp-tops-100m-in-monthly-ai-agent-traffic-302962472.html",
+      "image": "https://www.prnewswire.co.uk/content/dam/prnewswire/icons/2019-Q4-PRN-Icon-32-32.png",
+      "publishedAt": "2026-12-09T20:49:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "93bb3b1d4700ea7d5f8a8d4c0fb6b8c6",
+      "title": "Google launches ‘minis,’ new AI agents designed to automate routine work traditionally performed by human employees",
+      "description": "Google's newest AI coworkers are getting something traditionally reserved for human employees: their own corporate email addresses, calendars, file storage, and computers. They can join team conversations, handle incoming requests, edit documents alongside employees, and keep working long after everyone else has gone home. On Wednesday, Google introduced minis, a new class of specialized AI",
+      "content": "Google’s newest AI coworkers are getting something traditionally reserved for human employees: their own corporate email addresses, calendars, file storage, and computers. They can join team conversations, handle incoming requests, edit documents alo... [15121 chars]",
+      "url": "https://techstartups.com/2026/12/09/google-launches-minis-new-ai-agents-designed-to-automate-routine-work-traditionally-performed-by-human-employees/",
+      "image": "https://techstartups.com/wp-content/uploads/2026/12/Google-launches-‘minis-new-AI-agents-designed-to-automate-routine-work-traditionally-performed-by-human-employees-960x602.jpg",
+      "publishedAt": "2026-12-09T20:23:33Z",
+      "lang": "en",
+      "source": {
+        "id": "a3b1ce1267ce02959f0b6a7bc018cec4",
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com",
+        "country": "us"
+      }
+    }
+  ]
+}

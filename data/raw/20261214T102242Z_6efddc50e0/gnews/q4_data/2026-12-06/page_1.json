@@ -1,0 +1,74 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 4,
+  "articles": [
+    {
+      "id": "51b00c1287f37e3c2fdff774c308414c",
+      "title": "AIIMS launches database with 650 brain & 1,200 blood samples to probe roots of suicidal thoughts",
+      "description": "NEW DELHI: India recorded as many as 1.7 lakh suicides in 2024.",
+      "content": "File photo: AIIMS Delhi\nNEW DELHI: India recorded as many as 1.7 lakh suicides in 2024. While official data captures the scale of the phenomenon, understanding why some people become vulnerable to suicidal behaviour remains a major challenge. Researc... [2918 chars]",
+      "url": "https://timesofindia.indiatimes.com/india/aiims-launches-database-with-650-brain-1200-blood-samples-to-probe-roots-of-suicidal-thoughts/articleshow/136508404.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136508455,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-06T19:08:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a3fe0f54a16432c2eabe4f9eaa80f43d",
+      "title": "How much do Ohio private schools receive in voucher dollars?",
+      "description": "Ohio sends roughly $1 billion annually in voucher funds to private schools, with Cleveland-area schools like St. Ignatius receiving millions. A searchable database lets readers track payments by city, school, and program.",
+      "content": "COLUMBUS, Ohio - St. Ignatius High School in Cleveland received more than $6.9 million in voucher dollars for the 2025-2026 school year.\nIts rival, St. Edward in Lakewood, received more than $6.7 million.\nAnd Benedictine High School in Cleveland rece... [5559 chars]",
+      "url": "https://www.cleveland.com/open/2026/12/how-much-money-did-schools-in-your-city-receive-in-school-vouchers.html",
+      "image": "https://www.cleveland.com/resizer/v2/3HA73LVK3ZDCXIT3FPS2UZ5VGE.png?auth=c66bac655c2b6e927bbd2bdfd7ae254869e5422abdb395f573e8152a02d0795f&width=1280&smart=true",
+      "publishedAt": "2026-12-06T10:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "eaf5a1696e3a3efe5fc7abfba0588eeb",
+        "name": "cleveland.com",
+        "url": "https://www.cleveland.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7d1515bcc78b4009a89fe9438a18c098",
+      "title": "Two independent projects make Election Commission’s scattered voter data searchable, map SIR deletions",
+      "description": "One database compiles 443 crore rows from 156 voter lists, while another tracks absent, shifted, dead and deleted voters across constituencies and booths",
+      "content": "NEW DELHI: Two groups have compiled voter databases which are scattered on the Election Commission’s website and not available in a consolidated, downloadable format.\nCBSE whistleblower Sarthak Sidhant has compiled a comprehensive list, for which his... [603 chars]",
+      "url": "https://www.newindianexpress.com/thesundaystandard/2026/Dec/06/two-independent-projects-make-election-commissions-scattered-voter-data-searchable-map-sir-deletions",
+      "image": "https://cf-images.assettype.com/newindianexpress%2F2026-11-09%2F9ytl8umr%2FCapture.JPG?rect=0%2C0%2C1104%2C580&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-06T03:39:32Z",
+      "lang": "en",
+      "source": {
+        "id": "448094ed3f9461bb87a99a218cdaecfe",
+        "name": "The New Indian Express",
+        "url": "https://www.newindianexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "99736ee746345d093bd8a3cf107c7e94",
+      "title": "Shilajit, deepfakes, stolen data: How scammers posed as doctors to dupe patients",
+      "description": "Delhi Police arrested 12 people and later the alleged kingpin of a network that used stolen patient databases, fake doctor profiles and deepfake videos to sell medicines through four unauthorised call centres.",
+      "content": "Cities 44 min ago\nThis is an AI assisted summary.\nDelhi Police arrested 12 people and later the alleged kingpin of a network that used stolen patient databases, fake doctor profiles and deepfake videos to sell medicines through four unauthorised call... [21246 chars]",
+      "url": "https://indianexpress.com/shorts/cities/shilajit-deepfakes-stolen-data-how-scammers-posed-as-doctors-to-dupe-patients/",
+      "image": "https://images.indianexpress.com/2026/12/Mastermind-Lateef-and-his-wife-Jyoti-were-arrested-last-month.jpg",
+      "publishedAt": "2026-12-06T02:14:17Z",
+      "lang": "en",
+      "source": {
+        "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com",
+        "country": "in"
+      }
+    }
+  ]
+}

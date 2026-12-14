@@ -1,0 +1,1059 @@
+{
+  "status": "ok",
+  "totalResults": 82,
+  "articles": [
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "JakeDuke",
+      "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
+      "description": "Hi HN, I'm Jake. I built Tellgan https://www.tellgan.com on my own because I kept finding out what our OpenAI and Anthropic API usage cost only when the invoice showed up.Most of the tools I looked at work by routing every request through a proxy or adding an…",
+      "url": "https://news.ycombinator.com/item?id=50802231",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T23:37:01Z",
+      "content": "Hi HN, I'm Jake. I built Tellgan https://www.tellgan.com on my own because I kept finding out what our OpenAI and Anthropic API usage cost only when the invoice showed up.Most of the tools I looked a… [+1533 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thoughtcatalog.com"
+      },
+      "author": "Sari Moon",
+      "title": "Eric S. Raymond Claims Jensen Huang’s Brief Nvidia Exit Was Really About Open-Source AI, Not China",
+      "description": "Open-source pioneer Eric S. Raymond claims Nvidia CEO Jensen Huang’s brief departure was an attempt to sideline a prominent advocate for AI models that customers can run on their own hardware.",
+      "url": "https://thoughtcatalog.com/sari-moon/2026/12/eric-s-raymond-claims-jensen-huangs-brief-nvidia-exit-was-really-about-open-source-ai-not-china/",
+      "urlToImage": "https://thoughtcatalog.com/wp-content/uploads/2026/12/eric-s-raymond-claims-jensen-huang-s-brief-nvidia-exit-was-really-about-open-sou.jpg?w=768&h=768&crop=1",
+      "publishedAt": "2026-12-07T22:57:15Z",
+      "content": "REUTERS/Eric Lee\r\nBySari Moon\r\nUpdated 1 hour ago,December 7, 2026\r\nOpen-source pioneer Eric S. Raymond claims Nvidia CEO Jensen Huang’s brief departure was an attempt to sideline a prominent advocat… [+2436 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": null,
+      "title": "Joe Marshall: LAP: Lisp Assembly Program",
+      "description": "Announcing LAP: A Lisp Assembly Program for x86-64\n\nIn the classical Lisp tradition—going back through MacLisp, Stanford, and the\nLisp Machine operating systems—LAP (Lisp Assembly Program) was the standard\nbridge between symbolic computation and raw silicon. …",
+      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T22:55:40Z",
+      "content": "In the classical Lisp tradition—going back through MacLisp, Stanford, and the\r\nLisp Machine operating systems—LAP (Lisp Assembly Program) was the standard\r\nbridge between symbolic computation and raw… [+4118 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "Elisabeth",
+      "title": "1010music Opens Bento & blackbox 2 To Third-Party Plugins With New SDK",
+      "description": "1010music has released a beta Plugin SDK for Bento and blackbox 2, letting developers create track and DJ-style XY performance effects, with MIDI effects and audio generators planned for future versions.… Read More 1010music Opens Bento & blackbox 2 To Third-…",
+      "url": "https://www.synthtopia.com/content/2026/12/07/1010music-opens-bento-blackbox-2-to-third-party-plugins-with-new-sdk/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2025/05/1010music-bento.jpg",
+      "publishedAt": "2026-12-07T21:53:49Z",
+      "content": "1010music has introduced a new Plugin SDK that lets developers create custom effects for its Bento and blackbox 2 hardware instruments. \r\nThe SDK is currently in beta, with the first release focused … [+1994 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "New: CamStudio wcap Portable 3.3.0 (screen recorder) Released",
+      "description": "CamStudio wcap Portable has been released. CamStudio wcap is a lightweight screen recorder. It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com Platform. And it's open source and completely free. Update automatically …",
+      "url": "https://portableapps.com/news/2026-12-07--camstudio-wcap-portable-3.3.0-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T21:50:39Z",
+      "content": "CamStudio wcap Portable has been released. CamStudio wcap is a lightweight screen recorder. It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com Platform. And… [+1260 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Getfacets.app"
+      },
+      "author": "lydian-storm",
+      "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync",
+      "description": "My name is Eshaan, long-time lurker, first-time poster. I’m a blind jazz musician and I was tired of every inaccessible project management tool out there. I also felt a little bit of my soul leave me every time I said yes to giving up my data. This led me to …",
+      "url": "https://getfacets.app",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T21:39:09Z",
+      "content": "My name is Eshaan. I'm a blind jazz musician who was paying for five different apps and still didn't have tools that actually worked together or for me.\r\nSo I built the tool I wish I didn't have to b… [+348 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Attackmagazine.com"
+      },
+      "author": "ericadmin",
+      "title": "Max For Live Vs The Extensions SDK: What’s The Difference?",
+      "description": "<!-- wp:paragraph -->\nThere are two ways to customise Ableton Live, but which one is best, and which should you choose for what?\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\nEver since its introduction in 2009, Max for Live has been a staple for augmenting A…",
+      "url": "https://www.attackmagazine.com/technique/tutorials/max-for-live-vs-the-extensions-sdk-whats-the-difference/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T21:27:49Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Eddelbuettel.com"
+      },
+      "author": "Dirk Eddelbuettel",
+      "title": "Dirk Eddelbuettel: RcppDate 0.0.9 on CRAN: Small Fix",
+      "description": "RcppDate ships\nthe featureful date\nlibrary written by Howard\nHinnant to enable use from R packages. This header-only modern C++\nlibrary has been in pretty wide-spread use for a while now, and adds to\nC++11, C++14 and C++17 what is (with minor modifications) t…",
+      "url": "http://dirk.eddelbuettel.com/blog/2026/12/07/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T21:20:00Z",
+      "content": "RcppDate ships\r\nthe featureful date\r\nlibrary written by Howard\r\nHinnant to enable use from R packages. This header-only modern C++\r\nlibrary has been in pretty wide-spread use for a while now, and add… [+1478 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "hexaquarks_",
+      "title": "Show HN: Texo – Terminal AI-assisted editor and manager for LaTeX resumes",
+      "description": "I've been working on Texo, a terminal app for editing, building, and managing LaTeX resumes with AI (optionally).You can ask it to rewrite a section or tailor your resume to a job, preview the result, then accept, modify, or discard the changes. The LaTeX edi…",
+      "url": "https://github.com/hexaquarks/texo",
+      "urlToImage": "https://repository-images.githubusercontent.com/1429032447/05477677-7836-4e3d-8a33-182694c1c7f0",
+      "publishedAt": "2026-12-07T20:53:52Z",
+      "content": "A terminal-native, AI-assisted editor and manager for LaTeX resumes.\r\nEarly development. Interfaces and configuration may change.\r\nThe screenshot shows the development version; the latest release may… [+2112 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Lignes Piétonnes",
+      "title": "GTFS Lignes Piétonnes Le Havre",
+      "description": "Ceci est la première version du GTFS des lignes piétonnes au Havre.\n\nAprès plus d'un an à Montivilliers, les lignes piétonnes s'étendent dans la ville du Havre.\n\nCeci est une version intermédiaire, le jeu de données devrait être mis à jour prochainement afin …",
+      "url": "https://www.data.gouv.fr/datasets/gtfs-lignes-pietonnes-le-havre",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~R1RGUyBMaWduZXMgUGnDqXRvbm5lcyBMZSBIYXZyZQ%2CorgName_~TGlnbmVzIFBpw6l0b25uZXM%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9ndGZzLWxpZ25lcy1waWV0b25uZXMtbGUtaGF2cmUi%2Cs_LhSzD2A_ZJzVM_go.png",
+      "publishedAt": "2026-12-07T20:11:43Z",
+      "content": "Ceci est la première version du GTFS des lignes piétonnes au Havre.\r\n\nAprès plus d'un an à Montivilliers, les lignes piétonnes s'étendent dans la ville du Havre.\r\n\nCeci est une version intermédiaire,… [+556 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Smilinrobin",
+      "title": "Show HN: Hearth, an open-source browser and device farm for Kubernetes",
+      "description": "Open-source, self-hosted browser and device farm for Kubernetes: one Selenium Grid and Playwright endpoint plus Appium on iOS simulators and Android emulators, with live view and video of every ses...",
+      "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+      "urlToImage": "https://repository-images.githubusercontent.com/1478895411/aa834b6a-c0a4-4dbf-928b-be6f3e29e906",
+      "publishedAt": "2026-12-07T19:45:11Z",
+      "content": "Hearth is an open-source browser and device farm for Kubernetes by TestZeus\r\n(docs, videos), the makers of\r\nHercules, the open-source QA agent.\r\nYou install one Helm chart; from\r\nthen on your Playwri… [+12454 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ieee.org"
+      },
+      "author": "Julianne Pepitone",
+      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+      "description": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems?That’s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IE…",
+      "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+      "urlToImage": "https://spectrum.ieee.org/media-library/a-group-of-businesspeople-posing-with-trophies-from-the-gen-ai-for-good-challenge.jpg?id=68854298&width=1200&height=600&coordinates=0%2C312%2C0%2C313",
+      "publishedAt": "2026-12-07T19:00:01Z",
+      "content": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the worlds problems?\r\nThats a question the 2026 GenAI for Go… [+10778 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "description": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours a…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T19:00:00Z",
+      "content": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, … [+1287 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hex.pm"
+      },
+      "author": "Eric Meadows-Jönsson",
+      "title": "Security Incident Follow-Up",
+      "description": "A package manager for the Erlang ecosystem",
+      "url": "https://hex.pm/blog/security-incident-follow-up",
+      "urlToImage": "https://hex.pm/images/favicon-160-3770bc59f1f8ba7656b4db5a1eacd8e3.png?vsn=d",
+      "publishedAt": "2026-12-07T18:57:37Z",
+      "content": "On November 24 we reported that someone had exploited a vulnerability in hex.pm and run commands on our web servers. At the time we didn't know who it was or what they had done, and we wrote that we … [+9106 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "JP Software Take Command 37.00.24",
+      "description": "Description: Replace Your Windows Console and CMD Command Prompt Windows. The Windows Command Prompt shortcut is a Windows console (command line, or character mode) session that runs the default Windows command shell CMD.EXE. The command line is essential for…",
+      "url": "https://post.rlsbb.cc/jp-software-take-command-37-00-24/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:24:33Z",
+      "content": "Description: Replace Your Windows Console and CMD Command Prompt Windows. The Windows Command Prompt shortcut is a Windows console (command line, or character mode) session that runs the default Wind… [+4352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PC Perspective"
+      },
+      "author": "Jeremy Hellstrom",
+      "title": "Synaptics Threatens Legal Action Against Open Source DisplayLink Driver Developer",
+      "description": "A Scottish developer by the name of Mike Lothian and Claude, reverse-engineered an open-source Rust driver for Linux. As far as he is concerned, anyone with a dock and a USB analyzer…",
+      "url": "https://pcper.com/2026/12/synaptics-threatens-legal-action-against-open-source-displaylink-driver-developer/",
+      "urlToImage": "https://pcper.com/wp-content/uploads/2026/12/displaylink.jpg",
+      "publishedAt": "2026-12-07T18:19:45Z",
+      "content": "A Scottish developer by the name of Mike Lothian and Claude, reverse-engineered an open-source Rust driver for Linux. As far as he is concerned, anyone with a dock and a USB analyzer could do what he… [+786 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "anuragojha2004",
+      "title": "Show HN: Magpie, an open-source trace database for AI agents in Rust",
+      "description": "The open-source trace store for AI agents: full-text search, whole-trace queries and token and cost sums in one Rust engine. A library or one OpenTelemetry server. - magpiedb/magpie",
+      "url": "https://github.com/magpiedb/magpie",
+      "urlToImage": "https://opengraph.githubassets.com/38915eb9597d8c55ce218dff04711dced5014d0368fb0608b5542d3756398f78/magpiedb/magpie",
+      "publishedAt": "2026-12-07T18:17:23Z",
+      "content": "A trace store for AI agents. Full-text search over prompts and replies, whole-trace queries and token/cost sums, in one Rust engine built on Tantivy.\r\nDocs · Quick start · OpenTelemetry · Queries · L… [+7613 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "ExamDiff 17.0.2.8",
+      "description": "Description: ExamDiff Pro is a powerful yet intuitive and easy to use visual file and directory comparison tool for Windows. It features unique functionality that distinguishes ExamDiff Pro from other comparison programs. If you’ve been frustrated with other …",
+      "url": "https://post.rlsbb.cc/examdiff-17-0-2-8/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:16:11Z",
+      "content": "Description: ExamDiff Pro is a powerful yet intuitive and easy to use visual file and directory comparison tool for Windows. It features unique functionality that distinguishes ExamDiff Pro from othe… [+1672 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "JP Software CMDebug 37.00.24",
+      "description": "Description: CMDebug is a stand-alone version of the Take Command IDE and batch debugger. CMDebug is intended to help developers create a batch file to run in CMD (the Windows default command processor) or TCC-RT (the free runtime version of TCC). It provides…",
+      "url": "https://post.rlsbb.cc/jp-software-cmdebug-37-00-24/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:03:00Z",
+      "content": "Description: CMDebug is a stand-alone version of the Take Command IDE and batch debugger. CMDebug is intended to help developers create a batch file to run in CMD (the Windows default command process… [+1487 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "open-suite",
+      "description": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+      "url": "https://kitploit.com/en/tools/github/open-web-security/open-suite",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/62723/19e69fb288b09b06bff0372c1950a6de286506853c13975fccb80003b102dda5-social-v1.webp",
+      "publishedAt": "2026-12-07T18:01:44Z",
+      "content": "Download and run it:\r\nf=opensuite-x86_64.appimage \\\r\n &amp;&amp; wget https://github.com/scottsturrock/open-suite/releases/latest/download/$f \\\r\n &amp;&amp; chmod +x $f \\\r\n &amp;&amp; ./$f\r\nThe Dashb… [+2044 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Queze.net"
+      },
+      "author": "Florian Quèze",
+      "title": "Florian Quèze: Reproducing CI-only failures on a fast Linux machine",
+      "description": "When a test fails in CI but not on my workstation, these are the commands I use to make my machine behave more like a CI machine.\nRun the test many times\n--verify is what the Test Verify job runs: the test 10 times in one browser, 5 times in a fresh browser e…",
+      "url": "https://blog.queze.net/post/2026/12/07/Reproducing-CI-only-failures-on-a-fast-workstation",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:01:00Z",
+      "content": "When a test fails in CI but not on my workstation, these are the commands I use to make my machine behave more like a CI machine.\r\nRun the test many times\r\n--verify is what the Test Verify job runs: … [+3968 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Bryan Cockfield",
+      "title": "LinuxRunner Brings Linux to Modern iPhones",
+      "description": "As much as we would all enjoy a quality open source Linux phone whose functions work out-of-the-box without any hassle, we’re mostly stuck with various Android phones with locked bootloaders …read more",
+      "url": "https://hackaday.com/2026/12/07/linuxrunner-brings-linux-to-modern-iphones/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/linuxrunner-main.jpg",
+      "publishedAt": "2026-12-07T18:00:00Z",
+      "content": "As much as we would all enjoy a quality open source Linux phone whose functions work out-of-the-box without any hassle, we’re mostly stuck with various Android phones with locked bootloaders and the … [+1455 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "fitz2882",
+      "title": "Show HN: RailSpec – Executable intent.yaml specs and guardrails for AI agents",
+      "description": "Executable Intent Studio, CLI & deterministic MCP guardrails backed by intent.yaml — for Antigravity, Claude Code, Codex & Cursor. Open Source, Apache 2.0 - loopgain-ai/railspec",
+      "url": "https://github.com/loopgain-ai/railspec",
+      "urlToImage": "https://repository-images.githubusercontent.com/1476134386/7a56556d-09ea-4b31-986c-e0fed9e56e02",
+      "publishedAt": "2026-12-07T17:49:27Z",
+      "content": "Executable Intent Studio, deterministic MCP guardrails, and continuous drift verification backed by a single intent.yaml IR.\r\nWebsite:railspec.dev · Interactive Studio (no sign-in required):railspec.… [+8970 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Memorooms.app"
+      },
+      "author": "ziolko",
+      "title": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
+      "description": "I am excited to share a side project that kept me busy on evenings for the last few months. It's a user-friendly gaussian splatting app that puts user in control of their data.Memorooms is an iPhone app for recording videos + a Mac app for converting them int…",
+      "url": "https://memorooms.app/",
+      "urlToImage": "https://memorooms.app/hero.jpg",
+      "publishedAt": "2026-12-07T17:31:20Z",
+      "content": "Film a room with your iPhone, then let your Mac turn it into a 3D place you can walk around in privately, on your own devices."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Hannes Brecher",
+      "title": "Light Phone gets app store with ad-free open-source apps",
+      "description": "The Light Phone III and the Light Flip are two of the most unusual smartphones in the world, not only because of their compact retro design but above all because of their minimalist operating system, LightOS. The new Tool Library now significantly expands wha…",
+      "url": "https://www.notebookcheck.net/Light-Phone-gets-app-store-with-ad-free-open-source-apps.1470961.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Light-Phone86.jpg",
+      "publishedAt": "2026-12-07T17:14:00Z",
+      "content": "The Light Phone III and the Light Flip bridge the gap between conventional smartphones and feature phones like the Nokia 110 4G ($55 on Amazon), as LightOS forgoes conventional Android apps but offer… [+486 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fb.com"
+      },
+      "author": "Chris Wiltz",
+      "title": "Meta Is Contributing Velox to the Linux Foundation",
+      "description": "Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and …",
+      "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+      "urlToImage": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Velox-Foundation-1.png",
+      "publishedAt": "2026-12-07T17:06:43Z",
+      "content": "<ul><li>Today, were announcing thatVelox, Metas open-source unified execution engine, is being released to the Linux Foundation.</li><li>Under the Linux Foundation, Velox will have the resources and … [+2626 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Abbi Gorelik",
+      "title": "Verifying mobile app integrity at the API layer using AWS serverless",
+      "description": "Valid user credentials can be reverse-engineered out of a mobile app and used from unofficial clients your backend cannot distinguish. This post presents a layered serverless architecture on AWS that verifies both the user and the application on every API req…",
+      "url": "https://aws.amazon.com/blogs/compute/verifying-mobile-app-integrity-at-the-api-layer-using-aws-serverless/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2026/11/24/ComputeBlog-2603-featured-image.png",
+      "publishedAt": "2026-12-07T16:43:15Z",
+      "content": "Mobile applications that expose REST APIs face an integrity problem at the API layer. Developers reverse-engineer network traffic, extract authentication flows, and build unofficial apps that use rea… [+16201 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "JP Software TCC 37.00.24",
+      "description": "Description: TCC: Upgrading the Windows CMD Command Line Prompt. The command line is essential for developers, systems administrators and advanced users, offering many advantages to anyone wanting to save time, expand their control and/or to automate their ta…",
+      "url": "https://post.rlsbb.cc/jp-software-tcc-37-00-24/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T16:40:43Z",
+      "content": "Description: TCC: Upgrading the Windows CMD Command Line Prompt. The command line is essential for developers, systems administrators and advanced users, offering many advantages to anyone wanting to… [+1967 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Isoboard.app"
+      },
+      "author": "carlesonielfa",
+      "title": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
+      "description": "My partner works in medicine and reads a lot of papers and case reports. Whenever she needed to copy a table or a slide with its formatting, she ended up spending lots of time rebuilding it by hand, because the usual copy-paste and OCR tools only output plain…",
+      "url": "https://isoboard.app/",
+      "urlToImage": "https://isoboard.app/og-image.png",
+      "publishedAt": "2026-12-07T16:18:32Z",
+      "content": "Which platforms are supported?+\r\nisoboards first release is for macOS. It requires macOS 14 or later. Windows and Linux versions are planned.\r\nDo I need an API key?+\r\nNot for local inference. You can… [+2098 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ibtimes.com.au"
+      },
+      "author": "George Anton",
+      "title": "Hugging Face CEO Says Super Excited to Join Nvidia, Defends Jensen Huang as Spy Scandal Clouds $13B Deal",
+      "description": "Hugging Face CEO Clement Delangue says he continues to trust Nvidia and Jensen Huang as the chipmaker advances its roughly $13 billion acquisition of the open-source AI platform.",
+      "url": "https://www.ibtimes.com.au/hugging-face-ceo-backs-nvidia-jensen-huang-deal-1880016",
+      "urlToImage": "https://d.ibtimes.com.au/en/full/1897557/hugging-face-ceo-clement-delangue.jpg?w=1600&h=900&l=56&t=52&q=88&f=462f16587752cb990c974e96f72595cc",
+      "publishedAt": "2026-12-07T16:05:08Z",
+      "content": "MIAMI — Hugging Face CEO Clement Delangue said he still trusts Nvidia and its embattled CEO, Jensen Huang, as the chipmaker moves ahead with its roughly $13 billion acquisition of the open-source art… [+3937 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The Light Phone is getting its own kind of app store",
+      "description": "Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from int…",
+      "url": "https://biztoc.com/x/c5066b72ccacb843",
+      "urlToImage": "https://cdn.biztoc.com/c5066b72ccacb843_s.webp",
+      "publishedAt": "2026-12-07T16:03:28Z",
+      "content": "Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more … [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Andrey Belyaev",
+      "title": "Stop Grepping SQL logs – Ask the Hibernate Debugger Instead",
+      "description": "When an endpoint runs too many queries or returns unexpected data, SQL logs are often the first place you look. But this approach requires matching each statement to its parameter values, transaction, and calling code. The Hibernate Debugger, a plugin for Int…",
+      "url": "https://blog.jetbrains.com/idea/2026/12/stop-grepping-sql-logs-ask-the-hibernate-debugger-instead/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/IJ-social-BlogSocialShare-1280x720-1.png",
+      "publishedAt": "2026-12-07T16:01:41Z",
+      "content": "IntelliJ IDEATutorialsWhen an endpoint runs too many queries or returns unexpected data, SQL logs are often the first place you look. But this approach requires matching each statement to its paramet… [+16422 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Emma Roth",
+      "title": "The Light Phone is getting its own kind of app store",
+      "description": "Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from int…",
+      "url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&strip=all&crop=0,14.46652892664,100,71.06694214672",
+      "publishedAt": "2026-12-07T15:51:07Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nLight Phone III owners can add brain games, audiobooks, to-do lists, and more.\r\nLight Phone III owners can add brain games, audiobooks, to-do lists, and more.\r\nb… [+2473 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": "Mike Faust",
+      "title": "Patentstreit um Displaylink: Vino-Entwickler droht Synaptics-Patente anzufechten",
+      "description": "Nach rechtlichen Drohungen gegen seinen quelloffenen Linux-Treiber fordert der Entwickler Mike Lothian Synaptics zu einer Verzichtserklärung auf. (Open Source, Treiber)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fpatentstreit-um-displaylink-vino-entwickler-droht-synaptics-patente-anzufechten-2612-216098.html&referer=https%3A%2F%2Ft.co%2F27634812a0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T15:36:01Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "description": "On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version. It also launched a new Nano version of the model with 450 million parameters, which can run on …",
+      "url": "https://biztoc.com/x/e2a7029a6092afe1",
+      "urlToImage": "https://cdn.biztoc.com/e2a7029a6092afe1_s.webp",
+      "publishedAt": "2026-12-07T15:02:01Z",
+      "content": "On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version. It also launched a new Nano version… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Apoorva Joshi",
+      "title": "4 Reliability Patterns for Production AI Applications",
+      "description": "Reliability is a core requirement of production-grade applications. In modern AI applications, this means planning for failures you don’t control: a provider rate-limits you at peak traffic, an endpoint goes down, a model returns malformed output, or a respon…",
+      "url": "https://www.mongodb.com/company/blog/technical/4-reliability-patterns-production-ai-applications",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltd05dc117ef94e00c/6b105902247fd265698a7b68/4_Reliability_Patterns_for_Produciton_AI_Applications_Meta.png",
+      "publishedAt": "2026-12-07T15:00:02Z",
+      "content": "Reliability is a core requirement of production-grade applications. In modern AI applications, this means planning for failures you dont control: a provider rate-limits you at peak traffic, an endpoi… [+24964 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Omar Sohail",
+      "title": "Chinese AI Firm MiniMax Releases Open-Source MFlashKV Engine To Store KV Caches Directly On NVMe SSDs While Delivering HBM-Level Inference Speeds",
+      "description": "A multitude of methods are being employed to scale the AI inference bottleneck, with Amazon’s Trainium3SR leveraging SRAM instead of HBM to deliver record levels of memory bandwidth. As for Chinese artificial intelligence firm MiniMax, it has open-sourced MFl…",
+      "url": "https://wccftech.com/minimax-open-sources-mflashkv-nvme-ssd-kv-cache-engine-ai-inference/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/MFlashKV-engine-for-NVMe-SSDs.jpg",
+      "publishedAt": "2026-12-07T14:44:22Z",
+      "content": "A multitude of methods are being employed to scale the AI inference bottleneck, with Amazons Trainium3SR leveraging SRAM instead of HBM to deliver record levels of memory bandwidth. As for Chinese ar… [+2641 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+      "description": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T14:35:00Z",
+      "content": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read l… [+1226 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sachachua.com"
+      },
+      "author": "Sacha Chua",
+      "title": "2026-12-07 Emacs news",
+      "description": "<ul>\n<li>Upcoming events (iCal file, Org):\n<ul>\n<li>Emacs.si (in person): Emacs.si meetup #12 2026 (v #živo) https://dogodki.kompot.si/events/148efe99-a8bf-42d6-b613-01ce8a3b5f8e Mon Dec 7 1900 CET</li>\n<li>London Emacs (in person): Emacs London meetup https:…",
+      "url": "https://sachachua.com/blog/2026/12/2026-12-07-emacs-news/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T14:13:01Z",
+      "content": "<ul><li>Upcoming events (iCal file, Org):\r\n</li><li>Beginner:\r\n</li><li>Emacs configuration:\r\n</li><li>Emacs Lisp:\r\n</li><li>Appearance:\r\n</li><li>Navigation:\r\n</li><li>Hyperbole:\r\n</li><li>Dired:\r\n<… [+891 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ramaproxy.org"
+      },
+      "author": "gdcbe",
+      "title": "Show HN: Rama Fingerprinting of HTTP, TLS, QUIC and IP",
+      "description": "Hi HN :) We have this since some years but seems I never got around sharing this free public service here. It is a free fingerprinting service that you can also self-host (using rama-cli) to fingerprint and collect profiles for http, tls and quic. We also hav…",
+      "url": "https://fp.ramaproxy.org/consent",
+      "urlToImage": "https://raw.githubusercontent.com/plabayo/rama/main/docs/img/rama_banner.jpeg",
+      "publishedAt": "2026-12-07T14:01:23Z",
+      "content": "By clicking on the button above, you agree that we will store fingerprint information about your network traffic. We are only interested in the HTTP and TLS traffic sent by you. This information will… [+463 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "I tried switching to open-source software for everything but hit a wall I didn’t expect - MakeUseOf",
+      "description": "I tried switching to open-source software for everything but hit a wall I didn’t expect  MakeUseOf",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVlZYjVlMUJvbG1rZUxTZHBoaHB6bEJUN3RxNVhiYUY2Y284U3l2bk03UUczRkl1VzFLMU83blZ4YWFKXzM5QmFpa2NqN3duZjhqQWptZ1NYc2dmM2Q2YkxoQ0JXQjdfNm1sSDBSU29WX0pQbGFwQmZHMzMyZVdXRTR1RTNCdkNUSzNLenVwcktxWnZiWDFxYjd3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBhjs0JTz2Z6alvjrW0PdEXCrylk6bIXw2Ou6H6RbvMuqqrdpldFyvliAUKamZgli3dGbZ28nxR5AkpYZR5Y5_f9QvkK0t8",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T14:00:17Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "This Free, Rust-Based Windows 11 File Explorer Alternative Sends 20,000 Files to the Recycle Bin in Just 0.2 Seconds, Over 200x Faster Than Microsoft’s Own",
+      "description": "While Microsoft is finally getting around to addressing some of Windows 11's longstanding File Explorer performance issues, independent developers are demonstrating just how responsive a modern file manager can be. Enter Arke, a free and open-source Windows 1…",
+      "url": "https://wccftech.com/this-free-rust-based-windows-11-file-explorer-alternative-sends-20000-files-to-the-recycle-bin-in-just-0-2-seconds-over-200x-faster-than-microsofts-own/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-20.jpg",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "While Microsoft is finally getting aroundto addressing some of Windows 11's longstanding File Explorer performance issues, independent developers are demonstrating just how responsive a modern file m… [+4608 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "yazeedkameldev",
+      "title": "Show HN: QA Superteam – Open-source QA skills for AI coding agents",
+      "description": "Turn your coding agent into an evidence-first QA engineering team: risk-based QA skills, real test execution, independently verified bugs and a deterministic release gate (PASS / REVIEW / BLOCK). W...",
+      "url": "https://github.com/Yazeedx0/qa-superteam",
+      "urlToImage": "https://opengraph.githubassets.com/5b06a8b6277a7d9bcb7518eee87ae34cc267b632b7a3ef8e4fc9abbf3d365400/Yazeedx0/qa-superteam",
+      "publishedAt": "2026-12-07T13:59:42Z",
+      "content": "Turn your coding agent into an evidence-first QA engineering team.It works out what your software should do, runs your real tests, has every serious bug independently verified,and decides PASS, REVIE… [+14380 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "dhadmin",
+      "title": "Free Polyphonic Pitch Editor, PitchNet 1.0, Now Available",
+      "description": "Session Loops’ free, open-source PitchNet 1.0 edits individual notes in chords and ensembles, alongside vocal tuning tools, neural resynthesis and a classic DSP engine.… Read More Free Polyphonic Pitch Editor, PitchNet 1.0, Now Available",
+      "url": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/12/pitchnet-polyphonic-pitch-editor.jpg",
+      "publishedAt": "2026-12-07T13:49:48Z",
+      "content": "Session Loops has released PitchNet 1.0, a free, open-source pitch editor for vocals and polyphonic audio.\r\nA standout feature is the ability to identify and edit individual notes within recordings o… [+1891 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gnome.org"
+      },
+      "author": "Lisa Amimo",
+      "title": "Lisa Amimo: My Outreachy Application Experience",
+      "description": "Hello. If you don’t know me, my name is Lisa Amimo and I’m Kenyan. Just recently, I got accepted as a GNOME intern in Outreachy.\nThe first time I heard of Outreachy, I was absentmindedly scrolling on TikTok. I learned that Outreachy prioritized individuals wh…",
+      "url": "https://blogs.gnome.org/themazecrawler/2026/12/07/my-outreachy-application-experience/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T13:37:53Z",
+      "content": "Hello. If you don’t know me, my name is Lisa Amimo and I’m Kenyan. Just recently, I got accepted as a GNOME intern in Outreachy.\r\nThe first time I heard of Outreachy, I was absentmindedly scrolling o… [+2987 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityweek.com"
+      },
+      "author": "Ionut Arghire",
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "description": "Hackers exploited a vulnerability in third-party, open source software to access its systems.\nThe post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "urlToImage": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg",
+      "publishedAt": "2026-12-07T12:00:38Z",
+      "content": "Mixpanel has reset customer and internal credentials in response to unauthorized activity involving customer accounts.\r\nA digital analytics platform, Mixpanel delivers real-time visibility into user … [+2270 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blendernation.com"
+      },
+      "author": null,
+      "title": "OctoRig Studio: an open-source UniRig + Blender toolkit for body and facial character animation",
+      "description": "Antonio J. Bergoños released OctoRig Studio, a free, open-source set of local tools for rigging 3D characters and creating editable body and facial animation in Blender.\nSource",
+      "url": "https://www.blendernation.com/2026/12/07/octorig-studio-an-open-source-unirig-blender-toolkit-for-body-and-facial-character-animation/",
+      "urlToImage": "https://www.blendernation.com/wp-content/uploads/2026/11/blendernation-octorig-1456x672-1-800x450.jpg.webp",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "content": "Antonio J. Bergoños released OctoRig Studio, a free, open-source set of local tools for rigging 3D characters and creating editable body and facial animation in Blender.\r\nThe orc in the image shows t… [+1650 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "sdovea",
+      "title": "Show HN: HK resellers are offering Claude/Codex offers 90% off",
+      "description": "HK resellers are offering Claude and Codex API access at up to 90% discounts compared with Anthropic and OpenAI’s official API pricing.\nHeard about some of them use open-source projects like Sub2API to achieve this. Their business model appears to involve pur…",
+      "url": "https://news.ycombinator.com/item?id=50793782",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T11:04:37Z",
+      "content": "HK resellers are offering Claude and Codex API access at up to 90% discounts compared with Anthropic and OpenAIs official API pricing.\r\nHeard about some of them use open-source projects like Sub2API … [+252 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "gutterscale",
+      "title": "Show HN: KeronisEngine – C++20 trading engine for equities, crypto, Polymarket",
+      "description": "Open-source C++20 trading stack for US equities, crypto, and Polymarket: unified bar/tick feature generation, backtesting, paper trading, ONNX inference, and live execution. - JNeuvonen/keronisengine",
+      "url": "https://github.com/JNeuvonen/keronisengine",
+      "urlToImage": "https://opengraph.githubassets.com/2b2b357f7630ad432280ae80f9b5e0cf033b742eaf512c50de63ff2f8873c394/JNeuvonen/keronisengine",
+      "publishedAt": "2026-12-07T11:03:04Z",
+      "content": "KeronisEngine is an open-source C++20 systematic trading stack for US equities, crypto, and prediction markets. You bring the alpha and train your own models; KeronisEngine handles everything from of… [+8607 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Open-electronics.org"
+      },
+      "author": "oeadmin",
+      "title": "Chili Pepper: an ESP32-S3 Board for Open Source Digital Instruments",
+      "description": "Chili Pepper packs processing, audio, capacitive touch inputs, storage, power and connectivity onto a single ESP32-S3 board, designed for prototyping and building open source digital musical instruments.\nThe post Chili Pepper: an ESP32-S3 Board for Open Sourc…",
+      "url": "https://www.open-electronics.org/chili-pepper-an-esp32-s3-board-for-open-source-digital-instruments/",
+      "urlToImage": "https://www.open-electronics.org/wp-content/uploads/2026/11/ei-106218.webp",
+      "publishedAt": "2026-12-07T11:00:00Z",
+      "content": "Chili Pepper condenses everything needed to prototype or build an open source digital musical instrument onto a single board. It is signed by Korallum Atelier No.1, which put processing, audio, touch… [+3332 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "N5: LP 287 | The Ghost Soldier by Quang Phan",
+      "description": "<ul><li>78 Blendshapes/Morphs (52 blendshapes for Unity Face Capture and 23 blendshapes for Phenomes, 03 elve ear blenshapes)</li><li>Male and Female character rigged with same skeleton (UE5 Manny simple skeleton with 02 extra bones clavicle_pec_r and clavicl…",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/sci-fi/n5-lp-287-the-ghost-soldier-441050",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/f5d115eb-ce47-4aa9-9faf-2f4e18ea7609.jpg",
+      "publishedAt": "2026-12-07T10:52:12Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Infiniti Markets and SteinRWA Advance Open Source Intelligence through the launch of Infiniti Signals",
+      "description": "Infiniti Markets appoints Stein as Director of Research to lead its expanding ecosystem research initiatives, bridging the gap between artificial intelligence, deep reasoning and independent thought leadership.\nNEW YORK CITY, NY / ACCESS Newswire / December 7…",
+      "url": "https://biztoc.com/x/ba0e42f0814a3d4b",
+      "urlToImage": "https://cdn.biztoc.com/ba0e42f0814a3d4b_s.webp",
+      "publishedAt": "2026-12-07T10:45:42Z",
+      "content": "Infiniti Markets appoints Stein as Director of Research to lead its expanding ecosystem research initiatives, bridging the gap between artificial intelligence, deep reasoning and independent thought … [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "d4n-larsson",
+      "title": "Show HN: Volang – a language for back end services written by AI agents",
+      "description": "A small, statically typed language for backend network services written by AI coding agents and reviewed by people: checked effects, record and replay, a freestanding C toolchain for Linux x86-64, ...",
+      "url": "https://github.com/d4n-larsson/volang",
+      "urlToImage": "https://opengraph.githubassets.com/3c2319cbbd1dbf43c85a09ca3507f197ef70e8b904998e78a347b54add1cc0cf/d4n-larsson/volang",
+      "publishedAt": "2026-12-07T09:43:20Z",
+      "content": "vo is a small, statically typed programming language for backend network services (APIs, integrations, services behind a frontend) written by AI coding agents and reviewed by people. Every function d… [+15960 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Livemint"
+      },
+      "author": "Anjali Thakur",
+      "title": "Who is Vishnu Mohandas? Malayali engineer leaves Google to build privacy-focused alternative to Google Photos",
+      "description": "Vishnu Mohandas left his job at Google to build Ente, an open-source photo-storage platform that uses end-to-end encryption. The service aims to give users greater control over their photographs and prevent the company itself from accessing their stored image…",
+      "url": "https://www.livemint.com/companies/people/who-is-vishnu-mohandas-malayali-engineer-leaves-google-to-build-privacy-focused-alternative-to-google-photos-11796633932729.html",
+      "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/vishnu_1796634125800_oIV3_1796634137400_4NoB_cdd785af-94c5-40ca-9eeb-65d374e3a607_iVTO.jpg",
+      "publishedAt": "2026-12-07T09:14:50Z",
+      "content": "A job at Google is considered a major career milestone for many technology professionals. But for Malayali engineer Vishnu Mohandas, working at the technology giant eventually raised questions about … [+3315 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitalocean.com"
+      },
+      "author": "Aiman Malib",
+      "title": "Are Community Tools submissions still being reviewed?",
+      "description": "I submitted dofleet (https://github.com/aimanmalib/dofleet ), an open-source CLI and MCP server for DigitalOcean droplets that delete themselves, through the …",
+      "url": "https://www.digitalocean.com/community/questions/are-community-tools-submissions-still-being-reviewed",
+      "urlToImage": "https://www.digitalocean.com/_do-www-marketing/9c64c1eb/_next/static/media/social-share-default.e8530e9e.jpeg",
+      "publishedAt": "2026-12-07T08:22:51Z",
+      "content": "I submitted dofleet (https://github.com/aimanmalib/dofleet), an open-source CLI and MCP server for DigitalOcean droplets that delete themselves, through the “Publish your Tool” form on 23 November 20… [+472 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dragan.rocks"
+      },
+      "author": "Dragan Djuric",
+      "title": "AI Detector in Clojure - My Project Proposal for Clojurists Together Yearly Funding in 2027",
+      "description": "I've just applied for Clojurists Together annual funding in 2027. If you are a Clojurists Together member, and would like to have an open-source detector of ...",
+      "url": "https://dragan.rocks/articles/26/Clojurists-Together-Project-Proposal-AI-Detector-in-Clojure",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T08:14:00Z",
+      "content": "I've just applied for Clojurists Together annual funding in 2027. If you are a Clojurists Together member,\nand would like to have an open-source detector of AI-generated prose in Clojure, please vote… [+12482 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "NitpickerSW",
+      "title": "[GUI Plugin] EPUB Version Inspector",
+      "description": "*EPUB Version Inspector v1.0.4*\nNitpicker Software  Because the little details matter.\n\nHave you ever wanted to identify which books in your Calibre library are EPUB 2 or EPUB 3 without individually opening them?\n\nEPUB Version Inspector is a free, open-sourc…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=00bb9b6be9c86fb351c08232d8b32a9c&p=4627199#post4627199",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T06:41:05Z",
+      "content": "EPUB Version Inspector v1.0.4Nitpicker Software  Because the little details matter.Have you ever wanted to identify which books in your Calibre library are EPUB 2 or EPUB 3 without individually open… [+1344 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Daniel Curtis",
+      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "description": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in accessibility. Renderers exist for React, Angular, Lit, Flutt…",
+      "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/google-a2ui-1/en/headerimage/generatedHeaderImage-1796402454925.jpg",
+      "publishedAt": "2026-12-07T06:39:00Z",
+      "content": "A2UI, Google's open protocol for generative UI, has reached version 1.0, the first stable release of a specification that lets AI agents answer with interactive screens, such as forms, charts or pick… [+3964 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Zizmor: Open-source static analysis tool for CI/CD systems",
+      "description": "Zizmor is an open-source static analysis tool that checks GitHub Actions workflows, along with Dependabot and pre-commit configurations, for security problems. It works from the configuration files alone, so no pipeline has to run. A GitHub Actions workflow r…",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/03075137/zizmor-1500.webp",
+      "publishedAt": "2026-12-07T06:00:06Z",
+      "content": "Zizmor is an open-source static analysis tool that checks GitHub Actions workflows, along with Dependabot and pre-commit configurations, for security problems. It works from the configuration files a… [+1549 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "tdjones",
+      "title": "BetterSPICE: An open-source circuit simulator that runs microcontroller code",
+      "description": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice...",
+      "url": "https://github.com/arwidcool/BetterSPICE",
+      "urlToImage": "https://repository-images.githubusercontent.com/1449394872/b922f3ea-178b-4511-84d8-01c98d98c513",
+      "publishedAt": "2026-12-07T05:47:01Z",
+      "content": "A circuit simulator that runs while you draw, and answers to ngspice when you need the number.Wires show voltage and current as you edit, and microcontrollers run your program inside the circuit.One … [+71861 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "lilaboc",
+      "title": "every-app/open-seo: Open source alternative to Semrush and Ahrefs",
+      "description": "Open source alternative to Semrush and Ahrefs. Contribute to every-app/open-seo development by creating an account on GitHub.",
+      "url": "https://github.com/every-app/open-seo",
+      "urlToImage": "https://opengraph.githubassets.com/d26b93f28dafbaa1f12a62dda8bc7eb01db889e14ff95585240a1e657e6a2bac/every-app/open-seo",
+      "publishedAt": "2026-12-07T05:47:01Z",
+      "content": "Open source alternative to Semrush and Ahrefs\r\nOpenSEO is an SEO tool for the people. If tools like Semrush or Ahrefs are too expensive or bloated, OpenSEO is a pay-as-you-go alternative that you act… [+3458 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "Open-Source Developer Threatens to Challenge Synaptics' Patents After Legal Threats Over DisplayLink Driver",
+      "description": "Phoronix complained in June that the original DisplayLink USB display adapters \"were great for working with an upstream, open-source driver,\" but the newer DisplayLink tech \"has been limited to an out-of-tree driver and proprietary user-space daemon.\" \n\nBut w…",
+      "url": "https://news.slashdot.org/story/26/12/07/0336256/open-source-developer-threatens-to-challenge-synaptics-patents-after-legal-threats-over-displaylink-driver",
+      "urlToImage": "https://a.fsdn.com/sd/topics/opensource_64.png",
+      "publishedAt": "2026-12-07T05:34:00Z",
+      "content": "Phoronix complained in June that the original DisplayLink USB display adapters \"were great for working with an upstream, open-source driver,\" but the newer DisplayLink tech \"has been limited to an ou… [+2109 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Whalebird Portable 6.3.1 (Mastodon, Pleroma, and Misskey social media client) Released",
+      "description": "A new version of Whalebird Portable has been released. Whalebird is a Mastodon, Pleroma, and Misskey social media client. You can even follow PortableApps.com on Mastodon. And it's packaged as a portable app so you can use it on the go. It's packaged in Porta…",
+      "url": "https://portableapps.com/news/2026-12-07--whalebird-portable-6.3.1-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T05:28:45Z",
+      "content": "A new version of Whalebird Portable has been released. Whalebird is a Mastodon, Pleroma, and Misskey social media client. You can even follow PortableApps.com on Mastodon. And it's packaged as a port… [+1080 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "FujiKit Sends RAW Photos Back Into Your Fujifilm Camera So Its Own X-Processor Develops Them",
+      "description": "An open-source terminal utility from GitHub developer maam00 turns a tethered Fujifilm X100VI into a pocket darkroom and brings diffable JSON backups to its seven custom recipe slots.",
+      "url": "https://lockergnome.com/fujikit-fujifilm-camera-raw-conversion/",
+      "urlToImage": "https://lockergnome.com/_astro/fujikit-fujifilm-camera-raw-conversion.B62o_74S_Z1fJpo3.jpg",
+      "publishedAt": "2026-12-07T04:58:50Z",
+      "content": "TL;DR\r\nFujiKit is an unofficial, MIT-licensed macOS command-line tool and Swift 6 SDK that talks directly to Fujifilm X-series cameras over USB, Bluetooth LE, and Wi-Fi. Its fuji rawconv command send… [+6317 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Zoho founder Sridhar Vembu on 'conspiracy theory' claiming Anthropic and OpenAI behind Jensen Huang 'scandal'; calls it 'core conflict'; says: Right way to go is old IBM and new Apple approach",
+      "description": "Sridhar Vembu shared insights about the conflict surrounding Nvidia's Jensen Huang and open-weight AI models. He suggested that business models of leading AI companies like OpenAI and Anthropic may be threatened. Vembu emphasized the historical tension betwee…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/zoho-founder-sridhar-vembu-on-conspiracy-theory-claiming-anthropic-and-openai-behind-jensen-huang-scandal-calls-it-core-conflict-says-right-way-to-go-is-old-ibm-and-new-apple-approach/articleshow/136515152.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136515196/136515196.jpg",
+      "publishedAt": "2026-12-07T04:55:09Z",
+      "content": "Zoho founder Sridhar Vembu has shared his thoughts on the controversy surrounding Nvidia CEO Jensen Huang, endorsing a controversial theory that the real battle is not about national security or chip… [+4856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Bald, a Single Drop-In Rust Linker, Outpaces Mold, Apple ld, and LLD Across Four Platforms in Native Benchmarks",
+      "description": "Kevin Heavey's MIT-licensed toolchain swap installs through npm or Cargo, defaults to incremental layout on debug builds, and runs on architectures from x86-64 to SuperH SH-4.",
+      "url": "https://lockergnome.com/bald-drop-in-rust-linker-linux-macos-windows-webassembly/",
+      "urlToImage": "https://lockergnome.com/_astro/bald-drop-in-rust-linker-linux-macos-windows-webassembly.DDfSS4wU_1NGLUD.jpg",
+      "publishedAt": "2026-12-07T04:49:38Z",
+      "content": "TL;DR\r\nBald is an open-source Rust linker built to drop into Clang, GCC, and Cargo across ELF, Mach-O, PE/COFF, and WebAssembly. Native benchmarks clock it 1.56x faster than Mold on Linux, 1.62x fast… [+5603 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "One Missing C++ Ampersand Blew a 1MB Windows x64 Stack on Entry While x86 Hid It",
+      "description": "Microsoft veteran Raymond Chen broke down how aggressive compiler inlining turned a 100-kilobyte class copy into an instant crash, and why fixing it safely meant locking the reference down with const.",
+      "url": "https://lockergnome.com/missing-cpp-ampersand-blew-windows-x64-stack/",
+      "urlToImage": "https://lockergnome.com/_astro/missing-cpp-ampersand-blew-windows-x64-stack.D9CmHjrw_1z4eo1.jpg",
+      "publishedAt": "2026-12-07T04:26:16Z",
+      "content": "TL;DR\r\nIn a March 29, 2006 post on The Old New Thing, a C++ test suite kept throwing a stack overflow on Windows x64 before a comparison routine even executed its first line. Missing ampersands in he… [+5257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Telegram Desktop Portable 7.5.1 (secure instant messaging) Released",
+      "description": "A new version of Telegram Desktop Portable has been released. Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed. It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com Platform…",
+      "url": "https://portableapps.com/news/2026-12-06--telegram-desktop-portable-7.5.1-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T04:00:49Z",
+      "content": "A new version of Telegram Desktop Portable has been released. Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed. It's packaged in PortableApps.com Format s… [+1461 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Supermium Portable 150.0.7871.289 R3.50 (web browser with legacy support) Released",
+      "description": "A new version of Supermium Portable has been released. Supermium is a web browser based on Chrome with legacy Windows support (XP/Vista/7/8). It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com Platform. And it's open…",
+      "url": "https://portableapps.com/news/2026-12-06--supermium-portable-150.0.7871.289_R3.50-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T03:59:24Z",
+      "content": "A new version of Supermium Portable has been released. Supermium is a web browser based on Chrome with legacy Windows support (XP/Vista/7/8). It's packaged in PortableApps.com Format so it can easily… [+1150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "RSS Guard Portable 5.3.0 (RSS/ATOM feed reader) Released",
+      "description": "RSS Guard Portable has been released. RSS Guard is a standalone RSS/ATOM feed reader with support for a variety of services. It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com Platform. And it's open source and compl…",
+      "url": "https://portableapps.com/news/2026-12-06--rss-guard-portable-5.3.0-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T03:55:53Z",
+      "content": "RSS Guard Portable has been released. RSS Guard is a standalone RSS/ATOM feed reader with support for a variety of services. It's packaged in PortableApps.com Format so it can easily integrate with t… [+1454 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "MicroSIP Portable 3.23.6 (lightweight SIP softphone) Released",
+      "description": "A new version of MicroSIP Portable has been released. MicroSIP is a lightweight SIP softphone allowing for high-quality video and audio connections using any SIP provider. More details are available on the app's homepage. It's packaged in PortableApps.com For…",
+      "url": "https://portableapps.com/news/2026-12-06--microsip-portable-3.23.6-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T03:39:02Z",
+      "content": "A new version of MicroSIP Portable has been released. MicroSIP is a lightweight SIP softphone allowing for high-quality video and audio connections using any SIP provider. More details are available … [+1224 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "PTI",
+      "title": "Governance, not models, will be the AI moat as agents scale: Snowflake CEO Sridhar Ramaswamy",
+      "description": "With model capabilities commoditising and the gap between open source and frontier systems narrowing, companies betting their AI strategy on proprietary model access are building on an eroding advantage, he said.",
+      "url": "https://m.economictimes.com/tech/artificial-intelligence/governance-not-models-will-be-the-ai-moat-as-agents-scale-snowflake-ceo-sridhar-ramaswamy/articleshow/136513230.cms",
+      "urlToImage": "https://img.etimg.com/photo/42031747.cms",
+      "publishedAt": "2026-12-07T03:00:10Z",
+      "content": "Governance, not access to AI models, will be the real moat for enterprises as autonomous agents scale, Snowflake Chief Executive Sridhar Ramaswamy said, adding that headcount will no longer measure s… [+4248 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Amazon brings a trust advantage to open models",
+      "description": "With open source AI growing in popularity among US enterprises as many search for cost-effective options, the competition among the labs developing these models is heating up.\nThough Amazon Web Servi...",
+      "url": "https://biztoc.com/x/93414f03ad19f8ac",
+      "urlToImage": "https://cdn.biztoc.com/93414f03ad19f8ac_s.webp",
+      "publishedAt": "2026-12-07T02:41:00Z",
+      "content": "With open source AI growing in popularity among US enterprises as many search for cost-effective options, the competition among the labs developing these models is heating up.Though Amazon Web Servi.… [+63 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "description": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.\nAn open-source honeypot system called ArtexPot can counter autonomous …",
+      "url": "https://biztoc.com/x/ef6841a5a91b5899",
+      "urlToImage": "https://cdn.biztoc.com/ef6841a5a91b5899_s.webp",
+      "publishedAt": "2026-12-07T01:55:59Z",
+      "content": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to hack back and compromise the attackers environment.An open-source… [+155 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Php.net"
+      },
+      "author": null,
+      "title": "redis 6.4.0RC3",
+      "description": "--- Sponsors ---\n\nA-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BV\nAvtandil Kikabidze - https://github.com/akalongman\nBoring Observability - https://github.com/boring-o11y\nGeoffrey Hoffman - https://github.com/phpguru\nOpen LMS - https:…",
+      "url": "https://pecl.php.net/package-changelog.php?package=redis&release=6.4.0RC3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T01:50:49Z",
+      "content": "--- Sponsors ---A-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BVAvtandil Kikabidze - https://github.com/akalongmanBoring Observability - https://github.com/boring-o11yGeoffrey… [+15382 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ayigora.com"
+      },
+      "author": "still_me",
+      "title": "Show HN: Ayigora – Socratic Questioning, on Demand",
+      "description": "Bring a belief you hold or a decision you're stuck on. Ayigora won't advise you. It asks, one question at a time, until you know whether you really believe it.\nWhen you're done, you can share it:* Dialogue: the conversation, tidied.\n* Essay: your thinking, bu…",
+      "url": "https://ayigora.com",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T01:08:24Z",
+      "content": "Last updated: 5 December 2026\r\nAyigora (ayigora.com) is run by Sahil Tiwari, an individual in India (\"we\"). By using it you agree to these terms.\r\nWhat Ayigora is\r\nAyigora lets you talk with AI chara… [+2091 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "vercantez",
+      "title": "Show HN: Open-Source Claude Managed Agents Built on Cloudflare Workers",
+      "description": "Open-source runtime for durable AI agents, built entirely on Cloudflare Workers. Claude Managed Agents compatible, any model, on Cloudflare or self-hosted. Hosted version: run.camelai.com - qaml-ai...",
+      "url": "https://github.com/qaml-ai/run",
+      "urlToImage": "https://opengraph.githubassets.com/23e2e86ef25f17d00a290b1996986cc3a19d60e20e52181d3f8b02dcd9f799ef/qaml-ai/run",
+      "publishedAt": "2026-12-07T00:20:03Z",
+      "content": "camelRun gives every agent its own durable home: a database for its memory, a workspace for its files, and a\r\ncomputer for its work. Agents sleep when idle, cost nothing while they wait, and wake on … [+4953 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Dhruv Shenai",
+      "title": "Will vibe-coded software help your research?",
+      "description": "Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+      "url": "https://www.nature.com/articles/d41586-026-03814-5",
+      "urlToImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03814-5/d41586-026-03814-5_54037328.jpg",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "Vibe coding allows researchers who do not have extensive coding experience to create software by prompting AI models using plain language.Credit: Sashkinw/iStock via Getty\r\nIn October, a vibe-coded p… [+4955 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-12-06",
+      "description": "The 10 highest-rated articles on\nHacker News\non December 06, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nSnakes can cartwheel, hilarious new slow-motion footage shows\n(comments)\n</li>\n<li>\nOwls in Towels\n(comments)\n</li>\n<li>…",
+      "url": "https://www.daemonology.net/hn-daily/2026-12-06.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non December 06, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Qubes-os.org"
+      },
+      "author": "Marta Marczykowska-Górecka",
+      "title": "Qubes: Results of Qubes OS User Survey 2026",
+      "description": "In June and July this year (2026, for anyone reading this in the post-apocalyptic future) I conducted a Qubes OS User Survey on behalf of the entire Qubes OS team. The response was absolutely amazing: 1 855 participants completed the survey, of whom 1 322 wer…",
+      "url": "https://www.qubes-os.org/news/2026/12/07/results-of-user-survey-2026/",
+      "urlToImage": "https://www.qubes-os.org/attachment/icons/qubes-logo-icon-name-slogan-fb.png",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "In June and July this year (2026, for anyone reading this in the post-apocalyptic future) I conducted a Qubes OS User Survey on behalf of the entire Qubes OS team. The response was absolutely amazing… [+33543 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": null,
+      "title": "etisalat UAE Expands Collaboration with Red Hat to Scale Mission-Critical Network and IT Transformation",
+      "description": "Red Hat, the world’s leading provider of open source solutions, today announced the expansion of its strategic collaboration with etisalat UAE, the flagship telco arm of etisalat group. This new multi-year agreement will scale etisalat UAE’s cloud foundation …",
+      "url": "https://www.redhat.com/en/about/press-releases/etisalat-uae-expands-collaboration-with-red-hat-to-scale-mission-critical-network-it-transformation",
+      "urlToImage": "https://www.redhat.com/profiles/rh/themes/redhatdotcom/img/logo-rh-og-image.png",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "DUBAI, UNITED ARAB EMIRATES - December 7, 2026\r\nRed Hat, the worlds leading provider of open source solutions, today announced the expansion of its strategic collaboration with etisalat UAE, the flag… [+4025 chars]"
+    }
+  ]
+}

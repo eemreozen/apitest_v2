@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 59,
+  "articles": [
+    {
+      "id": "15fc9c0b2a11a8d666169dabcb702b8f",
+      "title": "Jabra brings one-press Google Gemini access and personalized sound for calls and music to Evolve3 headsets",
+      "description": "Free firmware update for Jabra Evolve3 85 and Jabra Evolve3 75 will give professionals more control over how they work, communicate and connect. Google",
+      "content": "Free firmware update for Jabra Evolve3 85 and Jabra Evolve3 75 will give professionals more control over how they work, communicate and connect.\nGoogle Gemini: One-press access to chat with Gemini, your AI assistant from Google, on supported Android™... [5059 chars]",
+      "url": "https://www.thewhig.com/press-releases/globe-newswire/jabra-brings-one-press-google-gemini-access-and-personalized-sound-for-calls-and-music-to-evolve3-headsets/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MTI1NiM4MDAzMzQzIzIyNDgwMTc=",
+      "publishedAt": "2026-12-07T17:40:56Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "1630e75f8e19c106967cbb0527c6286b",
+      "title": "Jabra brings one-press Google Gemini access and personalized sound for calls and music to Evolve3 headsets",
+      "description": "Free firmware update for Jabra Evolve3 85 and Jabra Evolve3 75 will give professionals more control over how they work, communicate and connect. Google",
+      "content": "Free firmware update for Jabra Evolve3 85 and Jabra Evolve3 75 will give professionals more control over how they work, communicate and connect.\nGoogle Gemini: One-press access to chat with Gemini, your AI assistant from Google, on supported Android™... [5059 chars]",
+      "url": "https://financialpost.com/press-releases/globe-newswire/jabra-brings-one-press-google-gemini-access-and-personalized-sound-for-calls-and-music-to-evolve3-headsets/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MTI1NiM4MDAzMzQzIzIyNDgwMTc=",
+      "publishedAt": "2026-12-07T17:40:45Z",
+      "lang": "en",
+      "source": {
+        "id": "2492bcb79914b2ce3d9867453dae22ac",
+        "name": "Financial Post",
+        "url": "https://financialpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "aa9d119a0dddcf8b28fc26953770904b",
+      "title": "Jabra brings one-press Google Gemini access and personalized sound for calls and music to Evolve3 headsets",
+      "description": "Free firmware update for Jabra Evolve3 85 and Jabra Evolve3 75 will give professionals more control over how they work, communicate and connect. Google",
+      "content": "Free firmware update for Jabra Evolve3 85 and Jabra Evolve3 75 will give professionals more control over how they work, communicate and connect.\nGoogle Gemini: One-press access to chat with Gemini, your AI assistant from Google, on supported Android™... [5059 chars]",
+      "url": "https://nationalpost.com/press-releases/globe-newswire/jabra-brings-one-press-google-gemini-access-and-personalized-sound-for-calls-and-music-to-evolve3-headsets/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MTI1NiM4MDAzMzQzIzIyNDgwMTc=",
+      "publishedAt": "2026-12-07T17:40:44Z",
+      "lang": "en",
+      "source": {
+        "id": "21429acfcc768f50c40264e7c8cbe16c",
+        "name": "National Post",
+        "url": "https://nationalpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "ff0fd035ecac563f1dca6d10c6ef27d1",
+      "title": "Jabra brings one-press Google Gemini access and personalized sound for calls and music to Evolve3 headsets",
+      "description": "Free firmware update for Jabra Evolve3 85 and Jabra Evolve3 75 will give professionals more control over how they work, communicate and connect.",
+      "content": null,
+      "url": "https://www.thestar.com/globenewswire/jabra-brings-one-press-google-gemini-access-and-personalized-sound-for-calls-and-music-to/article_7f9c1031-713d-59d3-8c64-cbfc220cd726.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600",
+      "publishedAt": "2026-12-07T17:40:08Z",
+      "lang": "en",
+      "source": {
+        "id": "93e59eaaf800fc544a6df1a4fc5c0cdc",
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "63b9a8958f46fa834dce4a9c5099e54d",
+      "title": "Beyond humanoids: China’s military robotics ambitions",
+      "description": "A review of Chinese military procurement requests reveals where Beijing is placing its robotics bets, and where the Pentagon should take notice.",
+      "content": "We’ve all seen the videos. The slick propaganda clips of flipping kung fu robots attacking stationary vehicles. These are largely amusing, but they’re also slightly off-putting scenes of humanoids sprinting into barriers and crumpling at Beijing’s Wo... [5947 chars]",
+      "url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/05/220524_robots_laptops_GettyImages-920743046-scaled-e1790867759757.jpg",
+      "publishedAt": "2026-12-07T17:29:32Z",
+      "lang": "en",
+      "source": {
+        "id": "391302f06b19835f4e0d9f8b4aa57091",
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b4e899070a0d971ac0d546b79f6b59ef",
+      "title": "Malaysia renews search for MH370 aircraft over 12 years after disappearance",
+      "description": "Marine robotics company Ocean Infinity will conduct the renewed search for Malaysia Airlines Flight MH370 intermittently over 60 days in the southern Indian Ocean",
+      "content": "Malaysia is resuming the search for Malaysia Airlines Flight MH370, the transport ministry said Monday, in fresh efforts to locate the aircraft more than 12 years after it disappeared with 239 people aboard.\nThe renewed search began Sunday and will b... [1804 chars]",
+      "url": "https://www.business-standard.com/world-news/malaysia-renews-search-for-mh370-aircraft-over-12-years-after-disappearance-126120700682_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/07/thumb/fitandfill/1200X628/1796663921-0281.JPG",
+      "publishedAt": "2026-12-07T17:19:28Z",
+      "lang": "en",
+      "source": {
+        "id": "44d394a4e765f82b49b452e4302a72b0",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "bfbaceb3525c3ab8e31b6819514a234e",
+      "title": "Greece Invest Ahead: The new €20 billion investment roadmap and the sectors being prioritised",
+      "description": "The plan by the Ministry of National Economy and Finance and the Growthfund, with support from McKinsey, sets out 30 investment priorities for the next decade, ranging from semiconductors and robotics to a defence technology fund and an industrial park in Attica. It also outlines the Growthfund’s new role as a co-investor",
+      "content": "Thirty investment priorities, with potential investments of up to €20 billion and the aim of transforming the productive model of the Greek economy, are included in the country’s new investment roadmap, key aspects of which are revealed today by newm... [12346 chars]",
+      "url": "https://en.protothema.gr/2026/12/07/greece-invest-ahead-the-new-e20-billion-investment-roadmap-and-the-sectors-being-prioritised/",
+      "image": "https://en.protothema.gr/wp-content/uploads/2026/12/ependyseis-ellada-nea.jpg",
+      "publishedAt": "2026-12-07T16:23:05Z",
+      "lang": "en",
+      "source": {
+        "id": "d5029e5cbcb0666e7a5cbd49fab56ad7",
+        "name": "Proto Thema",
+        "url": "https://en.protothema.gr",
+        "country": "gr"
+      }
+    },
+    {
+      "id": "da32b98f32254d56b540885765beacf4",
+      "title": "Xpeng targets global expansion with five new models in 2027",
+      "description": "CHINESE electric vehicle (EV) manufacturer Xpeng is looking to more than double its overseas vehicle sales in 2027, with plans to introduce five new models across international markets while expanding its business into autonomous transportation, humanoid robotics, and even flying cars.",
+      "content": "CHINESE electric vehicle (EV) manufacturer Xpeng is looking to more than double its overseas vehicle sales in 2027, with plans to introduce five new models across international markets while expanding its business into autonomous transportation, huma... [3601 chars]",
+      "url": "https://www.manilatimes.net/2026/12/08/fast-times/xpeng-targets-global-expansion-with-five-new-models-in-2027/2484736",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/07/1338679.jpg",
+      "publishedAt": "2026-12-07T16:07:00Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "6ba51bd84f4656c6bc17edb0467324e6",
+      "title": "XTEND AI Robotics jumps 20%, extending its one-month rally",
+      "description": "XTEND AI Robotics shares reach $2.21 after rising 20% today, following a 60% gain in the prior month; the 50-day average is $1.98.",
+      "content": "Dec 07, 2026, 10:11 AM ETXtend AI Robotics, Inc. (XTND) StockBy : SA News, SA News EditorAI-generated\nShares of XTEND AI Robotics (XTND) spiked 20% today. The stock rose 37 cents to trade at $2.21.\nGoing into today's trading, the robotics company's s... [1905 chars]",
+      "url": "https://seekingalpha.com/news/4680018-xtend-ai-robotics-jumps-20-percent-extending-its-one-month-rally",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1322201350/image_1322201350.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-07T15:11:40Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0af57c106c9c71bee5372d436904b2ec",
+      "title": "China showcases military might at Zhuhai air show amid US rivalry, COMAC bags orders for 200-plus jets",
+      "description": "The biennial exhibition featured stealth fighters, drones, robotics and autonomous weapons, with US Air Force officials among the attendees as Beijing accelerated its defence modernisation",
+      "content": "China's largest air show opened in the southern city of Zhuhai on Monday, putting the country's expanding military capabilities and technological advancements on display as officials from several countries, including the United States, attended the b... [5818 chars]",
+      "url": "https://www.firstpost.com/world/china-showcases-military-might-at-zhuhai-air-show-amid-us-rivalry-comac-bags-orders-for-200-plus-jets-14065085.html",
+      "image": "https://images.firstpost.com/uploads/2026/12/2026-12-07T112734Z_1_LYNXMPEMB60XV_RTROPTP_4_CHINA-AIRSHOW-1-2026-12-7bf0437a2ef15ff158acdcbd8430b234-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-07T14:56:20Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    }
+  ]
+}

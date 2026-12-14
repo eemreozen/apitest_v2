@@ -1,0 +1,877 @@
+{
+  "status": "ok",
+  "totalResults": 67,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'ksmbd-for-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c7e6e95444f8ce006354c276220cbcf1948d086a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T23:43:23Z",
+      "content": "Pull smb server fixes from Namjae Jeon:\n\n - Serialize connection setup and teardown status changes, and prevent\n work initialization from re-enabling work disabled by teardown\n\n - Stop accepting new … [+2378 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'drm-fixes-2026-12-12' of https://gitlab.freedesktop.org/drm/kernel",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a032b88320b592c08c10bd19ef08e08e811161f2",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T23:36:26Z",
+      "content": "Pull drm fixes from Dave Airlie:\n \"Weekly fixes, usual i915/xe and amdgpu leading the way, and a bunch of\n small fixes across the others, I suppose this is calming down in the\n current way of things,… [+2521 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'selinux-pr-20261211' of git://git.kernel.org/pub/scm/linux/kernel/git/pcmoore/selinux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9c5f627889ddf7b06431fb8ab99e35749466b193",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T23:22:03Z",
+      "content": "Pull selinux fixes from Paul Moore:\n\n - Fix potential concurrency problems with inode labels\n\n KCSAN flagged a data race due to multiple inode label reads during a\n single access control check. Fix t… [+3650 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'lsm-pr-20261211' of git://git.kernel.org/pub/scm/linux/kernel/git/pcmoore/lsm",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=69bfa591a65b318bab6efa81ddbe1551daa7c1e1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T23:18:07Z",
+      "content": "Pull lsm fixes from Paul Moore:\n\n - Fix SafeSetID to check the GID when requested\n\n Unfortunately, when a GID check was requested in SafeSetID it would\n mistakenly perform a UID check and not the req… [+833 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Dave Airlie",
+      "title": "Merge tag 'drm-misc-fixes-2026-12-11' of https://gitlab.freedesktop.org/drm/misc/kernel into drm-fixes",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4f7ab90b08577a26e6b31ba4e1786b3afd7bb81c",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T22:09:17Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": null,
+      "title": "Lenovo Legion 7a Gen 11: 15.3\" QHD+ OLED 165Hz, Ryzen AI Max+ 388, Radeon 8060S, 32GB LPDDR5, 1TB $1849.99",
+      "description": "SPECS:Processor: AMD Ryzen AI Max+ 388 Processor (3.60 GHz up to 5.00 GHz)\nOperating System: Windows 11 Home 64\nOperating System Language: Windows 11 Home 64 English\nMicrosoft Productivity Software :",
+      "url": "https://slickdeals.net/f/20518122-lenovo-legion-7a-gen-11-15-3-qhd-oled-165hz-ryzen-ai-max-388-radeon-8060s-32gb-lpddr5-1tb-1849-99",
+      "urlToImage": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/22897899.thumb",
+      "publishedAt": "2026-12-11T21:59:54Z",
+      "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor… [+26 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'pci-v7.4-fixes-2' of git://git.kernel.org/pub/scm/linux/kernel/git/pci/pci",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4ec72f133408234710423aa2978cb6645137ea93",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T21:27:23Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Jenny List",
+      "title": "The MCA Card You Always Wanted",
+      "description": "The modern microcontroller is a miraculous component, an all-in-one computer system for relative pennies, whose power easily eclipses the desktop computers of decades ago. So much power in fact, that …read more",
+      "url": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg",
+      "publishedAt": "2026-12-11T21:00:12Z",
+      "content": "The modern microcontroller is a miraculous component, an all-in-one computer system for relative pennies, whose power easily eclipses the desktop computers of decades ago. So much power in fact, that… [+1440 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Android TV box maker releases firmware update to get rid of malware - Android Authority",
+      "description": "Android TV box maker releases firmware update to get rid of malware  Android Authority",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnZGSjRKWjY3OTVoZkRzc3d3b29MTGNGbndpTEEwaEJpQXpaR3V3cldOZEhyQUE3a042Yk5mNnRkMHNnOTI4UDF1emxpXzZYSVJWaGY2WUNoSXlpb1oxaTBhZndWV0RCVlVqaWIydEloUm9mYnZmS0xQQmx0cWt3NHNTX1k?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDHznuPxeXvUqsaP0QO8RAYuBOWBp8cC3Fr0En0mq2_81UN4AMBIL6jbWcStdZRqyiP9-xIC367bS1sZ5O2xTwEpkyZjXfm",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T20:49:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "EFF"
+      },
+      "author": "Brad Warren",
+      "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
+      "description": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates. On Tuesday, we followed through with the release of Certbot 5.11.0. Starting with this version…",
+      "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
+      "urlToImage": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
+      "publishedAt": "2026-12-11T20:12:41Z",
+      "content": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates. On Tuesday, we followed through wi… [+6393 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "HackRead"
+      },
+      "author": "Deeba Ahmed",
+      "title": "Google: China-Linked PLUME CASTLE Hackers Deploy Update-Resistant Malware",
+      "description": "Google reveals how China-linked PLUME CASTLE hackers deploy malware that survives Citrix NetScaler firmware updates and targets corporate Windows servers.",
+      "url": "https://hackread.com/google-china-plume-castle-hackers-update-malware/",
+      "urlToImage": "https://hackread.com/wp-content/uploads/2026/12/google-china-plume-castle-hackers-update-malware.jpg",
+      "publishedAt": "2026-12-11T19:31:04Z",
+      "content": "Google Threat Intelligence Group (GTIG) and Mandiant have shared a new technical report with Hackread.com detailing how a suspected China-linked hacking group called PLUME CASTLE maintained access to… [+2800 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nofilmschool.com"
+      },
+      "author": "Jourdan Aldredge",
+      "title": "Want to Save up to $2,000 on a Nikon Z9? Consider Going Used With These Huge Discounts",
+      "description": "It’s that time of year when there are lots (like lots\r\n) of holiday savings deals to be had. And while we’d certainly recommend checking out our full Winter Deals Guide here\r\n, we’re also on the hunt, just like you, for some of the best deals we see pop up on…",
+      "url": "https://nofilmschool.com/nikon-z9-used-deal",
+      "urlToImage": "https://nofilmschool.com/media-library/image.jpg?id=68908368&width=1200&height=600&coordinates=0%2C15%2C0%2C15",
+      "publishedAt": "2026-12-11T19:00:02Z",
+      "content": "Its that time of year when there are lots (like lots\r\n) of holiday savings deals to be had. And while wed certainly recommend checking out our full Winter Deals Guide here\r\n, were also on the hunt, j… [+2745 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Electrek"
+      },
+      "author": "Fred Lambert",
+      "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+      "description": "A video shot in Arizona shows a man getting out of a Tesla Cybercab and propping a doll on a plastic milk crate at the edge of a public road. It’s the kind of setup you’d expect from a high school robotics club, not a trillion-dollar automaker.\n\n\n\nAnd the tim…",
+      "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+      "urlToImage": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Tesla-janky-Cybercab-test.jpeg?quality=82&strip=all",
+      "publishedAt": "2026-12-11T18:49:05Z",
+      "content": "A video shot in Arizona shows a man getting out of a Tesla Cybercab and propping a doll on a plastic milk crate at the edge of a public road. It’s the kind of setup you’d expect from a high school ro… [+5079 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "description": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs…",
+      "url": "https://biztoc.com/x/8eb731210320156b",
+      "urlToImage": "https://cdn.biztoc.com/8eb731210320156b_s.webp",
+      "publishedAt": "2026-12-11T18:25:37Z",
+      "content": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new c… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Tom Warren",
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "description": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs…",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0,3.4613147178592,100,93.077370564282",
+      "publishedAt": "2026-12-11T18:10:38Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nMicrosoft is launching new backgrounds inspired by the original Windows 11 Bloom.\r\nMicrosoft is launching new backgrounds inspired by the original Windows 11 Blo… [+2220 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'block-7.4-20261210' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=03b7d7c0643bfc79f56f3b94ba170b808d483b79",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T17:39:08Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'io_uring-7.4-20261210' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f6e920828dab9ea0fedd8ed91cd9a1d22c68e10a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T17:36:47Z",
+      "content": "Pull io_uring fixes from Jens Axboe:\n\n - Release the dma-buf I/O context before the target file, so the file\n pins the importer module through the unmap and release callbacks\n\n - Only let the registe… [+923 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'media/v7.4-1' of git://git.kernel.org/pub/scm/linux/kernel/git/mchehab/linux-media",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=591bf4d52209be4dec32fcbc573f2467e21adde5",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T17:32:40Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": "techradar",
+        "name": "TechRadar"
+      },
+      "author": "Darren Allan",
+      "title": "Ex-Microsoft engineer explains the agenda behind classic Windows games",
+      "description": "Windows games aimed to 'soothe people intimidated by the operating system' and that included 'teaching your mom how to right-click'.",
+      "url": "https://www.techradar.com/computing/windows/ex-microsoft-engineer-who-sparked-the-fix-windows-11-campaign-explains-the-hidden-agenda-behind-classic-windows-games-like-solitaire-and-minesweeper",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/6rSHNP9TsA29Az5AC6iMwW-1920-80.jpg",
+      "publishedAt": "2026-12-11T17:12:58Z",
+      "content": "<ul><li>An Ex-Microsoft engineer has explained the thinking behind some classic Windows games</li><li>Solitaire was a way of training those used to DOS, a text-based interface, to get used to draggin… [+3468 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'fuse-fixes-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/mszeredi/fuse",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0ddb4dbd5ec9ca6bb74d2b820531c14dcd40dbf0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T17:05:58Z",
+      "content": "Pull fuse fixes from Miklos Szeredi:\n\n - Fix fuse and virtiofs bugs reported by Sashiko\n\n - Misc bug fixes\n\n* tag 'fuse-fixes-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/mszeredi/fuse: … [+1136 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'soc-fixes-7.4-2' of git://git.kernel.org/pub/scm/linux/kernel/git/soc/soc",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=80c9866ee460b253a89d97bb726e3d711b219d6b",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T17:01:33Z",
+      "content": "Pull SoC fixes from Arnd Bergmann:\n \"The bug fixes this time are mainly for arm64 devicetree files (ti,\n nvidia and qualcomm) as well as TEE firmware drivers.\n\n Most of the devicetree fixes are for m… [+1894 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ponoko.com"
+      },
+      "author": "Robin Mitchell",
+      "title": "Interview With Robotic Crew CEO: ‘A Robot Has Two Jobs’",
+      "description": "In this interview, Robotic Crew CEO Richard Petrazzini argues that robots not only perform physical tasks but also generate valuable real-time data that could transform business intelligence and decision-making.\nRead the full article here\nTop Stories This Wee…",
+      "url": "https://www.ponoko.com/blog/ponoko/interview-with-robotic-crew-ceo-a-robot-has-two-jobs/",
+      "urlToImage": "https://www.ponoko.com/blog/wp-content/uploads/2026/12/0.jpg",
+      "publishedAt": "2026-12-11T17:00:00Z",
+      "content": "In this interview, Robotic Crew CEO Richard Petrazzini argues that robots not only perform physical tasks but also generate valuable real-time data that could transform business intelligence and deci… [+3446 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'thermal-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/rafael/linux-pm",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2e364d6ea4d3597b9c4220cc8b2728ff8a04f189",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:56:54Z",
+      "content": "Pull thermal control fixes from Rafael Wysocki:\n \"These fix three issues found by Sashiko in Intel thermal drivers:\n\n - Pass byte size to alloc_pages_exact() and free_pages_exact() in the\n Intel HFI … [+808 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreilly.com"
+      },
+      "author": "Christina Stathopoulos, Michelle Smith",
+      "title": "This Week in AI: Progress and Its Trade-Offs",
+      "description": "Leading AI labs are reconsidering the pace of model development even as businesses find more ways to put AI to work. Emerging cryptographic risks are prompting organizations to reconsider security practices, while advances in robotics are exposing dependencie…",
+      "url": "https://www.oreilly.com/radar/this-week-in-ai-progress-and-its-trade-offs/",
+      "urlToImage": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1.png",
+      "publishedAt": "2026-12-11T16:54:54Z",
+      "content": "Leading AI labs are reconsidering the pace of model development even as businesses find more ways to put AI to work. Emerging cryptographic risks are prompting organizations to reconsider security pr… [+6382 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'char-misc-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/char-misc",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c283b6cbdd9cc1c8e658d629297abf7a8a309273",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:53:59Z",
+      "content": "Pull char/misc driver fixes from Greg KH:\n \"Here are a a number of different small driver fixes to resolve\n reported problems for 7.4-rc7. Nothing major, just a good set of fixes\n including:\n\n - rust… [+1581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'tty-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/tty",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=609b219015c0351c774ad3057ea26766a0ae0315",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:51:55Z",
+      "content": "Pull tty/serial fixes from Greg KH:\n \"Here are some tiny tty core and serial driver fixes for 7.4-rc7 to\n resolve some reported problems. These include:\n\n - sh-sci serial driver fixes\n\n - raspberrypi… [+797 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'usb-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usb",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3f761cd67111a493baad50186d4661134858afe9",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:49:55Z",
+      "content": "Pull USB driver fixes from Greg KH:\n \"Here are a set of small USB driver and core fixes for 7.4-rc7 that\n resolve some reported problems. Included in here are:\n\n - xhci driver fixes to handle many re… [+1636 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Lifestyle Desk",
+      "title": "Meet Vivaan Shah, the Mumbai schoolboy who helped develop two devices for children to learn and practise Braille without a computer and reportedly won first place at a robotics championship in South Korea",
+      "description": "Vivaan Shah, an inspiring young innovator hailing from Mumbai, has designed innovative Braille-learning devices aimed at supporting visually impaired children. Collaborating with his sister Tvisha, they undertook this initiative by grasping the unique challen…",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/meet-vivaan-shah-the-mumbai-schoolboy-who-helped-develop-two-devices-for-children-to-learn-and-practise-braille-without-a-computer-and-reportedly-won-first-place-at-a-robotics-championship-in-south-korea/articleshow/136645955.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136646042/136646042.jpg",
+      "publishedAt": "2026-12-11T16:47:16Z",
+      "content": "Vivaan Shah, a young Mumbai schoolboy, has developed Braille-learning machines for visually impaired kids which has earned him international recognition. Understanding the issues faced by blind child… [+4399 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'trace-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=dca8b0f27b470ee69dce16b85489cc47de721865",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:42:49Z",
+      "content": "Pull tracing fixes from Steven Rostedt:\n\n - Do not cache event across splice system calls\n\n When reading the trace_pipe file via splice(), the last event is\n saved in the iterator descriptor. This is… [+4928 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'gpio-fixes-for-v7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/brgl/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=413d9c0d768deda43cefd1ba0d46bf2452a607d1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:38:58Z",
+      "content": "Pull gpio fixes from Bartosz Golaszewski:\n\n - Fix firmware node reference count underflows in several GPIO drivers\n\n - Fix a memory leak in GPIO character device code\n\n - Fix the list of accepted dir… [+1590 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'sound-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b577f9e6ca038a4785eefa85cb485ef3316c85e6",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:36:24Z",
+      "content": "Pull sound fixes from Takashi Iwai:\n \"Nothing thrilling here, just a collection of small fixes. There is one\n core fix for sequencer, and all the rest are device-specific ones as\n usual.\n\n ALSA core:… [+2036 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'ata-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/libata/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=062d1f2c1539c983ab7422c9e8b9b9eeb41d5cb6",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:34:22Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Sandeep Raghavan",
+      "title": "TTD, IIT-Tirupati ink MoUs to boost deep-tech skill training",
+      "description": "TTD and IIT-Tirupati signed MoUs to launch deep-tech skill training from Jan 2027, covering semiconductors, robotics, drones, space tech and Physical AI.",
+      "url": "https://timesofindia.indiatimes.com/city/vijayawada/ttd-iit-tirupati-ink-mous-to-boost-deep-tech-skill-training/articleshow/136662082.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136662079/136662079.jpg",
+      "publishedAt": "2026-12-11T16:30:35Z",
+      "content": "Tirupati: Tirumala Tirupati Devasthanams (TTD) signed two memoranda of understanding (MoUs) with IIT-Tirupati on Friday to promote academic excellence and provide advanced skill development training … [+2688 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks",
+      "description": "The operating system for AI agents, running entirely inside the GPU. - Generated-Computers/GCPU",
+      "url": "https://github.com/Generated-Computers/GCPU",
+      "urlToImage": "https://opengraph.githubassets.com/f1a2d1da0a2a0a912e0cd6fc63e596e53fc8a3e04528cd56ba8e0d323306b2f6/Generated-Computers/GCPU",
+      "publishedAt": "2026-12-11T16:02:49Z",
+      "content": "A secure and fast computer for your AI-generated code.The model, the agent and its sandbox share one GPU, so the code never has to leave it.\r\nHow it works ·\r\n What you can build ·\r\n Quick start ·\r\n U… [+15390 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
+      "description": "This week, we tracked more than 75 tech funding deals worth over €1.6 billion and over 10 exits, M&A transactions, rumours, and related news stories across Europe.\nWant to stay in the know? If email is more your thing, you can always subscribe to our newslett…",
+      "url": "https://biztoc.com/x/2d84fea3c46362f5",
+      "urlToImage": "https://cdn.biztoc.com/2d84fea3c46362f5_s.webp",
+      "publishedAt": "2026-12-11T15:10:40Z",
+      "content": "This week, we tracked more than 75 tech funding deals worth over 1.6 billion and over 10 exits, M&amp;A transactions, rumours, and related news stories across Europe.Want to stay in the know? If emai… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Ankita Upadhyay",
+      "title": "Surgical robotics attracts fresh investments as India steps up adoption in public, pvt hospitals",
+      "description": "Surgical robotics is attracting fresh investments in India, with global and domestic medical technology companies looking to expand their manufacturing presence as hospitals increasingly adopt robotic-assisted procedures. US-based Intuitive Surgical plans to …",
+      "url": "https://www.thehindubusinessline.com/latest-news/surgical-robotics-attracts-fresh-investments-as-india-steps-up-adoption-in-public-pvt-hospitals/article71804796.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/otugz2/article71804993.ece/alternates/LANDSCAPE_1200/iStock-1530778744.jpg",
+      "publishedAt": "2026-12-11T14:50:35Z",
+      "content": "Surgical robotics is attracting fresh investments in India, with global and domestic medical technology companies looking to expand their manufacturing presence as hospitals increasingly adopt roboti… [+4300 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Siliconautotech.com"
+      },
+      "author": "Amin Rasti",
+      "title": "SiliconAuto Joins Eclipse SDV to Support Open Source Collaboration",
+      "description": "SiliconAuto Joins Eclipse SDV to Support Open Source Collaboration\n\nAmin Rasti\n\nFri, 2026-12-11 09:44\n\n\n Open-Source Software Promises Quicker, Lower Cost Innovation\r\n\nMunich, GERMANY – SiliconAuto today announced that it has joined the Eclipse Foundation, an…",
+      "url": "https://www.siliconautotech.com/newsroom/siliconauto-joins-eclipse-sdv-to-support-open-source-collaboration",
+      "urlToImage": "https://cdn.prod.website-files.com/69294d1fc197e10a9c7c2d4f/6b18a6c23ca153f8cb0a1a6c_Eclipse-SDV-2026_Featured.jpg",
+      "publishedAt": "2026-12-11T14:44:51Z",
+      "content": "Munich, GERMANY SiliconAuto today announced that it has joined the Eclipse Foundation, an international non-profit association that promotes open-source innovation. Through participation in the Eclip… [+1703 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "calligraphy_eda",
+      "title": "Show HN: Local KiCad MCP and cloud 2L/4L router verified post-zone-fill to 0 DRC",
+      "description": "Autonomous 0-DRC PCB Routing Foundry &amp; Model Context Protocol (MCP) Server for KiCad, Robotics, IoT, ESP32, STM32 &amp; Embedded Hardware (https://calligraphyeda.com) - calligraphysystems-admin...",
+      "url": "https://github.com/calligraphysystems-admin/vibe-hardware-mcp",
+      "urlToImage": "https://opengraph.githubassets.com/493e661babbf54d42183a084d8ce8780d4c7bbef893ed0c5a1e695474160d146/calligraphysystems-admin/vibe-hardware-mcp",
+      "publishedAt": "2026-12-11T14:30:36Z",
+      "content": "A zero-dependency Python 3 Model Context Protocol (MCP) server (calligraphy_mcp_stdio.py) for local KiCad .kicad_pcb &amp; Specctra .dsn parsing, PCB transmission-line impedance &amp; IPC-2152 curren… [+4481 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Cloudflare 開源 Infire 推理引擎　Apache 2.0 授權及 Rust 編寫",
+      "description": "<!-- wp:paragraph -->Cloudflare 網誌於 12 月 11 日宣佈，以 Apache License 2.0 開源推理引擎 Infire，程式碼已上載至 GitHub 專案頁。官方將 Infire 定位為研究專案及參考實作，尚未準備好用於正式生產環境。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->GPU 成本逼出來的內部引擎<!-- /wp:heading -->\n\n<!-- wp:paragraph -->Infire 去年推出，是提升 Wor…",
+      "url": "https://www.newmobilelife.com/2026/12/11/cloudflare-infire-open-source/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/cloudflare-infire-02.jpg",
+      "publishedAt": "2026-12-11T14:29:55Z",
+      "content": "<!-- wp:paragraph -->Cloudflare 網誌於 12 月 11 日宣佈，以 Apache License 2.0 開源推理引擎 Infire，程式碼已上載至 GitHub 專案頁。官方將 Infire 定位為研究專案及參考實作，尚未準備好用於正式生產環境。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->GPU 成本逼出來的內部引擎<!… [+1275 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "New Galaxy Watch 9 update brings November 2026 security patch",
+      "description": "Samsung has released a new software update for one of its two latest smartwatches, the Galaxy Watch 9. It brings the November 2026 security patch, which addresses 179 vulnerabilities present in the previous firmware. The brand is rolling out the update first …",
+      "url": "https://www.sammobile.com/news/new-galaxy-watch-9-update-brings-november-2026-security-patch/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/11/Galaxy-Watch-9-review-3.jpg",
+      "publishedAt": "2026-12-11T14:12:20Z",
+      "content": "Samsung has released a new software update for one of its two latest smartwatches, the Galaxy Watch 9. It brings the November 2026 security patch, which addresses 179 vulnerabilities present in the p… [+860 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "daroc",
+      "title": "Security updates for Friday",
+      "description": "Security updates have been issued by AlmaLinux (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis), Debian (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server), Fedora (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, ho…",
+      "url": "https://lwn.net/Articles/1113163/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T14:06:15Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Li Hou, Wensheng Yang",
+      "title": "Valuation of variable annuities with a Parisian stopping time",
+      "description": "This paper studies a variable annuity contract incorporating a Parisian termination feature. The feature is activated only after the account value remains below a pre-specified threshold for a continuous duration and therefore filters short-lived excursions. …",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364469",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364469.g004&size=inline",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "The coupled system of PDEs\r\nThis section presents a numerical extension of the valuation framework to Heston stochastic volatility. The hybrid implementation combines probability-kernel and boundary-… [+7864 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Gregory Gibson",
+      "title": "I put Edward Snowden’s favorite operating system on a USB stick for files I don’t trust",
+      "description": "He called Qubes OS “The best OS available today” for security",
+      "url": "https://www.makeuseof.com/i-used-snowdens-favorite-os-on-a-usb-stick-for-files-i-dont-trust/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/hp-qubes-fastfetch-qubes-logo-1.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T13:30:17Z",
+      "content": "If you're serious about security, @QubesOS is the best OS available today. It's what I use, and free. \r\nThose were the words of Edward Snowden, one of the most well-known tech whistleblowers of all t… [+9005 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "First Look: Behringer AQ64L 64-Pad RGB Grid Controller",
+      "description": "A closer look at Behringer’s AQ64L, an 8×8 RGB clip-launch grid with Ableton Live and FL Studio integration, USB MIDI support and a developer kit for custom firmware.… Read More First Look: Behringer AQ64L 64-Pad RGB Grid Controller",
+      "url": "https://www.synthtopia.com/content/2026/12/11/first-look-behringer-aq64l-64-pad-rgb-grid-controller/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/11/behringer-aq64l-midi-controller.png",
+      "publishedAt": "2026-12-11T13:20:40Z",
+      "content": "The Behringer AQ64L is an 8×8 RGB grid controller designed for launching audio clips and triggering MIDI events in a DAW. This overview takes a closer look at the compact controller, which includes 6… [+1605 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": "Marc Stöckel",
+      "title": "Auch unter Android: Uralte Lücken im TCP/IP-Stack von Linux verleihen Root-Zugriff",
+      "description": "Zwei mindestens seit 2005 bestehende Lücken im Linux-Kernel ermöglichen Rechteausweitungen. Auch das Rooten von Android-Geräten soll damit gelingen. (Sicherheitslücke, Ubuntu)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fauch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html&referer=https%3A%2F%2Ft.co%2F07bd3a386e",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T12:17:02Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Electrek"
+      },
+      "author": "Jo Borrás",
+      "title": "Where no man has gone before: Sandvik underground drill has a robot captain",
+      "description": "Built to showcases how AI, electrification, and digital connectivity can work together as part of an intelligent, mine-wide operating system to improve safety and productivity, this new electric drill rig concept from Sandvik promises a look into the future o…",
+      "url": "https://electrek.co/2026/12/11/where-no-man-has-gone-before-sandvik-underground-drill-has-a-robot-captain/",
+      "urlToImage": "https://electrek.co/wp-content/uploads/sites/3/2026/12/sandvik-drill-concept.jpg?quality=82&strip=all",
+      "publishedAt": "2026-12-11T12:11:08Z",
+      "content": "Built to showcases how AI, electrification, and digital connectivity can work together as part of an intelligent, mine-wide operating system to improve safety and productivity, this new electric dril… [+3291 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Donald Papp",
+      "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
+      "description": "The VR world may have largely moved to camera-based tracking, but the original SteamVR “Lighthouse” base stations are still in widespread use. [YusufOzmen01]’s openhouse driver and firmware brings new features …read more",
+      "url": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2017/06/unity.jpg",
+      "publishedAt": "2026-12-11T12:00:48Z",
+      "content": "The VR world may have largely moved to camera-based tracking, but the original SteamVR “Lighthouse” base stations are still in widespread use. [YusufOzmen01]’s openhouse driver and firmware brings ne… [+1052 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "iOS 27 ports bring Apple’s full operating system to Android and GTA 6 — as both projects brace for a six-star Apple wanted level - Yahoo Tech",
+      "description": "iOS 27 ports bring Apple’s full operating system to Android and GTA 6 — as both projects brace for a six-star Apple wanted level  Yahoo Tech",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEJ6RTViSXk2dmpNbEJTNTZxZzJJRXR2dU9TdVo5bzBid2ctX3ZfbUpkWnFSTzI0UzVsYlFfZjJIOWtycVRmVkRnYWFHVktSMjhhSlhYVjBMMHBYWDdvRUJ3Y1Q0SW15c3plWE03UnFpaWpyeFJyeEREdDBmS1hJRDhSMjgxUXIycmtvQ2FCUTRYYW1NcmMxZQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAQZGogKGNRl52w3HdEWEhsRtHi5xJxCZaqAp5UheTg4uPYg5QUOuX6AVP3jWNvlPzdYlW2J5Vm4M3M5pcGyMKInGo6gmOb",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T11:06:14Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "How a frontier market CEO manages risk — and a digital twin",
+      "description": "The Signal Insight\nKaan Terzioğlu is turning Veon, the Nasdaq-listed telecoms operator he leads, into a provider of digital services from video streaming to ride-hailing in countries where the likes of Netflix and Uber fear to tread. His pitch is that Veon ca…",
+      "url": "https://biztoc.com/x/adada094d4c52257",
+      "urlToImage": "https://cdn.biztoc.com/adada094d4c52257_s.webp",
+      "publishedAt": "2026-12-11T10:09:18Z",
+      "content": "The Signal InsightKaan Terziolu is turning Veon, the Nasdaq-listed telecoms operator he leads, into a provider of digital services from video streaming to ride-hailing in countries where the likes of… [+137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Military.com"
+      },
+      "author": "Haley Fuller",
+      "title": "US Air Force Taps Digit Humanoid Robot in $2M Deal to Cut Aircraft Inspection Time",
+      "description": "The U.S. Air Force awarded a roughly $2 million contract to add Agility Robotics' Digit humanoid robot to aircraft inspections in Georgia.",
+      "url": "https://www.military.com/us-air-force-taps-digit-humanoid-robot-2m-deal-cut-aircraft-inspection-time",
+      "urlToImage": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/image-3.png?w=1200&h=675&fit=crop",
+      "publishedAt": "2026-12-11T10:00:15Z",
+      "content": "The U.S. Air Force is introducing humanoid robots into its aircraft inspection operations as the service grapples with an aging fleet, maintenance personnel shortages and delays that have left milita… [+5749 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.slashdot.org/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://store.boingboing.net/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.androidauthority.com/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.geekdad.com/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.androidguys.com/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.cultofmac.com/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dealnews.com"
+      },
+      "author": null,
+      "title": "SeekBox S3 Pro Android 4K Streaming Box for $159 + free shipping to the U.S.",
+      "description": "With promo code \"DEALNEWS\", the SeekBox S3 Pro streaming box costs $159, dropping down from $299. Upgrade your TV entertainment with 4K streaming, access to live channels, movies, and shows, plus Wi-Fi 6 connectivity and easy plug-and-play setup with no month…",
+      "url": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html",
+      "urlToImage": "https://d.dlnws.com/64599/1795707238-seekbox_set_s3_pro.png?h=576&w=1024",
+      "publishedAt": "2026-12-11T05:01:00Z",
+      "content": "moreWith promo code \"DEALNEWS\", the SeekBox S3 Pro streaming box costs $159, dropping down from $299. Upgrade your TV entertainment with 4K streaming, access to live channels, movies, and shows, plus… [+435 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "ET Online",
+      "title": "PM Modi, Czech PM Babiš decode India-Czech ties, flag key areas of cooperation in Joint Presser",
+      "description": "<p>Prime Minister Narendra Modi and Czech Prime Minister Andrej Babiš held a joint press statement in Prague, marking a new chapter in India-Czech relations. Babiš highlighted the growing trade partnership, which has doubled to $4 billion over five years, and…",
+      "url": "https://economictimes.indiatimes.com/news/india/from-bata-shoes-to-skoda-cars-india-czech-ties/videoshow/136641253.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136641253,width-1200,height-900,overlay-economictimes/news/india/from-bata-shoes-to-skoda-cars-india-czech-ties.jpg",
+      "publishedAt": "2026-12-11T03:01:01Z",
+      "content": "Prime Minister Narendra Modi and Czech Prime Minister Andrej Babi held a joint press statement in Prague, marking a new chapter in India-Czech relations. Babi highlighted the growing trade partnershi… [+393 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Kevin Wang",
+      "title": "China Steel expands into drones, targets 2027 electromagnetic steel volume growth",
+      "description": "Taiwan's China Steel Corporation (CSC) is diversifying its market presence in pursuit of higher product values, in response to external factors such as excess capacity in China, tariffs, and trade barriers. The company has developed a 0.10mm ultra-thin electr…",
+      "url": "https://www.digitimes.com/news/a20261211PD219/taiwan-csc-2027-sales-market.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261211PD219_files/2_b.jpg",
+      "publishedAt": "2026-12-11T02:55:03Z",
+      "content": "Taiwan's China Steel Corporation (CSC) is diversifying its market presence in pursuit of higher product values, in response to external factors such as excess capacity in China, tariffs, and trade ba… [+8 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Ramendra Singh",
+      "title": "Bhopal class 6 student with no formal coding training tops Beginners category at International AI Challenge 2026 in Russia, beating entrants from 95 countries with AI that processes complaints",
+      "description": "Siddhant Nikhra, a 12-year-old class 6 student of Sagar Public School in Bhopal, has finished first in the Beginners category at the International AI Challenge 2026 in Russia, outperforming entrants from 95 countries. His winning work used AI models to manage…",
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/bhopal-class-6-student-with-no-formal-coding-training-tops-beginners-category-at-international-ai-challenge-2026-in-russia-beating-entrants-from-95-countries-with-ai-that-processes-complaints/articleshow/136640775.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136640911/136640911.jpg",
+      "publishedAt": "2026-12-11T02:37:43Z",
+      "content": "<ul><li>News</li>\r\n<li>City News</li>\r\n<li>bhopal News</li>\r\n<li>Bhopal class 6 student with no formal coding training tops Beginners category at International AI Challenge 2026 in Russia, beating en… [+2033 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Lily Hess",
+      "title": "Aspeed, Nuvoton face NXP challenge in Taiwan's BMC stronghold",
+      "description": "As AI data centers expand rapidly, Aspeed Technology and Nuvoton have built a formidable Taiwan-based stronghold in the global baseboard management controller (BMC) market. The companies now face NXP Semiconductors and Taiwanese and US firmware companies, whi…",
+      "url": "https://www.digitimes.com/news/a20261211PD220/bmc-nuvoton-nxp-aspeed-taiwan.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261211PD220_files/2_s.jpg",
+      "publishedAt": "2026-12-11T02:35:59Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "AFP",
+      "title": "Anthropic economists say AI could surpass human capabilities by late 2028",
+      "description": "Five Anthropic economists and a Stanford researcher project that AI could surpass humans in a range of fields including programming, mathematics, medicine, robotics, chemistry and economics.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/anthropic-economists-say-ai-could-surpass-human-capabilities-by-late-2028",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T02:26:35Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Taipei Lillian Chen",
+      "title": "LG Electronics reportedly opens first overseas robotics base in Silicon Valley",
+      "description": "LG Electronics has opened its first overseas robotics business base in Santa Clara, California, according to Asia Economy and Dong-A Ilbo, and several senior Nvidia figures are said to have visited the site recently.",
+      "url": "https://www.digitimes.com/news/a20261211PD206/lg-silicon-valley-nvidia-lg-electronics-business.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261211PD206_files/3_b.jpg",
+      "publishedAt": "2026-12-11T01:05:02Z",
+      "content": "LG Electronics has opened its first overseas robotics business base in Santa Clara, California, according to Asia Economy and Dong-A Ilbo, and several senior Nvidia figures are said to have visited t… [+16 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Soldiersystems.net"
+      },
+      "author": "Eric G",
+      "title": "USNA and The Basic School Integrate Drone Operations Into Training",
+      "description": "Thirty-two midshipmen from the U.S. Naval Academy’s Adaptive Rapid Engagement Squadron (ARES) completed a three-day integrated War Field Exercise (WARFEX) with newly commissioned Marine Corps officers at The Basic School (TBS) aboard Marine Corps Base Quantic…",
+      "url": "https://soldiersystems.net/2026/12/11/usna-and-the-basic-school-integrate-drone-operations-into-training/",
+      "urlToImage": "https://soldiersystems.net/wp-content/uploads/2026/12/img_8486.jpeg",
+      "publishedAt": "2026-12-11T01:00:00Z",
+      "content": "Thirty-two midshipmen from the U.S. Naval Academys Adaptive Rapid Engagement Squadron (ARES) completed a three-day integrated War Field Exercise (WARFEX) with newly commissioned Marine Corps officers… [+7981 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Felix Ng",
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "description": "Satflow co-founder Robert Clarke claims older versions of Ledger’s firmware could expose private keys associated with Taproot Bitcoin addresses under certain conditions.",
+      "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance-1280x853.webp",
+      "publishedAt": "2026-12-11T00:11:47Z",
+      "content": "Satflow co-founder Robert Clarke has urged Ledger users storing Bitcoin in a Taproot address to immediately update their devices, after several users reported that funds had been drained from their w… [+1617 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": null,
+      "title": "Joe Marshall: DJOS: A Common Lisp Operating System on Bare Metal",
+      "description": "Ever since LMI went bankrupt I've wanted to have a Lisp Machine. I\n didn't just want to run Lisp, I wanted to run it down to the metal,\n with no C layer at the bottom. I didn't want some lame-ass unix\n kernel with a Lisp interpreter on top, I wanted 100% Lisp…",
+      "url": "http://funcall.blogspot.com/2026/12/djos-common-lisp-operating-system-on.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T00:02:27Z",
+      "content": "Ever since LMI went bankrupt I've wanted to have a Lisp Machine. I\r\n didn't just want to run Lisp, I wanted to run it down to the metal,\r\n with no C layer at the bottom. I didn't want some lame-ass u… [+21571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Qubes-os.org"
+      },
+      "author": null,
+      "title": "Qubes: QSB-129: Use after free in Linux PV backends (XSA-544, XSA-546)",
+      "description": "We have published Qubes Security Bulletin (QSB) 129: Use after free in Linux PV backends (XSA-544, XSA-546). The text of this QSB and its accompanying cryptographic signatures are reproduced below, followed by a general explanation of this announcement and au…",
+      "url": "https://www.qubes-os.org/news/2026/12/11/qsb-129/",
+      "urlToImage": "https://www.qubes-os.org/attachment/icons/qubes-logo-icon-name-slogan-fb.png",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "We have published Qubes Security Bulletin (QSB) 129: Use after free in Linux PV backends (XSA-544, XSA-546). The text of this QSB and its accompanying cryptographic signatures are reproduced below, f… [+17853 chars]"
+    }
+  ]
+}

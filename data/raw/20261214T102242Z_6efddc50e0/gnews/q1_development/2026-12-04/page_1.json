@@ -1,0 +1,154 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 9,
+  "articles": [
+    {
+      "id": "e3135fd71e29beda456f6bd415f3ed22",
+      "title": "China-linked hackers may have used AI to attack FBI and CIA, NYT reports.",
+      "description": "US officials tell The New York Times that they’re “more confident” that individuals with ties to China carried out the recent cyberattacks on federal agencies, citing the use of an open-source AI platform called Artex, which has become popular among hackers.\n[Link: Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies | https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html | The New York Times]",
+      "content": "E\nExternal Link\nChina-linked hackers may have used AI to attack FBI and CIA, NYT reports.\nUS officials tell The New York Times that they’re “more confident” that individuals with ties to China carried out the recent cyberattacks on federal agencies, ... [723 chars]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-04T22:48:01Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4aed74b9ee62cbaa29a17363bfad6d26",
+      "title": "I replaced Otter with a free, open-source Whisper app, and my meeting transcripts never leave my PC",
+      "description": "Otter's replacement runs entirely on my PC, so my private meeting audio never gets uploaded",
+      "content": "I'm in meetings multiple times a week. Between pitch sessions, briefings, and more, there's always something to keep track of. I've previously used the all-too-popular Otter for capturing and transcribing my meetings. But if you're on XDA, you know w... [5355 chars]",
+      "url": "https://www.xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/meet2notes-running-on-a-mac.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-04T22:30:22Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "42df5505fa262c13f6a10649ff5820b6",
+      "title": "Source Bitcoin Mining Lab Launches In Nairobi",
+      "description": "Gridless, Btrust, the 256 Foundation and Block's Proto team are opening an open-source bitcoin mining lab in Nairobi with grants and rural test sites.",
+      "content": "Gridless, Btrust, the 256 Foundation and Block’s Proto team are launching an open-source bitcoin mining lab in Nairobi, Kenya, aimed at opening up the hardware and firmware that miners use to secure the network.\nGridless co-founder Erik Hersman annou... [3824 chars]",
+      "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Gridless-Block-and-Btrust-Launch-Open-Source-Bitcoin-Mining-Lab-in-Nairobi.jpg",
+      "publishedAt": "2026-12-04T17:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "c7b51016224e0beee4dede7dac97511e",
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4f348b8ccf92c7311d785f11e15ff896",
+      "title": "Helium Is The Google Chrome Alternative That Strips Away The Bloat, Ads, And Tracking While Retaining Chromium's Best Features",
+      "description": "Helium is a free, open-source Chromium browser that removes Google dependencies and integrates uBlock Origin for a cleaner, more private browsing experience.",
+      "content": "With mainstream web browsers becoming increasingly bloated and intrusive, it's hardly surprising that privacy-conscious PC users are looking for alternatives. Enter Helium, a free and open-source Chromium-based web browser that aims to deliver everyt... [3286 chars]",
+      "url": "https://wccftech.com/helium-is-the-google-chrome-alternative-that-strips-away-the-bloat-ads-and-tracking-while-retaining-chromiums-best-features/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-13.jpg",
+      "publishedAt": "2026-12-04T17:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "578e7816a9b3361fbdf4cef6141a1059",
+      "title": "Take-Two's GTA VI DMCA push takes down Xbox compatibility layer XCL and 1,200 forks",
+      "description": "Take-Two Interactive has had GitHub take down XCL, an open-source compatibility layer for running Xbox Series console code on Windows, along with the roughly 1,200 forks of its repository.",
+      "content": "Take-Two Interactive has had GitHub take down XCL, an open-source compatibility layer for running Xbox Series console code on Windows, along with the roughly 1,200 forks of its repository.\nThe DMCA notice, filed by Take-Two's IP Enforcement Team and ... [2153 chars]",
+      "url": "https://www.invenglobal.com/articles/29596/take-twos-gta-vi-dmca-push-takes-down-xbox-compatibility-layer-xcl-and-1200-forks",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/04/r1796400762711512.jpeg",
+      "publishedAt": "2026-12-04T16:15:14Z",
+      "lang": "en",
+      "source": {
+        "id": "e8d7ea30b7c7cf50d2b88be83a09a0fa",
+        "name": "InvenGlobal",
+        "url": "https://www.invenglobal.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0978312a9151f34d28a96867d0efcabc",
+      "title": "I've used VLC for 20 years, but this free open-source player is the one I actually keep now",
+      "description": "A lean player built on FFmpeg that scales to 4K and accepts tweaking with shaders and gpu rendering for pro results.",
+      "content": "A media player is one of the essential apps on every computer. Most OSes include one by default, but I've used the VLC media player for most of the last 20 years. The reason is obvious: it runs whatever you throw at it, and it's never switched to a p... [5081 chars]",
+      "url": "https://www.xda-developers.com/ditch-vlc-for-this-free-open-source-player/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/mpv-player-windows.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-04T11:01:23Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9264393e26c6ff1a17661660177c0eed",
+      "title": "DeepSeek may limit open-source releases citing safety issues",
+      "description": "DeepSeek said it may no longer make all of its models open source, citing safety concerns including cyberattacks.",
+      "content": "DeepSeek said it may no longer make all of its models open source, citing safety concerns including cyberattacks.\nFor a model that’s at or above frontier capabilities in a certain risk domain, \"open-weight release may not proceed unless the red-line ... [1048 chars]",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/deepseek-may-limit-open-source-releases-citing-safety-issues",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/04/4245830.jpg",
+      "publishedAt": "2026-12-04T06:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1e30d944d63d9090db5a2c2e28a8772f",
+        "name": "The Star",
+        "url": "https://www.thestar.com.my",
+        "country": "my"
+      }
+    },
+    {
+      "id": "3fea902e8d956bc0e2a20322883d0ba7",
+      "title": "Xbox CLI, Playtest, AMD FSR 4.1.2: Everything Microsoft announced for game developers",
+      "description": "Microsoft has introduced new Xbox developer tools, including AMD FSR 4.1.2 support, faster shader compilation and simplified onboarding to help studios build and publish games more quickly.",
+      "content": "Microsoft on 2 December announced a series of updates to its Xbox developer platform to make game development, testing and publishing easier for independent creators and established studios. The updates feature enhanced graphics capabilities, increas... [3185 chars]",
+      "url": "https://www.livemint.com/technology/tech-news/xbox-cli-playtest-and-amd-fsr-4-1-2-everything-microsoft-announced-for-game-developers-11796360292804.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/X-box_1796360526847_55Ou_1796360527014_KJur_98f89af5-8995-48b9-98b5-ce7f15682256_Dlep.png",
+      "publishedAt": "2026-12-04T05:04:48Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ebefc40dde24b8e0be17a863259940bc",
+      "title": "I use this free open-source app to automatically back up every important file on Windows, Mac, and Linux",
+      "description": "My files finally protect themselves",
+      "content": "OneDrive may be the default solution for keeping important files safe on Windows, but I have never been fond of relying on cloud storage for my backups. I wanted something that gave me complete control over my data. That’s when I came across FreeFile... [5123 chars]",
+      "url": "https://www.xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/freefilesync-running-on-windows.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-04T00:00:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    }
+  ]
+}

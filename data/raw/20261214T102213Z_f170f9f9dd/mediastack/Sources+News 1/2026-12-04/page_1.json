@@ -1,0 +1,154 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 12,
+    "total": 12
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "Girl dies after Channel small boat crossing attempt",
+      "description": "A girl has died in an attempt to cross the English Channel in a small boat, police say.",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b66/live/d2376260-efff-11f1-9413-21c989950c18.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-04T16:58:49+00:00"
+    },
+    {
+      "author": null,
+      "title": "Stumped | Gautam Gambhir hits back at his India critics - BBC",
+      "description": "Stumped | Gautam Gambhir hits back at his India critics&nbsp;&nbsp;BBC'Give as much as you're able to take' - Gambhir attacks critics over Siraj non-selection&nbsp;&nbsp;CricinfoCoach’s rant causes BCCI annoyance: Team under pressure ahead before Border-Gavaskar Trophy&nbsp;&nbsp;Telegraph IndiaGambhir’s angry outburst: Gavaskar restrained, Shastri takes a dig at comments&nbsp;&nbsp;The Shillong TimesWhen Sachin Tendulkar took batting advice from a hotel waiter. ‘Gautam Gambhir should see it’&nbsp;&nbsp;ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rVjN4Y2FBdjBaYWxqWGJIRXY1WnJ5aHpxZzRGcDZoeWdjUFdRUGZwdnBEVm5nalRfUkNmNmRCekxtMmZ4ZWhpVmdfRDVsN1lp?oc=5",
+      "source": "Google News Sports IN",
+      "image": null,
+      "category": "sports",
+      "language": "en",
+      "country": "in",
+      "published_at": "2026-12-04T16:52:09+00:00"
+    },
+    {
+      "author": null,
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "description": "Economists had expected the economy to add 90,000 in the month.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Business",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+      "category": "business",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-04T14:59:42+00:00"
+    },
+    {
+      "author": null,
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-04T14:55:25+00:00"
+    },
+    {
+      "author": null,
+      "title": "From lining your stomach to hangover cravings - four meal swaps to avoid feeling any worse the day after drinking",
+      "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Health",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60da/live/e632b0b0-efca-11f1-a094-5fdc692f3e33.jpg",
+      "category": "health",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-04T13:57:36+00:00"
+    },
+    {
+      "author": null,
+      "title": "Man charged with 110 online child abuse offences",
+      "description": "The 110 child sexual abuse offences span more than a decade and are part of an international investigation.",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jkgr5l2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-04T11:52:24+00:00"
+    },
+    {
+      "author": null,
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "description": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-04T11:50:09+00:00"
+    },
+    {
+      "author": null,
+      "title": "Arctic algae may ride out the polar night on food released by sea ice",
+      "description": "The MOSAiC expedition took the Polarstern research icebreaker to the Arctic Ocean, where it remained frozen to an ice floe and drifted with the sea ice from the fall of 2019 to the fall of 2020. International research teams studied the atmosphere, ocean, sea ice, biogeochemical processes and ecology with unprecedented temporal and spatial resolution.",
+      "url": "https://phys.org/news/2026-12-arctic-algae-polar-night-food.html",
+      "source": "Phys.org - News And Articles On Science And Technology",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/can-algae-drink-to-sur.jpg",
+      "category": "science",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-04T10:00:24+00:00"
+    },
+    {
+      "author": null,
+      "title": "AI points researchers to novel coronaviruses in museum's frozen bats",
+      "description": "In a study led by the University of Cambridge, 16 coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously known to host coronaviruses. The team also detected three sequences of paramyxoviruses—another viral family that includes viruses known to cause fatal disease in humans—in bats collected from the same region.",
+      "url": "https://phys.org/news/2026-12-ai-coronaviruses-museum-frozen.html",
+      "source": "Phys.org - News And Articles On Science And Technology",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-points-researchers.jpg",
+      "category": "science",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-04T10:00:08+00:00"
+    },
+    {
+      "author": null,
+      "title": "‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s - The New York Times",
+      "description": "‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s&nbsp;&nbsp;The New York TimesTau protein drives a wider range of brain diseases than previously thought&nbsp;&nbsp;EurekAlert!Review Reveals Tau Pathology Drives Diverse Primary Brain Disorders Beyond Alzheimer’s&nbsp;&nbsp;Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1ZxaGQyb19LWEZfNXUwRnZYM3RBclktYUVHTnh5amRfbFJMdlZ4Z3BDeDNoWmVJUk5weEZMMFJNbUpvTjJQcFlLamVFRUFaWExuU1VqSWxyM3U1LU5zRE5IMGFoaFFOTDZ1Z0xMU3Z0WkJvNTJKaV95Q1pHSlpucUdXR2tVaF8y?oc=5",
+      "source": "Google News Health US",
+      "image": null,
+      "category": "health",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-04T08:51:13+00:00"
+    },
+    {
+      "author": null,
+      "title": "Ohio lawmakers pass bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
+      "description": "Ohio&apos;s House Bill 486 requires public school classrooms to display the Ten Commandments alongside founding documents, and creates &quot;Charlie Kirk Day&quot; statewide.",
+      "url": "https://www.foxnews.com/politics/ohio-lawmakers-pass-bill-allowing-ten-commandments-schools-charlie-kirk-day",
+      "source": "FOX News - Video",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/ten-commandments.jpg?ve=1&tl=1",
+      "category": "general",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-04T05:52:43+00:00"
+    },
+    {
+      "author": null,
+      "title": "Maatrubhumi movie review and release LIVE updates: Apoorva Lakhia says ‘no idea’ about reported defence objections to film, early reactions praise Salman Khan - The Indian Express",
+      "description": "Maatrubhumi movie review and release LIVE updates: Apoorva Lakhia says ‘no idea’ about reported defence objections to film, early reactions praise Salman Khan&nbsp;&nbsp;The Indian ExpressSalman Khan confirms December 4 release of ‘Maatrubhumi’, dismisses delay rumours&nbsp;&nbsp;Telegraph India‘MAATRUBHUMI: MAY WAR REST IN PEACE’ RELEASE CERTAIN | 3 December, 2026&nbsp;&nbsp;Film Information\"Bajrangi Bhaijaan Vibes, Mindblowing Climax\": Internet Reviews Salman Khan's Maatrubhumi&nbsp;&nbsp;NDTVMaatrubhumi: May War Rest In Peace&nbsp;&nbsp;The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVVoOURGRnRualpfcURObThKNDhfTmhYYXJJUXJYVlI1RlVmZlp0c04yWjVrVXN6NGlyMDQyOGpTT3N2dGI3LVZJR2lRaHNPX0FBVTdQLUNxWWJYNDcxc0gxOXBCdkV0akM1bHl6dDVyZWZqVkhmaWxoRC1nQmhOV0JNcDZseFdONmx2NjZJY2ZmZFgtWVAtc2RxV1puOEJoOExvdno1Q2l1V2xnQi1FV0l2WmllN1BPQ0FObzlVTG85M3FwUXFOLWlhRGthMXN10gHXAUFVX3lxTFBuQ01TczdsUHIxWWliYTc2SmhUSExoMU9yR09IX295MTUxVlRxWEtwbmdSWU1fM2Y0VTlZdVljaWwwSWt6a2JmbzFBU3c0T0ZFb2YyU0FyX3Y0UDNmREhlVVdycXpmZ1NyOEo0bGk2R29qV092OTFZdmhNd1gwYkw4bS1HMGZQaW1iVkdnUEJfUjhIZUVVWWUtTG4xU3g5RUtMdk94bVA1dlhWWGFoWFZSY01FNUJaUUZCRV9mbE9kMkRfblpCVE0tQkVSek5heWdJdk1FQlNn?oc=5",
+      "source": "Google News Entertainment IN",
+      "image": null,
+      "category": "entertainment",
+      "language": "en",
+      "country": "in",
+      "published_at": "2026-12-04T05:50:19+00:00"
+    }
+  ]
+}

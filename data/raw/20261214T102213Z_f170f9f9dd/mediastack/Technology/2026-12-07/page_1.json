@@ -1,0 +1,34 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 2,
+    "total": 2
+  },
+  "data": [
+    {
+      "author": "Ryan Waniata",
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "description": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're here to help you turn those good intentions into a great buy.This year, we dug deep to target our favorite fitness gear, beauty products, and wellness items. From pace-setting workout headphones like the Shokz OpenRun Pro 2 and fun fitness gear like the SLK Nexus Max pickleball paddle to luxe cooldown tools like the...",
+      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-07T22:04:32+00:00"
+    },
+    {
+      "author": "Ivan Mehta",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-07T14:09:15+00:00"
+    }
+  ]
+}

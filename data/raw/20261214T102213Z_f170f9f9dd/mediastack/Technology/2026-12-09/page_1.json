@@ -1,0 +1,70 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 5,
+    "total": 5
+  },
+  "data": [
+    {
+      "author": "Tim Fernholz",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-09T21:17:22+00:00"
+    },
+    {
+      "author": "Jacek Krywko",
+      "title": "Europe's dog breeds can be traced back to the Middle Ages",
+      "description": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "source": "arstechnica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-09T19:11:57+00:00"
+    },
+    {
+      "author": "Stevie Bonifield",
+      "title": "Kodak brings back microfilm as a backup against digital data loss",
+      "description": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms used to secure data in the wake of quantum computing and AI advancements. It said in a press release that the new \"cyber-attack proof\" microfilm products are intended to complement digital storage, pointing out that microfilm \"can't be altered or deleted\" and \"requires no software updates, hardware migrations, or constant power...",
+      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-09T18:19:40+00:00"
+    },
+    {
+      "author": "Emma Roth",
+      "title": "Polymarket says gambling on anything is a First Amendment right",
+      "description": "Polymarket is suing Utah over its attempt to ban prediction markets, arguing that it violates the right to free speech. In a lawsuit filed on Tuesday, Polymarket calls itself a \"publisher,\" claiming the \"speech\" it generates is protected by the First Amendment - and so are the trades directly tied to it, as reported earlier by Bloomberg Law.The lawsuit comes just months after a federal judge ruled that Utah can enforce state gambling laws against prediction markets like Polymarket and Kalshi. Utah is one of many states attempting to rein in prediction markets, as it has sued Kalshi for...",
+      "url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-09T18:17:38+00:00"
+    },
+    {
+      "author": "Andrew Liszewski",
+      "title": "Spotify added a new catalog of unlimited audiobooks",
+      "description": "Spotify subscribers who also pay for the Audiobooks Plus add-on to expand the number of hours they can listen to audiobooks each month now have access to a new Unlimited Listening Catalog featuring over 10,000 titles that don't count towards their monthly allotment, according to USA Today.Spotify's Premium Individual, Premium Duo, and Premium Family plans include 15 hours of audiobook listening per month, but that can be doubled to 30 hours with the Audiobooks Plus add-on. The new unlimited catalog means subscribers with the add-on in the US, Canada, Australia, New Zealand, and the UK won't...",
+      "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-09T14:09:16+00:00"
+    }
+  ]
+}

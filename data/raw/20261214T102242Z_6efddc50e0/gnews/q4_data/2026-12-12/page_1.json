@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 15,
+  "articles": [
+    {
+      "id": "2abe44d84aa094a998deb3a86e61d6df",
+      "title": "World's oldest recorded person dies",
+      "description": "Ethel Caterham, the British woman who held the title of the world's oldest recorded person, ‌has died aged 117 years and 111 days, LongeviQuest, a database of the world's oldest people,...",
+      "content": "Ethel Caterham, the British woman who held the title of the world's oldest recorded person, ‌has died aged 117 years and 111 days, LongeviQuest, a database of the world's oldest people, announced on Friday.\nIt ​said Caterham, who lived in Surrey, ⁠so... [654 chars]",
+      "url": "https://www.thenews.com.pk/latest/1427411-ethel-caterham-worlds-oldest-recorded-person-dies",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-12/1427411_085505_updates.jpg",
+      "publishedAt": "2026-12-12T15:52:00Z",
+      "lang": "en",
+      "source": {
+        "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+        "name": "The News International",
+        "url": "https://www.thenews.com.pk",
+        "country": "pk"
+      }
+    },
+    {
+      "id": "94102e086b19252ae7531555c3b8d8b0",
+      "title": "Travelstack Tech submits fair disclosure code for UPSI under PIT rules",
+      "description": "Travelstack Tech submitted its fair disclosure code under SEBI PIT Regulations, 2015. Board approved the code on December 11, 2025, effective from listing commencement. CIRO designated to oversee UPSI dissemination and prevent selective disclosure. Structured digital database required for tracking legitimate purpose sharing. Audio recordings of analyst meetings mandated if UPSI is inadvertently shared.",
+      "content": "Travelstack Tech Limited has submitted its Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information to the stock exchanges. The document, framed in compliance with Regulation 8(2) of the SEBI (Prohibition of Ins... [6209 chars]",
+      "url": "https://scanx.trade/stock-market-news/companies/travelstack-tech-submits-fair-disclosure-code-upsi-under-pit-rules/58636049",
+      "image": "https://news-images.dhan.co/travelstack-tech-submits-fair-disclosure-code-upsi-under-pit-rules.jpg",
+      "publishedAt": "2026-12-12T15:47:38Z",
+      "lang": "en",
+      "source": {
+        "id": "f746366686e467440a63dd26dbb72053",
+        "name": "scanx.trade",
+        "url": "https://scanx.trade",
+        "country": "in"
+      }
+    },
+    {
+      "id": "19d1201bfca812c39387d3cef78fb64a",
+      "title": "World's oldest recorded person dies at 117",
+      "description": "Investing titan: Warren Buffett passes away at 96 as database LongeviQuest confirms the death of British centenarian Ethel Caterham aged 117 in Surrey.",
+      "content": "London: Ethel Caterham, the British woman who held the title of the world's oldest recorded person, has died aged 117 years and 111 days, LongeviQuest, a database of the world's oldest people, announced on Friday.\nIt said Caterham, who lived in Surre... [517 chars]",
+      "url": "https://www.deccanherald.com/world/worlds-oldest-recorded-person-dies-at-117-4251856",
+      "image": "https://media.assettype.com/deccanherald%2F2026-12-12%2F82b48lhk%2FHZR8kvWMAAbJ87.jpg?rect=0%2C0%2C680%2C357&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "publishedAt": "2026-12-12T12:22:25Z",
+      "lang": "en",
+      "source": {
+        "id": "9b153bd4f54b13f67b1b831d646a1548",
+        "name": "Deccan Herald",
+        "url": "https://www.deccanherald.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "adc5da9d38467dff11477d211977c18e",
+      "title": "Minister Suchart tops bad-faith lawsuit table",
+      "description": "A new database of bad-faith lawsuits in Thailand has revealed at least 120 cases filed in the past three years, with 93% of the plaintiffs being politicians, business groups and government officials, according to Internet Dialogue for Law Reform (iLaw).",
+      "content": "A new database of bad-faith lawsuits in Thailand has revealed at least 120 cases filed in the past three years, with 93% of the plaintiffs being politicians, business groups and government officials, according to Internet Dialogue for Law Reform (iLa... [2414 chars]",
+      "url": "https://www.bangkokpost.com/thailand/general/3371261/minister-suchart-tops-badfaith-lawsuit-table",
+      "image": "https://static.bangkokpost.com/media/content/20261212/c1_3371261_261212172913_700.jpg",
+      "publishedAt": "2026-12-12T10:22:00Z",
+      "lang": "en",
+      "source": {
+        "id": "91120a92e0d24e24fbffb6d0affabfe6",
+        "name": "Bangkok Post",
+        "url": "https://www.bangkokpost.com",
+        "country": "th"
+      }
+    },
+    {
+      "id": "13ea3e67517759689151844d5f10c51d",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "description": "Microsoft observed attackers using ARTEX AI agents to search for machine keys and database credentials on IIS servers compromised via NemesIIS.",
+      "content": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\nOn one server, the first command came about ... [9216 chars]",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1700-nu-rw-lo-l85-e365/artex-iis.jpg",
+      "publishedAt": "2026-12-12T10:10:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "10bb1e38b8ce8bc6620334b7e34f01b4",
+      "title": "AIIMS Delhi is building INDUS, India's 1st suicide research database",
+      "description": "AIIMS New Delhi's INDUS initiative examines the complex interplay of brain function, trauma, and genetics to understand factors influencing suicidal behavior in India.",
+      "content": "AIIMS Delhi is building INDUS, India's first-ever suicide research database.\nThe project is all about understanding how the brain, genetics, and life experiences like trauma connect to suicidal behavior.\nResearchers are collecting brain and blood sam... [494 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/aiims-delhi-is-building-indus-indias-1st-suicide-research-database/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_10591797069801.jpg",
+      "publishedAt": "2026-12-12T10:04:23Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "075c08187e1da21c117a9061b3153c4a",
+      "title": "AIIMS Builds India’s First Suicide Research Database: How Brain, Trauma And Genetics May Influence Suicidal Behaviour",
+      "description": "What drives suicidal thoughts and behaviour? Researchers are examining the complex links between brain function to improve early identification and prevention.",
+      "content": "What drives suicidal thoughts and behaviour? Researchers are examining the complex links between brain function to improve early identification and prevention.\nIndia recorded 1,70,746 suicides in 2024, according to the National Crime Records Bureau (... [5495 chars]",
+      "url": "https://www.news18.com/lifestyle/health-and-fitness/aiims-builds-indias-first-suicide-research-database-how-brain-trauma-and-genetics-may-influence-suicidal-behaviour-10464025.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/4-2026-12-9450beec53ab677c6fb602517d68f661-1200x675.png",
+      "publishedAt": "2026-12-12T08:40:03Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d3d545d86786db6ff3c0a7b72b30eb59",
+      "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+      "description": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers.",
+      "content": "AgRadiance has identified 284.2 GW of operational and planned agrivoltaics capacity worldwide through an expanded database, up from its earlier estimate of approximately 62 GW. The consultancy has also launched a free web-based project assessment too... [3687 chars]",
+      "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+      "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Agradiance-web-tool_web.jpg",
+      "publishedAt": "2026-12-12T08:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4967fce32bfc735983f0f39dcdba127",
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com",
+        "country": "de"
+      }
+    },
+    {
+      "id": "b6dda971ed9d35446ef8de45bc93041d",
+      "title": "India Reaches Out To Nigerian Government To Trace PM Modi's Visa Data Breach",
+      "description": "The investigation follows claims by US-based cybersecurity researcher Eaton Zveare that he accessed immigration databases in six countries - Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka.",
+      "content": "New Delhi:\nThe Ministry of Electronics and Information Technology (MeitY) has reached out to the Nigerian government and several other sources to ascertain the origin of a data breach involving Prime Minister Narendra Modi's visa records, as Indian a... [3561 chars]",
+      "url": "https://www.ndtv.com/india-news/india-reaches-out-to-nigerian-government-to-trace-pm-modis-visa-data-breach-12453615",
+      "image": "https://c.ndtvimg.com/2026-12/kzadxnuir_modi-visa-data-ians_625x300_12_December_26.jpeg",
+      "publishedAt": "2026-12-12T07:35:09Z",
+      "lang": "en",
+      "source": {
+        "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ff31e5ba459d96d98af96c3a3ef4d57f",
+      "title": "AI agents outpace humans: Elon Musk predicts a 1,000x AI agent token explosion. Here's why",
+      "description": "Unlike conventional chatbots that wait for a person to type a question and read an answer, AI agents operate in continuous loops. Given a goal, an agent plans steps, queries databases, writes code, verifies outputs, and calls external applications without human intervention.",
+      "content": "Human users are no longer the primary drivers of artificial intelligence demand. In February 2026, autonomous software agents quietly overtook human typists as the largest consumers of large language model compute, and the gap has widened every month... [2503 chars]",
+      "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/ai-agents-outpace-human-users-elon-musk-predicts-a-1000x-ai-agent-token-explosion-heres-why-572773-2026-12-12",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b1cf8136d07f-aggressive-prompt-caching-pushed-agent-input-cache-hit-rates-above-90-by-november--cutting-effecti-123026203-16x9.jpg",
+      "publishedAt": "2026-12-12T07:30:32Z",
+      "lang": "en",
+      "source": {
+        "id": "76a2f820b104591b97fed1b0932cec38",
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in",
+        "country": "in"
+      }
+    }
+  ]
+}

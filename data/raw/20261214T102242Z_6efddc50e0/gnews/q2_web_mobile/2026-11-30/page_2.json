@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 20,
+  "articles": [
+    {
+      "id": "c0b796ec97d9cdf2aa09ee25edd4f4ad",
+      "title": "Former international rugby player deported after sexually assaulting three women in Cardiff bar",
+      "description": "CCTV footage showed Api Ratuniyarawa assaulting theree women over three consecutive nights. | ITV News Wales",
+      "content": "A Fijian international rugby player who sexually assaulted three teenagers in Cardiff has been deported.\nApi Ratuniyarawa was jailed after attacking three women over separate nights in a Cardiff city centre bar.\nCardiff Crown Court heard Ratuniyarawa... [929 chars]",
+      "url": "https://www.itv.com/news/wales/2026-11-30/ex-international-rugby-player-deported-after-sexually-assaulting-women",
+      "image": "https://images.ctfassets.net/pjshm78m9jt4/4aJRzYLs6u8rz5MF7GYf8e/c596431b83928b9d0334984800d67c4a/PA-63727031.jpg?fm=jpg&fit=fill&f=faces&w=1600&h=900&q=80",
+      "publishedAt": "2026-11-30T12:05:28Z",
+      "lang": "en",
+      "source": {
+        "id": "8058567c977e70457c45c65529cb9946",
+        "name": "ITV News",
+        "url": "https://www.itv.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "0e19a37fa9f429a4fd5207027c2c66e3",
+      "title": "Barbarians rugby player Api Ratuniyarawa deported after sexually assaulting teens before match",
+      "description": "Rugby Union star Api Ratuniyarawa attacked three young women on three consecutive nights inside the VIP area of a Cardiff city centre bar days before he was due to play for the Barbarians against Wales",
+      "content": "Rugby Union star Api Ratuniyarawa attacked three young women on three consecutive nights inside the VIP area of a Cardiff city centre bar days before he was due to play for the Barbarians against Wales\nA former international rugby player who was jail... [1941 chars]",
+      "url": "https://www.mirror.co.uk/news/uk-news/api-ratuniyarawa-deported-barbarians-cardiff-37928542",
+      "image": "https://i2-prod.mirror.co.uk/article37928612.ece/ALTERNATES/s1200d/0_rbp_mai290126revolution334JPG.jpg",
+      "publishedAt": "2026-11-30T11:15:45Z",
+      "lang": "en",
+      "source": {
+        "id": "105bb16685822879671e4bad332aeec9",
+        "name": "The Mirror",
+        "url": "https://www.mirror.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "cc858a9b526bb3c15435e54692a472a9",
+      "title": "Inside Prince William’s ‘top-to-toe restructuring’ of ‘unnecessary waste’",
+      "description": "A lot is being planned in the backend, and rumour has it Prince William is planning the kind of restructuring that might leave his father’s ‘slimmed down monarchy’ cut look...",
+      "content": "A lot is being planned in the backend, and rumour has it Prince William is planning the kind of restructuring that might leave his father’s ‘slimmed down monarchy’ cut look generous.\nA palace insider dished it all this time around. Per their findings... [1080 chars]",
+      "url": "https://www.thenews.com.pk/latest/1425770-inside-prince-williams-top-to-toe-restructuring-of-unnecessary-waste",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-11-30/1425770_040226_updates.jpg",
+      "publishedAt": "2026-11-30T11:02:00Z",
+      "lang": "en",
+      "source": {
+        "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+        "name": "The News International",
+        "url": "https://www.thenews.com.pk",
+        "country": "pk"
+      }
+    },
+    {
+      "id": "b2dfd84b58f5c608ab26f3277135d355",
+      "title": "Aurora Mobile’s MoonFox Data Publishes the China AI Usage Index",
+      "description": "SHENZHEN, China, Nov. 30, 2026 (GLOBE NEWSWIRE) -- MoonFox Data, the data insight and alternative data arm of Aurora Mobile (NASDAQ: JG), today published the China AI Usage Index. The index covers three layers of the Chinese AI market - consumer assistants, office AI and model API traffic - and publishes a reading for each calendar month.",
+      "content": "SHENZHEN, China, Nov. 30, 2026 (GLOBE NEWSWIRE) -- MoonFox Data, the data insight and alternative data arm of Aurora Mobile (NASDAQ: JG), today published the China AI Usage Index. The index covers three layers of the Chinese AI market - consumer assi... [2658 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/aurora-mobiles-moonfox-data-publishes-the-china-ai-usage-index/2479897",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329535.png",
+      "publishedAt": "2026-11-30T10:19:37Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "04be096bd0dd055d0b14a47874de13b3",
+      "title": "International rugby star deported from UK after spree of sexual assaults",
+      "description": "International rugby star deported from UK after spree of sexual assaults . Former international rugby player Api Ratuniyarawa has been deported from the UK after being convicted of sexually assaulting three women in Cardiff",
+      "content": "After completing his prison sentence, authorities detained Ratuniyarawa under immigration powers and deported him earlier this year.\nHe has been barred from ever returning to the UK and remains subject to sex offender notification requirements.\nFollo... [1232 chars]",
+      "url": "https://www.gbnews.com/sport/rugby/api-ratuniyarawa-rugby-star-deported-sexual-assualt",
+      "image": "https://www.gbnews.com/media-library/image.jpg?id=68801577&width=1200&height=600&coordinates=0%2C26%2C0%2C244",
+      "publishedAt": "2026-11-30T09:48:14Z",
+      "lang": "en",
+      "source": {
+        "id": "0c047612bc7bc0113342d2651f47b208",
+        "name": "GB News",
+        "url": "https://www.gbnews.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "e42aac11332f95410f51afd132fa155a",
+      "title": "Rugby star deported after sexually assaulting three women in Cardiff bar",
+      "description": "Api Ratuniyarawa was jailed for sexually assaulting three women in a Cardiff nightclub in 2023",
+      "content": "Api Ratuniyarawa was jailed for sexually assaulting three women in a Cardiff nightclub in 2023\nA Fijian international rugby player who was jailed for sexually assaulting three women in a Cardiff nightclub has been deported from the UK.\nApi Ratuniyara... [2022 chars]",
+      "url": "https://www.walesonline.co.uk/sport/rugby/rugby-news/rugby-star-deported-after-sexually-34984651",
+      "image": "https://i2-prod.walesonline.co.uk/article28416260.ece/ALTERNATES/s1200d/1_Barbarians-Portrait-Session.jpg",
+      "publishedAt": "2026-11-30T09:38:15Z",
+      "lang": "en",
+      "source": {
+        "id": "bb86f933e0d0118570681024e61e5e88",
+        "name": "South Wales Echo",
+        "url": "https://www.walesonline.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "1519efad3d9d1a9c75a1ac5afc24c27f",
+      "title": "7 Gift Card APIs With Webhook Triggers for Automated Rewards in 2026",
+      "description": "A product manager who gets handed \"add rewards to the app\" this quarter is really being given an infrastructure decision.",
+      "content": "A product manager who gets handed \"add rewards to the app\" this quarter is really being given an infrastructure decision. Which gift card API can support the company's production logic without turning retries, bounces, or delayed orders into a length... [3422 chars]",
+      "url": "https://techbullion.com/7-gift-card-apis-with-webhook-triggers-for-automated-rewards-in-2026/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/11/featured-hd-7.jpg",
+      "publishedAt": "2026-11-30T09:32:06Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "6668a73ea23614d0175ccc21d221287d",
+      "title": "The Best Speech-to-Text APIs for Live Captioning and Accessibility in 2027",
+      "description": "When someone relies on live captions to follow a presentation, a delay of several seconds can leave them struggling to participate in the discussion. They may miss an opportunity to ask a question, respond to a colleague or understand a joke that everyone else has already reacted to. The World Wide Web Consortium (W3C) emphasizes […]",
+      "content": "When someone relies on live captions to follow a presentation, a delay of several seconds can leave them struggling to participate in the discussion. They may miss an opportunity to ask a question, respond to a colleague or understand a joke that eve... [16512 chars]",
+      "url": "https://techbullion.com/the-best-speech-to-text-apis-for-live-captioning-and-accessibility-in-2027/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/11/5-Best-Speech-to-Text-APIs-2-e1615383933700.webp",
+      "publishedAt": "2026-11-30T08:36:13Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "b9af5e1293da4895d4aa107800a73ed1",
+      "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
+      "description": "The AI creation platform now exposes its entire multi-model catalogue over the Model Context Protocol, so an AI agent can generate, edit and deliver finished media inside the assistant or code editor a user already has open - authorized in the browser, with no API key to manage and a credit estimate shown before anything is billed.",
+      "content": "The AI creation platform now exposes its entire multi-model catalogue over the Model Context Protocol, so an AI agent can generate, edit and deliver finished media inside the assistant or code editor a user already has open - authorized in the browse... [10797 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/2479792",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329213.png",
+      "publishedAt": "2026-11-30T06:36:51Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "3278ecbc6b112871b469bd043e1ac645",
+      "title": "I-T probe on data brokers for misuse of tax & PF info",
+      "description": "Income Tax dept raids data brokers in multiple cities over alleged misuse of ITR, PF, Aadhaar and passport data via APIs/AI scraping; probes consent and fees.",
+      "content": "Hyderabad: Income tax department’s investigation wing on Saturday searched premises of third-party verification firms (data brokers) in Delhi, Gurugram, Mumbai, Hyderabad and Bengaluru to trace howthey obtain I-T and provident fund (PF) details of cl... [3638 chars]",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/i-t-probe-on-data-brokers-for-misuse-of-tax-pf-info/articleshow/136275041.cms",
+      "image": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
+      "publishedAt": "2026-11-30T02:29:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

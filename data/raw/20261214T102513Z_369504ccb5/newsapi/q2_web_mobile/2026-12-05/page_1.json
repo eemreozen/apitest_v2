@@ -1,0 +1,422 @@
+{
+  "status": "ok",
+  "totalResults": 32,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "ForumPentest",
+      "description": "Isolated gray-box pentest lab simulating an event portal with forum, API, Gitea and Windows badge service, including 60 documented web vulnerabilities with PoC writeups.",
+      "url": "https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/62041/3d8b7b7f371a58de2d9b73b21a1780dca2d4540b5ac29e372bcbb017c7d5461f-social-v1.webp",
+      "publishedAt": "2026-12-05T23:52:50Z",
+      "content": "ForumPentest is a realistic penetration testing lab based on a working event portal. It covers public pages, participant, speaker and administrator accounts, an API, Gitea repositories and Badge Stud… [+3190 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Choppy Animation: Stop-Motion for Characters & VFX by INab Studio",
+      "description": "Create low-FPS, stop-motion visuals for characters, props, sprites and VFX while gameplay, movement and physics keep running at full frame rate.Requirements & Dependencies<ul><li>Unity Version: Unity 6.3 or newer.</li><li>Render Pipelines: Universal Render Pi…",
+      "url": "https://assetstore.unity.com/packages/tools/animation/choppy-animation-stop-motion-for-characters-vfx-438880",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/26d9bf92-dc3b-4b53-9aa4-6b2641a83a0e.jpg",
+      "publishedAt": "2026-12-05T23:26:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "MiniMax M4 發佈：2.74 兆參數旗艦可運行在華為 Ascend 950DT 上，開源權重數週內釋出",
+      "description": "MiniMax M4 已提供 API。文中效能與價格為發布時資料，開放權重仍以官方釋出為準。 MiniMax 於 12 月 3 日發佈新一代旗艦模型 MiniMax M4：總參數",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a6d23753-8cec-4cc9-b88d-c03634ea2941",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T22:36:02Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Paper Plane Controller 3.0: Creator, Throw & Race Modes by RageRun Games",
+      "description": "A ready-to-play paper plane game kit: throw, deliver and race your ghost in 5 modes, design planes in a Creator or in game, 12 art looks, 3 demo worlds. URP.<ul><li>Unity 6 (6000.3 or newer), Universal Render Pipeline (URP) only</li><li>Input System package o…",
+      "url": "https://assetstore.unity.com/packages/templates/systems/paper-plane-controller-3-0-creator-throw-race-modes-440384",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/68c6995a-396e-4592-8b33-c0530ef45d19.jpg",
+      "publishedAt": "2026-12-05T22:09:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "search_facility",
+      "title": "Show HN: DifflyWiki – A tiny, Git-diff-friendly single-file wiki (",
+      "description": "Hi, author here!I am an old user of TiddlyWiki 5 - a single-file wiki that simply works in the browser, great tool for keeping notes in one place, but over the years I hit some roadblocks: an empty wiki is 2+ megabytes, notes are stored as giant escaped JSON …",
+      "url": "https://github.com/IPv6/DifflyWiki",
+      "urlToImage": "https://opengraph.githubassets.com/374b7dfd19672935efbe6948cef0c24b52f1629487a15b224aa3a553cdf2724c/IPv6/DifflyWiki",
+      "publishedAt": "2026-12-05T22:07:30Z",
+      "content": "A tiny, git-diff-friendly single-file wiki - an empty wiki is less than 50 KB.\r\n<ul><li>Git-diff-friendly file format\r\n<ul><li>Notes are stored at the beginning of the file; saving without changes gi… [+4273 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Winter Sports Controller by RageRun Games",
+      "description": "Ski, snowboard, sled and snowmobile on real snow physics. Freeride forest runs, dressed IK riders, 3D ruts, tricks, races, split screen, a Slope Builder and a Ski & Board Creator.Features<ul><li>Four rides on one Rigidbody each: ski, snowboard, sled (plastic,…",
+      "url": "https://assetstore.unity.com/packages/templates/systems/winter-sports-controller-440490",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/7212e4c5-e816-4ad0-886b-f5f61051428c.jpg",
+      "publishedAt": "2026-12-05T21:38:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Meetwing.app"
+      },
+      "author": "windyfly",
+      "title": "Show HN: Meetwing – meetups your AI agent arranges for you",
+      "description": "Meetwing (Agentic Luma) is a meetup platform where your AI agent finds events, checks your calendar, RSVPs and hosts — you just show up. Open MCP + REST API.",
+      "url": "https://meetwing.app/",
+      "urlToImage": "https://meetwing.app/assets/og-image.png",
+      "publishedAt": "2026-12-05T18:16:51Z",
+      "content": "Short, plain answers about Meetwing — Agentic Luma. Last updated 2026-11-28.What is Meetwing Agentic Luma?\r\nMeetwing Agentic Luma is a public meetup platform where AI agents do the organizing and hum… [+6544 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "ThomShark",
+      "title": "django-nodecode",
+      "description": "Django integration for the Nodecode API (Cyber v1, Decide v1, Image v1) and Streamable HTTP MCP",
+      "url": "https://www.djangopackages.org/packages/p/django-nodecode/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fdjango-nodecode%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-12-05T17:07:51Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+76 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Healthsystemcio.com"
+      },
+      "author": "Anthony Guerra",
+      "title": "Humana Seeks More Hospitals for Prior Authorization Pilot That Assembles Documentation in Epic",
+      "description": "The federal prior authorization API deadline digitizes how requests travel and may leave the paperwork behind them untouched. Humana's Ochsner pilot hands that paperwork to Epic, and the insurer wants more hospitals. Two questions remain open.\nSource: Humana …",
+      "url": "https://healthsystemcio.com/2026/12/05/humana-ochsner-prior-authorization-pilot/",
+      "urlToImage": "https://healthsystemcio.com/wp-content/uploads/2026/05/news-200.png",
+      "publishedAt": "2026-12-05T16:31:55Z",
+      "content": "4-minute read\r\nHumana is recruiting more hospitals for a prior authorization pilot it started at Ochsner Health in mid-November. The insurer picked the 47-hospital system to go first because its Epic… [+5685 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": null,
+      "title": "Cisco Umbrella - [Planned Maintenance] API, Dashboard, UI, Global - From 2026-12-12 16:00 UTC to 2026-12-12 20:00 UTC",
+      "description": "Cloud Security Service Status's Status Page - Cisco Umbrella - [Planned Maintenance] API, Dashboard, UI, Global - From 2026-12-12 16:00 UTC to 2026-12-12 20:00 UTC.",
+      "url": "https://status.umbrella.cisco.com/incidents/z9b3hxlgj95l",
+      "urlToImage": "https://dka575ofm4ao0.cloudfront.net/assets/logos/favicon-2b86ed00cfa6258307d4a3d0c482fd733c7973f82de213143b24fc062c540367.png",
+      "publishedAt": "2026-12-05T16:07:09Z",
+      "content": "THIS IS A SCHEDULED EVENT Dec 12, 16:00 - 20:00 UTC Dec 3, 19:33 UTC Scheduled - Cisco is committed to providing you with a secure and reliable experience. To ensure our Cisco Umbrella platform conti… [+780 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "wallabydesigns",
+      "title": "Show HN: I benchmarked Larust against Laravel Rust (~27x faster)",
+      "description": "Now that Laravel Rust is available, I wanted to see how the two compared. I ran some basic SQLite tests against both, and I’m pretty happy with the results.Read 101 posts (API):\nLarust: ~80,875 req/s \nLaravel Rust: ~3,025 req/sCreate a post:\nLarust: 337 req/s…",
+      "url": "https://github.com/WallabyDesigns/Larust",
+      "urlToImage": "https://repository-images.githubusercontent.com/1331548017/c5167172-c7a3-459a-a557-45eba4b51598",
+      "publishedAt": "2026-12-05T14:48:06Z",
+      "content": "A Laravel-shaped web framework for Rust. Larust gives Laravel developers a\r\nfamiliar application structurerouting, validation, templates, an ORM, and\r\nxr CLI commands, while keeping the underlying ap… [+9168 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fuzzyshare.com"
+      },
+      "author": "omdanii",
+      "title": "Show HN: FuzzyShare – upload from the terminal, get a link that expires itself",
+      "description": "Temporary file sharing with access keys, public and private share links, a command-line client, an HTTP API, an MCP server for AI agents, and files that expire automatically.",
+      "url": "https://fuzzyshare.com/",
+      "urlToImage": "https://fuzzyshare.com/assets/og.png",
+      "publishedAt": "2026-12-05T14:25:58Z",
+      "content": "Maya's agent finishes a build, uploads the log, and shares it for two hours. The link is gone before the stand-up ends.\r\nMaya, Platform engineerBuild logs\r\nJonas sends a proof as a private link with … [+2538 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rohitpaulk.com"
+      },
+      "author": "rohitpaulk",
+      "title": "Show HN: Finder, but in Chrome (File System Access API Demo)",
+      "description": "Article URL: https://wf.rohitpaulk.com/\nComments URL: https://news.ycombinator.com/item?id=50773275\nPoints: 1\n# Comments: 0",
+      "url": "https://wf.rohitpaulk.com/",
+      "urlToImage": "https://wf.rohitpaulk.com/og-image.jpg",
+      "publishedAt": "2026-12-05T13:25:29Z",
+      "content": "Open a folder on your computer to browse it here.\r\nOpen Folderor drag a folder onto this window"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Researchbuzz.me"
+      },
+      "author": "Tara Calishain",
+      "title": "Scaff Search, Davispedia, Twitch, More: Saturday ResearchBuzz, December 5, 2026",
+      "description": "NEW RESOURCES Found in my RSS Feeds: Scaff Search. Anybody heard of this? \"Meta-search across several engines. Web UI, JSON API and MCP — no key, no signup.\" The free search API is completely open, requiring not even a key. The search parameters are very basi…",
+      "url": "https://researchbuzz.me/2026/12/05/scaff-search-davispedia-twitch-more-saturday-researchbuzz-december-5-2026/",
+      "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+      "publishedAt": "2026-12-05T13:01:44Z",
+      "content": "NEW RESOURCES \r\nFound in my RSS Feeds: Scaff Search. Anybody heard of this? “Meta-search across several engines. Web UI, JSON API and MCP no key, no signup.” The free search API is completely open, r… [+5500 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Female Medieval Werewolf - Built-in by Dary Palasky",
+      "description": "Medieval woman who turns into a werewolf in real time: skin stages, growing fur, tearing clothes, breaking armor, tail and skeleton morph. Locomotion, demo scene and C# API included.Number of textures: 91 (90 PNG + 1 EXR)Texture dimensions: 4096x4096 (40), 20…",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/female-medieval-werewolf-built-in-435784",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/f8a86c10-902f-4349-9760-b7d4c7c630b7.jpg",
+      "publishedAt": "2026-12-05T12:49:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Female Medieval Werewolf - HDRP by Dary Palasky",
+      "description": "Medieval woman who turns into a werewolf in real time: skin stages, growing fur, tearing clothes, breaking armor, tail and skeleton morph. Locomotion, demo scene and C# API included.Number of textures: 91 (90 PNG + 1 EXR)Texture dimensions: 4096x4096 (40), 20…",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/female-medieval-werewolf-hdrp-435786",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/1a9224cf-1e44-4a6d-ab1e-0a0ac55be691.jpg",
+      "publishedAt": "2026-12-05T12:42:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Tile Tribe | Complete Game Template & Ads by Szekeres",
+      "description": "A layered triple-match puzzle template with 25 editable levels, four helpers, visual layout authoring and portrait/landscape scenes.- Editor: Unity 6000.0.62f1; clean project import and C# compilation verified.- Render pipeline: Universal Render Pipeline 17.0…",
+      "url": "https://assetstore.unity.com/packages/templates/packs/tile-tribe-complete-game-template-ads-427796",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/77c24ce8-f216-46cc-a190-6a6a1f2a25d6.jpg",
+      "publishedAt": "2026-12-05T11:51:18Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gutenbergtimes.com"
+      },
+      "author": "Birgit Pauli-Haack",
+      "title": "Gutenberg Times: Ipsum, the 7.2 dev notes, Studio with SSH and new block plugins – Weekend Edition 380",
+      "description": "Hi there, \n\n\n\nYes, I am back! The three-month break was fabulous, and it’s good to be in the saddle again. I am grateful to my employer, Automattic, for sending me on sabbatical. A huge thank you also to Justin Tadlock who held down the fort and sent you a gr…",
+      "url": "https://gutenbergtimes.com/ipsum-the-7-2-dev-notes-studio-with-ssh-and-new-block-plugins-weekend-edition-380/",
+      "urlToImage": "https://gutenbergtimes.com/wp-content/uploads/2026/12/Paris-Eiffeltower-2026-web.jpg",
+      "publishedAt": "2026-12-05T11:50:32Z",
+      "content": "Hi there, \r\nYes, I am back! The three-month break was fabulous, and it’s good to be in the saddle again. I am grateful to my employer, Automattic, for sending me on sabbatical. A huge thank you also … [+10632 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
+      "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following Microsof…",
+      "url": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
+      "publishedAt": "2026-12-05T11:01:05Z",
+      "content": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog\r\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following… [+3596 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": null,
+      "title": "(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht",
+      "description": "Schluss mit Cron-Jobs und Skript-Chaos: Wir zeigen Entwicklern anhand eines Beispielprojekts, wie sie mit Argo Workflows Container-Pipelines orchestrieren. Ein Ratgebertext von Marco Dahms (Kubernetes, API)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fcontainer-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html&referer=https%3A%2F%2Ft.co%2F3da363c4b7",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T09:00:02Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "akadeepesh",
+      "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat",
+      "description": "Use free ChatGPT, Claude or Gemini on your whole codebase. Send the right files as a ZIP, get the changes written back. No paid plan, no agent, no API key. - akadeepesh/contextzip",
+      "url": "https://github.com/akadeepesh/contextzip",
+      "urlToImage": "https://repository-images.githubusercontent.com/1238352328/4660ff4c-e7a2-469b-a745-6e942065c2c8",
+      "publishedAt": "2026-12-05T08:19:10Z",
+      "content": "pip install contextzip # or: npm i -g @contextzip/cli · brew install akadeepesh/tap/contextzip\r\ncz # zip the right files and put the ZIP on your clipboard\r\ncz apply # write the AI's reply back into y… [+24988 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Consumerrights.wiki"
+      },
+      "author": null,
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "description": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "urlToImage": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "publishedAt": "2026-12-05T06:44:19Z",
+      "content": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.[1]\r\nAs the Play Integrity API rel… [+3889 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "泰國聯手輝達培育AI開發人才　5萬組免費API金鑰開放申請",
+      "description": "（中央社記者李宗憲曼谷5日專電）泰國政府攜手輝達（NVIDIA），將推AI開發計畫「AiPASS 3.0」，提供5萬組免費應用程式介面（API）金鑰，盼協助民眾從使用AI工具進一步轉向自主開發應用程式及解決方案。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_02167dda-76d0-4771-875a-3be914eb22d3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T05:21:25Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Google CEO Sundar Pichai says that since launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs; adds a 'thanks note'",
+      "description": "Google's CEO Sundar Pichai announced that Gemini Neon 4 has surpassed 100 trillion cumulative tokens on APIs. The model is performing 50% faster compared to previous versions, indicating significant growth. Daily active users of Antigravity have increased by …",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-ceo-sundar-pichai-says-that-since-launching-gemini-4-google-ai-ultra-paid-subs-have-more-than-doubled-and-gemini-app-usage-is-at-all-time-highs-adds-a-thanks-note/articleshow/136471409.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136471422/136471422.jpg",
+      "publishedAt": "2026-12-05T04:58:08Z",
+      "content": "Google launched Gemini Neon 4 last month. Now Google CEO claimed usage records of the model. Sharing an update on X (formerly Twitter), CEO Sundar Pichai wrote that Neon has crossed 100 trillion cumu… [+1971 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vrplumber.com"
+      },
+      "author": "Mike C. Fletcher",
+      "title": "Mike C. Fletcher: PyOpenGL 4.0.0b3 Released",
+      "description": "PyOpenGL 4.0.0b3 should be the final beta for 4.0.0. The changes since 4.0.0b1 are primarily around GLES support fixes from porting OpenGLContext to have swap-able API backends: * export GLES 3.2 from the main OpenGL.GLES3 * prevent loading of desktop GL for …",
+      "url": "http://blog.vrplumber.com/b/2026/12/04/pyopengl-400b3-released/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T04:24:09Z",
+      "content": "PyOpenGL 4.0.0b3 should be the final beta for 4.0.0. The changes since 4.0.0b1 are primarily around GLES support fixes from porting OpenGLContext to have swap-able API backends:\r\n* export GLES 3.2 fr… [+251 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Caddy's DNS Challenge Gets Trusted HTTPS on a Homelab Without Opening a Single Router Port",
+      "description": "Using an ACME TXT record instead of port 80 lets Let's Encrypt or ZeroSSL sign certificates for private LAN services, though you still need API credentials or a CNAME handoff.",
+      "url": "https://lockergnome.com/caddy-dns-challenge-trusted-https-homelab-no-open-ports/",
+      "urlToImage": "https://lockergnome.com/_astro/caddy-dns-challenge-trusted-https-homelab-no-open-ports.8JQZhGNu_MUBgA.jpg",
+      "publishedAt": "2026-12-05T04:20:57Z",
+      "content": "TL;DR\r\nCaddys Automatic HTTPS skips inbound firewall rules by proving domain control through a temporary DNS record rather than an exposed web server. That gets real browser-trusted certificates onto… [+6205 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "APi Group Corporation (APG) Stock Price, News, Quote & History",
+      "description": "APi Group Corporation (APG)\n- Previous Close 48.24\n- Open 48.02\n- Bid 47.57 x 10000\n- Ask 49.99 x 30000\n- Day's Range 47.26 - 48.02\n- 52 Week Range 35.57 - 49.99\n- Volume 2,856,770\n- Avg. Volume 3,340,640\n- Market Cap (intraday) 20.238B\n- Beta (5Y Monthly) 1.…",
+      "url": "https://biztoc.com/x/98379a408a8bbaa1",
+      "urlToImage": "https://cdn.biztoc.com/98379a408a8bbaa1_s.webp",
+      "publishedAt": "2026-12-05T03:36:16Z",
+      "content": "APi Group Corporation (APG)- Previous Close 48.24- Open 48.02- Bid 47.57 x 10000- Ask 49.99 x 30000- Day's Range 47.26 - 48.02- 52 Week Range 35.57 - 49.99- Volume 2,856,770- Avg. Volume 3,340,640- M… [+142 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tinhte.vn"
+      },
+      "author": "no-reply@tinhte.vn (TinhteUpdate), TinhteUpdate",
+      "title": "Android 18 Beta 1 ra mắt cho 22 mẫu Pixel, cập nhật 2 tuần một lần, chốt API vào tháng 2",
+      "description": "Google công bố ngày 4/12 trên blog Android Developers bản Beta đầu tiên của Android 18, đã có cho 22 mẫu Pixel từ Pixel 7 tới Pixel 11 Pro Fold. Từ bản này, Beta sẽ được cập nhật khoảng hai tuần một lần…",
+      "url": "https://tinhte.vn/thread/android-18-beta-1-ra-mat-cho-22-mau-pixel-cap-nhat-2-tuan-mot-lan-chot-api-vao-thang-2.4198529/",
+      "urlToImage": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9151395_anh-1-android18-logo.jpg",
+      "publishedAt": "2026-12-05T03:22:01Z",
+      "content": "Vi Android 18, khi mt ng dng chy dch v nn mà không hin giao din, ví d ng b d liu, ti file, phát nhc hay cp nht v trí, h thng s t cho nó mt mc gii hn RAM mm, tu vai trò ca dch v và dung lng RAM ca máy… [+2484 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oxaide.com"
+      },
+      "author": "leewenjie",
+      "title": "Show HN: Singapore ACRA (2.13M entities) and GST API, MCP server, CSV checker",
+      "description": "Article URL: https://oxaide.com/developers\nComments URL: https://news.ycombinator.com/item?id=50769847\nPoints: 2\n# Comments: 0",
+      "url": "https://oxaide.com/developers",
+      "urlToImage": "https://oxaide.com/og-research.jpg",
+      "publishedAt": "2026-12-05T03:16:48Z",
+      "content": "Oxaide Research · API · Snapshot 16 Nov 2026\r\nEntity and GST reads from the same public-register snapshot behind the free tools: 2.1M ACRA entities, IRAS GST verdict cache, versioned monthly. Key aut… [+4808 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": "rrr_oh_man",
+      "title": "Show HN: KiwiBasil – MangoMint Data Export",
+      "description": "MangoMint is a booking/scheduling SaaS for salons and spas. It's got a great customer-facing UX but the internal reporting is... lacking. Data exports are limited, cumbersome, highly opinionated, gappy, and sometimes flat-out wrong. Ironically, the easiest wa…",
+      "url": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
+      "urlToImage": "https://lh3.googleusercontent.com/bEFkq3KO2PUPbk6atkbk641XGpPvCRk976keEMLY_1FnBjMWT1nmf-j0VbyYwtkR7hs2jxgSoMiCWAa53hqrtQuUkO0=s128-rj-sc0x00ffffff",
+      "publishedAt": "2026-12-05T03:13:21Z",
+      "content": "Download your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.\r\nKiwiBasil downloads your business history from Mangomint and saves it as one Excel work… [+2026 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+      "description": "今日热点导览\n 国内金饰克价涨至1123元\n Qwen4-35B开源，平头哥真武芯片提供大规模推理服务\n 微信读书回应大量账号被封\n Anthropic将于12月21日纳入纳斯达克100指数\n 马斯克：人形机器人预计2027年Q4实现规模化生产\n TOP3大新闻\n 小林制药毒保健品已致数百人死亡\n 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就…",
+      "url": "https://36kr.com/p/4098629352489990?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T01:09:51Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "nuclei — Updated!",
+      "description": "Fast YAML-based vulnerability scanner with template-driven detection engine for automated security testing across web apps, APIs, networks, DNS, and cloud infrastructure.",
+      "url": "https://kitploit.com/en/posts/nuclei-3e783442f8377d6c",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/96/215effb85df85558a7d1fb2405039997733b3752e158f975043ee0aab8834eb6.png",
+      "publishedAt": "2026-12-05T00:48:40Z",
+      "content": "EnglishKoreanIndonesiaSpanishPortugueseTürkçe\r\n  \r\n  \r\nNuclei is a modern, high-performance vulnerability scanner that leverages simple YAML-based templates. It empowers you to design custom vulnerab… [+3007 chars]"
+    }
+  ]
+}

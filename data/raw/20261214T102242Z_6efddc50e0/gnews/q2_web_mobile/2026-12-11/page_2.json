@@ -1,0 +1,42 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 12,
+  "articles": [
+    {
+      "id": "69cc018399faad869b2e520c7aaa2be3",
+      "title": "Inside Modular LLM Post-Training: Scaling Enterprise Agents With Frozen Bases and LoRA Specialists",
+      "description": "An internal engineering assistant rarely keeps one job for long. In the morning, data analysts want warehouse SQL and calls to internal REST endpoints. By afternoon, a backend developer is pasting in a failing microservice test, and someone in operations wants an interactive review card for flagged invoices.",
+      "content": "An internal engineering assistant rarely keeps one job for long. In the morning, data analysts want warehouse SQL and calls to internal REST endpoints. By afternoon, a backend developer is pasting in a failing microservice test, and someone in operat... [7142 chars]",
+      "url": "https://techbullion.com/inside-modular-llm-post-training-scaling-enterprise-agents-with-frozen-bases-and-lora-specialists/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/unnamed-49.png",
+      "publishedAt": "2026-12-11T08:03:32Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "f54a2ff78468c2940884b356a0113f8c",
+      "title": "Microsoft patches exploited web server flaw; Nestlé confirms data breach",
+      "description": "Microsoft patches an exploited IIS flaw as Nestlé confirms unauthorised access to employee and consumer data.",
+      "content": "Microsoft has released an emergency security update for a critical vulnerability in its Internet Information Services (IIS) web server software after confirming that hackers are actively exploiting the flaw. The patch addresses CVE-2026-105519, which... [3296 chars]",
+      "url": "https://interestingengineering.com/culture/microsoft-iis-flaw-nestle-data-breach",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/GettyImages-2308192852.jpg",
+      "publishedAt": "2026-12-11T03:18:45Z",
+      "lang": "en",
+      "source": {
+        "id": "1a6c3258d04827f52d40713ad8166b1b",
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com",
+        "country": "us"
+      }
+    }
+  ]
+}

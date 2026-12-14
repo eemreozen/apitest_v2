@@ -1,0 +1,26 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 1,
+  "articles": [
+    {
+      "id": "4cf76190b2863f4745c851fa1ef6995c",
+      "title": "ITRS expands Agentic SRE with conversational incident investigation and MCP server, accelerating remediation for mission-critical IT operations",
+      "description": "/PRNewswire/ -- ITRS, a real-time observability company, today expanded its Agentic SRE capabilities with Insights, a conversational investigation capability...",
+      "content": "SRE and IT operations teams in regulated industries can now investigate incidents in conversation, see the evidence behind each answer, and use Agentic SRE from the AI tools they already work in, with full control and auditability\nLONDON, Dec. 10, 20... [3416 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/itrs-expands-agentic-sre-with-conversational-incident-investigation-and-mcp-server-accelerating-remediation-for-mission-critical-it-operations-302962186.html",
+      "image": "https://mmx.prnewswire.com/media/MS2050055/image-1.jpg?id=OA3121156&p=facebook",
+      "publishedAt": "2026-12-10T13:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    }
+  ]
+}

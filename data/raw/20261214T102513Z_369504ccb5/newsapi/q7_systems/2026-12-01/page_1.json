@@ -1,0 +1,1280 @@
+{
+  "status": "ok",
+  "totalResults": 98,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Robot Makers Find Their Next Payday in Their Own Software",
+      "description": "Robots are expensive to build and expensive to deploy. Retail prices for humanoid robots start around $19,000 and climb past $100,000, PYMNTS reported. A warehouse that buys a robot ties up capital before the machine moves a box. That makes it hard for a robo…",
+      "url": "https://biztoc.com/x/898d1d126ce390d5",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T23:53:50Z",
+      "content": "Robots are expensive to build and expensive to deploy. Retail prices for humanoid robots start around $19,000 and climb past $100,000, PYMNTS reported. A warehouse that buys a robot ties up capital b… [+142 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Robot Makers Find Their Next Payday in Their Own Software",
+      "description": "Robots are expensive to build and expensive to deploy. Retail prices for humanoid robots start around $19,000 and climb past $100,000, PYMNTS reported. A warehouse that buys a robot ties up capital before the machine moves a box. That makes it hard for a robo…",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/robot-makers-find-their-next-payday-in-their-own-software/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Robotics-software-1.jpg",
+      "publishedAt": "2026-12-01T23:39:25Z",
+      "content": "Robots are expensive to build and expensive to deploy. Retail prices for humanoid robots start around $19,000 and climb past $100,000, PYMNTS reported. A warehouse that buys a robot ties up capital b… [+4411 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "djbclark",
+      "title": "Kobo Linux Native Kindle DRM Book Reader",
+      "description": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...\n\n# MASTER ORCHESTRATOR PROMPT: Project `kindle2kobo`\n\nYou are the **Principal Systems Arch…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=72cb19a79bda7430fb4075538e1039ef&p=4626127#post4626127",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T23:22:10Z",
+      "content": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...# MASTER ORCHESTRATOR PROMPT: P… [+18255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "vaibhavdubey97",
+      "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
+      "description": "I kept switching coding agents depending on the task. The labs now openly limit their models on some work (Anthropic says Fable 5.2 is deliberately weaker at things like kernel optimization), and no single agent is the best at everything. But each agent comes…",
+      "url": "https://github.com/plexe-ai/pocketeng",
+      "urlToImage": "https://opengraph.githubassets.com/d91417fd7933551d86d0bf2b37fd3ade92b1d060bf6d88a531cd62145efc84cc/plexe-ai/pocketeng",
+      "publishedAt": "2026-12-01T22:52:21Z",
+      "content": "AI coding agents on your cloud, from anywhere.Claude Code, Codex, OpenCode -- sessions survive disconnects. Close your laptop, pick up on your phone.\r\nGetting Started   \r\n How It Works   \r\n Commands … [+5085 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Reuters",
+      "title": "Amazon to invest up to $100 million in AI, robotics labs to develop new materials",
+      "description": "The initiative will initially focus on four research challenges, with Amazon retaining ownership of all intellectual property developed through the programme",
+      "url": "https://www.thehindubusinessline.com/news/science/amazon-to-invest-up-to-100-million-in-ai-robotics-labs-to-develop-new-materials/article71766925.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/iloq2y/article71766949.ece/alternates/LANDSCAPE_1200/2026-10-29T212722Z_965372419_RC2LSCAVG552_RTRMADP_3_AMAZON-COM-RESULTS.JPG",
+      "publishedAt": "2026-12-01T22:38:54Z",
+      "content": "Amazon.com plans to spend up to\r\n$100 million on AI and robotics laboratories run by startup Lila\r\nSciences to speed up its search for new materials under a\r\nprogram launched on Tuesday, executives f… [+824 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Ben Smith",
+      "title": "Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security",
+      "description": "Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect on today's security. Here's what was found, what it doesn't …",
+      "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T21:53:46Z",
+      "content": "Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect … [+13054 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Amazon taps AI startup Lila Sciences to find new materials in $100 million deal",
+      "description": "Dec 1 : Amazon.com plans to spend up to $100 million on AI and robotics laboratories run by startup Lila Sciences to speed up its search for new materials under a program launched on Tuesday, executives from both companies told Reuters. The program, called Am…",
+      "url": "https://www.channelnewsasia.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-in-100-million-deal-6597471",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--VmVXmtI4--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T214315Z_1_LYNXMPEMB048G_RTROPTP_3_AMAZON-FRANCE.JPG?itok=7iJ3O1LT",
+      "publishedAt": "2026-12-01T21:43:15Z",
+      "content": "Dec 1 : Amazon.com plans to spend up to $100 million on AI and robotics laboratories run by startup Lila Sciences to speed up its search for new materials under a program launched on Tuesday, executi… [+779 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Omgubuntu.co.uk"
+      },
+      "author": "Joey Sneddon",
+      "title": "NVIDIA RTX Spark laptops can now run Ubuntu (experimentally, mind)",
+      "description": "Ubuntu is now available for NVIDIA RTX Spark laptops, albeit as an experimental ‘concept image’ Canonical says this Ubuntu 26.04-based build isn’t production ready. Those interesting in testing should check the known issues, ensure their RTX Spark firmware is…",
+      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-nvidia-rtx-spark-laptops",
+      "urlToImage": "https://www.omgubuntu.co.uk/wp-content/uploads/2026/12/nvidia-rtx-laptops-ubuntu.webp",
+      "publishedAt": "2026-12-01T21:23:43Z",
+      "content": "Ubuntu is now available for NVIDIA RTX Spark laptops, albeit as an experimental ‘concept image’\r\nCanonical says this Ubuntu 26.04-based build isn’t production ready. Those interested in testing it sh… [+1537 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Hannes Brecher",
+      "title": "Analogue 3D gets major update with Unleashed+ and True Color modes",
+      "description": "The Analogue 3D retro console, which recreates the Nintendo 64 with an FPGA chip and 4K resolution, is getting a major firmware update to version 1.7.0. Among other changes, it introduces a new mode that speeds up memory access to improve gaming performance.",
+      "url": "https://www.notebookcheck.net/Analogue-3D-gets-major-update-with-Unleashed-and-True-Color-modes.1464616.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Analogue-3D70.jpg",
+      "publishedAt": "2026-12-01T21:08:00Z",
+      "content": "The Analogue 3D ($465 on Amazon) stands out in the retro console market because instead of using an emulator to run retro games, Analogue uses an FPGA chip that runs game cartridges without emulation… [+1250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "description": "Hugging Face released its semi-annual State of Open Source report on Tuesday, and one nugget of data stood out: robotics data is now the second most popular form of dataset on the platform in 2026, beating out every other category except text generation. In s…",
+      "url": "https://biztoc.com/x/8934eb18fc717dfa",
+      "urlToImage": "https://cdn.biztoc.com/8934eb18fc717dfa_s.webp",
+      "publishedAt": "2026-12-01T21:06:25Z",
+      "content": "Hugging Face released its semi-annual State of Open Source report on Tuesday, and one nugget of data stood out: robotics data is now the second most popular form of dataset on the platform in 2026, b… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nofilmschool.com"
+      },
+      "author": "Jourdan Aldredge",
+      "title": "Blackmagic Design’s Desktop Video Adds Major Improvements for These DeckLink IP Cards",
+      "description": "Continuing the holiday tradition, Blackmagic Design has another free firmware update ready to roll out for a wide range of its Desktop Video products.Blackmagic Design has announced a new Desktop Video update (version 16.6) that brings updates and bug fixes t…",
+      "url": "https://nofilmschool.com/desktop-video-update-16-6",
+      "urlToImage": "https://nofilmschool.com/media-library/image.jpg?id=68809327&width=1200&height=600&coordinates=0%2C28%2C0%2C29",
+      "publishedAt": "2026-12-01T21:00:03Z",
+      "content": "Continuing the holiday tradition, Blackmagic Design has another free firmware update ready to roll out for a wide range of its Desktop Video products.\r\nBlackmagic Design has announced a new Desktop V… [+3118 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Russell Brandom",
+      "title": "There's a lot of open-source robotics data all of a sudden | TechCrunch",
+      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200",
+      "publishedAt": "2026-12-01T20:51:32Z",
+      "content": "Hugging Face released its semi-annual State of Open Source report on Tuesday, and one nugget of data stood out: robotics data is now the second most popular form of dataset on the platform in 2026, b… [+509 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Apple Releases Firmware Update for Beats 360",
+      "description": "Apple today released new firmware for the Beats 360 over-ear headphones that came out earlier this year. The firmware has a 4A306 version number, up from the prior 4A262 firmware.\n\n\n\n\n\nWe don't know what's included in the firmware update, but Apple may share …",
+      "url": "https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306/",
+      "urlToImage": "https://images.macrumors.com/t/16VoF_k70P_Y3spUlVjOdMe-H5U=/1600x0/article-new/2026/08/Beats-360-Feature.jpg",
+      "publishedAt": "2026-12-01T19:32:05Z",
+      "content": "Apple today released new firmware for the Beats 360 over-ear headphones that came out earlier this year. The firmware has a 4A306 version number, up from the prior 4A262 firmware.\r\nWe don't know what… [+693 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Gadgeteer"
+      },
+      "author": "Vincent Nguyen",
+      "title": "Hyundai and Kia’s MobED robot heads to a radioactive waste facility for its first industrial job",
+      "description": "The first mass produced MobED from Hyundai Motor and Kia's Robotics LAB will patrol KORAD's Gyeongju radioactive waste facility, checking walls, gases and fire risks.",
+      "url": "https://the-gadgeteer.com/2026/12/01/hyundai-kia-mobed-radioactive-waste-facility-first-industrial-job/",
+      "urlToImage": "https://the-gadgeteer.com/wp-content/uploads/2026/12/mobed-korad-hero.jpg",
+      "publishedAt": "2026-12-01T19:07:00Z",
+      "content": "If you buy something from a link in this article, we may earn a commission. Learn more\r\nHyundai Motor and Kias MobED is headed for its first industrial job, patrolling a radioactive waste facility in… [+4778 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Shimona Kanwar",
+      "title": "Fewer jabs, smarter scans: Future of eye care in focus",
+      "description": "Vitreoretinal specialists meet in Chandigarh Dec 4-6 at VRSI 2024 to discuss longer-lasting retinal treatments, AI scans, home monitoring, gene therapy and robotics.",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/fewer-jabs-smarter-scans-future-of-eye-care-in-focus/articleshow/136346177.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "publishedAt": "2026-12-01T19:02:53Z",
+      "content": "Chandigarh: For patients with serious retinal diseases, the future of eye care could mean fewer injections, smarter scans and problems being spotted before vision begins to slip.These advances will b… [+2346 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "echinaceous",
+      "title": "Show HN: Qualia: real, creative autoresearch agents and 50 free GPU-hours",
+      "description": "Hi HN! I'm E, the founder of Quadrillion.Prior to this, I was a researcher at Hudson River Trading and Google Research. What I found there: research taste — the ability to come up with good research ideas — trumps everything else. Even as agents have gotten e…",
+      "url": "https://news.ycombinator.com/item?id=50718595",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T18:05:57Z",
+      "content": "Try Qualia here! https://app.quadrillion.aiHi HN! I'm E, the founder of Quadrillion.\r\nPrior to this, I was a researcher at Hudson River Trading and Google Research. What I found there: research taste… [+1812 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Provideocoalition.com"
+      },
+      "author": "PVC News Staff",
+      "title": "Sony Adds BURANO Firmware 4.0 to Roadmap for May 2027 or Later",
+      "description": "Sony plans BURANO firmware 4.0 for May 2027 or later. [...]Read More... from Sony Adds BURANO Firmware 4.0 to Roadmap for May 2027 or Later",
+      "url": "https://www.provideocoalition.com/sony-burano-firmware-4-0-roadmap/",
+      "urlToImage": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2328c.jpg",
+      "publishedAt": "2026-12-01T17:53:38Z",
+      "content": "Sony has added BURANO firmware 4.0 to its roadmap, targeting May 2027 or later. The update will add X-OCN ST recording, control through Sonys Multi Camera System using the MSU and CNA-2, and support … [+2037 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "rsyslog: 2 security advisories published 2026-12-01 (imklog)",
+      "description": "Posted by rgerhards on Dec 01Hello,\n\nrsyslog has published the following security advisory(ies). The\ndistros list was notified in advance.\n\nFix: https://github.com/rsyslog/rsyslog/pull/8146\n\nGHSA-pw82-9r22-hjqg: imklog passes control characters from kernel lo…",
+      "url": "https://seclists.org/oss-sec/2026/q4/956",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-01T17:47:24Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: rgerhards () adiscon comDate: Tue, 1 Dec 2026 10:30:10 -0600\r\nHello,\r\nrsyslog has published the following security advisory(ies). The\r\ndistros list was notified … [+18123 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dialofdoom.com"
+      },
+      "author": "bielefeldt",
+      "title": "Show HN: Dial of Doom – AI predictions about the future",
+      "description": "I built a fun/terrifying site that asks the top 7 models their predictions for the future. The site gives their predictions for 8 potential outcomes and graphs the data.It also asks for their predictions about major AI/robotics milestones which are plotted on…",
+      "url": "https://dialofdoom.com/",
+      "urlToImage": "https://dialofdoom.com/2026/12/01/og.png",
+      "publishedAt": "2026-12-01T17:17:32Z",
+      "content": "The machines' consensus · Dec 1, 2026\r\nEvery day we ask seven leading AI models the same question about humanity's future, and record what they say. This is the median answer.\r\nThe median answer from… [+62 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Linux Closes the 5.x Chapter as Its Last Two Long-Term Support Kernels Retire",
+      "description": "by George Whittaker\r\n\n \n The Linux kernel project has officially ended upstream maintenance for the Linux 5.10 and Linux 5.15 long-term support (LTS) kernel series, marking the conclusion of active upstream development across the entire Linux 5.x generation. …",
+      "url": "https://www.linuxjournal.com/content/linux-closes-5x-chapter-its-last-two-long-term-support-kernels-retire",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:00:00Z",
+      "content": "The Linux kernel project has officially ended upstream maintenance for the Linux 5.10 and Linux 5.15 long-term support (LTS) kernel series, marking the conclusion of active upstream development acros… [+31267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'pmdomain-v7.4-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/ulfh/linux-pm",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1ec0c4729b0d5827e0f1049295333cd07d8bf968",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:41:43Z",
+      "content": "Pull pmdomain fixes:\n \"pmdomain core:\n - Wait for device link removals before dropping genpd->dev\n - Clear states after freeing them\n\n pmdomain providers:\n - Fix some memory leaks and reference count… [+1509 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "AI-Assisted Open-Source NVIDIA Driver Aims To Strip Away GPU Software Restrictions, Boosts Tesla V100 Memory Bandwidth By Nearly 27%",
+      "description": "An ambitious new open-source project is taking aim at NVIDIA's software-enforced GPU restrictions. Dubbed nvdriver, the AI-assisted, reverse-engineered Linux kernel driver promises to unlock previously restricted hardware capabilities, deliver compatibility w…",
+      "url": "https://wccftech.com/ai-assisted-open-source-nvidia-driver-aims-to-strip-away-gpu-software-restrictions-boosts-tesla-v100-memory-bandwidth-by-nearly-27/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI.jpg",
+      "publishedAt": "2026-12-01T16:20:28Z",
+      "content": "An ambitious new open-source project is taking aim at NVIDIA's software-enforced GPU restrictions. Dubbed nvdriver, the AI-assisted, reverse-engineered Linux kernel driver promises to unlock previous… [+4121 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'lsm-pr-20261130' of git://git.kernel.org/pub/scm/linux/kernel/git/pcmoore/lsm",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=6f459d73d653ad8c9dd2051be19a4b8b0c279886",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:13:45Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'selinux-pr-20261130' of git://git.kernel.org/pub/scm/linux/kernel/git/pcmoore/selinux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f3d1ce2b6ac3398b0fb33a58402f1ab20a95e0a9",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:09:20Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Open-electronics.org"
+      },
+      "author": "oeadmin",
+      "title": "Tria C6C-PLH: a COM Express module with Intel Core Ultra Series 3 for edge AI",
+      "description": "Tria Technologies has launched the Tria C6C-PLH, a COM Express Compact Type 6 module built on Intel Core Ultra Series 3 processors for edge AI, robotics and industrial automation.\nThe post Tria C6C-PLH: a COM Express module with Intel Core Ultra Series 3 for …",
+      "url": "https://www.open-electronics.org/tria-c6c-plh-a-com-express-module-with-intel-core-ultra-series-3-for-edge-ai/",
+      "urlToImage": "https://www.open-electronics.org/wp-content/uploads/2026/11/ei-eipro-102792.webp",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Tria Technologies, an Avnet company specialising in embedded computing solutions, has launched the Tria C6C-PLH, a new COM Express Compact Type 6 module based on Intel Core Ultra Series 3 processors.… [+3897 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Andrew Liszewski",
+      "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+      "description": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system. The partnership will initially focus on streamlining audio-based interactions between a d…",
+      "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/merc.jpg?quality=90&strip=all&crop=0,10.75214828329,100,78.49570343342",
+      "publishedAt": "2026-12-01T15:58:17Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe partnership will make it easier to manage where audio is routed while youre driving.\r\nThe partnership will make it easier to manage where audio is routed whi… [+2885 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yale.edu"
+      },
+      "author": "Heidi Brooks",
+      "title": "Why Your Team Should Be Talking About Social Norms",
+      "description": "Why Your Team Should Be Talking About Social NormsBen.Mattison\nTue, 12/01/2026 - 10:39\n\n Faculty Viewpoints\n <li>\n Heidi Brooks\n\n\n Senior Lecturer in Organizational Behavior\n\r\n\n \r\n\n</li>\n \n \n In this four-part series, Heidi Brooks, an expert in everyday leade…",
+      "url": "https://insights.som.yale.edu/insights/why-your-team-should-be-talking-about-social-norms",
+      "urlToImage": "https://insights.som.yale.edu/sites/default/files/styles/open_graph/public/2026-12/Team%20norms%201.jpg?h=de95d5eb&itok=n4Q3V7Be",
+      "publishedAt": "2026-12-01T15:39:19Z",
+      "content": "This article originally appeared in Forbes.\r\nHalfway through a planning meeting, someone says quietly, Im not sure this timeline is realistic.\r\nTheres a brief pause. A few people glance at their note… [+3384 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The Hardware Behind Smarter Robots: RapidDirect Expands Manufacturing Support for Next-Generation Robotics",
+      "description": "RapidDirect brings precision machining, multi-process manufacturing, and agile delivery capabilities to support robotic hardware development, acting as a",
+      "url": "https://biztoc.com/x/1255445b7a2eafbc",
+      "urlToImage": "https://cdn.biztoc.com/1255445b7a2eafbc_s.webp",
+      "publishedAt": "2026-12-01T15:30:32Z",
+      "content": "RapidDirect brings precision machining, multi-process manufacturing, and agile delivery capabilities to support robotic hardware development, acting as a\r\nThis story appeared on financialpost.com, 20… [+17 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rock Paper Shotgun"
+      },
+      "author": "Ashley Schofield",
+      "title": "England's schools will get a game design GCSE from 2028, so \"young people can get started on building GTA 7, rather than just playing GTA 6\"",
+      "description": "As part of an upcoming overhaul to the school curriculum in England (and only England, at least), UK Education Secretary Lucy Powell has announced that several new subjects will be added to the GCSE lineup, including engineering and robotics, ceramics, agricu…",
+      "url": "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6",
+      "urlToImage": "https://assetsio.gnwcdn.com/Game-Design-GCSE.png?width=1200&height=1200&fit=crop&quality=100&format=png&enable=upscale&auto=webp",
+      "publishedAt": "2026-12-01T15:28:30Z",
+      "content": "As part of an upcoming overhaul to the school curriculum in England (and only England, at least), UK Education Secretary Lucy Powell has announced that several new subjects will be added to the GCSE … [+2021 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+      "description": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies",
+      "url": "https://biztoc.com/x/b826f579efc8cbd1",
+      "urlToImage": "https://cdn.biztoc.com/b826f579efc8cbd1_s.webp",
+      "publishedAt": "2026-12-01T15:15:39Z",
+      "content": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies\r\nThis story appeared on financialpost.com, 2… [+18 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ibtimes.com.au"
+      },
+      "author": "Mike Claire",
+      "title": "Agility Robotics Stock Rallies for Fourth Day as BTIG Calls Humanoid Maker a Buy After Plunge to Record Low",
+      "description": "Agility Robotics shares rose nearly 11% after BTIG initiated coverage with a Buy rating and $12 price target, extending a sharp rebound from the humanoid robot maker's record low.",
+      "url": "https://www.ibtimes.com.au/agility-robotics-shares-rise-btig-buy-rating-1879652",
+      "urlToImage": "https://d.ibtimes.com.au/en/full/1897490/agility-robotics.jpg?w=1600&h=900&l=53&t=50&q=88&f=31d71ddece7e9f153401176ace9562de",
+      "publishedAt": "2026-12-01T15:05:11Z",
+      "content": "Agility Robotics shares rose nearly 11% on Tuesday, a fourth straight daily gain, after investment firm BTIG started covering the humanoid robot maker with a Buy rating.\r\nAgility traded at $8.99 in m… [+3213 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MIT Technology Review"
+      },
+      "author": "MIT Technology Review Insights",
+      "title": "Building the next cognitive network",
+      "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workload…",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "urlToImage": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=1200,600",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computingincluding oscillator and thermodynamic systemsa… [+2808 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sonyalpharumors.com"
+      },
+      "author": "AndreaMobile",
+      "title": "Wild Rumor: Major Sony A7S III Firmware Update Dropping Tomorrow?",
+      "description": "I told you over the past few days that tomorrow Sony should have some kind of major software announcement. A new source told me the event is likely to include a major Sony A7S III firmware update. If that’s true, the chance that the A7S IV is coming soon will…",
+      "url": "https://www.sonyalpharumors.com/some-totally-unconfirmed-rumor-about-a-major-sony-a7siii-firmware-update-coming-tomorrow/",
+      "urlToImage": "https://www.sonyalpharumors.com/wp-content/uploads/2026/02/Sony-a7sIII.png",
+      "publishedAt": "2026-12-01T14:56:04Z",
+      "content": "I told you over the past few days that tomorrow Sony should have some kind of major software announcement. A new source told me the event is likely to include a major Sony A7S III firmware update. If… [+1312 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions",
+      "description": "Cenotian, a market maker for robotics, today announces it has raised $48 million in Pre-Seed funding, led by Plural, to help machine builders take on more projects and factories deploy more automation across the US and Europe. The funding, a mix of equity and…",
+      "url": "https://biztoc.com/x/21e711ad585161a1",
+      "urlToImage": "https://cdn.biztoc.com/21e711ad585161a1_s.webp",
+      "publishedAt": "2026-12-01T14:15:21Z",
+      "content": "Cenotian, a market maker for robotics, today announces it has raised $48 million in Pre-Seed funding, led by Plural, to help machine builders take on more projects and factories deploy more automatio… [+136 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "Detecting Stack Overflows in RTOS-Based Designs - Part 2",
+      "description": "Learn techniques for detecting stack overflows in RTOS-based designs, including hardware and software methods, explained by RTOS expert Jean J. Labrosse.",
+      "url": "https://www.qt.io/blog/rtos-detecting-stack-overflows-part-2",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/10-rtos-stack-picture-1-4.jpg",
+      "publishedAt": "2026-12-01T14:10:34Z",
+      "content": "There are many techniques that can be used to detect stack overflows.  Some make use of hardware while some are performed entirely in software. As we will see shortly, having the capability in hardwa… [+9467 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "Dealing With Non-Reentrant Functions in RTOS-Based Designs",
+      "description": "This article is written by Jean J. Labrosse, RTOS Expert.\r\n \n Reentrant vs Non-reentrant functions:\r\n \n If shared functions only use local variables, they are generally reentrant (assuming the compiler itself generates reentrant code).  \r\n \n Conversely, a non…",
+      "url": "https://www.qt.io/blog/dealing-with-non-reentrant-functions-in-rtos-based-designs",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/imagelmzpf-Nov-18-2026-07-41-20-0585-AM.png",
+      "publishedAt": "2026-12-01T14:09:28Z",
+      "content": "This article is written by Jean J. Labrosse, RTOS Expert.\r\nReentrant vs Non-reentrant functions:\r\nIf shared functions only use local variables, they are generally reentrant (assuming the compiler its… [+4407 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "Using RTOS Diagrams",
+      "description": "When designing an application (i.e. a product) using an RTOS, your job is to break this application into multiple tasks (a.k.a. threads), each responsible to handle a portion of your application. When I started using RTOSs, I learned about a technique to repr…",
+      "url": "https://www.qt.io/blog/using-rtos-diagrams",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/picture1.png",
+      "publishedAt": "2026-12-01T14:07:55Z",
+      "content": "Figure 1, Interaction between tasks and ISRs in a Blood Pressure Monitor\r\nThe diagram is excerpted from the C/OS-III book featuring medical applications and the Kinetis ARM Cortex-M4 MCU (ISBN 978-0-… [+4123 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "Stack Overflows in RTOS-Based Designs - Part 1",
+      "description": "Learn how to prevent stack overflows in RTOS-based designs by understanding stack allocation, monitoring usage, and using tools for accurate stack size determination.",
+      "url": "https://www.qt.io/blog/rtos-stack-overflows-part-1",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/9-rtos-stack-picture-1-2.png",
+      "publishedAt": "2026-12-01T14:07:12Z",
+      "content": "Each task in an RTOS-based application requires its own stack, the size of which depends on the tasks requirements (e.g., function call nesting, arguments passed to functions, local variables, etc.).… [+5602 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "6 Misconceptions About the RTOS Tick",
+      "description": "Discover common misconceptions about the RTOS tick, its necessity, and its role in embedded systems, explained by RTOS expert Jean J. Labrosse.",
+      "url": "https://www.qt.io/blog/6-misconceptions-about-the-rtos-tick",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/jean_labrosse-1.jpg",
+      "publishedAt": "2026-12-01T14:06:27Z",
+      "content": "This article is written by Jean J. Labrosse, RTOS Expert.\r\nNearly every RTOS is equipped with a time source, generally provided by a hardware timer that interrupts the CPU at a certain rate (called t… [+5134 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "Semaphores or Mutexes for Sharing Resources in RTOS-Based Designs",
+      "description": "Learn how to effectively use semaphores and mutexes in RTOS-based designs to prevent data corruption and ensure task synchronization.",
+      "url": "https://www.qt.io/blog/semaphores-or-mutexes-for-sharing-resources-in-rtos-based-designs",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/jean_labrosse-1.jpg",
+      "publishedAt": "2026-12-01T14:05:33Z",
+      "content": "Tasks can easily share data when all tasks exist in a single address space and can reference global variables, pointers, buffers, linked lists, ring buffers, etc.  Although sharing data simplifies th… [+8648 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "IAR",
+      "title": "Resource Sharing in RTOS-Based Designs",
+      "description": "This article is written by Jean J. Labrosse, RTOS Expert.\r\n \n Even though the RTOS makes each task think it has the CPU all to itself, tasks must often share resources such as variables, tables, data structures and I/O devices in order to accomplish their wor…",
+      "url": "https://www.qt.io/blog/resource-sharing-in-rtos-based-designs",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/4-rtos-resource-sharing---image-1-2.jpg",
+      "publishedAt": "2026-12-01T14:04:35Z",
+      "content": "This article is written by Jean J. Labrosse, RTOS Expert.\r\nEven though the RTOS makes each task think it has the CPU all to itself, tasks must often share resources such as variables, tables, data st… [+3107 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "RTOS CPU Overhead",
+      "description": "Discover the CPU overhead associated with RTOS, its impact on performance, and why the benefits outweigh the drawbacks in embedded systems.",
+      "url": "https://www.qt.io/blog/rtos-cpu-overhead",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/multi%20core%20architecture%20agnostic%20debug-1.jpg",
+      "publishedAt": "2026-12-01T14:02:51Z",
+      "content": "This article is written by Jean J. Labrosse, RTOS Expert.An RTOS consumes CPU cycles to perform its duties. When an event occurs (possibly an interrupt), the scheduler of the RTOS is invoked to deter… [+2534 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Maria Deutscher",
+      "title": "Fast-growing gaiia raises $22.5M more for its internet provider operating system",
+      "description": "Telecommunications software startup gaiia today announced that it has raised $22.5 million in funding. The cash infusion extends a $40 million Series B round that the company closed in May. Both investments came from JMI Equity and Inovia Capital. Quebec City…",
+      "url": "https://siliconangle.com/2026/12/01/fast-growing-gaiia-raises-22-5m-more-for-its-internet-provider-operating-system/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/gaiia-1.png",
+      "publishedAt": "2026-12-01T14:00:02Z",
+      "content": "Telecommunications software startup gaiia today announced that it has raised $22.5 million in funding.\r\nThe cash infusion extends a $40 million Series B round that the company closed in May. Both inv… [+3995 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Wenjun Zhao, Danica J. Sutherland, Khanh Dao Duc",
+      "title": "Correction: Fast and interpretable quantification of biological shape heterogeneity via stratified Wasserstein kernel",
+      "description": null,
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014993",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "content": "by Wenjun Zhao, Danica J. Sutherland, Khanh Dao Duc"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "Real Time Operating Systems With KA and nKA Interrupts",
+      "description": "Explore the differences between Kernel Aware and non-Kernel Aware Interrupts in RTOS, authored by Jean J. Labrosse, a leading expert in embedded systems.",
+      "url": "https://www.qt.io/blog/rtoss-with-ka-and-nka-interrupts",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/writting%20code%20development%20team.jpg",
+      "publishedAt": "2026-12-01T13:57:26Z",
+      "content": "This article is written by Jean J. Labrosse, RTOS Expert.\r\nInterrupts are events generated by peripherals when they require attention; for example, an Ethernet packet was received. Interrupting devic… [+3333 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "Don’t Delete RTOS Objects at Run-Time!",
+      "description": "Learn why it's crucial to avoid deleting RTOS objects at run-time and understand the implications of using RTOS services in your applications.",
+      "url": "https://www.qt.io/blog/dont-delete-rtos-objects-at-run-time",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/code%20developer%20IDE.jpg",
+      "publishedAt": "2026-12-01T13:42:45Z",
+      "content": "An RTOS provides many features to an application. The most important one being task management but offers the ability for task and ISRs to coexist by allowing those to signal other tasks using semaph… [+3757 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "emad_he",
+      "title": "ransomware .exgdW5CeL; exgdW5CeL.README (LockBit 3.0 Black)",
+      "description": "ransomware .exgdW5CeL; exgdW5CeL.README  (LockBit 3.0 Black) - posted in Ransomware Help & Tech Support: Hello,\n \nMy files were encrypted by a ransomware that ID Ransomware could not identify (Unable to determine ransomware).\n \nExtension: .exgdW5CeL\nRansom no…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820243/ransomware-exgdw5cel;-exgdw5celreadme-lockbit-30-black/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-01T13:42:24Z",
+      "content": "Any files that are encrypted with most newer variants of LockBit 3.0 Black Ransomware will have a [random 9 alpha-numerical character] extension appended to the end of the encrypted data filename and… [+849 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": null,
+      "title": "Unknown ransomware .exgdW5CeL (exgdW5CeL.README) - contact yhnujm123@tutamail.co",
+      "description": "Unknown ransomware .exgdW5CeL (exgdW5CeL.README) - contact yhnujm123@tutamail.co - posted in Ransomware Help & Tech Support: Hello,\n \nMy files were encrypted by a ransomware that ID Ransomware could not identify (Unable to determine ransomware).\n \nExtension: …",
+      "url": "https://www.bleepingcomputer.com/forums/t/820243/unknown-ransomware-exgdw5cel-exgdw5celreadme-contact-yhnujm123tutamailco/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-01T13:42:24Z",
+      "content": "1 members, 12 guests, 0 anonymous users"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Ex-VW chief Diess says robots key to reviving German industry",
+      "description": "MUNICH, Dec 1 : Germany's industrial future depends on much greater use of automation and robotics, former Volkswagen boss Herbert Diess told Reuters, arguing that productivity gains are vital to offsetting high labour costs and restoring competitiveness.Dies…",
+      "url": "https://www.channelnewsasia.com/business/ex-vw-chief-diess-says-robots-key-reviving-german-industry-6596381",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--qNX05Bpk--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T133906Z_2_LYNXMPEMB03BU_RTROPTP_3_GERMANY-VOLKSWAGEN.JPG?itok=y0NLH17H",
+      "publishedAt": "2026-12-01T13:40:08Z",
+      "content": "MUNICH, Dec 1 : Germany's industrial future depends on much greater use of automation and robotics, former Volkswagen boss Herbert Diess told Reuters, arguing that productivity gains are vital to off… [+2480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "IAR",
+      "title": "How to Stay Focused on Your Code",
+      "description": "Learn how to stay focused on your embedded systems development with IAR Systems' tools and support, ensuring efficient, error-free coding and compliance with industry standards.",
+      "url": "https://www.qt.io/blog/how-to-stay-focused-on-your-code",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/IAR%20IDE%20desktop%20screen%20with%20code.jpg",
+      "publishedAt": "2026-12-01T13:39:49Z",
+      "content": "As developers, we are often faced with many distractions which can include tasks such as writing documentation, reading documentation and overcoming learning curves on new technologies. In this artic… [+6035 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "jzb",
+      "title": "Security updates for Tuesday",
+      "description": "Security updates have been issued by AlmaLinux (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), Debian (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, li…",
+      "url": "https://lwn.net/Articles/1110805/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T13:29:04Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "jzb",
+      "title": "Final 5.x stable kernels",
+      "description": "Greg Kroah-Hartman has announced the release of the 5.15.227 and 5.10.276 kernels. These are the last releases for\nthe 5.15.x and 5.10.x series, they are now at their end of life. Users are\nadvised to move to a newer kernel series.",
+      "url": "https://lwn.net/Articles/1110634/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T13:25:49Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Literal-labs.ai"
+      },
+      "author": "leonfedden",
+      "title": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo",
+      "description": "I'm Leon, the CTO of Literal Labs, and have been tinkering with AI models for over a decade. We have just released Whittle 9B, a ternary LLM that is significantly easier and cheaper to deploy than what it was based on, Qwen3.5 9B. The core focus for us intern…",
+      "url": "https://www.literal-labs.ai/demos/whittle/",
+      "urlToImage": "https://www.literal-labs.ai/_astro/whittle.DzOiXP7d.png",
+      "publishedAt": "2026-12-01T13:06:29Z",
+      "content": "A language model that runs entirely on your device.\r\nYour GPU writes every reply. Your messages, attached text and tool calls stay in this browser. Once the model loads, you can unplug and keep chatt… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Jean Labrosse",
+      "title": "Code and Data Size for an RTOS-Based Design",
+      "description": "Understand the RAM and code space considerations for RTOS-based applications, including stack size calculations and resource management tips, from RTOS expert Jean J. Labrosse.",
+      "url": "https://www.qt.io/blog/code-and-data-size-for-an-rtos-based-design",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/code%20on%20big%20screen-1.jpg",
+      "publishedAt": "2026-12-01T12:47:54Z",
+      "content": "This article is written by Jean J. Labrosse, RTOS Expert.\r\nAn RTOS consists of a set of services (i.e., functions) that a developer adds to an application. These services will consume both flash (cod… [+3179 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Tom Warren",
+      "title": "Nvidia’s RTX Spark laptops now support Linux.",
+      "description": "Nvidia is enabling support for Ubuntu and Omarchy with its RTX Spark laptops and mini PCs today. While Ubuntu supports a wide range of RTX Spark devices, Omarchy only works with Asus and Dell laptops right now. You’ll need the latest firmware update for your …",
+      "url": "https://www.theverge.com/news/1047884/nvidia-rtx-spark-laptops-linux-support",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nvidia-rtx-spark.png?quality=90&strip=all&crop=0,3.4613147178592,100,93.077370564282",
+      "publishedAt": "2026-12-01T12:36:06Z",
+      "content": "Nvidia is enabling support for Ubuntu and Omarchy with its RTX Spark laptops and mini PCs today. While Ubuntu supports a wide range of RTX Spark devices, Omarchy only works with Asus and Dell laptops… [+474 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) GIGAIPC Introduces New Industrial Computing Products Powered by Intel Core Ultra Series 3 Processors",
+      "description": "GIGAIPC Co., Ltd. (TPEx: 7939), a global provider of industrial and embedded computing solutions, has introduced a new range of products powered by Intel Core Ultra Series 3 processors. Built on Intel 18A process technology, these processors integrate CPU, GP…",
+      "url": "https://www.techpowerup.com/355361/gigaipc-introduces-new-industrial-computing-products-powered-by-intel-core-ultra-series-3-processors",
+      "urlToImage": "https://www.techpowerup.com/img/7rkGgamIADbFlAwm.jpg",
+      "publishedAt": "2026-12-01T12:21:55Z",
+      "content": "GIGAIPC Co., Ltd. (TPEx: 7939), a global provider of industrial and embedded computing solutions, has introduced a new range of products powered by Intel Core Ultra Series 3 processors. Built on Inte… [+2489 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI browser startup Kernel raises $60M",
+      "description": "AI startup Kernel, which makes cloud-based browsers for AI agents to navigate websites and complete tasks, has secured $60 million in Series B funding, the company told Semafor.\nThe round, led by Lightspeed Venture Partners, values the San Francisco-based com…",
+      "url": "https://biztoc.com/x/2cbe2e72e04656cc",
+      "urlToImage": "https://cdn.biztoc.com/2cbe2e72e04656cc_s.webp",
+      "publishedAt": "2026-12-01T12:01:05Z",
+      "content": "AI startup Kernel, which makes cloud-based browsers for AI agents to navigate websites and complete tasks, has secured $60 million in Series B funding, the company told Semafor.The round, led by Ligh… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Kraken Robotics Announces SAS and Camera Systems Integration on HII REMUS 620 for UK Royal Navy Mine Hunting UUVs",
+      "description": "TORONTO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Kraken Robotics Inc. (“Kraken” or the “Company”) (TSX-V: PNG, OTCQB: KRKNF) announces the integration of its",
+      "url": "https://biztoc.com/x/a33582f2b3b809ac",
+      "urlToImage": "https://cdn.biztoc.com/a33582f2b3b809ac_s.webp",
+      "publishedAt": "2026-12-01T12:00:24Z",
+      "content": "TORONTO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Kraken Robotics Inc. (Kraken or the Company) (TSX-V: PNG, OTCQB: KRKNF) announces the integration of its\r\nThis story appeared on financialpost.com, 2026-12-… [+11 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "WAGO OS Linux",
+      "description": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings.\nThe fol…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "content": "44 Affected Products\r\nWAGO wago_os_linux &lt;4.10.0 (FW32) installed on TP600 0762-420x-8000-000x\r\nProduct Status: known_affected\r\nRemediations\r\nVendor fixUpdate to firmware Version 4.10.0 (FW32) or … [+10996 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "Samsung releases new update for Galaxy S22",
+      "description": "Samsung has released a new software update for the Galaxy S22 series. According to the changelog, it brings stability-related security code changes. Generally, the brand offers updates with this changelog to provide a new security patch. However, this one has…",
+      "url": "https://www.sammobile.com/news/samsung-releases-new-update-galaxy-s22/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2025/05/Galaxy-S22-Ultra-hands-on-review-9.jpg",
+      "publishedAt": "2026-12-01T11:15:02Z",
+      "content": "Samsung has released a new software update for the Galaxy S22 series. According to the changelog, it brings stability-related security code changes. Generally, the brand offers updates with this chan… [+1192 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dealnews.com"
+      },
+      "author": null,
+      "title": "Digiland Android 10.1\" 32GB Tablet for $70 + free shipping",
+      "description": "As a Cyber Week deal, Best Buy offers the Digiland Android 10.1\" 32GB Tablet for $69.99. That's a $30 savings. My Best Buy members get free shipping on all orders (it's free to join). Deal ends December 6. Buy Now at Best Buy\r\n Features\r\n <ul> <li>10.1\" displ…",
+      "url": "https://www.dealnews.com/products/566840.html",
+      "urlToImage": "https://d.dlnws.com/64599/1796122950-2fbb4b4f-faf0-41fb-9edc-9f1d1646d940.webp?h=600&w=900",
+      "publishedAt": "2026-12-01T11:03:48Z",
+      "content": "moreDuring its Early Black Friday sale, Best Buy is taking up to $1,200 off the iPhone Duo, Apple's new foldable with a 7.6\" inner display, with qualified activation and trade-in. The touchscreen OLE… [+904 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vejeta.com"
+      },
+      "author": null,
+      "title": "Juan Manuel Méndez Rey: FOSS activity in November 2026",
+      "description": "What I did in free software this month, mostly in Debian. Taken from the public records (uploads, bugs, merge requests, pull requests) and trimmed by hand.\nDebian uploads\nNew packages\n<ul>\n<li>Go: grype, syft, trivy, plus new Go libraries, mostly their depend…",
+      "url": "https://vejeta.com/en/blog/foss-activity-in-november-2026/",
+      "urlToImage": "https://vejeta.com/og/foss-activity-in-november-2026.png",
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "content": "What I did in free software this month, mostly in Debian. Taken from the public records (uploads, bugs, merge requests, pull requests) and trimmed by hand.\r\nDebian uploads\r\nNew packages\r\n<ul><li>Go:g… [+15245 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Hamza Shaban",
+      "title": "Elon Musk moves closer to consolidating his AI business empire at Tesla and SpaceX",
+      "description": "Elon Musk has been insisting for years that Tesla isn't just a car company, which has enabled the company to have a valuation Detroit could only dream of.Merging it with SpaceX would cement that idea for once and for all while tightening Musk's control over h…",
+      "url": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/cac07c21305d897ce146c6c10177b6a470f4dd5ee32109cfebdbe314d02c797f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-10%2F41e0a820-b522-4353-933c-c5b834930059",
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "content": "Elon Musk has been insisting for years that Tesla isn't just a car company, which has enabled the company to have a valuation Detroit could only dream of.\r\nMerging it with SpaceX would cement that id… [+2859 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Sunrise Robotics raises $40M",
+      "description": "Sunrise Robotics, a Slovenia-based industrial robotics startup, has raised $40m in a Series A funding round as it looks to help manufacturers address future labour shortages across Europe.\nSunrise Robotics builds AI-powered robotic work cells. These work cell…",
+      "url": "https://biztoc.com/x/7bdb2d0f3667178a",
+      "urlToImage": "https://cdn.biztoc.com/7bdb2d0f3667178a_s.webp",
+      "publishedAt": "2026-12-01T10:50:23Z",
+      "content": "Sunrise Robotics, a Slovenia-based industrial robotics startup, has raised $40m in a Series A funding round as it looks to help manufacturers address future labour shortages across Europe.Sunrise Rob… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "description": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end. The export controls could make it more difficult for foreign customers to access China’s unparalleled robotics supply c…",
+      "url": "https://biztoc.com/x/61178203e94b9209",
+      "urlToImage": "https://cdn.biztoc.com/61178203e94b9209_s.webp",
+      "publishedAt": "2026-12-01T10:38:40Z",
+      "content": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by years end. The export controls could make it more difficult for foreign… [+153 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": null,
+      "title": "USB2Shell: Über Kernel-Lücke lassen sich Linux-Systeme per USB-Stick kapern",
+      "description": "Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme erhalten. Eine vorherige Anmeldung ist nicht erforderlich. (Sicherheitslücke, Speichermedien)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fusb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html&referer=https%3A%2F%2Ft.co%2F5faf078e49",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T10:22:01Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "UK Departure Boards gives trainspotters a reason to look up",
+      "description": "A free firmware update lets UK Departure Boards' home displays show aircraft overhead as well as trains and buses.\nTracking aircraft from home using ADS-B (Automatic Dependent Surveillance–Broadcast) is nothing new. Equipped aircraft broadcast their identity,…",
+      "url": "https://biztoc.com/x/5c5f98c955579a12",
+      "urlToImage": "https://cdn.biztoc.com/5c5f98c955579a12_s.webp",
+      "publishedAt": "2026-12-01T10:21:32Z",
+      "content": "A free firmware update lets UK Departure Boards' home displays show aircraft overhead as well as trains and buses.Tracking aircraft from home using ADS-B (Automatic Dependent SurveillanceBroadcast) i… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": "Rory Kelleher",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "description": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning…",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "urlToImage": "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
+      "publishedAt": "2026-12-01T10:00:26Z",
+      "content": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. \r\nBeing showcased at GTC Washington, D.C… [+6321 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aps.org"
+      },
+      "author": "Kevin Wolz, Elyas Farah, Robert Reischke, David Alonso, Andrina Nicola",
+      "title": "Analytical covariances for catalog-based pseudo-${C}_{ℓ}$s",
+      "description": "Multiple cosmological observables, such as the galaxy overdensity or cosmic shear, consist of fields sampled at the discrete positions of astrophysical sources. Recent work has presented methods to estimate the angular power spectra of such fields, avoiding t…",
+      "url": "https://link.aps.org/doi/10.1103/71zr-t6zl",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "content": "Multiple cosmological observables, such as the galaxy overdensity or cosmic shear, consist of fields sampled at the discrete positions of astrophysical sources. Recent work has presented methods to e… [+1227 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": null,
+      "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+      "description": "News Summary: NVIDIA and energy leaders advance grid flexibility with the NVIDIA DSX AI Factory Platform, helping AI factories adjust power demand to grid conditions, while new NVIDIA software ...",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+      "urlToImage": "https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_ad979ad6-2f5d-42c7-8069-42a7a0628261-prv.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "content": "News Summary:\r\n<ul><li>NVIDIA and energy leaders advance grid flexibility with the NVIDIA DSX AI Factory Platform, helping AI factories adjust power demand to grid conditions, while new NVIDIA softwa… [+10077 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": null,
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "description": "News Summary: NVIDIA today announced new open models and tools to advance U.S. technology leadership across virtually every domain, including enterprise platforms, financial services, robotics, autonomous vehicles and healthcare.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "urlToImage": "https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_1dca3b34-ef04-401b-9c1d-1c06b4f4ae50-prv.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "content": "News Summary:\r\n<ul><li>NVIDIA Nemotron 4 Super delivers the highest efficiency in its class to generate tokens 5x faster with frontier accuracy for agentic tasks, including coding and enterprise know… [+12274 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "UK Departure Boards gives trainspotters a reason to look up",
+      "description": "Free firmware update adds aircraft tracking, while airport listings and larger radar displays cost extra",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186922945",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T09:32:51Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gossiplankanews.com"
+      },
+      "author": "Unknown",
+      "title": "A 26-year-old young man dies from cyanide poisoning after overconsuming apricot kernels.",
+      "description": "A coroner has emphasized that warning labels must be mandatorily displayed on apricot kernel products, following the death of a 26-year-old man from cyanide poisoning after consuming an excessive amount of apricot kernels.\r\n<!--gossip-below-article-Rs--> (ads…",
+      "url": "https://english.gossiplankanews.com/2026/12/a-26-year-old-young-man-dies-from.html",
+      "urlToImage": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vH8kI1P4RUEKAmTBmn-B7PICv67cBRmGwhyD_6kntRvlG0qMp3x3oap19AKlzEkuVCuPq4_Bi3HPTY-Wr9IKO7Q5pP2uofj0d6n5ohNpmxZujkiim9e9KywfSPZ679c6Y4GZ9ILkojrtkWD9f-5lzMtjFw1zZn9UlsBfY=w1200-h675-p-k-no-nu",
+      "publishedAt": "2026-12-01T09:30:13Z",
+      "content": "A coroner has emphasized that warning labels must be mandatorily displayed on apricot kernel products, following the death of a 26-year-old man from cyanide poisoning after consuming an excessive amo… [+2134 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Richard Speed",
+      "title": "UK Departure Boards gives trainspotters a reason to look up",
+      "description": "Free firmware update adds aircraft tracking, while airport listings and larger radar displays cost extra",
+      "url": "https://www.theregister.com/offbeat/2026/12/01/uk-departure-boards-gives-trainspotters-a-reason-to-look-up/5313342",
+      "urlToImage": "https://image.theregister.com/?imageId=5313362&width=1200",
+      "publishedAt": "2026-12-01T09:30:00Z",
+      "content": "A free firmware update lets UK Departure Boards' home displays show aircraft overhead as well as trains and buses.\r\nTracking aircraft from home using ADS-B (Automatic Dependent SurveillanceBroadcast)… [+2294 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Building Spatial Intelligence Infrastructure: How XGRIDS 3DGS Solutions Power BizzTech's Urban Digital Twin with Dell Computing",
+      "description": "Bringing real-world environments into urban simulation, XGRIDS connects spatial capture with NVIDIA simulation and Dell computing in BizzTech's Freedom Square digital twin, showing how high-fidelity spatial data can inform smarter urban planning and operation…",
+      "url": "https://biztoc.com/x/c27bd426fbb8192f",
+      "urlToImage": "https://cdn.biztoc.com/c27bd426fbb8192f_s.webp",
+      "publishedAt": "2026-12-01T09:22:30Z",
+      "content": "Bringing real-world environments into urban simulation, XGRIDS connects spatial capture with NVIDIA simulation and Dell computing in BizzTech's Freedom Square digital twin, showing how high-fidelity … [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": null,
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "description": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â whether in the form of identification of vulnerabilities in the Linux kernel[1], discovery of new e…",
+      "url": "https://isc.sans.edu/diary/33562",
+      "urlToImage": "https://isc.sans.edu/images/logos/isc/large.png",
+      "publishedAt": "2026-12-01T08:46:04Z",
+      "content": "Over the past couple of months, we’ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers – whether in the form of identification of vuln… [+6605 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "prisoninmate",
+      "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
+      "description": "9to5Linux reports on the last Linux 5.x kernels reaching EOL: Linux kernel 5.10 and 5.15, the last of the Linux 5.x kernel series, have now reached the end of their supported life, as announced earlier on the Linux kernel mailing list by kernel developer Greg…",
+      "url": "https://slashdot.org/submission/17352677/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:27:44Z",
+      "content": "9to5Linux reports on the last Linux 5.x kernels reaching EOL: Linux kernel 5.10 and 5.15, the last of the Linux 5.x kernel series, have now reached the end of their supported life, as announced earli… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Phpdeveloper.org"
+      },
+      "author": "byChris Cornutt",
+      "title": "Community News: Latest PECL Releases (12.01.2026)",
+      "description": "Latest PECL Releases:<ul><li>gRPC 1.86.0\n- gRPC Core 1.86.0 update\r\n\n<li>event 4.0.0\n - Discontinued support for PHP 5 and 7: PHP 8.1 or later is required. The sources moved from the php8/ subdirectory to the package root; use an older release for PHP 5 and 7…",
+      "url": "http://www.phpdeveloper.org/news/27880",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:05:27Z",
+      "content": "redis 6.4.0RC2--- Sponsors ---\r\nA-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BV\r\nAvtandil Kikabidze - https://github.com/akalongman\r\nBoring Observability - https://github.com… [+1213 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI operating system for installers Reonic raises €40M",
+      "description": "Reonic, a Berlin-based startup that uses AI to help solar and heat pump installers prepare quotes, design systems and manage projects, says it has raised more than €40m in a Series B round.\nReonic sells software to companies that install solar panels, batteri…",
+      "url": "https://biztoc.com/x/f951b43a7c3b51b7",
+      "urlToImage": "https://cdn.biztoc.com/f951b43a7c3b51b7_s.webp",
+      "publishedAt": "2026-12-01T07:34:28Z",
+      "content": "Reonic, a Berlin-based startup that uses AI to help solar and heat pump installers prepare quotes, design systems and manage projects, says it has raised more than 40m in a Series B round.Reonic sell… [+132 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Xpeng considers selling its own chip to rivals",
+      "description": "Chinese electric vehicle maker Xpeng Co-President Brian Gu (pictured) stated that the company is considering offering its self-developed chip to rivals in the automotive and robotics industries, stres...",
+      "url": "https://biztoc.com/x/12458ed298f2d762",
+      "urlToImage": "https://cdn.biztoc.com/12458ed298f2d762_s.webp",
+      "publishedAt": "2026-12-01T07:34:27Z",
+      "content": "Chinese electric vehicle maker Xpeng Co-President Brian Gu (pictured) stated that the company is considering offering its self-developed chip to rivals in the automotive and robotics industries, stre… [+69 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "China tightens grip on robotics, restricts exports of heavy humanoid robots and training software",
+      "description": "On December 29, China's Commerce Ministry will implement new regulations to restrict exports of advanced humanoid robots designed for extreme environments or specific weight limits. Companies will need to obtain export licenses for affected robots and associa…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/china-tightens-grip-on-robotics-restricts-exports-of-heavy-humanoid-robots-and-training-software/articleshow/136318384.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136318802/136318802.jpg",
+      "publishedAt": "2026-12-01T07:34:09Z",
+      "content": "China will begin restricting exports of very large and powerful humanoid robots, along with specialised robotics technology and software, starting December 29, according to a joint announcement issue… [+2183 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "Volvo正在訓練一批新員工　不怕苦不會累、還不會摸魚當薪水小偷",
+      "description": "Volvo汽車宣布在比利時根特工廠導入Hexagon Robotics打造的人形機器人Aeon，展開人機協同作業測試。身高165公分的Aeon具備攝影機、感測器與模仿學習技術，初期將協助搬運與定位零件，減輕員工體力負擔。Volvo預計2027年上半年擴大試點，並在同年中期讓機器人正式投入產線，開啟智慧製造新紀元。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_158e4f7c-412d-4a88-adfc-7e988146e73f",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T07:05:00Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Sherri Wang",
+      "title": "LG sees growing demand for robotics chips",
+      "description": "LG Electronics expects growing demand for chips used in computing, sensing, motor control and connectivity as it expands its physical AI efforts through robotics platforms, AI models and factory-floor applications. South Korean AI developer Maum AI said compe…",
+      "url": "https://www.digitimes.com/news/a20261201PD210/chips-demand-lg-electronics-bandwidth-data.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261201PD210_files/2_b.jpg",
+      "publishedAt": "2026-12-01T06:38:12Z",
+      "content": "LG Electronics expects growing demand for chips used in computing, sensing, motor control and connectivity as it expands its physical AI efforts through robotics platforms, AI models and factory-floo… [+16 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+      "description": "Every car Xpeng sells now runs on chips the company developed itself, its president told CNBC, as the Chinese EV maker looks to offer the technology to rivals in the automotive and robotics businesses.\nIt comes as Xpeng seeks to turn the technology developed …",
+      "url": "https://biztoc.com/x/2775d8a6027729da",
+      "urlToImage": "https://cdn.biztoc.com/2775d8a6027729da_s.webp",
+      "publishedAt": "2026-12-01T06:03:33Z",
+      "content": "Every car Xpeng sells now runs on chips the company developed itself, its president told CNBC, as the Chinese EV maker looks to offer the technology to rivals in the automotive and robotics businesse… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Arjun Kharpal",
+      "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+      "description": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies.",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108195427-1757328127126-Xpeng_Robot_with_Car.jpg?v=1757328442&w=1200&h=675",
+      "publishedAt": "2026-12-01T06:00:01Z",
+      "content": "Every car Xpeng sells now runs on chips the company developed itself, its president told CNBC, as the Chinese EV maker looks to offer the technology to rivals in the automotive and robotics businesse… [+3321 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Hong Kong is still ‘catching up’ to the U.S. on commercializing university research, says one of the city’s top medical professors",
+      "description": "In September, Medtronic invested about $700 million in Cornerstone Robotics, a surgical-robotics company that spun out of the Chinese University of Hong Kong (CUHK) and builds its machines in Shenzhen. Medtronic’s investment gives the global medtech firm righ…",
+      "url": "https://biztoc.com/x/0af3f72c6ff397fb",
+      "urlToImage": "https://cdn.biztoc.com/0af3f72c6ff397fb_s.webp",
+      "publishedAt": "2026-12-01T05:48:13Z",
+      "content": "In September, Medtronic invested about $700 million in Cornerstone Robotics, a surgical-robotics company that spun out of the Chinese University of Hong Kong (CUHK) and builds its machines in Shenzhe… [+132 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "CU4",
+      "title": "K4 Subject: K4 (D01100, B00E, FW 4.1.0)  \"not signed by an authorized developer\" persis",
+      "description": "Device: Kindle 4 non-touch, D01100, serial prefix B00E, firmware 4.1.0. Jailbreak: kindle-k4-jailbreak-1.8.N-r18977 (diags method, completed, home screen normal).\n\nInstalled, in this order, each confirmed consumed via \"Update Your Kindle\" + full cold boot (~3…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=29902ef1834aa896fe4d317fe8692dc3&p=4625904#post4625904",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T05:40:56Z",
+      "content": "Device: Kindle 4 non-touch, D01100, serial prefix B00E, firmware 4.1.0. Jailbreak: kindle-k4-jailbreak-1.8.N-r18977 (diags method, completed, home screen normal).Installed, in this order, each confir… [+832 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sonyalpharumors.com"
+      },
+      "author": "AndreaMobile",
+      "title": "Camera hacks news: Sony FX30 records 5.7K open gate and Sony FX2 reaches 6.5K at 25p",
+      "description": "Every day we have some major development in the hacking community. Here is today’s roundup: Sony FX30 records 5.7K open gate in both NTSC and PAL. 30 November · Community-tested. An FX30 on firmware 6.01 recorded 5760 × 3840 at 23.98p for 5 minutes 5 seconds …",
+      "url": "https://www.sonyalpharumors.com/camera-hacks-news-sony-fx30-records-5-7k-open-gate-and-sony-fx2-reaches-6-5k-at-25p/",
+      "urlToImage": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-06.34.18.png",
+      "publishedAt": "2026-12-01T05:37:06Z",
+      "content": "Disclaimer: SonyAlphaRumors has no affiliation with any of the equipment manufacturers mentioned on this site. Please visit their official websites by typing the specific brand name and adding .com a… [+804 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Levi Li",
+      "title": "Huawei-rooted OpenHarmony wants to be Android of robots; RoboOH 2.0, M-Robots test ROS's grip",
+      "description": "China's robotics race is moving from humanoid hardware and components to operating systems and cross-device collaboration. On November 28, the 2026 OpenHarmony Technology Conference in Nanjing released RoboOH 2.0, which the OpenHarmony community calls the fir…",
+      "url": "https://www.digitimes.com/news/a20261201VL208/huawei-openharmony-robot-operating-system.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261201VL208_files/2_b.jpg",
+      "publishedAt": "2026-12-01T04:19:38Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Jon Martindale",
+      "title": "Game-Stuttering Problem Traced to Gigabyte GPU's RGB Lighting Controls",
+      "description": "Gigabyte has reportedly fired the team responsible for this weird bug.\nA Gigabyte GPU owner has traced in-game stuttering to the GPU's RGB lighting microcontroller. Due to a conflict with the Nvidia driver, every time the lighting changed, game performance gl…",
+      "url": "https://me.pcmag.com/en/graphics-cards/38731/game-stuttering-problem-traced-to-gigabyte-gpus-rgb-lighting-controls",
+      "urlToImage": "https://sm.pcmag.com/pcmag_me/news/g/game-stutt/game-stuttering-problem-traced-to-gigabyte-gpus-rgb-lighting_2xy8.jpg",
+      "publishedAt": "2026-12-01T03:52:57Z",
+      "content": "A Gigabyte GPU owner has traced in-game stuttering to the GPU's RGB lighting microcontroller. Due to a conflict with the Nvidia driver, every time the lighting changed, game performance glitched. The… [+2881 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hkcert.org"
+      },
+      "author": null,
+      "title": "Ubuntu Linux Kernel Multiple Vulnerabilities",
+      "description": "Multiple vulnerabilities were identified in Ubuntu Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, r",
+      "url": "https://www.hkcert.org/security-bulletin/ubuntu-linux-kernel-multiple-vulnerabilities_20261201",
+      "urlToImage": "https://www.hkcert.org/f/bulletin_type/100001/1200c630/og-image-operation-systems-linux.jpg",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "content": "Multiple vulnerabilities were identified in Ubuntu Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security… [+121 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hkcert.org"
+      },
+      "author": null,
+      "title": "Debian Linux Kernel Multiple Vulnerabilities",
+      "description": "Multiple vulnerabilities were identified in Debian Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger remote code execution, denial of service condition, elevation of privilege and sensitive information disclosure on th",
+      "url": "https://www.hkcert.org/security-bulletin/debian-linux-kernel-multiple-vulnerabilities_20261201",
+      "urlToImage": "https://www.hkcert.org/f/bulletin_type/100001/1200c630/og-image-operation-systems-linux.jpg",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "content": "Details and application procedures for the “Community AI Security Scanning Programme”, coordinated by the Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT), will be announced at… [+58 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hkcert.org"
+      },
+      "author": null,
+      "title": "SUSE Linux Kernel Multiple Vulnerabilities",
+      "description": "Multiple vulnerabilities were identified in SUSE Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass and remote code execution on the targe",
+      "url": "https://www.hkcert.org/security-bulletin/suse-linux-kernel-multiple-vulnerabilities_20261201",
+      "urlToImage": "https://www.hkcert.org/f/bulletin_type/100001/1200c630/og-image-operation-systems-linux.jpg",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "content": "Details and application procedures for the “Community AI Security Scanning Programme”, coordinated by the Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT), will be announced at… [+58 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hkcert.org"
+      },
+      "author": null,
+      "title": "RedHat Linux Kernel Multiple Vulnerabilities",
+      "description": "Multiple vulnerabilities were identified in Red Hat Enterprise Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information d",
+      "url": "https://www.hkcert.org/security-bulletin/redhat-linux-kernel-multiple-vulnerabilities_20261201",
+      "urlToImage": "https://www.hkcert.org/f/bulletin_type/100001/1200c630/og-image-operation-systems-linux.jpg",
+      "publishedAt": "2026-12-01T02:51:15Z",
+      "content": "Multiple vulnerabilities were identified in Red Hat Enterprise Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privile… [+114 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Vietnam's Geleximco pushes into cars, chips and robots with Chery",
+      "description": "Automobiles\nVietnam's Geleximco pushes into cars, chips and robots with Chery\nSales target jumps nearly sevenfold to 80,000 vehicles in 2027 as local production ramps up\nExecutives attend the groundbreaking ceremony for Geleximco and Chery's semiconductor and…",
+      "url": "https://biztoc.com/x/05266f915ab56b3d",
+      "urlToImage": "https://cdn.biztoc.com/05266f915ab56b3d_s.webp",
+      "publishedAt": "2026-12-01T02:46:05Z",
+      "content": "AutomobilesVietnam's Geleximco pushes into cars, chips and robots with CherySales target jumps nearly sevenfold to 80,000 vehicles in 2027 as local production ramps upExecutives attend the groundbrea… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "南非克魯格國家公園無人機結合AI 打造生態數位孿生",
+      "description": "（中央社記者李依璇約翰尼斯堡30日專電）南非知名的克魯格國家公園（Kruger National Park）展開一項全球規模最大的生態空中調查，運用無人機拍攝並以AI分析辨識公園內動物與自然環境，建立「數位孿生」（digital twin）模型，也讓保育人員未來能透過數據追蹤生態變化。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a8346007-b272-46c2-9f2d-c249a01677d2",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T00:43:30Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Mitko",
+      "title": "Announcing Red Hat Enterprise Linux for Amazon EKS: The container-native approach to node management",
+      "description": "For many organizations, Red Hat Enterprise Linux serves as the foundational and reliable operating system (OS) standard across the enterprise. As container adoption accelerates and teams increasingly build their self-managed platforms on Amazon Elastic Kubern…",
+      "url": "https://www.redhat.com/en/blog/introducing-red-hat-enterprise-linux-amazon-eks-container-native-approach-node-management",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-default-pattern-teal.png",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "content": "For many organizations, Red Hat Enterprise Linux serves as the foundational and reliable operating system (OS) standard across the enterprise. As container adoption accelerates and teams increasingly… [+10858 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-11-30",
+      "description": "The 10 highest-rated articles on\nHacker News\non November 30, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nIf you want failover to work well, use it often\n(comments)\n</li>\n<li>\nAnthropic has made a major breakthrough in theoret…",
+      "url": "https://www.daemonology.net/hn-daily/2026-11-30.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non November 30, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    }
+  ]
+}

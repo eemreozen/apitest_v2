@@ -1,0 +1,58 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 13,
+  "articles": [
+    {
+      "id": "a0988865e38c84af2f8646d0ed057ac2",
+      "title": "Mid Day Bell: Sensex Outpaces Nifty as IT Gains Offset Textile Drag",
+      "description": "Sensex jumped 485.15 points to 83,852.52, significantly outperforming Nifty's marginal gain to 25,697.35. IT stocks provided crucial support with a 0.42% average rise, while Textiles lagged sharply with a 1.10% decline. Peninsula Land highlighted strong project uptake in Alibaug, signaling robust real estate demand outside Mumbai. Pharma player Gennex Laboratories secured key WHO-GMP certifications, boosting regulatory credibility for its APIs.",
+      "content": "Sensex surged 485.15 points to 83,852.52, outpacing Nifty’s modest 48.85-point rise to 25,697.35. Mixed sector performance defined the midday session.\nMarket Overview\nThe broader market sentiment remained cautiously bullish at noon. The BSE Sensex de... [5997 chars]",
+      "url": "https://scanx.trade/stock-market-news/markets/market-today-mid-bell-update-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-04-12-2026/57911459",
+      "image": "https://news-images.dhan.co/bells-images/Afternoon2.png",
+      "publishedAt": "2026-12-04T06:31:01Z",
+      "lang": "en",
+      "source": {
+        "id": "f746366686e467440a63dd26dbb72053",
+        "name": "scanx.trade",
+        "url": "https://scanx.trade",
+        "country": "in"
+      }
+    },
+    {
+      "id": "29159b4451faefcce975045f8f8ea7b9",
+      "title": "MediaPlus Digital Malaysia Launches Generative Engine Optimisation Service to Help Malaysian Businesses Appear in AI Search Answers",
+      "description": "Miri-based agency adds GEO to its SEO, Google Ads and web development services as more Malaysian consumers turn to AI assistants for recommendations",
+      "content": "Miri-based agency adds GEO to its SEO, Google Ads and web development services as more Malaysian consumers turn to AI assistants for recommendations\nMIRI, MALAYSIA - Media OutReach Newswire - 4 December 2026 - MediaPlus Digital Sdn Bhd, a digital mar... [2347 chars]",
+      "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/media-outreach-newswire/mediaplus-digital-malaysia-launches-generative-engine-optimisation-service-to-help-malaysian-businesses-appear-in-ai-search-answers/2483534",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1336166.jpg",
+      "publishedAt": "2026-12-04T01:42:25Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "54c5257cd7ec02ef55398b749389b7ca",
+      "title": "K-Pop Label SM Entertainment Acquires STAYC Agency & More Music Deals",
+      "description": "K-pop label SM Entertainment acquired STAYC's agency High Up Entertainment and more music deals, including DistroKid's API pact with [untitled].",
+      "content": "Quest Events, a portfolio company of private equity firm Third Space Partners, acquired Musical Chairs, which provides “backstage environments, artist hospitality and staffing services for live music, concert touring and major entertainment and sport... [3571 chars]",
+      "url": "https://www.billboard.com/lists/k-pop-sm-entertainment-acquires-stayc-label-music-deals/",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/STAYC-The-Circle-Chart-Music-Awards-2024-1800.jpg?w=1024",
+      "publishedAt": "2026-12-04T00:24:21Z",
+      "lang": "en",
+      "source": {
+        "id": "5cfd646fbad1ee4fa352342ad739c263",
+        "name": "Billboard",
+        "url": "https://www.billboard.com",
+        "country": "us"
+      }
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "status": "ok",
+  "totalResults": 58,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "description": "OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabilities were disclose…",
+      "url": "https://biztoc.com/x/1a74e7729dd5bb2b",
+      "urlToImage": "https://cdn.biztoc.com/1a74e7729dd5bb2b_s.webp",
+      "publishedAt": "2026-12-04T23:32:11Z",
+      "content": "OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks be… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Outdoor Life"
+      },
+      "author": "Michael Dickerson",
+      "title": "Bear Attacks Have Spiked and Bear Spray Often Fails, According to This New Database",
+      "description": "An OL contributor built his own database for bear attacks and it turned out that 2026 was an exceptionally bad year.",
+      "url": "https://www.outdoorlife.com/survival/bear-attacks-surge-in-2026/",
+      "urlToImage": "https://www.outdoorlife.com/wp-content/uploads/2024/07/bc_man_punches_grizzly_bear.jpeg?w=1200",
+      "publishedAt": "2026-12-04T23:00:29Z",
+      "content": "Earlier this year, when a few wildlife managers warned that 2026 might be a bad year for bear-human conflict, I noticed a corresponding uptick in media reports of bear attacks. I tried to research nu… [+15692 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sqlkitty.com"
+      },
+      "author": "hellosqlkitty",
+      "title": "Terraform Aurora PostgreSQL on Free Tier",
+      "description": "I wanted to create an Amazon Aurora PostgreSQL database on AWS using Terraform. The goal was to automate the infrastructure deployment and connect to the database using pgAdmin or...\nThe post Terraform Aurora PostgreSQL on Free Tier appeared first on SQLServe…",
+      "url": "https://sqlkitty.com/terraform-aurora-postgresql-on-free-tier/",
+      "urlToImage": "https://sqlkitty.com/wp-content/uploads/2026/11/cidl-q1_uoi-1024x683.jpg",
+      "publishedAt": "2026-12-04T22:23:53Z",
+      "content": "Photo by Jonny Gios on Unsplash\r\nI wanted to create an Amazon Aurora PostgreSQL database on AWS using Terraform. The goal was to automate the infrastructure deployment and connect to the database usi… [+2294 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Superdurable.io"
+      },
+      "author": "qlong-seattle",
+      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "description": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it last month, then a few companies using it production now and gave us really good feedback.https://github.com/superdurable/dexIt's zero d…",
+      "url": "https://superdurable.io/",
+      "urlToImage": "https://superdurable.io/og-731efd27.png",
+      "publishedAt": "2026-12-04T21:39:40Z",
+      "content": "My team was among the first engineering teams at Indeed to adopt Indeed Workflow (iWF) [the predecessor of Dex]. At the time, we were building a refund system, one of the most business-critical syste… [+115 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "sebastianmusial",
+      "title": "Show HN: Askdare, the Next.js successor to our Assistants API chatbot library",
+      "description": "Dare to ask. An AI chat for any website, served by your Next.js app on the official OpenAI SDK: one route, one script tag, no database. - boldare/askdare",
+      "url": "https://github.com/boldare/askdare",
+      "urlToImage": "https://opengraph.githubassets.com/53a5efccc30e82bea224793e74674b8e539ec8023968f096f8ba3798de78a055/boldare/askdare",
+      "publishedAt": "2026-12-04T21:05:43Z",
+      "content": "An AI chatbot for any website, served by your Next.js app on the official OpenAI SDK.One route, one script tag, no database required.\r\nLive demo ·\r\n Deploy in 5 minutes ·\r\n Documentation ·\r\n npm ·\r\n … [+7341 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Why Amazon Is Helping ClickHouse CEO Aaron Katz Compete With Its Own Database",
+      "description": "ClickHouse co-founder and CEO Aaron Katz has persuaded Amazon Web Services (AWS) to help pay for customers to try his database. One of the products they could leave behind is Amazon’s own data warehouse, Redshift.\nOn Nov. 23, ClickHouse announced a five-year …",
+      "url": "https://biztoc.com/x/8d8b7fa2673560f8",
+      "urlToImage": "https://cdn.biztoc.com/8d8b7fa2673560f8_s.webp",
+      "publishedAt": "2026-12-04T20:29:37Z",
+      "content": "ClickHouse co-founder and CEO Aaron Katz has persuaded Amazon Web Services (AWS) to help pay for customers to try his database. One of the products they could leave behind is Amazons own data warehou… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Observer"
+      },
+      "author": "Tim Keary",
+      "title": "Why Amazon Is Helping ClickHouse CEO Aaron Katz Compete With Its Own Database",
+      "description": "One Redshift customer found ClickHouse at Amazon’s own conference. Its experience helps explain why AWS is offering Aaron Katz more money to help customers switch.",
+      "url": "https://observer.com/2026/12/clickhouse-ceo-aaron-katz-aws-redshift-ai-agents/",
+      "urlToImage": "https://observer.com/wp-content/uploads/sites/2/2026/12/clickhouse-founders.jpg?quality=80",
+      "publishedAt": "2026-12-04T19:19:40Z",
+      "content": "ClickHouse CEO Aaron Katz, center, with his co-founders. Customers who choose their database can still buy storage and computing power from Amazon. Courtesy of ClickHouse\r\nClickHouse co-founder and C… [+3258 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Sindhu Kannan",
+      "title": "The fingerprint never forgets",
+      "description": "NAFIS national fingerprint database is boosting crime detection in Tamil Nadu, linking old cases across states; 1,433 cases identified in 2025-26.",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/the-fingerprint-never-forgets/articleshow/136463512.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136463511/136463511.jpg",
+      "publishedAt": "2026-12-04T18:27:37Z",
+      "content": "Follow Us On Social Media\r\nVan Hollen Silences Jensen Huang With $25 Million Trump Question: Were You At Mar-a-Lago?Russell Brand's 10.5-Year Jail Term Faces Fresh Challenge As Comedian Appeals Convi… [+3961 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "David Meyer, Robert Saxby",
+      "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+      "description": "* Partners are using Lakebase branching to build and test AI agents against real production data on Azure Databricks, without asking customers for production access.\r\n* Lakebase is a transactional database (Postgres) that keeps its data in the lake, so a copy…",
+      "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Blog-How-partners-use-Lakebase-branching-on-Azure-Databricks-OG-1200x628-2x.png",
+      "publishedAt": "2026-12-04T18:00:00Z",
+      "content": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data, without asking for production access. On Azure Databricks, a developer or AI coding agent can create a… [+11125 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "SQLPro Studio 2026.331",
+      "description": "SQLPro Studio is the premium database management tool for Postgres, MySQL, Microsoft Management Studio and Oracle databases. Features Intellisense/SQL auto-completion Syntax highlighting with customizable themes (including dark) Tab-based interface for an opt…",
+      "url": "https://post.rlsbb.cc/sqlpro-studio-2026-331/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:40:07Z",
+      "content": "SQLPro Studio is the premium database management tool for Postgres, MySQL, Microsoft Management Studio and Oracle databases. \r\nFeatures\r\n<ul><li>Intellisense/SQL auto-completion</li><li>Syntax highli… [+721 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Syncovery Premium 12.11.3.120",
+      "description": "Description: Create your first sync or backup job step by step, with explanations of the main settings you need to make. Each job (or profile) works with two paths – source and destination, or just the left and right path (since profiles can be 2-way copy tas…",
+      "url": "https://post.rlsbb.cc/syncovery-premium-12-11-3-120/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:28:31Z",
+      "content": "Description: Create your first sync or backup job step by step, with explanations of the main settings you need to make. Each job (or profile) works with two paths source and destination, or just the… [+3514 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "R-Studio 9.5 Build 191877 + WinPE",
+      "description": "Description: Disk Recovery Software and Hard Drive Recovery tool. Empowered by the new unique data recovery technologies, R-STUDIO is the most comprehensive data recovery solution for recovery files from NTFS, NTFS5, ReFS, FAT12/16/32, exFAT, HFS/HFS+ and APF…",
+      "url": "https://post.rlsbb.cc/r-studio-9-5-build-191877-winpe/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:27:21Z",
+      "content": "Description: Disk Recovery Software and Hard Drive Recovery tool. Empowered by the new unique data recovery technologies, R-STUDIO is the most comprehensive data recovery solution for recovery files … [+3175 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Ashampoo Driver Updater 2.7.0",
+      "description": "Description: Now your computer can do more! Wrong or old drivers are the enemy of every computer system. Often, drivers are missing or hopelessly outdated. Ashampoo Driver Updater not only finds the best drivers but also installs them for you. Optimal perform…",
+      "url": "https://post.rlsbb.cc/ashampoo-driver-updater-2-7-0/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:25:02Z",
+      "content": "Description: Now your computer can do more! Wrong or old drivers are the enemy of every computer system. Often, drivers are missing or hopelessly outdated. Ashampoo Driver Updater not only finds the … [+2423 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bitdefender.com"
+      },
+      "author": null,
+      "title": "GravityZone Security Data Lake - Inquire & Demo",
+      "description": "Find out more about GravityZone Security Data Lake, how to use it, pricing and contracting information from our cybersecurity experts.",
+      "url": "https://www.bitdefender.com/en-kr/business/products/inquire/gravityzone-security-data-lake-inquire",
+      "urlToImage": "https://www.bitdefender.com/content/dam/bitdefender/splitter-homepage/generic_1.jpg",
+      "publishedAt": "2026-12-04T17:22:17Z",
+      "content": "I agree to receive marketing communications from Bitdefender.\r\nYou can unsubscribe from these communications at any time. For more information, please review our Privacy Policy."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Wing FTP Server Corporate 8.2.9",
+      "description": "Description: Wing FTP Server is an easy-to-use, secure, powerful, and free FTP server software for Windows, Linux, and Mac OS. It supports multiple file transfer protocols, including FTP, FTPS, HTTP, HTTPS, and SFTP, giving your clients flexibility in how the…",
+      "url": "https://post.rlsbb.cc/wing-ftp-server-corporate-8-2-9/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:20:43Z",
+      "content": "Description: Wing FTP Server is an easy-to-use, secure, powerful, and free FTP server software for Windows, Linux, and Mac OS. It supports multiple file transfer protocols, including FTP, FTPS, HTTP,… [+2310 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "HackRead"
+      },
+      "author": "Deeba Ahmed",
+      "title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
+      "description": "Woolworths confirms breach of a database holding about 14 million Australian customer and member records. The number affected is still being assessed.",
+      "url": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
+      "urlToImage": "https://hackread.com/wp-content/uploads/2026/12/woolworths-database-breach-14m-customer-records.jpg",
+      "publishedAt": "2026-12-04T15:45:17Z",
+      "content": "The Woolworths cyberattack comes amid security incidents at DoorDash, Monash IVF and other Australian businesses, raising concerns over exposed customer and patient information.\r\nAustralian businesse… [+4671 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "Where Kansas football’s Lance Leipold ranks in Big 12 coach salaries",
+      "description": "With the release of USA TODAY's annual database of FBS head coach salaries, where does KU football’s Lance Leipold fits in for the Big 12, and nationally?",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_2198dc84-1f96-4dd2-9653-2842b160366a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T15:43:45Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Schapira.dev"
+      },
+      "author": null,
+      "title": "In the Face of AI",
+      "description": "Your company offers content or services on the web or mobile. But (there’s always a “but”), your business metrics aren’t looking good. Users aren’t doing what you want them to do. Or not the way you want them to. How do you know what’s wrong? You need an anal…",
+      "url": "https://boris.schapira.dev/notes/2026-12-in-the-face-of-ai/",
+      "urlToImage": "https://res.cloudinary.com/borisschapira/image/fetch/e_blur:200,c_crop,ar_1200:600,b_white/e_grayscale/w_1200/b_rgb:0a69c7,o_20/w_1000,c_fit,l_text:PT%20Sans_86:In%20the%20Face%20of%20AI%0AThe%20Very%20Human%20Art%20of%20Useful%20Friction,x_2,y_-68,co_black,o_80/w_1000,c_fit,l_text:PT%20Sans_86:In%20the%20Face%20of%20AI%0AThe%20Very%20Human%20Art%20of%20Useful%20Friction,y_-70,co_white/l_text:PT%20Sans_50:@boostmarks@hachyderm.io,g_south_east,x_98,y_65,co_black,o_20/l_text:PT%20Sans_50:@boostmarks@hachyderm.io,g_south_east,x_100,y_67,co_white/c_fill,g_south_east,r_max,h_45,l_masto,w_45,x_750,y_60/c_scale,g_south_west,l_avataar,w_150,x_60,y_40/https://boris.schapira.dev/assets/images/category/web.jpg",
+      "publishedAt": "2026-12-04T15:00:00Z",
+      "content": "Your company offers content or services on the web or mobile. But (theres always a but), your business metrics arent looking good. Users arent doing what you want them to do. Or not the way you want … [+18603 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Polly Allcock",
+      "title": "New Anker compact desktop charger coming to the US",
+      "description": "The recently released Anker Capsule Desktop Charging Station (A120D) is on the way to the US. A device with the same model number, but referred to here as the EnergyDeck Charging Station, has been spotted in the FCC’s certification database.",
+      "url": "https://www.notebookcheck.net/New-Anker-compact-desktop-charger-coming-to-the-US.1467990.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anker-EnergyDeck-Charging-Station.jpg",
+      "publishedAt": "2026-12-04T14:59:00Z",
+      "content": "The Anker Capsule Desktop Charging Station has seemingly been confirmed for release in the US. This new product was recently released in China, where it is also referred to by the model number A120D.… [+1418 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Forrester.com"
+      },
+      "author": "Shylaja Nathan",
+      "title": "Oracle AI World 2026: Oracle Gives AI Agents The Business Context To Act.",
+      "description": "AI agents can access databases, documents, applications, and APIs. Just because an agent has access, does not mean the agent has understanding. To reason and act reliably, an agent must understand what business terms mean, how entities relate, which metric de…",
+      "url": "https://www.forrester.com/blogs/oracle-ai-world-2026-oracle-gives-ai-agents-the-business-context-to-act/",
+      "urlToImage": "https://go.forrester.com/wp-content/uploads/2022/03/FMK_FORR_GenericSocialImage_220314.jpg",
+      "publishedAt": "2026-12-04T14:18:28Z",
+      "content": "AI agents can access databases, documents, applications, and APIs. Just because an agent has access, does not mean the agent has understanding. To reason and act reliably, an agent must understand wh… [+5148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "daroc",
+      "title": "Security updates for Friday",
+      "description": "Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercu…",
+      "url": "https://lwn.net/Articles/1111598/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T14:15:12Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "K. Yeraldin Montoya-Llanos, David Pinto Arias, Jorge Eduardo Gómez-Meza, Cristian Eduardo Navarro",
+      "title": "Cost-effectiveness analysis of multiparametric-MRI plus MRI-targeted biopsy in prostate cancer screening compared to the standard single biopsy approach from the Colombian perspective",
+      "description": "Background In Colombia, prostate cancer (PCa) is the most prevalent cancer; the current screening strategy indicates the use of prostate-specific antigen (PSA) testing and digital rectal examination. In cases of abnormal results, the prostate biopsy is mandat…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364131",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364131.g004&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Citation: Montoya-Llanos KY, Pinto Arias D, Gómez-Meza JE, Navarro CE (2026) Cost-effectiveness analysis of multiparametric-MRI plus MRI-targeted biopsy in prostate cancer screening compared to the s… [+33090 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Eun Jeong Gong, Chang Seok Bang",
+      "title": "World models in gastrointestinal endoscopy and abdominal surgery: A protocol of systematic review",
+      "description": "Background Artificial intelligence (AI) in gastrointestinal (GI) endoscopy and abdominal surgery has, until recently, been dominated by discriminative models that map an observation to a label without modeling how the environment evolves under intervention. W…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363736",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363736.g001&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Introduction\r\nArtificial intelligence (AI) is increasingly integrated into gastrointestinal (GI) endoscopy and abdominal surgery. Computer-aided detection systems for colonic polyps and computer-aide… [+56299 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Assasahegn Tedla Tigabu Munye Aytenew Sintayehu Asnakew Getasew Legas Getnet Mihretie Beyene Kirubel Shiferaw Amsalu Belete Gashaw Mehiret Wubet Agmas Wasie Abate Birhanu Mengist Munie",
+      "title": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+      "description": "Introduction Caring for children and adolescents with mental and neurodevelopmental disorders places substantial emotional and psychological distress on caregivers, increasing their risk of depression. In Africa, numerous primary studies have examined the bur…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364373",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364373.g010&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Abstract\r\nIntroduction\r\nCaring for children and adolescents with mental and neurodevelopmental disorders places substantial emotional and psychological distress on caregivers, increasing their risk o… [+52881 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Jin Sothornwit, Suranut Charoensri, Dueanchonnee Sribenjalak, Chatlert Pongchaiyakul",
+      "title": "Epidemiology and mortality rate of myxedema coma in Thailand: Analysis using a national in-patient database",
+      "description": "Background Myxedema coma is a rare but life-threatening endocrine emergency, with limited epidemiologic data from Southeast Asia. This study evaluated its incidence, in-hospital mortality, and healthcare resource utilization in Thailand.   Methods This retros…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364252",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364252.g004&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Citation: Sothornwit J, Charoensri S, Sribenjalak D, Pongchaiyakul C (2026) Epidemiology and mortality rate of myxedema coma in Thailand: Analysis using a national in-patient database. PLoS One 21(12… [+24924 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Insurance Journal"
+      },
+      "author": null,
+      "title": "Woolworths Says 14 Million Australian Customers’ Data Exposed in Cyber Breach",
+      "description": "Australian supermarket chain Woolworths said on Friday cybercriminals gained access to a database comprising personal records of around half the country’s population, the latest in a string of global data breaches. The country’s top grocer said the hackers ac…",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm",
+      "urlToImage": "https://www.insurancejournal.com/app/uploads/2024/04/security-breach-concept-with-open-padlock-328964197-bigstock-scaled.jpg",
+      "publishedAt": "2026-12-04T13:57:31Z",
+      "content": "Australian supermarket chain Woolworths said on Friday cybercriminals gained access to a database comprising personal records of around half the country’s population, the latest in a string of global… [+2433 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Apple Newsroom"
+      },
+      "author": "xander_1024",
+      "title": "Show HN: Everglow – a private AI journal for iPhone that cites your own entries",
+      "description": "Everglow is a private AI journal for life in motion. Write about changing friendships, a new job, or the everyday moments you want to remember. Ask questions about your past entries and reflect with context from your own words.\n\nWRITE YOUR LIFE, IN YOUR WORDS…",
+      "url": "https://apps.apple.com/us/app/everglow-ai-journal-diary/id6775044981",
+      "urlToImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/36/b7/8336b781-6e77-3d81-c293-b116177a8947/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1200x630wa.png",
+      "publishedAt": "2026-12-04T13:06:58Z",
+      "content": "Bring your journal with you and a rebuilt map of your people.\r\nIMPORT FROM ANOTHER APP\r\n Move your journal into Everglow from a file, a folder of notes, a CSV or JSON export, a batch of screenshots (… [+1240 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cshlp.org"
+      },
+      "author": "Isaac W. Vock1,26",
+      "title": "The RNAdecayCafe atlas of RNA half-life estimates across multiple human cell lines",
+      "description": "RNA expression levels are partially determined by RNA stabilities. Long-lived RNAs accumulate to higher levels compared with rapidly degraded RNAs when transcribed at the same rate. The extent to which RNA decay contributes to differences in gene expression b…",
+      "url": "https://genome.cshlp.org/content/early/2026/12/04/gr282756126",
+      "urlToImage": "https://genome.cshlp.org/content/genome//.cover.gif",
+      "publishedAt": "2026-12-04T13:03:54Z",
+      "content": "RNA expression levels are partially determined by RNA stabilities. Long-lived RNAs accumulate to higher levels compared with rapidly degraded RNAs when transcribed at the same rate. The extent to whi… [+1195 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "FailMore",
+      "title": "Show HN: Venture News – HN for funding rounds",
+      "description": "Hi HN,I a SWE who like the ideas/business model side of things as much as engineering them. Because of that I'm always curious to find out which companies are getting funded. I wanted a HN-like website to keep track of that.I built https://venturenews.fyi to …",
+      "url": "https://news.ycombinator.com/item?id=50760036",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T12:46:55Z",
+      "content": "Hi HN,I a SWE who like the ideas/business model side of things as much as engineering them. Because of that I'm always curious to find out which companies are getting funded. I wanted a HN-like websi… [+768 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Red-gate.com"
+      },
+      "author": "Thomas Joos",
+      "title": "How to enable Entra-only authentication on Azure SQL without locking anyone out",
+      "description": "Enable Entra-only authentication on Azure SQL without lockouts. Tested steps for managed identities, Defender for SQL, auditing and private endpoints.…\nThe post How to enable Entra-only authentication on Azure SQL without locking anyone out appeared first on …",
+      "url": "https://www.red-gate.com/simple-talk/databases/azure-sql-entra-only-authentication-defender/",
+      "urlToImage": "https://www.red-gate.com/simple-talk/wp-content/uploads/2025/10/azuresimpletalk-scaled.jpg",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "content": "Microsoft Entra-only authentication for Azure SQL Database disables SQL authentication across the whole logical server, so only Microsoft Entra ID identities can sign in. \r\nThe logical server is the … [+46731 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Django-news.com"
+      },
+      "author": "Django News",
+      "title": "Issue 366: Meet the DSF's First Executive Director",
+      "description": "News\nWelcome Our Executive Director\nWe are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\nDjango security releases issued: 6.1.4, 6.0.11, and 5.2.20\nSeven security fixes, two of them rated high. A RasterField…",
+      "url": "https://django-news.com/archive/issue-366-meet-the-dsfs-first-executive-director/",
+      "urlToImage": "https://i.ytimg.com/vi/KQjNfEAWSao/maxresdefault.jpg",
+      "publishedAt": "2026-12-04T11:25:06Z",
+      "content": "News\r\nWe are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\r\nSeven security fixes, two of them rated high. A RasterField file write could enable rem… [+5571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Padar.ai"
+      },
+      "author": "mteoharov",
+      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+      "description": "Hi HN! For the past 3 months I've been building padar.ai - a collaborative product development ADE designed to cut the bottlenecks of developing products in the agentic era.I started it while working at appolica.com - a Bulgaria-based venture studio. We wante…",
+      "url": "https://www.padar.ai/",
+      "urlToImage": "https://www.padar.ai/social_preview_index_v4.png",
+      "publishedAt": "2026-12-04T11:16:33Z",
+      "content": "Padar is a shared workspace for coding agents. Your team can see what every agent is doing and jump in.\r\nNew workspaceCtrl+Shift+N\r\ncheckout-retry-backoffWorking · 3mAIMO\r\nstripe-webhook-idempotencyW… [+2857 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "ozehentleitner",
+      "title": "Show HN: Maity – Control center and sandboxed runner for coding agent fleets",
+      "description": "Maity is an open source software factory - a control center and sandboxed runner for coding agent fleets. You bring your own subscriptions and agents, connect them using one command and control via hierarchies, trust barriers and one central inbox. You can fi…",
+      "url": "https://github.com/oliver-zehentleitner/maity",
+      "urlToImage": "https://repository-images.githubusercontent.com/1428144474/c3008f39-955d-4f21-a890-fe585ab5e278",
+      "publishedAt": "2026-12-04T11:08:25Z",
+      "content": "English · Deutsch · Español · Français · Italiano · · · Nederlands · Português · \r\nYour coding agents, one team. Connect Claude Code, Codex, Antigravity or\r\nany agent you already run to one board and… [+7646 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "daffie",
+      "title": "PostgreSQL connections can now be configured to use SSL/TLS",
+      "description": "Change record status: \r\nPublished\r\nProject: \r\nDrupal core\r\nIntroduced in branch: \r\n12.1.x\r\nIntroduced in version: \r\n12.1.0\r\nIssue links: \r\nhttps://www.drupal.org/node/850600\r\nDescription: \r\nThe PostgreSQL driver now accepts four optional connection options th…",
+      "url": "https://www.drupal.org/node/3637156",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T10:22:29Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Muhammed Kayan",
+      "title": "HMD G13 Geekbench listing hints at an unexpected PureView comeback",
+      "description": "A previously unknown HMD smartphone has appeared in an online benchmark database. While the listing reveals some of its hardware specifications, an interesting detail hints at a possible return of a familiar brand.",
+      "url": "https://www.notebookcheck.net/HMD-G13-Geekbench-listing-hints-at-an-unexpected-PureView-comeback.1467915.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HMD-smartphone-featuring-a-circular-quad-camera-module-with-Schneider-Kreuznach-optics..webp",
+      "publishedAt": "2026-12-04T10:04:00Z",
+      "content": "HMD appears to be working on a new smartphone called the HMD G13. The unannounced device has shown up on Geekbench, revealing some of its key hardware specifications. However, the most interesting de… [+1277 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextbigwhat.com"
+      },
+      "author": "Editorial Team",
+      "title": "Salesforce unveils AI model for seamless voice command execution",
+      "description": "Salesforce's new AI model enables voice commands to directly execute tasks, enhancing user interaction and control over data processing.\nThe post Salesforce unveils AI model for seamless voice command execution appeared first on NextBigWhat.",
+      "url": "https://nextbigwhat.com/salesforce-unveils-ai-model-for-seamless-voice-command-execution/",
+      "urlToImage": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/11/nbw-fallback-1.jpg?fit=1600%2C900&ssl=1",
+      "publishedAt": "2026-12-04T09:28:59Z",
+      "content": "Salesforce's new AI model enables voice commands to directly execute tasks, enhancing user interaction and control over data processing."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sergiu Gatlan",
+      "title": "Woolworths discloses data breach affecting 14 million Australians",
+      "description": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Woolworths-store.jpg",
+      "publishedAt": "2026-12-04T08:38:40Z",
+      "content": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians.\r\nFo… [+2787 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Alina Dolgikh",
+      "title": "Kotlin Ecosystem Security Digest #1",
+      "description": "Welcome to the first Kotlin Ecosystem Security Digest. This issue covers security fixes in Kotlin 2.5.0, Ktor, kotlinx.serialization, and kotlinx-io. We’ve also included a critical SQL injection fix in Exposed and other earlier disclosures. Check the versions…",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/DSGN-28027-Blog-Social-Share-image-1280x720-1.png",
+      "publishedAt": "2026-12-04T08:31:16Z",
+      "content": "SecurityWelcome to the first Kotlin Ecosystem Security Digest. This issue covers security fixes in Kotlin 2.5.0, Ktor, kotlinx.serialization, and kotlinx-io. Weve also included a critical SQL injecti… [+3524 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "‘Without the person’s consent’: States push back on sharing from new Social Security database",
+      "description": "The Social Security Administration has set up a new database that gathers what it knows about everyone who has ever been issued a Social Security number, from yearly earnings and marriage history to the notes staff enter after you call.\nThe Client Data System…",
+      "url": "https://biztoc.com/x/707d560a42ddbac0",
+      "urlToImage": "https://cdn.biztoc.com/707d560a42ddbac0_s.webp",
+      "publishedAt": "2026-12-04T08:21:34Z",
+      "content": "The Social Security Administration has set up a new database that gathers what it knows about everyone who has ever been issued a Social Security number, from yearly earnings and marriage history to … [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Steef-Jan Wiggers",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "description": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a server…",
+      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/en/headerimage/generatedHeaderImage-1795956570083.jpg",
+      "publishedAt": "2026-12-04T08:13:00Z",
+      "content": "Microsoft recently made Azure HorizonDB generally available, providing teams a managed PostgreSQL-compatible database that separates compute from storage and runs vector search, hybrid retrieval, and… [+5767 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Jessica Gibson",
+      "title": "‘Without the person’s consent’: States push back on sharing from new Social Security database",
+      "description": "The new system covers everyone ever issued a Social Security number, from earnings to staff call notes. A rule letting DHS request records drew objections from 23 attorneys general.",
+      "url": "https://fortune.com/2026/12/04/social-security-client-data-system-dhs-attorneys-general/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1243802724.jpg",
+      "publishedAt": "2026-12-04T08:02:00Z",
+      "content": "The Social Security Administration has set up a new database that gathers what it knows about everyone who has ever been issued a Social Security number, from yearly earnings and marriage history to … [+5238 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Pratik Thakker",
+      "title": "Your AI Support Bot Closed the Conversation. Did It Solve the Problem?",
+      "description": "Measure AI support beyond closed conversations with a reopen-aware scorecard, a runnable SQL example, and checks for handoffs and missing identity.",
+      "url": "https://hackernoon.com/your-ai-support-bot-closed-the-conversation-did-it-solve-the-problem",
+      "urlToImage": "https://hackernoon.imgix.net/images/es1qhc6EsgXb4g3Z9mLgKDZ6tfS2-ta83bbk.png",
+      "publishedAt": "2026-12-04T07:21:58Z",
+      "content": "A customer asks how to change a delivery address. The AI shares an article, the conversation closes, and the dashboard records a favorable outcome. Two days later, the same customer emails because th… [+12537 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Investigate-europe.eu"
+      },
+      "author": "paulbradshaw",
+      "title": "Revealed: Europe’s data centre plans could hike electricity use tenfold, erasing renewable gains | Investigate Europe",
+      "description": "The new public accountability database and mapping project, produced in collaboration with the NGO Data for Good, environmental consultancy Hubblo and media outlets in 12 countries, documents for the first time detailed energy, water and emissions estimates f…",
+      "url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+      "urlToImage": "https://minio.cloud-storage--dbw6s88mlxz6.addon.code.run/uploads/Data%20centres%20map%20cover.gif",
+      "publishedAt": "2026-12-04T05:47:01Z",
+      "content": "AboutBlackoutBig Tech is selling a vision for a future fuelled by ubiquitous artificial intelligence, and Europes leaders have bought in wholesale. This investigation lifts the veil of secrecy hangin… [+44 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iTnews"
+      },
+      "author": "Ry Crozier",
+      "title": "Woolworths' group customer database breached",
+      "description": "Contains 14 million records.",
+      "url": "https://www.itnews.com.au/news/woolworths-group-customer-database-breached-630876",
+      "urlToImage": "https://i.nextmedia.com.au/News/crn-690-woolworths.jpg",
+      "publishedAt": "2026-12-04T05:22:24Z",
+      "content": "Woolworths is “rapidly investigating” unauthorised access to its group customer database, with the grocery giant locking down its loyalty app and website as an initial step.\r\nThe grocery giant reveal… [+1253 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Australian cyber breaches mount in 2026",
+      "description": "(Corrects date in the last entry to December 4)Dec 4 : Australia's Woolworths said on Friday that a cyber-security incident exposed a customer database containing 14 million member and customer records, including personal information.The breach is the latest …",
+      "url": "https://www.channelnewsasia.com/business/australian-cyber-breaches-mount-in-2026-6603826",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--edfQRXeF--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T044519Z_1_LYNXMPEMB3092_RTROPTP_3_CYBERSECURITY-PHP.JPG?itok=OyOcMPhZ",
+      "publishedAt": "2026-12-04T04:50:31Z",
+      "content": "(Corrects date in the last entry to December 4)\r\nDec 4 : Australia's Woolworths said on Friday that a cyber-security incident exposed a customer database containing 14 million member and customer rec… [+4429 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Woolworths' database with info on millions of customers hacked",
+      "description": "Australian supermarket giant Woolworths said on Friday that it's probing a cyber security incident after identifying \"unauthorized access by cyber criminals\" to a database that contains around 14 mill...",
+      "url": "https://biztoc.com/x/f630cd87bd96af16",
+      "urlToImage": "https://cdn.biztoc.com/f630cd87bd96af16_s.webp",
+      "publishedAt": "2026-12-04T04:34:53Z",
+      "content": "Australian supermarket giant Woolworths said on Friday that it's probing a cyber security incident after identifying \"unauthorized access by cyber criminals\" to a database that contains around 14 mil… [+69 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GSMArena.com"
+      },
+      "author": "Vlad",
+      "title": "Alleged OnePlus Turbo 7 appears on Geekbench, reveals its chipset",
+      "description": "A OnePlus phone with the model number PYN110 has appeared in the Geekbench online database today, and the device is being rumored to be the vanilla Turbo 7.\n\nThe phone actually appears in two Geekbench 7.1.0 runs, one scoring 1,145 in single-core and 3,725 in…",
+      "url": "https://www.gsmarena.com/alleged_oneplus_turbo_7_appears_on_geekbench_reveals_its_chipset-news-75760.php",
+      "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-turbo-7-geekbench/-1220x526/gsmarena_000.jpg",
+      "publishedAt": "2026-12-04T04:31:02Z",
+      "content": "A OnePlus phone with the model number PYN110 has appeared in the Geekbench online database today, and the device is being rumored to be the vanilla Turbo 7.\r\nThe phone actually appears in two Geekben… [+929 chars]"
+    },
+    {
+      "source": {
+        "id": "abc-news-au",
+        "name": "ABC News (AU)"
+      },
+      "author": "Ange Lavoipierre, Heidi Davoren",
+      "title": "Breaking: Woolworths database breached by cyber criminals",
+      "description": "Woolworths Group has announced that its database of 14 million customers has been breached by cyber criminals.",
+      "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+      "urlToImage": "https://live-production.wcms.abc-cdn.net.au/211a8595e0cd7bc5b7ff0501a934fab7?impolicy=wcms_crop_resize&cropH=1971&cropW=3504&xPos=0&yPos=183&width=862&height=485",
+      "publishedAt": "2026-12-04T04:20:18Z",
+      "content": "Woolworths Group has announced that its database of 14 million customers has been breached by cyber criminals.\r\nThe company, which owns and operates the Woolworths supermarket chain and Big W among o… [+1211 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Woolworths says cyber incident exposed database of 14 million member records",
+      "description": "Dec 4 : Australian supermarket chain Woolworths said on Friday a cybersecurity incident resulted in unauthorised access to a customer database holding about 14 million Australian member and customer records, with personal details accessed.The number of impact…",
+      "url": "https://www.channelnewsasia.com/business/woolworths-says-cyber-incident-exposed-database-14-million-member-records-6604176",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--1pa0dzl2--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T041010Z_1_LYNXMPEMB308A_RTROPTP_3_WOOLWORTHS-GROUP-CYBER.JPG?itok=9Kps0hbv",
+      "publishedAt": "2026-12-04T04:10:10Z",
+      "content": "Dec 4 : Australian supermarket chain Woolworths said on Friday a cybersecurity incident resulted in unauthorised access to a customer database holding about 14 million Australian member and customer … [+728 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Woolworths says 14 million Australian customers' data exposed in cyber breach",
+      "description": "Dec 4 : Supermarket chain Woolworths said on Friday cybercriminals gained access to a database comprising personal records of 14 million Australian customers, around half the country's population, the latest in a string of global data breaches.Australia has a…",
+      "url": "https://www.channelnewsasia.com/business/woolworths-says-14-million-australian-customers-data-exposed-in-cyber-breach-6604176",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--1pa0dzl2--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T041010Z_1_LYNXMPEMB308A_RTROPTP_3_WOOLWORTHS-GROUP-CYBER.JPG?itok=9Kps0hbv",
+      "publishedAt": "2026-12-04T04:10:10Z",
+      "content": "Dec 4 : Supermarket chain Woolworths said on Friday cybercriminals gained access to a database comprising personal records of 14 million Australian customers, around half the country's population, th… [+1674 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Minethatdata.com"
+      },
+      "author": "Unknown",
+      "title": "Personalization and Diminishing Returns",
+      "description": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "url": "https://blog.minethatdata.com/2026/12/personalization-and-diminishing-returns.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiDhhL0B3Bey3RWHF3c4nO2qoLsaboFp7Rre9W3zXDPQPWDA2Gwzgg3sCc8cSrqvYtejCxRliZpqpALiIoVolhWK8PRqyttmsUF0srsRlOsla145KhE5_U2ZJ_sEd0FxKu2RII8hoNqI9zQv2Js7IaQpS3_hgxVea2pPr1StoVT-EVsORhHHPIqA/w1200-h630-p-k-no-nu/image.png",
+      "publishedAt": "2026-12-04T03:10:00Z",
+      "content": "No, I'm not talking about an email campaign with the phrase \"Dear Kevin\". That's not personalization. It's something. It's better than nothing. But it isn't personalization.\r\nI'm talking about making… [+1131 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Taylor Incze, Sahar Khademioore, Alla Bengizi, Lawrence Mbuagbaw, Elizabeth Alvarez, Laura N. Anderson",
+      "title": "Prompt design in large language model health coaching chatbots: A scoping review",
+      "description": "Author summary AI chatbots are increasingly being explored to support health coaching, helping people manage their health and make behavior changes across areas such as mental health, physical activity, nutrition, and medication use. A key factor shaping how …",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001827",
+      "urlToImage": "https://journals.plos.org/digitalhealth/article/figure/image?id=10.1371/journal.pdig.0001827.g001&size=inline",
+      "publishedAt": "2026-12-04T02:27:50Z",
+      "content": "Introduction\r\nLarge language models (LLMs) are increasingly being used in healthcare. One emerging application is health coaching, defined as a patient-centered approach to supporting health behavior… [+29992 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dealnews.com"
+      },
+      "author": null,
+      "title": "The AI Engineer Course 2026: Complete AI Engineer Bootcamp at Udemy for $16 + digital delivery",
+      "description": "With promo code \"CP261202G1\", Udemy's The AI Engineer Course 2026 drops to $16, down from $100. The bootcamp starts from the basics with no prior experience required and runs about 30 hours, covering Python, language models, LangChain, and speech recognition.…",
+      "url": "https://www.dealnews.com/The-AI-Engineer-Course-2026-Complete-AI-Engineer-Bootcamp-at-Udemy-for-16-digital-delivery/22463078.html",
+      "urlToImage": "https://d.dlnws.com/64599/1796347871-6112535_7103.webp?h=270&w=480",
+      "publishedAt": "2026-12-04T01:31:18Z",
+      "content": "moreUdemy is selling online courses across AI, certification prep, Python, Microsoft Excel, and digital marketing. The AI section includes a beginner course on ChatGPT, Claude, and AI agents for $10,… [+570 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "NZXT Readies Four Z990 and Z970 Motherboards for Intel Nova Lake-S",
+      "description": "NZXT looks set to double its Intel motherboard lineup for Nova Lake-S. Currently, NZXT sells just two Intel boards for Arrow Lake CPUs, the N9 Z890 and N7 Z890, alongside its AMD-based lineup. Now, four NZXT boards have shown up in the Eurasian Economic Commi…",
+      "url": "https://www.techpowerup.com/355469/nzxt-readies-four-z990-and-z970-motherboards-for-intel-nova-lake-s",
+      "urlToImage": "https://www.techpowerup.com/img/wx37ahuHDgT34fzS.jpg",
+      "publishedAt": "2026-12-04T00:58:42Z",
+      "content": "NZXT looks set to double its Intel motherboard lineup for Nova Lake-S. Currently, NZXT sells just two Intel boards for Arrow Lake CPUs, the N9 Z890 and N7 Z890, alongside its AMD-based lineup. Now, f… [+1100 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sqlservercentral.com"
+      },
+      "author": null,
+      "title": "Power BI incremental refresh: how to check it's working from SQL Server (and fix it when it isn't)",
+      "description": "The morning refresh comes round and Power BI incremental refresh isn't improving performance. This articles shows you how to detect and fix this.\nThe post Power BI incremental refresh: how to check it's working from SQL Server (and fix it when it isn't) appea…",
+      "url": "https://www.sqlservercentral.com/articles/power-bi-incremental-refresh-how-to-check-its-working-from-sql-server-and-fix-it-when-it-isnt",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:00:45Z",
+      "content": "The morning refresh comes round, and Query Store points at the same fact table it always does. The sessions doing the reading belong to something called Mashup Engine, connecting from the gateway ser… [+22198 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Microsoft Azure",
+      "title": "CFP is open for POSETTE: An Event for Postgres 2027",
+      "description": "The Call for Proposals (CFP) for POSETTE: An Event for Postgres 2027 is open now—we'd love to hear your Postgres story!\n<ul>\n<li>CFP is open until: Sun 3 Jan 2027 at 11:59pm PST (UTC-8)</li>\n<li>Speakers notified: Wed 13 Jan 2027</li>\n<li>New this year: Choos…",
+      "url": "https://www.postgresql.org/about/news/cfp-is-open-for-posette-an-event-for-postgres-2027-3460/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "The Call for Proposals (CFP) for POSETTE: An Event for Postgres 2027 is open nowwe'd love to hear your Postgres story!\r\n<ul><li>CFP is open until: Sun 3 Jan 2027 at 11:59pm PST (UTC-8)</li><li>Speake… [+2378 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yazaroku.com"
+      },
+      "author": "SPECIAL MINDS 7 X 24",
+      "title": "Yalçın Karatepe : Masa kurulmadan karar verilmiş",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://www.yazaroku.com/guncel/yalcin-karatepe/04-12-2026/masa-kurulmadan-karar-verilmis/2092209.aspx",
+      "urlToImage": "http://www.sm724.com/wp-content/uploads/2014/04/yazaroku-mobil21.jpg",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "Masa kurulmadan karar verilmi\r\nWebsitelerimizde, Fikir ve Sanat Eserleri Kanunu 36. Maddesi uyarnca, sadece yazlarn sahibi olan köe yazarlarnn ad soyad bilgileri, yaz sahibi gazete bilgisi, yaz tarih… [+203 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Colan.pro"
+      },
+      "author": null,
+      "title": "Colan Schwartz: The Uninvited Scan: What an Automated Pentest Tool Tried on Our Dashboard",
+      "description": "This article was originally published on the BackUpScale blog.\nOn Saturday, October 24, 2026, somebody pointed an automated penetration-testing tool at our customer dashboard. Nobody at BackUpScale asked for a test, so it was unauthorized. Over about 100 minu…",
+      "url": "https://colan.pro/blog/uninvited-scan-of-our-dashboard/",
+      "urlToImage": "https://colan.pro/blog/uninvited-scan-of-our-dashboard/uninvited-scan-of-our-dashboard.webp",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "This article was originally published on the BackUpScale blog.\r\nOn Saturday, October 24, 2026, somebody pointed an automated penetration-testing tool at our customer dashboard. Nobody at BackUpScale … [+16171 chars]"
+    }
+  ]
+}

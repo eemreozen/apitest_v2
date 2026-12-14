@@ -1,0 +1,138 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 8,
+  "articles": [
+    {
+      "id": "d2a5606f884839848432b8ae0637df2e",
+      "title": "I replaced my car's clunky home screen with an open-source dashboard that puts Android Auto to shame",
+      "description": "StradaOS makes my clunky aftermarket car screen finally feel modern",
+      "content": "Android Auto is brilliant for what it is. It's made it an order of magnitude easier to use navigation, make calls, and stream music while on the go in a car. However, it isn't the only infotainment experience around.\nMy secondary car has an aftermark... [4986 chars]",
+      "url": "https://www.xda-developers.com/i-replaced-my-cars-clunky-home-screen-with-open-source-dashboard-puts-android-auto-to-shame/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/strada-os-homepage.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-29T23:00:20Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3440ece2671d003d7a1e7f6e8a5da7c3",
+      "title": "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it",
+      "description": "Consider this my resignation from Office",
+      "content": "Microsoft 365 is one of those subscriptions that always makes me chuckle a bit. The idea of paying a recurring fee to use a word processor, a spreadsheet editor, and a presentation tool has always felt a bit ridiculous to me, especially given how man... [6532 chars]",
+      "url": "https://www.xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/microsoft-365-on-macbook.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-29T21:00:20Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4e7a10fefda95910e846d6c4144cef4e",
+      "title": "Patchy Is a Free, Open-Source Photoshop Alternative With 98.7% PSD Rendering Accuracy, Outperforming GIMP, Krita, and Photopea in Developer Tests",
+      "description": "Patchy is a free, open-source Photoshop alternative with 98.7% PSD rendering accuracy in developer tests, available on Windows, macOS, Linux, and the web.",
+      "content": "If you're tired of paying for an Adobe Photoshop subscription but reluctant to switch to an alternative due to concerns over Photoshop Document (PSD) compatibility, Patchy might be exactly what you've been looking for. The rapidly evolving, free, and... [3058 chars]",
+      "url": "https://wccftech.com/patchy-is-a-free-open-source-photoshop-alternative-with-98-7-psd-rendering-accuracy-outperforming-gimp-krita-and-photopea-in-developer-tests/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-86.jpg",
+      "publishedAt": "2026-11-29T19:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f1ce5be06c569c04de00e3b6cbe1cd65",
+      "title": "I rebuilt Claude piece by piece with open-source tools, and only one feature had no replacement",
+      "description": "Open-source has every piece except for one",
+      "content": "Claude isn't just a chat window or coding agent anymore. Paid Claude plans now include Cowork, and Anthropic also offers Claude Design and Claude Docs in beta on eligible paid plans. It really has become an all-in-one AI tool that covers all the base... [6198 chars]",
+      "url": "https://www.xda-developers.com/rebuilt-claude-with-open-source-tools-only-one-feature-had-no-replacement/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/opencode-settings-on-desktop-pc.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-29T12:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e50680be03bb8460782ee7e6be0c6819",
+      "title": "A year ago, this Hyprland Linux distro blew me away",
+      "description": "StratOS, an Arch-based Linux distro with Hyprland, has several issues now. Here's what went wrong and what open-source developers can learn from it.",
+      "content": "ZDNET’s key takeaways\nStratOS was once my favorite Arch-based Hyprland distribution.\nAfter a year, installation and repository issues have changed my opinion.\nMainstreamOS is now one of my favorite Hyprland alternatives.\nI called it “unlike anything ... [6855 chars]",
+      "url": "https://www.zdnet.com/linux/stratos-linux-hyprland-distro-issues-open-source-lesson/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/stratosheronew.jpg",
+      "publishedAt": "2026-11-29T12:00:11Z",
+      "lang": "en",
+      "source": {
+        "id": "e3ea77287229069329f8a7580f62ec08",
+        "name": "ZDNet",
+        "url": "https://www.zdnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7ec1753ce9246b1af528ab34303c4ca3",
+      "title": "Cardano Founder Charles Hoskinson Pushes for Open",
+      "description": "Charles Hoskinson is calling on Anthropic to open-source a Claude frontier model, arguing that greater transparency and accessibility could accelerate AI development despite significant security risks.",
+      "content": "Charles Hoskinson wants an Anthropic frontier model to be open-sourced, citing privacy and openness as reasons for such a move. The company has never released any of its model weights to the public, making his request somewhat presumptuous.\nClaude is... [1891 chars]",
+      "url": "https://u.today/cardano-founder-charles-hoskinson-pushes-for-open-source-claude",
+      "image": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2026-11/dhaka-bangladesh-feb-2025-claude-Depositphotos_786952454_S.jpg",
+      "publishedAt": "2026-11-29T08:45:00Z",
+      "lang": "en",
+      "source": {
+        "id": "6330fe7e7b8cfc9b8540c05881fcc289",
+        "name": "U.Today",
+        "url": "https://u.today",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "07acb899919ba703db38cd1629d4e165",
+      "title": "Bill Gates says open-source AI can now break the software that runs hospitals, banks and power grids; warns: You're going to see a dramatic increase in...",
+      "description": "Microsoft co-founder Bill Gates has warned that open-source AI models can be used to break the software that keeps hospitals, banks and power grids",
+      "content": "Bill Gates warns open-source AI can be used to attack banks, hospitals and power grids\nMicrosoft co-founder Bill Gates has warned that open-source AI models can be used to break the software that keeps hospitals, banks and power grids running, and th... [3779 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-says-open-source-ai-can-now-break-the-software-that-runs-hospitals-banks-and-power-grids-warns-youre-going-to-see-a-dramatic-increase-in-/articleshow/136259749.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136259772,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-11-29T04:44:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ebaa02a7ea7460ce91af48a43cef8788",
+      "title": "Anthropic and OpenAI embed 800 engineers inside client companies",
+      "description": "Anthropic and OpenAI are embedding engineers with clients to secure enterprise accounts, as competition from open-source models and investor concerns challenge the AI buildout.",
+      "content": "Anthropic and OpenAI are now placing their engineers directly inside client companies to make AI work better for businesses.\nThis hands-on move is a response to rising competition from open-source tools and some investor nerves about real-world resul... [798 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/anthropic-and-openai-embed-800-engineers-inside-client-companies/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_27461795918103.jpg",
+      "publishedAt": "2026-11-29T02:09:24Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    }
+  ]
+}

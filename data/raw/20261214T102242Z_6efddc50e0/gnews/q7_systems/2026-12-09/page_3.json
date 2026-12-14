@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 35,
+  "articles": [
+    {
+      "id": "00932ae4f42f7a918dfe5535add0dd4e",
+      "title": "AI-Blox Selects Axelera AI to Power Edge AI for Robotics, Smart Cities, Logistics and Heavy-Duty Vehicles",
+      "description": "Companies will demonstrate high-performance, energy-efficient AI inference together at CES 2027 in Las Vegas Axelera AI, the leading provider of purpose-built AI hardware acceleration technology",
+      "content": "Companies will demonstrate high-performance, energy-efficient AI inference together at CES 2027 in Las Vegas\nAxelera AI, the leading provider of purpose-built AI hardware acceleration technology, today announced that AI-BLOX has selected Axelera AI's... [4148 chars]",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70344370-ai-blox-selects-axelera-ai-to-power-edge-ai-for-robotics-smart-cities-logistics-and-heavy-duty-vehicles-004.htm",
+      "image": "https://www.finanznachrichten.de/content/g/fb.png",
+      "publishedAt": "2026-12-09T14:06:00Z",
+      "lang": "en",
+      "source": {
+        "id": "757fbdd82c8f9334e4004c82ac6fb28a",
+        "name": "FinanzNachrichten",
+        "url": "https://www.finanznachrichten.de",
+        "country": "de"
+      }
+    },
+    {
+      "id": "a61896dcd9100b77ad61e9fa58da2803",
+      "title": "FF EAI Robotics (FFR) Publishes Technical Paper on Its Competition-Winning OmniMind™ Brain, Advances Five-Layer Platform to Build the No. 1 Brain for Physical AI Education",
+      "description": "Advancing Physical AI education through 'One Brain, All Robots, Diverse Capabilities' and 'Four-Core Full-Stack AI': FFR connects robots across different forms through the unified OmniMind™ Brain, advancing capabilities across tasks and scenarios. Together with its Four-Core Full-Stack AI strategy, this approach supports the Company's four industry ecosystems and its ambition to build the No. 1 Brain for Physical AI education.From a global benchmark championship to publicly shared research: AI develops Skills, and robots execute validated programs: Following OmniMind's first-place overall ranking in RoboColiseum Season II, FFR's R&D team published a related research preprint on SSRN. The paper describes a robot Skill development and execution approach encompassing simulation-based development, failure diagnosis, program refinement, and auditing and freezing of program versions. It provides evidence for exploring reusable, inspectable robot Skills with more predictable runtime costs.Expanding the scope of the Physical AI Education Brain through a five-layer platform: FFR plans to integrate the robotics industry's System 0/1/2 architecture-covering low-level motion control, perception and action, and understanding, reasoning, and planning-within its Robot Devices & Core layer. Building on this foundation, Teaching Tools, Curriculum & Content, Competitions & Community, and Services & Commercial Operations will translate the technology behind its championship performance into students' ability to understand, create with, and apply Physical AI.LOS ANGELES, Dec. 9, 2026 /PRNewswire/ -- FF EAI Robotics Ecosystem Inc. (NASDAQ: FFR) ('FFR' or the 'Company'), a U.S.-based Embodied AI ('EAI') robotics company, announced that its R&D team recently published a research paper on FF OmniMind™ on SSRN, providing further details on its robot Skill development methods and experimental results. Guided by its 'One Brain, All Robots, Diverse Capabilities' technology philosophy, FFR is advancing its Brain capability, and building the No. 1 Brain for Physical AI education.",
+      "content": "Advancing Physical AI education through \"One Brain, All Robots, Diverse Capabilities\" and \"Four-Core Full-Stack AI\": FFR connects robots across different forms through the unified OmniMind™ Brain, advancing capabilities across tasks and scenarios. To... [10428 chars]",
+      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/ff-eai-robotics-ffr-publishes-technical-paper-on-its-competition-winning-omnimind-brain-advances-five-layer-platform-to-build-the-no-1-brain-for-physical-ai-education/2486833",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/09/1342878.jpg",
+      "publishedAt": "2026-12-09T13:56:03Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "cdfd1624884abac60babccfcf86c0818",
+      "title": "Terminal1, the operating system built for public companies, announced today that Leviathan Metals Corp (OTC: LVXFF) has joined the Terminal1 platform",
+      "description": "VANCOUVER, British Columbia, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Leviathan",
+      "content": "VANCOUVER, British Columbia, Dec. 09, 2026 (GLOBE NEWSWIRE) — Terminal1, the operating system built for public companies, announced today that Leviathan Metals Corp (OTC: LVXFF) has joined the Terminal1 platform.\nLeviathan Metals Corp will utilize Te... [3987 chars]",
+      "url": "https://www.thewhig.com/press-releases/globe-newswire/terminal1-the-operating-system-built-for-public-companies-announced-today-that-leviathan-metals-corp-otc-lvxff-has-joined-the-terminal1-platform/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MjczMyM4MDA3NDY5IzUwMDE2ODc3Nw==",
+      "publishedAt": "2026-12-09T12:25:40Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "2c22e0b74ec64acc7ee8bc996842cdd2",
+      "title": "Reflection Robotics' new model aims to one-shot electronics manufacturing",
+      "description": "It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by",
+      "content": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach.\nThe team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly tau... [3983 chars]",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6132f31bc3619cc35ae3a746d8b29570",
+      "title": "Amazon Robotics' chief technologist has a personal reason for wanting robots to move beyond warehouses: His 85-year-old father needs help getting into bed, and he wants technology that can assist him",
+      "description": "Amazon Robotics’ chief technologist Tye Brady wants a robot for his father. “My father is 85 years old.",
+      "content": "Representative Image\nAmazon Robotics’ chief technologist Tye Brady wants a robot for his father. “My father is 85 years old. If he falls, he needs help getting up,” he said at a Fortune Brainstorm AI roundtable in San Francisco this week. He was desc... [3839 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-robotics-chief-technologist-has-a-personal-reason-for-wanting-robots-to-move-beyond-warehouses-his-85-year-old-father-needs-help-getting-into-bed-and-he-wants-technology-that-can-assist-him-at-home/articleshow/136590207.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136590303,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-09T11:09:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e7442a28f73749eb500266db5fbd2309",
+      "title": "OpenAI plans paid cybersecurity service to expose vulnerabilities in connected devices: All details",
+      "description": "OpenAI plans to offer businesses a GPT-6.2 Cyber service for scanning and patching device firmware. The initiative highlights growing commercial interest in AI-powered cybersecurity and binary analysis.",
+      "content": "OpenAI plans to offer businesses a binary scanning service that uses its latest cybersecurity model, GPT-6.2 Cyber, to identify and fix vulnerabilities in the firmware of electronic devices. Co-founder and president Greg Brockman announced the plan a... [2298 chars]",
+      "url": "https://www.businesstoday.in/technology/story/openai-gpt-6-2-cyber-binary-scanning-service-firmware-vulnerabilities-572159-2026-12-09",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b192b7bb81e1-openai--cybersecurity-092042736-16x9.jpg",
+      "publishedAt": "2026-12-09T10:24:51Z",
+      "lang": "en",
+      "source": {
+        "id": "76a2f820b104591b97fed1b0932cec38",
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "784d7d66dcefe9332606d87701f8f5ea",
+      "title": "Pudu Robotics Accelerates APAC and Middle East Expansion with 300% Growth and Strengthened Strategic Partnerships",
+      "description": "Pudu Robotics, a global leader in commercial robotics, brought together more than 50 distributors and customers from across Asia-Pacific (APAC) and the Middle ...",
+      "content": null,
+      "url": "https://en.antaranews.com/news/448791/pudu-robotics-accelerates-apac-and-middle-east-expansion-with-300-growth-and-strengthened-strategic-partnerships",
+      "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/09/pudu-apac.jpg",
+      "publishedAt": "2026-12-09T10:24:31Z",
+      "lang": "en",
+      "source": {
+        "id": "db6f5018f9c8c394126c54cfbfe82934",
+        "name": "Khabarhub",
+        "url": "https://en.antaranews.com",
+        "country": "np"
+      }
+    },
+    {
+      "id": "43c54202f5a4ed9c386cd0ca503404b6",
+      "title": "Robotics Startup Microagi in Talks to Raise Over $100 Million",
+      "description": "The Munich robotics startup is in talks to raise more than $100 million at a $1.1 billion valuation.",
+      "content": "Less than five months after raising a record-breaking seed round, a German robotics startup is looking to raise more than $100 million.\nMicroagi, a Munich-based startup that trains robots for factory work, is in talks to raise the money at a more tha... [2850 chars]",
+      "url": "https://www.businessinsider.com/microagi-robotics-funding-talks-billion-valuation",
+      "image": "https://i.insider.com/6b18771d05ebedb9d388a18c?width=1200&format=jpeg",
+      "publishedAt": "2026-12-09T10:00:02Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "95a58117e1a2235ee0ea983e0193ab80",
+      "title": "The new jobs created by Amazon's robot boom: Way more pay, way harder to get",
+      "description": "Amazon workers are trading repetitive warehouse tasks for better-paid robotics jobs. But can automation create enough new careers?",
+      "content": "Until a few years ago, Clint Daguplo spent his shifts at an Amazon warehouse opening boxes, placing items into storage bins, and pushing loaded carts through the aisles. Then he'd do it all over again.\nNow, at an Amazon facility in Gardena, Californi... [6358 chars]",
+      "url": "https://www.newsbreak.com/business-insider-562169/5057654466049-the-new-jobs-created-by-amazon-s-robot-boom-way-more-pay-way-harder-to-get",
+      "image": "https://img.particlenews.com/img/id/2ZhDBw_1HuCZE2q00",
+      "publishedAt": "2026-12-09T10:00:01Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a17fc54d48092ac96a80215910f9cdb1",
+      "title": "Amazon's Warehouse Robots Create New Jobs, but Not for Everyone",
+      "description": "Amazon workers are trading repetitive warehouse tasks for better-paid robotics jobs. But can automation create enough new careers?",
+      "content": "Until a few years ago, Clint Daguplo spent his shifts at an Amazon warehouse opening boxes, placing items into storage bins, and pushing loaded carts through the aisles. Then he'd do it all over again.\nNow, at an Amazon facility in Gardena, Californi... [5737 chars]",
+      "url": "https://www.businessinsider.com/amazon-warehouse-robots-new-jobs-worker-training-2026-11",
+      "image": "https://i.insider.com/6b0ef0df0b69407d788a83b4?width=1200&format=jpeg",
+      "publishedAt": "2026-12-09T10:00:01Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    }
+  ]
+}

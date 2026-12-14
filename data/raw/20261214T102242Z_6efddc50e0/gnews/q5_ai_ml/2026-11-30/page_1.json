@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 91,
+  "articles": [
+    {
+      "id": "e3d0a1f8fba2e4ead3eae597944dcb9f",
+      "title": "Elasticsearch moves to the center of the AI agent stack",
+      "description": "Elastic's Ajay Nair explains why AI agents fail in production on data, not models, and why consolidated retrieval in Elasticsearch is the fix.",
+      "content": "Enterprises moving AI agents into production are discovering the model is rarely the bottleneck. The harder problem is accessing and managing enterprise data, which is pushing search technology such as Elasticsearch to the center of the AI stack.\nEnt... [3045 chars]",
+      "url": "https://siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/AjayNair_ThumbCLEAN.jpg",
+      "publishedAt": "2026-11-30T23:30:03Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "aeff9d4a1f91488002237f472bda6c73",
+      "title": "Barmeter Technologies Issues Statement on Research Examining Security and Browser Integration for AI Agents",
+      "description": "Published studies involving Suhas Madupuri examine safeguards for enterprise AI operations assistants and a browser-native approach to agent interactions",
+      "content": "Published studies involving Suhas Madupuri examine safeguards for enterprise AI operations assistants and a browser-native approach to agent interactions\nDALLAS, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Barmeter Technologies LLC is sharing information about... [3735 chars]",
+      "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/barmeter-technologies-issues-statement-on-research-examining-security-and-browser-integration-for-ai-agents/2480577",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/01/1330623.jpg",
+      "publishedAt": "2026-11-30T23:14:58Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "b2a19911b08e73f866355affbba946ac",
+      "title": "Fallout 4 and New Vegas RTX Remix Modder Kim2091 Says LLMs Accelerated Development \"100-Fold,\" but Vibecoded \"Slop\" Mods Are Putting Immense Pressure on Modders",
+      "description": "We interview Kim2091, one of the most prominent members of the thriving NVIDIA RTX Remix modding community, currently working on Fallout.",
+      "content": "It's been more than three and a half years since NVIDIA RTX Remix was first released in April 2023. Devised as a modding platform that would allow PC gamers to remaster classic titles made with the fixed-function pipeline (before the arrival of shade... [8952 chars]",
+      "url": "https://wccftech.com/fallout-4-new-vegas-rtx-remix-modder-interview-kim2091/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg",
+      "publishedAt": "2026-11-30T21:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5746a1f897875179b6e7ac8fda89825d",
+      "title": "TruGolf Thanksgiving sales triple as \"Susan\" drives up APOGEE sales",
+      "description": "TruGolf sales tripled over Thanksgiving weekend as AI agent Susan handled about half of orders and APOGEE set a holiday-weekend sales record.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4677521-trugolf-thanksgiving-sales-triple-as-susan-drives-up-apogee-sales",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2248320989/image_2248320989.jpg?io=getty-c-og",
+      "publishedAt": "2026-11-30T21:24:49Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c88f4308fcc7182865b086a7da7fd3d8",
+      "title": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents",
+      "description": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents - SiliconANGLE",
+      "content": "This week, the 2026 edition of Amazon Web Services Inc.’s re:Invent is taking place in Las Vegas, where, in Amazon.com Inc.’s own words, artificial intelligence agents are “at the center of everything.”\nThe conversation around AI has changed since la... [7213 chars]",
+      "url": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/RIV2026.png",
+      "publishedAt": "2026-11-30T20:43:08Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "73ffbd7264b7bfb921950e76a3d5bc3c",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "content": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.\nQuick Docs, Quick Sheets, and Quick Slides are part of AWS Quick, an AI assistant for businesses that launched in October 2025 and includes an A... [2982 chars]",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+      "publishedAt": "2026-11-30T20:13:36Z",
+      "lang": "en",
+      "source": {
+        "id": "b7a61248c3383fb45a09d6a35a7e14df",
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c5f7345c03c4f22f7d7b11c1ebd458c8",
+      "title": "LightSite AI Reports New Gaps in Website Answers to AI Agent Requests",
+      "description": "LightSite AI analyzed agent requests on websites using its infrastructure and found that 43% returned no recorded result or relevant link. The findings highlight a new requirement for AI-driven discovery: websites must provide usable answers, not simply appear in search results.",
+      "content": "Tel Aviv, Israel–(Newsfile Corp. – November 30, 2026) – LightSite AI has published findings from observed AI agent interactions with websites using its infrastructure. The analysis found that 43% of requests returned no recorded result or relevant li... [4102 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/lightsite-ai-reports-new-gaps-in-website-answers-to-ai-agent-requests/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-11-30T20:06:54Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "7c95132c5c0f8ad908b9c288ad6f1f5e",
+      "title": "LightSite AI Reports New Gaps in Website Answers to AI Agent Requests",
+      "description": "LightSite AI analyzed agent requests on websites using its infrastructure and found that 43% returned no recorded result or relevant link. The findings highlight a new requirement for AI-driven discovery: websites must provide usable answers, not simply appear in search results.",
+      "content": "Tel Aviv, Israel–(Newsfile Corp. – November 30, 2026) – LightSite AI has published findings from observed AI agent interactions with websites using its infrastructure. The analysis found that 43% of requests returned no recorded result or relevant li... [4102 chars]",
+      "url": "https://www.nugget.ca/press-releases/newsfile/lightsite-ai-reports-new-gaps-in-website-answers-to-ai-agent-requests/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-11-30T20:06:38Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "45f9422656583b62ffbd96a828d8d12f",
+      "title": "LightSite AI Reports New Gaps in Website Answers to AI Agent Requests",
+      "description": "LightSite AI analyzed agent requests on websites using its infrastructure and found that 43% returned no recorded result or relevant link. The findings highlight a new requirement for AI-driven discovery: websites must provide usable answers, not simply appear in search results.",
+      "content": "Tel Aviv, Israel–(Newsfile Corp. – November 30, 2026) – LightSite AI has published findings from observed AI agent interactions with websites using its infrastructure. The analysis found that 43% of requests returned no recorded result or relevant li... [4102 chars]",
+      "url": "https://lfpress.com/press-releases/newsfile/lightsite-ai-reports-new-gaps-in-website-answers-to-ai-agent-requests/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-11-30T20:06:26Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "9e12b2a2f23351c31c3964243b25d399",
+      "title": "LightSite AI Reports New Gaps in Website Answers to AI Agent Requests",
+      "description": "LightSite AI analyzed agent requests on websites using its infrastructure and found that 43% returned no recorded result or relevant link. The findings highlight a new requirement for AI-driven discovery: websites must provide usable answers, not simply appear in search results.",
+      "content": "Tel Aviv, Israel–(Newsfile Corp. – November 30, 2026) – LightSite AI has published findings from observed AI agent interactions with websites using its infrastructure. The analysis found that 43% of requests returned no recorded result or relevant li... [4102 chars]",
+      "url": "https://www.thewhig.com/press-releases/newsfile/lightsite-ai-reports-new-gaps-in-website-answers-to-ai-agent-requests/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-11-30T20:06:16Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

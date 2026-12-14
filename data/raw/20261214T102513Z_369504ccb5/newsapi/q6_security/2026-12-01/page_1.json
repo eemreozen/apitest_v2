@@ -1,0 +1,864 @@
+{
+  "status": "ok",
+  "totalResults": 66,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic Discovers Encryption Flaws Though No Immediate Threat",
+      "description": "Anthropic’s Claude AI system found flaws in some advanced encryption standards, but none of the weaknesses identified thus far pose an imminent threat to today’s computer systems.\nThe vulnerabilities Anthropic discovered apply to a branch of “post-quantum” cr…",
+      "url": "https://biztoc.com/x/523a39381c0eef86",
+      "urlToImage": "https://cdn.biztoc.com/523a39381c0eef86_s.webp",
+      "publishedAt": "2026-12-01T23:23:21Z",
+      "content": "Anthropics Claude AI system found flaws in some advanced encryption standards, but none of the weaknesses identified thus far pose an imminent threat to todays computer systems.The vulnerabilities An… [+134 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "djbclark",
+      "title": "Kobo Linux Native Kindle DRM Book Reader",
+      "description": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...\n\n# MASTER ORCHESTRATOR PROMPT: Project `kindle2kobo`\n\nYou are the **Principal Systems Arch…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=72cb19a79bda7430fb4075538e1039ef&p=4626127#post4626127",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T23:22:10Z",
+      "content": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...# MASTER ORCHESTRATOR PROMPT: P… [+18255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tinhte.vn"
+      },
+      "author": "no-reply@tinhte.vn (Quocxi), Quocxi",
+      "title": "Anthropic lên tiếng: AI không phá RSA-2048, kết quả thật là về mật mã hậu lượng tử",
+      "description": "Sau gần một tuần tin đồn \"một phòng lab AI đã phá được mã hoá RSA-2048\" lan khắp mạng xã hội X, Anthropic đã công bố thứ mà giới mật mã chờ đợi: bốn bài nghiên cứu lý thuyết về mật mã lưới (lattice cryptography)…",
+      "url": "https://tinhte.vn/thread/anthropic-len-tieng-ai-khong-pha-rsa-2048-ket-qua-that-la-ve-mat-ma-hau-luong-tu.4197510/",
+      "urlToImage": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9148824_cover-anthropic-lattice.png",
+      "publishedAt": "2026-12-01T23:21:21Z",
+      "content": "iu áng nh nht t câu chuyn này là AI ã bt u t tìm ra kt qu mi trong mt lnh vc toán hc khó nh phân tích mt mã. Ln này kt qu còn rt xa thc t, nhng ngành bo mt ã phi lp hn mt nhóm chuyên gia thm nh, và c… [+183 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Ben Smith",
+      "title": "Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security",
+      "description": "Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect on today's security. Here's what was found, what it doesn't …",
+      "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T21:53:46Z",
+      "content": "Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect … [+13054 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Ryan Gladwin",
+      "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
+      "description": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
+      "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg",
+      "publishedAt": "2026-12-01T20:16:02Z",
+      "content": "In brief\r\n<ul><li>Anthropic published research showing a theoretical quantum attack on the structured lattices behind new post-quantum standards.</li><li>The attack only works at sizes far larger tha… [+4280 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+      "description": "Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.",
+      "url": "https://biztoc.com/x/47008c94ecb60346",
+      "urlToImage": "https://cdn.biztoc.com/47008c94ecb60346_s.webp",
+      "publishedAt": "2026-12-01T19:50:40Z",
+      "content": "Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.\r\nThis story appeared on theblock.co, 2026-12-01 19:38… [+3 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Are AI models putting cryptography at risk?",
+      "description": "There is reason to worry. But Anthropic’s latest results do not threaten today’s security systems",
+      "url": "https://biztoc.com/x/f9c53e2fb5df5ec5",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T19:34:47Z",
+      "content": "There is reason to worry. But Anthropics latest results do not threaten todays security systems\r\nThis story appeared on economist.com, 2026-12-01 19:24:38."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "AFP",
+      "title": "Anthropic reports cryptography advances amid fears of data risk",
+      "description": "AI company Anthropic recently shared new findings in post-quantum cryptography, emphasizing its significance against future threats. The research was conducted using private AI models and involved collaboration with external cryptographers and government repr…",
+      "url": "https://m.economictimes.com/news/international/world-news/anthropic-reports-cryptography-advances-amid-fears-of-data-risk/articleshow/136346755.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136346800,resizemode-4,width-1200,height-900,imgsize-163064,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-01T19:32:24Z",
+      "content": "New York: AI giant Anthropic publicized results Monday in its cryptography work, marking progress without any of the data risks that experts have warned against as the tech industry makes rapid advan… [+1239 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Jared Blikre",
+      "title": "Bitcoin's bear market is now the longest ever — and by far the shallowest",
+      "description": "Nearly 14 months after bitcoin (BTC-USD) peaked above $126,000, its rout has outlasted every bear market in its history — from the Mt. Gox collapse to the FTX implosion — without ever crashing as deep.Call it the longest, mildest crypto winter on record.Bitco…",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_5b13a948-195c-427e-b1c2-b877ea266b95",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T19:19:33Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Trailofbits.com"
+      },
+      "author": "Keegan Ryan",
+      "title": "Answering your questions about Anthropic's lattice cryptography results",
+      "description": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no pract…",
+      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "urlToImage": "https://blog.trailofbits.com/latticecryptography-socialbanner.png",
+      "publishedAt": "2026-12-01T18:30:00Z",
+      "content": "Anthropics recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the … [+8509 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Lawrence Abrams",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "description": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
+      "publishedAt": "2026-12-01T17:50:15Z",
+      "content": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption.\r\nThe comp… [+4717 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Php.net"
+      },
+      "author": null,
+      "title": "solr 2.10.0",
+      "description": "Recommended update for all users: includes important security and stability fixes.\n\nFeatures:\n- Support PHP 8.6\n\nSecurity & Hardening:\n- Restrict class instantiation when deserializing phps and XML responses and error bodies\n- Validate numeric values in XML r…",
+      "url": "https://pecl.php.net/package-changelog.php?package=solr&release=2.10.0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:24:27Z",
+      "content": "Recommended update for all users: includes important security and stability fixes.Features:- Support PHP 8.6\r\nSecurity &amp; Hardening:- Restrict class instantiation when deserializing phps and XML r… [+780 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+      "description": "After days of speculation about broken encryption, Anthropic published four research papers that pose no practical threat to existing security systems. We've seen this kind of AI research hype before.",
+      "url": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
+      "publishedAt": "2026-12-01T17:00:54Z",
+      "content": "In brief\r\n<ul><li>Anthropic released four cryptography papers based on findings made by unreleased Claude models.</li><li>Independent cryptographers say the proposed attack requires vastly more compu… [+4518 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Dr Matt Wood",
+      "title": "AWS is making a higher standard of security possible",
+      "description": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/27/higher-standard.png",
+      "publishedAt": "2026-12-01T16:32:44Z",
+      "content": "Ask a security team how often they should penetration test their applications, review their threat detections, or scan for new AI agents, and theyll likely say more often than they do now. Every day,… [+11973 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "AWS Continuum expands to cover software supply chains, live attacks and AI agents",
+      "description": "Amazon Web Services Inc. today expanded AWS Continuum, its autonomous security service, with three new capabilities aimed at software supply chains, live attacks and the artificial intelligence agents that companies now run in production. Announced at AWS re:…",
+      "url": "https://siliconangle.com/2026/12/01/aws-continuum-expands-to-cover-software-supply-chains-live-attacks-and-ai-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/06/AWS-1.png",
+      "publishedAt": "2026-12-01T16:30:23Z",
+      "content": "Amazon Web Services Inc. today expanded AWS Continuum, its autonomous security service, with three new capabilities aimed at software supply chains, live attacks and the artificial intelligence agent… [+4990 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "description": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on… [+1909 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "Anthropic Claude Discovers New Weaknesses in Lattice Cryptography",
+      "description": "Anthropic ‘s AI finds theoretical weaknesses in lattice cryptography, but current post-quantum encryption remains safe. Anthropic has published four theoretical papers on lattice cryptography, a technology that protects data using complex mathematical problem…",
+      "url": "https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2026/02/Anthropic-Claude-Code-Security.png",
+      "publishedAt": "2026-12-01T15:23:43Z",
+      "content": "Anthropic Claude Discovers New Weaknesses in Lattice Cryptography\r\nAnthropic has published four theoretical papers on lattice cryptography, a technology that protects data using complex mathematical … [+5100 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextgov"
+      },
+      "author": "David DiMolfetta, Grace Dille",
+      "title": "Anthropic research raises questions about security of post-quantum encryption",
+      "description": "The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography.",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
+      "urlToImage": "https://cdn.nextgov.com/media/img/cd/2026/12/01/120126AnthropicNG/route-fifty-lead-image.jpg?1796135733",
+      "publishedAt": "2026-12-01T15:13:00Z",
+      "content": "New research released by Anthropic Monday evening suggests that advanced artificial intelligence models could break a powerful form of encryption designed to withstand attacks from quantum computers,… [+6451 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+      "description": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS service can request …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA… [+1535 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Information"
+      },
+      "author": "Stephanie Palazzolo",
+      "title": "Anthropic Releases Papers on Lattice Cryptography",
+      "description": null,
+      "url": "https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:55:14Z",
+      "content": "Anthropic on Monday released four theoretical papers on lattice cryptography, a technique that uses extremely difficult math problems to encrypt information. The announcement comes after a cryptic po… [+98 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgrades - Fox Business",
+      "description": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgradesFox Business Anthropic’s AI Finds Crack in Quantum-Proof Encryption StandardsWSJ The Download: AI’s impacts on cryptography and medicineMIT Technology Rev…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186925711",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:52:57Z",
+      "content": "Yes, we will be going to OSI, Mars, and Pluto, but not necessarily in\r\nthat order.\r\n-- Jeffrey Honig"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet",
+      "description": "Anthropic's cryptography breakthrough won't imperil cryptocurrencies.\nThe post Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet appeared first on Investor's Business Daily.",
+      "url": "https://biztoc.com/x/ba068c1663b0f873",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T14:44:46Z",
+      "content": "Anthropic's cryptography breakthrough won't imperil cryptocurrencies.The post Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet appeared first on Investor's Business Daily.\r\nThis story app… [+43 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
+      "description": "Anthropic released four cryptography papers, but said the results had no practical consequences for today's security systems.",
+      "url": "https://biztoc.com/x/1b32ca430d1956c8",
+      "urlToImage": "https://cdn.biztoc.com/1b32ca430d1956c8_s.webp",
+      "publishedAt": "2026-12-01T14:00:10Z",
+      "content": "Anthropic released four cryptography papers, but said the results had no practical consequences for today's security systems.\r\nThis story appeared on theblock.co, 2026-12-01 12:34:03."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "IAR",
+      "title": "Keeping Safe at C: How to Neutralize Some of the Inherent Dangers of the Language",
+      "description": "Navigating C's pitfalls in safety-critical development requires strategic planning, adherence to standards like IEC61508, and tools such as MISRA-C and static analysis for robust code",
+      "url": "https://www.qt.io/blog/keeping-safe-at-c",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/two%20developers%20analyzing%20code%20or%20results-1.jpg",
+      "publishedAt": "2026-12-01T13:59:48Z",
+      "content": "This article will take a look at the issues involved in using C in the development of systems with safety-critical functionality.Despite the fact that the language is full of undefined behavior, hard… [+14853 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption",
+      "description": "The post Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption appeared first on 24/7 Wall St..\nAfter the U.S. market closed on November 30, 2026, Anthropic (NASDAQ:ANT) published four theoretical papers on lattice cryp…",
+      "url": "https://biztoc.com/x/e15738b7bfdec547",
+      "urlToImage": "https://cdn.biztoc.com/e15738b7bfdec547_s.webp",
+      "publishedAt": "2026-12-01T13:59:35Z",
+      "content": "The post Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption appeared first on 24/7 Wall St..After the U.S. market closed on November 30, 2026, Anthropic (NA… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic warns of high-level encryption vulnerabilities",
+      "description": "Anthropic said its models found vulnerabilities in advanced cryptography standards, cementing global alarm over an apparent increase in cyberattacks assisted by AI. Though the findings do not pose any threat to modern encryption, they raise weaknesses in syst…",
+      "url": "https://biztoc.com/x/16a5a07c2012f5c2",
+      "urlToImage": "https://cdn.biztoc.com/16a5a07c2012f5c2_s.webp",
+      "publishedAt": "2026-12-01T13:29:14Z",
+      "content": "Anthropic said its models found vulnerabilities in advanced cryptography standards, cementing global alarm over an apparent increase in cyberattacks assisted by AI. Though the findings do not pose an… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
+      "description": "LONDON, Dec 1 : Britain's financial watchdog warned banks and insurers on Tuesday to develop contingency plans to protect encryption systems from rapid advances in artificial intelligence.Katharine Braddick, chief executive of the Prudential Regulation Author…",
+      "url": "https://www.channelnewsasia.com/business/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks-6596296",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--tbis7EWk--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T132550Z_2_LYNXMPEMB03AR_RTROPTP_3_BRITAIN-BOE.JPG?itok=3vXI6YnN",
+      "publishedAt": "2026-12-01T13:21:32Z",
+      "content": "LONDON, Dec 1 : Britain's financial watchdog warned banks and insurers on Tuesday to develop contingency plans to protect encryption systems from rapid advances in artificial intelligence.\r\nKatharine… [+1780 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Tyler Warner",
+      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+      "description": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
+      "url": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png",
+      "publishedAt": "2026-12-01T13:21:13Z",
+      "content": "Morning Minute is a daily newsletter written by Tyler Warner. The analysis and opinions expressed are his own and do not necessarily reflect those of Decrypt. And check out our daily news show 'FOMO … [+5819 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MIT Technology Review"
+      },
+      "author": "Thomas Macaulay",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has publis…",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "urlToImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+      "publishedAt": "2026-12-01T13:10:00Z",
+      "content": "The discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids. It has attracted growing interest as a way to protect data against future quantum computers.\r\nThe news … [+981 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "James Peckham",
+      "title": "Anthropic’s Cryptography Research Is Real, But It Won’t Break Encryption",
+      "description": "The frontier developer also announced a slowdown in its Claude releases, with its next model not coming until early next year.\nThe online AI community swirled with speculation over the weekend after rumors spread that Anthropic's Claude had discovered vulnera…",
+      "url": "https://uk.pcmag.com/ai/168818/anthropics-cryptography-research-is-real-but-it-wont-break-encryption",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/a/anthropics/anthropics-cryptography-research-is-real-but-it-wont-break-e_pdb1.jpg",
+      "publishedAt": "2026-12-01T12:59:17Z",
+      "content": "The online AI community swirled with speculation over the weekend after rumors spread that Anthropic's Claude had discovered vulnerabilities in modern cryptographic standards, the technology that pow… [+2667 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption - Politico",
+      "description": "Anthropic sends ‘warning shot’ of cracks in advanced encryptionPolitico Anthropic says it has cracked form of advanced data protection encryptionThe Guardian Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgr…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186924653",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T12:53:09Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "IAR",
+      "title": "To C or Not to C: Deeper Code Insights Through Static Analysis",
+      "description": "Discover how C-STAT, integrated into IAR Embedded Workbench, enhances code quality through advanced static analysis for C/C++ development with minimal setup and comprehensive rule checks.",
+      "url": "https://www.qt.io/blog/to-c-or-not-to-c-deeper-code-insights-through-static-analysis",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/Code%20on%20screen.jpg",
+      "publishedAt": "2026-12-01T12:48:49Z",
+      "content": "C-STAT is an innovative static analysis tool fully integrated into IAR Embedded Workbench. This article will take a closer look at what C-STAT is, and what it isnt.Static analysis?\r\nA wise man once s… [+7830 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Save Comments Share Aa + Text Size Small Medium Large Print",
+      "title": "Anthropic’s AI research exposes theoretical weakness in quantum-safe encryption",
+      "description": "Anthropic has recently released research that raises concerns about the security of specific encryption methods. The studies focus on lattice-based cryptography, which underpins post-quantum cryptographic standards like ML-KEM and ML-DSA. While the findings h…",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/anthropics-ai-research-exposes-theoretical-weakness-in-quantum-safe-encryption/articleshow/136330288.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136330568/136330568.jpg",
+      "publishedAt": "2026-12-01T12:18:55Z",
+      "content": "Anthropic’s latest AI-assisted cryptography research has raised questions about the long-term security of some encryption standards designed to withstand future quantum computers. But the findings do… [+4469 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Google Antigravity 條款放寬　第三方 Agent 可當工具呼叫",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796127289578\"} -->\nGoogle 在 Antigravity 官網條款頁列明獲準用法，容許第三方 harness 透過支援介面，把 Antigravity 當作工具或子代理呼叫。此前版本的條款則將使用第三方軟件、工具或服務存取服務列為違規，並以 OpenClaw 配合 Antigravity OAuth 為例。\n<!-- /wp:paragraph -->\n\n<!--…",
+      "url": "https://www.newmobilelife.com/2026/12/01/antigravity-third-party-harness/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/11/Antigravity-Logo.webp",
+      "publishedAt": "2026-12-01T12:17:06Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796127289578\"} -->\nGoogle 在 Antigravity 官網條款頁列明獲準用法，容許第三方 harness 透過支援介面，把 Antigravity 當作工具或子代理呼叫。此前版本的條款則將使用第三方軟件、工具或服務存取服務列為違規，並以 Op… [+1786 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Advertising Content",
+      "title": "The Passwordless Future Has Arrived. Here’s How to Make the Switch Safely",
+      "description": "Biometrics-based passkeys are becoming a common alternative to traditional passwords. Here's how to protect your accounts while you're still using both login methods.",
+      "url": "https://uk.pcmag.com/advertising-content/168638/the-passwordless-future-has-arrived-heres-how-to-make-the-switch-safely",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/photo/default/gemini-generated-image-k74go2k74go2k74g-1_drfk.jpg",
+      "publishedAt": "2026-12-01T11:04:00Z",
+      "content": "People have grown so accustomed to typing in login credentials that when a website prompts you to input a passkey instead of typing a passwordsay, by using your fingerprint on your computer keyboard … [+4753 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Infosecurity Magazine"
+      },
+      "author": "Phil Muncaster",
+      "title": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
+      "description": "The newly formed Cryptography Incident Review Group suggests existing post-quantum standards are safe for now",
+      "url": "https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/",
+      "urlToImage": "https://assets.infosecurity-magazine.com/webpage/og/51f044a9-c46f-4f9a-ab26-4fde8c6fc3e1.jpg",
+      "publishedAt": "2026-12-01T10:30:00Z",
+      "content": "A group of world-leading industry experts has advised organizations to continue with their post-quantum cryptography (PQC) journey amid rumors that AI may soon be able to crack NIST PQC algorithms.\r\n… [+4247 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MIT Technology Review"
+      },
+      "author": "Amit Katwala",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news comes after days of speculation among AI and security researchers ab…",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "urlToImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=854,569",
+      "publishedAt": "2026-12-01T10:25:16Z",
+      "content": "The labs breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy to navigate if you have a secret key, but very hard to solve if you dont. It has attr… [+2768 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CryptoSlate"
+      },
+      "author": "Gino Matos",
+      "title": "BitMine’s $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
+      "description": "BitMine’s annual report warns that AI could weaken Ethereum’s cryptography on conventional computers, a risk for its $10 billion ETH treasury.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst…",
+      "url": "https://cryptoslate.com/bitmines-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption/",
+      "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/11/tom-lee-ethereum-settlement-960x720.webp",
+      "publishedAt": "2026-12-01T10:20:21Z",
+      "content": "BitMine Chairman Tom Lee said on Nov. 30 that concerns about AIs ability to exploit security weaknesses could prompt banks and asset managers to move more quickly to blockchain settlement, including … [+6493 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic’s Claude finds theoretical way to crack complex data encryption",
+      "description": "The AI company revealed on Monday it had found a way to solve the underlying mathematical problems used for secure data encryption, but using it would be impractical for breaking real-world cryptography.",
+      "url": "https://biztoc.com/x/7e32f4586b303516",
+      "urlToImage": "https://cdn.biztoc.com/7e32f4586b303516_s.webp",
+      "publishedAt": "2026-12-01T09:21:05Z",
+      "content": "The AI company revealed on Monday it had found a way to solve the underlying mathematical problems used for secure data encryption, but using it would be impractical for breaking real-world cryptogra… [+62 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "description": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+      "url": "https://biztoc.com/x/6d82c2c2a6076f48",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T08:35:30Z",
+      "content": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.\r\nThis story appeared on cnbc.com, 2026-12-01 08:30:14."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Shikhar Gupta",
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "description": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/102699258-GettyImages-551986589.jpg?v=1716403158&w=1200&h=675",
+      "publishedAt": "2026-12-01T08:30:14Z",
+      "content": "Anthropic said unreleased versions of Claude helped uncover theoretical weaknesses in post-quantum cryptography, but that the findings pose no immediate threat to today's computer systems, Bloomberg … [+3291 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Introducing AWS Continuum for agents (Gated Preview)",
+      "description": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:19:00Z",
+      "content": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agen… [+1121 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Introducing AWS Continuum web app (Gated Preview)",
+      "description": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings,…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "content": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interf… [+1055 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New Zealand Herald"
+      },
+      "author": "Elena Eisenstadt Shirin Ghaffary",
+      "title": "Anthropic finds cryptography flaws in encryption standards, says no immediate threat",
+      "description": "Tech bosses call for 'limits on how capable superintelligence becomes relative to people'.",
+      "url": "https://www.nzherald.co.nz/business/anthropic-finds-cryptography-flaws-in-encryption-standards-says-no-immediate-threat/NSIGMC4SM5CI3DKVQ3WOXHAF5M/",
+      "urlToImage": "https://www.nzherald.co.nz/resizer/v2/UKTEEBNWOJGZRGL6MNGS3NUM6U.jpg?auth=b9d3a85410c712b7107cb3072002cedc4de73f1587bc30885ee1bf985d0bc890",
+      "publishedAt": "2026-12-01T07:48:44Z",
+      "content": "Anthropics announcement comes after speculation on social media about research involving potential breaks in encryption. Anthropic said it tested whether its algorithms could pose a practical threat … [+2344 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Steffen Zahn",
+      "title": "Anthropic's lattice findings: What they mean for your online banking",
+      "description": "Anthropic has released its papers on lattice cryptography. A new quantum algorithm targets the math behind ML-KEM and ML-DSA, but at real-world key sizes it is far slower than known attacks. What independent cryptographers say and why your online banking is s…",
+      "url": "https://www.notebookcheck.net/Anthropic-s-lattice-findings-What-they-mean-for-your-online-banking.1464208.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/anthropic-gitter-kryptografie-pexels-30547566.jpg",
+      "publishedAt": "2026-12-01T07:39:00Z",
+      "content": "The rumors from the past few days now have a source. Late on November 30, US time, Anthropic said on X that it has released a set of theoretical papers on lattice cryptography. The results were found… [+2681 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical - The Hacker News",
+      "description": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From PracticalThe Hacker News Anthropic says it has cracked form of advanced data protection encryptionThe Guardian Anthropic’s AI Finds Crack in Quantum-Proof Encryption StandardsWSJ Ant…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186921917",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T07:32:17Z",
+      "content": "\"Bond reflected that good Americans were fine people and that most of them\r\nseemed to come from Texas.\"\r\n- Ian Fleming, \"Casino Royale\""
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Omny.fm"
+      },
+      "author": "BNR Nieuwsradio",
+      "title": "Anthropic vertraagt eigen AI-ontwikkeling om veiligheid, hoopt dat concurrentie volgt",
+      "description": "Anthropic gaat de ontwikkeling van zijn eigen AI-modellen bewust vertragen. Het AI-bedrijf stelt een wachttijd van 60 tot 90 dagen voor bij het trainen van toekomstige modellen met de eigen frontiermodellen, de meest geavanceerde AI-modellen. Ook schuift Anth…",
+      "url": "https://omny.fm/shows/tech-update/anthropic-vertraagt-eigen-ai-ontwikkeling-om-veiligheid-hoopt-dat-concurrentie-volgt",
+      "urlToImage": "https://omny.fm/shows/tech-update/anthropic-vertraagt-eigen-ai-ontwikkeling-om-veiligheid-hoopt-dat-concurrentie-volgt/image.jpg?t=1670227921&size=wideShare",
+      "publishedAt": "2026-12-01T07:06:54Z",
+      "content": "Anthropic gaat de ontwikkeling van zijn eigen AI-modellen bewust vertragen. Het AI-bedrijf stelt een wachttijd van 60 tot 90 dagen voor bij het trainen van toekomstige modellen met de eigen frontierm… [+1854 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Chris Lentricchia Head of Product Marketing Sweet Security, Sponsored",
+      "title": "The attacks that worked in 2026 didn’t break anything",
+      "description": "For most of the history of application security, attacks were loud. Somebody stuffed a SQL statement into a login form, a buffer overflowed, or a process did something it had no business doing. Something broke, and if you were watching, you saw it. I spent pa…",
+      "url": "https://www.helpnetsecurity.com/2026/12/01/sweet-security-application-security-threats/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/11/27100122/sweet_security-application_security_threats.webp",
+      "publishedAt": "2026-12-01T06:00:20Z",
+      "content": "For most of the history of application security, attacks were loud. Somebody stuffed a SQL statement into a login form, a buffer overflowed, or a process did something it had no business doing. Somet… [+7759 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Verified-garbage.dev"
+      },
+      "author": "tsx",
+      "title": "Announcing Verified Garbage: An experimental formally verified cryptography library – Verified Garbage",
+      "description": "Verified Garbage is an experimental cryptography library, implemented entirely by LLMs. All of the cryptography primitives are formally verified using Lean.",
+      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T05:47:01Z",
+      "content": "Implementors of cryptographic libraries face complicated trade-offs. Some of the most challenging trade-offs are between performance, security and verifiability, complexity, and cross-platform suppor… [+7119 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cirgrgrgrgrgrg.org"
+      },
+      "author": "mxmerz",
+      "title": "Cryptography Incident Review Group Review Group Review Group Review Group Review Group Review Group",
+      "description": "The CIRGRGRGRGRGRG is a review group aiming to review the review group reviewing the review group reviewing the review group reviewing the review group reviewing the review group.",
+      "url": "https://cirgrgrgrgrgrg.org/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T05:47:01Z",
+      "content": "The CIRGRGRGRGRGRG is a review group aiming to review the review group reviewing the review group reviewing the review group reviewing the review group reviewing the review group.\r\nThe group under re… [+615 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Anthropic says unreleased Claude models found theoretical way to crack internet encryption - CBS News",
+      "description": "Anthropic says unreleased Claude models found theoretical way to crack internet encryptionCBS News Anthropic’s AI finds theoretical ways to attack data-protecting encryption | CNN BusinessCNN Anthropic says mathematical find raises questions about some forms …",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186920799",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T05:12:20Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Anthropic's AI Finds Crack In Quantum-Proof Encryption Standards",
+      "description": "\"Anthropic has announced the discovery of a quantum algorithm that would be capable of cracking the ML-KEM and ML-DSA post-quantum cryptography schemes that are currently in use,\" writes Slashdot reader GameboyRMH, citing a report from The Guardian. \"Don't wo…",
+      "url": "https://it.slashdot.org/story/26/12/01/024228/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards",
+      "urlToImage": "https://a.fsdn.com/sd/topics/encryption_64.png",
+      "publishedAt": "2026-12-01T03:30:00Z",
+      "content": "\"The results do not have practical, real-world consequences for today's security systems,\" the company's X post reads. \"We tested whether [the method] could be extended to pose a practical threat to … [+1211 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Jingyue Hsiao",
+      "title": "AI labs tread carefully on code-breaking math as RSA rumor jolts markets",
+      "description": "Advances in AI-driven mathematics are forcing frontier labs to treat cryptography as a security risk in its own right, even as an unverified rumor that an AI lab had broken RSA-2048 sent cybersecurity stocks sharply higher. What experts have seen so far point…",
+      "url": "https://www.digitimes.com/news/a20261201VL206/ai-problems-security-anthropic.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261201VL206_files/2_b.jpg",
+      "publishedAt": "2026-12-01T02:35:54Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Vitalik Buterin warns of quantum attacks on lattice cryptography",
+      "description": "The potential vulnerability of lattice cryptography to quantum and AI advances underscores the urgent need for diversified cryptographic strategies.\nThe post Vitalik Buterin warns of quantum attacks on lattice cryptography appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/vitalik-buterin-quantum-lattice-cryptography-warning/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30212441/cb-image-NUa4CmRB-800x420.webp",
+      "publishedAt": "2026-12-01T02:24:43Z",
+      "content": "The Ethereum co-founder says the threat shows why crypto needs backup cryptographic primitives, with AI helping speed up the workVitalik Buterin wants the crypto industry to stop putting all its secu… [+3873 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Estefano Gomez",
+      "title": "Buterin warns of quantum threats to lattice cryptography, urges backup solutions",
+      "description": "The call for cryptographic diversity highlights the urgency for innovation to safeguard against potential quantum computing vulnerabilities.\nThe post Buterin warns of quantum threats to lattice cryptography, urges backup solutions appeared first on Crypto Bri…",
+      "url": "https://cryptobriefing.com/buterin-warns-of-quantum-threats-to-lattice-cryptography-urges-backup-solutions/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30212245/cb-image-20nSUKct-800x450.jpg",
+      "publishedAt": "2026-12-01T02:22:47Z",
+      "content": "Disclaimer\r\nThis article contains analysis of publicly available information and market data and is for informational purposes only. It does not constitute investment advice or a recommendation to bu… [+483 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic Finds Cryptography Weaknesses With No Immediate Threat",
+      "description": "Anthropic PBC has found a set of potential weaknesses in a leading category of post-quantum cryptography that is intended to protect against attacks that could be enabled by future quantum computers.\nMost Read from Bloomberg\n- Norway's Wealth Fund Again Votes…",
+      "url": "https://biztoc.com/x/8af89a0825991e5a",
+      "urlToImage": "https://cdn.biztoc.com/8af89a0825991e5a_s.webp",
+      "publishedAt": "2026-12-01T02:17:13Z",
+      "content": "Anthropic PBC has found a set of potential weaknesses in a leading category of post-quantum cryptography that is intended to protect against attacks that could be enabled by future quantum computers.… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": "Dr Johannes B. Ullrich",
+      "title": "PHP Obfuscator Web Shell; Anthropic Post-Quantum Review; Apple App Store Spyware (Dec 1st 2026)",
+      "description": "Johannes covers a webshell dropped through a backdoored PHP obfuscator, Anthropic's lattice post-quantum cryptanalysis and the Cryptography Incident Review Group's assessment, and Italian government spyware that sat in Apple's App Store for six months.\nBackdo…",
+      "url": "https://isc.sans.edu/podcastdetail/10198",
+      "urlToImage": "https://isc.sans.edu/images/podcast1400.jpg",
+      "publishedAt": "2026-12-01T02:00:02Z",
+      "content": "Johannes covers a webshell dropped through a backdoored PHP obfuscator, Anthropic's lattice post-quantum cryptanalysis and the Cryptography Incident Review Group's assessment, and Italian government … [+1754 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards - WSJ",
+      "description": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption StandardsWSJ Anthropic says it has cracked form of advanced data protection encryptionThe Guardian Why breakthroughs in AI cryptography spark fears over the security of banking and online transactionsLe M…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186919535",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T01:53:08Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The internet's secrets are still safe — at least, for now",
+      "description": "Rumors of AI encryption spread after Elon Musk weighed in.\nSilas Stein/picture alliance via Getty Images\nA new cryptography group said Anthropic flagged a possible weakness in post-quantum encryption.\nRumors a frontier AI lab cracked a key internet security s…",
+      "url": "https://biztoc.com/x/4dd137ca9509bf00",
+      "urlToImage": "https://cdn.biztoc.com/4dd137ca9509bf00_s.webp",
+      "publishedAt": "2026-12-01T01:30:22Z",
+      "content": "Rumors of AI encryption spread after Elon Musk weighed in.Silas Stein/picture alliance via Getty ImagesA new cryptography group said Anthropic flagged a possible weakness in post-quantum encryption.R… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "lew",
+      "title": "Anthropic พบจุดอ่อนในกระบวนการเข้ารหัสแบบ Post Quantum ยังไม่กระทบการใช้งานจริง",
+      "description": "Anthropic พบจุดอ่อนในกระบวนการเข้ารหัสแบบ Post Quantum ยังไม่กระทบการใช้งานจริง\n\n \n Body\r\n\n Anthropic รายงานถึงการค้นพบจุดอ่อนในกระบวนการเข้ารหัสลับกลุ่ม lattice ที่ได้รับความนิยมสูงในกระบวนการเข้ารหัสที่ทนทานต่อคอมพิวเตอร์ควอนตัม (post quantum cryptography) …",
+      "url": "https://www.blognone.com/node/152282",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/unknown-19.webp",
+      "publishedAt": "2026-12-01T01:08:06Z",
+      "content": "Anthropic lattice (post quantum cryptography) \r\n RSA RSA-2048 RSA-4096 \r\nCryptography Incident Review Group (CIRG) Anthropic Anthropic \r\n CIRG \r\n - GitHub: anthropics/formal-math, CIRG"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cloudflare.com"
+      },
+      "author": "Mari Galicer",
+      "title": "Post-quantum cryptography is still safe",
+      "description": null,
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "urlToImage": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp",
+      "publishedAt": "2026-12-01T01:04:14Z",
+      "content": "On November 30, Anthropic published\r\n several math papers about lattice-based cryptography\r\n. The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin… [+6655 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "GameboyRMH",
+      "title": "Anthropic announces discovery of quantum algorithm to crack current PQC schemes",
+      "description": "Anthropic has announced the discovery of a quantum algorithm that would be capable of cracking the ML-KEM and ML-DSA post-quantum cryptography schemes that are currently in use, reports The Guardian. Don't worry, though, your data is still safe for now, since…",
+      "url": "https://slashdot.org/submission/17352673/anthropic-announces-discovery-of-quantum-algorithm-to-crack-current-pqc-schemes",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T00:47:28Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "darco",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "description": "It looks like the first big cryptography news is a nothing burger:> At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more computation than the best previously known att…",
+      "url": "https://slashdot.org/submission/17352671/initial-assessment-of-anthropics-findings-on-lattice-cryptography",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T00:40:26Z",
+      "content": "It looks like the first big cryptography news is a nothing burger:&gt; At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requ… [+431 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters",
+      "description": "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources sayReuters Anthropic says it has cracked form of advanced data protection encryptionThe Guardian Anthropic Says Cryptography Findings Don’t Threaten SystemsBloombe…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186918987",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T00:32:37Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Anthropic releases lattice cryptography papers, says quantum attack has no practical impact today",
+      "description": "Anthropic's findings highlight the need for ongoing vigilance and adaptation in cryptographic standards to ensure future quantum resilience.\nThe post Anthropic releases lattice cryptography papers, says quantum attack has no practical impact today appeared fi…",
+      "url": "https://cryptobriefing.com/anthropic-lattice-cryptography-quantum/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30185535/library-anthropic-releases-lattice-cryptography-papers-says-quan-800x450.jpg",
+      "publishedAt": "2026-12-01T00:16:33Z",
+      "content": "Anthropic's lattice cryptography research shows quantum threats remain distant, reassuring current digital and blockchain security.Anthropic, the San Francisco-based artificial intelligence company, … [+4642 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Davide Castelvecchi",
+      "title": "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now",
+      "description": "The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far beyond today's capabilities.",
+      "url": "https://www.nature.com/articles/d41586-026-03913-3",
+      "urlToImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03913-3/d41586-026-03913-3_54042328.jpg",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "content": "The new Anthropic algorithm affects the ML-KEM (Module-Lattice Key Encapsulation Mechanism) and ML-DSA (Module-Lattice Digital Signature Algorithm) encryption standards.Credit: Flavio Coelho/Getty\r\nR… [+3950 chars]"
+    }
+  ]
+}

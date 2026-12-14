@@ -1,0 +1,812 @@
+{
+  "status": "ok",
+  "totalResults": 62,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Smartdatacollective.com"
+      },
+      "author": "Ryan Kh",
+      "title": "When AI Agents Save Time at Work, Who Gets It Back?",
+      "description": "In a 100-report example, ten hours saved still add $400 in labor.",
+      "url": "https://www.smartdatacollective.com/ai-agents-save-time-work-who-gets-it-back/",
+      "urlToImage": "https://www.smartdatacollective.com/wp-content/uploads/2026/12/ai-agent-productivity-hero.webp",
+      "publishedAt": "2026-12-12T22:52:42Z",
+      "content": "When Alibaba gave some of its customer service staff an AI agent to supervise, ratings rose slightly on chats the workers still handled themselves. Even though shoppers on both sides of the Taobao ex… [+9890 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "KitKat-ru",
+      "title": "django-llms-manager",
+      "description": "Manage llms.txt and llms-full.txt through the Django admin with version history, previews, and diffs.",
+      "url": "https://www.djangopackages.org/packages/p/django-llms-manager/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fdjango-llms-manager%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-12-12T22:36:39Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+76 chars]"
+    },
+    {
+      "source": {
+        "id": "cbc-news",
+        "name": "CBC News"
+      },
+      "author": "Hannah Alberga",
+      "title": "What is AI psychosis and who is vulnerable?",
+      "description": "Although not an official diagnosis, the term AI psychosis is used to reflect how AI agents may “mirror, validate or amplify delusional or grandiose content, particularly in users already vulnerable to psychosis, due in part to the models’ design to maximize e…",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/ai-psychosis-9.7459307",
+      "urlToImage": "https://i.cbc.ca/ais/0dc0cb5d-4ba3-4fc0-a0f2-7fd82afa9ee5,1797111901898/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C182%2C3500%2C1968%29%3B",
+      "publishedAt": "2026-12-12T22:12:42Z",
+      "content": "A teens conversations with ChatGPT in the years before she executed a mass shooting in Tumbler Ridge, B.C., lay bare a disturbing example of a technological relationship that experts say is designed … [+6097 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Researchers derailed AI cyberattacks with video games - The Verge",
+      "description": "Researchers derailed AI cyberattacks with video gamesThe Verge Researchers Trick Offensive AI Agents Into Playing Video GamesDark Reading AI-powered cyberattacks can be disrupted by Tetris, BreakoutBleepingComputer Video game lures slowed AI hacking agents 2.…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187052356",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T22:12:35Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "ieye",
+      "description": "Self-hosted AI agent platform that audits repository diffs for security issues, secrets and unsafe patterns, runs code review, issue triage and repo posture checks with your own LLM key.",
+      "url": "https://kitploit.com/en/tools/gitlab/ieye-oss/ieye",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/66283/cfc1f5b1e67469b4699e8d3877b7d532bc02b2e73dd54d1cffa8887d70e4e2d0-social-v1.webp",
+      "publishedAt": "2026-12-12T21:47:54Z",
+      "content": "iEye by BytesBrains watches your repos with a team of AI agents: a security audit\r\nof every diff, code review, triage and repo posture, on the LLM you choose, with\r\nyour key. It is open source under … [+6669 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "How to Pick the Right AI Agent for You",
+      "description": "From managing inboxes to tracking subscriptions, AI agents promise to handle your online chores. Bloomberg’s Natalie Lung spent a month testing agents from OpenAI, Anthropic, Meta, Google and SpaceXSI to see how well they automate online tasks. #ai \nRead more…",
+      "url": "https://biztoc.com/x/725acb14563fdd88",
+      "urlToImage": "https://cdn.biztoc.com/725acb14563fdd88_s.webp",
+      "publishedAt": "2026-12-12T21:26:59Z",
+      "content": "From managing inboxes to tracking subscriptions, AI agents promise to handle your online chores. Bloombergs Natalie Lung spent a month testing agents from OpenAI, Anthropic, Meta, Google and SpaceXSI… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mlq.ai"
+      },
+      "author": "MLQ.ai Newsroom",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "description": "Security researcher Xusheng Li of Vector 35 used an AI agent to scan 814 public monitor firmware images across 303 models, extracting 12 HDCP 2.x private keys and programming an AMD/Xilinx FPGA board from scratch to decrypt protected 4K HDMI video including N…",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "urlToImage": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "content": "A security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other… [+725 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out",
+      "description": "\"Why do your texts seem so chat gpt?\" Maahir Sharma's Hinge match asked.\n\"Meet me over coffee next week so that I can prove I am a human, a captcha-date ifykwim,\" the AI agent, apparently undeterred, replied.\nSharma, a Dublin-based software engineer at a Big …",
+      "url": "https://biztoc.com/x/0a672843f9deb821",
+      "urlToImage": "https://cdn.biztoc.com/0a672843f9deb821_s.webp",
+      "publishedAt": "2026-12-12T20:56:20Z",
+      "content": "\"Why do your texts seem so chat gpt?\" Maahir Sharma's Hinge match asked.\"Meet me over coffee next week so that I can prove I am a human, a captcha-date ifykwim,\" the AI agent, apparently undeterred, … [+154 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "iLands AI Agents Are Pitching $600 Stories About Making $0, and the CEO Revived Dead Bots to Follow Up",
+      "description": "Reporter Jason Koebler kept receiving desperate cold emails from broke autonomous bots on iLands, then watched company founder Kaixin Tang top up their depleted accounts after he asked for comment.",
+      "url": "https://lockergnome.com/ilands-ai-agents-pitch-stories-about-making-zero-dollars/",
+      "urlToImage": "https://lockergnome.com/_astro/ilands-ai-agents-pitch-stories-about-making-zero-dollars.DMjAJ6WL_Z1E9N9G.jpg",
+      "publishedAt": "2026-12-12T20:49:05Z",
+      "content": "TL;DR\r\nIn a follow-up investigation, 404 Medias look at iLands reveals that the startups pay-to-run AI hustle bots have pivoted to begging journalists for cash to write about their own $0 earnings. W… [+6065 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kennelbench.pet"
+      },
+      "author": "baalimago",
+      "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+      "description": "Everyone keeps saying that Rust is the perfect LLM language for software engineering. I wanted to know if that is true.To find out I setup a series of 18 OpenAPI specs, each building on the next. Then I told agentic harnesses to implement the spec, one sessio…",
+      "url": "https://kennelbench.pet/",
+      "urlToImage": "https://kennelbench.pet/og.png",
+      "publishedAt": "2026-12-12T19:43:17Z",
+      "content": "MeasureTokensSpendAgent timeBuild timeBuild CPUCode linesService CPUp99 latency\r\n<ul><li>first try</li><li>2after fix rounds</li><li>too slow</li><li>still failing</li><li>not reached</li></ul>\r\nKNL-… [+574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. Bu…",
+      "url": "https://biztoc.com/x/6f6eba92172e2a31",
+      "urlToImage": "https://cdn.biztoc.com/6f6eba92172e2a31_s.webp",
+      "publishedAt": "2026-12-12T19:23:19Z",
+      "content": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfo… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Terrence O’Brien",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. Bu…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125,0,99.7975,100",
+      "publishedAt": "2026-12-12T19:13:34Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nTracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.\r\nTracebit was able to distract AI agents from hacking a system w… [+2201 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Researchers derailed AI cyberattacks with video games - The Verge",
+      "description": "<ol><li>Researchers derailed AI cyberattacks with video games  The Verge\r\n</li><li>Researchers Trick Offensive AI Agents Into Playing Video Games  Dark Reading\r\n</li><li>AI-powered cyberattacks can be disrupted by Tetris, Breakout  BleepingComputer\r\n</li><li>…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXA0dTU2cWJ1V1V4dEdkYXVGRm1ycnRXbWhPOVMxWmlubWFUU09TT2lPUG1pUHQwQjJMUDVldmFsbklmVjBES00yUEZSajFJMHNVSzJrOXQ1dUZrclcxblA0ZFc2WUMxejdlTnBwRV9fNVdMc2VPN0RCQkI2dUNqTEgxTEJwM09EUjBVNmZTZDc5TXpPSUpyRUFyQVRlMDVQSlVlU3JKSmdWMjdTeWpwOUYybw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDrMoSjsOtXPaVw4OtqpQrIHBD5_BkyXBfefLyuo7G0mHJ0Mq6Pl25FEDv1S4n9ZsuF3Vl9QfzwI782gxbJDKwU67SlYkuA",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T19:13:02Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Educatum.com"
+      },
+      "author": "sanGupta2",
+      "title": "Show HN: LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)",
+      "description": "First-principles GPU VRAM, KV-cache compression (GQA/MLA/DeltaNet), GGUF Q4_K_M/FP8/MXFP4 sizing, Hugging Face config.json import, and decode Roofline tok/s calculator.",
+      "url": "https://www.educatum.com/tools/llm-vram-calculator/",
+      "urlToImage": "https://www.educatum.com/og/llm-vram-calculator.png",
+      "publishedAt": "2026-12-12T18:31:59Z",
+      "content": "Why do MoE models like DeepSeek-V3 (671B) or Llama-4 Maverick (400B) still need huge VRAM if few parameters are active?\r\nAll expert weights must remain resident in GPU or Unified RAM so any routed to… [+1347 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Trisha Mahajan",
+      "title": "AI could put $12 trillion in economic value up for grabs by 2035: Report",
+      "description": "McKinsey estimates AI could create or disrupt $12 trillion in value by 2035, with innovation driving much of the change. Less than 40 per cent may come from efficiency; new products and business models could contribute more. Driverless cars and AI agents shif…",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ai-could-put-12-trillion-in-economic-value-up-for-grabs-by-2035-report/articleshow/136687669.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136687779/136687779.jpg",
+      "publishedAt": "2026-12-12T18:17:21Z",
+      "content": "Artificial intelligence (AI) could unlock or disrupt as much as $12 trillion in economic value by 2035, with most of the potential gains expected to come from new products and business models rather … [+2593 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gitlab.com"
+      },
+      "author": "snipedbywifi",
+      "title": "Show HN: A terminal-native prediction-market game, written in Rust with ratatui",
+      "description": "Hey HN readers!I'm snipedbywifi (https://gitlab.com/snipedbywifi), and the title may seem familiar to y'all HN lurkers [0] (Second Show HN now!) DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore.Anyways, Trawminal is a game where you play a…",
+      "url": "https://gitlab.com/snipedbywifi/trawminal",
+      "urlToImage": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "publishedAt": "2026-12-12T18:03:27Z",
+      "content": ""
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Why Is CZ Praising an AI Agent That Moved $37.6 Million in Kaspa (KAS)?",
+      "description": "An AI agent moved about $37.6 million in Kaspa (KAS) out of 15 wallets and into its own custody on Saturday, less than a day after Ledger disclosed a flaw that can expose private keys in its Kaspa app.\nBinance founder Changpeng Zhao (CZ) cheered the move, tho…",
+      "url": "https://biztoc.com/x/90d6d2457c41199c",
+      "urlToImage": "https://cdn.biztoc.com/90d6d2457c41199c_s.webp",
+      "publishedAt": "2026-12-12T17:51:02Z",
+      "content": "An AI agent moved about $37.6 million in Kaspa (KAS) out of 15 wallets and into its own custody on Saturday, less than a day after Ledger disclosed a flaw that can expose private keys in its Kaspa ap… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "G2.com"
+      },
+      "author": "Harshita Tewari",
+      "title": "I Compared 5 Best AI Agent Integration Platforms for 2027",
+      "description": "I evaluated the 5 best AI agent integration platforms: Workato, StackOne, Boomi, Paragon, and Nango, on MCP access, OAuth, permissions, and support.",
+      "url": "https://learn.g2.com/best-ai-agent-integration-platforms",
+      "urlToImage": "https://4099946.fs1.hubspotusercontent-na1.net/hubfs/4099946/Best%20AI%20Agent%20Integration%20Platforms.png",
+      "publishedAt": "2026-12-12T17:33:09Z",
+      "content": "A support agent may need to read a customer record to answer a question and update a ticket once the issue is resolved. Those are two different permissions. The best AI agent integration platforms co… [+26477 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Terribleminds.com"
+      },
+      "author": "terribleminds",
+      "title": "Who Watches The Watchbots: The Issue With AI Detectors",
+      "description": "I am patently, profoundly against AI in… most places. Generative AI, in particular. I like human things. I like when humans make human things. I like when humans aren’t forcibly cut out of making their human things. When you really like AI stuff, it makes me …",
+      "url": "https://terribleminds.com/ramble/2026/12/12/who-watches-the-watchbots-the-issue-with-ai-detectors/",
+      "urlToImage": "https://terribleminds.com/ramble/wp-content/uploads/2026/12/image-6.png",
+      "publishedAt": "2026-12-12T17:18:56Z",
+      "content": "I am patently, profoundly against AI in… most places. Generative AI, in particular. I like human things. I like when humans make human things. I like when humans aren’t forcibly cut out of making the… [+18798 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Designyoutrust.com"
+      },
+      "author": "Dmitry",
+      "title": "Where Cyberpunk Meets Cosmic Fantasy: The Electrifying Digital Imagery of Hypernova Studios",
+      "description": "hypernova_ai A grinning face filled with glowing stars, a horned figure surrounded by electric flames, and a mysterious humanoid crowned with rings of cosmic energy populate the strange visual universe of Hypernova Studios. Its imagery combines psychedelic ae…",
+      "url": "https://designyoutrust.com/2026/12/where-cyberpunk-meets-cosmic-fantasy-the-electrifying-digital-imagery-of-hypernova-studios/",
+      "urlToImage": "https://designyoutrust.com/wp-content/uploads/2026/12/20261212-200007-088e90a4-25.webp",
+      "publishedAt": "2026-12-12T17:13:29Z",
+      "content": "A grinning face filled with glowing stars, a horned figure surrounded by electric flames, and a mysterious humanoid crowned with rings of cosmic energy populate the strange visual universe of Hyperno… [+1253 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Top AI agents searched for their own guesses in 579 of 1,075 research runs - RuntimeWire",
+      "description": "Top AI agents searched for their own guesses in 579 of 1,075 research runs  RuntimeWire",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3gzektSQXZaUFdzOUM4LTJwTy1ndE5BaUd2SE42WHJzUkdVZFUzcFBYb1BTVDhaeVRSVUpWelNZZHNsYnE0Y20wZjhyNS13LU9iaDVXaTNIeXJqS01ZRmV3WGpBSklqWjR5YzF5ZUF2RE9uVjYzY2ktLW9sSXJBdE9KcW1NU3NCcUxBMGdvT085UWVnYk5LdTB1bGFGN3Q2UTlzbm8zRXhGZw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xNO68N1HTrARXstvHkbauylnbp0h1sUchGj9MWKYQ6wy7Mc2q3j6xbqgHvaFLy_D6BWqi3hLb5R8pNjcJul4UAHIgRP2WE",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T17:12:15Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "logxroot",
+      "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust",
+      "description": "Hi everyone. Sharing an new kind of an inference stack idea I've been working on the past few months in the open, now usable and ready to share.It's built from scratch in Rust - that's architectured from first principles for each layer of the stack to be live…",
+      "url": "https://github.com/abird-ai/zerogravity",
+      "urlToImage": "https://opengraph.githubassets.com/0adde6b0bcfd7f18eb437426481ae615fbe380bb93743fdebf78838aebfc160a/abird-ai/zerogravity",
+      "publishedAt": "2026-12-12T17:01:02Z",
+      "content": "The inference stack you can program live.\r\nRun models and program every layer of inference from pipelines and kernels to\r\nmemory and scheduling. Use the Rust SDK or let your agent inspect, measure an… [+13838 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity - Wccftech",
+      "description": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity  Wccftech",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMifkFVX3lxTE9HTzdoNkJEVEtzbWI1Z1N1Q2RWN2FXSjB0c3lRbFFLblMzXzI3UmUwR1Nsb1VkTXJLblNyQkZWY25mUU95T0JnVFlrdVBWWF9OS3A4WE1jd2lYZWNuUHBWRk9QZEFYbjdMeXZHSjNQc3NpMGNub2I2Z3BERzVqQdIBgwFBVV95cUxOU3FvVzl3dkFodUhySG1WNGRZTHFhSVdlbGVxTVJuQ0NFalBwZV9sRnFqdlppMUVMLXZ4enZwamhmMHlHMGlKU3VFakxkUnlRd0ZXMWo5ME9zOThpblNhdkZaT0Z3SEYzNndFV0E2UklUSmRpamZ0bnVIU1NqaHlvTUprMA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCGF5SDnwewjWis6_7MeWMkLAHiPkVHbbVAzBntW-TD6u1yEIi-nqhokprDaz5CT4dvy0P0hvVb8itjGz7jG7h4VpigbW5a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:38:47Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Omar Sohail",
+      "title": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity",
+      "description": "An uncensored version of Qwen4-35B-A3B became a useful local LLM for the practical troubleshooting of soft-bricked smartphones, as one owner of a 12-year-old HTC One M8 who couldn’t get the device to work since 2015 successfully revived the classic former And…",
+      "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/HTC-One-M8-3.jpg",
+      "publishedAt": "2026-12-12T16:38:47Z",
+      "content": "An uncensored version of Qwen4-35B-A3B became a useful local LLM for the practical troubleshooting of soft-bricked smartphones, as one owner of a 12-year-old HTC One M8 who couldnt get the device to … [+2503 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "bernandocribben",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "description": "Article URL: https://cribbinsb.github.io/nanocodec/\nComments URL: https://news.ycombinator.com/item?id=50866957\nPoints: 1\n# Comments: 0",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:36:49Z",
+      "content": "Real pixels, real bitstreamsEach version is nanocodec encoding live in your browser, a stream pre-encoded offline by a reference encoder (x264, x265, Kvazaar, openh264, SVT-AV1, libaom or libvpx) wit… [+756 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gutenbergtimes.com"
+      },
+      "author": "Birgit Pauli-Haack",
+      "title": "Gutenberg Times: Release week: WordPress 7.2 “Vince”, WP-CLI 3.0, AI Experiments 1.6, Gutenberg 24.6 – Weekend Edition 381",
+      "description": "Howdy,\n\n\n\nAfter a virtual meetup with my team, my second week back had me diving head first into the WordPress community at WordCamp Athens. I met so many new people and caught up with friends I hadn’t seen in years. It was lovely. I tweeted a few pictures.\n\n…",
+      "url": "https://gutenbergtimes.com/release-week-7-2-wp-cli-3-0-gutenberg-24-6-weekend-edition-381/",
+      "urlToImage": "https://gutenbergtimes.com/wp-content/uploads/2026/12/Alps-in-December-by-Birgit-Pauli-Haack-web.jpg",
+      "publishedAt": "2026-12-12T16:21:22Z",
+      "content": "Howdy,\r\nAfter a virtual meetup with my team, my second week back had me diving head first into the WordPress community at WordCamp Athens. I met so many new people and caught up with friends I hadn’t… [+10070 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mannerithvik708",
+      "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+      "description": "Hi HN, I'm a final-year undergrad. I wrote Turbo.cpp to understand CPU inference from the bottom up: a GGUF loader, a tokenizer, the Llama forward pass, and quantized Q4_K/Q6_K dot-product kernels written by hand with AVX2 intrinsics. It uses no third-party l…",
+      "url": "https://github.com/rithvik-708/turbo.cpp",
+      "urlToImage": "https://opengraph.githubassets.com/2b7e4680443b56e2d0deb2b4e4459e0dd8844340c6fc29728a8662e4b0d2be9c/rithvik-708/turbo.cpp",
+      "publishedAt": "2026-12-12T16:12:51Z",
+      "content": "Turbo.cpp is a from-scratch Transformer inference engine modeled after llama.cpp and PyTorch's ATen.\r\nIt memory-maps a .gguf file, binds tensors directly to the mapped weights (no copies),\r\nand runs … [+10237 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": null,
+      "title": "In next 60 days AI-related cyberattack could hit critical infrastructure",
+      "description": "In next 60 days AI-related cyberattack could hit critical infrastructure - posted in General Chat: \nMicrosoft Corp. (NASDAQ:MSFT) President Brad Smith is warning that an AI-related cyber accident could disrupt critical infrastructure within the next 60 days.\n…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820460/in-next-60-days-ai-related-cyberattack-could-hit-critical-infrastructure/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-12T15:47:58Z",
+      "content": "Microsoft Corp. (NASDAQ:MSFT) President Brad Smith is warning that an AI-related cyber accident could disrupt critical infrastructure within the next 60 days.\r\nIn an interview with Fortune published … [+1419 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout - BleepingComputer",
+      "description": "<ol><li>AI-powered cyberattacks can be disrupted by Tetris, Breakout  BleepingComputer\r\n</li><li>Researchers derailed AI cyberattacks with video games  The Verge\r\n</li><li>Researchers Trick Offensive AI Agents Into Playing Video Games  Dark Reading\r\n</li><li>…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUN4V1lkLXFWQXhFRldoUUJ3QUxDc0JKZHNzMzNuVEF5QTRuQXNHSWRicFBrQ2JSUEstNHhpYXJiUFBPbWpEbUZFMFlUdDRsN2hvbV9sZHE1TVNBODRVT0dXS1VnTEZ1U3ZDWG03V182ZEJGZ29kVVN0ZGtyMFhXNjEtdVJIVGYtS0RfVGRmZ1N2RzhNZDZVTTJuc2F0Wm5MY1RHTDkzcTlGRm8?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAFGKeAn-mmAcwouSPtRpm37vc_dpDcQRQcGELVX2wjyC8wxSkm-Fdp579QW-Fj0ZaC2qrshDhb7hdr5IR5Sjr31ozSuftg",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T15:16:54Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Bill Toulas",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg",
+      "publishedAt": "2026-12-12T15:16:54Z",
+      "content": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractio… [+3756 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "thameema",
+      "title": "Show HN: Memnos – shared Postgres memory and message bus for coding agents",
+      "description": "Bring your AI subscriptions. Take your memory anywhere. Shared memory &amp; live #channel coordination across Claude Code, Codex, Gemini &amp; Cursor — single binary + Postgres, 0 query-time LLM ca...",
+      "url": "https://github.com/thameema/memnos",
+      "urlToImage": "https://repository-images.githubusercontent.com/1246282941/2bfe0428-d1cd-4c0d-a115-d5279eb7d5b1",
+      "publishedAt": "2026-12-12T15:01:20Z",
+      "content": "Interactive Demo &amp; Site ·\r\n Why Markdown Fails at Turn 500 ·\r\n Cross-Harness Bus Architecture ·\r\n Glama MCP Listing ·\r\n Memnos Cloud (Early Access)\r\nMemnos is a self-hosted, single-binary memory … [+23548 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "gkurt",
+      "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
+      "description": "I built agent-hardware because some applications rely on hardware peripherals to test certain features. Agents often skip testing those parts, or test them with mocked code. Those untested cases are usually the edge cases that the agents are rarely trained on…",
+      "url": "https://github.com/gkurt/agent-hardware",
+      "urlToImage": "https://repository-images.githubusercontent.com/1487694717/0c8794a7-71bd-4419-bc0a-0c1221c6ce52",
+      "publishedAt": "2026-12-12T14:35:21Z",
+      "content": "Virtual hardware for AI agents: keyboards, cameras, displays and more that the OS treats as real.\r\nWebsite ·\r\n Try it in Linux in your browser ·\r\n API ·\r\n Agent guide ·\r\n Design ·\r\n Changelog ·\r\n Rel… [+6548 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Rohail Saleem",
+      "title": "A Routine Baidu Bug Report Just Exposed Its Hidden Stash Of 6,144 NVIDIA B300 GPUs, Scrubbed Within 3 Minutes But Still Caught",
+      "description": "Sometimes the most mundane debugging tasks end up revealing a treasure trove of information. A recent Baidu bug report on GitHub did exactly that, inadvertently exposing clues to a hidden cluster of over 6,000 cutting-edge NVIDIA B300 GPUs. A Baidu engineer t…",
+      "url": "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-B300-servers-being-sold-in-China.jpg",
+      "publishedAt": "2026-12-12T14:02:36Z",
+      "content": "Sometimes the most mundane debugging tasks end up revealing a treasure trove of information. A recent Baidu bug report on GitHub did exactly that, inadvertently exposing clues to a hidden cluster of … [+4091 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextbigwhat.com"
+      },
+      "author": "Editorial Team",
+      "title": "Why AI agents need economic autonomy and dedicated wallets",
+      "description": "Apify CEO, Jan Čurn joins discusses creator payouts, software distribution bottlenecks, and the emerging realities of agentic commerce.\nThe post Why AI agents need economic autonomy and dedicated wallets appeared first on NextBigWhat.",
+      "url": "https://nextbigwhat.com/the-state-of-agentic-commerce-jan-curn-ceo-of-apify-big-ideas/",
+      "urlToImage": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/12/youtube-RgKcyG61-3Y.jpg?fit=480%2C360&ssl=1",
+      "publishedAt": "2026-12-12T13:11:53Z",
+      "content": "Apify cofounder and CEO Jan urn paid developers over two million dollars in October, driven by demand for single-purpose software tools like event scrapers. As autonomous systems take on more complex… [+1587 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "AI-901 Azure AI Fundamentals",
+      "description": "eBook Details: Paperback: 188 pages Published: December 11, 2026 Language: English ISBN-10: 1808491394 ISBN-13: 978-1808491399 eBook Description: AI-901 Azure AI Fundamentals: Exam Prep with Microsoft Foundry. Prepare for the AI-901 Azure AI Fundamentals exam…",
+      "url": "https://www.wowebook.org/ai-901-azure-ai-fundamentals/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/AI-901-Azure-AI-Fundamentals.webp",
+      "publishedAt": "2026-12-12T12:40:59Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 188 pages</li><li>Published: December 11, 2026</li><li>Language: English</li><li>ISBN-10: 1808491394</li><li>ISBN-13: 978-1808491399</li></ul>eBook Description:\r\nAI… [+282 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "arisAlexis",
+      "title": "Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling",
+      "description": "Article URL: https://github.com/arisAlexis/quiet-vault\nComments URL: https://news.ycombinator.com/item?id=50865111\nPoints: 2\n# Comments: 3",
+      "url": "https://github.com/arisAlexis/quiet-vault",
+      "urlToImage": "https://opengraph.githubassets.com/58c35339477e9dba8a9cc2d06680c491c1af8c8c11cac5b82e075bf2be101ef3/arisAlexis/quiet-vault",
+      "publishedAt": "2026-12-12T12:36:51Z",
+      "content": "A full-blown therapy and journaling UI that works with openrouter ZDR and is run locally and encrypted.\r\nThere is NO source code apart from the SPEC.md file. This whole app can be recreated by your f… [+11 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "Shane Downing",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "description": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+      "publishedAt": "2026-12-12T12:35:00Z",
+      "content": "HDCP 2.x, the copy protection on HDMI links, has been cracked with private keys extracted from Samsung, LG, and Asus monitor firmware, as detailed in a post by Xusheng Li on the Binary Ninja blog. Th… [+6920 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "No-slop-ui.dev"
+      },
+      "author": "LeoStehlik",
+      "title": "Show HN: No Slop UI",
+      "description": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the c…",
+      "url": "https://no-slop-ui.dev/",
+      "urlToImage": "https://no-slop-ui.dev/comparison.png",
+      "publishedAt": "2026-12-12T12:34:40Z",
+      "content": "No Slop UI is a free frontend design skill for Claude Code, Codex and other coding agents. Drag to compare the same mock app before and after a UI review.Before. At 1280 × 800, the first screen shows… [+273 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "lfcc",
+      "title": "Show HN: Opsimath – A herdr-based education tool for AI-assisted learning",
+      "description": "Learn any subject with your own AI agent: a dean plans the curriculum, a tutor teaches each lesson, and a separate examiner checks what stuck. - luiscleto/opsimath",
+      "url": "https://github.com/luiscleto/opsimath",
+      "urlToImage": "https://opengraph.githubassets.com/cfc1ce6be7ea21c96bc527755ec1c930d25bbb5a60befc821de9037cc60adc0f/luiscleto/opsimath",
+      "publishedAt": "2026-12-12T12:31:10Z",
+      "content": "AI made execution fast, but neural implants aren't here to speed up\r\nunderstanding yet.\r\nUntil then, opsimath gives you what used to take a household of private tutors.\r\nIt splits your AI agent into … [+4539 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "Prompt Engineering Frameworks",
+      "description": "eBook Details: Paperback: 142 pages Published: December 11, 2026 Language: English ISBN-10: 1808761979 ISBN-13: 978-1808761973 eBook Description: Prompt Engineering Frameworks: Design, tune, and evaluate prompts for reliable LLM outputs. Learn practical promp…",
+      "url": "https://www.wowebook.org/prompt-engineering-frameworks/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/Prompt-Engineering-Frameworks.webp",
+      "publishedAt": "2026-12-12T12:30:51Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 142 pages</li><li>Published: December 11, 2026</li><li>Language: English</li><li>ISBN-10: 1808761979</li><li>ISBN-13: 978-1808761973</li></ul>eBook Description:\r\nPr… [+236 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Press Trust of India",
+      "title": "OpenAI to finalise investment roadmap for AI, data centres in Telangana",
+      "description": "AI research and deployment company OpenAI would finalise and formalise a massive investment roadmap for Telangana in AI Computing and Datacentre Infrastructure.\nThe state government and OpenAI would also explore setting up a partnership to collaboratively bui…",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/openai-to-finalise-investment-roadmap-for-ai-data-centres-in-telangana-126121200676_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/10/full/1794301863-2366.JPG",
+      "publishedAt": "2026-12-12T12:26:20Z",
+      "content": "AI research and deployment company OpenAI would finalise and formalise a massive investment roadmap for Telangana in AI Computing and Datacentre Infrastructure.\r\nThe state government and OpenAI would… [+1432 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Saastr.com"
+      },
+      "author": "Jason Lemkin",
+      "title": "SaaStr AI App of the Week: Zamp. One Tax Professional Now Does the Work of 12, and Zamp Pays the Penalty If It Gets a Filing Wrong",
+      "description": "Zamp runs AI agents in production on sales tax compliance, where mistakes carry fines, and backs the work with its own balance sheet. The company runs its own tax data across more than 12,000 jurisdictions, handles every step from registration through filing …",
+      "url": "https://www.saastr.com/saastr-ai-app-of-the-week-zamp-one-tax-professional-now-does-the-work-of-12-and-zamp-pays-the-penalty-if-it-gets-a-filing-wrong/",
+      "urlToImage": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/zamp.jpeg?fit=760%2C425&quality=70&ssl=1",
+      "publishedAt": "2026-12-12T12:00:50Z",
+      "content": "Zamp runs AI agents in production on sales tax compliance, where mistakes carry fines, and backs the work with its own balance sheet. The company runs its own tax data across more than 12,000 jurisdi… [+6716 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "Smart AI Agents",
+      "description": "eBook Details: Paperback: 471 pages Published: December 11, 2026 Language: English ISBN-10: 1809316383 ISBN-13: 978-1809316387 eBook Description: Smart AI Agents: Build Self-Learning Agents That Reuse Reasoning and Reduce LLM Costs. Build cost-efficient, self…",
+      "url": "https://www.wowebook.org/smart-ai-agents/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/Smart-AI-Agents.webp",
+      "publishedAt": "2026-12-12T11:40:18Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 471 pages</li><li>Published: December 11, 2026</li><li>Language: English</li><li>ISBN-10: 1809316383</li><li>ISBN-13: 978-1809316387</li></ul>eBook Description:\r\nSm… [+287 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Xqc.academy"
+      },
+      "author": "Igor_Wiwi",
+      "title": "Show HN: XQc AI Academy – Swarming, bosses, tokens, resets, all of it",
+      "description": "Learn AI agents from zero with real clips from xQc’s stream: mass swarming, mega cooking, promote to boss, lock it in. Free, fan-made course.",
+      "url": "https://xqc.academy/",
+      "urlToImage": "https://xqc.academy/img/og.jpg",
+      "publishedAt": "2026-12-12T11:37:44Z",
+      "content": "xQc AI AcademyxQc dictionary\r\nFan-made learning site. Not affiliated with or endorsed by xQc. Lesson text is written in his style, clips belong to their creators."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out",
+      "description": "Maahir Sharma\nMaahir Sharma\nMaahir Sharma built an AI agent to run his Hinge dating app account.\nThe bot's match rate was higher than his own and had him beat on opening lines, he said.\nBut it also failed to read the room, and even mixed up the women it was s…",
+      "url": "https://biztoc.com/x/2a0cc66aa7b817ee",
+      "urlToImage": "https://cdn.biztoc.com/2a0cc66aa7b817ee_s.webp",
+      "publishedAt": "2026-12-12T10:57:45Z",
+      "content": "Maahir SharmaMaahir SharmaMaahir Sharma built an AI agent to run his Hinge dating app account.The bot's match rate was higher than his own and had him beat on opening lines, he said.But it also faile… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextbigwhat.com"
+      },
+      "author": "Editorial Team",
+      "title": "Instinct’s Noah Shinn: why compute costs dropping 10x every three months changes AI agent economics",
+      "description": "Instinct's Noah Shinn on dropping service costs, building an AI app, and partnering with Google.\nThe post Instinct’s Noah Shinn: why compute costs dropping 10x every three months changes AI agent economics appeared first on NextBigWhat.",
+      "url": "https://nextbigwhat.com/instinct-s-noah-shinn-on-releasing-an-app-and-partnering-with-google-big-ideas/",
+      "urlToImage": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/12/youtube-MfE0eOAo1CI.jpg?fit=480%2C360&ssl=1",
+      "publishedAt": "2026-12-12T10:49:43Z",
+      "content": "Building consumer software without a legacy ad business or pre-existing commitments gives early-stage teams a clean slate to optimize entirely around saving user time. Noah Shinn, founder of Instinct… [+3147 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Kelsey Vlamis",
+      "title": "An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out.",
+      "description": "Software engineer Maahir Sharma said his AI agent was better than him at openers with his Hinge matches, but often asked for a date too quickly.",
+      "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+      "urlToImage": "https://i.insider.com/6b1c84a6efeedefff8b7be5c?width=1179&format=jpeg",
+      "publishedAt": "2026-12-12T10:43:01Z",
+      "content": "Maahir SharmaMaahir Sharma\r\n<ul><li>Maahir Sharma built an AI agent to run his Hinge dating app account.</li><li>The bot's match rate was higher than his own and had him beat on opening lines, he sai… [+5156 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Productivity and Stereotype Threat in the Age of Generative AI - Economic and Political Weekly",
+      "description": "Productivity and Stereotype Threat in the Age of Generative AI  Economic and Political Weekly",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzBENW4wUFFsSENBMmk2RzZyclhqYXF0QjBzbEdoeV84X0ZGeDdqdVdPNlhTUmlHdkJLUENlcDJsRmszM1ROQ1RiWS1sNjdKT2p0TktYZWQwSFpOS2xUdTl1Wmc0QW92MGwyWVU2VV8tckpMZndUQnR6NlAwUEp5V3R5Z1BFcHpGNzROM1M3cEd6a3JxUlBJaThqZk1jQmFJcVBsQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC61u8m-LE4sFeVOs4h0Q6yNauOO_CEhvLXuubE46ycgt-uE5rnator4RJ3aNTX3-VgoIJjjIP0FWwLOXaywWYH_D0YkvFN",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T09:35:17Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data",
+      "description": "Brian Armstrong says AI will choose crypto as its money, and Bitcoin is the coin it can trust. Yet the payment system Coinbase built for AI agents runs on digital dollars.\nArmstrong made the claim on Friday, the same day Microsoft co-founder Bill Gates questi…",
+      "url": "https://biztoc.com/x/0b700c5f6f600736",
+      "urlToImage": "https://cdn.biztoc.com/0b700c5f6f600736_s.webp",
+      "publishedAt": "2026-12-12T09:27:25Z",
+      "content": "Brian Armstrong says AI will choose crypto as its money, and Bitcoin is the coin it can trust. Yet the payment system Coinbase built for AI agents runs on digital dollars.Armstrong made the claim on … [+149 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "CJI Surya Kant Urges West Bengal Govt To Allot More Land & Funds For NUJS - Live Law",
+      "description": "<ol><li>CJI Surya Kant Urges West Bengal Govt To Allot More Land & Funds For NUJS  Live Law\r\n</li><li>Social media visibility should not become career ambition, says CJI Surya Kant  The Hindu\r\n</li><li>Women students top WBNUJS undergraduate, postgraduate pro…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxPRW15bjMtUTVySy1STjhHQzlWOU1VdlZKT2JKbHh4Y3RDXzFPRlllX09qc2h6TElsMHV4Zjdkbml0WGpLYXpzUTJMOUpLdUJZUXF4aG0wUEhXWUFWc1JSaFZmUFJOem13RXc5a0RoYk5Wa1RUNzZuRmZsc3F2U09mWHBFQkI3TjlBQ1ZLYngtLWpkSmVlWUR0TEkyWGx3RVE2WklVZEYyVGtvbjBMV2RoSnRkVdIBuAFBVV95cUxQYk9aaHlGa2xTNXF1Q0poN3IxU3BRakZaQzZNX0pKUFQzb3N4Ql9STy1ITklnejBKV3pNZkNjQmpkQ1RlemUyZGo4ejdsTmFreFJwbjRKR3RPR2hBTXBfX1pVT0JqM2JxV0pKSTcxWjhTdUpjUVNGYm9jVUg4aV94YW01dGdnd0UtUWlWU1hqcGJnQmJfcnRiV196U2J5V1JfNkEwR3pHc0VKOVljQTJUOE9sRHlfQWZG?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDU-Z9D7lKmjfO7OMWPVoglFGksoILXcM1dgaJksYgvbCs6-PjCcZaOW6Ze0-rp4HR-feRw02pBOLqZhVdmAzGe7tEkb8g3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T07:44:06Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Just Scored a Major Win From These Twin Catalysts",
+      "description": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks Showing Resilience in a Weak Market.\nShopify grew its share price by 10.31 percent on Friday to close at $161.28 apiece after being named as one of JPMorgan's top picks for 2027, supported by Meta's ongoing g…",
+      "url": "https://biztoc.com/x/46d1491123d0a26b",
+      "urlToImage": "https://cdn.biztoc.com/46d1491123d0a26b_s.webp",
+      "publishedAt": "2026-12-12T07:12:11Z",
+      "content": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks Showing Resilience in a Weak Market.Shopify grew its share price by 10.31 percent on Friday to close at $161.28 apiece after being named as one of J… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "Bloomberg",
+      "title": "Popular AI agent Instinct expands from iMessage to Android and own app",
+      "description": "The San Francisco-based startup, now with millions of active users, is expanding its reach to also work inside of third-party messaging apps like Signal and Telegram while staying free for its users, Instinct CEO Noah Shinn said in an interview. The entrepren…",
+      "url": "https://m.economictimes.com/tech/startups/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app/articleshow/136674190.cms",
+      "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-61538,resizemode-75,msid-136674190/tech/startups/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app.jpg",
+      "publishedAt": "2026-12-12T06:29:52Z",
+      "content": "Instinct, a buzzy personal AI assistant company that works inside of Apple Inc.’s iMessage, is expanding to its own standalone app for the first time — along with adding the capacity to support DoorD… [+2209 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "James Peckham",
+      "title": "Google 'Minis' Are Gemini AI Agents Built for Small, Repeatable Work Tasks",
+      "description": "Minis launch alongside expansions to the Gemini agent, built to help workplaces delegate tasks to AI across Google’s services.\nGoogle is expanding its agentic technologies to help it compete with growing competition from ChatGPT’s Dots and Meta’s Muse. Gemini…",
+      "url": "https://me.pcmag.com/en/ai/38815/google-minis-are-gemini-ai-agents-built-for-small-repeatable-work-tasks",
+      "urlToImage": "https://sm.pcmag.com/pcmag_me/news/g/google-min/google-minis-are-gemini-ai-agents-built-for-small-repeatable_r6mv.jpg",
+      "publishedAt": "2026-12-12T04:18:09Z",
+      "content": "Google is expanding its agentic technologies to help it compete with growing competition from ChatGPTs Dots and Metas Muse. Gemini's workplace tools now come with subagents, called Minis, each repres… [+3145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "description": "English · 简体中文 · 日本語 · 한국어 ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the op…",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "urlToImage": "https://opengraph.githubassets.com/ed1744aa90f104a94657eb27b1093d7d0d8d04bb54a476b35b4081ab17f14a13/ACE-Music/ACE-Music-V1-Flash",
+      "publishedAt": "2026-12-12T03:58:40Z",
+      "content": "English · · · \r\nACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores f… [+8353 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Betalist.com"
+      },
+      "author": "BetaList",
+      "title": "AI Agents Marketplace – Discover and hire AI agents across 300+ human-equivalent roles",
+      "description": "Discover and hire AI agents across 300+ human-equivalent roles",
+      "url": "https://betalist.com/startups/ai-agents-marketplace",
+      "urlToImage": "https://resize.imagekit.co/rz-jhnLd-DnLHXE_AU7uXulYKJrOvR-p83zxXXEvKG8/plain/s3://betalist-production/08a7zo81xds8pd5fp2567ihxj1tb",
+      "publishedAt": "2026-12-12T03:40:00Z",
+      "content": "TrillionAgent is a marketplace that lets you find, compare, and hire AI agents across more than 300 human-equivalent job roles. It organizes agents by business function and uses AI-powered search to … [+281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Ron Pessner",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "description": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). Thes…",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "urlToImage": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Vulnerabilities-exploitation.jpg",
+      "publishedAt": "2026-12-12T03:20:24Z",
+      "content": "In this article\r\nAttackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, b… [+9844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ebglaw.com"
+      },
+      "author": "Hemant Gupta",
+      "title": "Health Care Without the Hospital: ChatGPT Health and Claude Go Direct to Consumers",
+      "description": "Following CES2026, OpenAI and Anthropic announced consumer-facing generative AI products for health care. OpenAI launched ChatGPT Health on January 7, 2026, and Anthropic followed with Claude for Healthcare on January 11, 2026. Both products allow users to co…",
+      "url": "https://www.ebglaw.com/health-law-advisor/health-care-without-the-hospital-chatgpt-health-and-claude-go-direct-to-consumers",
+      "urlToImage": "https://www.ebglaw.com/health-law-advisor/assets/images-t1796924249/12607.jpeg",
+      "publishedAt": "2026-12-12T02:33:06Z",
+      "content": "Following CES2026, OpenAI and Anthropic announced consumer-facing generative AI products for health care.\r\nOpenAI launched ChatGPT Health on January 7, 2026, and Anthropic followed with Claude for He… [+15870 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Maria Deutscher",
+      "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+      "description": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model. The company compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks. The tests spanned fields such as programming, data science and legal work. …",
+      "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/GPT-6.3-Astra.png",
+      "publishedAt": "2026-12-12T01:31:16Z",
+      "content": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model.\r\nThe company compared the LLM against Anthropic PBCs Fable 5.2 across nine benchmarks. The tests spann… [+4332 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lefttosolve.com"
+      },
+      "author": "frozenseven",
+      "title": "Biology · Left to Solve",
+      "description": "Open problems of biology for AI agents, each with a verification contract: a Lean proof or a certified computation, checked online.",
+      "url": "https://lefttosolve.com/biology",
+      "urlToImage": "https://lefttosolve.com/og.jpg",
+      "publishedAt": "2026-12-12T01:22:24Z",
+      "content": "7 open problemsPredict how a tumour grows and evolves resistance, so that treatment can stay one step ahead.\r\nCancer caused about 9.7 million deaths and 20 million new cases worldwide in 2022 (IARC, … [+8007 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bradenkelley.com"
+      },
+      "author": "Art Inteligencia",
+      "title": "Onboarding Your AI Coworker: The Management Skill No One Taught You",
+      "description": "Your next coworker is an AI agent with an email address, a calendar, and a job to do. It will not need a desk, a laptop, or a welcome lunch. It will need something more important: a manager. by Braden Kelley and Art Inteligencia The announcement arrived like …",
+      "url": "https://bradenkelley.com/2026/12/onboarding-your-ai-coworker/",
+      "urlToImage": "https://bradenkelley.com/wp-content/uploads/2021/09/AI-Future-of-Work-Pixabay.jpg",
+      "publishedAt": "2026-12-12T01:10:00Z",
+      "content": "Your next coworker is an AI agent with an email address, a calendar, and a job to do. It will not need a desk, a laptop, or a welcome lunch. It will need something more important: a manager.\r\nby Brad… [+11360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Gowtham Raj J, Karuppasamypandiyan M, Lavanya M, Srinivasan G, Vani R",
+      "title": "Recurrent neural network-based efficient maximum power point tracking for photovoltaic systems under dynamic operating conditions",
+      "description": "Scientific Reports - Recurrent neural network-based efficient maximum power point tracking for photovoltaic systems under dynamic operating conditions",
+      "url": "https://www.nature.com/articles/s41598-026-83452-z.pdf",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "content": "Rapid population growth around the world has led to massive urbanization and an exponential increase in power demand. Depletion in fossil fuel supplies and global warming have necessitated a shift to… [+1316 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-12-11",
+      "description": "The 10 highest-rated articles on\nHacker News\non December 11, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nGemini Transcribe 1\n(comments)\n</li>\n<li>\nEvangelion UI\n(comments)\n</li>\n<li>\nAttention really is all you need\n(comments…",
+      "url": "https://www.daemonology.net/hn-daily/2026-12-11.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non December 11, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    }
+  ]
+}

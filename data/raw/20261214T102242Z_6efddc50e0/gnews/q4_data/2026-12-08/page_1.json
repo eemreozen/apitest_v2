@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 11,
+  "articles": [
+    {
+      "id": "6b1e806f57be309280f471868335a40d",
+      "title": "'Still have each other's backs'",
+      "description": "LOS ANGELES — Pop star Pink is ending her decades-long marriage to husband Carey Hart, nearly a year after their separation. The \"Just Give Me a Reason\" and \"So What\" Grammy-winning singer filed to divorce racer Hart Tuesday, according to the New York County Supreme Court database. Pink, whose legal name is Alecia Moore, and Hart also announced their divorce on the singer's Instagram. \"This ...",
+      "content": "LOS ANGELES — Pop star Pink is ending her decades-long marriage to husband Carey Hart, nearly a year after their separation.\nThe “Just Give Me a Reason” and “So What” Grammy-winning singer filed to divorce racer Hart Tuesday, according to the New Yor... [2070 chars]",
+      "url": "https://www.spokesman.com/stories/2026/dec/08/pink-files-to-divorce-husband-carey-hart-after-21-/",
+      "image": "https://thumb.spokesman.com/P2VQg0xwe1Pzika8Hez5RBJwd1s=/2400x1260/smart/media.spokesman.com/photos/2026/12/08/6b1886d109235.hires.jpg",
+      "publishedAt": "2026-12-08T21:38:00Z",
+      "lang": "en",
+      "source": {
+        "id": "c8c865ed042eb14694b8d596e22efe99",
+        "name": "Spokane Spokesman-Review",
+        "url": "https://www.spokesman.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "00599c85887f8a6138fad0d1fb07045f",
+      "title": "Prosecutors mull felony charges against Albany County sheriff's investigator in Flock case",
+      "description": "A senior investigator with the Albany County Sheriff’s Office could face felony charges for allegedly misusing surveillance and law enforcement databases to monitor an ex-girlfriend and three others for personal",
+      "content": null,
+      "url": "https://auburnpub.com/news/state-regional/article_efc482ed-f33b-4987-b814-bc105ad2f135.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/auburnpub.com/content/tncms/assets/v3/editorial/e/fc/efc482ed-f33b-4987-b814-bc105ad2f135/6b1830d50d47c.preview.jpg?crop=1728%2C907%2C0%2C146&resize=1200%2C630&order=crop%2Cresize",
+      "publishedAt": "2026-12-08T18:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "3bb065b0dad11cde9c7e3009fd09f537",
+        "name": "Auburn Pub",
+        "url": "https://auburnpub.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "cd5c9ad26828ce403f964f85adcb48da",
+      "title": "Some businesses simply can't stop a compromised agent, report finds",
+      "description": "An AI agent can delete your database in seconds, but 78% of survey respondents need at least an hour to get one under control.",
+      "content": "ZDNET’s business brief\n78% of organizations need an hour or more to control agents.\nSecuring agents is still lagging behind deploying them.\nAI ROI has improved in 2026, but agents aren’t foolproof for businesses yet.\nAI agent adoption is on the rise,... [4117 chars]",
+      "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/purpleboxes-GettyImages-2252953366.jpg",
+      "publishedAt": "2026-12-08T17:55:26Z",
+      "lang": "en",
+      "source": {
+        "id": "e3ea77287229069329f8a7580f62ec08",
+        "name": "ZDNet",
+        "url": "https://www.zdnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9822ea0a051b160bba959f9287b360be",
+      "title": "AI was used to steal 274 million DoorDash customers' information",
+      "description": "Hackers used automated AI tools to breach DoorDash's database, stealing 274 million records containing personal information.",
+      "content": "The DoorDash breach included 274M unique email addresses, plus plenty of personal information attached to each.\nDoorDash is letting customers know that hackers obtained access to its customer database sometime in November 2026, successfully downloadi... [1704 chars]",
+      "url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/doordash-icon.jpg?quality=82&strip=all&resize=1200,628",
+      "publishedAt": "2026-12-08T14:22:00Z",
+      "lang": "en",
+      "source": {
+        "id": "151292b021d31d91d452f04b0b225727",
+        "name": "9to5Google",
+        "url": "https://9to5google.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "49c5d399840073cd8cc6b83466d9b212",
+      "title": "Database firm pgEdge taps Iceberg to bring writable historical data to PostgreSQL",
+      "description": "Database firm pgEdge taps Iceberg to bring writable historical data to PostgreSQL - SiliconANGLE",
+      "content": "Open-source enterprise database company pgEdge Inc. today announced the general availability of ColdFront 1.0, a technology that automatically moves older PostgreSQL data to low-cost object storage while keeping it accessible and writable through exi... [4513 chars]",
+      "url": "https://siliconangle.com/2026/12/08/database-firm-pgedge-taps-iceberg-to-bring-writable-historical-data-to-postgresql/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/PostgreSQL-to-Iceberg-Data-Flow.png",
+      "publishedAt": "2026-12-08T14:17:09Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d16ba2d30d02614be7acea01cb6449f0",
+      "title": "Preserving India's Canine Heritage: Himalayan Sheepdog Registry Takes Shape to Secure the Breed's Future",
+      "description": "Punjab [India], December 8: An initiative dedicated to documenting and preserving one of India's naturally evolved dog breeds is taking shape with the development of the Himalayan Sheepdog Registry. The initiative aims to establish a dedicated digital database that will bring structure to pedigree documentation, bloodline tracking, and the preservation of the breed's ancestry for future generations. The Himalayan Sheepdog, found across parts of Punjab and North India, has a history deeply connected with the traditional way of life in the region.",
+      "content": "VMPL\nPunjab [India], December 8: An initiative dedicated to documenting and preserving one of India's naturally evolved dog breeds is taking shape with the development of the Himalayan Sheepdog Registry. The initiative aims to establish a dedicated d... [5447 chars]",
+      "url": "https://www.tribuneindia.com/news/business/preserving-indias-canine-heritage-himalayan-sheepdog-registry-takes-shape-to-secure-the-breeds-future/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTYwNTdkMjMwLWYyZmEtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-08T11:27:32Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "00d3a13a1ac903c71517ce781a71c4c0",
+      "title": "Back 4 Blood 2 appears on Steam database, potentially pointing to a big reveal from Left 4 Dead veterans at Turtle Rock",
+      "description": "Could a Back 4 Blood sequel be underway?",
+      "content": "Back 4 Blood may indeed be getting a sequel from the Left 4 Dead veterans at Turtle Rock – and it could arrive quite soon, judging by a recent Steam database listing circulating online.\nIf you take a look over at SteamDB, you'll find the listing your... [1579 chars]",
+      "url": "https://www.gamesradar.com/games/fps/back-4-blood-2-appears-on-steam-database-potentially-pointing-to-a-big-reveal-from-left-4-dead-veterans-at-turtle-rock/",
+      "image": "https://cdn.mos.cms.futurecdn.net/3aa4JBvz4Sp7fMUNVEeS3d-1920-80.jpg",
+      "publishedAt": "2026-12-08T11:04:23Z",
+      "lang": "en",
+      "source": {
+        "id": "294addf97f5ee5fcc83a4cf0a07af54b",
+        "name": "GamesRadar+",
+        "url": "https://www.gamesradar.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d3da05cfc61839b5bd57912c287daa3a",
+      "title": "Woolworths shuts online shopping after second cyberattack",
+      "description": "The attack comes four days after hackers accessed a database containing the records of customers. Read more at straitstimes.com.",
+      "content": "SYDNEY – Woolworths Group, Australia’s biggest supermarket chain, has temporarily shut down online shopping as it investigates a second cyberattack in less than a week.\nThe company’s shares fell as much as 4.2% in afternoon trading on Dec 8 after the... [1519 chars]",
+      "url": "https://www.straitstimes.com/asia/australianz/woolworths-shuts-online-shopping-after-second-cyberattack",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/7dc02094e305ff766fae266351bcf878c8a81fd412ffaaeebbb8ff181b6c2cc0?t=og",
+      "publishedAt": "2026-12-08T06:13:00Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "9c3392e20472b64851dd219cc659bd4c",
+      "title": "PhilHealth, SSS, Pag-IBIG sign agreement to synchronize member records",
+      "description": "MANILA, Philippines — The Philippine Health Insurance Corporation (PhilHealth), the Social Security System (SSS) and the Home Development Mutual Fund (Pag-IBIG Fund) have signed an agreement to explore the alignment and synchronization of their member databases.",
+      "content": "MANILA, Philippines — The Philippine Health Insurance Corporation (PhilHealth), the Social Security System (SSS) and the Home Development Mutual Fund (Pag-IBIG Fund) have signed an agreement to explore the alignment and synchronization of their membe... [980 chars]",
+      "url": "https://www.manilatimes.net/2026/12/08/news/philhealth-sss-pag-ibig-sign-agreement-to-synchronize-member-records/2485420",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/08/1340051.jpg",
+      "publishedAt": "2026-12-08T02:11:00Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "88b0415e62d3e2815a81216d25fbc182",
+      "title": "IT Deptt probes city firm over suspected sharing of banks’ secret data",
+      "description": "by simran shrivastava : a nagpur-based software company that provides banking and financial data processing systems to major banks has come under the income tax (it) department’s scanner over suspected siphoning and sharing of sensitive b",
+      "content": "Figment Global Solutions Private Limited, Shankar Nagar.\nBy Simran Shrivastava :\nA Nagpur-based software company that provides banking and financial data processing systems to major banks has come under the Income Tax (IT) Department’s scanner over s... [1981 chars]",
+      "url": "https://www.thehitavada.com/Encyc/2026/12/8/it-deptt-probes-city-firm-over-suspected-sharing-of-banks-secret-data.html",
+      "image": "https://www.thehitavada.com/Encyc/2026/12/8/IT-Deptt-probes-city-firm-over-suspected-sharing_202612081145223373.jpg",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "2ff4b6327735b249ca9fe9bb8f044251",
+        "name": "The Hitavada",
+        "url": "https://www.thehitavada.com",
+        "country": "in"
+      }
+    }
+  ]
+}

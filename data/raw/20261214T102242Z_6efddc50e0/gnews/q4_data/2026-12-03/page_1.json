@@ -1,0 +1,138 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 8,
+  "articles": [
+    {
+      "id": "08ffe43ea1e34aef34c8f5f3d77bdbf9",
+      "title": "Supabase rebuilds its backend for agent",
+      "description": "Agent-native governance is reshaping Supabase Inc. as AI agents create 60% of its new databases and security chiefs push to rein in shadow IT.",
+      "content": "AI agents and nontechnical employees are now building software, and the backends behind that software are struggling to keep up. At Supabase Inc., creating a database now happens at machine speed, which makes agent-native governance a security priori... [2977 chars]",
+      "url": "https://siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Kris-Talajic-head-of-sales-AMER-of-Supabase-Inc.-and-Harold-Gimenez-vice-president-of-product-and-technology-of-Supabase-AWS-re-Invent-2026.jpg",
+      "publishedAt": "2026-12-03T18:41:31Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7534be3f78dbb259d4cc3499f8398a73",
+      "title": "Sault Innovation Centre provides Christmas Cheer with a tech upgrade",
+      "description": "Centralized database replaces outdated intake process while protecting confidential information",
+      "content": "The Sault Ste. Marie Innovation Centre partnered with Christmas Cheer to replace the charity’s outdated, cumbersome intake process with a modern, centralized database form.\nChristmas Cheer supports families in need throughout the Sault Ste. Marie are... [1570 chars]",
+      "url": "https://www.sootoday.com/local-news/sault-innovation-centre-provides-christmas-cheer-with-a-tech-upgrade-13056653",
+      "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/adobestock_548180296.jpeg;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-12-03T18:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "0ce70f407e0fa82ddaeeb29243aa8210",
+        "name": "SooToday",
+        "url": "https://www.sootoday.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "5e0e4c791179fef6547f60eb627168ca",
+      "title": "Powered Resume Screening Platform – Outlook Business",
+      "description": "ShadowHire was designed around three questions that standard applicant tracking systems leave unanswered. Is this resume telling the truth? Will this person take the job and stay? Why pay again to find candidates already in the database?",
+      "content": "Mumbai (Maharashtra) [India], December 3: ShadowHire, an AI recruitment platform, has opened a free trial of its hiring system, which scores every resume for truthfulness before a recruiter spends time on it. The company says its aim is to help emplo... [3076 chars]",
+      "url": "https://www.outlookbusiness.com/spotlight/news-wire/shadowhire-launches-free-trial-of-ai-powered-resume-screening-platform",
+      "image": "https://media.assettype.com/outlookbusiness/2026-12-03/gr3694uq/ShadowHire-banner-Catch-the-wrong-hire-before-the-first-interview-with-AI.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-03T14:28:31Z",
+      "lang": "en",
+      "source": {
+        "id": "c0017d351977ceb4ddc2cc7ec633c5cf",
+        "name": "Outlook Business",
+        "url": "https://www.outlookbusiness.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6afcf1bc36d7d26af0547bee7c4eae17",
+      "title": "Nothing Phone (5a) and Phone (5a) Pro May Be in Development, New BIS Listing Hints",
+      "description": "Nothing's upcoming Phone (5) series smartphones could be in development, with two new batteries spotted on India's BIS certification database.",
+      "content": "While Nothing is gearing up to introduce its first AI-powered device, the Nothing Ear (note), on December 8, fresh developments suggest that its smartphone portfolio could also be getting a refresh. Two previously unannounced batteries, carrying mode... [2637 chars]",
+      "url": "https://in.mashable.com/tech/116856/nothing-phone-5a-and-phone-5a-pro-may-be-in-development-new-bis-listing-hints",
+      "image": "https://sm.mashable.com/mashable_in/seo/default/z3wq-2026-12-03t151317931_f8gc.jpg",
+      "publishedAt": "2026-12-03T10:11:25Z",
+      "lang": "en",
+      "source": {
+        "id": "e894895ef041ab9c6cb7fe7223531f53",
+        "name": "Mashable India",
+        "url": "https://in.mashable.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2c96e3dba297244f04df1c429d4c6647",
+      "title": "Where Kansas State football's Collin Klein ranks in salary in Big 12",
+      "description": "USA TODAY released its annual database of FBS head coach salaries. Here's where Kansas State's Collin Klein ranks in the Big 12 and nationally.",
+      "content": "MANHATTAN — Kansas State football coach Collin Klein ranked 10th among Big 12 publicly available head coaching salaries in 2026, according to USA TODAY's annual database of FBS head coach salaries.\nUSA TODAY obtained head coaching salaries for 127 of... [2186 chars]",
+      "url": "https://www.cjonline.com/story/sports/college/cat-zone/2026/12/03/collin-klein-kansas-state-football-salary-big-12/93051215007/",
+      "image": "https://www.cjonline.com/gcdn/authoring/authoring-images/2026/09/06/NTCJ/91638112007-20250905-ksu-fooball-vs-nicholls-en-044.jpg?crop=3277,1843,x0,y0&width=3200&height=1800&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-03T09:04:54Z",
+      "lang": "en",
+      "source": {
+        "id": "239ac197106b8caad1009178d28bed13",
+        "name": "Topeka Capital-Journal",
+        "url": "https://www.cjonline.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0cfb06cf67e2e1c61706a3c8d6e9a0ab",
+      "title": "ECI denies RTI access to records of 14 objections by two election commissioners",
+      "description": "The Election Commission of India has declined to release documents concerning disagreements by election commissioners about voter registration issues. Two commissioners reportedly objected multiple times to voter database management over ten months. Commodore Lokesh K Batra requested copies of dissenting documents and steps taken to address grievances. The commission cited exemption under Section 8(1)(g) of the RTI Act for non-disclosure.",
+      "content": "Synopsis\nThe Election Commission of India has declined to release documents concerning disagreements by election commissioners about voter registration issues. Two commissioners reportedly objected multiple times to voter database management over ten... [2883 chars]",
+      "url": "https://economictimes.indiatimes.com/news/india/eci-denies-rti-access-to-records-of-14-objections-by-two-election-commissioners/articleshow/136408765.cms",
+      "image": "https://img.etimg.com/thumb/msid-136408863,width-1200,height-900,imgsize-100018,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-03T08:08:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6ac9c04ab3c12dfa2dc4d40202e5bb16",
+      "title": "Landlords’ numbers and addresses could be published on national database",
+      "description": "Safety concerns raised over plans for public list of buy-to-let investors and their properties",
+      "content": null,
+      "url": "https://www.thetimes.com/money/family-finances/article/landlords-numbers-and-addresses-could-be-published-on-national-database-k0bzglbj6",
+      "image": "https://www.thetimes.com/imageserver/image/841a8133-6d9b-4911-bca1-3b019204ce3c.jpg?strip=all&format=webp&crop=6016px%2C3384px%2C0px%2C316px&resize=1200",
+      "publishedAt": "2026-12-03T06:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b419a989918b3665a34559f5047546b6",
+        "name": "The Sunday Times",
+        "url": "https://www.thetimes.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "6716acf28b406c83443f0f1f0284ce8c",
+      "title": "He Asked Why India Never Celebrated Its Constitution: Abhishek Manu Singhvi's Emotional Tribute To His Father",
+      "description": "At OP Jindal, Abhishek Manu Singhvi recalled how his father LM Singhvi conceived Constitution Day in the mid-80s, with CJI Surya Kant and other judges cautioning that power has moved from palaces to databases and algorithms.",
+      "content": "New Delhi: It was not a lecture that began with law, but with a son remembering his father, as Rajya Sabha MP and Senior Supreme Court Advocate Dr Abhishek Manu Singhvi stood before the Chief Justice of India (CJI), two Supreme Court judges and a pac... [16311 chars]",
+      "url": "https://www.republicworld.com/india/he-asked-why-india-never-celebrated-its-constitution-abhishek-manu-singhvi-s-emotional-tribute-to-his-father-2026-12-02-142400",
+      "image": "https://img.republicworld.com/all_images/2026/12/he-asked-why-india-never-celebrated-its-constitution-abhishek-manu-singhvi-s-emotional-tribute-to-his-father-1796262175853-1280x720.webp",
+      "publishedAt": "2026-12-03T01:43:01Z",
+      "lang": "en",
+      "source": {
+        "id": "e479ce8332aab31d8bac6ba9584cedbb",
+        "name": "Republic World",
+        "url": "https://www.republicworld.com",
+        "country": "in"
+      }
+    }
+  ]
+}

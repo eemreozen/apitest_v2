@@ -1,0 +1,409 @@
+{
+  "status": "ok",
+  "totalResults": 31,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "IBM puts a number on its quantum business for the first time",
+      "description": "The News\nIBM expects to bring in $30 billion in annual revenue from its quantum computing business by 2036, putting a dollar figure on the commercial potential of the next-generation technology for the first time.\n“We’ve been talking about [post-quantum crypt…",
+      "url": "https://biztoc.com/x/4ecf7c4fd9046645",
+      "urlToImage": "https://cdn.biztoc.com/4ecf7c4fd9046645_s.webp",
+      "publishedAt": "2026-12-10T23:16:54Z",
+      "content": "The NewsIBM expects to bring in $30 billion in annual revenue from its quantum computing business by 2036, putting a dollar figure on the commercial potential of the next-generation technology for th… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "description": "Amid the ongoing cryptography meltdown, a weird beef has grown up between Bitcoiners and CloudFlare. It started when CloudFlare CEO Matthew Prince — someone presumably clued into the ongoing threats to web encryption —spread some vague warnings that encourage…",
+      "url": "https://biztoc.com/x/a1e1fae170fdfe88",
+      "urlToImage": "https://cdn.biztoc.com/a1e1fae170fdfe88_s.webp",
+      "publishedAt": "2026-12-10T23:16:31Z",
+      "content": "Amid the ongoing cryptography meltdown, a weird beef has grown up between Bitcoiners and CloudFlare. It started when CloudFlare CEO Matthew Prince someone presumably clued into the ongoing threats to… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": null,
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "description": "<p>Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. We ar…",
+      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "urlToImage": "https://bookface-images.s3.amazonaws.com/logos/f73883564c36cfedebd2d2a4dd645e59dcb12450.png?1758313721",
+      "publishedAt": "2026-12-10T21:16:05Z",
+      "content": "Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account throug… [+4281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangoproject.com"
+      },
+      "author": "Priya Pahwa, Ryan Cheley",
+      "title": "2027 DSF Board Candidates",
+      "description": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations, are published on this page. We thank everyone who put their name forward.\n\nWe also thank the board members whose…",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates/",
+      "urlToImage": "https://media.djangoproject.com/blog/images/2026/09/generic-django-70.webp",
+      "publishedAt": "2026-12-10T20:06:00Z",
+      "content": "I am a software engineer, technology community builder and concluding Master's student at Carnegie Mellon University with professional experience building and scaling backend systems using Python and… [+3834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "hangdong",
+      "title": "FlowLog is now 4x faster than Soufflé on static analysis",
+      "description": "FlowLog is an actively developed Datalog-to-Timely compiler that turns Souffle-compatible programs into standalone Differential Dataflow executables. - flowlog-rs/flowlog",
+      "url": "https://github.com/flowlog-rs/flowlog",
+      "urlToImage": "https://repository-images.githubusercontent.com/1030094345/85fb4a69-0648-447c-a2b5-4ca0d3955fff",
+      "publishedAt": "2026-12-10T19:41:47Z",
+      "content": "status · under active development; interfaces may change.\r\nFlowLog compiles Datalog into efficient and scalable Differential Dataflow rust executables. As such, FlowLog has first-class incremental ma… [+7053 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
+      "description": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.",
+      "url": "https://biztoc.com/x/4e003d42167a012a",
+      "urlToImage": "https://cdn.biztoc.com/4e003d42167a012a_s.webp",
+      "publishedAt": "2026-12-10T17:40:34Z",
+      "content": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.\r\nThis story appeared on theblock.co, 2026-12-10 17:15:02."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cryptography for normies",
+      "description": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.\nCryptography for normies\nA brief primer on keys, tactics, and threats.\nCryptography for normies\nA b…",
+      "url": "https://biztoc.com/x/9ac6b40edc697f56",
+      "urlToImage": "https://cdn.biztoc.com/9ac6b40edc697f56_s.webp",
+      "publishedAt": "2026-12-10T17:40:25Z",
+      "content": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.Cryptography for normiesA brief primer o… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Yael Grauer",
+      "title": "Cryptography for normies",
+      "description": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and s…",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0,9.9676601489831,100,80.064679702034",
+      "publishedAt": "2026-12-10T17:39:02Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nCryptography for normies\r\nA brief primer on keys, tactics, and threats.\r\nby\r\nYael GrauerClose\r\nPosts from this author will be added to your daily email digest an… [+11721 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Malwarebytes.com"
+      },
+      "author": "Danny Bradbury",
+      "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday",
+      "description": "With weaknesses in cryptography already in use, Anthropic tightens Claude’s encryption rules as Microsoft calls for AI safety laws.",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
+      "urlToImage": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/encryption-padlock.jpg",
+      "publishedAt": "2026-12-10T17:04:55Z",
+      "content": "Two technology giants in the AI industry both tried to avert an AI doomsday scenario this week. \r\nAnthropic changed its rules to stop people using Claude to find new ways to break widely used encrypt… [+5052 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI helped find a weakness in internet security – what it means for your digital privacy",
+      "description": "Anthropic researchers using artificial intelligence found a weakness in the math that underlies widely used cryptography in October 2026, according to a report in The New York Times. OpenAI researchers largely reproduced the finding in November, the paper’s s…",
+      "url": "https://biztoc.com/x/aee30c1a57d1a438",
+      "urlToImage": "https://cdn.biztoc.com/aee30c1a57d1a438_s.webp",
+      "publishedAt": "2026-12-10T16:25:49Z",
+      "content": "Anthropic researchers using artificial intelligence found a weakness in the math that underlies widely used cryptography in October 2026, according to a report in The New York Times. OpenAI researche… [+153 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "No Quantum Computer Needed; Anthropic Puts A Price-Tag On AI-Found Encryption Attack",
+      "description": "No Quantum Computer Needed; Anthropic Puts A Price-Tag On AI-Found Encryption Attack\n \nAuthored by Felix Ng via Cointelegraph,\nAnthropic researchers have estimated that an attack on elliptic-curve cryptography (ECC) using a method devised by one of its AI mod…",
+      "url": "https://biztoc.com/x/1b1af4bb4e48bb66",
+      "urlToImage": "https://cdn.biztoc.com/1b1af4bb4e48bb66_s.webp",
+      "publishedAt": "2026-12-10T16:23:44Z",
+      "content": "No Quantum Computer Needed; Anthropic Puts A Price-Tag On AI-Found Encryption Attack\r\nAuthored by Felix Ng via Cointelegraph,Anthropic researchers have estimated that an attack on elliptic-curve cryp… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Imperva.com"
+      },
+      "author": "Tim Chang",
+      "title": "Application Security at Machine Speed: How WAAP Can Keep Up",
+      "description": "Executive Summary: The AppSec Tax needs to go. Teams shouldn’t be tuning rules by hand, finding the right rate limits, and monitoring traffic before they can turn on blocking. Efficacy matters. Application security must work out of the box to keep pace with t…",
+      "url": "https://www.imperva.com/blog/application-security-at-machine-speed-how-waap-can-keep-up/",
+      "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2026/12/banner_trust_horizon.jpg",
+      "publishedAt": "2026-12-10T15:24:34Z",
+      "content": "Executive Summary:\r\n<ol><li>The AppSec Tax needs to go. Teams shouldnt be tuning rules by hand, finding the right rate limits, and monitoring traffic before they can turn on blocking.</li><li>Efficac… [+12017 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Can cryptography help us trust artificial intelligence? - Tech Xplore",
+      "description": "Can cryptography help us trust artificial intelligence?  Tech Xplore",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnZwaFRnTnhucGhES183b3Y5UWN5TVBYaGJvWExBNU5iWmE0VU13bzhONFVIV3RtR3F3cjFpMjNHOFhJck8yRG1LRl9DblNmaThpTXVSc0lKanQ1RmFCVVREV1k4QTRRWmN3bDQ3ZG9KMmdOMFhPUnJwUzNZdnFweDNTQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDbQYgAyqhKLMzvC3mpy9jhWbJrbM8Df1pyyv3dTmHRiZUuWHzrCJ-zPyXt1o8u6p8jnaTKWRxWn8MHp-FqN33oQIqnyjdv",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T15:20:04Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Harold Fritts",
+      "title": "CTERA Post-Quantum Cryptography Arrives in Portal and Edge Filer With Hybrid ML-KEM Key Exchange",
+      "description": "CTERA has added post-quantum cryptography (PQC) to the CTERA Intelligent Data Platform, with hybrid key exchange now available for TLS connections in CTERA Portal and CTERA Edge Filer, including in FIPS mode. The hybrid approach pairs a classical algorithm wi…",
+      "url": "https://www.storagereview.com/news/ctera-post-quantum-cryptography-hybrid-ml-kem-portal-edge-filer",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Storagereview-CTERA-All-In-One.jpg",
+      "publishedAt": "2026-12-10T15:07:37Z",
+      "content": "CTERA has added post-quantum cryptography (PQC) to the CTERA Intelligent Data Platform, with hybrid key exchange now available for TLS connections in CTERA Portal and CTERA Edge Filer, including in F… [+2455 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI has weakened the cryptography underpinning the digital economy",
+      "description": "The race to find provably secure alternatives has intensified",
+      "url": "https://biztoc.com/x/0f90cf9201f97695",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-10T14:52:51Z",
+      "content": "The race to find provably secure alternatives has intensified\r\nThis story appeared on economist.com, 2026-12-10 14:07:35."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Robert Huber",
+      "title": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
+      "description": "Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not.Key takeaways<ol><li>Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (ak…",
+      "url": "https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/Log4Shell%205%20year%20anniversary.png",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not.\nKey takeaways\nLog4Shell was a less… [+9309 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Decrypt Agent",
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "description": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
+      "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/bitcoin-whale-decrypt-style-03-gID_7.png",
+      "publishedAt": "2026-12-10T13:34:20Z",
+      "content": "In brief\r\n<ul><li>A wallet holding Bitcoin mined in 2010 and 2011 moved around 568 BTC on Thursday, its first outgoing transfers in more than 15 years.</li><li>Kairos Research said the coins appear t… [+4569 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Impressivewebs.com"
+      },
+      "author": "Louis Lazaris",
+      "title": "Free APIs for Developers: Add Geolocation, Weather, and Stock Data With One API Key",
+      "description": "[Sponsored] Developers who build front-end apps or JavaScript UIs know the challenges present when dealing with external data. There might be overhead with OAuth tokens or maybe the data returned isn't what you want (e.g. XML instead of JSON). Maybe you've ev…",
+      "url": "https://www.impressivewebs.com/free-apis-for-developers/",
+      "urlToImage": "https://impressivewebs.s3.amazonaws.com/social/og-image.webp",
+      "publishedAt": "2026-12-10T11:00:00Z",
+      "content": "The following is a sponsored article for APILayer, a platform that provides production-ready free APIs for developers under a single account. Code examples were tested against the live APIs.\r\nDevelop… [+16382 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ubuntu.com"
+      },
+      "author": "Bikalpa Dhakal",
+      "title": "A journey to zero-trust security in Charmed Apache Spark with Istio",
+      "description": "Zero-trust security is essential for big data environments to safeguard sensitive datasets from unauthorized access and prevent lateral movement across distributed nodes. Applying zero-trust security to big data processing, however, presents some distinct cha…",
+      "url": "https://ubuntu.com/blog/zero-trust-security-in-charmed-apache-spark-with-istio",
+      "urlToImage": "https://ubuntu.com/wp-content/uploads/9058/charmed-apache-spark-blog-banner-scaled.jpg",
+      "publishedAt": "2026-12-10T09:49:45Z",
+      "content": "Zero-trust security is essential for big data environments to safeguard sensitive datasets from unauthorized access and prevent lateral movement across distributed nodes. Applying zero-trust security… [+11998 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "What is post-quantum cryptography and why are the NSA, Google, OpenAI, and all the big technology companies are asking for it now",
+      "description": "The NSA and companies including Google, Apple and OpenAI want organisations to move to post-quantum cryptography now, after AI models from OpenAI and Anthropic found weaknesses in some of the maths that protects internet traffic. Here's what post-quantum cryp…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-post-quantum-cryptography-and-why-are-the-nsa-google-openai-and-all-the-big-technology-companies-are-asking-for-it-now/articleshow/136613320.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136616950/136616950.jpg",
+      "publishedAt": "2026-12-10T09:04:26Z",
+      "content": "US security agencies want organisations to switch to post-quantum cryptography as quickly as possible, after AI models from OpenAI and Anthropic found weaknesses in some of the mathematics that prote… [+11991 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "Trustworthy AI",
+      "description": "eBook Details: Paperback: 170 pages Published: November 27, 2026 Language: English ISBN-10: 1809204291 ISBN-13: 978-1809204295 eBook Description: Trustworthy AI: Red Teaming, Runtime Assurance, and the Architecture of Secure Intelligence. Move beyond AI align…",
+      "url": "https://www.wowebook.org/trustworthy-ai/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/Trustworthy-AI.webp",
+      "publishedAt": "2026-12-10T07:26:16Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 170 pages</li><li>Published: November 27, 2026</li><li>Language: English</li><li>ISBN-10: 1809204291</li><li>ISBN-13: 978-1809204295</li></ul>eBook Description:\r\nTr… [+289 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "Anupam Nagar",
+      "title": "SEALSQ shares surge 29% on Texas Instruments deal: 7 things to know about LAES stock",
+      "description": "Shares of SEALSQ Corp (NASDAQ: LAES) surged as much as 29% on Wednesday, December 9, after the semiconductor company announced long-term purchase, technology licensing and development agreements with Texas Instruments. The deal strengthens SEALSQ's position i…",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/sealsq-shares-surge-29-on-texas-instruments-deal-7-things-to-know-about-laes-stock/sealsq-shares-jump-29-after-texas-instruments-deal/slideshow/136612550.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136612550,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+      "publishedAt": "2026-12-10T05:47:48Z",
+      "content": "Dec 10, 2026, 11:28:13 AM IST\r\nShares of SEALSQ Corp (NASDAQ: LAES) surged as much as 29% on Wednesday, December 9, after the semiconductor company announced long-term purchase, technology licensing … [+2759 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "description": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to “immediately accelerate the transition to post-quantum cryptography” and the worl…",
+      "url": "https://biztoc.com/x/ff5282db06dd1de4",
+      "urlToImage": "https://cdn.biztoc.com/ff5282db06dd1de4_s.webp",
+      "publishedAt": "2026-12-10T03:50:13Z",
+      "content": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to immediately accelerat… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’",
+      "description": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nQuick Read\n- Milk Road podcast host John Gillen says Bitcoin's latest selloff reflects a \"crisis of confidence\" driven by fears about AI and potential weaknes…",
+      "url": "https://biztoc.com/x/42e3587319001a06",
+      "urlToImage": "https://cdn.biztoc.com/42e3587319001a06_s.webp",
+      "publishedAt": "2026-12-10T03:20:57Z",
+      "content": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.Quick Read- Milk Road podcast host John Gillen says Bitcoin's latest selloff reflects a \"crisis of … [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Charlene Chen",
+      "title": "Dell urges enterprises to shift to PQC before quantum threat arrives",
+      "description": "John Roese, Dell Technologies' global chief technology officer and chief AI officer, said enterprises must act now to replace existing encryption with post-quantum cryptography (PQC), as traditional algorithms may be vulnerable to future quantum computers.",
+      "url": "https://www.digitimes.com/news/a20261209PD241/dell-quantum-computing-technology-data-2027.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261209PD241_files/1_b.jpg",
+      "publishedAt": "2026-12-10T02:44:17Z",
+      "content": "John Roese, Dell Technologies' global chief technology officer and chief AI officer, said enterprises must act now to replace existing encryption with post-quantum cryptography (PQC), as traditional … [+56 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Tony Lambert Senior Malware Analyst",
+      "title": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
+      "description": "IntroductionZscaler ThreatLabz is tracking active exploitation of CVE-2026-142748, also referred to as NemesIIS, a newly documented pre-authentication remote code execution vulnerability affecting Microsoft .NET Framework ASP.NET applications hosted on Intern…",
+      "url": "https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/cve-new_700x467-%281%29.jpg",
+      "publishedAt": "2026-12-10T02:01:19Z",
+      "content": "Technical Analysis\r\nCVE-2026-142748 is a remote code execution vulnerability affecting Microsoft .NET Framework ASP.NET applications hosted on IIS. The vulnerability can be exploited before authentic… [+2382 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Scarlett Yu",
+      "title": "Accelerating PQC migration unlocks four growth opportunities for Taiwan chipmakers",
+      "description": "Post-quantum cryptography (PQC) has rapidly gained traction across the technology industry following a warning issued by the US National Security Agency (NSA) in early December 2026 and a joint statement from eight major US technology companies supporting acc…",
+      "url": "https://www.digitimes.com/news/a20261210PD208/taiwan-growth-technology-security-chips.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261210PD208_files/1_b.jpg",
+      "publishedAt": "2026-12-10T01:13:08Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "KenBeckwitt",
+      "title": "Show HN: Let Claude read your small-business books (read-only MCP and OAuth)",
+      "description": "Official BizBooks Pro plugin for Claude: ask about yur books (P&L, balance sheet, aging, invoices, bills in plain English. Read-only MCP server, no dependenies. - bizbooks-pro/bizbooks-pro-mcp",
+      "url": "https://github.com/bizbooks-pro/bizbooks-pro-mcp",
+      "urlToImage": "https://opengraph.githubassets.com/4c95dfdf28825a38062c98a06485c206dad2ff06f4a7f70dc5a981e1d1622a3f/bizbooks-pro/bizbooks-pro-mcp",
+      "publishedAt": "2026-12-10T00:59:23Z",
+      "content": "Ask Claude about your BizBooks Pro books in plain English, with answers drawn from your actual ledger: \"How did this quarter compare with last?\", \"Who is more than 60 days overdue?\", \"What did we spe… [+5891 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Letsencrypt.org"
+      },
+      "author": "Josh Aas",
+      "title": "A Note from our Executive Director",
+      "description": "This letter was originally published in our 2026 Annual Report.\nThis has been a year full of change for everyone, particularly in security, cryptography, and technology in general. In my 20+ years working in this scene, I can’t recall another year with so muc…",
+      "url": "https://letsencrypt.org/2026/12/10/eoy-letter-2026.html",
+      "urlToImage": "https://letsencrypt.org/images/LetsEncrypt-SocialShare.png",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "This letter was originally published in our 2026 Annual Report.\r\nThis has been a year full of change for everyone, particularly in security, cryptography, and technology in general. In my 20+ years w… [+3021 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "pgAdmin Development Team",
+      "title": "pgAdmin 4 v9.20 Released",
+      "description": "The pgAdmin Development Team is pleased to announce the release of pgAdmin 4 version 9.20. This release of pgAdmin 4 includes 129 bug fixes and new features, including fixes for 14 security vulnerabilities (CVE-2026-145782 through CVE-2026-145795). For more d…",
+      "url": "https://www.postgresql.org/about/news/pgadmin-4-v920-released-3481/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "The pgAdmin Development Team is pleased to announce the release of pgAdmin 4 version 9.20. This release of pgAdmin 4 includes 129 bug fixes and new features, including fixes for 14 security vulnerabi… [+4856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-12-09",
+      "description": "The 10 highest-rated articles on\nHacker News\non December 09, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nLocal LLM development is here?\n(comments)\n</li>\n<li>\nAsk HN: I'm burned out\n(comments)\n</li>\n<li>\nState of AI, 2026\n(com…",
+      "url": "https://www.daemonology.net/hn-daily/2026-12-09.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non December 09, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    }
+  ]
+}

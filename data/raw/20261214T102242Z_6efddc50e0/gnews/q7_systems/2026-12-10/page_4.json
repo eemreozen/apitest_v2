@@ -1,0 +1,122 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 37,
+  "articles": [
+    {
+      "id": "a8e4b70e136a81095ee7e52b807fd771",
+      "title": "Tech Mahindra Partners With Robotics Startup CynLr for Manufacturing",
+      "description": "The partnership will target automotive, semiconductor and aerospace manufacturing, with a focus on product assembly and equipment maintenance.",
+      "content": "Bengaluru-based robotics startup CynLr and Tech Mahindra have announced a partnership to help manufacturers deploy AI-powered automation across production facilities.\nThe go-to-market partnership will combine CynLr’s Object Intelligence platform with... [2903 chars]",
+      "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-partners-with-robotics-startup-cynlr-for-manufacturing",
+      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1796887196636-pz4d1m.webp&v=2",
+      "publishedAt": "2026-12-10T07:30:35Z",
+      "lang": "en",
+      "source": {
+        "id": "628299239469ffa8b7dbb809aabbcc2e",
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4b2ab3294b15319a133e38664f8de735",
+      "title": "Ethereum Foundation launches Kernel to prioritize funding for critical network infrastructure",
+      "description": "Ethereum Foundation launches the Ethereum Kernel to prioritize funding for critical blockchain infrastructure, quantum security and decentralized access.",
+      "content": "The Ethereum Foundation has introduced the Ethereum Kernel, a funding framework designed to identify the essential functions that keep the blockchain operational, secure, and accessible without relying on centralized intermediaries.\nIn a Dec. 9 annou... [6313 chars]",
+      "url": "https://crypto.news/ethereum-foundation-kernel-infrastructure-funding/",
+      "image": "https://media.crypto.news/2026/07/Ethereum1.webp",
+      "publishedAt": "2026-12-10T07:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "378e08c6044e99491e13ad97776e7c93",
+      "title": "Jammu and Kashmir Entrepreneur Eyes India's Robotics Future with AeroX Aviation",
+      "description": "Jammu and Kashmir Entrepreneur Eyes India's Robotics Future with AeroX Aviation - Robotics and artificial intelligence could play an increasingly important role in India's future, with applications ranging from defence and ... Get Latest News on Entertainment only on lokmattimes.com",
+      "content": "Robotics and artificial intelligence could play an increasingly important role in India's future, with applications ranging from defence and disaster management to entertainment, healthcare and everyday household tasks.\nLeading this vision is young e... [5285 chars]",
+      "url": "https://www.lokmattimes.com/entertainment/jammu-and-kashmir-entrepreneur-eyes-indias-robotics-future-with-aerox-aviation-a001-w01/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261210071602_202612.jpg",
+      "publishedAt": "2026-12-10T07:16:12Z",
+      "lang": "en",
+      "source": {
+        "id": "f2ddccedc9e60d844e7a1045928cad48",
+        "name": "Lokmat Times",
+        "url": "https://www.lokmattimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "09d109c954f002900d447d3ac15ca175",
+      "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+      "description": "China has been accelerating research into humanoids’ combat uses amid growing global competition to develop military robotics.",
+      "content": "An armored humanoid robot soldier saluted impressed crowds at China’s biggest air show this week, but such machines could be years from combat, even as Beijing’s civilian supply chains give it an edge in building them at scale.\nDeveloped by state-bac... [343 chars]",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578575.JPG?v=3.1",
+      "publishedAt": "2026-12-10T06:43:08Z",
+      "lang": "en",
+      "source": {
+        "id": "4b9101ef61d45607a32072a7504f5fb0",
+        "name": "The Japan Times ",
+        "url": "https://www.japantimes.co.jp",
+        "country": "jp"
+      }
+    },
+    {
+      "id": "a8b88c5dc310080843e3212961759810",
+      "title": "Frontgrade Gaisler's GR716A Microcontroller Achieves TRL 9 Through OrbFIX In-Orbit Validation",
+      "description": "/PRNewswire/ -- Frontgrade Gaisler announced today that its GR716A radiation-hardened microcontroller has achieved TRL 9 flight heritage through the successful...",
+      "content": "GOTHENBURG, Sweden, Dec. 10, 2026 /PRNewswire/ -- Frontgrade Gaisler announced today that its GR716A radiation-hardened microcontroller has achieved TRL 9 flight heritage through the successful in-orbit validation of the OrbFIX GNSS receiver develope... [3705 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/frontgrade-gaislers-gr716a-microcontroller-achieves-trl-9-through-orbfix-in-orbit-validation-302962688.html",
+      "image": "https://mmx.prnewswire.com/media/MS2051213/GR716A-by-Frontgrade-Gaisler-and-OrbFIX-GNSS-Receiver-by-Romanian-InSpace-Engineering.jpg?id=OA3124548&p=facebook",
+      "publishedAt": "2026-12-10T06:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "024e6d66461d2ece68af68f9835b5985",
+      "title": "China’s humanoid robot soldier and military robotics",
+      "description": "China’s humanoid robot soldier may be years from combat Read more at straitstimes.com.",
+      "content": "BEIJING/ZHUHAI, China – An armoured humanoid robot soldier saluted impressed crowds at China’s biggest air show this week, but such machines could be years from combat, even as Beijing’s civilian supply chains give it an edge in building them at scal... [5109 chars]",
+      "url": "https://www.straitstimes.com/asia/east-asia/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/841d6935a44d24b1abcb79a11acb9b28a363ab8139b34894a2975645386cadfb?t=og",
+      "publishedAt": "2026-12-10T01:49:44Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "ca1cfa5a2458f20fdca2d9865edbabc8",
+      "title": "China’s humanoid robot soldier and military robotics",
+      "description": "China’s humanoid robot soldier may be years from combat Read more at straitstimes.com.",
+      "content": "BEIJING/ZHUHAI, China, Dec 10 - An armoured humanoid robot soldier saluted impressed crowds at China's biggest air show this week, but such machines could be years from combat, even as Beijing's civilian supply chains give it an edge in building them... [5123 chars]",
+      "url": "https://www.straitstimes.com/asia/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/85635047bec0f8de6e81bdec58a89843379a0ee7627d718fcfd4dbfe66228be0?t=og",
+      "publishedAt": "2026-12-10T01:49:44Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    }
+  ]
+}

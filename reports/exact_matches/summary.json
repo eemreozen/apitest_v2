@@ -1,0 +1,1952 @@
+{
+  "provider": [
+    {
+      "scope": "gnews",
+      "records": 651,
+      "excluded": 0,
+      "unique": 607,
+      "repeated_texts": 25,
+      "extra_copies": 44
+    },
+    {
+      "scope": "mediastack",
+      "records": 1519,
+      "excluded": 0,
+      "unique": 1394,
+      "repeated_texts": 80,
+      "extra_copies": 125
+    },
+    {
+      "scope": "newsapi",
+      "records": 4729,
+      "excluded": 0,
+      "unique": 4031,
+      "repeated_texts": 503,
+      "extra_copies": 698
+    }
+  ],
+  "experiment": [
+    {
+      "scope": "gnews/q1_development",
+      "records": 93,
+      "excluded": 0,
+      "unique": 90,
+      "repeated_texts": 1,
+      "extra_copies": 3
+    },
+    {
+      "scope": "gnews/q2_web_mobile",
+      "records": 60,
+      "excluded": 0,
+      "unique": 58,
+      "repeated_texts": 2,
+      "extra_copies": 2
+    },
+    {
+      "scope": "gnews/q3_cloud_devops",
+      "records": 30,
+      "excluded": 0,
+      "unique": 22,
+      "repeated_texts": 3,
+      "extra_copies": 8
+    },
+    {
+      "scope": "gnews/q4_data",
+      "records": 98,
+      "excluded": 0,
+      "unique": 97,
+      "repeated_texts": 1,
+      "extra_copies": 1
+    },
+    {
+      "scope": "gnews/q5_ai_ml",
+      "records": 134,
+      "excluded": 0,
+      "unique": 124,
+      "repeated_texts": 5,
+      "extra_copies": 10
+    },
+    {
+      "scope": "gnews/q6_security",
+      "records": 119,
+      "excluded": 0,
+      "unique": 113,
+      "repeated_texts": 2,
+      "extra_copies": 6
+    },
+    {
+      "scope": "gnews/q7_systems",
+      "records": 117,
+      "excluded": 0,
+      "unique": 109,
+      "repeated_texts": 5,
+      "extra_copies": 8
+    },
+    {
+      "scope": "mediastack/all",
+      "records": 1316,
+      "excluded": 0,
+      "unique": 1231,
+      "repeated_texts": 41,
+      "extra_copies": 85
+    },
+    {
+      "scope": "mediastack/sources_news",
+      "records": 166,
+      "excluded": 0,
+      "unique": 166,
+      "repeated_texts": 0,
+      "extra_copies": 0
+    },
+    {
+      "scope": "mediastack/technology",
+      "records": 37,
+      "excluded": 0,
+      "unique": 37,
+      "repeated_texts": 0,
+      "extra_copies": 0
+    },
+    {
+      "scope": "newsapi/q1_development",
+      "records": 822,
+      "excluded": 0,
+      "unique": 805,
+      "repeated_texts": 12,
+      "extra_copies": 17
+    },
+    {
+      "scope": "newsapi/q2_web_mobile",
+      "records": 783,
+      "excluded": 0,
+      "unique": 754,
+      "repeated_texts": 12,
+      "extra_copies": 29
+    },
+    {
+      "scope": "newsapi/q3_cloud_devops",
+      "records": 133,
+      "excluded": 0,
+      "unique": 126,
+      "repeated_texts": 3,
+      "extra_copies": 7
+    },
+    {
+      "scope": "newsapi/q4_data",
+      "records": 685,
+      "excluded": 0,
+      "unique": 644,
+      "repeated_texts": 11,
+      "extra_copies": 41
+    },
+    {
+      "scope": "newsapi/q5_ai_ml",
+      "records": 828,
+      "excluded": 0,
+      "unique": 792,
+      "repeated_texts": 27,
+      "extra_copies": 36
+    },
+    {
+      "scope": "newsapi/q6_security",
+      "records": 606,
+      "excluded": 0,
+      "unique": 587,
+      "repeated_texts": 18,
+      "extra_copies": 19
+    },
+    {
+      "scope": "newsapi/q7_systems",
+      "records": 872,
+      "excluded": 0,
+      "unique": 832,
+      "repeated_texts": 19,
+      "extra_copies": 40
+    }
+  ],
+  "category": [
+    {
+      "scope": "mediastack/business",
+      "records": 43,
+      "excluded": 0,
+      "unique": 41,
+      "repeated_texts": 2,
+      "extra_copies": 2
+    },
+    {
+      "scope": "mediastack/entertainment",
+      "records": 28,
+      "excluded": 0,
+      "unique": 22,
+      "repeated_texts": 6,
+      "extra_copies": 6
+    },
+    {
+      "scope": "mediastack/general",
+      "records": 1283,
+      "excluded": 0,
+      "unique": 1199,
+      "repeated_texts": 46,
+      "extra_copies": 84
+    },
+    {
+      "scope": "mediastack/health",
+      "records": 18,
+      "excluded": 0,
+      "unique": 16,
+      "repeated_texts": 2,
+      "extra_copies": 2
+    },
+    {
+      "scope": "mediastack/politics",
+      "records": 7,
+      "excluded": 0,
+      "unique": 5,
+      "repeated_texts": 2,
+      "extra_copies": 2
+    },
+    {
+      "scope": "mediastack/science",
+      "records": 14,
+      "excluded": 0,
+      "unique": 13,
+      "repeated_texts": 1,
+      "extra_copies": 1
+    },
+    {
+      "scope": "mediastack/sports",
+      "records": 73,
+      "excluded": 0,
+      "unique": 69,
+      "repeated_texts": 4,
+      "extra_copies": 4
+    },
+    {
+      "scope": "mediastack/technology",
+      "records": 53,
+      "excluded": 0,
+      "unique": 37,
+      "repeated_texts": 15,
+      "extra_copies": 16
+    }
+  ],
+  "combined": {
+    "scope": "all",
+    "records": 6899,
+    "excluded": 0,
+    "unique": 5999,
+    "repeated_texts": 637,
+    "extra_copies": 900
+  },
+  "period": [
+    "2026-11-29",
+    "2026-12-12"
+  ],
+  "extra_copies_by_stage": {
+    "within_experiment": 312,
+    "between_experiments": 555,
+    "between_providers": 33
+  },
+  "cleaned_records": 1505,
+  "provider_intersections": [
+    {
+      "left": "gnews",
+      "right": "mediastack",
+      "left_unique": 607,
+      "right_unique": 1394,
+      "shared": 0,
+      "left_only": 607,
+      "right_only": 1394,
+      "union": 2001
+    },
+    {
+      "left": "gnews",
+      "right": "newsapi",
+      "left_unique": 607,
+      "right_unique": 4031,
+      "shared": 32,
+      "left_only": 575,
+      "right_only": 3999,
+      "union": 4606
+    },
+    {
+      "left": "mediastack",
+      "right": "newsapi",
+      "left_unique": 1394,
+      "right_unique": 4031,
+      "shared": 1,
+      "left_only": 1393,
+      "right_only": 4030,
+      "union": 5424
+    }
+  ],
+  "within_provider": [
+    {
+      "left": "gnews/q1_development",
+      "right": "gnews/q2_web_mobile",
+      "left_unique": 90,
+      "right_unique": 58,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 58,
+      "union": 148
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "gnews/q3_cloud_devops",
+      "left_unique": 90,
+      "right_unique": 22,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 22,
+      "union": 112
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "gnews/q4_data",
+      "left_unique": 90,
+      "right_unique": 97,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 97,
+      "union": 187
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "gnews/q5_ai_ml",
+      "left_unique": 90,
+      "right_unique": 124,
+      "shared": 2,
+      "left_only": 88,
+      "right_only": 122,
+      "union": 212
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "gnews/q6_security",
+      "left_unique": 90,
+      "right_unique": 113,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 113,
+      "union": 203
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "gnews/q7_systems",
+      "left_unique": 90,
+      "right_unique": 109,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 109,
+      "union": 199
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "gnews/q3_cloud_devops",
+      "left_unique": 58,
+      "right_unique": 22,
+      "shared": 1,
+      "left_only": 57,
+      "right_only": 21,
+      "union": 79
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "gnews/q4_data",
+      "left_unique": 58,
+      "right_unique": 97,
+      "shared": 1,
+      "left_only": 57,
+      "right_only": 96,
+      "union": 154
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "gnews/q5_ai_ml",
+      "left_unique": 58,
+      "right_unique": 124,
+      "shared": 1,
+      "left_only": 57,
+      "right_only": 123,
+      "union": 181
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "gnews/q6_security",
+      "left_unique": 58,
+      "right_unique": 113,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 113,
+      "union": 171
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "gnews/q7_systems",
+      "left_unique": 58,
+      "right_unique": 109,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 109,
+      "union": 167
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "gnews/q4_data",
+      "left_unique": 22,
+      "right_unique": 97,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 97,
+      "union": 119
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "gnews/q5_ai_ml",
+      "left_unique": 22,
+      "right_unique": 124,
+      "shared": 1,
+      "left_only": 21,
+      "right_only": 123,
+      "union": 145
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "gnews/q6_security",
+      "left_unique": 22,
+      "right_unique": 113,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 113,
+      "union": 135
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "gnews/q7_systems",
+      "left_unique": 22,
+      "right_unique": 109,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 109,
+      "union": 131
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "gnews/q5_ai_ml",
+      "left_unique": 97,
+      "right_unique": 124,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 124,
+      "union": 221
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "gnews/q6_security",
+      "left_unique": 97,
+      "right_unique": 113,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 113,
+      "union": 210
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "gnews/q7_systems",
+      "left_unique": 97,
+      "right_unique": 109,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 109,
+      "union": 206
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "gnews/q6_security",
+      "left_unique": 124,
+      "right_unique": 113,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 113,
+      "union": 237
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "gnews/q7_systems",
+      "left_unique": 124,
+      "right_unique": 109,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 109,
+      "union": 233
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "gnews/q7_systems",
+      "left_unique": 113,
+      "right_unique": 109,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 109,
+      "union": 222
+    },
+    {
+      "left": "mediastack/all",
+      "right": "mediastack/sources_news",
+      "left_unique": 1231,
+      "right_unique": 166,
+      "shared": 25,
+      "left_only": 1206,
+      "right_only": 141,
+      "union": 1372
+    },
+    {
+      "left": "mediastack/all",
+      "right": "mediastack/technology",
+      "left_unique": 1231,
+      "right_unique": 37,
+      "shared": 7,
+      "left_only": 1224,
+      "right_only": 30,
+      "union": 1261
+    },
+    {
+      "left": "mediastack/sources_news",
+      "right": "mediastack/technology",
+      "left_unique": 166,
+      "right_unique": 37,
+      "shared": 9,
+      "left_only": 157,
+      "right_only": 28,
+      "union": 194
+    },
+    {
+      "left": "newsapi/q1_development",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 805,
+      "right_unique": 754,
+      "shared": 82,
+      "left_only": 723,
+      "right_only": 672,
+      "union": 1477
+    },
+    {
+      "left": "newsapi/q1_development",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 805,
+      "right_unique": 126,
+      "shared": 16,
+      "left_only": 789,
+      "right_only": 110,
+      "union": 915
+    },
+    {
+      "left": "newsapi/q1_development",
+      "right": "newsapi/q4_data",
+      "left_unique": 805,
+      "right_unique": 644,
+      "shared": 51,
+      "left_only": 754,
+      "right_only": 593,
+      "union": 1398
+    },
+    {
+      "left": "newsapi/q1_development",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 805,
+      "right_unique": 792,
+      "shared": 42,
+      "left_only": 763,
+      "right_only": 750,
+      "union": 1555
+    },
+    {
+      "left": "newsapi/q1_development",
+      "right": "newsapi/q6_security",
+      "left_unique": 805,
+      "right_unique": 587,
+      "shared": 19,
+      "left_only": 786,
+      "right_only": 568,
+      "union": 1373
+    },
+    {
+      "left": "newsapi/q1_development",
+      "right": "newsapi/q7_systems",
+      "left_unique": 805,
+      "right_unique": 832,
+      "shared": 48,
+      "left_only": 757,
+      "right_only": 784,
+      "union": 1589
+    },
+    {
+      "left": "newsapi/q2_web_mobile",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 754,
+      "right_unique": 126,
+      "shared": 19,
+      "left_only": 735,
+      "right_only": 107,
+      "union": 861
+    },
+    {
+      "left": "newsapi/q2_web_mobile",
+      "right": "newsapi/q4_data",
+      "left_unique": 754,
+      "right_unique": 644,
+      "shared": 74,
+      "left_only": 680,
+      "right_only": 570,
+      "union": 1324
+    },
+    {
+      "left": "newsapi/q2_web_mobile",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 754,
+      "right_unique": 792,
+      "shared": 50,
+      "left_only": 704,
+      "right_only": 742,
+      "union": 1496
+    },
+    {
+      "left": "newsapi/q2_web_mobile",
+      "right": "newsapi/q6_security",
+      "left_unique": 754,
+      "right_unique": 587,
+      "shared": 25,
+      "left_only": 729,
+      "right_only": 562,
+      "union": 1316
+    },
+    {
+      "left": "newsapi/q2_web_mobile",
+      "right": "newsapi/q7_systems",
+      "left_unique": 754,
+      "right_unique": 832,
+      "shared": 32,
+      "left_only": 722,
+      "right_only": 800,
+      "union": 1554
+    },
+    {
+      "left": "newsapi/q3_cloud_devops",
+      "right": "newsapi/q4_data",
+      "left_unique": 126,
+      "right_unique": 644,
+      "shared": 27,
+      "left_only": 99,
+      "right_only": 617,
+      "union": 743
+    },
+    {
+      "left": "newsapi/q3_cloud_devops",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 126,
+      "right_unique": 792,
+      "shared": 10,
+      "left_only": 116,
+      "right_only": 782,
+      "union": 908
+    },
+    {
+      "left": "newsapi/q3_cloud_devops",
+      "right": "newsapi/q6_security",
+      "left_unique": 126,
+      "right_unique": 587,
+      "shared": 8,
+      "left_only": 118,
+      "right_only": 579,
+      "union": 705
+    },
+    {
+      "left": "newsapi/q3_cloud_devops",
+      "right": "newsapi/q7_systems",
+      "left_unique": 126,
+      "right_unique": 832,
+      "shared": 11,
+      "left_only": 115,
+      "right_only": 821,
+      "union": 947
+    },
+    {
+      "left": "newsapi/q4_data",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 644,
+      "right_unique": 792,
+      "shared": 44,
+      "left_only": 600,
+      "right_only": 748,
+      "union": 1392
+    },
+    {
+      "left": "newsapi/q4_data",
+      "right": "newsapi/q6_security",
+      "left_unique": 644,
+      "right_unique": 587,
+      "shared": 13,
+      "left_only": 631,
+      "right_only": 574,
+      "union": 1218
+    },
+    {
+      "left": "newsapi/q4_data",
+      "right": "newsapi/q7_systems",
+      "left_unique": 644,
+      "right_unique": 832,
+      "shared": 15,
+      "left_only": 629,
+      "right_only": 817,
+      "union": 1461
+    },
+    {
+      "left": "newsapi/q5_ai_ml",
+      "right": "newsapi/q6_security",
+      "left_unique": 792,
+      "right_unique": 587,
+      "shared": 15,
+      "left_only": 777,
+      "right_only": 572,
+      "union": 1364
+    },
+    {
+      "left": "newsapi/q5_ai_ml",
+      "right": "newsapi/q7_systems",
+      "left_unique": 792,
+      "right_unique": 832,
+      "shared": 17,
+      "left_only": 775,
+      "right_only": 815,
+      "union": 1607
+    },
+    {
+      "left": "newsapi/q6_security",
+      "right": "newsapi/q7_systems",
+      "left_unique": 587,
+      "right_unique": 832,
+      "shared": 11,
+      "left_only": 576,
+      "right_only": 821,
+      "union": 1408
+    }
+  ],
+  "across_providers": [
+    {
+      "left": "gnews/q1_development",
+      "right": "mediastack/all",
+      "left_unique": 90,
+      "right_unique": 1231,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 1231,
+      "union": 1321
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "mediastack/sources_news",
+      "left_unique": 90,
+      "right_unique": 166,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 166,
+      "union": 256
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "mediastack/technology",
+      "left_unique": 90,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 37,
+      "union": 127
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "newsapi/q1_development",
+      "left_unique": 90,
+      "right_unique": 805,
+      "shared": 3,
+      "left_only": 87,
+      "right_only": 802,
+      "union": 892
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 90,
+      "right_unique": 754,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 754,
+      "union": 844
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 90,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 126,
+      "union": 216
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "newsapi/q4_data",
+      "left_unique": 90,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 644,
+      "union": 734
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 90,
+      "right_unique": 792,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 792,
+      "union": 882
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "newsapi/q6_security",
+      "left_unique": 90,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 587,
+      "union": 677
+    },
+    {
+      "left": "gnews/q1_development",
+      "right": "newsapi/q7_systems",
+      "left_unique": 90,
+      "right_unique": 832,
+      "shared": 0,
+      "left_only": 90,
+      "right_only": 832,
+      "union": 922
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "mediastack/all",
+      "left_unique": 58,
+      "right_unique": 1231,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 1231,
+      "union": 1289
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "mediastack/sources_news",
+      "left_unique": 58,
+      "right_unique": 166,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 166,
+      "union": 224
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "mediastack/technology",
+      "left_unique": 58,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 37,
+      "union": 95
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "newsapi/q1_development",
+      "left_unique": 58,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 805,
+      "union": 863
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 58,
+      "right_unique": 754,
+      "shared": 2,
+      "left_only": 56,
+      "right_only": 752,
+      "union": 810
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 58,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 126,
+      "union": 184
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "newsapi/q4_data",
+      "left_unique": 58,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 644,
+      "union": 702
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 58,
+      "right_unique": 792,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 792,
+      "union": 850
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "newsapi/q6_security",
+      "left_unique": 58,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 587,
+      "union": 645
+    },
+    {
+      "left": "gnews/q2_web_mobile",
+      "right": "newsapi/q7_systems",
+      "left_unique": 58,
+      "right_unique": 832,
+      "shared": 0,
+      "left_only": 58,
+      "right_only": 832,
+      "union": 890
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "mediastack/all",
+      "left_unique": 22,
+      "right_unique": 1231,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 1231,
+      "union": 1253
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "mediastack/sources_news",
+      "left_unique": 22,
+      "right_unique": 166,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 166,
+      "union": 188
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "mediastack/technology",
+      "left_unique": 22,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 37,
+      "union": 59
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "newsapi/q1_development",
+      "left_unique": 22,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 805,
+      "union": 827
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 22,
+      "right_unique": 754,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 754,
+      "union": 776
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 22,
+      "right_unique": 126,
+      "shared": 1,
+      "left_only": 21,
+      "right_only": 125,
+      "union": 147
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "newsapi/q4_data",
+      "left_unique": 22,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 644,
+      "union": 666
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 22,
+      "right_unique": 792,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 792,
+      "union": 814
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "newsapi/q6_security",
+      "left_unique": 22,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 587,
+      "union": 609
+    },
+    {
+      "left": "gnews/q3_cloud_devops",
+      "right": "newsapi/q7_systems",
+      "left_unique": 22,
+      "right_unique": 832,
+      "shared": 1,
+      "left_only": 21,
+      "right_only": 831,
+      "union": 853
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "mediastack/all",
+      "left_unique": 97,
+      "right_unique": 1231,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 1231,
+      "union": 1328
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "mediastack/sources_news",
+      "left_unique": 97,
+      "right_unique": 166,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 166,
+      "union": 263
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "mediastack/technology",
+      "left_unique": 97,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 37,
+      "union": 134
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "newsapi/q1_development",
+      "left_unique": 97,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 805,
+      "union": 902
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 97,
+      "right_unique": 754,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 754,
+      "union": 851
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 97,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 126,
+      "union": 223
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "newsapi/q4_data",
+      "left_unique": 97,
+      "right_unique": 644,
+      "shared": 6,
+      "left_only": 91,
+      "right_only": 638,
+      "union": 735
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 97,
+      "right_unique": 792,
+      "shared": 1,
+      "left_only": 96,
+      "right_only": 791,
+      "union": 888
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "newsapi/q6_security",
+      "left_unique": 97,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 587,
+      "union": 684
+    },
+    {
+      "left": "gnews/q4_data",
+      "right": "newsapi/q7_systems",
+      "left_unique": 97,
+      "right_unique": 832,
+      "shared": 0,
+      "left_only": 97,
+      "right_only": 832,
+      "union": 929
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "mediastack/all",
+      "left_unique": 124,
+      "right_unique": 1231,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 1231,
+      "union": 1355
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "mediastack/sources_news",
+      "left_unique": 124,
+      "right_unique": 166,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 166,
+      "union": 290
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "mediastack/technology",
+      "left_unique": 124,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 37,
+      "union": 161
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "newsapi/q1_development",
+      "left_unique": 124,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 805,
+      "union": 929
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 124,
+      "right_unique": 754,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 754,
+      "union": 878
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 124,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 126,
+      "union": 250
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "newsapi/q4_data",
+      "left_unique": 124,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 644,
+      "union": 768
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 124,
+      "right_unique": 792,
+      "shared": 2,
+      "left_only": 122,
+      "right_only": 790,
+      "union": 914
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "newsapi/q6_security",
+      "left_unique": 124,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 587,
+      "union": 711
+    },
+    {
+      "left": "gnews/q5_ai_ml",
+      "right": "newsapi/q7_systems",
+      "left_unique": 124,
+      "right_unique": 832,
+      "shared": 0,
+      "left_only": 124,
+      "right_only": 832,
+      "union": 956
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "mediastack/all",
+      "left_unique": 113,
+      "right_unique": 1231,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 1231,
+      "union": 1344
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "mediastack/sources_news",
+      "left_unique": 113,
+      "right_unique": 166,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 166,
+      "union": 279
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "mediastack/technology",
+      "left_unique": 113,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 37,
+      "union": 150
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "newsapi/q1_development",
+      "left_unique": 113,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 805,
+      "union": 918
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 113,
+      "right_unique": 754,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 754,
+      "union": 867
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 113,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 126,
+      "union": 239
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "newsapi/q4_data",
+      "left_unique": 113,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 644,
+      "union": 757
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 113,
+      "right_unique": 792,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 792,
+      "union": 905
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "newsapi/q6_security",
+      "left_unique": 113,
+      "right_unique": 587,
+      "shared": 11,
+      "left_only": 102,
+      "right_only": 576,
+      "union": 689
+    },
+    {
+      "left": "gnews/q6_security",
+      "right": "newsapi/q7_systems",
+      "left_unique": 113,
+      "right_unique": 832,
+      "shared": 0,
+      "left_only": 113,
+      "right_only": 832,
+      "union": 945
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "mediastack/all",
+      "left_unique": 109,
+      "right_unique": 1231,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 1231,
+      "union": 1340
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "mediastack/sources_news",
+      "left_unique": 109,
+      "right_unique": 166,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 166,
+      "union": 275
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "mediastack/technology",
+      "left_unique": 109,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 37,
+      "union": 146
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "newsapi/q1_development",
+      "left_unique": 109,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 805,
+      "union": 914
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 109,
+      "right_unique": 754,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 754,
+      "union": 863
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 109,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 126,
+      "union": 235
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "newsapi/q4_data",
+      "left_unique": 109,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 644,
+      "union": 753
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 109,
+      "right_unique": 792,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 792,
+      "union": 901
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "newsapi/q6_security",
+      "left_unique": 109,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 109,
+      "right_only": 587,
+      "union": 696
+    },
+    {
+      "left": "gnews/q7_systems",
+      "right": "newsapi/q7_systems",
+      "left_unique": 109,
+      "right_unique": 832,
+      "shared": 7,
+      "left_only": 102,
+      "right_only": 825,
+      "union": 934
+    },
+    {
+      "left": "mediastack/all",
+      "right": "newsapi/q1_development",
+      "left_unique": 1231,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 1231,
+      "right_only": 805,
+      "union": 2036
+    },
+    {
+      "left": "mediastack/all",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 1231,
+      "right_unique": 754,
+      "shared": 1,
+      "left_only": 1230,
+      "right_only": 753,
+      "union": 1984
+    },
+    {
+      "left": "mediastack/all",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 1231,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 1231,
+      "right_only": 126,
+      "union": 1357
+    },
+    {
+      "left": "mediastack/all",
+      "right": "newsapi/q4_data",
+      "left_unique": 1231,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 1231,
+      "right_only": 644,
+      "union": 1875
+    },
+    {
+      "left": "mediastack/all",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 1231,
+      "right_unique": 792,
+      "shared": 0,
+      "left_only": 1231,
+      "right_only": 792,
+      "union": 2023
+    },
+    {
+      "left": "mediastack/all",
+      "right": "newsapi/q6_security",
+      "left_unique": 1231,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 1231,
+      "right_only": 587,
+      "union": 1818
+    },
+    {
+      "left": "mediastack/all",
+      "right": "newsapi/q7_systems",
+      "left_unique": 1231,
+      "right_unique": 832,
+      "shared": 0,
+      "left_only": 1231,
+      "right_only": 832,
+      "union": 2063
+    },
+    {
+      "left": "mediastack/sources_news",
+      "right": "newsapi/q1_development",
+      "left_unique": 166,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 166,
+      "right_only": 805,
+      "union": 971
+    },
+    {
+      "left": "mediastack/sources_news",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 166,
+      "right_unique": 754,
+      "shared": 0,
+      "left_only": 166,
+      "right_only": 754,
+      "union": 920
+    },
+    {
+      "left": "mediastack/sources_news",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 166,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 166,
+      "right_only": 126,
+      "union": 292
+    },
+    {
+      "left": "mediastack/sources_news",
+      "right": "newsapi/q4_data",
+      "left_unique": 166,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 166,
+      "right_only": 644,
+      "union": 810
+    },
+    {
+      "left": "mediastack/sources_news",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 166,
+      "right_unique": 792,
+      "shared": 0,
+      "left_only": 166,
+      "right_only": 792,
+      "union": 958
+    },
+    {
+      "left": "mediastack/sources_news",
+      "right": "newsapi/q6_security",
+      "left_unique": 166,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 166,
+      "right_only": 587,
+      "union": 753
+    },
+    {
+      "left": "mediastack/sources_news",
+      "right": "newsapi/q7_systems",
+      "left_unique": 166,
+      "right_unique": 832,
+      "shared": 0,
+      "left_only": 166,
+      "right_only": 832,
+      "union": 998
+    },
+    {
+      "left": "mediastack/technology",
+      "right": "newsapi/q1_development",
+      "left_unique": 37,
+      "right_unique": 805,
+      "shared": 0,
+      "left_only": 37,
+      "right_only": 805,
+      "union": 842
+    },
+    {
+      "left": "mediastack/technology",
+      "right": "newsapi/q2_web_mobile",
+      "left_unique": 37,
+      "right_unique": 754,
+      "shared": 0,
+      "left_only": 37,
+      "right_only": 754,
+      "union": 791
+    },
+    {
+      "left": "mediastack/technology",
+      "right": "newsapi/q3_cloud_devops",
+      "left_unique": 37,
+      "right_unique": 126,
+      "shared": 0,
+      "left_only": 37,
+      "right_only": 126,
+      "union": 163
+    },
+    {
+      "left": "mediastack/technology",
+      "right": "newsapi/q4_data",
+      "left_unique": 37,
+      "right_unique": 644,
+      "shared": 0,
+      "left_only": 37,
+      "right_only": 644,
+      "union": 681
+    },
+    {
+      "left": "mediastack/technology",
+      "right": "newsapi/q5_ai_ml",
+      "left_unique": 37,
+      "right_unique": 792,
+      "shared": 0,
+      "left_only": 37,
+      "right_only": 792,
+      "union": 829
+    },
+    {
+      "left": "mediastack/technology",
+      "right": "newsapi/q6_security",
+      "left_unique": 37,
+      "right_unique": 587,
+      "shared": 0,
+      "left_only": 37,
+      "right_only": 587,
+      "union": 624
+    },
+    {
+      "left": "mediastack/technology",
+      "right": "newsapi/q7_systems",
+      "left_unique": 37,
+      "right_unique": 832,
+      "shared": 0,
+      "left_only": 37,
+      "right_only": 832,
+      "union": 869
+    }
+  ],
+  "category_intersections": [
+    {
+      "left": "mediastack/business",
+      "right": "mediastack/entertainment",
+      "left_unique": 41,
+      "right_unique": 22,
+      "shared": 0,
+      "left_only": 41,
+      "right_only": 22,
+      "union": 63
+    },
+    {
+      "left": "mediastack/business",
+      "right": "mediastack/general",
+      "left_unique": 41,
+      "right_unique": 1199,
+      "shared": 1,
+      "left_only": 40,
+      "right_only": 1198,
+      "union": 1239
+    },
+    {
+      "left": "mediastack/business",
+      "right": "mediastack/health",
+      "left_unique": 41,
+      "right_unique": 16,
+      "shared": 0,
+      "left_only": 41,
+      "right_only": 16,
+      "union": 57
+    },
+    {
+      "left": "mediastack/business",
+      "right": "mediastack/politics",
+      "left_unique": 41,
+      "right_unique": 5,
+      "shared": 0,
+      "left_only": 41,
+      "right_only": 5,
+      "union": 46
+    },
+    {
+      "left": "mediastack/business",
+      "right": "mediastack/science",
+      "left_unique": 41,
+      "right_unique": 13,
+      "shared": 0,
+      "left_only": 41,
+      "right_only": 13,
+      "union": 54
+    },
+    {
+      "left": "mediastack/business",
+      "right": "mediastack/sports",
+      "left_unique": 41,
+      "right_unique": 69,
+      "shared": 0,
+      "left_only": 41,
+      "right_only": 69,
+      "union": 110
+    },
+    {
+      "left": "mediastack/business",
+      "right": "mediastack/technology",
+      "left_unique": 41,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 41,
+      "right_only": 37,
+      "union": 78
+    },
+    {
+      "left": "mediastack/entertainment",
+      "right": "mediastack/general",
+      "left_unique": 22,
+      "right_unique": 1199,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 1199,
+      "union": 1221
+    },
+    {
+      "left": "mediastack/entertainment",
+      "right": "mediastack/health",
+      "left_unique": 22,
+      "right_unique": 16,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 16,
+      "union": 38
+    },
+    {
+      "left": "mediastack/entertainment",
+      "right": "mediastack/politics",
+      "left_unique": 22,
+      "right_unique": 5,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 5,
+      "union": 27
+    },
+    {
+      "left": "mediastack/entertainment",
+      "right": "mediastack/science",
+      "left_unique": 22,
+      "right_unique": 13,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 13,
+      "union": 35
+    },
+    {
+      "left": "mediastack/entertainment",
+      "right": "mediastack/sports",
+      "left_unique": 22,
+      "right_unique": 69,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 69,
+      "union": 91
+    },
+    {
+      "left": "mediastack/entertainment",
+      "right": "mediastack/technology",
+      "left_unique": 22,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 22,
+      "right_only": 37,
+      "union": 59
+    },
+    {
+      "left": "mediastack/general",
+      "right": "mediastack/health",
+      "left_unique": 1199,
+      "right_unique": 16,
+      "shared": 0,
+      "left_only": 1199,
+      "right_only": 16,
+      "union": 1215
+    },
+    {
+      "left": "mediastack/general",
+      "right": "mediastack/politics",
+      "left_unique": 1199,
+      "right_unique": 5,
+      "shared": 1,
+      "left_only": 1198,
+      "right_only": 4,
+      "union": 1203
+    },
+    {
+      "left": "mediastack/general",
+      "right": "mediastack/science",
+      "left_unique": 1199,
+      "right_unique": 13,
+      "shared": 0,
+      "left_only": 1199,
+      "right_only": 13,
+      "union": 1212
+    },
+    {
+      "left": "mediastack/general",
+      "right": "mediastack/sports",
+      "left_unique": 1199,
+      "right_unique": 69,
+      "shared": 6,
+      "left_only": 1193,
+      "right_only": 63,
+      "union": 1262
+    },
+    {
+      "left": "mediastack/general",
+      "right": "mediastack/technology",
+      "left_unique": 1199,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 1199,
+      "right_only": 37,
+      "union": 1236
+    },
+    {
+      "left": "mediastack/health",
+      "right": "mediastack/politics",
+      "left_unique": 16,
+      "right_unique": 5,
+      "shared": 0,
+      "left_only": 16,
+      "right_only": 5,
+      "union": 21
+    },
+    {
+      "left": "mediastack/health",
+      "right": "mediastack/science",
+      "left_unique": 16,
+      "right_unique": 13,
+      "shared": 0,
+      "left_only": 16,
+      "right_only": 13,
+      "union": 29
+    },
+    {
+      "left": "mediastack/health",
+      "right": "mediastack/sports",
+      "left_unique": 16,
+      "right_unique": 69,
+      "shared": 0,
+      "left_only": 16,
+      "right_only": 69,
+      "union": 85
+    },
+    {
+      "left": "mediastack/health",
+      "right": "mediastack/technology",
+      "left_unique": 16,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 16,
+      "right_only": 37,
+      "union": 53
+    },
+    {
+      "left": "mediastack/politics",
+      "right": "mediastack/science",
+      "left_unique": 5,
+      "right_unique": 13,
+      "shared": 0,
+      "left_only": 5,
+      "right_only": 13,
+      "union": 18
+    },
+    {
+      "left": "mediastack/politics",
+      "right": "mediastack/sports",
+      "left_unique": 5,
+      "right_unique": 69,
+      "shared": 0,
+      "left_only": 5,
+      "right_only": 69,
+      "union": 74
+    },
+    {
+      "left": "mediastack/politics",
+      "right": "mediastack/technology",
+      "left_unique": 5,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 5,
+      "right_only": 37,
+      "union": 42
+    },
+    {
+      "left": "mediastack/science",
+      "right": "mediastack/sports",
+      "left_unique": 13,
+      "right_unique": 69,
+      "shared": 0,
+      "left_only": 13,
+      "right_only": 69,
+      "union": 82
+    },
+    {
+      "left": "mediastack/science",
+      "right": "mediastack/technology",
+      "left_unique": 13,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 13,
+      "right_only": 37,
+      "union": 50
+    },
+    {
+      "left": "mediastack/sports",
+      "right": "mediastack/technology",
+      "left_unique": 69,
+      "right_unique": 37,
+      "shared": 0,
+      "left_only": 69,
+      "right_only": 37,
+      "union": 106
+    }
+  ],
+  "shared_by_multiple": 33,
+  "shared_by_all": 0,
+  "membership": [
+    {
+      "providers": "gnews",
+      "unique": 575
+    },
+    {
+      "providers": "gnews + newsapi",
+      "unique": 32
+    },
+    {
+      "providers": "mediastack",
+      "unique": 1393
+    },
+    {
+      "providers": "mediastack + newsapi",
+      "unique": 1
+    },
+    {
+      "providers": "newsapi",
+      "unique": 3998
+    }
+  ]
+}

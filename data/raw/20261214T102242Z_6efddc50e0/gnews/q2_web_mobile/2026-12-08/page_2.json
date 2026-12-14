@@ -1,0 +1,58 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 13,
+  "articles": [
+    {
+      "id": "7abdf7c887f94746e6ea07ac35fbbe00",
+      "title": "Cyberattacks In 2026: Why Banks Were Prime Targets And 5 Security Risks Businesses Must Watch In 2027",
+      "description": "Cryptography, APIs, SaaS and cloud platforms are key risks. Businesses must strengthen identity management, encryption, cloud security and third-party risk checks, say experts",
+      "content": "Banks are among the sectors most vulnerable to data breaches. In October 2026, the State Bank of India (SBI) disclosed that data belonging to 3.75 lakh customers was available on the dark web, with 3,897 customer records containing Personally Identif... [8863 chars]",
+      "url": "https://www.news18.com/explainers/cyberattacks-in-2026-why-banks-were-prime-targets-and-5-security-risks-businesses-must-watch-in-2027-shil-ws-el-10457792.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/image-2026-12-f7045b86a9f6723520f3778afff0948c-1200x675.jpg",
+      "publishedAt": "2026-12-08T10:39:06Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f6e79377f6a08a0bdc661921c4d024a6",
+      "title": "Top 14 Video Streaming App Development Companies in 2027",
+      "description": "Top 14 Video Streaming App Development Companies in 2027",
+      "content": "HT Syndication\nNew Delhi [India], December 8: The video streaming industry is changing quickly as audiences increasingly favor on-demand entertainment, live sports, short-form videos, regional content, and personalized viewing experiences. Technologi... [22235 chars]",
+      "url": "https://www.news18.com/agency-feeds/top-14-video-streaming-app-development-companies-in-2027-10457320.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/05/News18_India_Section_Default_Image_1600x900-2025-05-b4faf46d67a95708181b01e36cf20c4b.jpg",
+      "publishedAt": "2026-12-08T06:00:01Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "c00eac32f3f6bd4fdd8374cc7cfb54c9",
+      "title": "Top 14 Video Streaming App Development Companies in 2027",
+      "description": "New Delhi [India], December 8: The video streaming industry is changing quickly as audiences increasingly favor on-demand entertainment, live sports, short-form videos, regional content, and personalized viewing experiences. Technologies including artificial intelligence, cloud computing, adaptive bitrate streaming, and connected TV are opening new opportunities for media companies and entrepreneurs.",
+      "content": "HT Syndication\nNew Delhi [India], December 8: The video streaming industry is changing quickly as audiences increasingly favor on-demand entertainment, live sports, short-form videos, regional content, and personalized viewing experiences. Technologi... [22409 chars]",
+      "url": "https://www.tribuneindia.com/news/business/top-14-video-streaming-app-development-companies-in-2027/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWVlMDUwY2UwLWYyY2EtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-08T05:47:54Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    }
+  ]
+}

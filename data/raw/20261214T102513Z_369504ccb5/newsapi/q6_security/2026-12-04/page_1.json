@@ -1,0 +1,994 @@
+{
+  "status": "ok",
+  "totalResults": 76,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "David Hollerith",
+      "title": "Bitcoin is down 60% from its peak. This time, the threat is different.",
+      "description": "Bitcoin (BTC-USD) fell below $43,000 for the first time in nearly three years Friday, extending a punishing sell-off fueled by fears that computing advances could undermine the cryptography that underpins digital assets. The digital asset was down 14% over th…",
+      "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/6873d53f1c06f3085467b9a5d7381c0dec1a8f291d9fce0e1c423bb680870a91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7ecc236f-e82b-4fc2-885d-445737c905c0",
+      "publishedAt": "2026-12-04T23:57:05Z",
+      "content": "Bitcoin (BTC-USD) fell below $43,000 for the first time in nearly three years Friday, extending a punishing sell-off fueled by fears that computing advances could undermine the cryptography that unde… [+4255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Peter Lane",
+      "title": "Hit fast-forward on Wi Fi security for the quantum era",
+      "description": "Accelerate the transition to post-quantum cryptography for wireless infrastructure to counter emerging quantum threats. See how integrated quantum-resilient secure boot, PQC over the air, and Auto MACsec help secure the entire wireless environment.",
+      "url": "https://blogs.cisco.com/networking/hit-fast-forward-on-wi-fi-security-for-the-quantum-era",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/Rapid-response-PQC-wireless-blog-feature-Option-1.png",
+      "publishedAt": "2026-12-04T23:49:44Z",
+      "content": "National Security Agency (NSA) guidance and recent Anthropic research point to the same conclusion: organizations should accelerate their transition to post-quantum cryptography (PQC). The research i… [+5601 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
+      "description": "Quantum computing stocks spent the week rallying on fears that their machines could one day crack bitcoin's cryptography. On Friday, an unconfirmed report suggested that it could be done without those advanced machines, and the rumor spread fast.\nIonQ (IONQ),…",
+      "url": "https://biztoc.com/x/0d18d776151b6ea8",
+      "urlToImage": "https://cdn.biztoc.com/0d18d776151b6ea8_s.webp",
+      "publishedAt": "2026-12-04T23:49:22Z",
+      "content": "Quantum computing stocks spent the week rallying on fears that their machines could one day crack bitcoin's cryptography. On Friday, an unconfirmed report suggested that it could be done without thos… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Bank of England Presses Lenders to Adopt Post-Quantum Cryptography Fast",
+      "description": "The Bank of England told lenders Wednesday (Dec. 2) that they need to move to post-quantum cryptography as soon as possible, Reuters reported Friday (Dec. 4), citing unnamed sources. The central bank delivered this message to chief executives of banks and fin…",
+      "url": "https://biztoc.com/x/30133f9650037bda",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-04T23:47:08Z",
+      "content": "The Bank of England told lenders Wednesday (Dec. 2) that they need to move to post-quantum cryptography as soon as possible, Reuters reported Friday (Dec. 4), citing unnamed sources. The central bank… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets",
+      "description": "The cryptocurrency industry has a growing cryptography problem. The National Security Agency and other United States government bodies warned Wednesday (Dec. 2) that artificial intelligence discoveries have implications for existing cryptographic systems. Tec…",
+      "url": "https://biztoc.com/x/1418386607626f8b",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-04T23:47:08Z",
+      "content": "The cryptocurrency industry has a growing cryptography problem. The National Security Agency and other United States government bodies warned Wednesday (Dec. 2) that artificial intelligence discoveri… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets",
+      "description": "The cryptocurrency industry has a growing cryptography problem. The National Security Agency and other United States government bodies warned Wednesday (Dec. 2) that artificial intelligence discoveries have implications for existing cryptographic systems. Tec…",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/crypto-ai-security-threat-could-hit-prices-before-wallets/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/bitcoin-cryptocurrency-blockchain-digital-assets.jpeg",
+      "publishedAt": "2026-12-04T22:52:51Z",
+      "content": "The cryptocurrency industry has a growing cryptography problem.The National Security Agency and other United States government bodies warned Wednesday (Dec. 2) that artificial intelligence discoverie… [+5309 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vmware.com"
+      },
+      "author": "Ranga Rajagopalan",
+      "title": "Navigating the Urgency of Post-Quantum Cryptography (PQC) with vDefend and Avi",
+      "description": "A. Cryptography Inventory with Avi and vDefend Datacenters have decades of legacy applications. The first step to take action is to identify traffic that is PQC non-compliant traffic. Avi Load Balancer: Front-Door Cryptographic Visibility As the frontline ent…",
+      "url": "https://blogs.vmware.com/security/2026/12/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi.html",
+      "urlToImage": "https://blogs.vmware.com/security/wp-content/uploads/sites/26/2026/12/Getty-2250149489.jpg",
+      "publishedAt": "2026-12-04T22:42:00Z",
+      "content": "Frontier AI does it again! On December 2, 2026, the U.S. National Security Agency (NSA) issued an urgent Cybersecurity Advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), directing … [+7225 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Bank of England Presses Lenders to Adopt Post-Quantum Cryptography Fast",
+      "description": "The Bank of England told lenders Wednesday (Dec. 2) that they need to move to post-quantum cryptography as soon as possible, Reuters reported Friday (Dec. 4), citing unnamed sources. The central bank delivered this message to chief executives of banks and fin…",
+      "url": "https://www.pymnts.com/cybersecurity/2026/bank-of-england-presses-lenders-adopt-post-quantum-cryptography-fast/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2023/08/bank-of-england-4.jpg",
+      "publishedAt": "2026-12-04T22:18:16Z",
+      "content": "The Bank of England told lenders Wednesday (Dec. 2) that they need to move to post-quantum cryptography as soon as possible, Reuters reported Friday (Dec. 4), citing unnamed sources.The central bank … [+2226 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "David Hollerith",
+      "title": "Bitcoin is down 60% from its peak. This time, the threat is different.",
+      "description": "Bitcoin (BTC-USD) fell below $48,000 for the first time in more than two years on Friday afternoon, extending a punishing sell-off fueled by fears that advances in computing could undermine the cryptography that underpins the digital assets. Bitcoin is down 9…",
+      "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-breaks-key-50000-level-and-dips-lower-as-quantum-computing-fears-mount-203914033.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/6873d53f1c06f3085467b9a5d7381c0dec1a8f291d9fce0e1c423bb680870a91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7ecc236f-e82b-4fc2-885d-445737c905c0",
+      "publishedAt": "2026-12-04T20:39:14Z",
+      "content": "Bitcoin (BTC-USD) fell below $48,000 for the first time in more than two years on Friday afternoon, extending a punishing sell-off fueled by fears that advances in computing could undermine the crypt… [+4211 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Deepen Desai EVP, Chief Security Officer",
+      "title": "Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography",
+      "description": "IntroductionPost-quantum cryptography (PQC) has been on the radar of enterprise security leaders for the past several years but has largely been treated as a multi-year compliance horizon. However, recent advances in AI-assisted cryptographic research have he…",
+      "url": "https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/pqc_cover.jpg",
+      "publishedAt": "2026-12-04T20:27:08Z",
+      "content": "Zscaler has invested in building post-quantum cryptography capabilities that address core requirements. \r\nEstablishing cryptographic posture\r\nZscaler's inline architecture  provides automated, contin… [+3307 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "description": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
+      "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg",
+      "publishedAt": "2026-12-04T20:06:06Z",
+      "content": "In brief\r\n<ul><li>ARK Invest bought approximately $26.1 million worth of Coinbase and Circle shares on Thursday.</li><li>The firm also acquired approximately $10.65 million in spot Bitcoin ETF shares… [+3408 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "description": "The crypto sector sold off dramatically on Thursday after the National Security Agency warned that businesses should speed up a transition to post-quantum cryptography, sending bitcoin to a two-year low and pressuring on publicly-traded crypto treasury firms …",
+      "url": "https://biztoc.com/x/4b34a5f28292819c",
+      "urlToImage": "https://cdn.biztoc.com/4b34a5f28292819c_s.webp",
+      "publishedAt": "2026-12-04T19:43:38Z",
+      "content": "The crypto sector sold off dramatically on Thursday after the National Security Agency warned that businesses should speed up a transition to post-quantum cryptography, sending bitcoin to a two-year … [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Codon.org.uk"
+      },
+      "author": "mjg59",
+      "title": "Matthew Garrett: What do we do with keys?",
+      "description": "This week the NSA released a statement that has been variously interpreted as “All cryptography is broken”, “Everything is fine”, or “It depends”. I am not a cryptographer, and nothing that I’m going to say here should be relied upon in any way, and if you wa…",
+      "url": "https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T19:42:04Z",
+      "content": "This week the NSA released a\r\nstatement\r\nthat has been variously interpreted as “All cryptography is broken”,\r\n“Everything is fine”, or “It depends”. I am not a cryptographer, and nothing\r\nthat I’m g… [+7969 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Jonathan Anthony",
+      "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
+      "description": "Warnings that artificial intelligence could weaken today’s cryptography have turned post-quantum encryption from a long-range planning item into an urgent engineering job. The hard part is less the new math than the sheer number of systems that have to change…",
+      "url": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Jeff-Wang-Clean.jpg",
+      "publishedAt": "2026-12-04T19:41:45Z",
+      "content": "Warnings that artificial intelligence could weaken today’s cryptography have turned post-quantum encryption from a long-range planning item into an urgent engineering job. The hard part is less the n… [+4594 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Bitcoin Down to $51,000 Is 'Not Entirely Rational,' Finance Exec Says",
+      "description": "Bitcoin plunged near $50,000 as AI cryptography fears rattled markets, but experts call the threat manageable and maintain a bullish long-term outlook.",
+      "url": "https://biztoc.com/x/48448edc7bc4671e",
+      "urlToImage": "https://cdn.biztoc.com/48448edc7bc4671e_s.webp",
+      "publishedAt": "2026-12-04T19:16:57Z",
+      "content": "Bitcoin plunged near $50,000 as AI cryptography fears rattled markets, but experts call the threat manageable and maintain a bullish long-term outlook.\r\nThis story appeared on benzinga.com, 2026-12-0… [+10 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Bitcoin's quantum scare puts investor confidence to the test as price hangs above $50K",
+      "description": "Bitcoin (BTC-USD) fell below $50,000 for the first time in more than two years, extending a punishing sell-off fueled by fears that advances in computing could undermine the cryptography that underpins the digital assets.\nBitcoin is down 4% over the past 24 h…",
+      "url": "https://biztoc.com/x/b71fe08101422b19",
+      "urlToImage": "https://cdn.biztoc.com/b71fe08101422b19_s.webp",
+      "publishedAt": "2026-12-04T18:46:26Z",
+      "content": "Bitcoin (BTC-USD) fell below $50,000 for the first time in more than two years, extending a punishing sell-off fueled by fears that advances in computing could undermine the cryptography that underpi… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jonathancarter.org"
+      },
+      "author": "jonathan",
+      "title": "AIMS Desktop developers: My SSH Hardening Config on Debian",
+      "description": "How SSH is vulnerable to post-quantum era attacks\n\n\n\nIf you’re anything like me, then you probably rely on SSH a lot.\n\n\n\nIf you’ve recently (since OpenSSH 10.1, circa 2022) logged into an older host or a host that only supports algorithms that may soon be bro…",
+      "url": "https://jonathancarter.org/2026/12/04/my-ssh-hardening-config-on-debian/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T18:32:04Z",
+      "content": "If you’re anything like me, then you probably rely on SSH a lot.\r\nIf you’ve recently (since OpenSSH 10.1, circa 2022) logged into an older host or a host that only supports algorithms that may soon b… [+4204 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cryptography breakthroughs pose another China threat",
+      "description": "Reed’s view\nWhile the world watched Nvidia CEO Jensen Huang go through the wringer on Capitol Hill, the tech industry was also on edge over a discovery by Anthropic and OpenAI that threatens to unravel the encryption securing almost all software.\nThe two issu…",
+      "url": "https://biztoc.com/x/676442965b480c5a",
+      "urlToImage": "https://cdn.biztoc.com/676442965b480c5a_s.webp",
+      "publishedAt": "2026-12-04T18:27:45Z",
+      "content": "Reeds viewWhile the world watched Nvidia CEO Jensen Huang go through the wringer on Capitol Hill, the tech industry was also on edge over a discovery by Anthropic and OpenAI that threatens to unravel… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "description": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+      "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png",
+      "publishedAt": "2026-12-04T18:15:47Z",
+      "content": "In brief\r\n<ul><li>Elon Musk said recent advances in artificial intelligence pose no immediate risk to cryptocurrency holdings or bank accounts.</li><li>The billionaire praised Bitcoins design and sca… [+4157 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Google Chrome To Stop Trusting Certain HTTPS Certificates In March 2027",
+      "description": "Starting March 15, 2027, Google Chrome will stop trusting HTTPS certificate chains that rely on certificate authority (CA) keys using ECDSA P-256 as it transitions toward post-quantum cryptography. Websites that fail to replace affected certificates will trig…",
+      "url": "https://tech.slashdot.org/story/26/12/04/1814215/google-chrome-to-stop-trusting-certain-https-certificates-in-march-2027",
+      "urlToImage": "https://a.fsdn.com/sd/topics/chrome_64.png",
+      "publishedAt": "2026-12-04T18:15:00Z",
+      "content": "Starting March 15, 2027, Google Chrome will stop trusting HTTPS certificate chains that rely on certificate authority (CA) keys using ECDSA P-256 as it transitions toward post-quantum cryptography. W… [+1880 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "David Hollerith",
+      "title": "Bitcoin is down 60% from its peak. This time, the threat is different.",
+      "description": "Bitcoin (BTC-USD) fell below $50,000 for the first time in more than two years, extending a punishing sell-off fueled by fears that advances in computing could undermine the cryptography that underpins the digital assets. Bitcoin is down 4% over the past 24 h…",
+      "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-breaks-below-50000-as-quantum-computing-fears-test-investor-confidence-181247104.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/6873d53f1c06f3085467b9a5d7381c0dec1a8f291d9fce0e1c423bb680870a91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7ecc236f-e82b-4fc2-885d-445737c905c0",
+      "publishedAt": "2026-12-04T18:12:47Z",
+      "content": "Bitcoin (BTC-USD) fell below $50,000 for the first time in more than two years, extending a punishing sell-off fueled by fears that advances in computing could undermine the cryptography that underpi… [+4104 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Will AI Really Defeat Cryptography?",
+      "description": "It's a funny old business, cryptography. Nobody has a clue what we do. Then, all of a sudden, we're front-page news.\nI've spent nearly three decades working in one of the more obscure corners of mathematics.\nIt happens to protect everything you've ever done t…",
+      "url": "https://biztoc.com/x/07729cc4ee66db80",
+      "urlToImage": "https://cdn.biztoc.com/07729cc4ee66db80_s.webp",
+      "publishedAt": "2026-12-04T18:12:32Z",
+      "content": "It's a funny old business, cryptography. Nobody has a clue what we do. Then, all of a sudden, we're front-page news.I've spent nearly three decades working in one of the more obscure corners of mathe… [+134 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Lawrence Abrams",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "description": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2021/09/23/Chrome.jpg",
+      "publishedAt": "2026-12-04T18:09:49Z",
+      "content": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quan… [+5033 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "How cryptography guards what matters most: Visualization",
+      "description": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+      "url": "https://biztoc.com/x/734835c989445e00",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-04T17:41:54Z",
+      "content": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.\r\nThis story appeared on cnbc.com, 2026-12-04 17:38:35."
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "From fake discounts to bogus checkout pages, Google has these tips for you to spot online shopping scams",
+      "description": "In a recent announcement, Google revealed that it blocked more than 8.3 billion bad ads this year. The tech giant emphasized the importance of recognizing AI impersonation and phishing sites for online safety. Additionally, it introduced tools like passkeys t…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/from-fake-discounts-to-bogus-checkout-pages-google-has-these-tips-for-you-to-spot-online-shopping-scams/articleshow/136462094.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136462119/136462119.jpg",
+      "publishedAt": "2026-12-04T17:39:54Z",
+      "content": "Google says it blocked or removed over 8.3 billion bad ads this year. In a post on X (formerly Twitter), the tech giant shared that it caught more than 99% of policy violations before anyone ever saw… [+3064 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+      "description": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
+      "url": "https://biztoc.com/x/420f5289a343234d",
+      "urlToImage": "https://cdn.biztoc.com/420f5289a343234d_s.webp",
+      "publishedAt": "2026-12-04T17:27:25Z",
+      "content": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.\r\nThis story appeared on theblock.co, 2026-12-04 16:28:51."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "PVS-Studio 8.01.113208.2398",
+      "description": "Description: PVS-Studio is a static analyzer on guard of code quality, security (SAST), and code safety. PVS-Studio detects various errors – typos, dead code, and potential vulnerabilities (Static Application Security Testing, SAST). The analyzer matches warn…",
+      "url": "https://post.rlsbb.cc/pvs-studio-8-01-113208-2398/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:01:00Z",
+      "content": "Description: PVS-Studio is a static analyzer on guard of code quality, security (SAST), and code safety. PVS-Studio detects various errors typos, dead code, and potential vulnerabilities (Static Appl… [+1803 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Superpunch.net"
+      },
+      "author": "John",
+      "title": "Today's news and jokes",
+      "description": "Pedro Pascal says a translation mix-up sent him from a VIP suite to the Super Bowl field, where he accidentally became one of Bad Bunny's background dancers.\n\n\"I wanted to see the halftime show, I wanted to support Bad Bunny because he's the greatest. We love…",
+      "url": "https://www.superpunch.net/2026/12/todays-news-and-jokes_0996081563.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:00:00Z",
+      "content": "Pedro Pascal says a translation mix-up sent him from a VIP suite to the Super Bowl field, where he accidentally became one of Bad Bunny's background dancers.\r\n\"I wanted to see the halftime show, I wa… [+12639 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+      "description": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
+      "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
+      "publishedAt": "2026-12-04T16:57:10Z",
+      "content": "In brief\r\n<ul><li>Google Chrome will stop trusting certificates that rely on ECDSA P-256 certificate authority keys starting March 15, 2027.</li><li>Bitcoin and Ethereum use a different elliptic curv… [+5301 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ZyCrypto"
+      },
+      "author": "Erie Maxwell",
+      "title": "Vitalik Buterin: Don’t Rest Ethereum’s Quantum Defense on a Single Math Assumption",
+      "description": "Ethereum co-founder Vitalik Buterin now calls for alternative cryptographic methods to address evolving quantum risks facing digital assets. His call stems from Anthropic’s new research, which identified some shortcomings in post-quantum cryptographic standar…",
+      "url": "https://zycrypto.com/vitalik-buterin-dont-rest-ethereums-quantum-defense-on-a-single-math-assumption/",
+      "urlToImage": "https://zycrypto.com/wp-content/uploads/2024/02/Vitalik-Buterin-Highlights-Potential-Use-Case-of-AI-On-Ethereum.jpg",
+      "publishedAt": "2026-12-04T16:55:16Z",
+      "content": "Add ZyCrypto News On GoogleEthereum co-founder Vitalik Buterin now calls for alternative cryptographic methods to address evolving quantum risks facing digital assets. His call stems from Anthropics … [+2401 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Harmonique.one"
+      },
+      "author": "Marc in Space",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "description": "[ comments ]\n \r\n\nThis week in the wonderful world of AI-generated anxiety, we wondered whether the foundations of everything that keeps our communications secure were completely broken. We're not sure.\r\n\nThe past few weeks in tech world have been a tiny bit e…",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "urlToImage": "https://harmonique.one/rails/active_storage/blobs/eyJfcmFpbHMiOnsiZGF0YSI6MTA2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--04c87b09b51daf60f177de64172df83fe210f9a5/secp256k1-og.jpg",
+      "publishedAt": "2026-12-04T16:47:29Z",
+      "content": "This week in the wonderful world of AI-generated anxiety, we wondered whether the foundations of everything that keeps our communications secure were completely broken. We're not sure.\r\nThe past few … [+3122 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI Risks Have Begun Emerging From Under The Sheets",
+      "description": "By Paul Craig Roberts via Ron Paul Institute for Peace and Prosperity | December 02, 2026\nHas AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists. AI-generated algorithms could be about to break public-key cryptography, the technology c…",
+      "url": "https://biztoc.com/x/ae2b3a42256b4ab7",
+      "urlToImage": "https://cdn.biztoc.com/ae2b3a42256b4ab7_s.webp",
+      "publishedAt": "2026-12-04T16:26:37Z",
+      "content": "By Paul Craig Roberts via Ron Paul Institute for Peace and Prosperity | December 02, 2026Has AI just cracked Internet encryption? Rumoured bombshell stuns scientists. AI-generated algorithms could be… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
+      "description": "LONDON, Dec 4 : The Bank of England (BoE) is stepping up pressure on lenders to move to post-quantum cryptography as soon as possible, according to two people briefed on the discussion, accelerating earlier demands giving banks years to adapt.The BoE told len…",
+      "url": "https://www.channelnewsasia.com/business/bank-england-urged-lenders-upgrade-quantum-security-soon-possible-sources-say-6605681",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--7jLD7AOb--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T161847Z_1_LYNXMPEMB31G6_RTROPTP_3_BRITAIN-BOE.JPG?itok=KfCXtjsk",
+      "publishedAt": "2026-12-04T16:18:47Z",
+      "content": "LONDON, Dec 4 : The Bank of England (BoE) is stepping up pressure on lenders to move to post-quantum cryptography as soon as possible, according to two people briefed on the discussion, accelerating … [+2006 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Arnab Ray",
+      "title": "Can AI Wreck Internet Security?",
+      "description": "Potentially, yes, if frontier AI models can create algorithms that break the cryptography that keeps our transactions safe. The answer is to upgrade cryptography before that happens. This is a job for govts & institutions",
+      "url": "https://timesofindia.indiatimes.com/toi-plus/technology/can-ai-wreck-internet-security/articleshow/136459794.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136459874/136459874.jpg",
+      "publishedAt": "2026-12-04T16:14:01Z",
+      "content": "&lt;b&gt;Potentially, yes, if frontier AI models can create algorithms that break the cryptography that keeps our transactions safe. The answer is to upgrade cryptography before that happens. This is… [+45 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dywa.ng"
+      },
+      "author": null,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "description": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptograp…",
+      "url": "https://an.dywa.ng/ecc.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T16:00:11Z",
+      "content": "2026-12-04\r\nThe NSA announced recent discoveries that impact the security of some cryptographic systems currently in use1, namely elliptic curve cryptography (ECC)23. This discovery is separate from … [+6146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "In the age of AI and quantum computing, we need more cryptography, not less",
+      "description": "A wave of cyberattacks, rapid advances in artificial intelligence and, most recently, speculation about AI breaking some advanced encryption algorithms have raised questions about the future of digital security. Are the mathematical foundations upon which we …",
+      "url": "https://biztoc.com/x/8daeb799e53d9827",
+      "urlToImage": "https://cdn.biztoc.com/8daeb799e53d9827_s.webp",
+      "publishedAt": "2026-12-04T15:56:23Z",
+      "content": "A wave of cyberattacks, rapid advances in artificial intelligence and, most recently, speculation about AI breaking some advanced encryption algorithms have raised questions about the future of digit… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Shafi Goldwasser",
+      "title": "In the age of AI and quantum computing, we need more cryptography, not less",
+      "description": "Stress-testing cryptography strengthens it.",
+      "url": "https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/shafi-goldwasser.jpg",
+      "publishedAt": "2026-12-04T15:30:00Z",
+      "content": "A wave of cyberattacks, rapid advances in artificial intelligence and, most recently, speculation about AI breaking some advanced encryption algorithms have raised questions about the future of digit… [+9004 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption 'Immediately' - PCMag",
+      "description": "Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption 'Immediately'PCMag NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security SystemsNational Security Agency (NSA) (.gov) Amazon, Anthropic, G…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186961329",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T14:54:07Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
+      "description": "Anthropic is set to join the Nasdaq 100 in late December under Fast Entry rules and has been at the center of government backed warnings about AI and quantum threats to current cryptography, alongside partners like Amazon, Apple, Google and Microsoft.\n- This …",
+      "url": "https://biztoc.com/x/b20f68e87d1fd1a9",
+      "urlToImage": "https://cdn.biztoc.com/b20f68e87d1fd1a9_s.webp",
+      "publishedAt": "2026-12-04T14:11:43Z",
+      "content": "Anthropic is set to join the Nasdaq 100 in late December under Fast Entry rules and has been at the center of government backed warnings about AI and quantum threats to current cryptography, alongsid… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Soldiersystems.net"
+      },
+      "author": "Eric G",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+      "description": "FORT MEADE, Md. — NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). Delaying modernization exposes sensitive information, increases costs, and disrupts criti…",
+      "url": "https://soldiersystems.net/2026/12/04/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-security-systems/",
+      "urlToImage": "https://soldiersystems.net/wp-content/uploads/2026/12/img_8397.png",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "FORT MEADE, Md. NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). Delaying modernization exposes … [+2755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Why rumours of AI breakthroughs have bitcoin investors spooked",
+      "description": "Bitcoin kept falling Friday after slumping 9% overnight, dragging the global crypto market's value below US$2-trillion, after an unusual call from U.S. technology firms for stronger cryptography fuelled concerns about an industry built on encryption.",
+      "url": "https://biztoc.com/x/797aea8c30257471",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-04T13:39:38Z",
+      "content": "Bitcoin kept falling Friday after slumping 9% overnight, dragging the global crypto market's value below US$2-trillion, after an unusual call from U.S. technology firms for stronger cryptography fuel… [+116 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Bitcoin Dives, Cybersecurity Stocks Jump On Cryptography Warning",
+      "description": "Technology industry giants late Wednesday issued a joint statement in support of the U.S. government's call for organizations to swiftly adopt post-quantum cryptography standards amid rapid improvements in artificial intelligence. Cybersecurity stocks such as…",
+      "url": "https://biztoc.com/x/3f244ce47376c770",
+      "urlToImage": "https://cdn.biztoc.com/3f244ce47376c770_s.webp",
+      "publishedAt": "2026-12-04T13:28:00Z",
+      "content": "Technology industry giants late Wednesday issued a joint statement in support of the U.S. government's call for organizations to swiftly adopt post-quantum cryptography standards amid rapid improveme… [+155 chars]"
+    },
+    {
+      "source": {
+        "id": "al-jazeera-english",
+        "name": "Al Jazeera English"
+      },
+      "author": "Al Jazeera Staff",
+      "title": "Tech giants sound alarm over encryption tech: What you need to know",
+      "description": "Tech companies warn organisations to adopt 'post-quantum cryptography' to protect against cyber threats.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know",
+      "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b12b1bdbd91-1796387261.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-04T13:23:17Z",
+      "content": "The biggest technology companies in the world issued a strong warning over the mounting threat to encryption technology by artificial intelligence (AI) this week.\r\nOn Wednesday, OpenAI, Anthropic, Ap… [+7434 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Zoltan Vardai",
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "description": "Gemini is assessing a switch to Amazon CloudFront after co-founder Cameron Winklevoss criticized Cloudflare CEO Matthew Prince’s warning about cryptography.",
+      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss-1280x853.webp",
+      "publishedAt": "2026-12-04T12:38:40Z",
+      "content": "US crypto exchange Gemini is assessing a switch to Amazon CloudFront after co-founder Cameron Winklevoss criticized Cloudflare CEO Matthew Princes warning about widely used cryptography.\r\nWhen a vend… [+1124 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "A week after Elon Musk 'heard' AI cracked the code protecting banks, the US government confirmed AI found security flaws; now Musk says: There is no immediate risk to your bank account or...",
+      "description": "Elon Musk now says there is no immediate risk to bank accounts or cryptocurrency from AI-driven encryption flaws, days after amplifying a rumour that AI had cracked RSA-2048. The US government confirmed AI found weaknesses in some cryptography, as Anthropic r…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-week-after-elon-musk-heard-ai-cracked-the-code-protecting-banks-the-us-government-confirmed-ai-found-security-flaws-now-musk-says-there-is-no-immediate-risk-to-your-bank-account-or-/articleshow/136453351.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136453389/136453389.jpg",
+      "publishedAt": "2026-12-04T12:16:20Z",
+      "content": "Elon Musk now says there is no immediate risk to your bank account or cryptocurrency, days after he helped fuel fears that artificial intelligence had cracked the encryption that keeps the internet s… [+3729 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stratechery.com"
+      },
+      "author": "Ben Thompson",
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "description": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "urlToImage": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/20261203_sharptech-303-JM-Edit_14_28_50_05-scaled.jpeg?fit=1200%2C675&ssl=1",
+      "publishedAt": "2026-12-04T11:34:51Z",
+      "content": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery\r\nWith Stratechery Plus you get access to the subscriber-only Stratechery Update and Stra… [+3453 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Django-news.com"
+      },
+      "author": "Django News",
+      "title": "Issue 366: Meet the DSF's First Executive Director",
+      "description": "News\nWelcome Our Executive Director\nWe are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\nDjango security releases issued: 6.1.4, 6.0.11, and 5.2.20\nSeven security fixes, two of them rated high. A RasterField…",
+      "url": "https://django-news.com/archive/issue-366-meet-the-dsfs-first-executive-director/",
+      "urlToImage": "https://i.ytimg.com/vi/KQjNfEAWSao/maxresdefault.jpg",
+      "publishedAt": "2026-12-04T11:25:06Z",
+      "content": "News\r\nWe are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\r\nSeven security fixes, two of them rated high. A RasterField file write could enable rem… [+5571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cybersecurity Faces Cryptography Cracks: Market Snapshot",
+      "description": "Artificial intelligence is exposing cybersecurity flaws at an unprecedented pace, but that same power is creating new risks.",
+      "url": "https://biztoc.com/x/6226f5f23f801f06",
+      "urlToImage": "https://cdn.biztoc.com/6226f5f23f801f06_s.webp",
+      "publishedAt": "2026-12-04T10:57:08Z",
+      "content": "Artificial intelligence is exposing cybersecurity flaws at an unprecedented pace, but that same power is creating new risks.\r\nThis story appeared on youtube.com, 2026-12-04 10:19:02."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Realinvestmentadvice.com"
+      },
+      "author": "RIA Team",
+      "title": "SanDisk: The Cheapest Stock In The Market Has A Catch",
+      "description": "SanDisk (SNDK) trades at a P/E of 6, a forward P/E of 2.5, and a PEG ratio of 0.04. Valuation ratios don't get much cheaper, but as with all valuations, there are two sides to the story.\n\n\nThe bearish slant is the memory chip industry's cyclicality. To apprec…",
+      "url": "https://realinvestmentadvice.com/resources/blog/sandisk-the-cheapest-stock-in-the-market-has-a-catch/",
+      "urlToImage": "https://realinvestmentadvice.com/wp-content/uploads/2024/04/730_x_410_Daily_Market_Commentary_Header.png",
+      "publishedAt": "2026-12-04T09:39:00Z",
+      "content": "SanDisk (SNDK) trades at a P/E of 6, a forward P/E of 2.5, and a PEG ratio of 0.04. Valuation ratios don’t get much cheaper, but as with all valuations, there are two sides to the story.\r\nThe bearish… [+7298 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "junzedev",
+      "title": "Show HN: Oh-My-CPA – dashboard for all AI subscriptions (usage, cost, quotas)",
+      "description": "Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, and MCP. - WizisCool/oh-my-cpa",
+      "url": "https://github.com/WizisCool/oh-my-cpa",
+      "urlToImage": "https://repository-images.githubusercontent.com/1367189462/b03ba768-0bc5-4ff4-96f7-f7c80e15b6e6",
+      "publishedAt": "2026-12-04T09:20:05Z",
+      "content": "Oh My CPA (OMC) is a self-hosted web console and observability layer for\r\nCLIProxyAPIv8+, built on shadcn/ui\r\nwith desktop and mobile layouts. OMC centralizes API connections, OAuth accounts, visual\r… [+4597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+      "description": "'This is a strategic call to arms. It is not a tactical emergency'",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186959039",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T08:53:17Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Jessica Lyons",
+      "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+      "description": "'This is a strategic call to arms. It is not a tactical emergency'",
+      "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+      "urlToImage": "https://image.theregister.com/262682.webp?width=1200",
+      "publishedAt": "2026-12-04T08:45:00Z",
+      "content": "A few voices of sanity have entered the encryption-is-broken, sky-is-falling chat.\r\nThere is no break of RSA, former National Security Agency cyber boss Rob Joyce said on Thursday in a LinkedIn post,… [+4701 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "DoorDash says hackers used AI tools to access customers’ home addresses and contact details: Here’s what the company says was exposed",
+      "description": "DoorDash recently reported a data breach where hackers accessed customer information, including names and email addresses. The company confirmed that passwords and payment details remained secure during the incident. After discovering the breach last month, D…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/doordash-says-hackers-used-ai-tools-to-access-customers-home-addresses-and-contact-details-heres-what-the-company-says-was-exposed/articleshow/136446498.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136446605/136446605.jpg",
+      "publishedAt": "2026-12-04T08:40:11Z",
+      "content": "DoorDash disclosed a customer data breach this week. The delivery company said hackers used “AI tools” to access user information in the US, Canada, Australia and New Zealand. The data included names… [+2736 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ergaster.org"
+      },
+      "author": "Thibault Martin",
+      "title": "Thibault Martin: TIL that WireGuard v2 is in the works",
+      "description": "WireGuard builds secure private connections between devices by combining several cryptographic building blocks, called primitives.\nTo build a WireGuard tunnel, each device needs a key pair (a private key it keeps secret, and a public key it can send to others…",
+      "url": "https://ergaster.org/til/wireguard-v2/",
+      "urlToImage": "https://ergaster.org/og/til/wireguard-v2.png",
+      "publishedAt": "2026-12-04T07:20:53Z",
+      "content": "WireGuard builds secure private connections between devices by combining several cryptographic building blocks, called primitives.\r\nTo build a WireGuard tunnel, each device needs a key pair (a privat… [+1609 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thinpack.dev"
+      },
+      "author": "ropoz",
+      "title": "Show HN: Thinpack.js – Pack tsc into a 9 MiB binary with QuickJS (vs 110M Bun)",
+      "description": "Architecture deep dive: Oxc static analysis, 43 capability-trimmed Rust crates, brotli JS embedding, /app VFS, and QuickJS/V8/JSC backends.",
+      "url": "https://thinpack.dev/how-it-works",
+      "urlToImage": "https://thinpack.dev/og-image.png",
+      "publishedAt": "2026-12-04T06:22:27Z",
+      "content": "Most single-executable JS packagers treat the runtime as an immutable 100+ MiB blob. Thinpack.js treats the runtime itself as a tree-shakeable Rust workspace.\r\nSTAGE 01Entry &amp; TS StripSTAGE 02Oxc… [+3891 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Mike Adams",
+      "title": "Bitcoin Holders Were Just Hoaxed Into Selling Over Fake Encryption Fears",
+      "description": "Bitcoin Holders Just Got FUDDED Bitcoin holders got spooked this week, and they got spooked for no good reason. I watched the world’s largest cryptocurrency plunge more than 11 percent to below $52,000 amid a wave of panic over rumored AI breakthroughs in cry…",
+      "url": "https://www.naturalnews.com/2026-12-04-bitcoin-holders-were-just-hoaxed-into-selling.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/bitcoin-sell-off-encryption-fears-quantum-computing-7729-88800006-original.jpg",
+      "publishedAt": "2026-12-04T06:00:00Z",
+      "content": "Bitcoin Holders Just Got FUDDED\r\nBitcoin holders got spooked this week, and they got spooked for no good reason. I watched the world's largest cryptocurrency plunge more than 11 percent to below $52,… [+11305 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research - The Record from Recorded Future News",
+      "description": "UK cyber agency confirms new encryption threat, separate from Anthropic researchThe Record from Recorded Future News NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security SystemsNational Security Agency (NSA) (.gov) U.S. A…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186957793",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T05:53:11Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "A day before, Cloudflare joined Apple, Google, Microsoft and Oracle asking companies to move to ‘new encryption’; its CEO Matthew Prince said: My hunch is that …",
+      "description": "Matthew Prince, CEO of Cloudflare, has voiced significant apprehensions about the potential risks posed by AI to current cryptographic frameworks. Recent advisories from US cybersecurity agencies highlight the urgency for organizations to adopt updated encryp…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-day-before-cloudflare-joined-apple-google-microsoft-and-oracle-asking-companies-to-move-to-new-encryption-its-ceo-matthew-prince-said-my-hunch-is-that-/articleshow/136441963.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136441994/136441994.jpg",
+      "publishedAt": "2026-12-04T05:40:47Z",
+      "content": "Cloudflare CEO Matthew Prince has warned that artificial intelligence could fundamentally reshape the cryptographic systems that secure the internet, days before US cybersecurity agencies issued an u… [+4691 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Post-quantum stocks soar in Hong Kong, mainland after security concerns spark bitcoin rout",
+      "description": "Chinese stocks tied to post-quantum cryptography jumped in Hong Kong and mainland trading after a security concern-driven rout in bitcoin fuelled enthusiasm for the technology that can safeguard cryptocurrency.\nShares of GoFintech Quantum Innovation surged 22…",
+      "url": "https://biztoc.com/x/4a4466eb11abec38",
+      "urlToImage": "https://cdn.biztoc.com/4a4466eb11abec38_s.webp",
+      "publishedAt": "2026-12-04T05:34:53Z",
+      "content": "Chinese stocks tied to post-quantum cryptography jumped in Hong Kong and mainland trading after a security concern-driven rout in bitcoin fuelled enthusiasm for the technology that can safeguard cryp… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cloudflare Shares Hit Record as Cryptography Fears Reemerge",
+      "description": "Rumors of encryption’s demise … may not have been greatly exaggerated?\nIf you remember all the way back to the beginning of the week, internet safety monitors were hyperventilating after rumors spread like wildfire that a frontier AI lab had cracked RSA-2048 …",
+      "url": "https://biztoc.com/x/b896aec20e1db5a9",
+      "urlToImage": "https://cdn.biztoc.com/b896aec20e1db5a9_s.webp",
+      "publishedAt": "2026-12-04T05:04:15Z",
+      "content": "Rumors of encryptions demise may not have been greatly exaggerated?If you remember all the way back to the beginning of the week, internet safety monitors were hyperventilating after rumors spread li… [+138 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Columbia.edu"
+      },
+      "author": null,
+      "title": "The NSA's New Advisory on Encryption Algorithms",
+      "description": "The NSA has issued a \nscary-sounding\nwarning about the need to convert to newer cryptoalgorithms:\n“NSA advises National Security Systems (NSS) owners, operators, and\nvendors to immediately accelerate the transition to post-quantum\ncryptography (PQC).”\nAnd all…",
+      "url": "\n\t\t\thttps://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html\n\t\t",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T03:44:59Z",
+      "content": "The NSA has issued a \r\nscary-sounding\r\nwarning about the need to convert to newer cryptoalgorithms:\r\n“NSA advises National Security Systems (NSS) owners, operators, and\r\nvendors to immediately accele… [+5392 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "What to make of the urgent warnings about encryption security - The Washington Post",
+      "description": "What to make of the urgent warnings about encryption securityThe Washington Post NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security SystemsNational Security Agency (NSA) (.gov) Don’t panic, but this is not a drill: AI i…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186956271",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T03:12:31Z",
+      "content": "\"An idealist is one who, on noticing that a rose smells better than a\r\ncabbage, concludes that it will also make better soup.\" - H.L. Mencken"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "The NSA’s six steps to prepare for post-quantum cryptography - Ars Technica",
+      "description": "The NSA’s six steps to prepare for post-quantum cryptographyArs Technica NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security SystemsNational Security Agency (NSA) (.gov) Amazon, Anthropic, Google and Others Urge Encrypti…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186955987",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T02:33:02Z",
+      "content": "%\r\n\"Every morning, I get up and look through the 'Forbes' list of the\r\nrichest people in America. If I'm not there, I go to work\"\r\n-- Robert Orben"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The NSA’s six steps to prepare for post-quantum cryptography",
+      "description": "The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately. Ars’ Dan Goodin covered what’s behind the announcement, what remains unclear, and whether there’s cause for alarm. Fo…",
+      "url": "https://biztoc.com/x/3b895f6e403c7f10",
+      "urlToImage": "https://cdn.biztoc.com/3b895f6e403c7f10_s.webp",
+      "publishedAt": "2026-12-04T02:19:43Z",
+      "content": "The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately. Ars Dan Goodin covered whats behind the announcement, wha… [+154 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Mahendra Yadav",
+      "title": "AI-powered cyberattacks: What India can learn from Canada's government security warning",
+      "description": "India's digital public infrastructure is under increasing threat from sophisticated cyberattacks utilizing artificial intelligence. To bolster cyber defences, proactive steps like network segmentation and continuous vulnerability assessments are essential. Go…",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/ai-powered-cyberattacks-what-india-can-learn-from-canadas-government-security-warning/articleshow/136437403.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136437432/136437432.jpg",
+      "publishedAt": "2026-12-04T01:41:56Z",
+      "content": "India's expanding digital public infrastructure has made the continuity of online services an increasingly important question of governance and economic resilience. But greater reliance on connected … [+4072 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Quantum Risk Puts Banks’ Payment Partners Under Scrutiny",
+      "description": "Payment systems use public-key cryptography to establish secure connections and verify digital signatures. Advances in quantum computing may threaten to put some of the methods they rely on for both jobs at risk. The New York State Department of Financial Ser…",
+      "url": "https://biztoc.com/x/1b9f0733aa95b988",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-04T01:16:42Z",
+      "content": "Payment systems use public-key cryptography to establish secure connections and verify digital signatures. Advances in quantum computing may threaten to put some of the methods they rely on for both … [+137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI's encryption crisis is forcing rivals to unite",
+      "description": "Advancements in quantum computing have long stood as a looming threat to the cryptography that underpins digital infrastructure. AI has made the threat more severe.\nOn Wednesday, the US National Secu...",
+      "url": "https://biztoc.com/x/0cfb9dd99a907389",
+      "urlToImage": "https://cdn.biztoc.com/0cfb9dd99a907389_s.webp",
+      "publishedAt": "2026-12-04T01:16:35Z",
+      "content": "Advancements in quantum computing have long stood as a looming threat to the cryptography that underpins digital infrastructure. AI has made the threat more severe.On Wednesday, the US National Secu.… [+63 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Jingyue Hsiao",
+      "title": "US agencies say AI discoveries now threaten some encryption, as tech giants urge faster post-quantum shift",
+      "description": "For a decade, the deadline for replacing today's public-key encryption has been set by a single question: when will a quantum computer be large enough to break it? On December 2, US security agencies added a second clock. Frontier AI models built by American …",
+      "url": "https://www.digitimes.com/news/a20261204VL201/security-quantum-computer-government-anthropic.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261204VL201_files/2_b.jpg",
+      "publishedAt": "2026-12-04T01:08:29Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Intercept"
+      },
+      "author": "Nikita Mazurov",
+      "title": "Decoding the NSA’s Cryptic Cryptography Press Release",
+      "description": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols.\nThe post Decoding the NSA’s Cryptic Cryptography Press Release appeared first on The Intercept.",
+      "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
+      "urlToImage": "https://theintercept.com/wp-content/uploads/2026/12/AP146403424795-e1796344222794.jpg?fit=4470%2C2235",
+      "publishedAt": "2026-12-04T00:59:57Z",
+      "content": "After months of warnings from leaders of the artificial intelligence industry that the end is near, its not surprising that all it takes is a vague statement about internet security from an intellige… [+4788 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techreport.com"
+      },
+      "author": "Krishi Chowdhary",
+      "title": "What Anthropic’s lattice cryptography papers actually found, and why there is no panic today",
+      "description": "Anthropic's theoretical lattice cryptography papers only apply to key sizes far larger than real-world use. Eight tech companies and the NSA still say migrate to post-quantum standards now.\nThe post What Anthropic’s lattice cryptography papers actually found,…",
+      "url": "https://techreport.com/news/software/anthropic-lattice-papers-no-panic-today/",
+      "urlToImage": "https://techreport.com/wp-content/uploads/2026/12/anthropic-lattice-mlkem-blueprint.jpg",
+      "publishedAt": "2026-12-04T00:45:26Z",
+      "content": "Anthropic on Monday released four theoretical papers on lattice cryptography, found with unreleased Claude models, that sketch an algorithm able to solve some of the math behind two US post-quantum s… [+3856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "zaproxy w2026-12-03",
+      "description": "Open-source web application security scanner for automated vulnerability detection, manual penetration testing, and API security testing with a proxy-based interception engine.",
+      "url": "https://kitploit.com/en/posts/zaproxy-c40176e76d508782",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/398/fa33e121c784c45619d6df719a64d221186b6b31b1797514cc5e0709bb74a470.png",
+      "publishedAt": "2026-12-04T00:43:21Z",
+      "content": "OsintHunter\r\nletox4/osinthunter\r\n The ultimate OSINT toolkit: investigation graph, confidence scoring, alias families, map, timeline and reports. 49 modules, 400+ sites, no API keys required."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Quantum Risk Puts Banks’ Payment Partners Under Scrutiny",
+      "description": "Payment systems use public-key cryptography to establish secure connections and verify digital signatures. Advances in quantum computing may threaten to put some of the methods they rely on for both jobs at risk. The New York State Department of Financial Ser…",
+      "url": "https://www.pymnts.com/cybersecurity/2026/quantum-risk-puts-banks-payment-partners-under-scrutiny/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/quantum-cybersecurity-AI-1.jpeg",
+      "publishedAt": "2026-12-04T00:40:19Z",
+      "content": "Payment systems use public-key cryptography to establish secure connections and verify digital signatures. Advances in quantum computing may threaten to put some of the methods they rely on for both … [+3644 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Information"
+      },
+      "author": "Tiffany Li",
+      "title": "Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says",
+      "description": null,
+      "url": "https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:35:05Z",
+      "content": "OpenAI and Anthropic made new discoveries in encryption systems currently in use, triggering the National Security Agency’s advisory to urge an immediate switch to updated encryption methods, the Fin… [+91 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Latacora.com"
+      },
+      "author": null,
+      "title": "The post-quantum right answers for December 2026",
+      "description": "In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again.\nThe NSA advisory has everyone talking about post-quantum cryptography again. The agencies say AI labs found weaknesses in c…",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:33:40Z",
+      "content": "In 2024, we recommended turning on post-quantum key exchange\r\nas soon as your stack supported it. If you checked back then, check again.\r\nThe NSA advisory has everyone talking about post-quantum\r\ncry… [+2272 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Bitcoin Plunges Below $52,000 on Quantum Computing Fears. Here's Why Investors Should Be Concerned",
+      "description": "Bitcoin (CRYPTO:BTC) tumbled by about 14% in 24 hours to as low as $50,926 on Dec. 3, its lowest price since August 2024. The main trigger was new guidance published on Dec. 2 by the National Security Agency (NSA).\nThe NSA urged an immediate transition to pos…",
+      "url": "https://biztoc.com/x/b43b12023f70096e",
+      "urlToImage": "https://cdn.biztoc.com/b43b12023f70096e_s.webp",
+      "publishedAt": "2026-12-04T00:33:35Z",
+      "content": "Bitcoin (CRYPTO:BTC) tumbled by about 14% in 24 hours to as low as $50,926 on Dec. 3, its lowest price since August 2024. The main trigger was new guidance published on Dec. 2 by the National Securit… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "Reuters",
+      "title": "Crypto market value plunges below US$2tril after big tech encryption warning",
+      "description": "A coordinated warning from major technology companies heightened fears that advances in quantum computing could eventually crack the cryptography protecting digital transactions.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/crypto-market-value-plunges-below-us-2tril-after-big-tech-encryption-warning",
+      "urlToImage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/wp-content/uploads/2025/01/b1b9ed45-bitcoin-crypto-coin-envato-040125.webp",
+      "publishedAt": "2026-12-04T00:00:08Z",
+      "content": "Bitcoin, the world's most traded cryptocurrency, dropped to US$50,861 at one point, its lowest level since August 2024. (Envato Elements)\nNEW YORK: Bitcoin slumped nearly 14% on Thursday, dragging th… [+5004 chars]"
+    }
+  ]
+}

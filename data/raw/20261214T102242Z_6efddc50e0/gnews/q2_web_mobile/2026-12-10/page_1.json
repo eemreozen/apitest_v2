@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 11,
+  "articles": [
+    {
+      "id": "b3cb4b369d0f8c7eba52b10c73c122e5",
+      "title": "Bitrig gives you another reason to team up with a Mac mini",
+      "description": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac, giving the Mac mini...",
+      "content": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac, giving the Mac mini more work to do.\nBitrig Remote for Mac lets you code from a laptop while your desktop does the work\nThe new feature lets you wo... [1048 chars]",
+      "url": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2019/10/cropped-cropped-mac1-1.png?w=32",
+      "publishedAt": "2026-12-10T21:37:35Z",
+      "lang": "en",
+      "source": {
+        "id": "92f73865e835e33ed68c11447777c939",
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8cee0977bd04064ee723a7b64830d550",
+      "title": "TradeZero Canada Launches API Trading, Bringing Advanced Programmatic Execution to Canadian Active Traders",
+      "description": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows",
+      "content": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows through code, with no additional API access fee.\nTORONTO, Dec. 10, 2026 /CNW/ — TradeZero Canad... [5822 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/pr-newswire/tradezero-canada-launches-api-trading-bringing-advanced-programmatic-execution-to-canadian-active-traders/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/press_release_image_-_tradezero_canada_launches_api_trading.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T16:13:55Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "fa5ec5542d594edfd5bdfb26ac333284",
+      "title": "TradeZero Canada Launches API Trading, Bringing Advanced Programmatic Execution to Canadian Active Traders",
+      "description": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows",
+      "content": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows through code, with no additional API access fee.\nTORONTO, Dec. 10, 2026 /CNW/ — TradeZero Canad... [5822 chars]",
+      "url": "https://www.nugget.ca/press-releases/pr-newswire/tradezero-canada-launches-api-trading-bringing-advanced-programmatic-execution-to-canadian-active-traders/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/12/press_release_image_-_tradezero_canada_launches_api_trading.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T16:13:31Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "03190a923e436cf8038f2c20d049bfa2",
+      "title": "TradeZero Canada Launches API Trading, Bringing Advanced Programmatic Execution to Canadian Active Traders",
+      "description": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows",
+      "content": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows through code, with no additional API access fee.\nTORONTO, Dec. 10, 2026 /CNW/ — TradeZero Canad... [5822 chars]",
+      "url": "https://lfpress.com/press-releases/pr-newswire/tradezero-canada-launches-api-trading-bringing-advanced-programmatic-execution-to-canadian-active-traders/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/press_release_image_-_tradezero_canada_launches_api_trading.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T16:13:08Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "f4e40f5580cd4a082364ceb4f657ba7a",
+      "title": "TradeZero Canada Launches API Trading, Bringing Advanced Programmatic Execution to Canadian Active Traders",
+      "description": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows",
+      "content": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows through code, with no additional API access fee.\nTORONTO, Dec. 10, 2026 /CNW/ — TradeZero Canad... [5822 chars]",
+      "url": "https://www.thewhig.com/press-releases/pr-newswire/tradezero-canada-launches-api-trading-bringing-advanced-programmatic-execution-to-canadian-active-traders/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/press_release_image_-_tradezero_canada_launches_api_trading.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T16:12:56Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "6a9a443d2d04e38d414c461da8c4ad94",
+      "title": "TradeZero Canada Launches API Trading, Bringing Advanced Programmatic Execution to Canadian Active Traders",
+      "description": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows",
+      "content": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows through code, with no additional API access fee.\nTORONTO, Dec. 10, 2026 /CNW/ — TradeZero Canad... [5822 chars]",
+      "url": "https://financialpost.com/press-releases/pr-newswire/tradezero-canada-launches-api-trading-bringing-advanced-programmatic-execution-to-canadian-active-traders/",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/press_release_image_-_tradezero_canada_launches_api_trading.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T16:12:19Z",
+      "lang": "en",
+      "source": {
+        "id": "2492bcb79914b2ce3d9867453dae22ac",
+        "name": "Financial Post",
+        "url": "https://financialpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "2fa5fe01f787c97fa1b570a09e65b798",
+      "title": "TradeZero Canada Launches API Trading, Bringing Advanced Programmatic Execution to Canadian Active Traders",
+      "description": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows",
+      "content": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows through code, with no additional API access fee.\nTORONTO, Dec. 10, 2026 /CNW/ — TradeZero Canad... [5822 chars]",
+      "url": "https://nationalpost.com/press-releases/pr-newswire/tradezero-canada-launches-api-trading-bringing-advanced-programmatic-execution-to-canadian-active-traders/",
+      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/press_release_image_-_tradezero_canada_launches_api_trading.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T16:12:15Z",
+      "lang": "en",
+      "source": {
+        "id": "21429acfcc768f50c40264e7c8cbe16c",
+        "name": "National Post",
+        "url": "https://nationalpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "5999d21b47029dfa666813b901a2768a",
+      "title": "Giftcred Enables Businesses to Build and Power Their Own Rewards Programmes Through API",
+      "description": "New Delhi [India], December 10: Giftcred is strengthening the way businesses design and distribute rewards through its B2B rewards distribution solution, supported by dedicated B2B and B2C APIs. The platform enables businesses to create their own rewards programmes and integrate gift credit distribution into their existing products, platforms and customer experiences.",
+      "content": "VMPL\nNew Delhi [India], December 10: Giftcred is strengthening the way businesses design and distribute rewards through its B2B rewards distribution solution, supported by dedicated B2B and B2C APIs. The platform enables businesses to create their ow... [2896 chars]",
+      "url": "https://www.tribuneindia.com/news/business/giftcred-enables-businesses-to-build-and-power-their-own-rewards-programmes-through-api-led-solutions/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWYwNDUxMGUwLWY0ODItMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-10T10:17:37Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "34cb8a2067615aa95a679a81f0e67c5d",
+      "title": "Vesalius Longevity Labs Commences Manufacturing of First Peptual(R) Peptide APIs Made in the United States",
+      "description": "Vesalius Longevity Labs Commences Manufacturing of First Peptual(R) Peptide APIs Made in the United States",
+      "content": "Vancouver, British Columbia, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Exclusive Agreement with Celularity for Manufacturing, Purification, and Testing Will Give 503A Compounding Pharmacies and Licensed Prescribers Access to a Reliable, Compliant Domestic Su... [8918 chars]",
+      "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/vesalius-longevity-labs-commences-manufacturing-of-first-peptualr-peptide-apis-made-in-the-united-states/2487484",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/10/1344099.jpg",
+      "publishedAt": "2026-12-10T10:02:55Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "15ed324f276a3cb5e451ce2d2adcaf89",
+      "title": "Trump Media courts brokers and AI firms for Truth API, Reuters reports",
+      "description": "Trump Media is courting retail brokerages, news outlets, and AI firms for Truth API, its $100,000-a-month early feed of Trump's posts, Reuters reports.",
+      "content": "Donald Trump’s media company is pitching paid early access to the president’s Truth Social posts to retail brokerages, news publishers, and tech companies that run AI agents. The firm is hunting for revenue before his term ends in January 2029.\nKevin... [1614 chars]",
+      "url": "https://thenextweb.com/news/trump-media-truth-api-brokerages-ai-agents",
+      "image": "https://media.thenextweb.com/2026/12/tmtg-truth-social-logos-phone-screen.jpg",
+      "publishedAt": "2026-12-10T09:51:52Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    }
+  ]
+}

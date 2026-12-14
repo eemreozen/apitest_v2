@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 22,
+  "articles": [
+    {
+      "id": "0fdf6f0e9f807806973bb36e7f587c4b",
+      "title": "LVPEI develops tool to predict blindness risk in premature babies",
+      "description": "LVPEI and Tufts develop machine-learning tool to predict retinopathy of prematurity risk, helping identify premature babies needing treatment to prevent blindness.",
+      "content": "Hyderabad: A machine-learning tool to predict the risk of retinopathy of prematurity (ROP) in premature babies has been developed by doctors at the LV Prasad Eye Institute (LVPEI), Hyderabad, in collaboration with researchers from Tufts University Sc... [1339 chars]",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/lvpei-develops-tool-to-predict-blindness-risk-in-premature-babies/articleshow/136270550.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136270548,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-11-29T15:33:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "69565cfbf4f90229eb907b588ec94586",
+      "title": "The Future of Green IoT: How Solar Power and AI Could Make Wireless Sensor Networks More Reliable",
+      "description": "Researchers at NIT Goa have developed a solar-powered wireless sensor network that combines machine learning and cybersecurity to improve energy efficiency, network longevity and data protection. Simulation results show 25% higher energy efficiency, 30% longer network lifetime and 20% better intrusion detection accuracy, paving the way for greener and more secure IoT infrastructure.",
+      "content": "Researchers Gayatri Bedre and Damodar Reddy Edla from the National Institute of Technology (NIT), Cuncolim, Goa, India, have developed an innovative framework combining solar energy, machine learning and cybersecurity to make wireless sensor networks... [6439 chars]",
+      "url": "https://www.devdiscourse.com/article/technology/4013569-the-future-of-green-iot-how-solar-power-and-ai-could-make-wireless-sensor-networks-more-reliable",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/29_11_2026_13_01_30_5931616.png&width=920&format=jpeg",
+      "publishedAt": "2026-11-29T14:49:49Z",
+      "lang": "en",
+      "source": {
+        "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+        "name": "Devdiscourse",
+        "url": "https://www.devdiscourse.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7993f65ffb1b25631b6aa17aeded5c42",
+      "title": "Elon Musk backs Demis Hassabis' idea for keeping superintelligent AI agents in line; Tesla CEO says: The idea you told me about of having a 'Karen' AI that tells on...",
+      "description": "Tesla CEO Elon Musk has publicly backed an idea from Google DeepMind co-founder Demis Hassabis for keeping superintelligent AI agents in line: a separate",
+      "content": "Elon Musk backs Demis Hassabis' 'Karen' AI to police AI agents\nTesla CEO Elon Musk has publicly backed an idea from Google DeepMind co-founder Demis Hassabis for keeping superintelligent AI agents in line: a separate AI whose only job is to watch oth... [2907 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-backs-demis-hassabis-idea-for-keeping-superintelligent-ai-agents-in-line-tesla-ceo-says-the-idea-you-told-me-about-of-having-a-karen-ai-that-tells-on-/articleshow/136267460.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136267506,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-11-29T12:42:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "24f54300bd056dbb5f2d6365dfcdc231",
+      "title": "Banks warn customers that AI apps could shift banking liability",
+      "description": "Major U.S. banks, including JPMorgan, Citi, and Bank of America, caution customers about potential liability for mistakes made by third-party AI agents accessing their accounts.",
+      "content": "Big banks like JPMorgan Chase, Citigroup, and Bank of America are telling customers to be careful when using AI apps for things like payments or account management.\nIf an AI tool messes up or makes an unauthorized transaction, you could end up respon... [571 chars]",
+      "url": "https://www.newsbytesapp.com/news/business/banks-warn-customers-that-ai-apps-could-shift-banking-liability/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_10631795955597.jpg",
+      "publishedAt": "2026-11-29T12:34:19Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "facf6053b36a6b731a1dc3c5b92ef989",
+      "title": "JPMorgan, Citi, Bank of America warn customers they could be liable for AI agents' mistakes",
+      "description": "US banks JPMorgan, Citi and Bank of America warn customers they could be liable for AI agent mistakes after tightening rules on third-party account access.",
+      "content": "Major banks across the United States are changing their rules on how customers can allow outside services to access their bank accounts. The changes come as more people begin using artificial intelligence (AI) tools to manage their money and carry ou... [7105 chars]",
+      "url": "https://www.hindustantimes.com/world-news/us-news/jpmorgan-citi-bank-of-america-warn-customers-they-could-be-liable-for-ai-agents-mistakes-101795954329652.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/bank_1759465260905_1759465260989_1795954720946_4R13_730328c3-60a0-4d33-b6c7-ea7a437f0e8e_QpIJ.jpg",
+      "publishedAt": "2026-11-29T12:19:57Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "8cd9eca65605adb9fcae4213df571f6b",
+      "title": "AI agent orders 9 pizzas, pays from bank account in first-of-its-kind UK trial",
+      "description": "AI agents have completed a real-world purchase using direct bank payments without sharing sensitive data, transforming how consumers order and pay with enhanced security and convenience. Trialled in the UK with Papa John's, this tech could revolutionize shopping.",
+      "content": "In a first, an AI agent completed a real-world purchase at a UK retailer without using a debit or credit card, according to payment technology firm TrueLayer. The transaction involved ordering nine mini margherita pizzas from Papa John’s. It was cond... [3985 chars]",
+      "url": "https://www.financialexpress.com/world-news/ai-agent-orders-9-pizzas-pays-from-bank-account-in-first-of-its-kind-uk-trial/4396524/",
+      "image": "https://images.financialexpressdigital.com/2026/11/pictures-2026-11-29T173617.462.jpg",
+      "publishedAt": "2026-11-29T12:11:26Z",
+      "lang": "en",
+      "source": {
+        "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+        "name": "The Financial Express",
+        "url": "https://www.financialexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a87e0c2136b47fe046e62a761c23b8aa",
+      "title": "AI Agents Can Transfer Funds Now-Accountability Gaps Grow",
+      "description": "In March, Santander said it processed a Mastercard payment that was initiated by an AI agent—part of a controlled test rather than a mass-market product",
+      "content": "In March, Santander said it processed a Mastercard payment that was initiated by an AI agent—part of a controlled test rather than a mass-market product rollout. For regulators, the headline is not the novelty of “agentic” payments, but the operation... [10316 chars]",
+      "url": "https://www.cryptobreaking.com/ai-agents-can-transfer-funds/",
+      "image": "https://www.cryptobreaking.com/wp-content/uploads/2026/11/AI-Agents-Can-Transfer-Funds-Now—Accountability-Gaps-Grow.jpg",
+      "publishedAt": "2026-11-29T11:45:23Z",
+      "lang": "en",
+      "source": {
+        "id": "03f4f74aaa0a44ccbb846a1630123293",
+        "name": "Crypto Breaking News",
+        "url": "https://www.cryptobreaking.com",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "e0273e50498945ceccc1ddec12545eff",
+      "title": "AI Agents in Finance Need Human Oversight, VARA Says",
+      "description": "AI agents are taking on financial decisions, but who is accountable when things go wrong? VARA’s Paul Boots explains the controls firms need in the agentic finance era.",
+      "content": "Opinion by Paul Boots, senior director and head of sector development, Virtual Assets Regulatory Authority (VARA), Dubai\nIn March, Santander announced that it had processed a payment with Mastercard made by an AI agent. This was not a product launch,... [10787 chars]",
+      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg",
+      "publishedAt": "2026-11-29T11:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "89726dd24a4d78041c65af3b4a364b31",
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2ee5bfe9bb78ccc05b9b21d9677aa887",
+      "title": "I use Google Gemini for everything except coding, and it fits my life best",
+      "description": "You don't need to be a programmer to make use of LLMs.",
+      "content": "We write a lot about AI here at XDA. It's always fun to see what people are cooking up with their LLMs, compare them, and see which one wins when asked to build a tool or piece of software.\nIt's easy to see why; LLMs have gotten very quick at coding ... [4296 chars]",
+      "url": "https://www.xda-developers.com/i-use-google-gemini-eveything-except-coding/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/creating-google-docs-in-gemini-on-desktop-pc.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-29T11:00:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "31ef313b379d631edd7feb169abde6a2",
+      "title": "AI agents could help traditional institutions overcome 24/7 crypto trading challenges: Catherine Chen",
+      "description": "Binance's Catherine Chen says AI agents could help traditional financial institutions adapt to 24/7 crypto markets by automating processes and strengthening risk management. In an interview with ETMarkets, she discusses institutional interest in digital assets, hedge fund arbitrage, tokenised stocks, stablecoins and the infrastructure needed to support wider adoption.",
+      "content": "Synopsis\nBinance's Catherine Chen says AI agents could help traditional financial institutions adapt to 24/7 crypto markets by automating processes and strengthening risk management. In an interview with ETMarkets, she discusses institutional interes... [17240 chars]",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/ai-agents-could-help-traditional-institutions-overcome-24/7-crypto-trading-challenges-catherine-chen/articleshow/136263757.cms",
+      "image": "https://img.etimg.com/thumb/msid-136263776,width-1200,height-900,imgsize-24752,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-11-29T09:37:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

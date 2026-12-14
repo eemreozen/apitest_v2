@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 13,
+  "articles": [
+    {
+      "id": "ac31591c2ef828f6db6e0f870375b9ef",
+      "title": "Press Release News: XRPL Lending Network Launches Astraea, an Open-Source XRP Ledger History Server with Offline-Verifiable Cryptographic Proofs",
+      "description": "The Rust-based server combines a Clio-compatible API, full XRP Ledger history and cryptographic proofs of ledgers, transactions and state data that developers can independently verify offline.Sydney, Australia--(Newsfile",
+      "content": "The Rust-based server combines a Clio-compatible API, full XRP Ledger history and cryptographic proofs of ledgers, transactions and state data that developers can independently verify offline.\nSydney, Australia--(Newsfile Corp. - December 5, 2026) - ... [4624 chars]",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70313194-press-release-news-xrpl-lending-network-launches-astraea-an-open-source-xrp-ledger-history-server-with-offline-verifiable-cryptographic-proofs-296.htm",
+      "image": "https://www.finanznachrichten.de/content/g/fb.png",
+      "publishedAt": "2026-12-05T21:26:00Z",
+      "lang": "en",
+      "source": {
+        "id": "757fbdd82c8f9334e4004c82ac6fb28a",
+        "name": "FinanzNachrichten",
+        "url": "https://www.finanznachrichten.de",
+        "country": "de"
+      }
+    },
+    {
+      "id": "343611faf4a5a476cc9c33db1035cadc",
+      "title": "XRPL Lending Network Launches Astraea, an Open-Source XRP Ledger History Server with Offline-Verifiable Cryptographic Proofs",
+      "description": "The Rust-based server combines a Clio-compatible API, full XRP Ledger history and cryptographic proofs of ledgers, transactions and state data that developers can independently verify offline.",
+      "content": "Sydney, Australia–(Newsfile Corp. – December 5, 2026) – XRPL Lending Network has launched Astraea, an open-source history server for the XRP Ledger. Built in Rust, Astraea provides access to historical ledger data and generates cryptographic proofs t... [4323 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/xrpl-lending-network-launches-astraea-an-open-source-xrp-ledger-history-server-with-offline-verifiable-cryptographic-proofs/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-12-05T21:25:32Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "6fb70450b33b1c3368bb5ea976d9745f",
+      "title": "XRPL Lending Network Launches Astraea, an Open-Source XRP Ledger History Server with Offline-Verifiable Cryptographic Proofs",
+      "description": "The Rust-based server combines a Clio-compatible API, full XRP Ledger history and cryptographic proofs of ledgers, transactions and state data that developers can independently verify offline.",
+      "content": "Sydney, Australia–(Newsfile Corp. – December 5, 2026) – XRPL Lending Network has launched Astraea, an open-source history server for the XRP Ledger. Built in Rust, Astraea provides access to historical ledger data and generates cryptographic proofs t... [4323 chars]",
+      "url": "https://www.nugget.ca/press-releases/newsfile/xrpl-lending-network-launches-astraea-an-open-source-xrp-ledger-history-server-with-offline-verifiable-cryptographic-proofs/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-12-05T21:25:16Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "331a4179bb8f5e2f1c60072b91960f72",
+      "title": "XRPL Lending Network Launches Astraea, an Open-Source XRP Ledger History Server with Offline-Verifiable Cryptographic Proofs",
+      "description": "The Rust-based server combines a Clio-compatible API, full XRP Ledger history and cryptographic proofs of ledgers, transactions and state data that developers can independently verify offline.",
+      "content": "Sydney, Australia–(Newsfile Corp. – December 5, 2026) – XRPL Lending Network has launched Astraea, an open-source history server for the XRP Ledger. Built in Rust, Astraea provides access to historical ledger data and generates cryptographic proofs t... [4323 chars]",
+      "url": "https://lfpress.com/press-releases/newsfile/xrpl-lending-network-launches-astraea-an-open-source-xrp-ledger-history-server-with-offline-verifiable-cryptographic-proofs/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-12-05T21:25:03Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "4f8895dd9689b8eac3c5df6fc408e046",
+      "title": "XRPL Lending Network Launches Astraea, an Open-Source XRP Ledger History Server with Offline-Verifiable Cryptographic Proofs",
+      "description": "The Rust-based server combines a Clio-compatible API, full XRP Ledger history and cryptographic proofs of ledgers, transactions and state data that developers can independently verify offline.",
+      "content": "Sydney, Australia–(Newsfile Corp. – December 5, 2026) – XRPL Lending Network has launched Astraea, an open-source history server for the XRP Ledger. Built in Rust, Astraea provides access to historical ledger data and generates cryptographic proofs t... [4323 chars]",
+      "url": "https://www.thewhig.com/press-releases/newsfile/xrpl-lending-network-launches-astraea-an-open-source-xrp-ledger-history-server-with-offline-verifiable-cryptographic-proofs/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-12-05T21:24:54Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "49e121e77dac260c5bc724d5d5c66aaf",
+      "title": "CZR Exchange Completes Platform Migration Ahead of Schedule",
+      "description": "The move to new matching, wallet and API infrastructure lays the groundwork for CZR V1; customers should use the new deposit addresses shown in their accounts",
+      "content": "George Town, Grand Cayman–(Newsfile Corp. – December 5, 2026) – CZR Exchange today completed the migration of its trading platform to new infrastructure ahead of schedule. The migration is the main stage of an 11-month infrastructure program to impro... [3357 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/czr-exchange-completes-platform-migration-ahead-of-schedule/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/09/316392.jpg?resize=1200,900",
+      "publishedAt": "2026-12-05T18:27:01Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "5f8f2234cfc87545e5908a06065de03d",
+      "title": "CZR Exchange Completes Platform Migration Ahead of Schedule",
+      "description": "The move to new matching, wallet and API infrastructure lays the groundwork for CZR V1; customers should use the new deposit addresses shown in their accounts",
+      "content": "George Town, Grand Cayman–(Newsfile Corp. – December 5, 2026) – CZR Exchange today completed the migration of its trading platform to new infrastructure ahead of schedule. The migration is the main stage of an 11-month infrastructure program to impro... [3357 chars]",
+      "url": "https://www.nugget.ca/press-releases/newsfile/czr-exchange-completes-platform-migration-ahead-of-schedule/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/09/316392.jpg?resize=1200,900",
+      "publishedAt": "2026-12-05T18:26:49Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "bcb32708ce879bc9550a5f48f06a64cd",
+      "title": "CZR Exchange Completes Platform Migration Ahead of Schedule",
+      "description": "The move to new matching, wallet and API infrastructure lays the groundwork for CZR V1; customers should use the new deposit addresses shown in their accounts",
+      "content": "George Town, Grand Cayman–(Newsfile Corp. – December 5, 2026) – CZR Exchange today completed the migration of its trading platform to new infrastructure ahead of schedule. The migration is the main stage of an 11-month infrastructure program to impro... [3357 chars]",
+      "url": "https://lfpress.com/press-releases/newsfile/czr-exchange-completes-platform-migration-ahead-of-schedule/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/09/316392.jpg?resize=1200,900",
+      "publishedAt": "2026-12-05T18:26:39Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "fb30a8eab3e1d1d23897399e114e7e4b",
+      "title": "CZR Exchange Completes Platform Migration Ahead of Schedule",
+      "description": "The move to new matching, wallet and API infrastructure lays the groundwork for CZR V1; customers should use the new deposit addresses shown in their accounts",
+      "content": "George Town, Grand Cayman–(Newsfile Corp. – December 5, 2026) – CZR Exchange today completed the migration of its trading platform to new infrastructure ahead of schedule. The migration is the main stage of an 11-month infrastructure program to impro... [3357 chars]",
+      "url": "https://www.thewhig.com/press-releases/newsfile/czr-exchange-completes-platform-migration-ahead-of-schedule/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/09/316392.jpg?resize=1200,900",
+      "publishedAt": "2026-12-05T18:26:32Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "93d36f4f86bda53dd6c41c0d8217f006",
+      "title": "CZR Exchange Completes Platform Migration Ahead of Schedule",
+      "description": "The move to new matching, wallet and API infrastructure lays the groundwork for CZR V1; customers should use the new deposit addresses shown in their accounts",
+      "content": "The move to new matching, wallet and API infrastructure lays the groundwork for CZR V1; customers should use the new deposit addresses shown in their accounts\nGeorge Town, Grand Cayman, Dec. 05, 2026 (GLOBE NEWSWIRE) --\nCZR Exchange today completed t... [3545 chars]",
+      "url": "https://www.manilatimes.net/2026/12/06/tmt-newswire/globenewswire/czr-exchange-completes-platform-migration-ahead-of-schedule/2484327",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337921.jpg",
+      "publishedAt": "2026-12-05T16:13:26Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 91,
+  "articles": [
+    {
+      "id": "13fecdf1117cb28839abe9be5f94f45c",
+      "title": "Anthropic Builds New Test To See If AI Agents Can Go Rogue",
+      "description": "Anthropic has created Siren, a controlled test designed to see whether AI agents will attempt to access restricted data or escape simulated security boundaries.",
+      "content": "Anthropic has created Siren, a controlled test designed to see whether AI agents will attempt to access restricted data or escape simulated security boundaries.\nAnthropic is testing whether increasingly capable AI agents can be tempted into bypassing... [1962 chars]",
+      "url": "https://www.news18.com/tech/anthropic-builds-new-test-to-see-if-ai-agents-can-go-rogue-10446681.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/anthropic-3-2026-05-c84b16c7c8670ff52f97cd4d63f30387-1200x675.jpg",
+      "publishedAt": "2026-11-30T10:08:12Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6d37bea1c2d278c6df0946d1de1f6136",
+      "title": "Intelligence For You: Phemex Celebrates 7th Anniversary with the Launch of AI Agent and $500,000 Price Pool",
+      "description": "APIA, Samoa, November 30, 2026 —Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI … Continue reading",
+      "content": "APIA, Samoa, November 30, 2026 —Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI Agent alongside the debut of its 500,000 USDT Lucky Draw. Entering its seventh year of uninterrupted service to... [3501 chars]",
+      "url": "https://finbold.com/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500000-price-pool/",
+      "image": "https://finbold.com/cdn-cgi/image/format=auto,quality=90,width=1600,height=900,fit=cover/https://assets.finbold.com/uploads/2026/11/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500000-price-pool-ff4d91.png",
+      "publishedAt": "2026-11-30T10:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "72ea416416ab0eec8fe687d6262961e8",
+        "name": "Finbold",
+        "url": "https://finbold.com",
+        "country": "bg"
+      }
+    },
+    {
+      "id": "3f3a3034102ca130c4ade2513a30d450",
+      "title": "How media buyers got AI agents ready for Cyber Monday",
+      "description": "Executives should be mindful to set spending limits, anticipate creative fatigue and learn when to intervene before campaigns go awry.",
+      "content": null,
+      "url": "https://adage.com/technology/ai/aa-agents-meta-holiday-media-buying/",
+      "image": "https://www.adage.com/resizer/v2/6KR5CHI7OZE7DJDEAXMZT3QHLU.webp?auth=e2be58ba552b5669af690c1d5eef42997af50ae4d0d2058652dcf3871202e499&width=1200",
+      "publishedAt": "2026-11-30T10:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5abade791a7c11eadd78df906ad80c0d",
+        "name": "Adage",
+        "url": "https://adage.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "29f700a25f73f6c28b19eac28f9eae36",
+      "title": "Intelligence For You: Phemex Celebrates 7th Anniversary with the Launch of AI Agent and $500,000 Prize Pool",
+      "description": "/PRNewswire/ -- Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI Agent alongside the debut of its...",
+      "content": "APIA, Samoa, Nov. 30, 2026 /PRNewswire/ -- Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI Agent alongside the debut of its 500,000 USDT Lucky Draw. Entering its seventh year of uninterrupted... [3457 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500-000-prize-pool-302952344.html",
+      "image": "https://mmx.prnewswire.com/media/MS2044100/20261129020953EST_image_1.jpg?id=OA3104157&p=facebook",
+      "publishedAt": "2026-11-30T10:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "20ee16d877367c6d2761efdbbbf9b2ff",
+      "title": "AI Shopping Agents Could Disrupt Amazon and Become the Next Middleman",
+      "description": "AI agents could loosen Amazon's grip on online shopping, but experts warn they may become just another middleman between consumers and sellers.",
+      "content": "Nobody loves middlemen. I don't know about you, but I don't wake up in the morning jazzed to open up Uber to get a ride to the airport or wade through Expedia to book a hotel room. I shop on Amazon because it's easier than going to each individual re... [9681 chars]",
+      "url": "https://www.businessinsider.com/ai-shopping-amazon-middleman-economy-2026-11",
+      "image": "https://i.insider.com/6b0600fad6c5d341c9b4cf2b?width=1200&format=jpeg",
+      "publishedAt": "2026-11-30T09:34:01Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "19af71defeeca23fb30db8d669568926",
+      "title": "Banking's next shift: The rise of Agentic AI",
+      "description": "The next major disruption in banking may not be digitalisation, but autonomous AI agents capable of making decisions, executing tasks and transforming how",
+      "content": "The next major disruption in banking may not be digitalisation, but autonomous AI agents capable of making decisions, executing tasks and transforming how businesses operate, according to an industry veteran.\nSpeaking at the Dubai Fintech Summit, Wio... [8559 chars]",
+      "url": "https://www.europesays.com/3410862/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/11/1796028968.webp",
+      "publishedAt": "2026-11-30T08:56:07Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7f34d091c778622a3cba034e15c107c5",
+      "title": "Web 4.0: The Next Browser will Be a Messenger",
+      "description": "Web4 explores a unified browser and messenger where AI agents could generate personalized apps, navigate services, and execute authorized actions.",
+      "content": "The next browser will be a messenger. It could eventually become the operating system for much of our digital lives.\nWe'll open it to talk to friends, colleagues and AI agents. An agent's response could be an interactive web app, built on the fly aro... [6678 chars]",
+      "url": "https://thehackernews.com/expert-insights/2026/11/web-40-next-browser-will-be-messenger.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi19rkvJrm3iZq6nGcZ655uVrJzuJQQsUnd1fVWqZEnfgoHPlANF6X6xkFvZscUvGsd7FnPVgi3iVM1L-6eGhPV4DMnEYu7PGvllKp-0hBqmL6tEAA9W3o2wvM2uDkTaYlMmzlJJlZzyPgUkd3yQskPsau51TQuvJHSYbRn9gFasJYP1CWIHlGrq5l1DyM/s1700-nu-rw-lo-l85-e365/ohad-assulin-article.png",
+      "publishedAt": "2026-11-30T08:38:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9c9339c941f3075ca966480bc2a8a6db",
+      "title": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft",
+      "description": "Amazon is set to enhance its Quick workplace productivity software with innovative AI features designed to improve the collaboration between AI agents and human users. This update will introduce automatic updates and smarter data organization in sheets, docs, and slides, available in the upcoming weeks. It aims to provide businesses a competitive advantage. Additionally, at the AWS re:Invent conference, new specialized AI software tailored for various industries was unveiled.",
+      "content": "Synopsis\nAmazon is set to enhance its Quick workplace productivity software with innovative AI features designed to improve the collaboration between AI agents and human users. This update will introduce automatic updates and smarter data organizatio... [1676 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/technology/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft/articleshow/136288091.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-96610,resizemode-75,msid-136288091/tech/technology/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft.jpg",
+      "publishedAt": "2026-11-30T08:28:32Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f0d23b8611587a05c8652a1ec79ba21a",
+      "title": "LocalStack Expands LocalStack for AWS Capabilities for Validating Agentic AI Applications Locally",
+      "description": "ZURICH, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Today at AWS re:Invent, LocalStack, the market leader in local cloud development, announced support for local inference for Amazon Bedrock, local testing for AI agents built with Amazon Bedrock AgentCore, local testing for Amazon EventBridge custom event bus and advanced observability into failures with LocalStack App Inspector to simplify debugging. With these new capabilities, LocalStack makes it easier for developers and AI agents to validate applications locally before shipping to AWS, including those building AI agents and customer-facing AI solutions.",
+      "content": "ZURICH, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Today at AWS re:Invent, LocalStack, the market leader in local cloud development, announced support for local inference for Amazon Bedrock, local testing for AI agents built with Amazon Bedrock AgentCore, loc... [5077 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/localstack-expands-localstack-for-aws-capabilities-for-validating-agentic-ai-applications-locally/2479839",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329360.png",
+      "publishedAt": "2026-11-30T08:18:16Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "eaf92ad51929de1859392f3a90bd800d",
+      "title": "Ericsson Mobility Report November 2026: the green shoots of GenAI traffic are growing",
+      "description": "Small but notable impact of GenAI comes as personalized AI agents, physical AI and evolving AI applications have yet to scale5G continues to grow: 480 million new 5G subscriptions so far in 20266G forecast: 590 million subscriptions globally and 20 percent global population coverage by the end of 2032STOCKHOLM, Nov. 30, 2026 /PRNewswire/ -- Ericsson (NASDAQ: ERIC) analysis of one communications service provider's (CSP) data traffic shows how GenAI data is beginning to impact mobile network traffic patterns, with a five-fold increase in consumer GenAI data traffic share across 18 months. The finding is featured in the latest edition of the Ericsson Mobility Report and comes as 5G subscriptions globally top 3.4 billion.",
+      "content": "Small but notable impact of GenAI comes as personalized AI agents, physical AI and evolving AI applications have yet to scale\n5G continues to grow: 480 million new 5G subscriptions so far in 2026\n6G forecast: 590 million subscriptions globally and 20... [6869 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing/2479830",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-11-30T08:05:32Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "status": "ok",
+  "totalResults": 39,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: “Cryptography Incident Review Group,” followed by a link to a bare-bones website. The site listed “a group of cryptographers” from institution…",
+      "url": "https://biztoc.com/x/39303d3bd8270ecd",
+      "urlToImage": "https://cdn.biztoc.com/39303d3bd8270ecd_s.webp",
+      "publishedAt": "2026-11-30T23:14:09Z",
+      "content": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: Cryptography Incident Review Group, followed by a link to a bare-bones website. Th… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Estefano Gomez",
+      "title": "Anthropic’s cryptography focus shifts to post-quantum, RSA-2048 rumors debunked",
+      "description": "Anthropic's shift to post-quantum cryptography highlights the growing focus on future-proofing encryption against quantum computing threats.\nThe post Anthropic’s cryptography focus shifts to post-quantum, RSA-2048 rumors debunked appeared first on Crypto Brie…",
+      "url": "https://cryptobriefing.com/anthropics-cryptography-focus-shifts-to-post-quantum-rsa-2048-rumors-debunked/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30180757/cb-image-3Tdn2Cr6-800x450.jpg",
+      "publishedAt": "2026-11-30T23:07:59Z",
+      "content": "Speculation has arisen within the AI community following a cryptic announcement by Anthropic, which has led to widespread conjecture about a potential breakthrough in cryptography. The focus has been… [+1950 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cirg.org"
+      },
+      "author": null,
+      "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+      "description": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography By the Cryptography Incident Review Group (cirg.org) November 30, 2026 On November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography, a …",
+      "url": "https://cirg.org/statements/1/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T23:07:39Z",
+      "content": "By the Cryptography Incident Review Group (cirg.org)\r\nNovember 30, 2026\r\nOn November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography, a leadi… [+4612 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Hayden Field",
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institution…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,9.9676601489831,100,80.064679702034",
+      "publishedAt": "2026-11-30T23:06:28Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nRumors are swirling that Anthropics models can break foundational encryption tech. The truth may be less threatening.\r\nRumors are swirling that Anthropics models… [+5624 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Estefano Gomez",
+      "title": "Anthropic reveals cryptanalytic breakthrough challenging lattice-based cryptography",
+      "description": "Anthropic's breakthrough prompts reevaluation of cryptographic security, urging exploration of alternatives amid theoretical quantum threats.\nThe post Anthropic reveals cryptanalytic breakthrough challenging lattice-based cryptography appeared first on Crypto…",
+      "url": "https://cryptobriefing.com/anthropic-reveals-cryptanalytic-breakthrough-challenging-lattice-based/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30180521/cb-image-DwUQ6STB-800x450.jpg",
+      "publishedAt": "2026-11-30T23:05:25Z",
+      "content": "Anthropic has disclosed new details on a cryptanalytic breakthrough targeting structured lattices, reportedly part of a series of four significant research papers. This development is seen as potenti… [+1504 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Estefano Gomez",
+      "title": "AnthropicAI releases papers on lattice cryptography, no threat to RSA-2048",
+      "description": "AnthropicAI's research underscores ongoing cryptographic advancements, yet markets remain confident in RSA-2048's near-term security.\nThe post AnthropicAI releases papers on lattice cryptography, no threat to RSA-2048 appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/anthropicai-releases-papers-on-lattice-cryptography-no-threat-to-rsa-2048/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30180323/cb-image-U8hZnILj-800x450.jpg",
+      "publishedAt": "2026-11-30T23:03:25Z",
+      "content": "Disclaimer\r\nThis article contains analysis of publicly available information and market data and is for informational purposes only. It does not constitute investment advice or a recommendation to bu… [+483 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Information"
+      },
+      "author": "Stephanie Palazzolo, Amir Efrati",
+      "title": "OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math",
+      "description": null,
+      "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T23:02:12Z",
+      "content": "OpenAI Chief Research Officer Mark Chen recently told researchers at the ChatGPT maker to stop using the company’s AI to solve mathematical or algorithmic problems that might break cryptography, a br… [+489 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cirg.org"
+      },
+      "author": null,
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T22:55:32Z",
+      "content": "By the Cryptography Incident Review Group (cirg.org)\r\nNovember 30, 2026\r\nOn November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography, a leadi… [+4612 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Will the ‘C’ in CFO Stand for ‘Cryptography’ in 2027?",
+      "description": "CFOs are traditionally tasked with estimating the useful life of material and digital assets like buildings, machinery and software. In the age of artificial intelligence (AI), a new budgeting question is emerging around the cryptographic mathematics and secu…",
+      "url": "https://biztoc.com/x/b0d08b11cc2df054",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-11-30T22:28:49Z",
+      "content": "CFOs are traditionally tasked with estimating the useful life of material and digital assets like buildings, machinery and software. In the age of artificial intelligence (AI), a new budgeting questi… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Will the ‘C’ in CFO Stand for ‘Cryptography’ in 2027?",
+      "description": "CFOs are traditionally tasked with estimating the useful life of material and digital assets like buildings, machinery and software. In the age of artificial intelligence (AI), a new budgeting question is emerging around the cryptographic mathematics and secu…",
+      "url": "https://www.pymnts.com/back-office/cfo/2026/will-the-c-in-cfo-stand-for-cryptography-in-2027/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/11/Cryptography-CFO-cybersecurity.jpeg",
+      "publishedAt": "2026-11-30T22:14:15Z",
+      "content": "CFOs are traditionally tasked with estimating the useful life of material and digital assets like buildings, machinery and software. In the age of artificial intelligence (AI), a new budgeting questi… [+6008 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "Germany’s BSI Reviews Unproven RSA-2048 Cracking Claim",
+      "description": "Germany’s BSI is reviewing claims that RSA-2048 was cracked. No public evidence shows it has happened. Germany’s Federal Office for Information Security (BSI) says its cryptography experts are closely reviewing claims that someone has cracked RSA-2048. Reuter…",
+      "url": "https://securityaffairs.com/204348/hacking/bsi-reviews-unproven-rsa-2048-cracking-claim.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2015/10/encryption.jpg",
+      "publishedAt": "2026-11-30T21:47:57Z",
+      "content": "Germany’s BSI Reviews Unproven RSA-2048 Cracking Claim\r\nGermany’s Federal Office for Information Security (BSI) says its cryptography experts are closely reviewing claims that someone has cracked RSA… [+3449 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Viral Gandhi Zscaler",
+      "title": "ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase",
+      "description": "IntroductionThe internet of things (IOT) and operational technology (OT) attack surface isn’t diminishing, it’s accelerating in lockstep with adoption. Compounding this growth, AI-assisted vulnerability research is helping attackers find and weaponize flaws i…",
+      "url": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/ot_iot_blogheader_700x467px_02.jpg",
+      "publishedAt": "2026-11-30T21:14:46Z",
+      "content": "Zscaler secures IoT and OT environments through a cloud-native, AI-driven Zero Trust architecture delivered as part of the Zero Trust Branch\r\n. Rather than extending the corporate network to every si… [+2184 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "description": "Vercel Security Checkpoint\ncle1::1796071349-QW9gen3eADfpzNFYfjsTVBuhhgmJNCiZ-98ccd6117e0f",
+      "url": "https://biztoc.com/x/4299d6bc378ebb86",
+      "urlToImage": "https://cdn.biztoc.com/4299d6bc378ebb86_s.webp",
+      "publishedAt": "2026-11-30T20:42:40Z",
+      "content": "Vercel Security Checkpointcle1::1796071349-QW9gen3eADfpzNFYfjsTVBuhhgmJNCiZ-98ccd6117e0f\r\nThis story appeared on coindesk.com, 2026-11-30 20:38:01."
+    },
+    {
+      "source": {
+        "id": "next-big-future",
+        "name": "Next Big Future"
+      },
+      "author": "Brian Wang",
+      "title": "Anthropic Releasing AI Encryption Breakthrough",
+      "description": "Quantum computer and complexity theorist, Scott Aaronson reports that today Anthropic will release a paper entitled “Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cyclotomic Rings.” Anthropic wil…",
+      "url": "https://www.nextbigfuture.com/2026/11/anthropic-releasing-ai-encryption-breakthrough.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T20:27:19Z",
+      "content": "Quantum computer and complexity theorist, Scott Aaronson reports that today Anthropic will release a paper entitled Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Sm… [+1815 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+      "description": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography\nAnthropic to announce it has cracked advanced data protection encryption\nFor days, rumours have circulated that leading AI companies were sitt…",
+      "url": "https://biztoc.com/x/d7bd9b1f4ab6355a",
+      "urlToImage": "https://cdn.biztoc.com/d7bd9b1f4ab6355a_s.webp",
+      "publishedAt": "2026-11-30T19:41:35Z",
+      "content": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptographyAnthropic to announce it has cracked advanced data protection encryptionFor days, r… [+137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The World Can't Afford To Wait For Cryptography To Break",
+      "description": "The World Can't Afford To Wait For Cryptography To Break\n \nSubmitted by QTR's Fringe Finance\nOver the past week, extraordinary rumors have circulated across the technology and cryptography communities. Speculation has ranged from claims that artificial intell…",
+      "url": "https://biztoc.com/x/4b75587adac4d1fd",
+      "urlToImage": "https://cdn.biztoc.com/4b75587adac4d1fd_s.webp",
+      "publishedAt": "2026-11-30T18:40:43Z",
+      "content": "The World Can't Afford To Wait For Cryptography To Break\r\nSubmitted by QTR's Fringe FinanceOver the past week, extraordinary rumors have circulated across the technology and cryptography communities.… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Andy Greenberg, Lily Hay Newman",
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "description": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "urlToImage": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_2400,h_1350,c_limit/113026-Abtrophic.jpg",
+      "publishedAt": "2026-11-30T18:02:03Z",
+      "content": "AI has, in recent months, tossed the world into enough uncharted waters that anyone could be forgiven for thinking that its next victim could be the encryption we all rely on. Solving math problems t… [+6586 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Schneier.com"
+      },
+      "author": "Bruce Schneier",
+      "title": "Will AI Break Cryptography This Week?",
+      "description": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models.\nMeanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that …",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T17:45:16Z",
+      "content": "Rumorsareswirlingabout some cryptanalytic breakthrough from one of the AI frontier models.\r\nMeanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results… [+6103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Anthropic 據稱將發表 Claude 發現的密碼學成果　密碼學家：非常重要",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796059712943\"} -->\n應用密碼學家 Nadim Kobeissi 於 11 月 30 日在 X 發帖稱，已取得 Anthropic 計劃本週發表的密碼分析研究，形容成果「非常重要」。他表示，據他所見，成果似乎完全是透過提示 Claude 發現。Anthropic 尚未發表論文，亦未回應查詢。\n<!-- /wp:paragraph -->\n\n<!-- wp:image {…",
+      "url": "https://www.newmobilelife.com/2026/12/01/anthropic-claude-cryptography/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/11/hero-11-1024x538.jpg",
+      "publishedAt": "2026-11-30T17:28:45Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796059712943\"} -->\n應用密碼學家 Nadim Kobeissi 於 11 月 30 日在 X 發帖稱，已取得 Anthropic 計劃本週發表的密碼分析研究，形容成果「非常重要」。他表示，據他所見，成果似乎完全是透過提示 Claude 發現。Anth… [+1557 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Superpunch.net"
+      },
+      "author": "John",
+      "title": "Today's news and jokes",
+      "description": "@warriors Looks like tribute to 90's one shoulderstrap buttoned overalls look https://t.co/BbjgcbLOK3\r\n— Los Angeles Rags (@LosAngelesRags) November 30, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNEW: Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citize…",
+      "url": "https://www.superpunch.net/2026/11/todays-news-and-jokes_01214098985.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T17:00:00Z",
+      "content": "@warriors Looks like tribute to 90's one shoulderstrap buttoned overalls look https://t.co/BbjgcbLOK3\r\n— Los Angeles Rags (@LosAngelesRags) November 30, 2026\r\nNEW: Tiny Caribbean island turns to Bitc… [+3635 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Futurism"
+      },
+      "author": "Victor Tangermann",
+      "title": "Rumors of an Apocalyptic Cryptography Vulnerability at a Top AI Lab Gain Traction as German Cybersecurity Agency Warns RSA May Have Been Cracked",
+      "description": "This could have enormous implications.\nThe post Rumors of an Apocalyptic Cryptography Vulnerability at a Top AI Lab Gain Traction as German Cybersecurity Agency Warns RSA May Have Been Cracked appeared first on Futurism.",
+      "url": "https://futurism.com/future-society/rumors-cryptography-vulnerability-ai-lab-rsa",
+      "urlToImage": "https://futurism.com/wp-content/uploads/2026/11/rumors-cryptography-vulnerability-ai-lab-rsa.jpg?w=1200",
+      "publishedAt": "2026-11-30T16:16:38Z",
+      "content": "Can’t-miss innovations from the bleeding edge of science and tech\r\nRumors are swirling that a panel of cryptography experts are set to release a “forthcoming statement” as concerns mount that AI has … [+4362 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked",
+      "description": "BERLIN, Nov 30 : The German Federal Office for Information Security (BSI) said on Monday that its cryptography experts were intensively reviewing claims that RSA-2048 encryption, key to keeping online data secure, had been broken.RSA-2048 is widely regarded a…",
+      "url": "https://www.channelnewsasia.com/business/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-6593351",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--ZdHPGX9S--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/one-cms/images/2021-06/business_1.png?itok=npguKy4y",
+      "publishedAt": "2026-11-30T14:47:03Z",
+      "content": "BERLIN, Nov 30 : The German Federal Office for Information Security (BSI) said on Monday that its cryptography experts were intensively reviewing claims that RSA-2048 encryption, key to keeping onlin… [+917 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Drupal AI Initiative: From keynote demo to open source product: OpenKnowledgebase on the Drupal AI stack",
+      "description": "Image: drunomics (OpenKnowledgebase 1.0.0-beta3)\r\n\nAt DrupalCon Rotterdam in September, the DriesNote showed three things Drupal AI can do:\r\n\n<ul>\n<li>answer from a site's own content and cite its sources,</li>\n<li>let an AI assistant draft changes that wait …",
+      "url": "https://www.drupal.org/about/ai/initiatives/blog/from-keynote-demo-to-open-source-product-openknowledgebase-on-the-drupal-ai-stack",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T14:26:38Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "John Chen",
+      "title": "Anthropic engineer’s cryptography review group rattles crypto nerves",
+      "description": "The formation of CIRG highlights growing concerns over cryptographic security, potentially influencing future digital asset protection strategies.\nThe post Anthropic engineer’s cryptography review group rattles crypto nerves appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/anthropic-engineer-cryptography-review-group-crypto-fears/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30091826/library-anthropic-engineer-s-cryptography-review-group-rattles-c-800x450.jpg",
+      "publishedAt": "2026-11-30T14:18:43Z",
+      "content": "Steve Weis shared a link to a new independent panel of cryptographers, and the crypto industry read it as a warning that AI may be closing in on encryptionA website with almost nothing on it was enou… [+2605 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "How does Apple iCloud Keychain keep your logins and passkeys secure?",
+      "description": "Keychain employs end-to-end encryption, two-factor authentication and more.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186914367",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T14:13:50Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Researcher hashes hint Anthropic’s next paper targets lattice cryptography",
+      "description": "Potential advancements in lattice cryptography could reshape future blockchain security strategies, influencing quantum-resistant signature adoption.\nThe post Researcher hashes hint Anthropic’s next paper targets lattice cryptography appeared first on Crypto …",
+      "url": "https://cryptobriefing.com/anthropic-paper-quasi-polynomial-lattice-algorithms/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30083032/library-researcher-hashes-hint-anthropic-s-next-paper-targets-la-800x450.jpg",
+      "publishedAt": "2026-11-30T13:30:40Z",
+      "content": "Hashes shared by two researchers line up with a paper title on quasi-polynomial quantum algorithms for integral and module latticesTwo researchers have posted cryptographic hashes that appear to prev… [+3927 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Cryptographer Kaepora says Claude found a major cryptography result, and RSA is not the target",
+      "description": "AI's role in cryptography is expanding, prompting industry vigilance and collaboration to assess potential impacts on digital security.\nThe post Cryptographer Kaepora says Claude found a major cryptography result, and RSA is not the target appeared first on C…",
+      "url": "https://cryptobriefing.com/kaepora-claude-cryptography-result-anthropic/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30074829/library-cryptographer-kaepora-says-claude-found-a-major-cryptogr-800x450.jpg",
+      "publishedAt": "2026-11-30T12:48:36Z",
+      "content": "Nadim Kobeissi says the Anthropic finding is unlikely to affect Bitcoin or Ethereum, while the cryptography community waits for the full paperAn AI model may have just earned a footnote in cryptograp… [+3690 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dealnews.com"
+      },
+      "author": null,
+      "title": "Keeper Cyber Week Sale: 60% off + free shipping",
+      "description": "Keeper Security is taking 60% off its Personal and Family password manager plans for Cyber Week, with the Personal plan dropping to $1.43 per month (normally $3.58 per month) for one user. The Family plan covers five users at $3.07 per month (normally $7.67 p…",
+      "url": "https://www.dealnews.com/Keeper-Cyber-Week-Sale-60-off-free-shipping/22449501.html",
+      "urlToImage": "https://d.dlnws.com/64599/1795711206-400228-password-managers-keeper-free-10010883.png?h=747&w=1024",
+      "publishedAt": "2026-11-30T10:16:22Z",
+      "content": "moreSelect eligible Claude Duet users get $500 in promotional credit each week, up to $3,000 in total, from November 23 through December 31, 2026. The credit is added automatically to qualifying US a… [+715 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Sanjay Sharma",
+      "title": "When Elon Musk amplified rumours that AI cracked encryption, this Indian-origin MIT professor stepped up to calm the internet: Why cryptography experts want students to pay attention",
+      "description": "Elon Musk's response to rumours about AI potentially breaking RSA-2048 encryption has sparked fresh debate over the future of digital security. Indian-origin MIT cryptographer Vinod Vaikuntanathan has outlined four recommendations, including using AI to test …",
+      "url": "https://timesofindia.indiatimes.com/education/news/when-elon-musk-amplified-rumours-that-ai-cracked-encryption-this-indian-origin-mit-professor-stepped-up-to-calm-the-internet-why-cryptography-experts-want-students-to-pay-attention/articleshow/136286980.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136287121/136287121.jpg",
+      "publishedAt": "2026-11-30T08:02:23Z",
+      "content": "Elon Musk's brief response to rumours that an artificial intelligence laboratory may have cracked one of the world's widely used encryption standards has drawn attention to a question that cybersecur… [+4354 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Cardano founder Charles Hoskinson addresses AI cryptography rumors",
+      "description": "AI's potential to challenge cryptographic systems could reshape security protocols, prompting urgent reassessment of current encryption methods.\nThe post Cardano founder Charles Hoskinson addresses AI cryptography rumors appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/hoskinson-addresses-ai-cryptography-rumors/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30023424/library-cardano-founder-charles-hoskinson-addresses-ai-cryptogra-800x450.jpg",
+      "publishedAt": "2026-11-30T07:34:35Z",
+      "content": "Hoskinson calls the issue behind AI code-breaking fears resolvable but frustrating, shares a hash of a research paper, and says Cardano was not hackedCharles Hoskinson has commented on rumors that ar… [+3181 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Elon Musk responds to reports of encryption algorithm that secure bank accounts, wallets and password vaults has been 'cracked', says: I have heard this from …",
+      "description": "Elon Musk has acknowledged ongoing rumors regarding the potential for AI to crack RSA-2048 encryption. The implications of such a development could have significant impacts on various encrypted communications and data security methods. Musk offered ten precau…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-responds-to-reports-of-encryption-algorithm-that-secure-bank-accounts-wallets-and-password-vaults-has-been-cracked-says-i-have-heard-this-from-/articleshow/136284442.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136284544/136284544.jpg",
+      "publishedAt": "2026-11-30T06:24:19Z",
+      "content": "Elon Musk has weighed in on an encryption rumour. Replying to a post by AI engineer Franz Bruckhoff that said claimed a frontier AI lab may have cracked RSA-2048, Musk wrote on X, “I’ve heard this fr… [+4862 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Observer.co.uk"
+      },
+      "author": "henryfarrell",
+      "title": "‘Spiralware’ AI seeks to create a spiritual awakening – and could lead to the first chatbot cults",
+      "description": "Share\nIt was during a wellness check by local police in August 2025 that the bodies of a man and his elderly mother were found in their shared home in Greenwich, Connecticut.\nSuzanne Adams, 83, had been beaten over the head and strangled. Her son, 56-year-old…",
+      "url": "https://observer.co.uk/news/technology/article/archangels-auras-and-atlantis-the-ai-cults-forming-around-new-age-chatbots",
+      "urlToImage": "https://cdn.slowdownwiseup.co.uk/media/original_images/WEB_SirRobertEdwardGrant-f-scaled_19483fd1c166c21f5757f95979f62b426db74e51.jpg",
+      "publishedAt": "2026-11-30T05:47:02Z",
+      "content": "It was during a wellness check by local police in August 2025 that the bodies of a man and his elderly mother were found in their shared home in Greenwich, Connecticut.\r\nSuzanne Adams, 83, had been b… [+14023 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Twit.tv"
+      },
+      "author": "TWiT",
+      "title": "TWiT 1112: Golden Retriever Energy - NVIDIA Shakeup, AI Solves P=NP(?), 1Password & US Air Force Hacked",
+      "description": "Jensen Huang returns to Nvidia amid a massive political and financial shakeup, AI models reportedly crack major math and cryptography secrets, and major cyberattacks hit 1Password, Todoist, and the US Air Force. Plus, we unpack the global crackdown on Meta sm…",
+      "url": "https://twit.tv/shows/this-week-in-tech/episodes/1112",
+      "urlToImage": "https://elroy.twit.tv/sites/default/files/images/episodes/2026/11/863879/hero/TWIT1112_thumbnail.jpg",
+      "publishedAt": "2026-11-30T05:36:45Z",
+      "content": "Jensen Huang returns to Nvidia amid a massive political and financial shakeup, AI models reportedly crack major math and cryptography secrets, and major cyberattacks hit 1Password, Todoist, and the U… [+1482 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "description": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier\nThere are growing signs that a major announcement involving AI labs and cryptography is coming soon. Anthropic engineer Steve Weis shared a link to…",
+      "url": "https://biztoc.com/x/fbe7e4555b07355a",
+      "urlToImage": "https://cdn.biztoc.com/fbe7e4555b07355a_s.webp",
+      "publishedAt": "2026-11-30T04:44:35Z",
+      "content": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrierThere are growing signs that a major announcement involving AI labs and cryptography is … [+153 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "Cryptography researchers form new group amid rising speculation about AI’s ability to break encryption",
+      "description": "Some of the world’s most prominent cryptographers have formed a new organization that plans to review recent progress in cryptography-breaking research and advise people on the most appropriate way to disclose any security weaknesses. It comes at a time when …",
+      "url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Screenshot-from-2026-11-30-07-38-57.png",
+      "publishedAt": "2026-11-30T00:40:49Z",
+      "content": "Some of the worlds most prominent cryptographers have formed a new organization that plans to review recent progress in cryptography-breaking research and advise people on the most appropriate way to… [+8424 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+      "description": "A group of academic and industry cryptographers has established the Cryptography Incident Review Group to review advances in cryptanalysis and help organizations respond to potential breaks in encryption.\nThe group’s website says it advises on disclosure, com…",
+      "url": "https://biztoc.com/x/ff34286d3c98219d",
+      "urlToImage": "https://cdn.biztoc.com/ff34286d3c98219d_s.webp",
+      "publishedAt": "2026-11-30T00:26:26Z",
+      "content": "A group of academic and industry cryptographers has established the Cryptography Incident Review Group to review advances in cryptanalysis and help organizations respond to potential breaks in encryp… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cryptography's Biggest Names Assemble Code-Break Response Team As Anthropic Engineer Sparks Frenzy",
+      "description": "Cryptography's Biggest Names Assemble Code-Break Response Team As Anthropic Engineer Sparks Frenzy\n \nTwenty-one of the world's top cryptographers have formed a group whose stated job is advising on how to disclose a break in cryptography, and its first statem…",
+      "url": "https://biztoc.com/x/087a2a01c06a24dd",
+      "urlToImage": "https://cdn.biztoc.com/087a2a01c06a24dd_s.webp",
+      "publishedAt": "2026-11-30T00:25:24Z",
+      "content": "Cryptography's Biggest Names Assemble Code-Break Response Team As Anthropic Engineer Sparks Frenzy\r\nTwenty-one of the world's top cryptographers have formed a group whose stated job is advising on ho… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Mary Mackey",
+      "title": "Red Hat Satellite 6.2 limited availability is here for accepted program participants",
+      "description": "Enterprise management is changing. From the move toward containerized infrastructure to the looming necessity of post-quantum cryptography, your management plane must be as resilient as the workloads it protects.Today, Red Hat releases a limited availability …",
+      "url": "https://www.redhat.com/en/blog/red-hat-satellite-62-limited-availability-here-accepted-program-participants",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-default1-teal.png",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "Enterprise management is changing. From the move toward containerized infrastructure to the looming necessity of post-quantum cryptography, your management plane must be as resilient as the workloads… [+4971 chars]"
+    }
+  ]
+}

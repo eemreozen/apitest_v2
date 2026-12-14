@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 139,
+  "articles": [
+    {
+      "id": "1d86098cf6b9a80fe5558eee063c5f34",
+      "title": "Redwood AI Targets Next Frontier of Post-Quantum Cybersecurity as NSA and Global Technology Leaders Call for Urgent Transition to Quantum-Resistant Cryptography",
+      "description": "EQS-News: REDWOOD AI CORP. / Key word(s): Miscellaneous Redwood AI Targets Next Frontier of Post-Quantum Cybersecurity as NSA and Global Technology Leaders Call for Urgent Transition to Quantum-Resistant Cryptography 04.12.2026 / 00:51 CET/CEST … 04.12.2026 Seite 1",
+      "content": "EQS-News\nFür Sie zusammengefasst\nRedwood AI advances Quantum.IQ cybersecurity\nNSA urges rapid shift to quantum-resistant cryptography\nQuantum.IQ helps assess risks and simulate future attacks\nNEWS RELEASE\nRedwood AI Targets Next Frontier of Post-Quan... [2101 chars]",
+      "url": "https://www.wallstreet-online.de/nachricht/21789590-eqs-news-redwood-ai-targets-next-frontier-of-post-quantum-cybersecurity-as-nsa-and-global-technology-leaders-call-for-urgent-transition-to-quantum-resistant-cryptography",
+      "image": "https://assets.wallstreet-online.de/_media/6/source1280/size_1280/eqs-group-1280.png",
+      "publishedAt": "2026-12-03T23:51:23Z",
+      "lang": "en",
+      "source": {
+        "id": "4ddba5324f2e0216fa6458240fdb0f97",
+        "name": "Wallstreet Online",
+        "url": "https://www.wallstreet-online.de",
+        "country": "de"
+      }
+    },
+    {
+      "id": "8b071744c9318007c287cf8f21726c4c",
+      "title": "AI is getting better at maths, raising fears it could crack encryption that keeps our online lives secure",
+      "description": "LONDON, Dec 3 — Claude-maker Anthropic said this week that its AI models had advanced ways to approach the maths behind some next-generation cryptography.The news added to fears...",
+      "content": "LONDON, Dec 3 — Claude-maker Anthropic said this week that its AI models had advanced ways to approach the maths behind some next-generation cryptography.\nThe news added to fears that artificial intelligence could one day crack the codes that keep ev... [4439 chars]",
+      "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/04/ai-is-getting-better-at-maths-raising-fears-it-could-crack-encryption-that-keeps-our-online-lives-secure/245773",
+      "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/03/377708.webp",
+      "publishedAt": "2026-12-03T23:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "cc589abcee543815a82a8b2856ebe9ed",
+        "name": "Malay Mail",
+        "url": "https://www.malaymail.com",
+        "country": "my"
+      }
+    },
+    {
+      "id": "ae301310e1a1cb859b4ab3a4f8c0e81f",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "description": "Preparing for quantum-safe encryption means securing today's systems.",
+      "content": "The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately. Ars’ Dan Goodin covered what’s behind the announcement, what remains unclear, and whether there’s cause for ... [4318 chars]",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+      "publishedAt": "2026-12-03T22:46:16Z",
+      "lang": "en",
+      "source": {
+        "id": "b7a61248c3383fb45a09d6a35a7e14df",
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f7f18f002d39ddd5efde1b1b987cac98",
+      "title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+      "description": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B - SiliconANGLE",
+      "content": "Cybersecurity continues to rake in investment, as application security company Aikido Security BV and cyber operations startup Method Security Inc. today announced separate funding rounds totaling $510 million.\nAikido raised $370 million at a $4 bill... [4646 chars]",
+      "url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/methodsecurityfounders-scaled.jpg",
+      "publishedAt": "2026-12-03T22:43:40Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "25410ba279b4535a30bde6079146a6e9",
+      "title": "AI math breakthroughs raise fears of cracking encryption",
+      "description": "LONDON, United Kingdom — Claude-maker Anthropic said this week that its AI models had advanced ways to approach the math behind some next-generation cryptography.",
+      "content": "LONDON, United Kingdom — Claude-maker Anthropic said this week that its AI models had advanced ways to approach the math behind some next-generation cryptography.\nThe news added to fears that artificial intelligence could one day crack the codes that... [4454 chars]",
+      "url": "https://www.manilatimes.net/2026/12/04/world/%20/ai-math-breakthroughs-raise-fears-of-cracking-encryption/2483479",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/03/1336057.jpg",
+      "publishedAt": "2026-12-03T21:35:00Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "a9810e7138fc4d9cd74841c9ba4531fd",
+      "title": "Bitcoin’s Quantum Reckoning Poses Risk to a Third of Its Supply",
+      "description": "To understand the fear rippling through the crypto market, consider one number: Roughly a third of all Bitcoin in circulation may be vulnerable to theft should quantum computers eventually become powerful enough to break today’s cryptography.",
+      "content": "(Bloomberg) -- To understand the fear rippling through the crypto market, consider one number: Roughly a third of all Bitcoin in circulation may be vulnerable to theft should quantum computers eventually become powerful enough to break today’s crypto... [5683 chars]",
+      "url": "https://www.livemint.com/market/bitcoins-quantum-reckoning-poses-risk-to-a-third-of-its-supply-11796333111550.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
+      "publishedAt": "2026-12-03T21:25:11Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "de17dd2fda20f0f1f2189338ddbc388e",
+      "title": "Korea Quantum Computing Signs MOU with KEPCO KDN to Advance Quantum Security and Computing Applications for Critical Energy Infrastructure",
+      "description": "Collaboration to focus on post-quantum cryptography, power grid optimization and quantum computing applications in South Korea's energy sector WILMINGTON,",
+      "content": "Collaboration to focus on post-quantum cryptography, power grid optimization and quantum computing applications in South Korea’s energy sector\nWILMINGTON, Del. & BUSAN, South Korea — Korea Quantum Computing Co., Ltd. (“KQC Korea”), a wholly owned sub... [8888 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/business-wire/korea-quantum-computing-signs-mou-with-kepco-kdn-to-advance-quantum-security-and-computing-applications-for-critical-energy-infrastructure/",
+      "image": "https://mms.businesswire.com/media/20261203804055/en/2989566/5/KQC_logo.jpg",
+      "publishedAt": "2026-12-03T21:21:49Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "7bfe1860a4f5f684bfacb6165c381c72",
+      "title": "Korea Quantum Computing Signs MOU with KEPCO KDN to Advance Quantum Security and Computing Applications for Critical Energy Infrastructure",
+      "description": "Collaboration to focus on post-quantum cryptography, power grid optimization and quantum computing applications in South Korea's energy sector WILMINGTON,",
+      "content": "Collaboration to focus on post-quantum cryptography, power grid optimization and quantum computing applications in South Korea’s energy sector\nWILMINGTON, Del. & BUSAN, South Korea — Korea Quantum Computing Co., Ltd. (“KQC Korea”), a wholly owned sub... [8888 chars]",
+      "url": "https://www.nugget.ca/press-releases/business-wire/korea-quantum-computing-signs-mou-with-kepco-kdn-to-advance-quantum-security-and-computing-applications-for-critical-energy-infrastructure/",
+      "image": "https://mms.businesswire.com/media/20261203804055/en/2989566/5/KQC_logo.jpg",
+      "publishedAt": "2026-12-03T21:21:41Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "262684f943d66ddb539162df92300b41",
+      "title": "Korea Quantum Computing Signs MOU with KEPCO KDN to Advance Quantum Security and Computing Applications for Critical Energy Infrastructure",
+      "description": "Collaboration to focus on post-quantum cryptography, power grid optimization and quantum computing applications in South Korea's energy sector WILMINGTON,",
+      "content": "Collaboration to focus on post-quantum cryptography, power grid optimization and quantum computing applications in South Korea’s energy sector\nWILMINGTON, Del. & BUSAN, South Korea — Korea Quantum Computing Co., Ltd. (“KQC Korea”), a wholly owned sub... [8888 chars]",
+      "url": "https://lfpress.com/press-releases/business-wire/korea-quantum-computing-signs-mou-with-kepco-kdn-to-advance-quantum-security-and-computing-applications-for-critical-energy-infrastructure/",
+      "image": "https://mms.businesswire.com/media/20261203804055/en/2989566/5/KQC_logo.jpg",
+      "publishedAt": "2026-12-03T21:21:35Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "9d12ef204bc6869cd100715edfbd4cd4",
+      "title": "Korea Quantum Computing Signs MOU with KEPCO KDN to Advance Quantum Security and Computing Applications for Critical Energy Infrastructure",
+      "description": "Collaboration to focus on post-quantum cryptography, power grid optimization and quantum computing applications in South Korea's energy sector WILMINGTON,",
+      "content": "Collaboration to focus on post-quantum cryptography, power grid optimization and quantum computing applications in South Korea’s energy sector\nWILMINGTON, Del. & BUSAN, South Korea — Korea Quantum Computing Co., Ltd. (“KQC Korea”), a wholly owned sub... [8888 chars]",
+      "url": "https://www.thewhig.com/press-releases/business-wire/korea-quantum-computing-signs-mou-with-kepco-kdn-to-advance-quantum-security-and-computing-applications-for-critical-energy-infrastructure/",
+      "image": "https://mms.businesswire.com/media/20261203804055/en/2989566/5/KQC_logo.jpg",
+      "publishedAt": "2026-12-03T21:21:30Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

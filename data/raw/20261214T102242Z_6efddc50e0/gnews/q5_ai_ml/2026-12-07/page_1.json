@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 101,
+  "articles": [
+    {
+      "id": "f7d6c4d854f782eac4a33361f1e3001c",
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+      "description": "Dec 7 (Reuters) - Nvidia, ⁠Microsoft and OpenAI are forming a ⁠consortium to help users exchange data between ‌different artificial intelligence agents, according to a letter posted on the initiative's website on Monday.",
+      "content": "Dec 7 (Reuters) - Nvidia, ⁠Microsoft and OpenAI are forming a ⁠consortium to help users exchange data between ‌different artificial intelligence agents, according to a letter posted on the initiative's website on Monday.\n• The move ​comes as tech com... [903 chars]",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/08/4251498.jpg",
+      "publishedAt": "2026-12-07T23:12:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1e30d944d63d9090db5a2c2e28a8772f",
+        "name": "The Star",
+        "url": "https://www.thestar.com.my",
+        "country": "my"
+      }
+    },
+    {
+      "id": "c3c9b118b911db606db9f5a80700c312",
+      "title": "Is it wrong to secretly analyse your dates using AI?",
+      "description": "To find a life partner, a hedge fund guy used chatbots and AI agents to improve his dating profile, plan dates and analyse conversations he secretly recorded. What’s not to love?",
+      "content": "Kyle wanted to meet the woman he could spend the rest of his life with. He thought artificial intelligence could help.\nAt first, he used AI to improve the photos on his Hinge profile. ChatGPT removed his shirt from a playful photo he’d taken on a boa... [286 chars]",
+      "url": "https://www.afr.com/technology/is-it-wrong-to-secretly-analyse-your-dates-using-ai-20261208-p61klp",
+      "image": "https://static.ffx.io/images/$zoom_0.2942%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_350/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/676c3435d33af6920c8bd3291742834deb2aceaa492499e796f0315b772d5b1d",
+      "publishedAt": "2026-12-07T22:52:04Z",
+      "lang": "en",
+      "source": {
+        "id": "9be5b4bbb9f248b07ea426a1fb9ba55c",
+        "name": "Australian Financial Review",
+        "url": "https://www.afr.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "9252761089358a951dd8c10651d9317b",
+      "title": "Nvidia, OpenAI and Microsoft join forces to standardise AI agents: Report",
+      "description": "Nvidia, OpenAI and Microsoft are forming a consortium to help AI agents share data and work across platforms.",
+      "content": "Sehjal Gupta is a Chief Content Producer at Hindustan Times and is part of the US Desk. She covers a wide range of stories from the United States, including politics, sports, entertainment, breaking news, and major global developments. She enjoys wor... [1254 chars]",
+      "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-openai-and-microsoft-join-forces-to-standardise-ai-agents-report-101796673233232.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/OPENAI-REVENUE--0_1793057767089_ozRu_1793057790955_1796673526221_B2Va_1796673526430_9mup_90926b57-8d06-46c7-af58-f1d05d44ff89_vPEC.JPG",
+      "publishedAt": "2026-12-07T22:13:11Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7874b25444d8bd2ee20973bcd04fd115",
+      "title": "A Q&A with Four Directors",
+      "description": "The makers of Dear Upstairs Neighbors, Karayr, Optimus Prime: Awakening and Fangio: Courage or Destiny talk animation, Arab futurism and generative AI.",
+      "content": "Animation is the preferred medium to expand technical capabilities, explore philosophical questions and tie up loose ends when it comes to three promising shorts in the awards conversation this season. Meanwhile, a fourth live-action short film asks ... [7933 chars]",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-presents-2026-short-film-showcase-1236761584/",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Screenshot-2026-12-07-at-10.31.38-AM.png?w=1440&h=810&crop=1",
+      "publishedAt": "2026-12-07T22:06:55Z",
+      "lang": "en",
+      "source": {
+        "id": "e83df266d4bbd78d7528c3ee4fc0fc5f",
+        "name": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3cf6d5216ddca66dba95b642b9acc673",
+      "title": "Apple Is Reportedly Considering an App Store for AI Agents",
+      "description": "The first half of 2027 should include some less-expensive releases from the iPhone maker, reports Bloomberg's Mark Gurman.",
+      "content": "The Apple products keep coming, but the next round might be easier on the wallet. Bloomberg’s Mark Gurman reported this week that the company anticipates launching several budget-friendlier devices in the first half of 2027, reiterating what he menti... [3210 chars]",
+      "url": "https://www.cnet.com/tech/mobile/apple-reportedly-considering-ai-agents-app-store/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/67c45cd6-6e17-4377-becf-61262f36d6f7.jpg",
+      "publishedAt": "2026-12-07T22:05:13Z",
+      "lang": "en",
+      "source": {
+        "id": "6f4f13c21bb217801ab4b37c367f97aa",
+        "name": "CNET",
+        "url": "https://www.cnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "381a76daf78321839ea7561d9910a294",
+      "title": "Nvidia, Microsoft and OpenAI partner to enhance AI agents: report",
+      "description": "Nvidia, Microsoft, OpenAI and Notion partner to help AI agents share data and context, Bloomberg reports, targeting interoperability.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4680126-nvidia-microsoft-and-openai-partner-to-enhance-ai-agents-report",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2280160419/image_2280160419.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-07T21:30:41Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c6fab0bbe29f155cb7fbda665133be05",
+      "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "content": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.”\nNow, that nonpublic agreement is attracting new sc... [3014 chars]",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+      "publishedAt": "2026-12-07T21:23:35Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d59478f9bf13c1be940e7f859fe02e03",
+      "title": "Meta launches Muse Charm, a $299 gadget that puts a personal AI agent on your keychain",
+      "description": "Meta has launched Muse Charm, a $299 pocket-sized AI gadget that puts its personal AI agent one button press away. Ask Muse to track a flight price, book an appointment, or fill a grocery cart, then slip the device back into your pocket while the agent continues working in the background. No scrolling through apps,",
+      "content": "Meta has launched Muse Charm, a $299 pocket-sized AI gadget that puts its personal AI agent one button press away. Ask Muse to track a flight price, book an appointment, or fill a grocery cart, then slip the device back into your pocket while the age... [4974 chars]",
+      "url": "https://techstartups.com/2026/12/07/meta-launches-muse-charm-a-299-gadget-that-puts-a-personal-ai-agent-on-your-keychain/",
+      "image": "https://techstartups.com/wp-content/uploads/2026/12/Muse-charm-299-960x605.jpg",
+      "publishedAt": "2026-12-07T21:03:30Z",
+      "lang": "en",
+      "source": {
+        "id": "a3b1ce1267ce02959f0b6a7bc018cec4",
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9a010b3e066fdb2c277149ed89c3d283",
+      "title": "I asked three local LLMs on my 8GB GPU to build a complex web app, and only one worked",
+      "description": "Every build looked finished, until I tried to use it",
+      "content": "Small local models have gotten pretty good at conversations, but on an 8GB GPU that's usually where the usefulness stops. Building tools is a more intensive task. A model can easily hand over a page of code that looks finished with the buttons and sl... [6973 chars]",
+      "url": "https://www.xda-developers.com/three-local-llm-on-8gb-gpu-build-complex-web-app-only-one-worked/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/qwen-3-5-qwythos-qwen2-5-coder-web-tools-on-desktop-pc.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-07T21:00:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "88ac904314ed98294d58472bd2ac9065",
+      "title": "Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students",
+      "description": "Approximately 6 in 10 teachers in the 2024–25 school year said they used generative AI for their work. More than one-third of them used it at least monthly to plan lessons, and another third used it for generating worksheets or activity ideas.",
+      "content": "Approximately 6 in 10 teachers in the 2024–25 school year said they used generative AI for their work. More than one-third of them used it at least monthly to plan lessons, and another third used it for generating worksheets or activity ideas.\nAnothe... [4217 chars]",
+      "url": "https://phys.org/news/2026-12-teachers-ai-lesson-rarely-meaningful.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2022/school-1.jpg",
+      "publishedAt": "2026-12-07T20:20:01Z",
+      "lang": "en",
+      "source": {
+        "id": "263578fdccd92a76494cd34055806fcc",
+        "name": "Phys.org",
+        "url": "https://phys.org",
+        "country": "gb"
+      }
+    }
+  ]
+}

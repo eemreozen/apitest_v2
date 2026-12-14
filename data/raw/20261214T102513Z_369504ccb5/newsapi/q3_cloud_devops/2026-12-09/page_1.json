@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "totalResults": 10,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS CloudFormation now supports organization-wide private type sharing",
+      "description": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code service that lets you mod…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T19:53:00Z",
+      "content": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudForm… [+889 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dstack.ai"
+      },
+      "author": "cheptsov",
+      "title": "Show HN: Dstack Factory – the open AI factory stack",
+      "description": "dstack Factory is the open AI factory stack for operators of GPU data centers and inference providers to go from raw GPU capacity to serverless inference, on bare metal or Kubernetes.",
+      "url": "https://dstack.ai/blog/dstack-factory/",
+      "urlToImage": "https://dstack.ai/static-assets/static-assets/images/dstack-factory.png",
+      "publishedAt": "2026-12-09T18:12:23Z",
+      "content": "Demand for inference keeps growing, and open frontier models such as GLM, DeepSeek and Qwen now make it possible to self-host AI. More and more GPU data centers come online, and their operators look … [+7679 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "description": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshi…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T18:06:00Z",
+      "content": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated per… [+819 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Luis Quintanilla",
+      "title": "Serve open models with vLLM, .NET, and Aspire",
+      "description": "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs.\nThe post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blo…",
+      "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+      "urlToImage": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/vllm-dotnet-aspire-thumbnail.webp",
+      "publishedAt": "2026-12-09T18:05:00Z",
+      "content": "Open models, like the ones on Hugging Face, give you a lot of control. You pick the model, you decide where it runs, and your data stays inside infrastructure you own. The tricky part is serving thos… [+28108 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Maneesh Sah, Aung Oo",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "description": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and …",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "urlToImage": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/AI-value-infrastructure-2.jpg",
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "content": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next.\r\nFor years, Azure Storage has been the file system of Azure, the worlds compute… [+12152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Madhu Samhitha Vangara",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "description": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchas…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/08/ML-22380-featured-image.png",
+      "publishedAt": "2026-12-09T17:59:42Z",
+      "content": "As agentic commerce gains momentum merhcants are adding AI agents to their sites and apps to help their customers to look for a flight, a concert ticket, or a pair of running shoes. Many work with co… [+36763 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Mukul Karnik",
+      "title": "Building Observability and operations for humans and agents alike",
+      "description": "What we monitor, and how, has changed  For years, we built operations around two assumptions: software follows instructions, and people figure out what went wrong. Both assumptions are being challenged as systems get more complex and AI becomes part of them. …",
+      "url": "https://aws.amazon.com/blogs/mt/building-observability-and-operations-for-humans-and-agents-alike/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/972a67c48192728a34979d9a35164c1295401b71/2026/12/09/image-19-1260x615.png",
+      "publishedAt": "2026-12-09T17:40:39Z",
+      "content": "What we monitor, and how, has changed \r\nFor years, we built operations around two assumptions: software follows instructions, and people figure out what went wrong. Both assumptions are being challen… [+12091 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AWS and Lightspeed on your budget: If you spend 30% more on cyber, how much safer are you?",
+      "description": "Give a chief information security officer 30% more money. Can they go back to the board and say they’ve cut the company’s risk by 30%? Chet Kapoor, Amazon Web Services’ vice president of search, security, and observability, figured “probably none of them woul…",
+      "url": "https://biztoc.com/x/d3034e5e9d7adc86",
+      "urlToImage": "https://cdn.biztoc.com/d3034e5e9d7adc86_s.webp",
+      "publishedAt": "2026-12-09T13:30:25Z",
+      "content": "Give a chief information security officer 30% more money. Can they go back to the board and say theyve cut the companys risk by 30%? Chet Kapoor, Amazon Web Services vice president of search, securit… [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TelecomTV"
+      },
+      "author": "Ray Le Maistre",
+      "title": "Etisalat evolves its telco cloud with NEC",
+      "description": "Etisalat UAE is taking its next cloud-native step by further evolving its multi-functional platform with NECIt is also expanding its engagement with Red HatIn …",
+      "url": "https://www.telecomtv.com/content/cloud-native/etisalat-evolves-its-telco-cloud-with-nec-56841/",
+      "urlToImage": "https://assets.telecomtv.com/assets/telecomtv/etisalat-uae-source-etisalat-23696.jpeg?w=1280",
+      "publishedAt": "2026-12-09T10:22:46Z",
+      "content": "Etisalat UAE is taking the next steps on its cloud-native telco journey by embarking on a key new project with NEC and expanding its engagement with Red Hat, while also exploring its next radio acces… [+5050 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Charlene Chen",
+      "title": "IEI Integration November 2026 revenue rises 51.82% MoM on networking and edge computing",
+      "description": "Industrial PC (IPC) maker IEI Integration's consolidated revenue rose 51.82% month-over-month and 98.64% year-over-year in November 2026, the latter from a low base a year earlier, supported by smooth shipments to customers in networking, edge computing and h…",
+      "url": "https://www.digitimes.com/news/a20261208PD241/iei-integration-revenue-ipc-2026-pc.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261208PD241_files/2_s.jpg",
+      "publishedAt": "2026-12-09T00:37:02Z",
+      "content": "Industrial PC (IPC) maker IEI Integration's consolidated revenue rose 51.82% month-over-month and 98.64% year-over-year in November 2026, the latter from a low base a year earlier, supported by smoot… [+60 chars]"
+    }
+  ]
+}

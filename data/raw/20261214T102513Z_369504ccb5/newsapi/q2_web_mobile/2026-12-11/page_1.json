@@ -1,0 +1,799 @@
+{
+  "status": "ok",
+  "totalResults": 61,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "description": "The most complete, hand-verified list of AI APIs you can use for free, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for Claude Code, Cursor, Codex and every major framework.  89 providers: 32 …",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "urlToImage": "https://opengraph.githubassets.com/6a7349c22f6947d16fdfdae6f4657c4bb86eb2af1b94204f3da8e0db2c3145bd/RitOnchain/awesome-free-ai-apis",
+      "publishedAt": "2026-12-11T23:28:09Z",
+      "content": "The most complete, hand-verified list of AI APIs you can use for free, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for Claude Code, C… [+26032 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now - The Verge",
+      "description": "<ol><li>Google’s SynthID Detector is checking for C2PA metadata now  The Verge\r\n</li><li>New updates to SynthID Detector  blog.google\r\n</li><li>Google Opens Verify AI Image API to Approved Projects  The Defiant\r\n</li><li>Google’s AI image detector SynthID Det…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimwFBVV95cUxPWno5eFdDNXdYZFlZWFI3Z21oWC1BS3cwNWpLYlVDMUNZR0pDbEFzSDh2eDVlTlVNaTRxN3AxRWlZeVhoLWxJV01VeXY1emdnRmFuOFRnaHB1elpMOHRheERpTUdYMUo5UG42T1BkNzZJWTdkamZCUy0wR2RpSUhyV0t2ZTAzeE9kb2xMR1doWEQ2Q0xfRUlwbkVLYw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDkggbArAiGjvBMaigHff3F9LlhSEQFtgkVlWtV9zj57_nXJvQBCCIq7HwIwFvBRPcIo6uQhq_Tvuw15FqQK9f_tf7IsrTa",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T23:13:05Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "GPT-6.3 Astra 用量增至 3 倍　OpenAI 11 歲生日派重置",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1797025431959\"} -->\nOpenAI 在 12 月 11 日迎來 11 歲生日，新旗艦模型 GPT-6.3 Astra 亦於同日上線，為編程、視覺設計及專業工作帶來新選擇。OpenAI 員工 Tibo 發帖表示，GPT-6.3 Astra 的用量提升至 3 倍，並預告用量重置會在港台時間 12 月 12 日中午 12 時前派到。生日與用量重置成為他帖文中提及的兩項慶祝事項…",
+      "url": "https://www.newmobilelife.com/2026/12/12/openai-gpt-6-3-astra-reset/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/openai-gpt-6-3-astra-01.jpg",
+      "publishedAt": "2026-12-11T21:44:53Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1797025431959\"} -->\nOpenAI 在 12 月 11 日迎來 11 歲生日，新旗艦模型 GPT-6.3 Astra 亦於同日上線，為編程、視覺設計及專業工作帶來新選擇。OpenAI 員工 Tibo 發帖表示，GPT-6.3 Astra 的用量提升至 … [+1780 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sulat.com"
+      },
+      "author": "JP Caparas",
+      "title": "OpenAI Agents API memory in a Laravel AI SDK app, built with Codex",
+      "description": "Codex wires OpenAI's Agents API memory store into a Laravel AI SDK support app, so shoppers are remembered across sessions, alongside ticket triage, a chat with tools and a queued batch.",
+      "url": "https://news.sulat.com/2026/12/06/laravel-ai-sdk-codex/",
+      "urlToImage": "https://news.sulat.com/sulat-og/16380.png/?v=1796510546",
+      "publishedAt": "2026-12-11T21:00:00Z",
+      "content": "Disclosure: I’m an OpenAI, Firecrawl and Devin ambassador.\r\nThis guide is for Laravel developers who want their app to remember users, using OpenAI’s Agents API memory store, and who want a coding ag… [+24676 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Bryan Warner, Ramzi Saba",
+      "title": "How Traackr built AI-native creator marketing on Databricks",
+      "description": "* [Traackr](https://www.traackr.com/), a creator marketing platform for global consumer brands, rebuilt its data and AI foundation on Databricks as one governed intelligence layer.\r\n* The platform replaced app-bound logic with shared definitions, so the app, …",
+      "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-12/2026-12-traackr-ai-creator-marketing-databricks-og.png",
+      "publishedAt": "2026-12-11T21:00:00Z",
+      "content": "Creator marketing has become one of the most data-intensive channels a brand runs. Traackr helps global brands like Danone and Coty plan, measure and benchmark creator programs across markets, using … [+10250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+      "description": "OpenAI today announced a new flagship model for ChatGPT and Codex, GPT–6.3 Astra. The company says GPT–6.3 Astra communicates more clearly and better understands context. It outperforms models like Claude Fable 5.2 and Gemini 4 Neon on most benchmarks measuri…",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "urlToImage": "https://images.macrumors.com/t/lEGpnQXuALlAe0CRNlCaVdHi8kU=/1600x0/article-new/2026/12/gpt-6-3-astra.jpg",
+      "publishedAt": "2026-12-11T20:57:30Z",
+      "content": "OpenAI today announced a new flagship model for ChatGPT and Codex, GPT6.3 Astra. The company says GPT6.3 Astra communicates more clearly and better understands context. It outperforms models like Cla… [+2343 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Logitech Harmony 遙控器伺服器故障　官方預計 8 小時內恢復",
+      "description": "<!-- wp:paragraph -->Logitech Harmony 服務故障持續至第三日，有用戶發現萬用遙控器反應變慢，甚至無法操作，與智能家居的整合功能亦受到影響。Logitech 官方狀態頁最新更新指出，團隊已找出問題，正在實施修復，預計服務可於更新後 8 小時內恢復上線。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->遙控器變慢甚至無法操作<!-- /wp:heading -->\n\n<!-- wp:paragraph -->消息指，過去兩日有大量用戶回報，Har…",
+      "url": "https://www.newmobilelife.com/2026/12/12/logitech-harmony-outage/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/logitech-harmony-outage-01.jpg",
+      "publishedAt": "2026-12-11T20:17:35Z",
+      "content": "<!-- wp:paragraph -->Logitech Harmony 服務故障持續至第三日，有用戶發現萬用遙控器反應變慢，甚至無法操作，與智能家居的整合功能亦受到影響。Logitech 官方狀態頁最新更新指出，團隊已找出問題，正在實施修復，預計服務可於更新後 8 小時內恢復上線。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->遙控器變慢甚至無法操作<!… [+1082 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "EFF"
+      },
+      "author": "Brad Warren",
+      "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
+      "description": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates. On Tuesday, we followed through with the release of Certbot 5.11.0. Starting with this version…",
+      "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
+      "urlToImage": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
+      "publishedAt": "2026-12-11T20:12:41Z",
+      "content": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates. On Tuesday, we followed through wi… [+6393 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Arnob1998",
+      "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+      "description": "Hey HN, Redwan here, While working on my previous startup working on social media and marketing took away a lot of time from our team.I built scrappy automation workflows which helped our company's LinkedIn page to over 2K followers with a 15% engagement rate…",
+      "url": "https://github.com/Arnob1998/Kavero-Studio",
+      "urlToImage": "https://opengraph.githubassets.com/af01380d0dd94c26c21477047144d87ba7a4a426ffec37c149a4db8706473b8c/Arnob1998/Kavero-Studio",
+      "publishedAt": "2026-12-11T19:46:48Z",
+      "content": "Kavero is an open-source design workspace for people who want AI-powered creative tools without being locked inside one closed platform. It gives you a familiar visual canvas, generated asset history… [+25473 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Andy",
+      "title": "OpenAI 推出 GPT-6.3 Astra　性能超越 Gemini 與 Claude 模型",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1797017714479\"} -->\nOpenAI 正式發佈新一代旗艦模型 GPT-6.3 Astra，並表示該模型在編程、視覺設計及專業工作上設定新標準。與前代相比，GPT-6.3 Astra 更聰明、速度更快，且具備更好的協作能力，能在單一提示下完成過去無法實現的端到端開發任務。\n<!-- /wp:paragraph -->\n\n<!-- wp:image {\"id\":554149,…",
+      "url": "https://www.newmobilelife.com/2026/12/12/openai-gpt-6-3-astra-launch/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/astra.webp",
+      "publishedAt": "2026-12-11T19:36:26Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1797017714479\"} -->\nOpenAI 正式發佈新一代旗艦模型 GPT-6.3 Astra，並表示該模型在編程、視覺設計及專業工作上設定新標準。與前代相比，GPT-6.3 Astra 更聰明、速度更快，且具備更好的協作能力，能在單一提示下完成過去無法實現的… [+2958 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "The Passport Data of World Leaders Was Exposed By Flaws In Border Systems",
+      "description": "An anonymous reader quotes a report from Wired: Vulnerabilities in the passport, visa, and immigration systems of six countries -- Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia -- had flaws that would have allowed an attacker to access vast troves of …",
+      "url": "https://yro.slashdot.org/story/26/12/11/1740238/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems",
+      "urlToImage": "https://a.fsdn.com/sd/topics/privacy_64.png",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "content": "Vulnerabilities in the passport, visa, and immigration systems of six countries -- Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia -- had flaws that would have allowed an attacker to access vas… [+3200 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "description": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context acro…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T18:54:00Z",
+      "content": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Ast… [+1081 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zonneuren.nl"
+      },
+      "author": "zonneuren",
+      "title": "Show HN: 3D sun exposure simulation for the Netherlands",
+      "description": "Happy to share a project that I've been working on for the better part of a year.The idea is to show average hours of sun reaching each surface of a home over a year.We are lucky to have free, high-quality LIDAR data of the entire country of the Netherlands (…",
+      "url": "https://en.zonneuren.nl/",
+      "urlToImage": "https://en.zonneuren.nl/static/previews/utrechts-archief-511a19df.jpg",
+      "publishedAt": "2026-12-11T18:52:24Z",
+      "content": "Sun hours in 3D\r\nSee where it lands on your façade, roof and garden, all year round."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Giorgiopagano.org"
+      },
+      "author": "Giorgio Alfredo Pagano",
+      "title": "Giorgio Pagano: How does AI Disclosure integrate with the other Drupal AI modules?",
+      "description": "At first I connected AI Disclosure to the other Drupal AI modules in the most obvious way: one merge request inside each of them, in four different projects. Each one asked another maintainer to accept code that was useful only to people who use my module, an…",
+      "url": "https://giorgiopagano.org/en/articles/integrate-ai-disclosure-drupal-ai-modules",
+      "urlToImage": "https://giorgiopagano.org/sites/default/files/2026-12/ai-disclosure-integrazioni-moduli-ai.png",
+      "publishedAt": "2026-12-11T18:16:50Z",
+      "content": "At first I connected AI Disclosure to the other Drupal AI modules in the most obvious way: one merge request inside each of them, in four different projects. Each one asked another maintainer to acce… [+11066 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jonathandesrosiers.com"
+      },
+      "author": null,
+      "title": "Jonathan Desrosiers: Some Thoughts On WordPress Market Share",
+      "description": "Like many who build and maintain the web, whether on WordPress or any other platform, I’ve been thinking a lot about what to make of WordPress’s declining market share numbers. The data has been indicating that the software has plateaued off and on for a few …",
+      "url": "https://jonathandesrosiers.com/2026/12/some-thoughts-on-wordpress-market-share/",
+      "urlToImage": "https://jonathandesrosiers.com/wp-content/uploads/2026/12/74762544776a3f0a6.67423177-1024x768.jpg",
+      "publishedAt": "2026-12-11T17:41:56Z",
+      "content": "Like manywho buildand maintain the web, whether on WordPress or any other platform, I’ve been thinking a lot about what to make of WordPress’s declining market share numbers. The data has been indica… [+11621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Talkpython.fm"
+      },
+      "author": "Michael Kennedy",
+      "title": "Talk Python to Me: #572: Stario - Real-Time Hypermedia Apps in Python",
+      "description": "Have you ever set out to build an app and built the framework instead? Adam Bobowski wanted an AI-powered grocery list. He started with HTMX. Then Datastar. Then he wrote Stario, a Python web framework for real-time hypermedia apps. Adam is a software enginee…",
+      "url": "https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python",
+      "urlToImage": "https://cdn-podcast.talkpython.fm/episodes/youtube_image/iiVOlGzuUzA/stario-real-time-hypermedia-apps-in-python.jpg?v=1",
+      "publishedAt": "2026-12-11T17:39:24Z",
+      "content": "Collapse transcript\r\n00:00 Have you ever set out to build an app and built the framework instead?\r\n00:04 Adam Bobowski wanted an AI-powered grocery list.\r\n00:08 He started with HTMX and then Datastar… [+68452 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Manual-focus.co.uk"
+      },
+      "author": "James Vickers",
+      "title": "What Google's AI search data in GA4 means for marketing teams",
+      "description": "Google put AI Overview and AI Mode clicks into Google Analytics and the Search Console API on 9 and 10 December 2026, so teams can automate AI search reports.",
+      "url": "https://manual-focus.co.uk/blog/google-analytics-ai-search-report-api/",
+      "urlToImage": "https://manual-focus.co.uk/images/og-default.png",
+      "publishedAt": "2026-12-11T17:20:39Z",
+      "content": "James and Hannah talk through two Google releases from 9 and 10 December\r\n2026. The Search Console API now returns clicks, impressions and click-through\r\nrate from AI Overviews, AI Mode and Discovers… [+6621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Php.net"
+      },
+      "author": "adapik",
+      "title": "openssl_kem_support - operation parameter removed",
+      "description": "<table><tr><th>2026/12/11 15:59</th><th>current</th></tr><tr><td>Line 24:</td>\n<td>Line 24:</td>\n</tr>\n<tr><td> </td><td></td><td> </td><td></td></tr>\n<tr><td> </td><td>function openssl_pkey_encapsulate(</td><td> </td><td>function openssl_pkey_encapsulate(</t…",
+      "url": "https://wiki.php.net/rfc/openssl_kem_support?rev=1797008174&do=diff",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:56:14Z",
+      "content": "Permission Denied\r\nSorry, you don't have enough rights to continue.\r\nLogin\r\nYou are currently not logged in! Enter your authentication credentials below to log in. You need to have cookies enabled to… [+7 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.com"
+      },
+      "author": "Colin J.E. Lupton",
+      "title": "Colin Lupton: CL-FIGLET",
+      "description": "At long last, the Common Lisp community has a native, portable rewrite of FIGlet for all your effin’ sweet ASCII-art needs. I’d like to take credit, but between Claude generating the code and CL-FALSIFY rigorously testing the codebase across platforms and imp…",
+      "url": "https://cjelupton.wordpress.com/2026/12/11/cl-figlet/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T15:59:20Z",
+      "content": "At long last, the Common Lisp community has a native, portable rewrite of FIGlet for all your effin’ sweet ASCII-art needs. I’d like to take credit, but between Claude generating the code and CL-FALS… [+1714 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "facetshelf",
+      "title": "FacetShelf  a web reader that translates the book as you read it",
+      "description": "Some books are worth reading slowly, even in a language you're still learning. FacetShelf is a web-based ebook reader built for exactly that: the translation travels with the page, so the story doesn't dissolve into dictionary lookups. I'm its developer, post…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=06054def7122b4f8144db0ef0cbf2c55&p=4628186#post4628186",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T15:47:41Z",
+      "content": "Some books are worth reading slowly, even in a language you're still learning. FacetShelf is a web-based ebook reader built for exactly that: the translation travels with the page, so the story doesn… [+1113 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "WhatsApp 12 月 14 日起限制第三方 AI 助理　Instinct 遷往 Signal 與 Telegram",
+      "description": "<!-- wp:paragraph -->Meta 將於 12 月 14 日起收緊第三方個人 AI 助理使用 WhatsApp 的規定，美國在內的多數市場將受影響。AI 新創 Instinct 創辦人兼行政總裁 Noah Shinn 在 X 帖文表示，服務仍會在歐洲、巴西及土耳其的 WhatsApp 上提供。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->Instinct 擴展應用程式及訊息渠道<!-- /wp:heading -->\n\n<!-- wp:paragraph -…",
+      "url": "https://www.newmobilelife.com/2026/12/11/meta-whatsapp-ai-assistant-restriction/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/whatsapp-hero-nml.jpg",
+      "publishedAt": "2026-12-11T15:37:48Z",
+      "content": "<!-- wp:paragraph -->Meta 將於 12 月 14 日起收緊第三方個人 AI 助理使用 WhatsApp 的規定，美國在內的多數市場將受影響。AI 新創 Instinct 創辦人兼行政總裁 Noah Shinn 在 X 帖文表示，服務仍會在歐洲、巴西及土耳其的 WhatsApp 上提供。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->I… [+1103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Nathaniel Hang",
+      "title": "This Is the Way: How MSPs Turn Cisco IQ APIs and MCP into Practical AgenticOps",
+      "description": "Move from reactive NOC firefighting to AgenticOps. Learn how to leverage Cisco IQ APIs and the Model Context Protocol to operationalize production workflows across multi-tenant estates—with no custom code required. Scale your infrastructure now.",
+      "url": "https://blogs.cisco.com/partner/this-is-the-way-how-msps-turn-cisco-iq-apis-and-mcp-into-practical-agenticops",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/Banner-BLOG-_-A-Force-Multiplier-for-the-NOC-1.png",
+      "publishedAt": "2026-12-11T15:30:52Z",
+      "content": "In Part 1 of this series (A Force Multiplier for the NOC), we established the strategic imperative for transitioning from reactive ticket firefighting to outcome-based AgenticOps. Now, we move direct… [+6384 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Hackers Are Mass-Exploiting A Critical Windows Vulnerability Discovered With AI, Forcing Microsoft To Issue Another Emergency Security Update",
+      "description": "Microsoft's cybersecurity nightmare continues. Just two days after addressing a staggering 1,329 security vulnerabilities as part of its December 2026 Patch Tuesday, the Redmond giant has been forced to release another emergency security update as hackers agg…",
+      "url": "https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Windows_Security_Feature_1080p.jpg",
+      "publishedAt": "2026-12-11T15:12:26Z",
+      "content": "Microsoft's cybersecurity nightmare continues. Just two days after addressing a staggering 1,329 security vulnerabilities as part of its December 2026 Patch Tuesday, the Redmond giant has been forced… [+4834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Semrush.com"
+      },
+      "author": "Cecilia Meis",
+      "title": "Google Search Console API adds AI performance data",
+      "description": "Search Console API now has AI data back to May 18. Add it to your reports without counting clicks twice.",
+      "url": "https://www.semrush.com/blog/search-console-api-ai-performance-data/",
+      "urlToImage": "https://static.semrush.com/blog/uploads/media/78/a8/78a8a4cea1a27ed2adfa647326f5d739/e40cb7427554a67f6aa020116cb6da35/gsc.png",
+      "publishedAt": "2026-12-11T15:10:00Z",
+      "content": "Google is making it easier to measure AI search performance at scale. Marketers can now add Google's first-party AI data to existing dashboards, automate reporting, and track results over time.\r\nOn D… [+4783 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "sahands",
+      "title": "Show HN: Qeep – I built an AI framework in Go and spent 75% of it testing",
+      "description": "I started qeep as a side project three years ago. At the time, I was curious and passionate about two things: AI (thanks to my master's) and scalable software (writing a lot of Go at work). Together, they turned into an ambition: a deep learning framework in …",
+      "url": "https://news.ycombinator.com/item?id=50854032",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T15:05:16Z",
+      "content": "I started qeep as a side project three years ago. At the time, I was curious and passionate about two things: AI (thanks to my master's) and scalable software (writing a lot of Go at work). Together,… [+1123 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "ooshaun",
+      "title": "[GUI Plugin] PDF Craft - OCR Scanned PDFs to EPUB & Whole-Book Translator",
+      "description": "*PDF Craft* is a Calibre GUI plugin that converts scanned PDFs into clean, reflowable EPUBs with layout-aware OCR and translates whole PDF or EPUB books (including bilingual side-by-side EPUBs) directly from your Calibre library.\n\nIt uses the open-source pdf-…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=646703c78ebe9d4e2873b4dca6956ee4&p=4628167#post4628167",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T14:49:43Z",
+      "content": "PDF Craft is a Calibre GUI plugin that converts scanned PDFs into clean, reflowable EPUBs with layout-aware OCR and translates whole PDF or EPUB books (including bilingual side-by-side EPUBs) directl… [+2100 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "jaredwiener",
+      "title": "Show HN: Finding News before it's a headline",
+      "description": "Hi HN --\nI want to share a project I've been working on -- Forth Pro (https://pro.forth.news).I'm a former journalist, and kept thinking about an odd problem with news aggregators -- they require an article to be written for them to link to. Google News, Appl…",
+      "url": "https://news.ycombinator.com/item?id=50853800",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T14:46:40Z",
+      "content": "Hi HN --\r\nI want to share a project I've been working on -- Forth Pro (https://pro.forth.news).I'm a former journalist, and kept thinking about an odd problem with news aggregators -- they require an… [+1842 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Cloudflare 開源 Infire 推理引擎　Apache 2.0 授權及 Rust 編寫",
+      "description": "<!-- wp:paragraph -->Cloudflare 網誌於 12 月 11 日宣佈，以 Apache License 2.0 開源推理引擎 Infire，程式碼已上載至 GitHub 專案頁。官方將 Infire 定位為研究專案及參考實作，尚未準備好用於正式生產環境。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->GPU 成本逼出來的內部引擎<!-- /wp:heading -->\n\n<!-- wp:paragraph -->Infire 去年推出，是提升 Wor…",
+      "url": "https://www.newmobilelife.com/2026/12/11/cloudflare-infire-open-source/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/cloudflare-infire-02.jpg",
+      "publishedAt": "2026-12-11T14:29:55Z",
+      "content": "<!-- wp:paragraph -->Cloudflare 網誌於 12 月 11 日宣佈，以 Apache License 2.0 開源推理引擎 Infire，程式碼已上載至 GitHub 專案頁。官方將 Infire 定位為研究專案及參考實作，尚未準備好用於正式生產環境。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->GPU 成本逼出來的內部引擎<!… [+1275 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Open-electronics.org"
+      },
+      "author": "oeadmin",
+      "title": "Driving RGB LED matrices with a Raspberry Pi: the RGBMatrix library",
+      "description": "Henner Zeller's RGBMatrix library drives HUB75 RGB LED panels from a Raspberry Pi's GPIO, supporting multiple chains, up to 24 bpp colour and several Pi models. Here is how to configure panels, chains and the Pi 5 backend.\nThe post Driving RGB LED matrices wi…",
+      "url": "https://www.open-electronics.org/driving-rgb-led-matrices-with-a-raspberry-pi-the-rgbmatrix-library/",
+      "urlToImage": "https://www.open-electronics.org/wp-content/uploads/2026/11/ei-106640.webp",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "Anyone who wants to build a light sign or an installation with large RGB LED matrices has an obvious starting point. Henner Zeller’s RGBMatrix library controls RGB LED matrix panels through the GPIO … [+3852 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "description": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, acces…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including … [+1183 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Itsumarfarooq.com"
+      },
+      "author": "U, Umar Farooq System Architect, Full-Stack Engineer",
+      "title": "ZATCA Phase 2 Laravel Integration Guide",
+      "description": "ZATCA Phase 2 Laravel integration guide: clearance vs reporting, CSID onboarding, XAdES signing, and queue-based Fatoora API submission with code.",
+      "url": "https://itsumarfarooq.com/blogs/zatca-phase-2-laravel-integration-guide",
+      "urlToImage": "https://res.cloudinary.com/dpwobw4um/image/upload/v1791013391/blogs/ZATCA_Phase_2_Laravel_Integration_20261003104253.jpg",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "Every VAT-registered business in Saudi Arabia must clear its B2B invoices with ZATCA in real time, and a zatca phase 2 laravel integration fails in places the official documentation never warns you a… [+7926 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "George Mendonca",
+      "title": "3.75 lakh SBI customer records stolen in data breach, Maharashtra Cyber arrests Keralam student accused of selling information on dark web",
+      "description": "Maharashtra Cyber has arrested a 20-year-old BCA student from Keralam in connection with the theft of data belonging to 3.75 lakh SBI customers. The accused allegedly operated on the dark web under the alias 'drazexx' and sold the stolen information for money…",
+      "url": "https://timesofindia.indiatimes.com/city/navi-mumbai/3-75-lakh-sbi-customer-records-stolen-in-data-breach-maharashtra-cyber-arrests-keralam-student-accused-of-selling-information-on-dark-web/articleshow/136656132.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136656690/136656690.jpg",
+      "publishedAt": "2026-12-11T13:22:02Z",
+      "content": "NAVI MUMBAI: The Maharashtra Cyber has secured a major breakthrough in State Bank of India (SBI) data theft case registered at CBD-Belapur police station on November 12, wherein the data of 3.75 lakh… [+3559 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seroundtable.com"
+      },
+      "author": "Barry Schwartz, barry@rustybrick.com (Barry Schwartz",
+      "title": "Search News Buzz Video Recap: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating & Ads Are Reinventing",
+      "description": "This week, we covered the Google December 2026 spam update, which was released on December 8th and ended the next day, December 9th. Google updated its Search Quality Raters Guidelines PDF with minor updates, including multipart queries. Google spoke...",
+      "url": "https://www.seroundtable.com/video-12-11-2026-42735.html",
+      "urlToImage": "https://img.youtube.com/vi/QlbGDtEk27M/maxresdefault.jpg",
+      "publishedAt": "2026-12-11T13:01:00Z",
+      "content": "This week, we covered the Google December 2026 spam update, which was released on December 8th and ended the next day, December 9th. Google updated its Search Quality Raters Guidelines PDF with minor… [+2783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains",
+      "description": "Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.\nMeta Platforms (NASDAQ:META | META Price Prediction) reportedly will bar general purpose AI assistants from the WhatsApp Business API starting December 14. The first named casua…",
+      "url": "https://biztoc.com/x/b0802ec952a62132",
+      "urlToImage": "https://cdn.biztoc.com/b0802ec952a62132_s.webp",
+      "publishedAt": "2026-12-11T12:24:49Z",
+      "content": "Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.Meta Platforms (NASDAQ:META | META Price Prediction) reportedly will bar general purpose AI assistants from the WhatsA… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Simple Conveyor: Conveyor Belt Puzzle No-Code Generator w/ Endless Levels by Living Failure",
+      "description": "Generate conveyor belt puzzles with switches, gems, ice and holes, solved exactly: proven par, 1 to 5 stars, every gimmick needed, printable PNG and SVG. 3D demo with running belts included.- Unity 6000.6 or later- Render pipelines: URP (recommended), HDRP co…",
+      "url": "https://assetstore.unity.com/packages/tools/game-toolkits/simple-conveyor-conveyor-belt-puzzle-no-code-generator-w-endless-434594",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/96db289e-5cf8-4cb5-99f8-2a57cf01e129.jpg",
+      "publishedAt": "2026-12-11T12:23:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Inventory System Enhanced: Network by MyNameIsVoo",
+      "description": "Multiplayer add-on for Inventory System Enhanced: server-authoritative inventories, client prediction, claims, delta states, adapters for Netcode, Fish-Net and Mirror. Requires the base asset.Features<ul><li>Server authority: every client operation is a reque…",
+      "url": "https://assetstore.unity.com/packages/tools/game-toolkits/inventory-system-enhanced-network-421472",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/d0c3be80-b3ac-4823-a90e-870f2c62cde0.jpg",
+      "publishedAt": "2026-12-11T12:03:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Pirate Ship Combat Kit – Sailing, Cannons & Game Template (URP) by Hady Studios",
+      "description": "Five sailing warships from real 18th-century plans, with cloth sails, gun-by-gun broadsides, walkable decks and a complete pirate game to build on: URP, Unity 6, desktop and mobile.<ul><li>Unity 6000.6 or newer, Universal Render Pipeline (URP 17). Needs the I…",
+      "url": "https://assetstore.unity.com/packages/templates/packs/pirate-ship-combat-kit-sailing-cannons-game-template-urp-438666",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/078f0936-ba87-4369-82c7-2d5ccaafe32d.jpg",
+      "publishedAt": "2026-12-11T11:58:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Django-news.com"
+      },
+      "author": "Django News",
+      "title": "Issue 367: DSF Board Election Voting Is Open",
+      "description": "News\nVoting in the 2027 DSF Board Election\nFive DSF Board seats are open, with ranked-choice voting and a new rule that lapses Voting Member status after two consecutive missed elections while preserving other membership rights. Eligible members should cast t…",
+      "url": "https://django-news.com/archive/issue-367-dsf-board-election-voting-is-open/",
+      "urlToImage": "https://assets.buttondown.email/images/ac6a2d45-3609-43cf-92e3-6008ea9e6256.png?w=960&fit=max",
+      "publishedAt": "2026-12-11T11:22:19Z",
+      "content": "News\r\nFive DSF Board seats are open, with ranked-choice voting and a new rule that lapses Voting Member status after two consecutive missed elections while preserving other membership rights. Eligibl… [+5059 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Simple Tumble: Rolling Cube & Rolling Dice No-Code Puzzle Generator & Solver by Living Failure",
+      "description": "Generate rolling cube puzzles with keys, switches, turntables, crumbling tiles and portals, solved exactly: proven par, 1 to 5 stars, every gimmick needed, printable PNG and SVG. 3D demo included.• Unity 6000.6 or later• Render pipelines: URP (recommended), H…",
+      "url": "https://assetstore.unity.com/packages/tools/game-toolkits/simple-tumble-rolling-cube-rolling-dice-no-code-puzzle-generator-432392",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/06cd30c0-b33e-49a4-8c2d-50d265d3197e.jpg",
+      "publishedAt": "2026-12-11T11:20:15Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": "Eike Stepper",
+      "title": "Eike Stepper: CDO 4.37 — To Boldly Go Where We Have Never Gone Before",
+      "description": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was just the beginning.With Eclipse CDO 4.37, we're setting our …",
+      "url": "http://thegordian.blogspot.com/2026/12/cdo-437-to-boldly-go-where-we-have.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyey9HuJqLLiocGNQKM3UNB1aT3dwqafjoOiPs3Ekg1vGANO6Kn277PXBI_eVngL_zsBfPFn02gVZFvZkTUE-tohF28ODyLtP15zG1mLBfYmn2H4Dl5ZLyAiP1A4yhXf3DdhaTPWhuXdEs2p80khePueEVX60vdCV4JlpxhRcOVzYurNEsLd5bDLkQeHw/w1200-h630-p-k-no-nu/Eclipse%20CDO%202026%20im%20Galaxienflug.png",
+      "publishedAt": "2026-12-11T11:09:48Z",
+      "content": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was … [+12040 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Esc-net.de"
+      },
+      "author": "Eike Stepper",
+      "title": "Eike Stepper: CDO 4.37 — To Boldly Go Where We Have Never Gone Before",
+      "description": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was just the beginning.With Eclipse CDO 4.37, we're setting our …",
+      "url": "https://blog.esc-net.de/2026/12/cdo-437-to-boldly-go-where-we-have.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyey9HuJqLLiocGNQKM3UNB1aT3dwqafjoOiPs3Ekg1vGANO6Kn277PXBI_eVngL_zsBfPFn02gVZFvZkTUE-tohF28ODyLtP15zG1mLBfYmn2H4Dl5ZLyAiP1A4yhXf3DdhaTPWhuXdEs2p80khePueEVX60vdCV4JlpxhRcOVzYurNEsLd5bDLkQeHw/w1200-h630-p-k-no-nu/Eclipse%20CDO%202026%20im%20Galaxienflug.png",
+      "publishedAt": "2026-12-11T11:09:48Z",
+      "content": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was … [+12040 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Esc-net.de"
+      },
+      "author": "Eike Stepper",
+      "title": "Eike Stepper: CDO 4.37 — To Boldly Go Where We Have Never Gone Before",
+      "description": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was just the beginning.With Eclipse CDO 4.37, we're setting our …",
+      "url": "http://blog.esc-net.de/2026/12/cdo-437-to-boldly-go-where-we-have.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyey9HuJqLLiocGNQKM3UNB1aT3dwqafjoOiPs3Ekg1vGANO6Kn277PXBI_eVngL_zsBfPFn02gVZFvZkTUE-tohF28ODyLtP15zG1mLBfYmn2H4Dl5ZLyAiP1A4yhXf3DdhaTPWhuXdEs2p80khePueEVX60vdCV4JlpxhRcOVzYurNEsLd5bDLkQeHw/w1200-h630-p-k-no-nu/Eclipse%20CDO%202026%20im%20Galaxienflug.png",
+      "publishedAt": "2026-12-11T11:09:48Z",
+      "content": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was … [+12040 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Liquid Sandbox 2D by Walldoff Studios",
+      "description": "A 2D dig puzzle game kit with real particle water. Optimized for mobile, with a 50-level campaign and a Level Editor that makes new levels easy to create without code.Features<ul><li>Fluid simulation: Thousands of water particles with surface tension and visc…",
+      "url": "https://assetstore.unity.com/packages/templates/systems/liquid-sandbox-2d-431094",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/50dec300-e663-47d2-a8a2-8cc8cf2af5bb.jpg",
+      "publishedAt": "2026-12-11T10:18:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Android 後量子加密路線圖　Pixel 11 硬件先行 2029 年完成遷移",
+      "description": "<!-- wp:paragraph -->Google 於 2026 年 12 月 10 日在 Google 安全網誌 公佈 Android 後量子加密路線圖，把整體遷移時間表提前至 2029 年。Google 自 2016 年投入後量子密碼研究，流動端採硬件先行，Pixel 11 已率先支援後量子安全開機。<!-- /wp:paragraph -->\n\n<!-- wp:image {\"id\":577396,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><!-- …",
+      "url": "https://www.newmobilelife.com/2026/12/11/android-post-quantum-encryption/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/android-a.jpg",
+      "publishedAt": "2026-12-11T10:00:52Z",
+      "content": "<!-- wp:paragraph -->Google 於 2026 年 12 月 10 日在 Google 安全網誌 公佈 Android 後量子加密路線圖，把整體遷移時間表提前至 2029 年。Google 自 2016 年投入後量子密碼研究，流動端採硬件先行，Pixel 11 已率先支援後量子安全開機。<!-- /wp:paragraph -->\n\n<!-- wp:image {\"id\":… [+1336 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "SimpleVAT Crowd – GPU Crowds with Instancing & LOD for URP by Eduardo Fernandes",
+      "description": "Render tens of thousands of animated characters in URP with no GameObjects: GPU culling, LOD and indirect instancing for SimpleVAT, with a spawner and a steering sample. Requires SimpleVAT.VAT Crowd• Up to 1,048,576 instances per component, no GameObjects; th…",
+      "url": "https://assetstore.unity.com/packages/tools/animation/simplevat-crowd-gpu-crowds-with-instancing-lod-for-urp-430590",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/1d775380-9ad7-4327-aad6-4369c6715e68.jpg",
+      "publishedAt": "2026-12-11T08:51:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "大模型公司，开始重金雇人省钱",
+      "description": "智能涌现\n  \n 文｜赵芮\n 编辑｜张雨忻\n  \n 求中得上\n 今年秋招，一直在Infra方向实习的李亦鑫（化名）几乎没为找工作发愁。 \n 李亦鑫是国内Top2院校的研究生，一直在算力资源管理、集群调度等方向实习，也就是“如何提高算力的利用效率”。7月底开始面试，8月就拿到了满意的Offer。这期间，他投了十几家公司，Infra独角兽、大模型公司、大厂等几乎都在顺利推进。 \n 最终，一家大模型公司率先先开出百万年薪的总包。由于这家公司能让他接触到更多算力资源，他果断取消了其他公司的后续面试。 \n 而两年前，这样的…",
+      "url": "https://36kr.com/p/4107566854227463?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T08:37:50Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mrugalski.pl"
+      },
+      "author": "uwteam",
+      "title": "11 grudnia 2026",
+      "description": "◢ #unknownews ◣Zapraszam do lektury najnowszego wydania newslettera.Jeśli chcesz zacząć budować własne urządzenia podpięte do internetu i chcesz to robić za grosze, a do tego bez znajomości elektroniki i bez konieczności lutowania, to koniecznie odwiedź stron…",
+      "url": "https://news.mrugalski.pl/post/835692199666712576/11-grudnia-2026",
+      "urlToImage": "https://64.media.tumblr.com/457709bca85258557271f2b94196e73c/3af2b49f9c20eed7-0f/s540x810/048658448a0b44a2ee2905717b26f9bfeced83f9.png",
+      "publishedAt": "2026-12-11T08:36:27Z",
+      "content": "#unknownews \r\nZapraszam do lektury najnowszego wydania newslettera.\r\nJeli chcesz zacz budowa wasne urzdzenia podpite do internetu i chcesz to robi za grosze, a do tego bez znajomoci elektroniki i bez… [+17638 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Search Engine Journal"
+      },
+      "author": "Matt G. Southern",
+      "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
+      "description": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console.\nThe post Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API appeared first on Search Engine Journal.",
+      "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+      "urlToImage": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-analytics-ai-search-report.jpg",
+      "publishedAt": "2026-12-11T08:00:31Z",
+      "content": "Google Analytics now has a Generative AI report which shows impressions, clicks and click-through rate from AI Overviews and AI Mode for each page on your site (per the release notes). The data is dr… [+3335 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "description": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents extern…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "content": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability … [+1172 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "微軟 MAI Code 2.1 追平 GPT-6.2 Astra　每任務成本約 0.52 美元",
+      "description": "<!-- wp:paragraph -->微軟公佈新一代自家編程模型 MAI Code 2.1，在 Artificial Analysis 的編程代理評測中與 OpenAI GPT-6.2 Astra 同分，每項任務成本僅約對手十分一。<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->根據 Artificial Analysis 的 Coding Agent Index，MAI Code 2.1 取得 53 分，較上一代高 14 分，與 Codex 內的 GPT-6.2 A…",
+      "url": "https://www.newmobilelife.com/2026/12/11/microsoft-mai-code-2-1/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/hero-14.jpg",
+      "publishedAt": "2026-12-11T07:36:24Z",
+      "content": "<!-- wp:paragraph -->微軟公佈新一代自家編程模型 MAI Code 2.1，在 Artificial Analysis 的編程代理評測中與 OpenAI GPT-6.2 Astra 同分，每項任務成本僅約對手十分一。<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->根據 Artificial Analysis 的 Coding Agen… [+1253 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Sinisa Markovic",
+      "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+      "description": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never change…",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/18084539/ai-robot-llm-1500.webp",
+      "publishedAt": "2026-12-11T07:30:11Z",
+      "content": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs.\r\nVERIMORPH arch… [+3697 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "staged-DLL-Injection-SMB-",
+      "description": "Staged DLL injection proof-of-concept built in C using Win32 APIs — developed in an isolated lab environment for red team certification study (CRTO).",
+      "url": "https://kitploit.com/en/tools/github/kdjebat/staged-dll-injection-smb-",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/66082/ce0cf78e282fdf02d7c29586cf1ce0fabfd76678f1b5f0c59627914a3d024180-social-v1.webp",
+      "publishedAt": "2026-12-11T07:23:36Z",
+      "content": "Staged DLL injection proof-of-concept built in C using Win32 APIs developed in an isolated lab environment for red team certification study (CRTO).\r\nDisclaimer: This project was developed strictly in… [+2522 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "zankoAn",
+      "title": "django-telegram-bot-api",
+      "description": "Django Packages stores information on fetched packages and provides easy comparison tools for them. Public APIs include PyPI, GitHub, and Bitbucket.",
+      "url": "https://www.djangopackages.org/packages/p/django-telegram-bot-api/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fdjango-telegram-bot-api%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-12-11T06:26:08Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+76 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mirabase",
+      "title": "Show HN: Mirabase – Dropbox for Agents is now open source",
+      "description": "we‘ve open-sourced mirabase - an agentic dropbox, offering one API key to read&write context.We're building context infrastructure for agents, initially because of the chaos in the process of multi-agent collaboration.Our architecture is designed with 3 layer…",
+      "url": "https://github.com/mirabase/mirabase",
+      "urlToImage": "https://opengraph.githubassets.com/9fc73ba9b958e70fd741a5e747c1eae04a109bef5062e1efc7ecafffaa110a08/mirabase/mirabase",
+      "publishedAt": "2026-12-11T06:25:05Z",
+      "content": "English · · Español · · · Deutsch · Français\r\nWebsite · Docs · Roadmap · Engineering Overview\r\nMirabase is the open-source agentic Dropbox: one engine that gives AI agents a file system, a knowledge … [+39421 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "jaredwiener",
+      "title": "Show HN: Forth Pro – Finding news before it is a headline",
+      "description": "Hi HN --I want to share a project I've been working on -- Forth Pro (https://pro.forth.news).I'm a former journalist, and kept thinking about an odd problem with news aggregators -- they require an article to be written for them to link to. Google News, Apple…",
+      "url": "https://news.ycombinator.com/item?id=50849295",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T06:13:46Z",
+      "content": "Hi HN --I want to share a project I've been working on -- Forth Pro (https://pro.forth.news).\r\nI'm a former journalist, and kept thinking about an odd problem with news aggregators -- they require an… [+1842 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ComicBook.com"
+      },
+      "author": "Michael Leri",
+      "title": "Back 4 Blood 2 Trailer Unveils Co-op Zombie Sequel",
+      "description": "Image Courtesy of Turtle Rock Studios\n\nBack 4 Blood 2‘s existence is not exactly a surprise, as a backend Steam listing for the cooperative shooter leaked earlier in December. Regardless, it got a more official unveiling at The Game Awards with a reveal trail…",
+      "url": "https://comicbook.com/gaming/news/back-4-blood-2-trailer-unveils-co-op-zombie-sequel/",
+      "urlToImage": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/back-4-blood-2-2.jpg",
+      "publishedAt": "2026-12-11T02:58:54Z",
+      "content": "Back 4 Blood 2‘s existence is not exactly a surprise, as a backend Steam listing for the cooperative shooter leaked earlier in December. Regardless, it got a more official unveiling at The Game Award… [+1887 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thurrott.com"
+      },
+      "author": "Paul Thurrott",
+      "title": "Microsoft Partners With Google to Make It Easier to Install Web Apps",
+      "description": "Microsoft and Google partnered to create the Web Install API for Chrome, Edge, and other Chromium-based web browsers.\nThe post Microsoft Partners With Google to Make It Easier to Install Web Apps appeared first on Thurrott.com.",
+      "url": "https://www.thurrott.com/dev/344763/microsoft-partners-with-google-to-make-it-easier-to-install-web-apps",
+      "urlToImage": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/web-install-api.jpg",
+      "publishedAt": "2026-12-11T02:41:13Z",
+      "content": "Microsoft and Google partnered to create the Web Install API for Chrome, Edge, and other Chromium-based web browsers.\r\n“We’ve been working with the Chromium open-source community to make web app inst… [+1211 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁",
+      "description": "今日热点导览\n 贾跃亭现金薪酬降低至美国加州最低工资标准\n 摩根大通成立AI实验室，开发用于金融市场的“基础模型”\n Kimi将发首款Flash模型，能用国产芯片推理\n 英伟达CFO克雷斯担任临时CEO的11天赚取2025万美元\n 王兴兴称非常看好太空算力，太空算力让人类变成星际文明\n TOP3大新闻\n DeepSeek计划在2月初前提交IPO文件，IPO目标估值约2500亿美元\n 市场消息称DeepSeek计划在2月初前提交IPO文件，IPO目标估值约2500亿美元。如果DeepSeek能够实现这一目标估值，那…",
+      "url": "https://36kr.com/p/4107078437308163?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T00:19:11Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": null,
+      "title": "Joe Marshall: DJOS: A Common Lisp Operating System on Bare Metal",
+      "description": "Ever since LMI went bankrupt I've wanted to have a Lisp Machine. I\n didn't just want to run Lisp, I wanted to run it down to the metal,\n with no C layer at the bottom. I didn't want some lame-ass unix\n kernel with a Lisp interpreter on top, I wanted 100% Lisp…",
+      "url": "http://funcall.blogspot.com/2026/12/djos-common-lisp-operating-system-on.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T00:02:27Z",
+      "content": "Ever since LMI went bankrupt I've wanted to have a Lisp Machine. I\r\n didn't just want to run Lisp, I wanted to run it down to the metal,\r\n with no C layer at the bottom. I didn't want some lame-ass u… [+21571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Qubes-os.org"
+      },
+      "author": null,
+      "title": "Qubes: QSB-129: Use after free in Linux PV backends (XSA-544, XSA-546)",
+      "description": "We have published Qubes Security Bulletin (QSB) 129: Use after free in Linux PV backends (XSA-544, XSA-546). The text of this QSB and its accompanying cryptographic signatures are reproduced below, followed by a general explanation of this announcement and au…",
+      "url": "https://www.qubes-os.org/news/2026/12/11/qsb-129/",
+      "urlToImage": "https://www.qubes-os.org/attachment/icons/qubes-logo-icon-name-slogan-fb.png",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "We have published Qubes Security Bulletin (QSB) 129: Use after free in Linux PV backends (XSA-544, XSA-546). The text of this QSB and its accompanying cryptographic signatures are reproduced below, f… [+17853 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Servo.org"
+      },
+      "author": "The Servo Project Developers",
+      "title": "The Servo Blog: Servo 0.9.0 (or November in Servo): popovers, smarter forms, and Google Docs",
+      "description": "Servo 0.9.0 is out, with 585 commits since 0.8.0!\nThis time we’re trying something different for this blog post, instead of going through every change in detail, we’ll cover the highlights in the post, and you can find all the details about the changes in our…",
+      "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+      "urlToImage": "https://servo.org/svg/servo-color-positive.svg",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "Servo 0.9.0 is out, with 585 commits since 0.8.0!\r\nThis time were trying something different for this blog post, instead of going through every change in detail, well cover the highlights in the post… [+6972 chars]"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 7,
+  "articles": [
+    {
+      "id": "7a9fec91c94e2e836c7eb05a0c890f12",
+      "title": "Open-source project lets you run iOS on Windows devices",
+      "description": "vphone-windows is an open-source project that lets you run iOS in Windows – it's limited, but future iterations already promise to solve some niggles.",
+      "content": "Run iOS on Windows with this open-source project, 16GB of memory and other compatible hardware\n\"It is not fast and has had only a few hours of testing\" – but four more versions are already in the works\nSome Apple restrictions still can't be bypassed,... [2250 chars]",
+      "url": "https://www.techradar.com/pro/open-source-project-lets-you-run-ios-on-windows-without-any-apple-hardware",
+      "image": "https://cdn.mos.cms.futurecdn.net/hq8dB5952PqZEJMSkKHFp-2000-80.jpg",
+      "publishedAt": "2026-12-08T21:21:19Z",
+      "lang": "en",
+      "source": {
+        "id": "76684855c5d801b81fd06490668d04fe",
+        "name": "TechRadar",
+        "url": "https://www.techradar.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "45b8cc25637368161a650cc3c5f5fd58",
+      "title": "This free Android launcher brings back everything I loved about Nova",
+      "description": "If you miss Nova Launcher, Supernova Launcher is an open-source alternative that captures much of what made it so great.",
+      "content": "ZDNET’s key takeaways\nSupernova Launcher is a free, open-source Nova Launcher alternative.\nYou can extensively customize gestures, icons, the dock, and more.\nSupernova Launcher has no ads or tracking and is available on F-Droid.\nSupernova Launcher is... [6825 chars]",
+      "url": "https://www.zdnet.com/tech/supernova-launcher-free-open-source-nova-alternative/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/supernovahero.jpg",
+      "publishedAt": "2026-12-08T20:08:53Z",
+      "lang": "en",
+      "source": {
+        "id": "e3ea77287229069329f8a7580f62ec08",
+        "name": "ZDNet",
+        "url": "https://www.zdnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "64123373b244e03a3982dedcb2b93180",
+      "title": "Intrigue in Sydney: Accountant charged with spying for Beijing",
+      "description": "Australian Federal Police arrested 40-year-old accountant Yixin Shen in Sydney on charges of spying for China’s Ministry of State Security. Shen allegedly gathered open-source intelligence on senior Australian officials, religious leaders and pro-Hong Kong democracy activists. The suspect is accused of hiring a private investigator to obtain personal details, including bank records and addresses, of […]",
+      "content": "Australian Federal Police arrested 40-year-old accountant Yixin Shen in Sydney on charges of spying for China’s Ministry of State Security.\nShen allegedly gathered open-source intelligence on senior Australian officials, religious leaders and pro-Hon... [4436 chars]",
+      "url": "https://www.naturalnews.com/2026-12-08-sydney-accountant-charged-with-spying-for-beijing.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/Police-Man-Vest-Crowd.jpg",
+      "publishedAt": "2026-12-08T17:20:46Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1aae79767e89a291bbe97d70a620bcb3",
+      "title": "Spirit AI Releases Spirit v1.8, an Open-Source Model for Robot Learning",
+      "description": "The demonstration ran on Spirit v1.8, a robotics foundation model that Spirit AI has released as open source.",
+      "content": "To make a cup of coffee in a home demonstration, Spirit AI’s Moz1 robot first had to pull a single paper cup from a tightly stacked set. It then positioned the cup under the coffee machine, operated the machine and took the filled cup away.\nThe demon... [2497 chars]",
+      "url": "https://techbullion.com/spirit-ai-releases-spirit-v1-8-an-open-source-model-for-robot-learning/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/featured-2048x953-13.jpg",
+      "publishedAt": "2026-12-08T10:37:21Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "242650b4f23d4ecba8235fb00efb73b6",
+      "title": "An AI system that does what Lean did for math could transform law-here's how",
+      "description": "A programming language called Lean makes mathematical proofs verifiable. Building a similar system with AI to make law similarly verifiable could ensure consistency in the application of law and avoid the vagaries of human judgement.",
+      "content": "Lean is based on axioms—foundational rules of logic from which mathematical proofs are derived. For nearly a decade, the Lean community has amassed a library of almost 300,000 theorems proved either from those foundational axioms or from theorems pro... [4863 chars]",
+      "url": "https://www.livemint.com/opinion/online-views/an-ai-system-that-does-what-lean-did-for-math-could-transform-law-heres-how-11796642440027.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/2-0-951741682-509557490-0_1679732730804_1796672203148_OiFe_a0c96186-1fd3-4a48-97a3-3ba1db9c213a_ySwJ.jpg",
+      "publishedAt": "2026-12-08T07:01:04Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "5f4349fc81af45cc9a3436334ff4266c",
+      "title": "Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count",
+      "description": "BEIJING, Dec. 8, 2026 /PRNewswire/ -- Spirit AI, an embodied AI startup, today announced the global open-source release of its embodied foundation model, Spirit v1.8. The model focuses on improving how efficiently robots learn from data, addressing a key practical challenge: growing training datasets do not always lead to proportional gains in robotic capabilities.",
+      "content": "BEIJING, Dec. 8, 2026 /PRNewswire/ -- Spirit AI, an embodied AI startup, today announced the global open-source release of its embodied foundation model, Spirit v1.8. The model focuses on improving how efficiently robots learn from data, addressing a... [4295 chars]",
+      "url": "https://www.manilatimes.net/2026/12/08/tmt-newswire/pr-newswire/spirit-ai-launches-spirit-v18-to-make-every-hour-of-robot-training-data-count/2485447",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/08/1340150.jpg",
+      "publishedAt": "2026-12-08T04:08:02Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "e201e395890d193ddfd7ebbc98947bf6",
+      "title": "Australian citizen of more than a decade accused of passing info to China's top spy agency",
+      "description": "The man is accused of compiling and providing dossiers on pro-Hong Kong democracy activists using open-source information.",
+      "content": "In brief\nA 40-year-old accountant is accused of collecting information for China's intelligence agency.\nFederal police have charged eight people with foreign interference offences since 2018.\nAn Australian man has been arrested over foreign interfere... [3138 chars]",
+      "url": "https://www.sbs.com.au/news/article/australia-arrests-man-over-alleged-foreign-interference-for-china/jre32ujeb",
+      "image": "https://assets.sbs.com.au/dims4/default/4e71227/2147483647/strip/true/crop/1263x710+0+77/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff3%2F3e%2F6cc9cf7f4ce8b1f335c84a85c05c%2Fyixin-shen-arrest-afp.png",
+      "publishedAt": "2026-12-08T03:25:17Z",
+      "lang": "en",
+      "source": {
+        "id": "94466d37d8c67a438250646866df36df",
+        "name": "SBS Australia",
+        "url": "https://www.sbs.com.au",
+        "country": "au"
+      }
+    }
+  ]
+}

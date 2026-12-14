@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 20,
+  "articles": [
+    {
+      "id": "b62c51dd01255c2542acdc019ce229ed",
+      "title": "IBM: Quantum Day Maps A $30B Opportunity That Could Re-Rate This Legacy Giant",
+      "description": "IBM is rated a Buy, as it urges immediate action on post-quantum security, backed by years of investment in cryptography and migration capabilities.",
+      "content": "Analyst’s Disclosure: I/we have a beneficial long position in the shares of IBM, NVDA either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it... [1466 chars]",
+      "url": "https://seekingalpha.com/article/4976882-ibm-quantum-day-maps-a-30b-opportunity-that-could-re-rate-this-legacy-giant",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2261977340/image_2261977340.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-10T21:31:00Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c91a3079a3fa69dfe1bfbe161cbc170a",
+      "title": "Ethereum Weighs Consensus Changes as Quantum Risks Loom",
+      "description": "Ethereum core developers are advancing work aimed at accelerating the network’s move toward quantum-resistant cryptography—while also trying to keep the",
+      "content": "Ethereum core developers are advancing work aimed at accelerating the network’s move toward quantum-resistant cryptography—while also trying to keep the computational load manageable. In a recent discussion shared by Vitalik Buterin, developers agree... [6928 chars]",
+      "url": "https://www.cryptobreaking.com/ethereum-weighs-consensus-changes-as/",
+      "image": "https://www.cryptobreaking.com/wp-content/uploads/2026/12/Ethereum-Weighs-Consensus-Changes-as-Quantum-Risks-Loom.jpg",
+      "publishedAt": "2026-12-10T21:20:13Z",
+      "lang": "en",
+      "source": {
+        "id": "03f4f74aaa0a44ccbb846a1630123293",
+        "name": "Crypto Breaking News",
+        "url": "https://www.cryptobreaking.com",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "515ceac6613466dbb7a80b55e22e822c",
+      "title": "Bitwise’s Hougan Says Crypto Can Return To All",
+      "description": "In his weekly CIO memo on Wednesday, Hougan said last week’s AI cryptography scare leaves crypto in “the best of all possible worlds” if blockchains deliver upgrades in time.",
+      "content": "Bitwise Chief Investment Officer Matt Hougan said Wednesday that crypto can return to all-time highs if leading blockchains deliver post-quantum upgrades within 6 to 12 months, a week after fears about AI and cryptography pushed the bitcoin price to ... [6283 chars]",
+      "url": "https://bitcoinmagazine.com/news/bitwise-cio-matt-hougan-says-crypto",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitwise-CIO-Matt-Hougan-Says-Crypto-Can-Return-to-All-Time-Highs-if-Blockchains-Finish-Quantum-Upgrades.jpg",
+      "publishedAt": "2026-12-10T18:13:18Z",
+      "lang": "en",
+      "source": {
+        "id": "c7b51016224e0beee4dede7dac97511e",
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "57718bf1f0009fd97e74c55874548549",
+      "title": "A quantum leap needed: India plans to make its digital infrastructure quantum",
+      "description": "Anthropic's research has raised fresh concerns about the security of existing encryption standards as AI capabilities in mathematics and cryptography advance. With India's digital infrastructure, including UPI, Aadhaar, eSign and net banking, relying on RSA and related cryptographic systems, the country faces growing pressure to accelerate its transition to post-quantum cryptography. This article examines India's preparedness, key gaps in its quantum-safe roadmap and the steps needed to protect critical digital services.",
+      "content": "Synopsis\nAnthropic's research has raised fresh concerns about the security of existing encryption standards as AI capabilities in mathematics and cryptography advance. With India's digital infrastructure, including UPI, Aadhaar, eSign and net banking... [5820 chars]",
+      "url": "https://economictimes.indiatimes.com/opinion/et-commentary/a-quantum-leap-needed-india-plans-to-make-its-digital-infrastructure-quantum-safe-by-2029-but-ai-could-bring-the-encryption-threat-much-sooner/articleshow/136633160.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-264566,resizemode-75,msid-136633160/opinion/et-commentary/a-quantum-leap-needed-india-plans-to-make-its-digital-infrastructure-quantum-safe-by-2029-but-ai-could-bring-the-encryption-threat-much-sooner.jpg",
+      "publishedAt": "2026-12-10T17:51:23Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9bbc1ad5fe74014b9a0250ad47ce01ef",
+      "title": "Cryptography for normies",
+      "description": "People are panicking about cryptography. Here are some terms you should know.",
+      "content": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.\nWith a seemingly never-ending slew of government announcements, press releases, news stori... [10509 chars]",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "publishedAt": "2026-12-10T17:37:01Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "593f75228cd503d32d9214960403e723",
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "description": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
+      "content": "In brief\nA wallet holding Bitcoin mined in 2010 and 2011 moved around 568 BTC on Thursday, its first outgoing transfers in more than 15 years.\nKairos Research said the coins appear to have entered a Fidelity custody account, though it is \"leaning tow... [3830 chars]",
+      "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/bitcoin-whale-decrypt-style-03-gID_7.png",
+      "publishedAt": "2026-12-10T13:34:20Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3a97b1a8b35c9ccdad2b63153d127a78",
+      "title": "India’s quantum-safe deadlines under ‘serious discussion’-DSCI CEO; pushes cryptography for industry",
+      "description": "DSCI’s Indian Cyber Security Services Landscape report finds that India’s cybersecurity services firms are earning more without hiring at the same pace, and that AI is taking over routine work.",
+      "content": "Godse said the threat from AI was harder to plan for than the threat from quantum computing. With quantum, he said, the question had been when the technology would mature. AI, he said, does not work that way; its capabilities come from the emergent b... [6814 chars]",
+      "url": "https://theprint.in/tech/indias-quantum-safe-deadlines-under-serious-discussion-dsci-ceo-pushes-cryptography-for-industry/3122851/",
+      "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/DSCI-report-launch.jpg",
+      "publishedAt": "2026-12-10T10:37:59Z",
+      "lang": "en",
+      "source": {
+        "id": "34cc62608b4607dc3a776802caadb7bd",
+        "name": "ThePrint",
+        "url": "https://theprint.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f8775e8e48879227719ca0fe73794426",
+      "title": "Ashish Kacholia’s cybersecurity bet fires up! iValue InfoSolutions shares rally 77% from Nov low, hit 52",
+      "description": "Ashish Kacholia-backed iValue InfoSolutions shares have surged nearly 77% from their November low to hit a fresh 52-week high. Monarch Networth Capital has retained its Buy rating with a Rs 340 target price, citing the company's cybersecurity exposure and the potential multi-year opportunity from the shift to post-quantum cryptography.",
+      "content": "Synopsis\nAshish Kacholia-backed iValue InfoSolutions shares have surged nearly 77% from their November low to hit a fresh 52-week high. Monarch Networth Capital has retained its Buy rating with a Rs 340 target price, citing the company's cybersecurit... [5699 chars]",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashish-kacholias-cybersecurity-bet-fires-up-ivalue-infosolutions-shares-rally-77-from-nov-low-hit-52-week-high/articleshow/136617529.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-121038,resizemode-75,msid-136617529/markets/stocks/news/ashish-kacholias-cybersecurity-bet-fires-up-ivalue-infosolutions-shares-rally-77-from-nov-low-hit-52-week-high.jpg",
+      "publishedAt": "2026-12-10T09:39:04Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "74ed68bb8f18ea88b5f07c5bed09f211",
+      "title": "This cybersecurity stock could deliver another 40% return after rallying 30% in just a week. Do you own?",
+      "description": "Monarch Networth Capital sees Ivalue Infosolutions as a key beneficiary of the global shift towards post-quantum cryptography (PQC), as governments, banks and businesses upgrade cybersecurity infrastructure to tackle emerging threats from quantum computing and AI. Cybersecurity contributes 52% of Ivalue's revenue.",
+      "content": "Synopsis\nMonarch Networth Capital sees Ivalue Infosolutions as a key beneficiary of the global shift towards post-quantum cryptography (PQC), as governments, banks and businesses upgrade cybersecurity infrastructure to tackle emerging threats from qu... [8456 chars]",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/this-cybersecurity-stock-could-deliver-another-40-return-after-rallying-30-in-just-a-week-do-you-own/articleshow/136617460.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-172328,resizemode-75,msid-136617460/markets/stocks/news/this-cybersecurity-stock-could-deliver-another-40-return-after-rallying-30-in-just-a-week-do-you-own.jpg",
+      "publishedAt": "2026-12-10T09:25:56Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "da477c305ba8caa591fcd2996501dd83",
+      "title": "What is post-quantum cryptography and why are the NSA, Google, OpenAI, and all the big technology companies are asking for it now",
+      "description": "US security agencies want organisations to switch to post-quantum cryptography as quickly as possible, after AI models from OpenAI and Anthropic found",
+      "content": "AI found weaknesses in internet encryption:\nUS security agencies want organisations to switch to post-quantum cryptography as quickly as possible, after AI models from OpenAI and Anthropic found weaknesses in some of the mathematics that protects int... [12249 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-post-quantum-cryptography-and-why-are-the-nsa-google-openai-and-all-the-big-technology-companies-are-asking-for-it-now/articleshow/136613320.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136616950,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-10T09:04:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

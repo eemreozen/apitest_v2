@@ -1,0 +1,58 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 13,
+  "articles": [
+    {
+      "id": "764f6ad28b59cd9c85cad20a7686e4aa",
+      "title": "word response to Google CEO Sundar Pichai’s Gemini 4 Neon milestone",
+      "description": "Elon Musk praised Google after CEO Sundar Pichai announced that Gemini 4 Neon crossed 100 trillion cumulative tokens on APIs within two weeks.",
+      "content": "Elon Musk has praised Google after CEO Sundar Pichai revealed that the company’s Gemini 4 Neon model has crossed 100 trillion cumulative tokens on its application programming interfaces (APIs).\nPichai announced on X that Google’s Gemini 4 Neon model ... [1786 chars]",
+      "url": "https://www.cnbctv18.com/technology/elon-musk-has-a-two-word-response-to-google-ceo-sundar-pichai-gemini-4-neon-milestone-20048812.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/elon-musk-sundar-pichai-2026-12-4b34dac13860b59bb9d20b4983707e64.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-05T07:57:53Z",
+      "lang": "en",
+      "source": {
+        "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4a597a9aac73c9040806508661623903",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "description": "CISA adds three exploited PingIDM and Azure API Management flaws to its KEV catalog, setting a December 7 patch deadline for federal agencies",
+      "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) cata... [2463 chars]",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1700-nu-rw-lo-l85-e365/cisaa.png",
+      "publishedAt": "2026-12-05T05:51:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3807c515f61ffda6f0ba6755fefcfd9c",
+      "title": "Elon Musk praises Google Gemini 4 Neon after Sundar Pichai reveals 100 trillion token milestone",
+      "description": "Two weeks after launching Gemini 4 Neon, Google says the model has processed 100 trillion cumulative tokens through its APIs.  | Trending",
+      "content": "Google's Gemini 4 Neon has crossed 100 trillion cumulative tokens on its application programming interfaces (APIs) within two weeks of its launch, according to CEO Sundar Pichai. The Google chief shared the usage milestone on X, also revealing a rise... [2387 chars]",
+      "url": "https://www.hindustantimes.com/trending/elon-musk-praises-google-gemini-4-neon-after-sundar-pichai-reveals-100-trillion-token-milestone-101796443785612.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/Untitled_Design_1796444476795_mZdL_1796444480797_nfNg_cd671ab2-463c-4527-b401-6b6aa480ae47_UYC4.png",
+      "publishedAt": "2026-12-05T04:55:18Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

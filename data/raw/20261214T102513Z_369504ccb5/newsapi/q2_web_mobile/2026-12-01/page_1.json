@@ -1,0 +1,1137 @@
+{
+  "status": "ok",
+  "totalResults": 87,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "djbclark",
+      "title": "Kobo Linux Native Kindle DRM Book Reader",
+      "description": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...\n\n# MASTER ORCHESTRATOR PROMPT: Project `kindle2kobo`\n\nYou are the **Principal Systems Arch…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=72cb19a79bda7430fb4075538e1039ef&p=4626127#post4626127",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T23:22:10Z",
+      "content": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...# MASTER ORCHESTRATOR PROMPT: P… [+18255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "João Carrasqueira",
+      "title": "I finally found an emulator frontend that adds 3D box art to my retro game library, and my collection looks better than ever",
+      "description": "Emulation can't replicate the feeling of owning and holding a videogame, but with BoxShelf, you can get much closer. But it needs some improvement.",
+      "url": "https://www.xda-developers.com/finally-found-emulator-frontend-that-adds-3d-box-art-to-retro-game-library/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/boxshelf-on-laptop.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-01T23:00:21Z",
+      "content": "One of the best things about emulation today is that, since emulating old consoles has become so easy, many projects are now focusing on the act of browsing and displaying these games. ES-DE is a gre… [+6595 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackerfactor.com"
+      },
+      "author": "Dr Neal Krawetz",
+      "title": "The Latest AI Bogeyman",
+      "description": "In my previous blog entry, I mentioned some of the companies getting hit by outages. Some, like the FAA outage, Chase bank, Microsoft, and Apple, really appear to be coincidental due to bad updates and unplanned consequences. Others appear to be cyber attacks…",
+      "url": "https://hackerfactor.com/blog/index.php?/archives/1110-The-Latest-AI-Bogeyman.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T22:58:00Z",
+      "content": "In my previous blog entry, I mentioned some of the companies getting hit by outages. Some, like the FAA outage, Chase bank, Microsoft, and Apple, really appear to be coincidental due to bad updates a… [+9412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "TetherForge: Tether Beam & Telekinesis Creator by RageRun Games",
+      "description": "Latch a springy beam onto anything, then lift, throw, push, pull, whip and vacuum it. Top-down, third-person, first-person and 2D, with a Tether Creator and Setup Window.Tether core<ul><li>One emitter component: states Idle, Extending, Latched, Retracting; ai…",
+      "url": "https://assetstore.unity.com/packages/tools/physics/tetherforge-tether-beam-telekinesis-creator-438128",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/01e7db83-3eca-4465-b098-9bcff9a1c703.jpg",
+      "publishedAt": "2026-12-01T22:41:08Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "kodka",
+      "title": "Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver",
+      "description": "Hi there! I build a single binary to solve my biggest pain - checks before Helm version upgrades in my cluster. It scans current vs desired Helm chart version and gives an output about silently dropped values, selectors that cannot change, new required values…",
+      "url": "https://github.com/stageproof/stageproof",
+      "urlToImage": "https://opengraph.githubassets.com/e04232c2a3b95d3df39215581e0b7304a249e78cd706fe67a106c012a88511fb/stageproof/stageproof",
+      "publishedAt": "2026-12-01T22:18:50Z",
+      "content": "Free, open-source (Apache-2.0) single binary that catches breaking Helm chart upgrades before they hit your cluster.\r\nNo account. No cluster credentials. 0 AI calls. A config file is only for listing… [+12424 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Bill Toulas",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "description": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/01/Docker.jpg",
+      "publishedAt": "2026-12-01T21:59:05Z",
+      "content": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers’ API keys to an attacker distributing malicious updates to third-party agent k… [+2515 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "US oil inventories reportedly down by 1.19M barrels",
+      "description": "Crude oil inventories in the United States decreased by 1.19 million barrels in the week ending November 27, private data from the American Petroleum Institute (API) reportedly showed on Tuesday. The ...",
+      "url": "https://biztoc.com/x/43615469d54e1270",
+      "urlToImage": "https://cdn.biztoc.com/43615469d54e1270_s.webp",
+      "publishedAt": "2026-12-01T21:53:40Z",
+      "content": "Crude oil inventories in the United States decreased by 1.19 million barrels in the week ending November 27, private data from the American Petroleum Institute (API) reportedly showed on Tuesday. The… [+69 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "OilPrice.com"
+      },
+      "author": "Julianne Geiger",
+      "title": "US Crude Oil Inventories Dip As Product Inventories Increase",
+      "description": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 1.191 million barrels in the week ending November 27. In the week prior, US crude oil inventories rose by just 126,000 barrels. Commercial crude oil inven…",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Dip-As-Product-Inventories-Increase.html",
+      "urlToImage": "https://d32r1sh890xpii.cloudfront.net/news/1200x900/2026-12-01_0cwxw1yizm.jpg",
+      "publishedAt": "2026-12-01T21:52:50Z",
+      "content": "The Department of War is…\r\nFalling crude oil prices, weaker…\r\nBy Julianne Geiger - Dec 01, 2026, 3:52 PM CSTThe American Petroleum Institute (API) estimated that crude oil inventories in the United S… [+2103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "nonlooped",
+      "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
+      "description": "Greetings y'all,I built Cerium because I kept jumping between official harness desktop apps for each task from design, prose, etc. At some point, I had Gemini, Claude Code and ChatGPT's apps all open at once and was jumping between them copy pasting context w…",
+      "url": "https://github.com/CeriumHQ/cerium",
+      "urlToImage": "https://repository-images.githubusercontent.com/1431836250/c9b5f6f4-32d0-4956-bd15-b9b83505f1aa",
+      "publishedAt": "2026-12-01T21:44:21Z",
+      "content": "Cerium is a free, open-source Agentic Development Environment (ADE) where\r\n Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Devin, and three more local harnesses work together inside one thread… [+9366 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Aparnamitra",
+      "title": "How I Taught My Old API Gateway to be LLM-Ready",
+      "description": "My legacy API mistook tokens for requests, so costs soared when five refreshes burned millions of tokens in 10 seconds. Here’s how I made my API LLM-proficient.",
+      "url": "https://hackernoon.com/how-i-taught-my-old-api-gateway-to-be-llm-ready",
+      "urlToImage": "https://hackernoon.imgix.net/images/lboURd5pvkTO4Jnw5X1NVzb3eHH3-ae83b1x.png",
+      "publishedAt": "2026-12-01T21:27:59Z",
+      "content": "Let me introduce Liam to you. Liam is my existing API gateway, and he had one easy job till a few months ago. Say a user, Oliver, sends a request to Liam. Liam would check his API key, security, and … [+17904 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "hawat",
+      "title": "Show HN: VeriTok – a typed language for LLM-generated execution plan",
+      "description": "I built VeriTok to explore whether a small, explicitly typed language could make LLM-generated programs easier to validate before execution.It uses an SSA-style format with type and effect checks. Programs can call host-registered tools under explicit permiss…",
+      "url": "https://github.com/hawat/veritok",
+      "urlToImage": "https://opengraph.githubassets.com/bf59ebe2de6dc3750a6fc3c35f8a5b168048c3a70adb4cf38d6d0ef876145770/hawat/veritok",
+      "publishedAt": "2026-12-01T21:07:28Z",
+      "content": "A deterministic, statically typed, effect-checked SSA intermediate language for code written by LLMs.\r\nAn LLM asked for code gets three things wrong in ways that are expensive to find later: it inven… [+15527 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wavetinker.com"
+      },
+      "author": "BiLingoPlus",
+      "title": "Show HN: WaveTinker – 39 audio tools that run in the browser, nothing uploaded",
+      "description": "I built a small audio studio that runs entirely in the browser with the Web Audio API. You drop a file, chain effects (slowed + reverb, nightcore, bass boost, 8D, pitch and speed), hear the change at once and export MP3 or WAV. There are also single-purpose t…",
+      "url": "https://wavetinker.com/",
+      "urlToImage": "https://wavetinker.com/assets/og/home.jpg",
+      "publishedAt": "2026-12-01T20:45:26Z",
+      "content": "What WaveTinker is\r\nWaveTinker is a toolbox for the small audio jobs that come up again and again. A voice memo is too quiet. A song needs to be a little slower for practice. A clip has to be cut to … [+18756 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Heathereatsalmondbutter.com"
+      },
+      "author": null,
+      "title": "Aturan Tak Tertulis Ulasan Casino",
+      "description": "Penekanan pada keamanan dan kepercayaan telah menjadi sangat penting di era digital, dengan platform terkemuka berinvestasi besar dalam langkah perlindungan dan operasi transparan. Model berlangganan menggantikan pembelian satuan pada banyak layanan hiburan. …",
+      "url": "https://www.heathereatsalmondbutter.com/aturan-tak-tertulis-ulasan-casino/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T20:10:45Z",
+      "content": "Penekanan pada keamanan dan kepercayaan telah menjadi sangat penting di era digital, dengan platform terkemuka berinvestasi besar dalam langkah perlindungan dan operasi transparan. Model berlangganan… [+2295 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ozbargain.com.au"
+      },
+      "author": "kig",
+      "title": "Penrite Enviro+ GF-S 5W-30 Engine Oil 5L $49.99 (Member Price) + Delivery ($0 C&C/ in-Store) @ Autobarn",
+      "description": "Member price is free to join, somehow cheaper than their Black Friday sale. Fully synthetic, suits the following specifications, and more. API SM API SN API SN Plus API SP API SP Resource …",
+      "url": "https://www.ozbargain.com.au/node/986927",
+      "urlToImage": "https://files.ozbargain.com.au/n/27/986927l.jpg?h=c70de94d",
+      "publishedAt": "2026-12-01T19:56:11Z",
+      "content": "Member price is free to join, somehow cheaper than their Black Friday sale.Fully synthetic, suits the following specifications, and more.Penrite Enviro+ GF-S 5W-30 Engine Oil 5L - EPLUSGF5005\r\nPenrit… [+848 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Joelriley.com"
+      },
+      "author": "okayestjoel",
+      "title": "Show HN: Dewy – Create simple CLI-type web apps with Dart",
+      "description": "A web development environment I created to teach my daughter to code: https://dewy.run\n\nComments URL: https://news.ycombinator.com/item?id=50720062\nPoints: 1\n# Comments: 0",
+      "url": "https://joelriley.com/dewy",
+      "urlToImage": "https://joelriley.com/img/posts/dewy-ide.jpg",
+      "publishedAt": "2026-12-01T19:48:56Z",
+      "content": "Try the dewy development environment: https://dewy.run\r\nMy daughter started learning coding basics with code.org (which is now only AI focused it seems) and Scratch. After some time, she wanted to le… [+3368 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TNN",
+      "title": "FIR against 11 Ansal API officials over Rs 80 lakh villa fraud",
+      "description": "FIR filed in Lucknow against 11 Ansal API officials over alleged Rs 80 lakh Sushant Golf City villa fraud, forgery and delay; buyers claim no approvals or possession.",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/fir-against-11-ansal-api-officials-over-rs-80-lakh-villa-fraud/articleshow/136346953.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136113182/136113182.jpg",
+      "publishedAt": "2026-12-01T19:41:14Z",
+      "content": "Lucknow: An FIR has been registered against 11 officials and employees of Ansal Properties and Infrastructure Ltd (Ansal API) for allegedly cheating homebuyers who booked two villas worth over Rs 80 … [+2096 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "AWS Connects Merchants to Stripe and PayPal for AI Agent Checkouts",
+      "description": "Amazon Web Services (AWS) has introduced AgentCore payments for agentic eCommerce purchases, enabling developers to allow buyers to pay on merchants’ websites and apps rather than being sent to a separate checkout page, the company said in a Sunday (Nov. 29) …",
+      "url": "https://www.pymnts.com/commerce/ecommerce/2026/aws-connects-merchants-to-stripe-and-paypal-for-ai-agent-checkouts/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Amazon-Web-Services-AWS.jpg",
+      "publishedAt": "2026-12-01T18:32:03Z",
+      "content": "Amazon Web Services (AWS) has introduced AgentCore payments for agentic eCommerce purchases, enabling developers to allow buyers to pay on merchants websites and apps rather than being sent to a sepa… [+2116 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Alex Block, Henry Weller, Prakul Agarwal",
+      "title": "MongoDB Atlas Embedding and Reranking Is Now Available on AWS",
+      "description": "If your applications run on Amazon Web Services (AWS), your AI retrieval stack can now run there too. Voyage AI by MongoDB models are now available on AWS in public preview through the Embedding and Reranking API Service on MongoDB Atlas and Automated Embeddi…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-embedding-reranking-now-available-on-aws",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/blt9cd8cbdfb57889ec/6b0db3aada47c440d9be0743/Atlas_Embedding_and_Reranking_on_AWS_Blog_Meta.png",
+      "publishedAt": "2026-12-01T18:05:41Z",
+      "content": "If your applications run on Amazon Web Services (AWS), your AI retrieval stack can now run there too. \r\nVoyage AI by MongoDB models are now available on AWS in public preview through the Embedding an… [+2255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Laravel launches Rust framework in beta and opens Laravel Cloud to Rails, Django and Go",
+      "description": "Web framework developer Laravel Holdings Inc. today launched Laravel Rust, a new open-source framework now in beta that is designed to give Rust developers the same all-in-one experience the company has offered PHP developers for 15 years. The launch comes al…",
+      "url": "https://siliconangle.com/2026/12/01/laravel-launches-rust-framework-in-beta-and-opens-laravel-cloud-to-rails-django-and-go/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/laravel-scaled.png",
+      "publishedAt": "2026-12-01T18:00:11Z",
+      "content": "Web framework developer Laravel Holdings Inc. today launched Laravel Rust, a new open-source framework now in beta that is designed to give Rust developers the same all-in-one experience the company … [+4812 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitalocean.com"
+      },
+      "author": "James Skelton",
+      "title": "Scoped credentials for coding agents: why a full-access API token is the wrong default",
+      "description": "A scoped token stopped our coding agent from deleting anything, yet the agent still printed it on request. Here's why a full-access token is the wrong default, and the layered setup that held.",
+      "url": "https://www.digitalocean.com/community/tutorials/scoped-credentials-coding-agents",
+      "urlToImage": "https://doimages.nyc3.cdn.digitaloceanspaces.com/002Blog/0-BLOG-BANNERS/Community.png",
+      "publishedAt": "2026-12-01T17:25:28Z",
+      "content": "Why is a full-access token the wrong default for coding agents?\nA coding agent should never start with a full-access API token. A full-access token turns every mistake the agent makes, and every inst… [+19423 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Php.net"
+      },
+      "author": null,
+      "title": "solr 2.10.0",
+      "description": "Recommended update for all users: includes important security and stability fixes.\n\nFeatures:\n- Support PHP 8.6\n\nSecurity & Hardening:\n- Restrict class instantiation when deserializing phps and XML responses and error bodies\n- Validate numeric values in XML r…",
+      "url": "https://pecl.php.net/package-changelog.php?package=solr&release=2.10.0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:24:27Z",
+      "content": "Recommended update for all users: includes important security and stability fixes.Features:- Support PHP 8.6\r\nSecurity &amp; Hardening:- Restrict class instantiation when deserializing phps and XML r… [+780 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.org"
+      },
+      "author": "Aditya Dhade",
+      "title": "Performance Chat Summary: 1 December 2026",
+      "description": "The full chat log is available beginning here on Slack. WordPress Performance Trac tickets @b1ink0 shared the 7.3 performance tickets. @westonruter noted that while the fix looks easy on the surface, fully addressing it would require a component that lazily l…",
+      "url": "https://make.wordpress.org/core/2026/12/01/performance-chat-summary-1-december-2026/",
+      "urlToImage": "https://s.w.org/images/home/wordpress-default-ogimage.png",
+      "publishedAt": "2026-12-01T17:20:23Z",
+      "content": "The full chat log is available beginning here on Slack.\r\n<ul><li>@westonruter highlighted #66880: Reading Settings loads every page in full to check whether one exists.\r\n<ul><li>@westonruter noted th… [+3330 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "description": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:00:00Z",
+      "content": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Develo… [+833 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Centarro.io"
+      },
+      "author": "Matt Robison",
+      "title": "Centarro: Drupal Commerce vs. WooCommerce",
+      "description": "WooCommerce is a free plugin for WordPress. There’s no platform transaction fees, you own your code and data, and you get the web’s most familiar publishing tools and a developer pool so large you could fill a stadium with freelancers. If you already run a Wo…",
+      "url": "https://www.centarro.io/blog/drupal-commerce-vs-woocommerce",
+      "urlToImage": "https://www.centarro.io/sites/default/files/styles/hero/public/2026-11/DrupalWoo.png?itok=hN8BKwbP",
+      "publishedAt": "2026-12-01T16:01:25Z",
+      "content": "WooCommerce is a free plugin for WordPress. Theres no platform transaction fees, you own your code and data, and you get the webs most familiar publishing tools and a developer pool so large you coul… [+24181 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.androidauthority.com/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.androidguys.com/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.slashdot.org/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "description": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents a…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quaran… [+1303 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.geekdad.com/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.cultofmac.com/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://store.boingboing.net/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.com"
+      },
+      "author": "Colin J.E. Lupton",
+      "title": "Colin Lupton: Random Lisp Libraries: cl-assay",
+      "description": "Today's pitch is for cl-assay, providing property tests for the contracts of Common Lisp's own extension points.\n\n\n\nIt is similar in principle to Haskell's lawful type class. Instead of just testing whatever predicate a library author happens to write using o…",
+      "url": "https://cjelupton.wordpress.com/2026/12/01/random-lisp-libraries-cl-assay/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T15:45:11Z",
+      "content": "Todays pitch is for cl-assay, providing property tests for the contracts of Common Lisps own extension points.\r\nIt is similar in principle to Haskells lawful type class. Instead of just testing whate… [+2104 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "cabusto",
+      "title": "Show HN: A transparent view of Claude Code tooling and cost",
+      "description": "Hi - TokenTab is a free plugin for Claude Code that transparently shows all the tools, models, bash calls and tokens used during a session. You can try it by running this in claude code terminal `/plugin install tokentab --marketplace getsupertab/claude-marke…",
+      "url": "https://github.com/getsupertab/claude-marketplace/blob/main/plugins/tokentab/README.md",
+      "urlToImage": "https://opengraph.githubassets.com/034407849372b66b37eb5c7994a6b491f6b7485bdf0a758e70cd0e1c08345c81/getsupertab/claude-marketplace",
+      "publishedAt": "2026-12-01T15:12:32Z",
+      "content": "Ever wondered why one prompt cost so much more than the last? So did we. TokenTab is\r\na free Claude Code plugin that prices every API call as it happens and shows you where\r\nthe money went, tool by t… [+26321 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "MoonPay’s DFlow launches API to expand tokenized stock trading on Solana",
+      "description": "MoonPay's DFlow said its equities API is coming soon to six Solana apps to provide more liquidity for trading tokenized stocks.",
+      "url": "https://biztoc.com/x/45d914003300bcd8",
+      "urlToImage": "https://cdn.biztoc.com/45d914003300bcd8_s.webp",
+      "publishedAt": "2026-12-01T15:00:42Z",
+      "content": "MoonPay's DFlow said its equities API is coming soon to six Solana apps to provide more liquidity for trading tokenized stocks.\r\nThis story appeared on theblock.co, 2026-12-01 14:46:30."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Liz Nelson",
+      "title": "Introducing MongoDB Atlas Managed MCP for Vercel: Talk to Your Atlas Data Without Leaving Vercel",
+      "description": "Last September, we announced that MongoDB Atlas was available in the Vercel Marketplace as a native integration. Developers could create an Atlas cluster from the Vercel dashboard, with billing through Vercel and the connection string added to their project f…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/introducing-atlas-managed-mcp-vercel-talk-to-your-data-without-leaving-vercel",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltd65431b606658b1a/6b0dae85c5d779464cae241e/Blog_Meta_Image_Template_Brand_Refresh_(1).png",
+      "publishedAt": "2026-12-01T15:00:02Z",
+      "content": "Last September, we announced that \r\nMongoDB Atlas was available in the Vercel Marketplace as a native integration. Developers could create an Atlas cluster from the Vercel dashboard, with billing thr… [+6335 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.androidauthority.com/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://store.boingboing.net/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.androidguys.com/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.slashdot.org/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.geekdad.com/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.cultofmac.com/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Athena powered by DuckDB, now available in preview",
+      "description": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets com…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:59:00Z",
+      "content": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athenas serverless, fully managed query service. Queries now run up… [+1655 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Forrester.com"
+      },
+      "author": "Naveen Chhabra",
+      "title": "Commvault SHIFT 2026: You Can’t Reboot A Business Without Its Identities",
+      "description": "For years, disaster recovery focused on restoring data and applications. But applications no longer operate as self-contained systems. They depend on cloud infrastructure and configuration, networks, security controls, identities, data, APIs, and increasingly…",
+      "url": "https://www.forrester.com/blogs/commvault-shift-2026-identity-resilience-business-continuity/",
+      "urlToImage": "https://go.forrester.com/wp-content/uploads/2026/11/Commvaultblog-scaled.png",
+      "publishedAt": "2026-12-01T14:56:13Z",
+      "content": "For years, disaster recovery focused on restoring data and applications. But applications no longer operate as self-contained systems. They depend on cloud infrastructure and configuration, networks,… [+5835 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Enterpilot.io"
+      },
+      "author": "santiago-pl",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "description": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions.Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from …",
+      "url": "https://gomodel.enterpilot.io/",
+      "urlToImage": "https://gomodel.enterpilot.io/og-image.png",
+      "publishedAt": "2026-12-01T14:24:52Z",
+      "content": "Common questions about deployment, provider switching, GoModel as a LiteLLM alternative, local models via Ollama, vLLM, and LM Studio, caching, usage tracking, and the roadmap.What is GoModel?\r\nGoMod… [+5755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "FDA.gov"
+      },
+      "author": "FDA",
+      "title": "Cohesion Biotec Private Limited - 738033 - 11/23/2026",
+      "description": "CGMP/Active Pharmaceutical Ingredient (API)/Adulterated",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cohesion-biotec-private-limited-738033-11232026",
+      "urlToImage": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
+      "publishedAt": "2026-12-01T14:20:09Z",
+      "content": "Delivery Method:\r\nVIA Electronic Mail\r\nReference #:\r\n320-27-26\r\nProduct:\r\nDrugs \r\nRecipient:\r\nSales &amp; Purchase Incharge\r\nCohesion Biotec Private Limited\r\nSurvey No.1112/002, Opp. Shreeji Plastic,… [+7815 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "FDA.gov"
+      },
+      "author": "FDA",
+      "title": "Hunan Bio-Essential Tech Co., LTD - 737356 - 11/19/2026",
+      "description": "CGMP/Active Pharmaceutical Ingredient (API)/Adulterated",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hunan-bio-essential-tech-co-ltd-737356-11192026",
+      "urlToImage": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
+      "publishedAt": "2026-12-01T14:20:08Z",
+      "content": "Delivery Method:\r\nVIA EMAIL WITH READ RECEIPT\r\nReference #:\r\n320-27-24\r\nProduct:\r\nDrugs \r\nRecipient:\r\nHunan Bio-Essential Tech Co., LTD\r\nNo. 317, Kangning Rd.Liuyang National Economic &amp; Tech Chan… [+12064 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Multiplayer Is Easy by Zedge Studio",
+      "description": "Add multiplayer to your game by ticking fields in the inspector. Host, dedicated server and client over UDP, with no code to start, no relay service and no subscription.<ul><li>Unity 6 (6000.0.85f1) or newer.</li><li>Platforms: Windows, macOS, Linux, Android,…",
+      "url": "https://assetstore.unity.com/packages/tools/network/multiplayer-is-easy-427038",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/a6c4d18a-fc39-4cae-981c-364c3abf1145.jpg",
+      "publishedAt": "2026-12-01T14:09:08Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Humanoid Motion Preserver by Mr.G-Link7",
+      "description": "Diagnose Humanoid FBX pose differences in Unity. Verify baked or live corrections for supported motions, including sword and accessory alignment.Does a sword line up in the FBX reference but drift when the Humanoid clip plays in your Unity scene? Humanoid Mot…",
+      "url": "https://assetstore.unity.com/packages/tools/animation/humanoid-motion-preserver-428456",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/2196eb9e-8e70-4159-9e93-b210f01781dd.jpg",
+      "publishedAt": "2026-12-01T14:05:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "IAR",
+      "title": "Resource Sharing in RTOS-Based Designs",
+      "description": "This article is written by Jean J. Labrosse, RTOS Expert.\r\n \n Even though the RTOS makes each task think it has the CPU all to itself, tasks must often share resources such as variables, tables, data structures and I/O devices in order to accomplish their wor…",
+      "url": "https://www.qt.io/blog/resource-sharing-in-rtos-based-designs",
+      "urlToImage": "https://www.qt.io/hubfs/Imported_Blog_Media/4-rtos-resource-sharing---image-1-2.jpg",
+      "publishedAt": "2026-12-01T14:04:35Z",
+      "content": "This article is written by Jean J. Labrosse, RTOS Expert.\r\nEven though the RTOS makes each task think it has the CPU all to itself, tasks must often share resources such as variables, tables, data st… [+3107 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "TG Roads – Complete Road Builder + Traffic System by Thetis Games",
+      "description": "TGRoads: Create roads and connectors, and shape terrain elevation! Build everything programmatically with the API. Save and load layouts in JSON. Full source code included. + Traffic System.<ul><li>Visual Road Builder: Create and edit road networks directly i…",
+      "url": "https://assetstore.unity.com/packages/tools/level-design/tg-roads-complete-road-builder-traffic-system-426748",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/8193c445-31e3-43e5-b7b4-c8c77b1bad31.jpg",
+      "publishedAt": "2026-12-01T14:04:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Frame to World: First-Person Photo Capture & Place Toolkit by Lone Ember Games",
+      "description": "Take a photo, hold it up, place it. Everything in the frame becomes real meshes, colliders, physics and lights where you look; the world inside the frame is cut away. Includes undo, saves and a demo.- Capture, raise and place, with roll and optional scale- Pl…",
+      "url": "https://assetstore.unity.com/packages/tools/game-toolkits/frame-to-world-first-person-photo-capture-place-toolkit-428004",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/7d241aaa-e8fd-420f-b355-70537e6e7ae4.jpg",
+      "publishedAt": "2026-12-01T14:03:12Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+      "description": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can qu…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "content": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup requi… [+1223 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Ritika Sengupta, Sutopa Roy, Madhurima Roy, Pinki Kumari, Awnish Kumar, Ashish Kumar, Mudsser Azam, Rajiv Kumar, Ruchi Singh, Krishna Pandey, Shyam Sundar, Mitali Chatterjee",
+      "title": "Validation of a molecular tool for detection and ‘test of cure’ monitoring in Visceral Leishmaniasis (VL) and Post Kala-azar Dermal Leishmaniasis (PKDL)",
+      "description": "Author summary Neglected tropical diseases (NTDs) carry a substantial human, social and economic burden influencing over one billion individuals across the world, especially the low-income countries, as also disadvantaged communities in middle-income countrie…",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014841",
+      "urlToImage": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014841.g004&size=inline",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "content": "Citation: Sengupta R, Roy S, Roy M, Kumari P, Kumar A, Kumar A, et al. (2026) Validation of a molecular tool for detection and test of cure monitoring in Visceral Leishmaniasis (VL) and Post Kala-aza… [+43060 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sealpaste.com"
+      },
+      "author": "fruitbasketlabs",
+      "title": "Show HN: Sealpaste – browser dev tools that flag API keys in what you paste",
+      "description": "Developer tools online: format and validate JSON, XML, SQL and YAML, compare text, decode JWTs and certificates. Free to use, no account needed.",
+      "url": "https://sealpaste.com/",
+      "urlToImage": "https://sealpaste.com/og-image.png",
+      "publishedAt": "2026-12-01T13:01:26Z",
+      "content": "80 tools for JSON, YAML, XML, SQL, web code, regex, diffs, text, encodings, numbers, HTTP, time and MongoDB. Paste anything above and the page names the tool that reads it. \r\nWhy Sealpaste\r\nExact num… [+2932 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Caseyliss.com"
+      },
+      "author": "Casey Liss",
+      "title": "Callsheet 2026.9",
+      "description": "Callsheet version 2026.9 is now available, and it features the return of a\nbeloved older feature, as well as an oft-requested new one.\nIn short: the far better visual representation of pins has returned, and\nitems played back in Infuse now show in Now Playing…",
+      "url": "https://www.caseyliss.com/2026/12/1/callsheet-2026-9",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T12:45:00Z",
+      "content": "Callsheet version 2026.9 is now available, and it features the return of a\r\nbeloved older feature, as well as an oft-requested new one.\r\nIn short: the far better visual representation of pins has ret… [+5694 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Embercrypt - Dark Pixel GUI Kit by TFG",
+      "description": "Dark-fantasy pixel UI kit with an ARPG HUD, modular game windows, four button palettes, inventory tooltips and a playable demo.Content: 128 individual PNG sprites, 68 reusable Unity prefabs and one integrated example scene.Artwork: pixel-based sprites in nati…",
+      "url": "https://assetstore.unity.com/packages/2d/gui/embercrypt-dark-pixel-gui-kit-426754",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/073cbbc3-86be-4ce9-88c2-b86ff4118e65.jpg",
+      "publishedAt": "2026-12-01T11:53:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "从行业出发，43位商业大咖给出的关键词背后是怎样的2026｜WISE2026商业之王",
+      "description": "平时，我们大多从自己熟悉的行业出发，理解这一年发生的事。每年WISE，我们都会向来自不同领域的嘉宾征集“年度关键词”。把这些词和解读放在一起，是想让大家看看，同行在想什么，其他行业的人又在经历什么。也许有些你平时没留意的变化，正是别人这一年最在意的事。和我们一起看到2026年商业的不同侧面。\n 人工智能与产业应用：从回答问题到完成任务\n 一个智能体能不能把事情办完？要跟进一段行程、参与一次教学协作，它得记得事情的前因后果，也得知道用户愿意把哪些行动交给它。“记忆模型”和“代理权”讨论的正是这些问题。AI进入视频生…",
+      "url": "https://36kr.com/p/4093557312029188?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T11:02:04Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vejeta.com"
+      },
+      "author": null,
+      "title": "Juan Manuel Méndez Rey: FOSS activity in November 2026",
+      "description": "What I did in free software this month, mostly in Debian. Taken from the public records (uploads, bugs, merge requests, pull requests) and trimmed by hand.\nDebian uploads\nNew packages\n<ul>\n<li>Go: grype, syft, trivy, plus new Go libraries, mostly their depend…",
+      "url": "https://vejeta.com/en/blog/foss-activity-in-november-2026/",
+      "urlToImage": "https://vejeta.com/og/foss-activity-in-november-2026.png",
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "content": "What I did in free software this month, mostly in Debian. Taken from the public records (uploads, bugs, merge requests, pull requests) and trimmed by hand.\r\nDebian uploads\r\nNew packages\r\n<ul><li>Go:g… [+15245 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Scanner flags odd logins and API spikes without rescanning weeks of logs",
+      "description": "Scanner has announced Anomaly Detection, which makes it practical for the first time to compare all of a company’s logs against their normal behavior. Security tools can run baseline detections, such as flagging a user who makes ten times their usual number o…",
+      "url": "https://www.helpnetsecurity.com/2026/12/01/scanner-anomaly-detection/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-01T10:53:34Z",
+      "content": "Scanner has announced Anomaly Detection, which makes it practical for the first time to compare all of a companys logs against their normal behavior. Security tools can run baseline detections, such … [+2596 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "一张账单的距离：AI公司从技术到收入还差什么",
+      "description": "两张图片，一段五秒钟的视频，累计税前费用0.48美元。\n 这是11月26日Airwallex 空中云汇AI Revenue Lab上海站上的一段产品演示。Airwallex 空中云汇Billing全球产品负责人Sean Li虚构了一家AI公司的收费过程。模拟界面里，用Fast模型、标准强度生成两张图片，费用为0.08美元；再生成五秒视频，增加0.40美元。后台随之留下每项任务的模型、用量、单价和费用明细。\n \n 这笔看似微不足道模拟费用，展示了AI商业化正在面对的复杂性。同样一张图片，换一个模型、调高一档处理强度…",
+      "url": "https://36kr.com/p/4093523650953984?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T10:31:38Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Betalist.com"
+      },
+      "author": "BetaList",
+      "title": "YepAPI – One API for SEO data, scraping, social data, and AI models",
+      "description": null,
+      "url": "https://betalist.com/startups/yepapi?utm_campaign=startup-206554&utm_medium=atom&utm_source=newsfeed",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T10:25:00Z",
+      "content": "YepAPI unifies SEO data, web scraping, social and e-commerce data, and 301 AI models under a single API key. Developers and AI agents can access 184 endpoints and popular model APIs with a consistent… [+294 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "EssenceRadar",
+      "title": "Prix de l'essence et du gazole dans les pays de l'Union européenne, chaque semaine",
+      "description": "Le prix à la pompe, taxes comprises, de l'Euro-super 95 et du gazole dans chacun des 27 pays de l'Union européenne, en euros par litre, avec les moyennes de l'Union et de la zone euro publiées par la Commission, le rang de chaque pays (1 = le plus cher) et so…",
+      "url": "https://www.data.gouv.fr/datasets/prix-de-lessence-et-du-gazole-dans-les-pays-de-lunion-europeenne-chaque-semaine",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~UHJpeCBkZSBsJ2Vzc2VuY2UgZXQgZHUgZ2F6b2xlIGRhbnMgbGVzIHBheXMgZGUgbCdVbmlvbiBldXJvcMOpZW5uZSwgY2hhcXVlIHNlbWFpbmU%2CorgName_EssenceRadar%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzViLzMxZGZlZDU5ZDI0MDJiODMwMGM0Y2E1MDdiNjM0YS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9wcml4LWRlLWxlc3NlbmNlLWV0LWR1LWdhem9sZS1kYW5zLWxlcy1wYXlzLWRlLWx1bmlvbi1ldXJvcGVlbm5lLWNoYXF1ZS1zZW1haW5lIg%2Cs_RvFz7IeVK6MIXtrq.png",
+      "publishedAt": "2026-12-01T10:06:27Z",
+      "content": "Le prix à la pompe, taxes comprises, de l'Euro-super 95 et du gazole dans chacun des 27 pays de l'Union européenne, en euros par litre, avec les moyennes de l'Union et de la zone euro publiées par la… [+926 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Libsyn.com"
+      },
+      "author": null,
+      "title": "AppSec News Roundup on Secure Architectures, Vulns, and Migrating Code - ASW #411",
+      "description": "AppSec has a lot of advice that's easy to give and hard to follow -- maintain an asset inventory, maintain your software, eliminate tech debt. We go through the news this week to see real-world examples of Anthropic migrating an API from Python to Rust, Apple…",
+      "url": "https://sites.libsyn.com/18678/appsec-news-roundup-on-secure-architectures-vulns-and-migrating-code-asw-411",
+      "urlToImage": "http://assets.libsyn.com/content/209452644?height=250&width=250&overlay=true",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "content": "Welcome to the Security Weekly Podcast Network, your all-in-one source for the latest in cybersecurity! This feed features a diverse lineup of shows, including Application Security Weekly, Business S… [+454 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "AR Watch Tryon by Octopus Realm",
+      "description": "WatchTryon: real-time AR watch try-on for Unity on Android & iOS. Raw FBX watches, live clock hands, on-device wrist tracking. No API keys, no watermarks, no subscriptions.<ul><li>Unity version: 6000.4 or newer.</li><li>Render pipeline: Universal Render Pipel…",
+      "url": "https://assetstore.unity.com/packages/tools/integration/ar-watch-tryon-427346",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/15d28e45-cf94-4c95-9dd2-ae701d080557.jpg",
+      "publishedAt": "2026-12-01T09:57:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "联想AI主机产品负责人孙科：联想AI主机P7：本地千亿大模型，专业AI生产力中心",
+      "description": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。\n 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。\n 接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的…",
+      "url": "https://36kr.com/p/4093490403967746?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T09:55:58Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "BL Mumbai Bureau",
+      "title": "Doctor-backed Docterz acquires Docon electronic medical records business from API Holdings",
+      "description": "Docterz and Docon will together serve about 5,000 healthcare ecosystems across India, a note on the development said.",
+      "url": "https://www.thehindubusinessline.com/companies/doctor-backed-docterz-acquires-docon-electronic-medical-records-business-from-api-holdings/article71764663.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/xwff7u/article71742920.ece/alternates/LANDSCAPE_1200/BL01_Think_agreement.jpg",
+      "publishedAt": "2026-12-01T09:51:36Z",
+      "content": "Mumbai Mumbai-based healthcare technology company Docterz, founded and led by practising paediatrician Atish Laddad, has completed its acquisition of the Docon electronic medical records (EMR) and pr… [+2295 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "EssenceRadar",
+      "title": "Ruptures et prix des carburants en France, par département, mis à jour toutes les 10 minutes",
+      "description": "Pour la France et chacun de ses départements, à partir du flux officiel des prix des carburants (ministère de l'Économie) : nombre de stations, stations en rupture d'au moins un carburant et leur part, stations à sec, ruptures par carburant (gazole, E10, SP98…",
+      "url": "https://www.data.gouv.fr/datasets/ruptures-et-prix-des-carburants-en-france-par-departement-mis-a-jour-toutes-les-10-minutes",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~UnVwdHVyZXMgZXQgcHJpeCBkZXMgY2FyYnVyYW50cyBlbiBGcmFuY2UsIHBhciBkw6lwYXJ0ZW1lbnQsIG1pcyDDoCBqb3VyIHRvdXRlcyBsZXMgMTAgbWludXRlcw%2CorgName_EssenceRadar%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzViLzMxZGZlZDU5ZDI0MDJiODMwMGM0Y2E1MDdiNjM0YS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9ydXB0dXJlcy1ldC1wcml4LWRlcy1jYXJidXJhbnRzLWVuLWZyYW5jZS1wYXItZGVwYXJ0ZW1lbnQtbWlzLWEtam91ci10b3V0ZXMtbGVzLTEwLW1pbnV0ZXMi%2Cs_f2tAJuo5JaapcO9F.png",
+      "publishedAt": "2026-12-01T09:42:59Z",
+      "content": "Pour la France et chacun de ses départements, à partir du flux officiel des prix des carburants (ministère de l'Économie) : nombre de stations, stations en rupture d'au moins un carburant et leur par… [+1396 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "RamezIssac",
+      "title": "django-admin-api-mcp",
+      "description": "Django admin as a REST API and an MCP server for Humans and  AI agents. With the admin's permissions, forms and audit log",
+      "url": "https://www.djangopackages.org/packages/p/django-admin-api-mcp/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fdjango-admin-api-mcp%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-12-01T09:10:19Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+77 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hetzner.com"
+      },
+      "author": "Jens Grünwald",
+      "title": "Hetzner Inference API",
+      "description": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:51:47Z",
+      "content": "Yes. The API offers /v1/chat/completions, /v1/responses, /v1/embeddings, and the Anthropic interface /v1/messages. The OpenAI SDK, OpenCode, Open WebUI, and other OpenAI-compatible tools continue to … [+175 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "AI音乐产品Noema Lab创始人张昆：客户究竟愿意为OPC的什么能力买单？| 36氪 2026WISE商业之王大会",
+      "description": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。\n 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。\n 接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的…",
+      "url": "https://36kr.com/p/4093418717757955?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:41:40Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leadchangegroup.com"
+      },
+      "author": "LeadChange Research Team",
+      "title": "Cisco Duo Integrations: 7 Documented Apps and API Details",
+      "description": "7 Cisco Duo integrations we document, each from the vendor’s own listing, plus the API, SSO, and SCIM details the vendor documents.",
+      "url": "https://leadchangegroup.com/software/cisco-duo/integrations/",
+      "urlToImage": "https://leadchangegroup.com/brand/og-default.png",
+      "publishedAt": "2026-12-01T08:38:42Z",
+      "content": "The 5 apps that identity &amp; access management products document most often, and whether Cisco Duo documents each.\r\n<ul><li>Amazon Web Services · documented by 2 of 3\r\n</li><li>Google Workspace · d… [+377 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Living Worlds · Ambient VFX Collection by Skulmovski Studio",
+      "description": "Bring your environments to life with bird flocks, fish schools, insect swarms, mask-driven fire, and rain that keeps shelters and interiors dry. Three configurable GPU-driven VFX systems for URP.⠀⠀⠀⠀⠀⠀URP PACKAGE — COMBINED TOTALSThe counts below cover all in…",
+      "url": "https://assetstore.unity.com/packages/vfx/particles/living-worlds-ambient-vfx-collection-427722",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/0c037f6a-2c4f-476a-8be5-c9d407224b01.jpg",
+      "publishedAt": "2026-12-01T08:30:28Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Phpdeveloper.org"
+      },
+      "author": "byChris Cornutt",
+      "title": "Community News: Latest PECL Releases (12.01.2026)",
+      "description": "Latest PECL Releases:<ul><li>gRPC 1.86.0\n- gRPC Core 1.86.0 update\r\n\n<li>event 4.0.0\n - Discontinued support for PHP 5 and 7: PHP 8.1 or later is required. The sources moved from the php8/ subdirectory to the package root; use an older release for PHP 5 and 7…",
+      "url": "http://www.phpdeveloper.org/news/27880",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:05:27Z",
+      "content": "redis 6.4.0RC2--- Sponsors ---\r\nA-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BV\r\nAvtandil Kikabidze - https://github.com/akalongman\r\nBoring Observability - https://github.com… [+1213 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+      "description": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that b…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "content": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, … [+1384 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EKS announces support for agent and workload identity (Preview)",
+      "description": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM), in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each a…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "content": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM), in preview. An IAM role controls what a pod can … [+1344 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Moz.com"
+      },
+      "author": "Chima Mmeje",
+      "title": "How to Build a Topic Cannibalization Checker With Claude + Moz API [Free skill.md included]",
+      "description": "Are your pages competing for traffic without showing up in keyword reports? Build a topic-cannibalization checker using Claude and the Moz API to identify hidden overlap.",
+      "url": "https://moz.com/blog/build-topic-cannibalization-checker",
+      "urlToImage": "https://moz.com/images/blog/Blog-OG-images/OG-image-How-to-Build-a-Keyword-Cannibalization-Checker-with-Claude-and-Moz-API-CM-3128.png?w=2400&h=1256&auto=compress%2Cformat&fit=crop&dm=1795439155&s=d493ab63f6e261578775392c5a900838",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "content": "To spot pages competing for a query, I needed a row for each query-and-page pair, with clicks, impressions, and average position. The standard Search Console Performance export separates queries and … [+814 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "yershalom",
+      "title": "Show HN: Ask Claude about your Garmin data via the official Personal API",
+      "description": "Talk to your own Garmin data in Claude. A free, private MCP server on Cloudflare Workers using Garmin's official Personal API - yershalom/claude-garmin-mcp",
+      "url": "https://github.com/yershalom/claude-garmin-mcp",
+      "urlToImage": "https://opengraph.githubassets.com/7f6f956599d0a69c1bb71f6b179cb047bbb3555802ed66483544acf515200505/yershalom/claude-garmin-mcp",
+      "publishedAt": "2026-12-01T07:23:06Z",
+      "content": "Talk to your own Garmin data in Claude: \"How did I sleep this week?\", \"Did my walks hit my\r\nheart-rate target?\", \"Show the sets I logged at the gym yesterday.\"\r\nA small, private MCP server on Cloudfl… [+6606 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Mirko Zorz",
+      "title": "Issuerd: An open-source, OpenID-certified alternative to Keycloak",
+      "description": "Issuerd, an open-source identity and login server written in Rust and built to replace Keycloak, has passed the OpenID Foundation’s certification tests. Issuerd ships as a single program with no Java underneath, follows the same realm model and admin API your…",
+      "url": "https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/30144051/issuerd-1500.webp",
+      "publishedAt": "2026-12-01T07:00:29Z",
+      "content": "Issuerd, an open-source identity and login server written in Rust and built to replace Keycloak, has passed the OpenID Foundation’s certification tests.\r\nIssuerd ships as a single program with no Jav… [+3504 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Amazon Web Services unveils all-in-one AWS Amplify instant AI app deployment, launches shared AI agent workspace Kiro Crew",
+      "description": "Amazon Web Services has unveiled innovative tools designed to simplify the creation of AI-driven applications. With AWS Amplify, developers can now deploy their apps with a single command, which features managed hosting, backend services, and authentication c…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-unveils-all-in-one-aws-amplify-instant-ai-app-deployment-launches-shared-ai-agent-workspace-kiro-crew/articleshow/136316563.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136316584/136316584.jpg",
+      "publishedAt": "2026-12-01T06:30:01Z",
+      "content": "Amazon Web Services (AWS) has rolled out two major upgrades aimed at helping developers turn AI-generated code into production-ready applications faster while letting engineering teams collaborate th… [+3606 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "Bernama",
+      "title": "KPKT mohon senjata api untuk pasukan elit Strike SWCorp",
+      "description": "Menterinya Nga Kor Ming berkata ia bagi jamin keselamatan penguat kuasa berdepan ancaman kumpulan kongsi gelap dan sindiket pembuangan sampah haram.",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/01/kpkt-mohon-senjata-api-untuk-pasukan-elit-strike-swcorp",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T05:58:00Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leadchangegroup.com"
+      },
+      "author": "LeadChange Research Team",
+      "title": "Anaplan Integrations: 3 Documented Apps and API Details",
+      "description": "3 Anaplan integrations we document, each from the vendor’s own listing, plus the API and SSO details the vendor documents. Updated Dec 2026.",
+      "url": "https://leadchangegroup.com/software/anaplan/integrations/",
+      "urlToImage": "https://leadchangegroup.com/brand/og-default.png",
+      "publishedAt": "2026-12-01T05:57:52Z",
+      "content": "The 10 apps that workforce planning products document most often, and whether Anaplan documents each.\r\n<ul><li>Ashby · documented by 3 of 4\r\n</li><li>BambooHR · documented by 3 of 4\r\n</li><li>Greenho… [+504 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "火山引擎：推出新一代豆包语音合成模型Seed TTS 3.0",
+      "description": "36氪获悉，火山引擎发文称，今天，我们推出新一代豆包语音合成模型Seed TTS 3.0。围绕语音生成最核心的表现力、还原度与覆盖度，Seed TTS 3.0在情感控制、声音复刻、多语种与方言支持三大能力上全面升级，原生支持80+情感控制标签，提供1000+官方音色，覆盖100+语种与17种中文方言。目前，Seed TTS 3.0已在即梦、剪映、LibTV、TapNow等应用上线，API已通过火山引擎对外开放。无论是有声书、播客、影视配音等内容创作场景，还是voiceAgent、智能客服、数字人等实时交互场景，都…",
+      "url": "https://36kr.com/newsflashes/4093199169733129?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T05:03:32Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "James Peckham",
+      "title": "RuneScape Players Told to Reset Passwords After Security Breach",
+      "description": "The issues affect players of both RuneScape and Old School RuneScape, but the developers say payment details are safe.\nPopular online multiplayer games RuneScape and Old School RuneScape are telling players to change their passwords as soon as possible after …",
+      "url": "https://me.pcmag.com/en/games/38727/runescape-players-told-to-reset-passwords-after-security-breach",
+      "urlToImage": "https://sm.pcmag.com/pcmag_me/news/r/runescape-/runescape-players-told-to-reset-passwords-after-security-bre_89vr.jpg",
+      "publishedAt": "2026-12-01T03:42:40Z",
+      "content": "Popular online multiplayer games RuneScape and Old School RuneScape are telling players to change their passwords as soon as possible after a security breach in which someone gained access to the bac… [+2827 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "400家具身智能公司，集体进入“过日子”时代",
+      "description": "作者 | 邱晓芬\n 编辑 | 袁斯来\n “X总，你要不要买点GPU”。\n 一名具身智能上市公司联创，最近时常收到这些突兀的消息。\n 他们在9月份前顺利上市，是行业里少数账上现金充足的幸运儿。这让他成了下游供应商仓库里滞销GPU的潜在买家。\n 这是个有趣的反差。大量AI公司为了应对不确定的算力局势，想尽办法囤卡。几乎同时，不少具身智能公司正在退掉预定的A、H系列GPU。\n 他们放弃如此珍贵的战略资源，原因很简单：账上没钱了。10月份，硬氪在《对不起，我们不投具身智能了》一文中提到，近期，一级市场、二级市场、技术变革…",
+      "url": "https://36kr.com/p/4093059535897350?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T02:39:14Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "前腾讯地图副总裁创业，融资千万美元：「云图知行」用AI重构千亿级地图，打造中国企业出海空间智能底座 | 水下项目",
+      "description": "当新能源汽车、跨境电商、本地生活平台以前所未有的速度向中东、东南亚和拉美等海外市场扩张时，一个隐秘的痛点逐渐浮出水面：作为数字基础设施的地图与位置服务长期被海外传统图商垄断。高昂的授权费用、迟缓的本地化响应，以及不可控的数据合规风险，正成为中国企业全球化进程中的“卡脖子”环节。\n “过往需要几百亿投入才能做成的全球地图，在AI大模型时代，可能几个亿就能做到。”全球空间智能服务提供商「云图知行（MAPTEC）」创始人兼CEO张凡在接受36氪采访时说道。\n 张凡曾先后在高德地图、腾讯地图担任高管，在地理信息行业有近2…",
+      "url": "https://36kr.com/p/4092074200988289?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T02:19:06Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haskell.org"
+      },
+      "author": null,
+      "title": "GHC Developer Blog: GHC 9.14.2 is now available",
+      "description": "GHC 9.14.2 is now available\nwz1000 - 2026-12-01\n\nThe GHC developers are very pleased to finally announce the release\nof GHC 9.14.2. Binary distributions, source distributions, and\ndocumentation are available at downloads.haskell.org and via\nGHCup.\nGHC 9.14.2 …",
+      "url": "https://www.haskell.org/ghc/blog/20261201-ghc-9.14.2-released.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "content": "wz1000 - 2026-12-01\r\nThe GHC developers are very pleased to finally announce the release\r\nof GHC 9.14.2. Binary distributions, source distributions, and\r\ndocumentation are available at downloads.hask… [+5244 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Javascriptweekly.com"
+      },
+      "author": null,
+      "title": "A month with JavaScript off by default",
+      "description": "<table>\n <tr><td>\n \n <table><tr>\n<td>#​813 — December 1, 2026\r\n</td>\n<td>Read on the Web\r\n</td>\n</tr></table>\n\n<table><tr><td></td></tr></table>\n \n <table><tr><td>JavaScript Weekly\r\n</td></tr></table>\n<table><tr><td>\n \n</td></tr></table>\n\n<table><tr><td>\n \n W…",
+      "url": "https://javascriptweekly.com/issues/813",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "content": "Claude Duet signs in and checks out like a real customer, from its own cloud browser. Fingerprint now detects it. Learn how.\r\nGive your JavaScript toolkit a seasonal power-up! Score DEVcember deals o… [+181 chars]"
+    }
+  ]
+}

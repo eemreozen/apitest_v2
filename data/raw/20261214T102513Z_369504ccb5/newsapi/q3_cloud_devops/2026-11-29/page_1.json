@@ -1,0 +1,110 @@
+{
+  "status": "ok",
+  "totalResults": 8,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "description": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation (TIP) for IAM federation, in addition t…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-for-analytics-and-storage/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:48:00Z",
+      "content": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted … [+2144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "description": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation, in addition to AWS …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted … [+1743 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
+      "description": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resources as code. You can now version, review,…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic… [+1299 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
+      "description": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay, they send buyers to a separate checkou…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "content": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but w… [+1419 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+      "description": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "content": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use … [+1429 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Quicklisp.org"
+      },
+      "author": null,
+      "title": "November 2026 Quicklisp dist update now available",
+      "description": "New projects:<ul><li>0conf — Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. — MIT</li><li>adjuvant — Various utility functions and macros used in several packages. — MIT</li><li>affinity — A higher layer of abstraction over CFFI. — MIT…",
+      "url": "https://blog.quicklisp.org/2026/11/november-2026-quicklisp-dist-update-now.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T14:50:10Z",
+      "content": "New projects:\r\n<ul><li>0conf  Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. MIT</li><li>adjuvant  Various utility functions and macros used in several packages. MIT</li><li>a… [+16669 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
+      "description": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning services and stay up to date in Amazon …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, … [+1748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+      "description": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditions you anticipate, so they can miss creeping latency, errors…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditio… [+1451 chars]"
+    }
+  ]
+}

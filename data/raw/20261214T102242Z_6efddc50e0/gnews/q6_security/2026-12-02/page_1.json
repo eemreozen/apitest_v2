@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 16,
+  "articles": [
+    {
+      "id": "61174efd5a395a93af5041cb070e1237",
+      "title": "NSA urges government adoption of post-quantum cryptography after AI findings",
+      "description": "The NSA has advised rapid transition to post-quantum cryptography, citing undisclosed discoveries by AI companies that could impact the security of current cryptographic systems.",
+      "content": "The NSA is urging those running the government's most sensitive systems to switch to post-quantum cryptography: basically, stronger digital locks that can stand up to future quantum computers.\nThis push follows some discoveries by AI companies that m... [506 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/nsa-urges-government-adoption-of-post-quantum-cryptography-after-ai-findings/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_9891796253076.jpg",
+      "publishedAt": "2026-12-02T23:12:17Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "80becce449d25c9135d8c6f05e78fba5",
+      "title": "Quantum Cryptography After AI Discoveries",
+      "description": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.",
+      "content": "The U.S. National Security Agency on Wednesday called for an immediate acceleration of the country's transition to quantum-resistant cryptography after leading artificial intelligence companies privately disclosed discoveries affecting the security o... [2588 chars]",
+      "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
+      "publishedAt": "2026-12-02T22:16:02Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2a3f20b32641283b06e9bbbd2969e4a4",
+      "title": "NSA urges post-quantum cryptography shift after AI discovery",
+      "description": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security",
+      "content": "The National Security Agency on Wednesday urged businesses to immediately upgrade digital systems to combat emerging artificial intelligence risks following a significant encryption breakthrough.\n\"This threat, alongside the existing concerns about qu... [1030 chars]",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108553257-1795011104926-108553257-1794934447351-gettyimages-2271847749-boivin-notitle260421_npQYY.jpg?v=1795011114&w=1920&h=1080",
+      "publishedAt": "2026-12-02T20:37:27Z",
+      "lang": "en",
+      "source": {
+        "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
+        "name": "CNBC",
+        "url": "https://www.cnbc.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b845b6fccde7ac548e46c67ce33e8ea7",
+      "title": "Bitcoin Legend Adam Back Challenges NSA's Urgent Quantum Warning",
+      "description": "Bitcoin pioneer Adam Back has challenged the NSA's urgent push for quantum-resistant cryptography, warning that some of the proposed safeguards could harbor vulnerabilities of their own.",
+      "content": "Bitcoin OG and Blockstream CEO Adam Back has questioned the recent push by the U.S. National Security Agency (NSA) to accelerate the adoption of post-quantum cryptography (PQC). According to Back, some post-quantum cryptographic algorithms, which are... [3005 chars]",
+      "url": "https://u.today/bitcoin-legend-adam-back-challenges-nsas-urgent-quantum-warning",
+      "image": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2026-12/National_Security_Agency%2C_2013.jpg",
+      "publishedAt": "2026-12-02T19:54:40Z",
+      "lang": "en",
+      "source": {
+        "id": "6330fe7e7b8cfc9b8540c05881fcc289",
+        "name": "U.Today",
+        "url": "https://u.today",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "cfab6eb04b026bb592398ee2f7e0e69e",
+      "title": "Anthropic cryptography advance and post-quantum security",
+      "description": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+      "content": "Artificial intelligence is making rapid mathematical advancements with direct implications for cryptology – the scientific field of securing information – and technologists are warning that businesses need to be updating not just their hardware and s... [4798 chars]",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556475-1795186492969-gettyimages-2305372283-AFP_D8394NG.jpeg?v=1795186549&w=1920&h=1080",
+      "publishedAt": "2026-12-02T19:24:28Z",
+      "lang": "en",
+      "source": {
+        "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
+        "name": "CNBC",
+        "url": "https://www.cnbc.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b1352ebdd65642d82acfaa788e20e3ee",
+      "title": "The NSA wants to speed up the move to “post-quantum cryptography.”",
+      "description": "In June, President Trump signed an executive order to begin transitioning the nation’s most sensitive data and infrastructure to post-quantum cryptography systems. Now the NSA is advising agencies to accelerate the process, saying:\n> Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available.",
+      "content": "T\nQuote\nThe NSA wants to speed up the move to “post-quantum cryptography.”\nIn June, President Trump signed an executive order to begin transitioning the nation’s most sensitive data and infrastructure to post-quantum cryptography systems. Now the NSA... [1185 chars]",
+      "url": "https://www.theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-02T19:01:13Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c0b2ac78285d9a0871fb76bb7f2f2006",
+      "title": "NSA urges organizations to upgrade encryption ahead of quantum threats",
+      "description": "The US National Security Agency (NSA) advises immediate adoption of post-quantum cryptography to protect against future vulnerabilities posed by advances in quantum computing.",
+      "content": "The US National Security Agency (NSA) just dropped an advisory urging organizations to upgrade their digital defenses.\nWhy? Quantum computers could eventually become powerful enough to crack today's standard encryption, which means sensitive informat... [660 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/nsa-urges-organizations-to-upgrade-encryption-ahead-of-quantum-threats/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_10921796237815.jpg",
+      "publishedAt": "2026-12-02T18:57:57Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "c497ecac3e11eb67e866930be4cbb44a",
+      "title": "AI No Immediate Threat To Cryptography",
+      "description": "The White House cyber office, NSA and CISA said AI cryptography discoveries pose no immediate threat as the NSA urged faster post-quantum upgrades.",
+      "content": "Three U.S. security agencies said Wednesday that recent artificial intelligence discoveries affecting some of the cryptography in use today do not pose an immediate threat, while also urging companies and the government to upgrade their systems quick... [3956 chars]",
+      "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/White-House-and-NSA-Say-AI-Isnt-an-Immediate-Threat-to-Cryptography.jpg",
+      "publishedAt": "2026-12-02T17:33:54Z",
+      "lang": "en",
+      "source": {
+        "id": "c7b51016224e0beee4dede7dac97511e",
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0ffc59bdf12309378b4fd9d389eab885",
+      "title": "Justin Drake warns AI could put Zcash cryptography at risk",
+      "description": "Ethereum researcher Justin Drake says AI could threaten cryptography before quantum computers and warns Zcash could face hidden theft if its proofs fail.",
+      "content": "Ethereum Foundation researcher Justin Drake has warned that AI-assisted mathematical breakthroughs could threaten cryptography before quantum computers do, leaving privacy coins such as Zcash exposed to theft that could go unnoticed.\nBankless release... [4164 chars]",
+      "url": "https://crypto.news/justin-drake-ai-cryptography-zcash-risk/",
+      "image": "https://media.crypto.news/2026/07/ai1.webp",
+      "publishedAt": "2026-12-02T16:35:29Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "ea846dd4b2c68e72318794f765d58d10",
+      "title": "6 Astra To Fusion Static Application Security Testing – Outlook Business",
+      "description": "On November 13, Checkmarx announced an integration that brings Checkmarx Fusion SAST findings into OpenAI Daybreak Defense Factory.",
+      "content": "Mountain View, California, United States: Checkmarx, a leader in agentic application security, today announced that OpenAI’s new frontier model, GPT-6 Astra, is now available in Checkmarx Fusion Static Application Security Testing (SAST). It joins a ... [2044 chars]",
+      "url": "https://www.outlookbusiness.com/spotlight/pr-wire/checkmarx-brings-openais-gpt-6-astra-to-fusion-static-application-security-testing",
+      "image": "https://media.assettype.com/outlookbusiness/2026-12-02/79fwpydk/Checkmarx?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-02T12:14:15Z",
+      "lang": "en",
+      "source": {
+        "id": "c0017d351977ceb4ddc2cc7ec633c5cf",
+        "name": "Outlook Business",
+        "url": "https://www.outlookbusiness.com",
+        "country": "in"
+      }
+    }
+  ]
+}

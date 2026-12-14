@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 77,
+  "articles": [
+    {
+      "id": "ed65899664cb82c462233467d0def70d",
+      "title": "Post-quantum cryptography needs collaborative effort beyond government: Jitendra Singh",
+      "description": "India has achieved nearly half the targets under the National Quantum Mission, but needs to step up efforts to develop post-quantum cryptography solutions, Union Minister Jitendra Singh said, calling for greater private sector collaboration in the field.",
+      "content": "India has achieved nearly half the targets under the National Quantum Mission, but needs to step up efforts to develop post-quantum cryptography solutions, Union Minister Jitendra Singh said, calling for greater private sector collaboration in the fi... [2194 chars]",
+      "url": "https://www.devdiscourse.com/article/business/4017669-post-quantum-cryptography-needs-collaborative-effort-beyond-government-jitendra-singh",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/07_12_2026_16_14_58_9805344.jpg&width=920&format=jpeg",
+      "publishedAt": "2026-12-07T10:45:02Z",
+      "lang": "en",
+      "source": {
+        "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+        "name": "Devdiscourse",
+        "url": "https://www.devdiscourse.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9af3fdd9a5d1df238875cc37c9417544",
+      "title": "quantum cryptography needs collaborative effort beyond government: Jitendra Singh",
+      "description": "India has achieved nearly half the targets under the National Quantum Mission, but needs to step up efforts to develop post-quantum cryptography solutions, Union Minister Jitendra Singh said, calling for greater private sector collaboration in the field.",
+      "content": "New Delhi [India], December 7 (ANI): India has achieved nearly half the targets under the National Quantum Mission, but needs to step up efforts to develop post-quantum cryptography solutions, Union Minister Jitendra Singh said, calling for greater p... [2304 chars]",
+      "url": "https://www.tribuneindia.com/news/business/post-quantum-cryptography-needs-collaborative-effort-beyond-government-jitendra-singh/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWVhNmZmNGYwLWYyMmEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-12-07T10:42:29Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "85f3232f259daf4103c8f3211f4ff791",
+      "title": "quantum cryptography needs collaborative effort beyond government: Jitendra Singh",
+      "description": "Post-quantum cryptography needs collaborative effort beyond government: Jitendra Singh - India has achieved nearly half the targets under the National Quantum Mission, but needs to step up efforts to ... Get Latest News on Business only on lokmattimes.com",
+      "content": "India has achieved nearly half the targets under the National Quantum Mission, but needs to step up efforts to develop post-quantum cryptography solutions, Union Minister Jitendra Singh said, calling for greater private sector collaboration in the fi... [2334 chars]",
+      "url": "https://www.lokmattimes.com/business/post-quantum-cryptography-needs-collaborative-effort-beyond-government-jitendra-singh-a001-w01/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261207104025_202612.jpg",
+      "publishedAt": "2026-12-07T10:40:39Z",
+      "lang": "en",
+      "source": {
+        "id": "f2ddccedc9e60d844e7a1045928cad48",
+        "name": "Lokmat Times",
+        "url": "https://www.lokmattimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6bee45e4fb12a5826cfa4d7417cf5bde",
+      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+      "description": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.",
+      "content": "In brief\nThe NSA is considering requiring security clearances for AI industry staff doing sensitive cryptography work, and a first look at significant findings, Reuters reported.\nGoogle, OpenAI and Anthropic have already paused AI-powered cryptograph... [5077 chars]",
+      "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/12/NSA-decrypt-style-gID_7.jpg",
+      "publishedAt": "2026-12-07T10:40:03Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "03740964e82f5a1ad5490cb64cd5a655",
+      "title": "Sam says Uncle Sam wants control over AI cryptography.",
+      "description": "Speaking on The a16z Show, OpenAI CEO Sam Altman said the US government wants oversight on what AI labs are doing in cryptography. It follows reports the NSA is considering sweeping restrictions on AI-powered cryptography work amid growing concern breakthroughs could threaten the encryption that underpins the digital economy.\n[Media: https://www.youtube.com/watch?v=oXqDllZfe5g]",
+      "content": "R\nYoutube\nSam says Uncle Sam wants control over AI cryptography.\nSpeaking on The a16z Show, OpenAI CEO Sam Altman said the US government wants oversight on what AI labs are doing in cryptography. It follows reports the NSA is considering sweeping res... [678 chars]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051124/sam-says-uncle-sam-wants-control-over-ai-cryptography",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-07T10:32:57Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b1f9cb55b704d05dde540e2d6aebbd2d",
+      "title": "Can quantum computers steal your Bitcoin? The cryptography threat explained",
+      "description": "Governments and technology companies are urging a shift to post-quantum cryptography as advances in artificial intelligence and quantum computing raise questions about the security of digital assets and the internet.",
+      "content": "Imagine checking your Bitcoin wallet one morning and discovering that your money has been transferred to an address you do not recognise. You have not shared your password, clicked on a suspicious link or fallen for a phishing scam. Instead, the secu... [11424 chars]",
+      "url": "https://www.firstpost.com/business/bitcoin-quantum-computing-threat-cryptography-ai-post-quantum-security-14065032.html",
+      "image": "https://images.firstpost.com/uploads/2026/12/2026-12-04T200430Z_305710348_RC271PAFAR4K_RTRMADP_3_AI-ENCRYPTION-2026-12-1eefdf1454e72111a84430c7cfedd3b8-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-07T10:19:58Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "fc243722fd55858c4496c14421ea5a3e",
+      "title": "Should governments, not AI companies, decide how to deal with AI's threat to online security?",
+      "description": "OpenAI's Sam Altman says the US government should decide how AI firms handle flaws in cryptography. Anthropic's Dario Amodei backs a global AI pause, but only if China takes part.",
+      "content": "The bosses of the two leading AI companies say some of the biggest decisions on AI risks should not be left to the industry alone.\nOpenAI chief executive Sam Altman says the US government wants to oversee the work that leading artificial intelligence... [4152 chars]",
+      "url": "https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security",
+      "image": "https://images.euronews.com/articles/stories/10/02/33/18/1200x675_cmsv2_cd51c58e-f683-52bf-97ba-8a10095b4178-10023318.jpg",
+      "publishedAt": "2026-12-07T10:10:50Z",
+      "lang": "en",
+      "source": {
+        "id": "3d24c816061d69b2e23b8583aed9b447",
+        "name": "Euronews",
+        "url": "https://www.euronews.com",
+        "country": "fr"
+      }
+    },
+    {
+      "id": "81efd8ae30ab035caa18f320a98d2f5d",
+      "title": "NSA Weighs Restrictions On AI-Powered Cryptography Work",
+      "description": "Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the agency, sources told Reuters.",
+      "content": "LOADINGERROR LOADING\nWASHINGTON, Dec 6 (Reuters) - The U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over t... [6252 chars]",
+      "url": "https://www.huffpost.com/entry/nsa-weighs-restrictions-cryptography-work_n_6b16765de4b0c02cc4eb7dfe",
+      "image": "https://img.huffingtonpost.com/asset/6b16772b180000fb06d9a5e8.jpeg?cache=9t93cWix0C&ops=1200_630",
+      "publishedAt": "2026-12-07T09:11:19Z",
+      "lang": "en",
+      "source": {
+        "id": "e382ce4dfbd3358e338d63782000b7df",
+        "name": "HuffPost",
+        "url": "https://www.huffpost.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a7702d54efed5738517fc7323c6b6b8b",
+      "title": "quantum cryptography, and should you worry? – WTOP News",
+      "description": "On Dec. 2, the National Security Agency issued an urgent warning, telling those responsible for national security systems to accelerate their transition to something called “post-quantum cryptography.”",
+      "content": "Q: What is the post-quantum cryptography that the NSA referred to in its warning?\nA: On Dec. 2, the National Security Agency issued an urgent warning, telling those responsible for national security systems to accelerate their transition to something... [3787 chars]",
+      "url": "https://wtop.com/national/2026/12/data-doctors-what-is-post-quantum-cryptography-and-should-you-worry/",
+      "image": "https://wtop.com/wp-content/uploads/2026/10/GettyImages-2160830106.jpg",
+      "publishedAt": "2026-12-07T09:07:01Z",
+      "lang": "en",
+      "source": {
+        "id": "f0fc90dfc09bbf76d69b287e66a5d09d",
+        "name": "WTOP",
+        "url": "https://wtop.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "623ac59a4bb3e6f7e967038a1eb00d07",
+      "title": "Could AI crack encryption? US NSA weighs security-clearance rules for researchers",
+      "description": "The US NSA is considering strict restrictions on AI-powered cryptography research, including security clearance requirements and greater oversight of code-breaking discoveries.",
+      "content": "The US National Security Agency (NSA) is considering tighter restrictions on AI-powered cryptography research amid growing concerns that advanced artificial intelligence models could identify weaknesses in encryption systems used across the global di... [3741 chars]",
+      "url": "https://www.livemint.com/ai/could-ai-crack-encryption-us-nsa-weighs-security-clearance-rules-for-researchers-11796630883426.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/AI-ENCRYPTION--24_1796631068244_bLsQ_1796631080016_68qd_f4890492-fa43-4722-a5be-7fd0ead6145a_mNet.JPG",
+      "publishedAt": "2026-12-07T08:33:10Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    }
+  ]
+}

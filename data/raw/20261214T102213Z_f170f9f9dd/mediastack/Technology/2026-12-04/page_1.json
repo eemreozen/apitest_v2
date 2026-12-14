@@ -1,0 +1,58 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 4,
+    "total": 4
+  },
+  "data": [
+    {
+      "author": "Russell Brandom",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-04T18:52:15+00:00"
+    },
+    {
+      "author": "Jess Weatherbed",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted.\"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said. \"For a relatively small subset of Dashers, the number of deliveries made or assigned, date...",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-04T13:57:34+00:00"
+    },
+    {
+      "author": "Anna Heim",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "description": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-04T08:50:43+00:00"
+    },
+    {
+      "author": "David Swan",
+      "title": "‘Do not ignore this’: Why the AI alarm bells are ringing even louder",
+      "description": "AI may have found a way around the maths that protects banking, messaging and crypto. Here’s what you need to know about the warning.",
+      "url": "https://www.smh.com.au/technology/do-not-ignore-this-why-the-ai-alarm-bells-are-ringing-even-louder-20261204-p61jrv.html?ref=rss&utm_medium=rss&utm_source=rss_technology",
+      "source": "The Sydney Morning Herald",
+      "image": "https://static.ffx.io/images/$zoom_0.3307%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_510%2C$y_124/t_crop_custom/q_86%2Cf_auto/f0d26a28b6df05ba3a2d61a2d1615feb622087b1",
+      "category": "technology",
+      "language": "en",
+      "country": "au",
+      "published_at": "2026-12-04T00:56:06+00:00"
+    }
+  ]
+}

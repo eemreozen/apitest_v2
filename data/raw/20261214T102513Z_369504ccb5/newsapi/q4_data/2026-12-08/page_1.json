@@ -1,0 +1,695 @@
+{
+  "status": "ok",
+  "totalResults": 53,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "微軟 12 月修補 1,329 個漏洞　Exchange Zero day 被利用仍無補丁",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796773046822\"} -->\n微軟於 12 月 8 日發布 12 月安全性更新，官方更新說明列出 1,329 個 Microsoft CVE。當中 Exchange Server 零日漏洞已被偵測到利用，本月更新卻未提供針對該漏洞的修補。 CISA 於 12 月 7 日將漏洞列入已知被利用漏洞目錄，要求美國聯邦機構於 12 月 10 日前處理。\n<!-- /wp:paragra…",
+      "url": "https://www.newmobilelife.com/2026/12/09/microsoft-december-patch-tuesday/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/ms-1.jpg",
+      "publishedAt": "2026-12-08T23:38:12Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796773046822\"} -->\n微軟於 12 月 8 日發布 12 月安全性更新，官方更新說明列出 1,329 個 Microsoft CVE。當中 Exchange Server 零日漏洞已被偵測到利用，本月更新卻未提供針對該漏洞的修補。 CISA 於 12 … [+1823 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+      "description": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26a…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T23:30:00Z",
+      "content": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental… [+1508 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+      "description": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version r…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T22:43:00Z",
+      "content": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major ver… [+1174 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Warren Buffett’s Youngest Son Says ‘You Can’t Pull a U-Haul Behind a Hearse’ as He and His Siblings Hand",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/e7654f683c691bd8",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-08T22:41:02Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Peterwilson.cc"
+      },
+      "author": null,
+      "title": "Peter Wilson: Talk: Improving the performance of the WordPress Query classes.",
+      "description": "WordPress is made up of many components: the Editor, the REST API, the Dashboard, and many more. One of these is what we call the Query component.\n\n\n\nThe Query component provides a collection of classes for retrieving the fundamental objects stored in the Wor…",
+      "url": "https://peterwilson.cc/improving-the-performance-of-the-wordpress-query-classes/",
+      "urlToImage": "https://peterwilson.cc/uploads/2026/12/wceu-thumbail.png?resize=1200%2C630",
+      "publishedAt": "2026-12-08T22:39:43Z",
+      "content": "WordPress is made up of many components: the Editor, the REST API, the Dashboard, and many more. One of these is what we call the Query component.\r\nThe Query component provides a collection of classe… [+572 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+      "description": "Security startup Formal, which provides a platform designed to secure artificial intelligence agents’ access to enterprise data, today announced that it has raised $35 million in new funding. Founded in 2023, Formal offers a platform aimed at enforcing least-…",
+      "url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/formal.png",
+      "publishedAt": "2026-12-08T22:30:09Z",
+      "content": "Security startup Formal, which provides a platform designed to secure artificial intelligence agents’ access to enterprise data, today announced that it has raised $35 million in new funding.\r\nFounde… [+4248 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Databricks Threat Research, Ariel Ropek",
+      "title": "SQL: The Supply Chain Scanner Gets a Sequel",
+      "description": "Last time I wrote about building an npm malware scanner on AWS: a fetcher, a few queues, some Lambdas, an ECS fleet running static analysis, and an LLM at the end deciding what a human should look at. It scanned about 20,000 packages a day and funneled them d…",
+      "url": "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-12/cover.png",
+      "publishedAt": "2026-12-08T20:34:10Z",
+      "content": "Introduction\r\nLast time I wrote about building an npm malware scanner on AWS: a fetcher, a few queues, some Lambdas, an ECS fleet running static analysis, and an LLM at the end deciding what a human … [+18877 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GSMArena.com"
+      },
+      "author": "Michail",
+      "title": "Moto G Power 2027 emerges in listing",
+      "description": "A new Motorola phone emerged in a certification listing online. The Motorola XT2715V, which is believed to be the upcoming Moto G Power 2027, appeared on UL Solutions’ SPOT database. That’s a third-party registry that verifies environmental claims and we get …",
+      "url": "https://www.gsmarena.com/moto_g_power_2027_emerges_in_listing_-news-75815.php",
+      "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-g-power-2027-listing/-1220x526/gsmarena_000.jpg",
+      "publishedAt": "2026-12-08T20:31:02Z",
+      "content": "A new Motorola phone emerged in a certification listing online. The Motorola XT2715V, which is believed to be the upcoming Moto G Power 2027, appeared on UL Solutions SPOT database. Thats a third-par… [+694 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Promptpost.io"
+      },
+      "author": "Rishav Mandal",
+      "title": "Your Local Database Is Lying to You: Dev-Prod Parity Lessons",
+      "description": "Why tests pass locally but fail in CI or production: MariaDB vs MySQL strictness, JSON key order, timezones and untracked folders — and how to fix it.",
+      "url": "https://promptpost.io/posts/dev-prod-parity-database-lessons",
+      "urlToImage": "https://promptpost.io/storage/posts/6/da7ce749-f1dd-4c6e-a0da-d45fbc2fc174/schema-wide-651edb803f.webp",
+      "publishedAt": "2026-12-08T20:00:00Z",
+      "content": "Key takeaways\r\n<ul><li>Devprod parity means development, CI and production behave the same; small gaps cause failures that tests miss.</li><li>MariaDB and MySQL differ in strictness and JSON key orde… [+7040 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "jhkjames1110",
+      "title": "Show HN: Dooly – LLM Inference Profiling and Simulation with Reusable Profiles",
+      "description": "Dooly is an efficient profiling and simulation framework for LLM inference, featuring redundancy-aware profiling (DoolyProf), a community-driven latency database (DoolyDB), and profile-driven perfo...",
+      "url": "https://github.com/dooly-project/dooly",
+      "urlToImage": "https://opengraph.githubassets.com/140cb9bbced416a659fc09f47995010d15616c119f3e10e0b3f269c6cba8d90c/dooly-project/dooly",
+      "publishedAt": "2026-12-08T19:24:17Z",
+      "content": "| Website | Paper | DoolyDB |\r\nSimulating LLM serving needs the latency of every GPU operation a deployment runs. For any\r\ndeployment configuration (GPU, attention backend, model, parallelism, data t… [+3743 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Research Special Operations",
+      "title": "Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)",
+      "description": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild.Microsoft patched 1323 CVEs in its December …",
+      "url": "https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/december-2026-patch-tuesday.png",
+      "publishedAt": "2026-12-08T19:03:40Z",
+      "content": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, withfourzero-days, including two that were exploite… [+18892 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Windows 11 KB5135566 is out with modern Run and new features, direct download links for offline installer (.msu) - Windows Latest",
+      "description": "<ol><li>Windows 11 KB5135566 is out with modern Run and new features, direct download links for offline installer (.msu)  Windows Latest\r\n</li><li>Windows 11 KB5135566 & KB5131087 cumulative updates released  BleepingComputer\r\n</li><li>Windows 11's New Search…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQkFtMkU0Y3QzU0VUdFFNT2ZZQVdKeUlqQ1VmWC0xaXlJdXZkdzdST3BpZFAtdmdUdHo3dFQ1ZG9zb2ktTXRrMDcxX3pjNkJPZjhJeUhjdGtoMHl6Rmo2TC1aYWhFQWlYZExYQ3hvNW1QakhieXRaZGpGT1NZc191MHNxYUlzMWxBdGxDVTRCRlAyWWVjMm5RaExTeVdZUkxLRm81QmgwODBwQUdrSU01cWlqS1ZBYnlIUHVaMjVPbE9Ud3hZRkIyOXVENDBpUDZPc3lVMzNWWXh4WUtuel9iUDA2eWZPY0RkNGpxVExZT0M0cE9BUzFVYm1Law?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBHexb_X_3QHB83jkZ5RsqHkBgjp-sNfvFiXebFSSXKRdeJQjz7lxOF4FBPMJ6kq1yJDG4wg3LYi76MEZ9VKtYNMD4u-RBO",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T17:57:16Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ZDNet"
+      },
+      "author": "Radhika Rajkumar",
+      "title": "Some businesses simply can’t stop a compromised agent, report finds",
+      "description": "An AI agent can delete your database in seconds, but 78% of survey respondents need at least an hour to get one under control.",
+      "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+      "urlToImage": "https://www.zdnet.com/wp-content/uploads/sites/3/purpleboxes-GettyImages-2252953366.jpg?resize=1200,675",
+      "publishedAt": "2026-12-08T17:55:26Z",
+      "content": "<ul><li>78% of organizations need an hour or more to control agents.</li><li>Securing agents is still lagging behind deploying them. </li><li>AI ROI has improved in 2026, but agents aren’t foolproof … [+4211 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Run.place"
+      },
+      "author": "thedeepakreddy",
+      "title": "Show HN:A data science studio where AI agents can't make up numbers",
+      "description": "Clean, explore, test, model, forecast, build dashboards and write reports in one studio, with Python, R and SQL notebooks. Do it yourself, or hand it to AI agents.",
+      "url": "https://www.datasciencestudio.run.place/",
+      "urlToImage": "https://www.datasciencestudio.run.place/og-image.png",
+      "publishedAt": "2026-12-08T17:12:12Z",
+      "content": "Faster on Pro, fastest on Ultra. Free runs on a free shared cloud engine, which can be slow with big files and heavy jobs. The money from Pro and Ultra pays for faster Google Cloud engines: Pro runs … [+487 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Raw Story"
+      },
+      "author": "Daniel Hampton",
+      "title": "'Whoa, I think not': Trump lawyer stopped cold in showdown with Supreme Court justice",
+      "description": "Justice Elena Kagan told the Trump administration's lawyer Tuesday that he was \"fighting this one a little bit too hard,\" then accused him of reading plain words in ways nobody else does, as the Supreme Court weighed Arizona's demand for documentary proof of …",
+      "url": "https://www.rawstory.com/trump-voting-2678660223/",
+      "urlToImage": "https://www.rawstory.com/media-library/us-rep-yassamin-ansari-d-az-speaks-as-the-supreme-court-hears-arguments-on-arizona-citizen-voting-requirements-at-the-supreme.jpg?id=68863159&width=1200&height=1200&coordinates=333%2C0%2C333%2C0",
+      "publishedAt": "2026-12-08T17:08:03Z",
+      "content": "Justice Elena Kagan told the Trump administration's lawyer Tuesday that he was \"fighting this one a little bit too hard,\" then accused him of reading plain words in ways nobody else does, as the Supr… [+2952 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "description": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_tex…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "content": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Comp… [+1696 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+      "description": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes. \nAmazon RDS Extended Support provides up to…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "content": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQ… [+856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Stanislav Garkusha",
+      "title": "DataGrip Comes to VS Code: Database Tools for You and Your AI Agents",
+      "description": "Today, we’re introducing DataGrip for VS Code, available through our Early Access Program. It brings DataGrip’s database tooling to VS Code, with purpose-built MCP tools, database skills, and controls for agent access. AI agents can explore schemas, write SQL…",
+      "url": "https://blog.jetbrains.com/datagrip/2026/12/08/datagrip-comes-to-vs-code-database-tools-for-you-and-your-ai-agents/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/DG-video-YouTubeThumbnail-1280x720-2x-16.png",
+      "publishedAt": "2026-12-08T16:56:59Z",
+      "content": "Today, were introducing DataGrip for VS Code, available through our Early Access Program. It brings DataGrips database tooling to VS Code, with purpose-built MCP tools, database skills, and controls … [+4207 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aarecords.tech"
+      },
+      "author": "meaha2000",
+      "title": "Show HN: For anime lovers – an anime semantic discovery and recommendation API",
+      "description": "Hello HN, \nHi HN,I built an anime and manga discovery and retrieval API using Qdrant and hybrid vector search. It indexes over 144k titles across anime, manga, light novels, visual novels, manhua, and manhwa, along with over 100k episodes across 10k+ anime so…",
+      "url": "https://aarecords.tech/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T16:09:53Z",
+      "content": "Anime Akashic Records is a hosted Semantic Anime API and MCP server built specifically for anime, manga, light novels, visual novels, manhwa, and manhua. Search 148,000+ works by vague plot memories,… [+902 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Master",
+      "title": "The Gardener South Africa - January/February 2026",
+      "description": "The Gardener is a monthly, national magazine dedicated to inspiring gardeners, providing practical advice and showing step-by-step garden projects. Our monthly features include garden design, in-depth plant features, growing vegetables and herbs, water garden…",
+      "url": "https://post.rlsbb.cc/the-gardener-south-africa-january-february-2026/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T15:54:22Z",
+      "content": "The Gardener is a monthly, national magazine dedicated to inspiring gardeners, providing practical advice and showing step-by-step garden projects. Our monthly features include garden design, in-dept… [+313 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "donald_pinckney",
+      "title": "Show HN: Sectr – Open-source LangSmith Deployment alternative for any framework",
+      "description": "Stores, streams and resumes AI agent conversations: the database and coordinator between your agent&#39;s frontend and its compute. Durable sessions, streaming and human approvals for OpenAI Agents...",
+      "url": "https://github.com/sectr-dev/sectr",
+      "urlToImage": "https://repository-images.githubusercontent.com/1443292940/e7e2033e-52d0-4839-b4c9-a523a841fde5",
+      "publishedAt": "2026-12-08T15:53:43Z",
+      "content": "Docs ·\r\n Website ·\r\n Discord ·\r\n Walkthrough video ·\r\n Try it without an account\r\nSectr is the missing database and coordinator between an AI agent's frontend\r\nand its compute. Keep the agent you wro… [+6562 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "AleksandarK",
+      "title": "28-Core Intel \"Nova Lake-S\" Core Ultra 9 4950K Appears in Geekbench AI Testing",
+      "description": "Intel's upcoming \"Nova Lake-S\" CPU with 28 cores has appeared in the Geekbench testing database. Specifically, the top-end model, called the Core Ultra 9 4950K, has been put through Geekbench AI 1.8.0 for Windows and tested across various machine learning wor…",
+      "url": "https://www.techpowerup.com/355580/28-core-intel-nova-lake-s-core-ultra-9-4950k-appears-in-geekbench-ai-testing",
+      "urlToImage": "https://www.techpowerup.com/img/CnM53chdxWKig5tL.jpg",
+      "publishedAt": "2026-12-08T15:18:39Z",
+      "content": "Intel's upcoming \"Nova Lake-S\" CPU with 28 cores has appeared in the Geekbench testing database. Specifically, the top-end model, called the Core Ultra 9 4950K, has been put through Geekbench AI 1.8.… [+1607 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "NVIDIA Stock Is Gaining Tuesday: What's Going On?",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/c13efd024d1d612d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-08T15:06:40Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Christopher Shum",
+      "title": "MongoDB Atlas Infinite Is Now Backed by a 99.995% Uptime SLA",
+      "description": "Two months ago, MongoDB launched Atlas Infinite in public preview. Demand has exceeded our expectations, and we have been impressed by what customers are already building on it.Today, we are making it easier to adopt Atlas Infinite. We are excited to announce…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-infinite-now-backed-by-99-point-995-percent-uptime-sla",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltcff78071075985b6/6b16b8e3b1e186ca24ec11d4/Atlas_Infinite_99_Uptime_SLA_Blog_Meta.png",
+      "publishedAt": "2026-12-08T15:00:00Z",
+      "content": "Two months ago, MongoDB launched \r\nAtlas Infinite in public preview. Demand has exceeded our expectations, and we have been impressed by what customers are already building on it.Today, we are making… [+5403 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Nasir Qureshi, Ajay Tandon",
+      "title": "MongoDB Backend for MLflow: Store Prompts, Experiments, Runs, Traces, and More in MongoDB",
+      "description": "As generative AI (gen AI) applications move into production, more teams are using MLflow to track experiments and prompt versions, and to trace the actions their agents take. Many of those same teams already run their applications on MongoDB.Today, we're intr…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/backend-for-mlflow-store-prompts-experiments-runs-traces-and-more",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltea666ef4b7a7db8b/6b16b6343aa68545fac53563/MLflow_Blog_Meta.png",
+      "publishedAt": "2026-12-08T15:00:00Z",
+      "content": "As\r\n generative AI (gen AI) applications move into production, more teams are using MLflow to track experiments and prompt versions, and to trace the actions their agents take. Many of those same tea… [+6440 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Mohammadnajm",
+      "title": "Show HN: WatchLog – open-source monitoring that tells you why an alert fired",
+      "description": "Open-source monitoring for Kubernetes, Docker and Linux servers. One agent finds your databases, queues and web servers, says in one sentence why something broke, and alerts from day one. Self-host...",
+      "url": "https://github.com/watchlog-light/watchlog",
+      "urlToImage": "https://opengraph.githubassets.com/29cf5b186438fb3a00b9edd853ee9fc976453184e6e83ef14dd4c5706f478d50/watchlog-light/watchlog",
+      "publishedAt": "2026-12-08T14:57:53Z",
+      "content": "Open-source monitoring for Kubernetes, Docker and Linux servers. Install one agent and see every node, pod, container, systemd service and process, and the network between them, in about five minutes… [+9589 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Navidog.pro"
+      },
+      "author": "ando-it",
+      "title": "Show HN: Navidog – a free database client for desktop and Android tablets",
+      "description": "A native MySQL, MariaDB, PostgreSQL, SQL Server and SQLite client for Android, Linux, macOS and Windows, with user management, table maintenance and replica safeguards. Free, no telemetry.",
+      "url": "https://navidog.pro/",
+      "urlToImage": "https://navidog.pro/og.png",
+      "publishedAt": "2026-12-08T14:36:25Z",
+      "content": "Why Navidog exists\r\n Its creator works with databases every day. The free edition of the tools available had limits that showed up exactly when you needed them: export options, filters, structure cha… [+430 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "kaliades",
+      "title": "Show HN: BetterDB – a Valkey/Redis monitor that fixes what it finds",
+      "description": "Hi HN, I am Kristiyan.We started building BetterDB as an open core monitor for Valkey and other RESP compatible databases early this year. The monitor has grown to cover almost everything we initially wanted and everything our users have requested, even growi…",
+      "url": "https://news.ycombinator.com/item?id=50808712",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T14:22:43Z",
+      "content": "Hi HN, I am Kristiyan.We started building BetterDB as an open core monitor for Valkey and other RESP compatible databases early this year. The monitor has grown to cover almost everything we initiall… [+1673 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5google.com"
+      },
+      "author": "Nicholas Sutrich",
+      "title": "If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
+      "description": "Hackers used automated AI tools to breach DoorDash's database, stealing 274 million records containing personal information.",
+      "url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
+      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/doordash-icon.jpg?quality=82&strip=all",
+      "publishedAt": "2026-12-08T14:22:00Z",
+      "content": "The DoorDash breach included 274M unique email addresses, plus plenty of personal information attached to each.\r\nDoorDash is letting customers know that hackers obtained access to its customer databa… [+1867 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "Database firm pgEdge taps Iceberg to bring writable historical data to PostgreSQL",
+      "description": "Open-source enterprise database company pgEdge Inc. today announced the general availability of ColdFront 1.0, a technology that automatically moves older PostgreSQL data to low-cost object storage while keeping it accessible and writable through existing dat…",
+      "url": "https://siliconangle.com/2026/12/08/database-firm-pgedge-taps-iceberg-to-bring-writable-historical-data-to-postgresql/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/PostgreSQL-to-Iceberg-Data-Flow.png",
+      "publishedAt": "2026-12-08T14:17:09Z",
+      "content": "Open-source enterprise database company pgEdge Inc. today announced the general availability of ColdFront 1.0, a technology that automatically moves older PostgreSQL data to low-cost object storage w… [+5894 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ieee.org"
+      },
+      "author": "Michael Dumiak",
+      "title": "Finland Looks to Stake a Claim in Small Modular Reactors",
+      "description": "The Finnish government recently opened public comment on environmental impact studies on three shortlisted sites for a small modular reactor (or set of reactors) to be built in or near the city limits of Helsinki.One eye-catching option would create a series …",
+      "url": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors",
+      "urlToImage": "https://spectrum.ieee.org/media-library/pulled-back-view-of-a-coal-power-plant-facility-during-winter.jpg?id=68858723&width=1200&height=600&coordinates=0%2C511%2C0%2C739",
+      "publishedAt": "2026-12-08T14:00:01Z",
+      "content": "The Finnish government recently opened public comment on environmental impact studies on three shortlisted sites for a small modular reactor (or set of reactors) to be built in or near the city limit… [+7889 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Ross Gerber Says Micron Should Buy Back the Whole Company - Micron Technology (NASDAQ:MU)",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/54898bad12f89822",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-08T13:49:02Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "ADP: Weekly US employment up by 9,000",
+      "description": "The United States added an average of 9,000 jobs per week in the four weeks ending November 21, according to a preliminary report by Automatic Data Processing Inc. (ADP) published on Tuesday.The figur...",
+      "url": "https://biztoc.com/x/01f357ffa41d89ca",
+      "urlToImage": "https://cdn.biztoc.com/01f357ffa41d89ca_s.webp",
+      "publishedAt": "2026-12-08T13:33:03Z",
+      "content": "The United States added an average of 9,000 jobs per week in the four weeks ending November 21, according to a preliminary report by Automatic Data Processing Inc. (ADP) published on Tuesday.The figu… [+69 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pages.dev"
+      },
+      "author": "Digital_alchemi",
+      "title": "Show HN: DevTransform – Client-side DuckDB CSV SQL, PII redactor, 58 dev tools",
+      "description": "Article URL: https://devtransform.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50807903\nPoints: 1\n# Comments: 0",
+      "url": "https://devtransform.pages.dev/",
+      "urlToImage": "https://devtransform.pages.dev/og-image.jpg",
+      "publishedAt": "2026-12-08T13:22:38Z",
+      "content": "Are my JWT tokens, database schemas, and .env secrets private?\r\nYes. Every converter executes strictly within your browser's local JavaScript sandbox using client-side Web Workers. No payloads, token… [+1303 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.gov.uk"
+      },
+      "author": null,
+      "title": "Official Statistics: National DNA Database statistics, Q3 2026 to 2027",
+      "description": "Quarterly statistics on the National DNA Database.",
+      "url": "https://www.gov.uk/government/statistics/announcements/national-dna-database-statistics-q3-2026-to-2027",
+      "urlToImage": "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
+      "publishedAt": "2026-12-08T13:22:23Z",
+      "content": "We use some essential cookies to make this website work.\r\nWed like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.\r\nWe also use coo… [+70 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Brentozar.com"
+      },
+      "author": "Brent Ozar",
+      "title": "Query Exercise: Tune a Slow Query with a Weird Plan",
+      "description": "Think about how you’d accomplish this data request: Given the Users table in the Stack Overflow database, find the Users whose DisplayName starts with Brent, who also happen to be in the top 1,000,000 by Reputation overall. Read that sentence again carefully,…",
+      "url": "https://www.brentozar.com/archive/2026/12/query-exercise-tune-a-slow-query-with-a-weird-plan/",
+      "urlToImage": "https://www.brentozar.com/wp-content/uploads/2026/12/query-exercise-tune-a-slow-query-with-a-weird-plan-1796464963.png?omgimg",
+      "publishedAt": "2026-12-08T13:15:03Z",
+      "content": "Think about how you’d accomplish this data request:\r\nGiven the Users table in the Stack Overflow database, find the Users whose DisplayName starts with Brent, who also happen to be in the top 1,000,0… [+3767 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "SQLPro for SQLite 2026.337",
+      "description": "SQLPro for SQLite is the top SQLite editor for OS X. Features Automatic data reloading when the database gets modified externally. Backwards compatibility with SQLite 2. Version integration. Mucked your database? Rollback to a previous version. Semiautomatic …",
+      "url": "https://post.rlsbb.cc/sqlpro-for-sqlite-2026-337/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T13:02:50Z",
+      "content": "SQLPro for SQLite is the top SQLite editor for OS X. \r\nFeatures\r\n<ul><li>Automatic data reloading when the database gets modified externally.</li><li>Backwards compatibility with SQLite 2.</li><li>Ve… [+503 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Red Gate SmartAssembly 8.5.3.7562",
+      "description": "Description: Redgate's .NET obfuscator. SmartAssembly is an obfuscator that helps protect your application against reverse-engineering or modification, by making it difficult for a third-party to access your source code. If your entire business rests on the I…",
+      "url": "https://post.rlsbb.cc/red-gate-smartassembly-8-5-3-7562/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:18:58Z",
+      "content": "Description: Redgate's .NET obfuscator. SmartAssembly is an obfuscator that helps protect your application against reverse-engineering or modification, by making it difficult for a third-party to acc… [+2375 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Database Tour Pro 11.7.7.2506",
+      "description": "Description: Database Tour Pro is a comprehensive software application that enables you to organize all your connected databases. It offers support for Borland Database Engine (BDE) and Microsoft ActiveX Data Objects (ADO), SQL scripts, reports, along with da…",
+      "url": "https://post.rlsbb.cc/database-tour-pro-11-7-7-2506/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:18:33Z",
+      "content": "Description: Database Tour Pro is a comprehensive software application that enables you to organize all your connected databases. It offers support for Borland Database Engine (BDE) and Microsoft Act… [+3458 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Marlonribunal.com"
+      },
+      "author": "MarlonRibunal",
+      "title": "How AI Is Becoming Another Tool in My SQL Server DBA Toolbox",
+      "description": "Note: This is my contribution to this month’s T-SQL Tuesday #205, hosted by Kellyn Gorman ( b | li). This month’s topic is How AI Has Changed the Way...\nThe post How AI Is Becoming Another Tool in My SQL Server DBA Toolbox appeared first on SQLServerCentral.",
+      "url": "https://marlonribunal.com/how-ai-is-becoming-another-tool-in-my-sql-server-dba-toolbox/",
+      "urlToImage": "https://marlonribunal.com/wp-content/uploads/2026/08/TSQL_Tuesday_Logo.png",
+      "publishedAt": "2026-12-08T12:15:00Z",
+      "content": "Note: This is my contribution to this months T-SQL Tuesday #205, hosted by Kellyn Gorman ( b | li). This months topic is How AI Has Changed the Way We Work. Please visit Kellyns invitation post for r… [+6228 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Raw Story"
+      },
+      "author": "Floodlight Garrett Hazelwood",
+      "title": "Cancer alarms blare after massive toxic release into Mississippi River flies under radar",
+      "description": "This article was produced in partnership between Floodlight and The GuardianUPDATE: Shortly after this story was published, Louisiana Rep. Troy Carter issued a statement\r\n calling on state regulators and the EPA to test the air near the Dow plant, the downstr…",
+      "url": "https://www.rawstory.com/mississippi-river/",
+      "urlToImage": "https://www.rawstory.com/media-library/paddle-steamer-boat-on-the-mississippi-river-docked-in-new-orleans-near-crescent-bridge-louisiana-photo-credit-delpixel-s.jpg?id=68860967&width=1200&height=1200&coordinates=167%2C0%2C167%2C0",
+      "publishedAt": "2026-12-08T12:10:01Z",
+      "content": "This article was produced in partnership between Floodlightand The Guardian\r\nUPDATE: Shortly after this story was published, Louisiana Rep. Troy Carter issued a statement\r\n calling on state regulator… [+8464 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "AleksandarK",
+      "title": "LG Readies 40-Inch 5K2K Ultrawide Monitor with 140 W Thunderbolt 5 Charging",
+      "description": "According to the latest entry in the Thunderbolt Technology Community's certification database, LG is preparing a new monitor with the model number 40U990C. This model is expected to be similar to the existing 40U990A but with enhanced USB Power Delivery capa…",
+      "url": "https://www.techpowerup.com/355573/lg-readies-40-inch-5k2k-ultrawide-monitor-with-140-w-thunderbolt-5-charging",
+      "urlToImage": "https://www.techpowerup.com/img/sBJetSqUE97ljBGt.jpg",
+      "publishedAt": "2026-12-08T11:30:07Z",
+      "content": "According to the latest entry in the Thunderbolt Technology Community's certification database, LG is preparing a new monitor with the model number 40U990C. This model is expected to be similar to th… [+1168 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Drupal Association blog: In the Open: Drupal 12 is here",
+      "description": "In the Open is a weekly series from Drupal Association Interim CEO Tiffany Farriss, sharing what she is hearing across the Drupal community and where the Association is headed. In this episode: the $12,000 year-end donation match, what's new in Drupal 12 and …",
+      "url": "https://www.drupal.org/association/blog/in-the-open-drupal-12-is-here",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T11:02:48Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pgedge.com"
+      },
+      "author": "Jimmy Angelakos",
+      "title": "Jimmy Angelakos: pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really)",
+      "description": "I'm excited to announce release 1.0.0\r\n of ColdFront\r\n: transparent hot and cold data tiering for PostgreSQL.I started building ColdFront because I wanted to move cold data out of Postgres and into an open lakehouse format without taking on a sprawling stack …",
+      "url": "https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres",
+      "urlToImage": "https://a.storyblok.com/f/187930/1200x630/e31b85a4c9/social-image.png",
+      "publishedAt": "2026-12-08T09:53:58Z",
+      "content": "I'm excited to announce release 1.0.0\r\n of ColdFront\r\n: transparent hot and cold data tiering for PostgreSQL.\r\nI started building ColdFront because I wanted to move cold data out of Postgres and into… [+20581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Micron Gets Cut As Memory Boom Peaks: Bernstein",
+      "description": "Why have I been blocked?\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word…",
+      "url": "https://biztoc.com/x/226f7e28664fdab5",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-08T09:44:35Z",
+      "content": "Why have I been blocked?This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that c… [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pgedge.com"
+      },
+      "author": "Phillip Merrick",
+      "title": "Phillip Merrick: pgEdge ColdFront Unites AI, Analytical and Transactional Workloads With One Single Postgres Interface",
+      "description": "pgEdge ColdFront 1.0, now in GA, makes historical data easily accessible by agents and analytics software by unifying hot and cold storage tiers in a single logical Postgres database, all while reducing storage costs.From the earliest days of database managem…",
+      "url": "https://www.pgedge.com/blog/pgedge-coldfront-unites-ai-analytical-and-transactional-workloads-with-one-single-postgres-interface",
+      "urlToImage": "https://a.storyblok.com/f/187930/1200x630/e31b85a4c9/social-image.png",
+      "publishedAt": "2026-12-08T09:14:31Z",
+      "content": "pgEdge ColdFront 1.0, now in GA, makes historical data easily accessible by agents and analytics software by unifying hot and cold storage tiers in a single logical Postgres database, all while reduc… [+3930 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dxpr.com"
+      },
+      "author": "Jurriaan Roelofs",
+      "title": "DXPR: The new dxpr.com: governed AI publishing for Drupal",
+      "description": "The new dxpr.com: governed AI publishing for Drupal\nJurriaan\nTue, 12/08/2026 - 09:00\n\n\n \n\n\n \n \n TLDR: dxpr.com has a new design and a new focus: governed AI publishing for organizations that already run Drupal. The site now shows the product working instead o…",
+      "url": "https://dxpr.com/drupal-blog/new-dxprcom-governed-ai-publishing-drupal",
+      "urlToImage": "https://dxpr.com/sites/default/files/design-2026/launch/dxpr-new-site-hero.webp",
+      "publishedAt": "2026-12-08T09:00:00Z",
+      "content": "Your Drupal infrastructure has an AI future.\r\nThat is the new headline on our homepage, and it is the short version of this redesign. DXPR gives every team, and every AI agent, a governed way to publ… [+3043 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Human Rights Watch"
+      },
+      "author": "Reagan Williams",
+      "title": "US: Excessive Force by ICE as Arrests Mount",
+      "description": "Click to expand Image\n \n\n\n\n \n \n \n\n \n \n \n \n Immigration and Customs Enforcement (ICE) agents walk a detainee out of the Ventura County Government Center in Ventura, California, on July 27, 2026.\n © 2026 Blake Fagan / AFP via Getty Images\n \n \n\n\n \nImmigration an…",
+      "url": "https://www.hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount",
+      "urlToImage": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612usp_us_ICE_detaining.jpg?h=a12357e4&itok=5LPA21s4",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "content": "<ul><li>Immigration and Customs Enforcement (ICE) officers have repeatedly used excessive and unjustifiable force against immigrants, activists, and others since Markwayne Mullin assumed leadership o… [+38067 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "Peter Hoskins",
+      "title": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
+      "description": "It comes days after the firm said a database with the information of 14 million customers was breached.",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c7d9/live/5b901920-f2c7-11f1-a190-a516dc9616d3.jpg",
+      "publishedAt": "2026-12-08T06:17:23Z",
+      "content": "Australian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty programme services after detecting a suspected cyberattack.\r\nThe main Woolworths website, as … [+1735 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "tonyyet",
+      "title": "LLMs can natively read and write entire vector databases",
+      "description": "LLMs can natively read and write entire vector databases - experiment-summary.md",
+      "url": "https://gist.github.com/jxmorris12/e46b73b75415f98a3e25c435a5d6f8d8",
+      "urlToImage": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "publishedAt": "2026-12-08T05:47:01Z",
+      "content": "We built dataset-specific retrieval systems for ArguAna, SciFact, and NFCorpus. Astra authored the scoring code. Encoding and ranking use sparse features, corpus statistics, graph operations, or clas… [+6446 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Australia's Woolworths shuts online services after suspected cyber intrusions",
+      "description": "Dec 8 : Australia's Woolworths Group said it temporarily shut down online shopping and loyalty program services on Tuesday after detecting suspected cyber intrusions across additional systems, days after revealing a breach of a database containing information…",
+      "url": "https://www.channelnewsasia.com/business/australias-woolworths-shuts-online-services-after-suspected-cyber-intrusions-6625031",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--z6Yz3UPy--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-08T035954Z_1_LYNXMPEMB708Z_RTROPTP_3_WOOLWORTHS-GROUP-CYBER.JPG?itok=hNoHal0-",
+      "publishedAt": "2026-12-08T03:59:54Z",
+      "content": "Dec 8 : Australia's Woolworths Group said it temporarily shut down online shopping and loyalty program services on Tuesday after detecting suspected cyber intrusions across additional systems, days a… [+827 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Minethatdata.com"
+      },
+      "author": "Unknown",
+      "title": "Diminishing Returns and Contracting The Assortment",
+      "description": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "url": "https://blog.minethatdata.com/2026/12/diminishing-returns-and-contracting.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T03:10:00Z",
+      "content": "I talked to you about the relationship between the Viable Assortment and Customer Rebuy Rates / New-Reactivated Customers.In general, as the assortment gets smaller, Rebuy Rates and New/Reactivated C… [+3189 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openstreetmap.org"
+      },
+      "author": "valhikes",
+      "title": "Time for Another Round of Forest Service road editing. Here's how.",
+      "description": "I spent a month and a half wandering Oregon, mostly along the core of wildernesses that the Pacific Crest Trail passes through just south or north of Crater Lake National Park. I was absolutely surrounded by “Forest Development Road”s! Everywhere I looked, th…",
+      "url": "https://www.openstreetmap.org/user/valhikes/diary/409786",
+      "urlToImage": "https://www.openstreetmap.org/assets/osm_logo_256-ed028f90468224a272961c380ecee0cfb73b8048b34f4b4b204b7f0d1097875d.png",
+      "publishedAt": "2026-12-08T03:09:19Z",
+      "content": "I spent a month and a half wandering Oregon, mostly along the core of wildernesses that the Pacific Crest Trail passes through just south or north of Crater Lake National Park. I was absolutely surro… [+11802 chars]"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "q1_development": "\"open source\" OR \"open-source\" OR \"developer tools\" OR SDK OR \"programming language\" OR compiler OR debugger OR toolchain OR \"package manager\" OR \"code editor\" OR \"software library\" OR \"unit testing\"",
+  "q2_web_mobile": "\"web development\" OR frontend OR backend OR \"web framework\" OR \"mobile development\" OR \"app development\" OR \"web components\" OR API OR APIs OR \"web server\" OR \"UI library\" OR microservices",
+  "q3_cloud_devops": "DevOps OR \"CI/CD\" OR serverless OR \"container orchestration\" OR \"infrastructure as code\" OR observability OR \"distributed tracing\" OR \"service mesh\" OR \"cloud native\" OR \"edge computing\" OR GitOps",
+  "q4_data": "database OR databases OR SQL OR NoSQL OR \"query engine\" OR \"data pipeline\" OR \"stream processing\" OR \"data warehouse\" OR \"data lake\" OR \"vector search\" OR \"data engineering\" OR \"data processing\"",
+  "q5_ai_ml": "\"machine learning\" OR LLM OR LLMs OR \"AI agents\" OR \"AI agent\" OR inference OR \"fine-tuning\" OR embeddings OR \"deep learning\" OR MLOps OR \"generative AI\" OR \"neural network\" OR \"computer vision\"",
+  "q6_security": "\"application security\" OR \"secure coding\" OR \"memory safety\" OR cryptography OR \"API security\" OR passkeys OR OAuth OR \"zero trust\" OR \"static analysis\" OR \"software supply chain\" OR \"code signing\"",
+  "q7_systems": "\"embedded systems\" OR microcontroller OR firmware OR \"operating system\" OR kernel OR \"device driver\" OR RTOS OR \"GPU programming\" OR \"parallel computing\" OR robotics OR \"digital twin\""
+}

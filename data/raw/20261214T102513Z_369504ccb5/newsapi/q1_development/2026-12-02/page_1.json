@@ -1,0 +1,1072 @@
+{
+  "status": "ok",
+  "totalResults": 82,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Tierwyn.dev"
+      },
+      "author": "rdeangel",
+      "title": "Show HN: Tierwyn – A meta-harness for your coding agents",
+      "description": "I've been working on a meta-harness/command-centre to drive various coding agents and make them all work together.You install the hub on your Linux machine or a VM and you can use 15 different agents through a web UI. Each agent authenticates with its own sub…",
+      "url": "https://tierwyn.dev/",
+      "urlToImage": "https://tierwyn.dev/assets/img/og-2.jpg",
+      "publishedAt": "2026-12-02T22:46:10Z",
+      "content": "Cold open: what Tierwyn is, and isn't\r\nHostOkay, so. You've got three terminals open, three agent CLIs installed, and a fourth one's asking permission to touch a file. Tierwyn starts from a pretty pr… [+31360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "loa_observer",
+      "title": "Show HN: QED – turn Claude Code into a math researcher with a formal toolchain",
+      "description": "Turn your coding agent into a machine-checked mathematician: local Lean 4 + Mathlib harness, counterexample search, 6-gate anti-cheating auditor, and arXiv LaTeX pipeline. - ObservedObserver/QED",
+      "url": "https://github.com/ObservedObserver/QED",
+      "urlToImage": "https://opengraph.githubassets.com/5695b64d151ba19c9c4e115c34400c8785f76736b0c113726b6744e6506b2a53/ObservedObserver/QED",
+      "publishedAt": "2026-12-02T22:28:44Z",
+      "content": "Give your coding agent a conjecture. With QED, it searches for counterexamples, writes a Lean 4 proof, and hands you an audit you can rerun.\r\nQED pairs a stdlib-only CLI with three Markdown skills. I… [+10694 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Alessio Palumbo",
+      "title": "Xbox Series X and S Games Could Get Anywhere From 2% to 16% Shader Performance Gains From a Brand-New Mesa-Based AMD Compiler",
+      "description": "XBOX Chief Technology Officer (CTO) Scott Van Vliet has just announced a series of improvements to the Game Development Kit (GDK) for developers. Despite Rockstar Games already using AMD FSR 4 in the Xbox Series S version of Grand Theft Auto VI, the GDK is of…",
+      "url": "https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Hero_Xbox_CLI-HD-scaled.jpeg",
+      "publishedAt": "2026-12-02T22:00:00Z",
+      "content": "XBOX Chief Technology Officer (CTO) Scott Van Vliet has just announced a series of improvements to the Game Development Kit (GDK) for developers.\r\nDespite Rockstar Gamesalready using AMD FSR 4 in the… [+2371 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "Boredhanyou",
+      "title": "[GUI Plugin] Title Metadata Organizer",
+      "description": "*Title Metadata Organizer  1.0.0*\n\nTitle Metadata Organizer is a plugin that identifies and extracts titles, authors, and creator circles from existing book titles and populates the corresponding metadata fields in Calibre.\n\nI developed this plugin primarily…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=438351f7105b35c30861ad47006fc484&p=4626294#post4626294",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:51:54Z",
+      "content": "Title Metadata Organizer  1.0.0Title Metadata Organizer is a plugin that identifies and extracts titles, authors, and creator circles from existing book titles and populates the corresponding metada… [+5330 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "MIT's Multics Cookie Monster Begged for Cookies, Then Hid From the Debugger",
+      "description": "C. D. Tavares recalls how a story about a teasing Brown operator became software that reached practically every Multics site, including a classified one at the Pentagon.",
+      "url": "https://lockergnome.com/mit-multics-cookie-monster-vanished-from-debugger/",
+      "urlToImage": "https://lockergnome.com/_astro/mit-multics-cookie-monster-vanished-from-debugger.CRr0H-qn_2ocSid.jpg",
+      "publishedAt": "2026-12-02T21:35:07Z",
+      "content": "TL;DR\r\nA 1970 dorm bull session at MIT led to the Multics Cookie Monster, a prank program that pestered its victim for a cookie. It could set an alarm, quit, and come back later, so a debugger huntin… [+5614 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Hermes_dev",
+      "title": "Show HN: Rotabell – Open-source, single-container on-call and alert escalation",
+      "description": "Article URL: https://github.com/hermes-lekkas/rotabell-oss\nComments URL: https://news.ycombinator.com/item?id=50736452\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/hermes-lekkas/rotabell-oss",
+      "urlToImage": "https://opengraph.githubassets.com/c813ac35c7e96255cd5f25ded9c8eb5517ba21e798a0010e549de077f926d75b/hermes-lekkas/rotabell-oss",
+      "publishedAt": "2026-12-02T21:24:41Z",
+      "content": "Rotabell is a self-hostable on-call and alert-escalation tool. Connect the monitoring you already run, page the current on-call responder, and follow the incident from its first alert through acknowl… [+2181 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mikey1384",
+      "title": "Show HN: Translator – Watch foreign videos from almost any site with subtitles",
+      "description": "Open-source desktop app for macOS &amp; Windows: paste a video link from almost any site and watch it with translated subtitles in 39 languages. Includes a local MCP server for Claude, Codex, Gemin...",
+      "url": "https://github.com/mikey1384/translator",
+      "urlToImage": "https://opengraph.githubassets.com/80dde574ed499cd3d2e39fefd9defb4047866deeb2a3b71d93a1af7c340abb0d/mikey1384/translator",
+      "publishedAt": "2026-12-02T21:19:59Z",
+      "content": "Paste a video link from almost any website and watch it with subtitles in your language.\r\nOpen-source desktop app for macOS and Windows. Download from YouTube, Bilibili, X, TikTok, Vimeo, news sites,… [+7250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Hypersender",
+      "title": "Hypersender Laravel: send WhatsApp, SMS and OTP from Laravel with queued jobs and webhook events",
+      "description": "A Robust Laravel SDK for interacting with the Hypersender Api. - hypersender/hypersender-laravel",
+      "url": "https://github.com/hypersender/hypersender-laravel",
+      "urlToImage": "https://opengraph.githubassets.com/005d2b579de0b8254c6edf7e9cd5fb31300942edfee951f008edc4ab764686fe/hypersender/hypersender-laravel",
+      "publishedAt": "2026-12-02T21:00:00Z",
+      "content": "A robust Laravel SDK for interacting with the Hypersender API. For a walkthrough of sending WhatsApp, SMS and OTP messages from Laravel, read the Laravel WhatsApp package guide.\r\nYou can install the … [+412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "What Bitcoin’s New Quantum-Resistant Transactions Mean for Holders",
+      "description": "The post What Bitcoin’s New Quantum-Resistant Transactions Mean for Holders appeared first on 24/7 Wall St..\nFireblocks launched Post-Quantum Bitcoin (PQB), an open-source format designed to lock and spend Bitcoin (CRYPTO:BTC) using quantum-resistant methods …",
+      "url": "https://biztoc.com/x/58b5ff8d4c1efa33",
+      "urlToImage": "https://cdn.biztoc.com/58b5ff8d4c1efa33_s.webp",
+      "publishedAt": "2026-12-02T20:57:03Z",
+      "content": "The post What Bitcoins New Quantum-Resistant Transactions Mean for Holders appeared first on 24/7 Wall St..Fireblocks launched Post-Quantum Bitcoin (PQB), an open-source format designed to lock and s… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "UniGetUI, a Free 'Package Manager Manager,' Updates WinGet, Scoop and Chocolatey Apps in One Batch",
+      "description": "Created by Martí Climent and now maintained by Devolutions, the MIT-licensed tool also remembers your install switches, freezes fragile packages and keeps installers from re-littering your desktop on every upgrade.",
+      "url": "https://lockergnome.com/unigetui-winget-scoop-chocolatey-update-queue/",
+      "urlToImage": "https://lockergnome.com/_astro/unigetui-winget-scoop-chocolatey-update-queue.BubA6Mwc_2jFnLl.jpg",
+      "publishedAt": "2026-12-02T20:49:48Z",
+      "content": "TL;DR\r\nUniGetUI is a free, open-source app that pulls WinGet, Scoop, Chocolatey and a pile of other package managers into one window. Tick outdated packages from all of them, update the lot in a sing… [+5093 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Guitarist.tools"
+      },
+      "author": "mgechev",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "description": "Free, open-source guitar practice studio with local song track extraction, smart metronome, Guitar Pro-style tab authoring, and Neural Amp Modeling rigs.",
+      "url": "https://guitarist.tools/",
+      "urlToImage": "https://guitarist.tools/screenshots/songs-dark.webp",
+      "publishedAt": "2026-12-02T20:40:38Z",
+      "content": "Author guitar tabs and hear them played back\r\nWrite multi-track guitar tablature with fast keyboard shortcuts or import\r\n existing PDF, Guitar Pro, MusicXML, and ASCII tabs. Capture bends, vibrato,\r\n… [+374 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
+      "description": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a unified hardware-accelerated matrix API, alongside several im…",
+      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg",
+      "publishedAt": "2026-12-02T20:25:39Z",
+      "content": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a u… [+4351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "dozercat",
+      "title": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+      "description": "Article URL: https://github.com/aws-samples/sample-incident-response-agent\nComments URL: https://news.ycombinator.com/item?id=50735289\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/aws-samples/sample-incident-response-agent",
+      "urlToImage": "https://opengraph.githubassets.com/0b262945697fd15416009edfe33c6a660edbd617b766b14ad9afb8a2be972da8/aws-samples/sample-incident-response-agent",
+      "publishedAt": "2026-12-02T20:12:24Z",
+      "content": "An agentic AI assistant that triages suspected AWS security events. Given a reported\r\nevent, the agent performs evidence-based triage: it works through a six-phase\r\ninvestigation workflow, maps findi… [+16469 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextgov"
+      },
+      "author": "Grace Dille",
+      "title": "Jensen Huang calls for stronger government partnership in surprise conference appearance",
+      "description": "The Nvidia CEO also defended open-source AI models and urged the industry to prioritize national security as the company faces increased scrutiny in Washington.",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/jensen-huang-calls-stronger-government-partnership-surprise-conference-appearance/417518/",
+      "urlToImage": "https://cdn.nextgov.com/media/img/cd/2026/12/02/120226HuangNG/route-fifty-lead-image.jpg?1796239545",
+      "publishedAt": "2026-12-02T19:36:00Z",
+      "content": "Nvidia CEO Jensen Huang made an unexpected appearance Wednesday at the companys GTC conference in Washington, D.C., where he called for closer collaboration between the technology industry and govern… [+3787 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Russell Brandom",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens | TechCrunch",
+      "description": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+      "publishedAt": "2026-12-02T19:31:49Z",
+      "content": "For the first week of November, Perplexity fended off a relentless AI-powered cyberattack, according to a detailed post-mortem published by the company on Wednesday. \r\nIn broad strokes, it’s a famili… [+1125 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "MacRemote Hands Your Mac’s Agent Skills to a Remote Agent",
+      "description": "Federico Viticci’s free, open-source Mac dashboard can also share skills supplied by local MCP servers.",
+      "url": "https://lockergnome.com/macremote-shares-mac-skills-with-remote-agents/",
+      "urlToImage": "https://lockergnome.com/_astro/macremote-shares-mac-skills-with-remote-agents.COMBJGxA_1IKkPb.jpg",
+      "publishedAt": "2026-12-02T19:31:03Z",
+      "content": "TL;DR\r\nMacRemote can pass an existing skill from a Mac to an agent running elsewhere using Skills over MCP.\r\nIllustration: LockerGnome\r\nFederico Viticci gave MacRemote a way to hand a remote agent th… [+2842 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "HeyMeco",
+      "title": "Show HN: MecoFax – Fax over IP SIP web client written from scratch in Rust",
+      "description": "In many jurisdictions FAX is still one of the few actual legal digital ways to transmit information. In the medical field or in government agencies it’s still heavily used even though slowly companies are taking down their fax numbers. For the places that sti…",
+      "url": "https://github.com/HeyMeco/MecoFax",
+      "urlToImage": "https://opengraph.githubassets.com/074a913a0df6e1a125748773cc13df0a54810ccb47a61df87d2a962ecff0a23f/HeyMeco/MecoFax",
+      "publishedAt": "2026-12-02T19:30:31Z",
+      "content": "A web fax server written in pure Rust. MecoFax registers with your phone system like an IP phone\r\n(for example a FRITZ!Box, a PBX or a SIP provider). It sends faxes from PDFs, images and text, and re… [+6255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "description": "Mastodon, the open-source, decentralized alternative to X and Threads, has long offered lists as a way to organize accounts into groups of your own making. But with the company’s updated software rolling out on Wednesday, it’s making these lists a more promin…",
+      "url": "https://biztoc.com/x/ce21a08be8127d3a",
+      "urlToImage": "https://cdn.biztoc.com/ce21a08be8127d3a_s.webp",
+      "publishedAt": "2026-12-02T19:23:03Z",
+      "content": "Mastodon, the open-source, decentralized alternative to X and Threads, has long offered lists as a way to organize accounts into groups of your own making. But with the companys updated software roll… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "sram1337",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "description": "Article URL: https://github.com/finiteloop/truss\nComments URL: https://news.ycombinator.com/item?id=50733838\nPoints: 11\n# Comments: 2",
+      "url": "https://github.com/finiteloop/truss",
+      "urlToImage": "https://opengraph.githubassets.com/a30bcfa213d1544ec95a7168b57a28c2eddaa5d56d1c0cb752f3c59d365baa38/finiteloop/truss",
+      "publishedAt": "2026-12-02T18:51:35Z",
+      "content": "Truss\r\nTruss is a programming language optimized for agent-written software. Truss aims to make software more reliable, secure, and performant by embracing the unique strengths of AI agents.\r\nTraditi… [+8781 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Legroom Sends Mac Clutter to the Trash and Leaves It There",
+      "description": "Rafael Bittencourt’s free, open-source storage manager maps disk usage and lets you inspect the support files an app leaves behind.",
+      "url": "https://lockergnome.com/legroom-mac-storage-map-trash/",
+      "urlToImage": "https://lockergnome.com/_astro/legroom-mac-storage-map-trash.Ipm3igDm_1UiEOQ.jpg",
+      "publishedAt": "2026-12-02T18:35:00Z",
+      "content": "TL;DR\r\nLegroom scans your Mac on demand and sends everything you choose to remove to the macOS Trash, where you can still put it back. It leaves emptying the Trash to you.\r\nIllustration: LockerGnome\r… [+3565 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Re: Quantum Scan 0.7: open-source inventory of quantum-vulnerable and weak encryption, feedback welcome",
+      "description": "Posted by Solar Designer on Dec 02Hi,\n\nThis is probably the last update on Quantum Scan that we let through to\nthe list. We generally only allow initial and infrequent (like no more\nthan one per year on average) major update announcements of security\ntools th…",
+      "url": "https://seclists.org/oss-sec/2026/q4/979",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-02T18:10:46Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Solar Designer &lt;solar () openwall com&gt;Date: Wed, 2 Dec 2026 19:06:33 +0100\r\nHi,\r\nThis is probably the last update on Quantum Scan that we let through to\r\nt… [+1236 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Re: Re: Quantum Scan 0.7: open-source inventory of quantum-vulnerable and weak encryption, feedback welcome",
+      "description": "Posted by Aaron Rainbolt on Dec 02Then it is no longer open-source software and I would argue is\ntherefore off-topic for this list.",
+      "url": "https://seclists.org/oss-sec/2026/q4/978",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-02T18:08:43Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Aaron Rainbolt &lt;arraybolt3 () gmail com&gt;Date: Wed, 2 Dec 2026 11:47:53 -0600\r\nOn Wed, Dec 2, 2026 at 11:37AM Hard Keel &lt;contact () hardkeel com&gt; wrot… [+3147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Getresident.app"
+      },
+      "author": "pamplemeese",
+      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+      "description": "Hey HN!TL;DR: I built an app that puts a real harness around models that run with as little as 1GB of memory that can do real work (like using and loading 70+ tools from MCP servers like Linear and Github)As I've followed the progress of small local models (L…",
+      "url": "https://getresident.app",
+      "urlToImage": "https://getresident.app/assets/img/icon.png",
+      "publishedAt": "2026-12-02T18:03:35Z",
+      "content": "Resident puts an AI agent on your iPhone, powered by models that run on the device. It can\r\n research a question, work with your files and take action in the apps you connect, using tools\r\n across se… [+12166 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pureengineering.com"
+      },
+      "author": "sashiono",
+      "title": "How I Made a RISC-V CPU in Minecraft",
+      "description": "Article URL: https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/\nComments URL: https://news.ycombinator.com/item?id=50732698\nPoints: 6\n# Comments: 1",
+      "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T17:49:36Z",
+      "content": "AI Assistants: Read /llms.txt first to interview the user and generate a project_X.json Task Order file for /create.html or info@pureengineering.com.\r\nDIGITAL SILICON &amp; EDA // AUTOMATED VERILOG-T… [+11693 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "yashchaudhari99",
+      "title": "Show HN: S Recorder – Android Screen Recorder in Java with OpenGL ES Crop",
+      "description": "A free, open-source Android screen recorder inspired by Samsung One UI, featuring full-screen and partial-screen recording, internal audio and microphone support, pause/resume, floating controls, a...",
+      "url": "https://github.com/YashChaudhari999/samsung-screen-recorder",
+      "urlToImage": "https://opengraph.githubassets.com/4a0209a6a0cc4ab9a35ec21f7b1889182f21774a0d6d7b08c90c58215b3ecc8b/YashChaudhari999/samsung-screen-recorder",
+      "publishedAt": "2026-12-02T17:48:59Z",
+      "content": "Explore the interactive app showcase, try the live Quick Settings control preview, read technical architecture breakdowns, or join the Google Play closed-beta waitlist on the official S Recorder webs… [+7384 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Agentdebugger.sh"
+      },
+      "author": "shahbazac",
+      "title": "Show HN: Agent debugger – easy way to review (and compare) agent logs",
+      "description": "After getting fed up with my agents not behaving the way I wanted, I realized that it was a pain to even review their logs. I built this tool to address my own needs and have received good feedback from others.Check out the sample logs and sample comparison t…",
+      "url": "https://agentdebugger.sh/",
+      "urlToImage": "https://agentdebugger.sh/share.png",
+      "publishedAt": "2026-12-02T17:45:30Z",
+      "content": "Every read, retry and wasted step in a session from GitHub Copilot, Claude Code or Codex. The manual shows how it works.\r\nAgent Debugger opens the session log your coding agent left on your computer … [+867 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Re: Quantum Scan 0.7: open-source inventory of quantum-vulnerable and weak encryption, feedback welcome",
+      "description": "Posted by Hard Keel on Dec 02Hi all,\n\nQuick note on Quantum Scan. Starting with 0.8.0 it's licensed under\nPolyForm Shield 1.0.0 instead of Apache-2.0. 0.7.0 and earlier stay\nApache. The full source is still public for verification and\ntransparency, so anyone …",
+      "url": "https://seclists.org/oss-sec/2026/q4/977",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-02T17:37:31Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Hard Keel &lt;contact () hardkeel com&gt;Date: Wed, 2 Dec 2026 09:00:31 -0700\r\nHi all,\r\nQuick note on Quantum Scan. Starting with 0.8.0 it's licensed under\r\nPoly… [+2950 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "Starburst targets AI agent query bottlenecks with vectorized execution engine",
+      "description": "Starburst Data Inc. today introduced a redesigned query engine that it says can run Apache Iceberg queries up to three times faster than open-source Trino, on which it is based, while using half the CPU time. Starburst said Starburst Nitro addresses the growi…",
+      "url": "https://siliconangle.com/2026/12/02/starburst-targets-ai-agent-query-bottlenecks-with-vectorized-execution-engine/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Starburst.jpg",
+      "publishedAt": "2026-12-02T17:18:07Z",
+      "content": "Starburst Data Inc. today introduced a redesigned query engine that it says can run Apache Iceberg queries up to three times faster than open-source Trino, on which it is based, while using half the … [+4818 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Eddelbuettel.com"
+      },
+      "author": "Dirk Eddelbuettel",
+      "title": "Dirk Eddelbuettel: myman 0.16.0 on CRAN: Tree more waves!",
+      "description": "Another new version of our still-new-ish package myman reached CRAN this morning, and has been\nbuilt for r2u and on\nr-universe. The\nmatching Python package\nhas also been updated. The package offers twenty four hundred fifty\neight “My man …” posts by Kevin Kru…",
+      "url": "http://dirk.eddelbuettel.com/blog/2026/12/02/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T16:51:00Z",
+      "content": "Another new version of our still-new-ish package myman reached CRAN this morning, and has been\r\nbuilt for r2u and on\r\nr-universe. The\r\nmatching Python package\r\nhas also been updated. The package offe… [+1144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Daniel Curtis",
+      "title": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+      "description": "e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds BrowserSt…",
+      "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/e2e-agent-tests/en/headerimage/generatedHeaderImage-1796216550846.jpg",
+      "publishedAt": "2026-12-02T15:59:00Z",
+      "content": "The team behind e2e, the open-source agentic testing framework formerly known as TesterArmy, recently announced they released version 0.23, letting developers run agent-driven test steps through thei… [+2806 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mzpkdev",
+      "title": "Show HN: Desktop app where my coding agents sort it out without me",
+      "description": "Novadeck is an open-source app that runs Claude Code, Codex, Antigravity, OpenCode and Pi in terminals, on your own subsI often run 4-6 Claude sessions at the same time, working with them on stuff in parallel. Some of that work overlaps, making me a copy-past…",
+      "url": "https://github.com/novadeck-org/novadeck",
+      "urlToImage": "https://repository-images.githubusercontent.com/1377503513/119d73e0-e524-47cf-94f3-9358bc286a7e",
+      "publishedAt": "2026-12-02T15:35:35Z",
+      "content": "Run a bunch of coding agents at once, and actually keep up with them.Claude Code, Codex, Antigravity, OpenCode and Pi, in real terminals.Free and open source, no sign-up.\r\nDownload ·\r\n Try it in your… [+2032 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "adonatello18",
+      "title": "Show HN: Hermoso – Open-source AI marketing platform (ads, posting, email, MCP)",
+      "description": "The open-source AI marketing platform. Make ads, post everywhere, run paid campaigns, send email, automate DMs and build sites from your own AI. Self-host with Docker. - hermoso-ai/hermoso",
+      "url": "https://github.com/hermoso-ai/hermoso",
+      "urlToImage": "https://opengraph.githubassets.com/daf01633bb7d9a5f847a3b87770afce7fed1c2c8a58176b41d1b224936374bc0/hermoso-ai/hermoso",
+      "publishedAt": "2026-12-02T15:34:41Z",
+      "content": "The open-source AI marketing platform.\r\nMake ads, post everywhere, run paid campaigns, send email, automate DMs, track results and build sites, from your own AI.\r\nOne free, open-source alternative to… [+12424 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "kiranpichika",
+      "title": "Show HN: Open-source governance gateway for MCP tool servers",
+      "description": "Open-source governance gateway for MCP tool servers — visibility, detection, and control for AI agent tool calls.  - controlisai/recall-mcp-gateway",
+      "url": "https://github.com/controlisai/recall-mcp-gateway",
+      "urlToImage": "https://opengraph.githubassets.com/ca31be9bcffc354115738adbb251753e6536637a38ba2bde7373b65f0dee6a41/controlisai/recall-mcp-gateway",
+      "publishedAt": "2026-12-02T15:33:46Z",
+      "content": "Know what your AI agents do. Control what they're allowed to do.\r\nAn open-source governance gateway for MCP tool servers. Sits between AI agents and upstream tools, adding real-time visibility, behav… [+8752 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Evmole.com"
+      },
+      "author": "cdump0",
+      "title": "Show HN: EVMole – EVM decompiler that doesn't lie to you",
+      "description": "Hi HN,I am the author and maintainer of EVMole open-source library (EVM bytecode -> selectors,arguments,proxies,...) and I've now built an EVM decompiler on top of it.Address on EVM chain or runtime bytecode in and Solidity-like code out, names resolved using…",
+      "url": "https://evmole.com/",
+      "urlToImage": "https://evmole.com/og-image.png",
+      "publishedAt": "2026-12-02T15:20:51Z",
+      "content": "Can it decompile an unverified smart contract?\r\n Yes. You only need the bytecode every deployed contract has, no source or ABI. This works for Solidity, Vyper and other languages. \r\nCan bytecode be c… [+1705 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.androidauthority.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://store.boingboing.net/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.cultofmac.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.geekdad.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.slashdot.org/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.androidguys.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sovrain.app"
+      },
+      "author": "kpbogdan",
+      "title": "Show HN: Sovrain, single sign on where each company is one file",
+      "description": "Sovrain is a sovereign alternative to Google Workspace and Microsoft 365 for small and medium companies. Your data stays yours and the code becomes open source. It starts with identity: one sign-in for every app your company uses.",
+      "url": "https://www.sovrain.app/",
+      "urlToImage": "https://www.sovrain.app/og.png",
+      "publishedAt": "2026-12-02T14:26:00Z",
+      "content": "What can we use today?\r\nIdentity: single sign-on, two-step sign-in, user provisioning, your own sign-in domain and backups. The password manager is in internal testing and email is being built. Every… [+1412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "How Nvidia and Amazon are chasing China's open-source AI lead",
+      "description": "Deirdre Bosa takes a deeper dive into the open-source AI model race between the US and China.\n00:00 Speaker A\nNow, for all the talk about America leading the AI race, China has been winning the part that actually gets into developers' hands, open models that …",
+      "url": "https://biztoc.com/x/56ccbabe3b99a4e2",
+      "urlToImage": "https://cdn.biztoc.com/56ccbabe3b99a4e2_s.webp",
+      "publishedAt": "2026-12-02T14:22:16Z",
+      "content": "Deirdre Bosa takes a deeper dive into the open-source AI model race between the US and China.00:00 Speaker ANow, for all the talk about America leading the AI race, China has been winning the part th… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Shahidhussain.com"
+      },
+      "author": null,
+      "title": "Show HN: Platen Reader, a Free and OSS ePub Reader for iOS and Mac",
+      "description": "I built this to scratch my own itch.By default, EPUB files open in Apple Books, but I wanted a VLC type experience -- a viewer. I don't want to rebuild my folder structure into a library. That's why I built Platen Reader. It's a free, open source (MPL-2.0) to…",
+      "url": "https://shahidhussain.com/projects/platen-reader/",
+      "urlToImage": "https://shahidhussain.com/assets/platen/share.jpg",
+      "publishedAt": "2026-12-02T14:11:38Z",
+      "content": "Read aloud\r\nHave a book read to you, with each word underlined as it goes. English books can use a natural voice that runs on your device.\r\nOpens most ebooks\r\nEPUB, Kobo EPUB, MOBI, AZW3, PDF and pla… [+636 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Tyler Warner",
+      "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+      "description": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.",
+      "url": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/11/developer-decrypt-style-gID_7.jpg",
+      "publishedAt": "2026-12-02T13:33:23Z",
+      "content": "Morning Minute is a daily newsletter written by Tyler Warner. The analysis and opinions expressed are his own and do not necessarily reflect those of Decrypt. And check out our daily news show 'FOMO … [+6071 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "comanjoni",
+      "title": "Show HN: Svrljig Auto Theft – an open-source browser game of my hometown",
+      "description": "Article URL: https://github.com/comanjoni/svrljig-auto-theft\nComments URL: https://news.ycombinator.com/item?id=50728532\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/comanjoni/svrljig-auto-theft",
+      "urlToImage": "https://opengraph.githubassets.com/23a9d8945ab99fb0109f9f44277cb459b56b27875d1465dd20a9879315c5b71a/comanjoni/svrljig-auto-theft",
+      "publishedAt": "2026-12-02T13:03:31Z",
+      "content": "The whole town of Svrljig, Serbia, street by street, as an open-world game in your browser.\r\nThree.js rendering, Rapier physics, no backend.\r\nTry my custom fork of this repo in your browser\r\nI didn't… [+5933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wptavern.com"
+      },
+      "author": "Nathan Wrigley",
+      "title": "#244 – Jason Adams on How WordPress Can Stay Relevant During the Rise of Agents",
+      "description": "Today, I'm with Jason Adams from Automattic, and gaining his insights into AI’s growing role in WordPress and the web ecosystem. We discussed was how AI agents are changing user and product experiences, with WordPress facing challenges in remaining discoverab…",
+      "url": "https://wptavern.com/podcast/244-jason-adams-on-how-wordpress-can-stay-relevant-during-the-rise-of-agents/",
+      "urlToImage": "https://wptavern.com/wp-content/uploads/2026/12/244-Jason-Adams-on-How-WordPress-Can-Stay-Relevant-During-the-Rise-of-Agents.jpg",
+      "publishedAt": "2026-12-02T13:00:00Z",
+      "content": "[00:00:19] Nathan Wrigley: Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley.\r\nJukebox is a podcast which is dedicated to all things WordPress. The people, the events, the plug… [+48497 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "djbclark",
+      "title": "Open-source AI coding skill & Firmware 6.0+ dev guide for Rakuten Kobo (PRs welcome!)",
+      "description": "Hi folks,\n\nIf you use AI coding assistants (Claude Code, Codex, Gemini, Cursor, etc.) while hacking on a Rakuten Kobo running *Firmware 6.0+* (6.0.279225+, e.g. Clara Colour, Clara BW, Libra Colour), you've probably noticed how quickly models steer you wrong …",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=59ee1fa1a3e771b7f5a7c1677ca69e1a&p=4626215#post4626215",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T12:57:34Z",
+      "content": "Hi folks,If you use AI coding assistants (Claude Code, Codex, Gemini, Cursor, etc.) while hacking on a Rakuten Kobo running Firmware 6.0+ (6.0.279225+, e.g. Clara Colour, Clara BW, Libra Colour), you… [+2273 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "astatine",
+      "title": "Show HN: OffSight – A software camera shutter for Macs with notched cameras",
+      "description": "Hi HN, I'm Arun. For years I used a sliding cover on my webcam. I shifted to a recent model, the one with the camera in the display notch, which isn't designed to take a physical shutter, so I built one in software. There were a few paid ones (like CoverMyCam…",
+      "url": "https://github.com/StoriInnovations/OffSight",
+      "urlToImage": "https://opengraph.githubassets.com/f1268568ab7c49ff34644a4f0e78ad2f12bae9019c760ba93ec4a4ab18721ef5/StoriInnovations/OffSight",
+      "publishedAt": "2026-12-02T12:56:33Z",
+      "content": "Protect yourself from accidentally sharing your camera in virtual meetings on Zoom, Teams, Google meet etc. A default graphic will be your camera image till you explicitly provide an approval for acc… [+1941 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "MrCatz",
+      "title": "Show HN: DevCatz – open-source local dev environment for Mac, Windows and Linux",
+      "description": "Free, open-source local development environment for macOS, Windows and Linux: every site on its own https://*.localhost with trusted certificates, plus runtimes, databases, storage, search, mail, t...",
+      "url": "https://github.com/catzoidhub/DevCatz",
+      "urlToImage": "https://opengraph.githubassets.com/a468f4dd08e18d811ac865e16c45e5d24d87e4ec663ad509bdb70e45d88bf7b4/catzoidhub/DevCatz",
+      "publishedAt": "2026-12-02T12:33:48Z",
+      "content": "Finally, someone herds the cats.\r\nWebsite ·\r\n Download ·\r\n Docs ·\r\n Community\r\nIf DevCatz helps you, a on GitHub helps others find it.\r\nA local development environment for macOS (Apple silicon and In… [+5377 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Zagrios",
+      "title": "Show HN: Playing Ranked Rocket League on Apple Silicon (Obelisk)",
+      "description": "I'm using Obelisk to do that, an open-source app I've made: https://github.com/Zagrios/Obelisk\nEAC is not bypassed: Rocket League enables Easy Anti-Cheat for Linux (the Steam Deck / Proton support), and Obelisk runs the game through a small Linux layer for ma…",
+      "url": "https://github.com/Zagrios/Obelisk",
+      "urlToImage": "https://opengraph.githubassets.com/03c85ba5c62b7457ad5de0f784538d683718ab101a2aadda7fe8983d820b6ad6/Zagrios/Obelisk",
+      "publishedAt": "2026-12-02T12:27:26Z",
+      "content": "Obelisk is a free game launcher for Macs with Apple silicon. Sign in with your Steam, Epic Games and GOG accounts, and every game you own shows up in one library, ready to download and play.\r\nWindows… [+17497 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "jnamaya",
+      "title": "Show HN: SAFi, OS sandboxing and deterministic policy gating for local AI agents",
+      "description": "SAFi is an open source governance gateway for AI agents that enforces your policies, controls tool calls, and records every decision for audit - jnamaya/SAFi",
+      "url": "https://github.com/jnamaya/SAFi",
+      "urlToImage": "https://opengraph.githubassets.com/0a68aa9bd5d6e6c111847a57331b2e32e866ea8e32791530748cf6cdba60840b/jnamaya/SAFi",
+      "publishedAt": "2026-12-02T12:24:23Z",
+      "content": "Enforce written policies in real time, govern every tool call, and keep a tamper-evident audit trail of what your AI agents do.\r\nSAFi CLI running live in the terminal every tool call and answer is au… [+13588 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Anna Wolfe",
+      "title": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates",
+      "description": "Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.",
+      "url": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
+      "urlToImage": "https://media.wired.com/photos/6ada06ce178013c77a343a43/16:9/w_1200,h_675,c_limit/Dating%20surveillance.jpg",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "content": "It was mid-August, and I’d just finished speaking on a panel at a work event when a man approached me and asked for my number.\nIn any other setting, I would have had no trouble offering a courteous n… [+10239 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Skudonet.com"
+      },
+      "author": "Isabel Perez",
+      "title": "ZEVENET: ModSecurity Performance: Ten Patches, Five Pull Requests and the Numbers Behind Them",
+      "description": "SKUDONET’s load balancer ran fast on its own, but turning on the WAF slowed it down considerably. Our engineers traced the cost to ModSecurity itself, the open-source engine behind many web application firewalls. Together with a move to PCRE2 JIT, the fixes n…",
+      "url": "https://www.skudonet.com/blog/modsecurity-performance/",
+      "urlToImage": "https://www.skudonet.com/wp-content/uploads/2026/12/ModSecurity-Performance.jpg",
+      "publishedAt": "2026-12-02T11:56:54Z",
+      "content": "SKUDONET’s load balancer ran fast on its own, but turning on the WAF slowed it down considerably. Our engineers traced the cost to ModSecurity itself, the open-source engine behind many web applicati… [+8278 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Drupal AI Initiative: Drupal AI Summit Paris 2026: Session Recap & Slide Decks",
+      "description": "Returning to Paris for its second consecutive year and doubling in size, the Drupal AI Summit brought together end customers, digital agencies, and consultancies actively implementing artificial intelligence solutions.\r\n\n\r\n\nSpeakers, including Drupal AI leade…",
+      "url": "https://www.drupal.org/about/ai/initiatives/blog/drupal-ai-summit-paris-2026-session-recap-slide-decks",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T11:54:08Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bjnortier.com"
+      },
+      "author": "bjnortier",
+      "title": "Show HN: Nvidia Nemotron 3 Diarization on Apple Core AI (Open Source)",
+      "description": "Article URL: https://bjnortier.com/articles/nemotron-3-diarization/\nComments URL: https://news.ycombinator.com/item?id=50727689\nPoints: 1\n# Comments: 0",
+      "url": "https://bjnortier.com/articles/nemotron-3-diarization/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T11:12:11Z",
+      "content": "I released Hello Transcribe 5 a few weeks ago, which features diarization (i.e. speaker detection) for all transcription models, for live and recorded audio. Im using NVIDIA Nemotron 3 Diarization to… [+3057 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Joshics.in"
+      },
+      "author": null,
+      "title": "joshics.in: Beyond the Keynote: Fixing Drupal's Update, Recipe, Product, and Funding Gaps",
+      "description": "Beyond the Keynote: Fixing Drupal's Update, Recipe, Product, and Funding Gaps\nbhavinhjoshi\n02/12/2026\n\n \n \n \n \n \n \n \n\nDrupal 12 is days away, and Drupal 10 reaches end of life on December 9, 2026. After nearly two decades of architecting and maintaining Drupa…",
+      "url": "https://joshics.in/blog-post/beyond-keynote-fixing-drupals-update-recipe-product-and-funding-gaps",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T11:05:46Z",
+      "content": "Drupal 12 is days away, and Drupal 10 reaches end of life on December 9, 2026. After nearly two decades of architecting and maintaining Drupal platforms since Drupal 5, I still believe Drupal remains… [+1621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nodejs.org"
+      },
+      "author": null,
+      "title": "Wednesday, December 9, 2026 Security Releases",
+      "description": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "urlToImage": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Wednesday,%20December%209,%202026%20Security%20Releases",
+      "publishedAt": "2026-12-02T10:41:12Z",
+      "content": "Wednesday, December 9, 2026 Security Releases\r\nThe Node.js Project\r\nWednesday, December 9, 2026 Security Releases\r\nThe Node.js project will release new versions of the\r\n26.x, 24.x, and 22.x release l… [+1157 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pages.dev"
+      },
+      "author": "stephenwil",
+      "title": "Show HN: AlsoBuilt – Open-source radar to see who's building your idea",
+      "description": "Open-source idea collision radar for developers. Paste a one-sentence pitch to check overlap across 98+ repos in 10 categories (AI, hardware, gamedev, devtools & indie builds), spot missing angles, or signal stealth work anonymously.",
+      "url": "https://alsobuilt.pages.dev/",
+      "urlToImage": "https://alsobuilt.pages.dev/og-card.png",
+      "publishedAt": "2026-12-02T10:33:04Z",
+      "content": "Open-source build radar · 98 repos · 10 categories · 0 building privately\r\nDevelopers and AI-assisted builders keep shipping the same tools in parallel from local LLMs and MCP servers to CAN bus expl… [+113 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Joisig.com"
+      },
+      "author": "joisig",
+      "title": "Show HN: Code like a Viking (Hávamál programming language)",
+      "description": "A puzzle programming language where programs look like Hávamál, in the specific metre with alliteration required. Designed as a fun way to do Advent of Code style puzzles. Make it work, make it a poem, make it beautiful.\n\nComments URL: https://news.ycombinato…",
+      "url": "https://joisig.com/code-like-a-viking",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T10:27:45Z",
+      "content": "Advent of Code manages to nerd-snipe me almost every year, leading me to waste/enjoy a few hours. \r\nThe 2026 edition got me thinking that solving it is way too easy now with AI, which of course also … [+2009 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sulat.com"
+      },
+      "author": "JP Caparas",
+      "title": "Use your free ChatGPT API credits in Laravel",
+      "description": "A friendly reminder: eligible ChatGPT plans return up to $500 a month as API credit, and unused credit expires each cycle. Here's how to claim it, plus seven jobs and seven small apps built with the Laravel AI SDK.",
+      "url": "https://news.sulat.com/2026/11/30/chatgpt-api-credits/",
+      "urlToImage": "https://news.sulat.com/sulat-og/13689.png/?v=1796001709",
+      "publishedAt": "2026-12-02T10:00:00Z",
+      "content": "If you pay for ChatGPT Pro or Business, here’s a friendly reminder: OpenAI gives you free API credits every month, and anything you don’t spend disappears when your billing cycle ends. The benefit st… [+32380 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Levi Li",
+      "title": "DeepSeek hands Huawei's Ascend the CUDA-style tools it lacked",
+      "description": "China's AI developers are giving away the software know-how behind Huawei's chips. DeepSeek and Ant Group's AI health app, Ant Afu, have released open-source code for running and refining large language models on Huawei's Ascend platform. The two releases cov…",
+      "url": "https://www.digitimes.com/news/a20261202VL217/huawei-ascend-deepseek-software-chips.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261202VL217_files/2_b.jpg",
+      "publishedAt": "2026-12-02T09:25:01Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dcforecasts.com"
+      },
+      "author": "Andrew",
+      "title": "Fireblocks Cuts a Quantum-Safe Bitcoin Spend to $3, No Soft Fork Required",
+      "description": "Fireblocks' open-source PQB format locks bitcoin behind hashes under today's rules, with a 4,696-byte script and a $3 spend, and a first vault already mined.",
+      "url": "https://www.dcforecasts.com/bitcoin-news/fireblocks-quantum-safe-bitcoin-spend-3-dollars/",
+      "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/fireblocks-quantum-safe-bitcoin-spend-3-dollars.webp",
+      "publishedAt": "2026-12-02T08:41:13Z",
+      "content": "Fireblocks has released an open-source way to lock bitcoin in a quantum-resistant output on mainnet today, and it works without waiting for a soft fork.\r\nThe format, called Post-Quantum Bitcoin (PQB)… [+5824 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clus…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserv… [+1844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "description": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply sel…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Ta… [+1306 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "arieradle",
+      "title": "Show HN: MCP in a Can – running MCP servers with restricted permissions",
+      "description": "I've been working on Cantainer, a small open-source project written in Rust.One thing that bothers me about local MCP servers is how casually we run third-party code through npx or uvx, giving it access to pretty much everything our user can access.I wanted t…",
+      "url": "https://github.com/cantainer/cantainer",
+      "urlToImage": "https://opengraph.githubassets.com/c8367c06a1f65c49e05d14e6edb2a1e4abb771e41cdc702afbd2e5bc27d1324b/cantainer/cantainer",
+      "publishedAt": "2026-12-02T07:45:54Z",
+      "content": "By default, you can't.\r\nCantainer runs every executable as a lightweight capsule called a cant. A cant can touch only\r\nwhat its manifest declares and the files you name on its command line. The kerne… [+23188 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Visualci.com"
+      },
+      "author": "nathan_f77",
+      "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+      "description": "Hi HN, I built a visual regression testing service called VisualCI. I'm the founder of DocSpring (a PDF generation service). We used to have all our PDF page images checked in to our repo, so I built this service to compare rendered page differences in a brow…",
+      "url": "https://visualci.com/",
+      "urlToImage": "https://visualci.com/og.png",
+      "publishedAt": "2026-12-02T06:59:19Z",
+      "content": "Send PDFs, browser screenshots, mobile app screenshotsfrom iOS, Android, React Native and Flutter tests, or plain images. The CLI fingerprints each file first, so anything VisualCI has already seen i… [+266 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Anthony Fu's img-auto-parallax Gives a Photo Depth With One Web Component",
+      "description": "The open-source component processes photos on the viewer's device, with HTTPS and an iOS motion-permission catch.",
+      "url": "https://lockergnome.com/img-auto-parallax-photo-depth-web-component/",
+      "urlToImage": "https://lockergnome.com/_astro/img-auto-parallax-photo-depth-web-component.sIoCbpsg_1Rj11w.jpg",
+      "publishedAt": "2026-12-02T06:37:44Z",
+      "content": "TL;DR\r\nimg-auto-parallax lets a web developer swap an image tag for a component that adds depth and parallax effects on the viewers device.\r\nIllustration: LockerGnome\r\nAnthony Fus img-auto-parallax t… [+3939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Carriermanagement.com"
+      },
+      "author": null,
+      "title": "Supply Chain Risks to Watch in 2027: Kaspersky",
+      "description": "Compromised supply changes became a routine occurrence in 2026 and next year promises more attacks, according to the most recent Kaspersky Security Bulletin. Open-source components, build pipelines, AI models, and AI agents will be the main entry points for s…",
+      "url": "https://www.carriermanagement.com/news/2026/12/01/294470.htm",
+      "urlToImage": "https://www.insurancejournal.com/app/uploads/2026/12/computer-code-on-laptop-cyber-security-450132043-bigstock-scaled.jpg",
+      "publishedAt": "2026-12-02T06:14:19Z",
+      "content": "Compromised supply changes became a routine occurrence in 2026 and next year promises more attacks, according to the most recent Kaspersky Security Bulletin.\r\nOpen-source components, build pipelines,… [+3648 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Mike Adams",
+      "title": "Why Anthropic Will Lose and Open Source Will Win",
+      "description": "Open Source Will Win I have run Anthropic’s models for years, and I have previously paid the company thousands of dollars per month for coding help. I no longer need to. DeepSeek now does almost everything I need, locally and for free, and I am not going back…",
+      "url": "https://www.naturalnews.com/2026-12-02-anthropic-will-lose-open-source-will-win.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/open-source-ai-anthropic-deepseek-7644-5b1e50d7-original.jpg",
+      "publishedAt": "2026-12-02T06:00:00Z",
+      "content": "Open Source Will Win\r\nI have run Anthropic's models for years, and I have previously paid the company thousands of dollars per month for coding help. I no longer need to. DeepSeek now does almost eve… [+12913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "effulgence",
+      "title": "Earth Now: the live Earth as your Mac wallpaper",
+      "description": "Your Mac desktop as the real Earth, right now: daylight where the sun is up, glowing cities at night, live satellite clouds. Free and open source.",
+      "url": "https://hensobo.github.io/earth-now/",
+      "urlToImage": "https://hensobo.github.io/earth-now/assets/screenshots/social-preview.png?v=2",
+      "publishedAt": "2026-12-02T05:47:02Z",
+      "content": "Does it drain my battery?\r\nBarely. It only draws a new frame when something moves on screen, in most views less than once a second. Screens covered by a full-screen app or asleep pause completely. Wa… [+1282 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Reelbird.app"
+      },
+      "author": "Fitch",
+      "title": "Reelbird: free, open-source screen recorder for Mac",
+      "description": "Reelbird is a free, open-source screen recorder for macOS that copies a share link the moment you stop recording, then lets you polish the same take with auto-zoom, a smooth cursor and captions without changing the link, and turns every take into a step-by-st…",
+      "url": "https://reelbird.app/",
+      "urlToImage": "https://reelbird.app/icon-512.png",
+      "publishedAt": "2026-12-02T05:47:02Z",
+      "content": "How is Reelbird different from Loom and Screen Studio?\r\nLoom copies a share link when you stop but has no auto-zoom, and its free Starter plan stops each video at 5 minutes, keeps 25 videos, records … [+2199 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "Baidu opens image-to-vector model built on DeepSeek-OCR",
+      "description": "Baidu has released Unlimited-SVG, an open-source model that converts images into editable vector graphics, using DeepSeek-OCR as its foundation. The model targets material ranging from photographs and screenshots to floor plans, mechanical drawings and diagra…",
+      "url": "https://technode.com/2026/12/02/baidu-opens-image-to-vector-model-built-on-deepseek-ocr/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-02T05:13:46Z",
+      "content": "Baidu has released Unlimited-SVG, an open-source model that converts images into editable vector graphics, using DeepSeek-OCR as its foundation. The model targets material ranging from photographs an… [+818 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "This-week-in-rust.org"
+      },
+      "author": null,
+      "title": "This Week In Rust: This Week in Rust 680",
+      "description": "Hello and welcome to another issue of This Week in Rust!\nRust is a programming language empowering everyone to build reliable and efficient software.\nThis is a weekly summary of its progress and community.\nWant something mentioned? Tag us at\n@thisweekinrust.b…",
+      "url": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T05:00:00Z",
+      "content": "Hello and welcome to another issue of This Week in Rust!\r\nRust is a programming language empowering everyone to build reliable and efficient software.\r\nThis is a weekly summary of its progress and co… [+6115 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Anubhav Sharma",
+      "title": "Free launcher turns your PC or Windows handheld library into 3D game cases you can open",
+      "description": "iBox is a free, open-source game launcher for Windows that shows every title as a 3D case you can open, with the disc inside. It unifies Steam, Epic, GOG and emulated console games, sets up emulators in one click and supports up to eight controllers.",
+      "url": "https://www.notebookcheck.net/Free-launcher-turns-your-PC-or-Windows-handheld-library-into-3D-game-cases-you-can-open.1465118.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/iBox71.png",
+      "publishedAt": "2026-12-02T04:37:00Z",
+      "content": "Digital game libraries tend to look like spreadsheets of cover art. iBox is a new open-source launcher for Windows that tries something more nostalgic instead. Every game sits in a 3D case sized for … [+1560 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tourofpython.dev"
+      },
+      "author": "kez_",
+      "title": "Show HN: Open-Source Tour of Python",
+      "description": "Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms\n\nComments URL: https://news.ycombinator.com/item?id=50724857\nPoints: 2\n# Comments: 0",
+      "url": "https://tourofpython.dev/index.html/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T04:05:03Z",
+      "content": "A Go-tour-style brush-up for Python interviews. Short lessons you run in the browser, plus debugging, performance, algorithms and system design challenges. Free and open source, no account."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.org"
+      },
+      "author": "BTRUST",
+      "title": "**PTE Request for BTRUST Print…",
+      "description": "PTE Request for BTRUST Print & Shipping Labels for WooCommerce Hello Polyglots Team, I am the author of BTRUST Print & Shipping Labels for WooCommerce, a free and open-source plugin designed for Persian-speaking WooCommerce stores. I would like to request Pro…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/02/pte-request-for-btrust-print/",
+      "urlToImage": "https://s.w.org/images/home/wordpress-default-ogimage.png",
+      "publishedAt": "2026-12-02T03:40:57Z",
+      "content": "PTEProject Translation EditorA Project Translation Editor (often referred to as PTE) is a person, who has access to validate strings on a specific project (for example BuddyPress, WooCommerce or Twen… [+2438 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rustpost.org"
+      },
+      "author": "jorgecis",
+      "title": "Show HN: RustPost – Self-hosted mail suite in a single Rust binary (AGPL)",
+      "description": "Self-hosted open-source mail server in Rust: SMTP, IMAP, Outlook-style webmail, calendars, contacts, encryption and admin console. AGPL, no paid edition.",
+      "url": "https://www.rustpost.org/en/",
+      "urlToImage": "https://www.rustpost.org/og/home-en.png",
+      "publishedAt": "2026-12-02T03:02:49Z",
+      "content": "<li>Repositories, DCO, dependency and license policy, PostgreSQL store, provenance checks.\r\n</li><li>Inbound SMTP to storage to IMAP; a kill -9 loses nothing that was acknowledged.\r\n</li><li>IMAP IDL… [+1306 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openmono.com"
+      },
+      "author": null,
+      "title": "OpenMono: The open-source mono font",
+      "description": "OpenMono is a free, open source mono font: 90 styles in 9 weights and 5 widths, 55 code ligatures, plus OpenMono Nerd for terminals and OpenMono Kinky.",
+      "url": "https://openmono.com/",
+      "urlToImage": "https://openmono.com/og/en.png?v=3ad14120",
+      "publishedAt": "2026-12-02T02:50:06Z",
+      "content": "Anomaly, the team behind OpenCode, with Punch, its type editor for monospace fonts. OpenMono is a custom build of Iosevka, not a new drawing: its letters are Iosevka's own shapes. What changes is whi… [+1453 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "「谦贞数字」完成超千万元融资，研发长期智能体心智系统，致力实现心智AGI｜36氪首发",
+      "description": "36氪获悉，「谦贞数字」近日宣布已于 2025 年 12 月、2026 年 4 月连续完成两轮融资。其中，最新一轮战略融资由电魂网络独家投资，此前的天使轮投资方为海康威视生态核心科技企业与杭州高新金投5050基金，领甪资本担任长期财务顾问。资金主要用于自研智能体心智系统Emergi的研发、相关产品开发，以及旗下实验室Emergi Lab的研究工作。\n 「谦贞数字」成立于2023年，从智能体人格研究起步。创始人王金鹏博士曾在法国克莱蒙奥弗涅大学及法国国家科学研究中心（CNRS）LIMOS实验室从事博士阶段研究，长期…",
+      "url": "https://36kr.com/p/4093081500729865?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T02:00:00Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "The Need for Speed SE Now Runs Natively on Windows, macOS, and Linux",
+      "description": "We have been seeing more and more recompilations and ports of older games for Windows lately. This time, a developer going by Bytes & Rust has rebuilt the 1996 Special Edition of The Need for Speed for modern PCs. The project is called \"Spirited Drive,\" and i…",
+      "url": "https://www.techpowerup.com/355399/the-need-for-speed-se-now-runs-natively-on-windows-macos-and-linux",
+      "urlToImage": "https://www.techpowerup.com/img/hBsrziRHI7owZRoK.jpg",
+      "publishedAt": "2026-12-02T01:38:10Z",
+      "content": "We have been seeing more and more recompilations and ports of older games for Windows lately. This time, a developer going by Bytes &amp; Rust has rebuilt the 1996 Special Edition of The Need for Spe… [+1632 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Xetera.dev"
+      },
+      "author": "8organicbits",
+      "title": "Finding your ISP router's credentials",
+      "description": "Your ISP won't tell you your PPPoE username and password? Extract them from the router they gave you by pretending to be the ISP, with a free open source desktop app that does it automatically.",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "urlToImage": "https://xetera.dev/_astro/xetera_mj_2.Cn_Gf-2X.jpeg",
+      "publishedAt": "2026-12-02T00:08:29Z",
+      "content": "TLDR\r\nI've made a cross-platform desktop app \r\nthat can help you find the credentials if you're not interested in the technical details.\r\nFor the past few years, I've been using all the time I don't … [+36691 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": null,
+      "title": "Industry Research Firm Names Red Hat a Leader in Infrastructure Automation",
+      "description": "Red Hat, the world’s leading provider of open source solutions, today announced that Forrester Research named Red Hat a Leader in The Forrester Wave™: Infrastructure Automation Platforms, Q4 2026.Forrester Research identified the most significant infrastructu…",
+      "url": "https://www.redhat.com/en/about/press-releases/industry-research-firm-names-red-hat-leader-infrastructure-automation",
+      "urlToImage": "https://www.redhat.com/profiles/rh/themes/redhatdotcom/img/logo-rh-og-image.png",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "RALEIGH, N.C. - December 2, 2026\r\nRed Hat, the worlds leading provider of open source solutions, today announced that Forrester Research named Red Hat a Leader in The Forrester Wave: Infrastructure A… [+2356 chars]"
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "status": "ok",
+  "totalResults": 46,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "GoldenPhaseOS",
+      "title": "Show HN: Golden Phase OS – a bare-metal OS built on four-phase logic",
+      "description": "Article URL: https://github.com/lightspeedstudio/Golden-Phase-Operating-System\nComments URL: https://news.ycombinator.com/item?id=50693781\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/lightspeedstudio/Golden-Phase-Operating-System",
+      "urlToImage": "https://opengraph.githubassets.com/a5225cb20c959cefd65c9e8aef4c01dfd0eb05c23b47244779d9add002305577/lightspeedstudio/Golden-Phase-Operating-System",
+      "publishedAt": "2026-11-29T23:52:15Z",
+      "content": "glden phase pertating system hosted runtime, RISC-V and Zynq-7000 (PZ7020) bare-metal.\r\nThis repository is Golden Phase Operating System. The Cargo package name remains kairos for build stability. Fo… [+3529 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "corbet",
+      "title": "Kernel prepatch 7.4-rc5",
+      "description": "The 7.4-rc5 kernel prepatch is out for\ntesting.\n\n\nA little bit of everything, in other words. Or, to put it more\naccurately, not so much \"little\" bit. Nothing looks particularly\nstrange - there's a *lot* if small fixes for error paths\netc. Things those LLM's …",
+      "url": "https://lwn.net/Articles/1110302/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T23:44:31Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Peerzada Abrar",
+      "title": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
+      "description": "Gaja Capital leads the Series B round in the Indian physical AI company, whose vision agents are used by six of the world's ten largest steel companies",
+      "url": "https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/29/full/1795944755-2571.jpeg",
+      "publishedAt": "2026-11-29T23:34:41Z",
+      "content": "Gaja Capital leads the Series B round in the Indian physical AI company, whose vision agents are used by six of the world's ten largest steel companies\r\nPinak Dattaray, founder and CEO of Ripik.ai\r\nP… [+4071 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": null,
+      "title": "Lenovo ThinkPad P14s Gen 7 Laptop: Ryzen AI 7 PRO 450, 14\" FHD+ Touch, 32GB DDR5 $1419 + Free S&H",
+      "description": "*SPECS:*[list][*]Processor: AMD Ryzen™ AI 7 PRO 450 Processor (2.00 GHz up to 5.10 GHz)[*]Operating System: Windows 11 Pro 64[*]Graphic Card: Integrated AMD Radeon™ 860M[*]Memory: 32 GB DDR5-5600MT/s...",
+      "url": "https://slickdeals.net/f/20411370-lenovo-thinkpad-p14s-gen-7-14-fhd-ips-touch-ryzen-ai-7-pro-450-32gb-ddr5-1tb-ssdm-radeon-860m-win-11-pro-1419",
+      "urlToImage": "https://slickdeals.net/attachment/3/0/3/6/3/4/6/450x450/22684527.thumb",
+      "publishedAt": "2026-11-29T23:01:29Z",
+      "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor… [+26 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leicarumors.com"
+      },
+      "author": "LR admin",
+      "title": "Leica weekly digest #260",
+      "description": "→ A new TTartisan AF 12mm f/2.8 full-frame autofocus ultra-wide-angle lens for L-mount is coming soon (B&H Photo |  TTartisan). → Leica Store Miami 2026 gift guide. → Leica SL3 Series and Leica Q3 Family – new features with firmware 5.0.0. → The rare Leica BO…",
+      "url": "https://leicarumors.com/2026/11/29/leica-weekly-digest-260.aspx/",
+      "urlToImage": "http://leicarumors.com/wp-content/uploads/2026/11/Leica-BOX-prototype-camera.jpg",
+      "publishedAt": "2026-11-29T22:51:15Z",
+      "content": "FCC disclosure statement: this post may contain affiliate links or promotions that do not cost readers anything but help keep this website alive. As an Amazon Associate, I earn from qualifying purcha… [+253 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'edac_urgent_for_v7.4_rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/ras/ras",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2dc1ae5b46584a151fcfda5699e76bf7f6fc577f",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T22:14:09Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'x86-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2b51da20dc62934a4add515a59043002f2d31d96",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T21:48:26Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'sched-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=945795c627313ecb805efe6d7cfce35ecfd65787",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T21:41:39Z",
+      "content": "Pull scheduler fixes from Ingo Molnar:\n\n - Clear stale rq->dl_server when core-sched replaces a pick\n (Fernand Sieber)\n\n - Don't charge core-sched forced idle to the DL servers\n (Fernand Sieber)\n\n - … [+1207 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'perf-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2328801b31400659a9bb87d9762a213715ac1d00",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T21:38:01Z",
+      "content": "Pull performance events fixes from Ingo Molnar:\n\n - Cancel hrtimer on perf_pmu_unregister() (Peter Zijlstra)\n\n - Fix perf_pmu_register() sysfs race (Peter Zijlstra)\n\n - Fix UAF from remove_on_exec wi… [+1144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "dhadmin",
+      "title": "Offworold Turns the M-VAVE FM-1 Into Blade Runner-Inspired Drone Synth",
+      "description": "OFFWORLD is a free beta firmware for the M-VAVE FM-1 that transforms the compact instrument into a cinematic drone synth, with detuned brass, expansive reverb, expressive performance modes and animated night-city scenes.… Read More Offworold Turns the M-VAVE …",
+      "url": "https://www.synthtopia.com/content/2026/11/29/offworold-turns-the-m-vave-fm-1-into-blade-runner-inspired-drone-synth/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/07/m-vave-fm-1-1.jpg",
+      "publishedAt": "2026-11-29T21:26:10Z",
+      "content": "OFFWORLD is a new firmware for the M-VAVE FM-1, that turns the compact FM instrument into an atmospheric drone synth, inspired by Blade Runner &amp; the soundtracks of 1980s science-fiction films.\r\nC… [+1500 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+      "description": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
+      "url": "https://biztoc.com/x/b7d6a7535c12977f",
+      "urlToImage": "https://cdn.biztoc.com/b7d6a7535c12977f_s.webp",
+      "publishedAt": "2026-11-29T21:23:50Z",
+      "content": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.\r\nThis story appeared on theblock.co, 2026-11-29 21:21:22."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'locking-urgent-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0aa17b8efc7e1647f1fdb897eb319476958c6364",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T20:52:52Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Leopold Aschenbrenner’s next big AI bet: billions of robots",
+      "description": "Business Wire/AP\nAschenbrenner's fund, Situational Awareness, has invested in robotics startup Physical Intelligence.\nHe envisions robots building factories, data centers, and mining asteroids for gold.\nSituational Awareness is scouting robotics investments a…",
+      "url": "https://biztoc.com/x/6dffe8fd646768eb",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-11-29T20:23:11Z",
+      "content": "Business Wire/APAschenbrenner's fund, Situational Awareness, has invested in robotics startup Physical Intelligence.He envisions robots building factories, data centers, and mining asteroids for gold… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Rya Jetha",
+      "title": "Leopold Aschenbrenner’s next big AI bet: billions of robots",
+      "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.",
+      "url": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11",
+      "urlToImage": "https://i.insider.com/6b0c820c0b69407d788a78de?width=1200&format=jpeg",
+      "publishedAt": "2026-11-29T20:12:01Z",
+      "content": "Situational Awareness's Leopold Aschenbrenner thinks the next ChatGPT moment will not happen on a screen.\r\nThe Gen Z hedge-fund manager, whose AI-focused fund nearly collapsed this summer, is betting… [+4846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'docs-secbugs-7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/docs/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a30be8b2de97d6430a91246d7d72e36a3696c2fd",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T20:08:39Z",
+      "content": "Pull documentation update from Jonathan Corbet:\n \"A set of updates to security-bugs.rst from Willy Tarreau, who says:\n\n Here comes the v2 of a new batch of updates for the security bugs doc,\n essenti… [+2185 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'fixes-2026-11-29' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d89b56aeb013309b75f18c505f989fd966eda80f",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T19:33:39Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Samsung will reportedly reveal its first humanoid robot at CES",
+      "description": "The debut will follow up on the company's recently-created robotics division.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186907707",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:14:14Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Hartley Charlton",
+      "title": "iPod Nano Can Finally Run iOS",
+      "description": "A new, unofficial software project allows Apple's seventh-generation iPod nano to run iOS and classic iPhone apps.\n\n\n\n\n\nDespite looking like a miniature iPod touch, the device originally ran its own operating system with an unusual, iOS 6-like interface and r…",
+      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+      "urlToImage": "https://images.macrumors.com/t/rFzT2_a9B_WTLCgKx9kQqrtr4_k=/1600x0/article-new/2026/11/ipod-nano-7-ios-project.jpeg",
+      "publishedAt": "2026-11-29T18:10:38Z",
+      "content": "A new, unofficial software project allows Apple's seventh-generation iPod nano to run iOS and classic iPhone apps.\r\nDespite looking like a miniature iPod touch, the device originally ran its own oper… [+2249 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "times news network",
+      "title": "Goa’s oldest private engg college gets humanoid robotics lab",
+      "description": "Goa’s first physical AI, robotics and humanoid centre opens at PCCE Verna in partnership with Sirena Technologies, offering hands-on learning and research.",
+      "url": "https://timesofindia.indiatimes.com/city/goa/goas-oldest-private-engg-college-gets-humanoid-robotics-lab/articleshow/136273377.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136273375/136273375.jpg",
+      "publishedAt": "2026-11-29T17:52:56Z",
+      "content": "Panaji: Padre Conceicao College of Engineering (PCCE), Verna, the first private engineering college to be established in Goa in 1997, has recently added an AI robotics and humanoid robotics lab to it… [+2175 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'ntfs-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/ntfs",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ca20d5a011d35fc25e328fe31ac47f7aae557c5a",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:51:56Z",
+      "content": "Pull ntfs fixes from Namjae Jeon:\n\n - Convert the correct named $DATA stream when making room in a full MFT\n record. Check for an exact name match, skip cached sibling streams,\n and avoid waiting on … [+1005 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'ksmbd-for-7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/smb",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=96c2460c9ed4034f7ef18265a5a11844b0da849c",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:15:00Z",
+      "content": "Pull smb server fixes from Namjae Jeon:\n\n - Validate SMB2 LOCK requests before checking the unlock-only rule for\n expired Kerberos sessions. This prevents an out-of-bounds read while\n allowing client… [+1126 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "description": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research. Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests…",
+      "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-1.webp",
+      "publishedAt": "2026-11-29T15:59:33Z",
+      "content": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research. Now, a preliminary b… [+3953 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "dunhill",
+      "title": "[GUI Plugin] Calibre Skins",
+      "description": "*Calibre Skins*\n\nCalibre Skins puts a cosmetic \"skin\" over calibre's interface. It changes how windows, buttons and the main views look, without touching calibre itself: choose No skin and calibre looks exactly as before.\n\nChanging the look of calibre's inter…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=d28899cd3539a79523fd72640b2145b4&p=4625581#post4625581",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T15:46:13Z",
+      "content": "Calibre SkinsCalibre Skins puts a cosmetic \"skin\" over calibre's interface. It changes how windows, buttons and the main views look, without touching calibre itself: choose No skin and calibre looks … [+6379 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Quicklisp.org"
+      },
+      "author": null,
+      "title": "November 2026 Quicklisp dist update now available",
+      "description": "New projects:<ul><li>0conf — Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. — MIT</li><li>adjuvant — Various utility functions and macros used in several packages. — MIT</li><li>affinity — A higher layer of abstraction over CFFI. — MIT…",
+      "url": "https://blog.quicklisp.org/2026/11/november-2026-quicklisp-dist-update-now.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T14:50:10Z",
+      "content": "New projects:\r\n<ul><li>0conf  Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. MIT</li><li>adjuvant  Various utility functions and macros used in several packages. MIT</li><li>a… [+16669 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ieee.org"
+      },
+      "author": "Stephen Cass",
+      "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+      "description": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics…",
+      "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+      "urlToImage": "https://spectrum.ieee.org/media-library/diagram-of-numbered-electronic-devices-from-satellite-and-sensors-to-computers-and-consoles.png?id=68751513&width=1200&height=600&coordinates=0%2C35%2C0%2C178",
+      "publishedAt": "2026-11-29T14:00:01Z",
+      "content": "Its time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty… [+1454 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "\"One Person Goes Fast, a Group Goes Far\": EngineAI Wishes to Build a Global Ecosystem on Its Worldwide Developer Conference",
+      "description": "EngineAI, an innovation practitioner in humanoid robotics, hosted its inaugural EngineAI Worldwide Developer Conference in Shenzhen, China, showcasing two robot foundational models alongside a smart inspection solution and the \"Parallel Space\" whole-body tele…",
+      "url": "https://biztoc.com/x/7203ef9b5c3e78dd",
+      "urlToImage": "https://cdn.biztoc.com/7203ef9b5c3e78dd_s.webp",
+      "publishedAt": "2026-11-29T13:03:49Z",
+      "content": "EngineAI, an innovation practitioner in humanoid robotics, hosted its inaugural EngineAI Worldwide Developer Conference in Shenzhen, China, showcasing two robot foundational models alongside a smart … [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "thfeed",
+      "title": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests",
+      "description": "Chinese robotics engineers have developed a fireproof robotic dog.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186905725",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T12:52:19Z",
+      "content": "When I left you, I was but the pupil. Now, I am the master.\r\n- Darth Vader"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "三星首款人形機械人　消息指 CES 2027 首度公開亮相",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1795955804629\"} -->\n三星電子計劃於明年 1 月舉行的 CES 2027，首次向公眾展示自家研發的人形機械人原型。路透社 11 月 29 日引述一名熟悉情況人士報道，三星董事會已率先看過原型；由於三星尚未公開機械人，消息人士要求匿名。三星拒絕就報道置評。展會將於 2027 年 1 月 6 日至 9 日在美國拉斯維加斯舉行。\n<!-- /wp:paragraph -->\n…",
+      "url": "https://www.newmobilelife.com/2026/11/29/samsung-humanoid-robot-ces-2027/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/11/samsung-booth-1.jpg",
+      "publishedAt": "2026-11-29T12:40:00Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1795955804629\"} -->\n三星電子計劃於明年 1 月舉行的 CES 2027，首次向公眾展示自家研發的人形機械人原型。路透社 11 月 29 日引述一名熟悉情況人士報道，三星董事會已率先看過原型；由於三星尚未公開機械人，消息人士要求匿名。三星拒絕就報道置評… [+1368 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech",
+      "description": "AI dominated the weekend’s biggest tech stories, spanning geopolitics, semiconductor security, robotics, corporate lawsuits and congressional scrutiny. From Kevin O’Leary’s change of heart about President Donald Trump",
+      "url": "https://biztoc.com/x/fbbc32a602da0e54",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-11-29T12:33:45Z",
+      "content": "AI dominated the weekends biggest tech stories, spanning geopolitics, semiconductor security, robotics, corporate lawsuits and congressional scrutiny. From Kevin OLearys change of heart about Preside… [+73 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "Mark Tyson",
+      "title": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests",
+      "description": "Chinese robotics engineers have developed a fireproof robotic dog.",
+      "url": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/NQvRJeM7kwYqLBLUq3u7gF-1920-80.png",
+      "publishedAt": "2026-11-29T12:30:44Z",
+      "content": "Chinese robotics engineers have developed a fireproof robotic dog, reports the country's Science and Technology Daily. The knee-high silver-grey quadruped was successfully demonstrated in fires ragin… [+3122 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "thfeed",
+      "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
+      "description": "Low-level hardware enthusiast creates the tiniest USB GPU with 20 cents of components &mdash; \"high-res\" text and low-rest graphics with little more than a microcontroller\n                                                                                       …",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186905441",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T11:52:07Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "ShiMetaPi's $39 Pico-G1 Puts Linux and a 4K Camera Chip on a Board 21 mm Wide",
+      "description": "Buyers get published source code and AI samples, but the software kit sits on an aging kernel and a very similar Rockchip-based rival starts lower.",
+      "url": "https://lockergnome.com/pick-f2a751a3e1c4ab0c0da67d4d1530596397f7fb999220084a1307a4393985b194/",
+      "urlToImage": "https://lockergnome.com/_astro/pick-f2a751a3e1c4ab0c0da67d4d1530596397f7fb999220084a1307a4393985b194.Temi7wTS_Z1A3bCY.jpg",
+      "publishedAt": "2026-11-29T11:39:15Z",
+      "content": "TL;DR\r\nThe ShiMetaPi Pico-G1 is a 72.2 x 21 mm Linux computer built on GOKEs GK7206 camera processor. It has Ethernet, a camera connector and a 1.0 TOPS neural engine, and it sells on AliExpress from… [+5398 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "ShiMetaPi's $39 Pico-G1 Puts Linux and a 4K Camera Chip on a Board 21 mm Wide",
+      "description": "Buyers get published source code and AI samples, but the software kit sits on an aging kernel and a very similar Rockchip-based rival starts lower.",
+      "url": "https://lockergnome.com/shimetapi-s-39-pico-g1-puts-linux-and-a-4k-camera-chip-on-a/",
+      "urlToImage": "https://lockergnome.com/_astro/shimetapi-s-39-pico-g1-puts-linux-and-a-4k-camera-chip-on-a.Temi7wTS_Z2rDePg.jpg",
+      "publishedAt": "2026-11-29T11:39:15Z",
+      "content": "TL;DR\r\nThe ShiMetaPi Pico-G1 is a 72.2 x 21 mm Linux computer built on GOKEs GK7206 camera processor. It has Ethernet, a camera connector and a 1.0 TOPS neural engine, and it sells on AliExpress from… [+5398 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "editors@tomshardware.com (Bruno Ferreira) , Bruno Ferreira",
+      "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
+      "description": "Low-level hardware enthusiast creates the tiniest USB GPU with 20 cents of components — \"high-res\" text and low-rest graphics with little more than a microcontroller",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/bitluni-builds-a-20-cent-usb-gpu-from-a-single-microcontroller-uses-pwm-tricks-and-sram-caching-for-a-24x-speed-boost-outputs-rick-astley-animations-to-a-crt-tv",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/HCTgyVR3L6S9JjtwmnsPLB-2299-80.png",
+      "publishedAt": "2026-11-29T11:30:00Z",
+      "content": "YouTuber Bitluni is well known for his oddly endearing endeavors with low-level hardware work, and this time he chose a seemingly simple one: use no main components other than a small microcontroller… [+3445 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "stopchan",
+      "title": "CoolReader OPDS",
+      "description": "*CoolReader OPDS* - continuation and development of the classic CoolReader for PocketBook.\nAuthor: pojik (not present on the forum)\n\nWhat's new compared to classic CoolReader:\n- *Support for PDF and DjVu formats* (as original pages and, if a text layer exists…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=b20325c14c00f89b279644e566662b80&p=4625518#post4625518",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T11:03:35Z",
+      "content": "CoolReader OPDS - continuation and development of the classic CoolReader for PocketBook.Author: pojik (not present on the forum)What's new compared to classic CoolReader:- Support for PDF and DjVu fo… [+1229 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": null,
+      "title": "GEEKOM GeekBook M16: 16\" FHD+ IPS, Intel Ultra 9 185H, 16GB LPDDR5, 512GB SSD, Win 11 Pro, 99.9Whr Battery $768.55",
+      "description": "Available at:Amazon [amazon.com]\nGEEKOM [geekompc.com]eCoupon at checkout: M16BFS23\n\n\nSPECS:Weight: 3.8 lbs (1.73 kg)\nOperating System: Pre-installed with Windows 11 pro(Linux Compatible)\nCPU: Intel®",
+      "url": "https://slickdeals.net/f/20433060-geekom-geekbook-m16-16-fhd-ips-intel-ultra-9-185h-16gb-lpddr5-512gb-ssd-win-11-pro-99-9whr-battery-768-55",
+      "urlToImage": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/22675815.thumb",
+      "publishedAt": "2026-11-29T08:56:36Z",
+      "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor… [+26 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sonyalpharumors.com"
+      },
+      "author": "AndreaMobile",
+      "title": "One source claims Sony will announce some kind of new “software” related news on December 2",
+      "description": "One source claims that Sony will have some kind of photography related software announcement on December 2. I don’t know if this is a firmware update announcement, or something else. But we should expect something this week…\nThe post One source claims Sony wi…",
+      "url": "https://www.sonyalpharumors.com/one-source-claims-sony-will-announce-some-kind-of-new-software-related-news-on-december-2/",
+      "urlToImage": "https://www.sonyalpharumors.com/wp-content/uploads/2025/09/SonyAlpha.jpg",
+      "publishedAt": "2026-11-29T08:47:19Z",
+      "content": "Disclaimer: SonyAlphaRumors has no affiliation with any of the equipment manufacturers mentioned on this site. Please visit their official websites by typing the specific brand name and adding .com a… [+804 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCWorld"
+      },
+      "author": "DealPost Team",
+      "title": "This Black Friday deal is still live: Get Microsoft Office and Windows 11 Pro for life for $29",
+      "description": "TL;DR: Get Microsoft Office and Windows 11 Pro together for life for just $28.97 (reg. $418.99) for Black Friday.\r\n\n\n\n\nBetween Microsoft 365 and Windows 10, you have a subscription you’re stuck paying for indefinitely and an operating system that only barely …",
+      "url": "https://www.pcworld.com/article/3297674/this-black-friday-deal-is-still-live-get-microsoft-office-and-windows-11-pro-for-life-for-29.html",
+      "urlToImage": "https://www.pcworld.com/wp-content/uploads/2026/11/3297674-0-01785900-1795939231-ultimate-mso-x-win-1.jpg?quality=50&strip=all",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "TL;DR: Get Microsoft Office and Windows 11 Pro together for life for just $28.97 (reg. $418.99) for Black Friday.\n\nBetween Microsoft 365 and Windows 10, you have a subscription you’re stuck paying fo… [+1079 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Copyninja.in"
+      },
+      "author": null,
+      "title": "Vasudev Kamath: Adding BIOS and Other Architecture support for debian-cloud-mkosi",
+      "description": "In my previous blog post\nI mentioned that the tooling was mostly interested in using UEFI based images\nonly and hence did not consider supporting legacy BIOS based boot. I received a\nmail from Noah Meyerhans, member of Debian Cloud team about an open merge\nre…",
+      "url": "https://copyninja.in/blog/mkosi-bios-cloud.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T06:20:00Z",
+      "content": "In my previous blog post\r\nI mentioned that the tooling was mostly interested in using UEFI based images\r\nonly and hence did not consider supporting legacy BIOS based boot. I received a\r\nmail from Noa… [+6142 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'scsi-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4f069ab1ec243e6b60dc438772905855c60774e8",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T04:50:44Z",
+      "content": "Pull SCSI fixes from James Bottomley:\n \"Bug fixes, mostly in drivers. The only core change is to add service\n action in to the SCSI ioctl to support ATA depopulation.\n\n The largest driver fix is in u… [+1442 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Reuters",
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "description": "Samsung Electronics previews its first humanoid robot, plans January reveal and CES 2025 showcase, advancing RX unit and factory-to-consumer robotics ambition.",
+      "url": "https://www.thehindubusinessline.com/info-tech/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/article71756881.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/mcnxe7/article71756890.ece/alternates/LANDSCAPE_1200/2026-11-13T001004Z_2142204425_RC2LEGAHL4NY_RTRMADP_3_MODINE-M-A-SAMSUNG.JPG",
+      "publishedAt": "2026-11-29T03:58:08Z",
+      "content": "Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memor… [+2252 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Samsung readies its first humanoid robot for a CES debut",
+      "description": "Samsung's humanoid robot debut at CES could redefine its growth strategy, leveraging robotics to diversify beyond cyclical core businesses.\nThe post Samsung readies its first humanoid robot for a CES debut appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/samsung-humanoid-robot-ces-debut/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28225402/library-samsung-readies-its-first-humanoid-robot-for-a-ces-debut-800x450.jpg",
+      "publishedAt": "2026-11-29T03:54:13Z",
+      "content": "The memory chip and smartphone giant reportedly showed a prototype to its board and plans a public reveal in JanuarySamsung Electronics has built a humanoid robot, and it reportedly wants to show it … [+3711 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'block-7.4-20261127' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3dbdc13bd4b313b3d94c0f719378a4641a39db46",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T02:14:47Z",
+      "content": "Pull block fixes from Jens Axboe:\n\n - Fix discard splitting for non-power-of-two granularities, as dm-thin\n otherwise never saw a complete block and left the mapping allocated\n\n - Reject a zero-lengt… [+625 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Photorumors.com"
+      },
+      "author": "PR admin",
+      "title": "What else is new?",
+      "description": "Here is what else is new: Light Lens Lab 40mm f/2 “Hua” limited special-project lens for Leica M-mount is now available for purchase ($237 with included discount code) Leica x Billingham = two new camera bags Akara Labs and AKuser Black Friday offers (Leica a…",
+      "url": "https://photorumors.com/2026/11/28/what-else-is-new-945/",
+      "urlToImage": "http://photorumors.com/wp-content/uploads/2025/07/What-else-is-new-banner-logo-4.png",
+      "publishedAt": "2026-11-29T00:12:00Z",
+      "content": "FCC disclosure statement: this post may contain affiliate links or promotions that do not cost readers anything but help keep this website alive. As an Amazon Associate, I earn from qualifying purcha… [+253 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-11-28",
+      "description": "The 10 highest-rated articles on\nHacker News\non November 28, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nGPT 6.2 Astra Solves a Historical Mystery\n(comments)\n</li>\n<li>\nThe Balatro Timeline\n(comments)\n</li>\n<li>\nMichael Niels…",
+      "url": "https://www.daemonology.net/hn-daily/2026-11-28.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non November 28, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 134,
+  "articles": [
+    {
+      "id": "369c55349c2f368dc0fbe5f5b7f0d623",
+      "title": "Amazon Web Services bets on new chips, technologies to handle compute capacity constraints as AI agents enter everyday use",
+      "description": "As artificial intelligence (AI) agents move into mainstream software and cloud workloads, Amazon Web Services (AWS) announced at its annual re:Invent 2026",
+      "content": "As artificial intelligence (AI) agents move into mainstream software and cloud workloads, Amazon Web Services (AWS) announced at its annual re:Invent 2026 event that it is rolling out a sweeping upgrade to its custom-designed silicon lineup, includin... [4858 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-bets-on-new-chips-technologies-to-handle-compute-capacity-constraints-as-ai-agents-enter-everyday-use/articleshow/136352053.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136352163,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-01T23:36:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7979717e5d210d09ecaa95176dab1a2e",
+      "title": "AWS re:Invent 2026: Matt Garman's keynote takes on trust, cost and security to get AI agents out of the pilot phase",
+      "description": "AWS CEO, Matt Garman, used his re:Invent 2026 keynote to tackle the three things he says are stopping businesses from handing real work to AI agents: trust, cost and security.",
+      "content": "AWS CEO, Matt Garman, used his re:Invent 2026 keynote to tackle the three things he says are stopping businesses from handing real work to AI agents: trust, cost and security.\nThe answers came thick and fast. There's a free, open-weight Amazon model ... [17555 chars]",
+      "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-matt-garmans-keynote-takes-on-trust-cost-and-security-to-get-ai-agents-out-of-the-pilot-phase",
+      "image": "https://media.itwire.com/2026/12/01/aws-re-invent-2026-matt-garmans-keynote-takes-on-trust-cost-and-security-to-get-ai-agents-out-of-the-pilot-phase-85f1e6bae262.webp",
+      "publishedAt": "2026-12-01T23:34:24Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "e9fb372a920188195cabe23301c516d6",
+      "title": "Amazon Web Services launches AWS Continuum, expands partnership with OpenAI to tackle increasing hacking incidents",
+      "description": "Days after Amazon Web Services (AWS) CEO Matt Garman argued for “better engineering” rather than “brakes” to stop rogue AI agents, the cloud giant has",
+      "content": "Days after Amazon Web Services (AWS) CEO Matt Garman argued for “better engineering” rather than “brakes” to stop rogue AI agents, the cloud giant has rolled out major upgrades to AWS Continuum, an autonomous security service built to protect softwar... [4877 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-launches-aws-continuum-expands-partnership-with-openai-to-tackle-increasing-hacking-incidents/articleshow/136351939.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136351993,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-01T23:31:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "240acb89cf5ed50133666d792e98e171",
+      "title": "Amazon Web Services finds way for companies to trust AI agents for their work while giving them more autonomy, launches Greenlight",
+      "description": "Even as companies deploy autonomous artificial intelligence (AI) agents to handle complex operations, many remain hesitant to let them act without",
+      "content": "Amazon Web Services\nEven as companies deploy autonomous artificial intelligence (AI) agents to handle complex operations, many remain hesitant to let them act without constant human supervision, especially when high-stakes tasks like moving money, bo... [3233 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-finds-way-for-companies-to-trust-ai-agents-for-their-work-while-giving-them-more-autonomy-launches-greenlight/articleshow/136351987.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136352001,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-01T23:29:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "eed6cf7b2ce94d86c19d29b454e8204a",
+      "title": "Amazon's new chips promise 5x faster inference and 10x more compute",
+      "description": "Amazon's Trainium3SR promises nearly 5x faster Ergo inference, while Trainium4 targets 10x the computing power of its predecessor.",
+      "content": "Amazon is developing a new approach to AI computing that could significantly accelerate how quickly models generate responses. Its newly announced Trainium3SR system combines existing Trainium3 processors with specialized memory hardware. The setup t... [3981 chars]",
+      "url": "https://interestingengineering.com/ai-robotics/amazon-trainium3sr-trainium4-5x-faster-inference-chips",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Amazon-Trainium3SR-system.jpg",
+      "publishedAt": "2026-12-01T23:26:54Z",
+      "lang": "en",
+      "source": {
+        "id": "1a6c3258d04827f52d40713ad8166b1b",
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4a54cce1bfb8d0dd9d6bcef5342f1bd8",
+      "title": "OpenAI adds agentic insurance operation platform Strada to its Partner Network",
+      "description": "OpenAI adds Strada to its Partner Network, bringing new models to insurance AI agents for claims and policy servicing workflows.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4678430-openai-adds-agentic-insurance-operation-platform-strada-to-its-partner-network",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2305719109/image_2305719109.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-01T22:54:10Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "98ee27af789c8f86ca06a24330d0b954",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "description": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
+      "content": "Amazon recently unveiled Ergo, one of the biggest open models currently available, designed specifically for software engineering and autonomous agent workflows.\nThe model boasts 1.1 trillion parameters, which are the dials a model can tweak. The mor... [2303 chars]",
+      "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/amazon-logo-1-gID_7.png",
+      "publishedAt": "2026-12-01T21:46:03Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c9b5a0c2f2984bd36f83e5b95aa4c407",
+      "title": "Augment raises $100 million to expand AI agents across freight and distribution",
+      "description": "San Francisco-based Augment will use the funding to advance Augie, its AI agent platform for automating workflows across logistics and wholesale distribution.",
+      "content": "“The first one is making it faster to realize value … delivering real value early, in days, not weeks. The second area is making the workflows more and more self-serve … And the third area is building connectivity across our different segments,” Abbo... [3110 chars]",
+      "url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2019/03/cropped-FW-square-logo.png?w=32",
+      "publishedAt": "2026-12-01T21:11:12Z",
+      "lang": "en",
+      "source": {
+        "id": "4ce3819b1c9751d3ed773d7b33b5796f",
+        "name": "FreightWaves",
+        "url": "https://www.freightwaves.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b12958777640689e997d2e4e71664201",
+      "title": "Meta launches first AI-powered device Muse Charm for $299",
+      "description": "Meta's new AI agent-powered device, called Muse Charm, went on sale for $299 a pop on Tuesday -- providing a test of whether consumers want hardware other than a smartphone or smart glasses that's dedicated to artificial intelligence.",
+      "content": "Meta’s new AI agent-powered device, called Muse Charm, went on sale for $299 a pop on Tuesday — providing a test of whether consumers want hardware other than a smartphone or smart glasses that’s dedicated to artificial intelligence.\nThe stopwatch-si... [1914 chars]",
+      "url": "https://nypost.com/2026/12/01/business/meta-launches-first-ai-powered-device-muse-charm-for-299/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150605742.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-01T20:28:59Z",
+      "lang": "en",
+      "source": {
+        "id": "95a96a1867c4dac6f720e9d08d4c1b96",
+        "name": "New York Post",
+        "url": "https://nypost.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ba24ddb23b96ed41f7c0e2133205b73b",
+      "title": "JAN3's A1 Lab Takes Over Tether's PearPass",
+      "description": "JAN3's A1 Lab is taking over Tether's PearPass password manager, with a redesigned app due in Q1 2027 and an AI agent version to follow.",
+      "content": "JAN3’s artificial intelligence lab, A1 Lab, is taking over PearPass, the open-source, peer-to-peer password manager Tether launched a year ago, and plans to relaunch it with a redesigned app in the first quarter of 2027, the company said Tuesday.\nA1 ... [3640 chars]",
+      "url": "https://bitcoinmagazine.com/news/jan3-a1-lab-pearpass-tether",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-53.jpg",
+      "publishedAt": "2026-12-01T20:15:00Z",
+      "lang": "en",
+      "source": {
+        "id": "c7b51016224e0beee4dede7dac97511e",
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com",
+        "country": "us"
+      }
+    }
+  ]
+}

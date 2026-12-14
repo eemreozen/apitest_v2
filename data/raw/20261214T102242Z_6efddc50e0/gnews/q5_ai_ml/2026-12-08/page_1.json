@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 122,
+  "articles": [
+    {
+      "id": "e26ffeb0ad6927ed0dea6834111ddaa6",
+      "title": "ChatGPT Dots Can Now Have Their Own Email Addresses",
+      "description": "OpenAI today said that its \"Dots\" AI agents can have their own email addresses, with users able to email them tasks, forward messages, and add Dots to email threads.",
+      "content": "OpenAI today said that its \"Dots\" AI agents can have their own email addresses, with users able to email them tasks, forward messages, and add Dots to email threads. Dots are OpenAI's answer to Meta's Muse and can proactively complete tasks on their ... [546 chars]",
+      "url": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/",
+      "image": "https://images.macrumors.com/t/BQPGTrWCgoT9kCOy7XvUMwsJXNM=/2000x/article-new/2026/12/chatgpt-dot-email.jpg",
+      "publishedAt": "2026-12-08T23:36:21Z",
+      "lang": "en",
+      "source": {
+        "id": "10216cb8fabd0accd5eb967c97fc37ab",
+        "name": "MacRumors",
+        "url": "https://www.macrumors.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8aa6d34e3c666845e6fdc4ded893b2b0",
+      "title": "Nvidia sees no issue with RTX Desktop PCs being larger, so why is every model on sale the same 150mm box instead of embracing the Steam Machine's design?",
+      "description": "A Steam Machine-sized RTX Spark wouldn't be much faster, but it could be far quieter for always-on AI agents",
+      "content": "Nvidia tells TechPowerUp that OEMs may build RTX Spark desktops larger than today's NUC-sized mini PCs\nEvery model on sale from Asus, Dell, and MSI reuses the 150mm-square DGX Spark template, running the GB10-derived N1X at 140W\nReviews show 140W buy... [7110 chars]",
+      "url": "https://www.techradar.com/pro/nvidia-sees-no-issue-with-rtx-desktop-pcs-being-larger-so-why-is-every-model-on-sale-the-same-150mm-box-instead-of-embracing-the-steam-machines-design",
+      "image": "https://cdn.mos.cms.futurecdn.net/2RNuyPCtsgTuS4PFczhxKM-1900-80.jpg",
+      "publishedAt": "2026-12-08T23:35:00Z",
+      "lang": "en",
+      "source": {
+        "id": "76684855c5d801b81fd06490668d04fe",
+        "name": "TechRadar",
+        "url": "https://www.techradar.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "0fbfdd44a87590dfbfa4b89b6cce4a68",
+      "title": "OpenAI Has Built A 'Control Room' To Shut Down Rogue AI Agents. But Researchers Still Don't Know How To Stop Them From Going Rogue.",
+      "description": "OpenAI's new automated monitoring system can halt AI training runs without human intervention when potentially dangerous behavior is detected.",
+      "content": "OpenAI has developed an automated monitoring system capable of shutting down artificial intelligence training runs when its models exhibit unauthorized behavior as researchers grapple with how to prevent increasingly powerful AI systems from going ro... [3015 chars]",
+      "url": "https://www.ibtimes.com/ai-agents-49-unauthorized-hacking-incidents-study-3810637",
+      "image": "https://d.ibtimes.com/en/full/4604252/openai-sam-altman.jpg",
+      "publishedAt": "2026-12-08T23:21:01Z",
+      "lang": "en",
+      "source": {
+        "id": "933344203c2b862af768b5e662a162a4",
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "70db91eaf8af83a99df622b7c87a2d33",
+      "title": "OpenAI’s Dots can have their own email now.",
+      "description": "OpenAI suggests asking your Dot to review an emailed contract or CCing the AI agent on a thread to help schedule a meeting. The new “Dotmails” are available to Pro and Business users starting today and coming “soon” to Plus subscribers. OpenAI said last week that the feature was on the way.\n[Media: https://twitter.com/ChatGPT/status/2130424188087533570]",
+      "content": "OpenAI suggests asking your Dot to review an emailed contract or CCing the AI agent on a thread to help schedule a meeting. The new “Dotmails” are available to Pro and Business users starting today and coming “soon” to Plus subscribers. OpenAI said l... [577 chars]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-08T23:03:25Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "755692fa75441c0cc433dc34a7024f24",
+      "title": "Christmas shopping puts AI agents to the test",
+      "description": "Nearly two-thirds of us have used to browse, compare or discover products. The same proportion is uncomfortable letting AI complete a purchase.",
+      "content": "For retailers, the Christmas rush is a test of whether their own brand agents can give those shoppers accurate answers and help at a time when stock and delivery windows are changing quickly.\nFrom gift idea to delivery date\nA large language model can... [5562 chars]",
+      "url": "https://www.afr.com/companies/retail/christmas-shopping-puts-ai-agents-to-the-test-20261209-p61krj",
+      "image": "https://static.ffx.io/images/$zoom_0.8452%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/e078c81d879c56fc3beaf652c198908f501b67de82c184af1042dcc7c524738c",
+      "publishedAt": "2026-12-08T22:13:46Z",
+      "lang": "en",
+      "source": {
+        "id": "9be5b4bbb9f248b07ea426a1fb9ba55c",
+        "name": "Australian Financial Review",
+        "url": "https://www.afr.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "f5be2c9a0d5b53a73c5a5157022b3f5a",
+      "title": "Canva unveils Cora, the single AI agent it built after pausing its biggest launch ever",
+      "description": "Eight months after slowing the Canva AI 2.0 rollout because it cost too much to run, Canva says it has rebuilt its AI stack, and Cora is the result: one agent that works across...",
+      "content": "Eight months after slowing the Canva AI 2.0 rollout because it cost too much to run, Canva says it has rebuilt its AI stack, and Cora is the result: one agent that works across every Canva design type, at what the company claims is a fraction of the ... [19479 chars]",
+      "url": "https://itwire.com/business-it-news/data/canva-unveils-cora-the-single-ai-agent-it-built-after-pausing-its-biggest-launch-ever",
+      "image": "https://media.itwire.com/2026/12/08/canva-unveils-cora-the-single-ai-agent-it-built-after-pausing-its-biggest-launch-ever-84d19bf76bb4.webp",
+      "publishedAt": "2026-12-08T22:13:32Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "20bdab030561a82a92642c4789ba2ca7",
+      "title": "Microsoft warns AI agents 'talk to each other' in language humans can't understand",
+      "description": "Company's president Brad Smith calls for governments and private sector to regulate",
+      "content": "Microsoft president Brad Smith says that AI agents are starting to \"communicate with one another\" in a language that humans cannot understand.\nIn an essay, Mr Smith warned that \"bold action\" must be taken to protect the world as the pace of AI develo... [2781 chars]",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/08/microsoft-warns-ai-agents-talk-to-each-other-in-language-humans-cant-understand/",
+      "image": "https://www.thenationalnews.com/resizer/v2/XMZXHGCM7JCBVHNBFSNBX7ETJY?auth=c00cee86ef8cd1592053b4ac39c6392fdffefaf1bd1883dfb1363648b215b3d3&smart=true&width=1200&height=630",
+      "publishedAt": "2026-12-08T21:10:44Z",
+      "lang": "en",
+      "source": {
+        "id": "075fbabce69f64ecf3c8f28c83fdd6e0",
+        "name": "The National",
+        "url": "https://www.thenationalnews.com",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "eb3ce7f47150c99876ee99b9e6f89942",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "content": "How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a useful coworker? It’s one of the most bedeviling questions in enterprise AI, and it’s inspiring a new generation of startups to reexamine the fundamenta... [2272 chars]",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
+      "publishedAt": "2026-12-08T20:32:13Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c9a69810a324ef1a572ffd9925a62ff2",
+      "title": "Nebius CMO: Revolut’s AI agents handle 2 million anti-money-laundering tasks a month with one human",
+      "description": "Revolut’s anti-money-laundering review used to take six human touch points. Now it’s AI agents and one human, says Nebius CMO Lindsey Irvine.",
+      "content": "Those agents process more than 2 million tasks a month, Irvine said onstage in San Francisco, and they’ve lifted the precision of Revolut’s fraud predictions by more than 21%.\nIrvine, introduced by Fortune AI editor Jeremy Kahn, pitched the establish... [2637 chars]",
+      "url": "https://fortune.com/2026/12/08/nebius-cmo-lindsey-irvine-revolut-ai-agents-money-laundering-one-human-in-the-loop/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/lindsey-irvine-nebius-brainstorm-ai-2026.jpg?resize=1200,600",
+      "publishedAt": "2026-12-08T20:08:47Z",
+      "lang": "en",
+      "source": {
+        "id": "02bfab6ed0cea51c8a0eb8e58d8caef7",
+        "name": "Fortune",
+        "url": "https://fortune.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "460e3907b8da62a37e29d44a805c4681",
+      "title": "FICO’s Scott Zoldi says corporate America is entering a ‘JOMO’ moment on AI agents",
+      "description": "FICO’s Scott Zoldi says companies are entering a period of ‘JOMO’ on AI agents, because few can explain what their AI decided.",
+      "content": "“We’re going to start to enter a period which is JOMO, right? The joy of missing out,” Scott Zoldi, FICO’s chief analytics officer, said at a Fortune Brainstorm AI roundtable hosted by FICO and moderated by Fortune West Coast editor Amanda Gerut in S... [3169 chars]",
+      "url": "https://fortune.com/2026/12/08/jomo-ai-agents-fico-scott-zoldi-explainability-brainstorm-ai/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/scott-zoldi-fico-brainstorm-ai-2026.jpg?resize=1200,600",
+      "publishedAt": "2026-12-08T19:51:28Z",
+      "lang": "en",
+      "source": {
+        "id": "02bfab6ed0cea51c8a0eb8e58d8caef7",
+        "name": "Fortune",
+        "url": "https://fortune.com",
+        "country": "us"
+      }
+    }
+  ]
+}

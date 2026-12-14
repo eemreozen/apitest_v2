@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 27,
+  "articles": [
+    {
+      "id": "d4b23ede60b1dd44297f44e8437199dc",
+      "title": "Government to investigate apparent leak of Harry, Meghan and former prime ministers' passports",
+      "description": "The government said it was \"urgently investigating a potential breach of British nationals’ data from international databases.\" | ITV National News",
+      "content": "The government is investigating the potential leak of passport details linked to Harry, Meghan and several former prime ministers.\nSecurity researcher and blogger Eaton Zveare said in a blog post that he had accessed the details of millions of people... [2740 chars]",
+      "url": "https://www.itv.com/news/2026-12-11/government-to-investigate-apparent-leak-of-harry-meghan-and-ex-pms-passports",
+      "image": "https://images.ctfassets.net/pjshm78m9jt4/7YJIYGJqO5ytmgOIe2mXb/446076f9f754985fa97d13f15de34c06/FotoJet__37_.jpg?fm=jpg&fit=fill&f=faces&w=1600&h=900&q=80",
+      "publishedAt": "2026-12-11T12:22:03Z",
+      "lang": "en",
+      "source": {
+        "id": "8058567c977e70457c45c65529cb9946",
+        "name": "ITV News",
+        "url": "https://www.itv.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "501f83b4d8c8ee1e46059aa361f96efa",
+      "title": "UK launches probe into claims Prince Harry and Meghan Markle's passports exposed in major data breach",
+      "description": "The UK government is investigating whether British nationals’ passport details were exposed through vulnerable immigration databases in six countries.",
+      "content": "Prince Harry and Meghan Markle, the Duke and Duchess of Sussex, were among those whose passport information appeared in material published by a man identifying himself as an ethical hacker. The leaked documents reportedly also included information re... [5067 chars]",
+      "url": "https://www.hindustantimes.com/world-news/us-news/uk-launches-probe-into-claims-prince-harry-and-meghan-markles-passports-exposed-in-global-data-breach-101796988359198.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/NIGERIA-BRITAIN-ROYALS-INVICTUS-GAMES-2_1716883681502_1796989211843_lW13_6c0e22b8-a014-42b3-9080-55df3348b2fe_aQMc.jpg",
+      "publishedAt": "2026-12-11T11:43:27Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2748492f10da82a04faae6af81336b90",
+      "title": "U.K. royals, world leaders appear to have been caught up in a huge passport hack",
+      "description": "The Nigerian government has confirmed a large-scale breach of its migration database after a self-described ethical hacker appeared to publish the passports of world leaders and public figures, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan.",
+      "content": "LONDON — The Nigerian government has confirmed a large-scale breach of its migration database after a self-described ethical hacker appeared to publish the passports of world leaders and public figures, including OpenAI chief Sam Altman and Prince Ha... [3103 chars]",
+      "url": "https://www.nbcnews.com/world/africa/nigeria-confirms-data-breach-passports-royals-appear-posted-online-rcna614039",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-08/260819-harry-meghan-ew-423p-6c3727.jpg",
+      "publishedAt": "2026-12-11T11:07:51Z",
+      "lang": "en",
+      "source": {
+        "id": "77b86639d1384ac68141803ec5db27c0",
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4a8e0e49b159ef485090e3879bbc9527",
+      "title": "Harry and Meghan among millions whose passport data may have been breached",
+      "description": "LONDON — The Nigerian government has confirmed a large-scale breach of its migration database after a self-described ethical hacker appeared to publish the",
+      "content": "Check Your Credit Card If You Visited These 178 \"Compromised\" Websites, Officials Warn\nAmericans who recently visited popular websites including IKEA, Zoom, Equifax, or Alaska Airlines may want to check their credit card statements immediately. A maj... [7332 chars]",
+      "url": "https://www.newsbreak.com/nbc-news-510074/5062472219206-harry-and-meghan-among-millions-whose-passport-data-may-have-been-breached",
+      "image": "https://img.particlenews.com/img/id/1mpktC_1Hz3OceA00",
+      "publishedAt": "2026-12-11T11:07:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6080e1d38802a40f2ee0b89e3cf99c3a",
+      "title": "Nigeria confirms data breach after passports of royals appear to be posted online",
+      "description": "LONDON — The Nigerian government has confirmed a large-scale breach of its migration database after a self-described ethical hacker appeared to publish the",
+      "content": "Check Your Credit Card If You Visited These 178 \"Compromised\" Websites, Officials Warn\nAmericans who recently visited popular websites including IKEA, Zoom, Equifax, or Alaska Airlines may want to check their credit card statements immediately. A maj... [8146 chars]",
+      "url": "https://www.newsbreak.com/nbc-news-510074/5062472219206-nigeria-confirms-data-breach-after-passports-of-royals-appear-to-be-posted-online",
+      "image": "https://img.particlenews.com/img/id/1mpktC_1Hz3OceA00",
+      "publishedAt": "2026-12-11T11:07:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7b9a92110e96b67210ef5bbf5f13c929",
+      "title": "$4M on luxury cars, $200K on a jail consultant and other ways D.C. spent money",
+      "description": "The D.C. government paid out nearly $15.3 billion to 10,629 different entities in fiscal 2025. The city auditor’s new database shows where it went.",
+      "content": null,
+      "url": "https://www.washingtonpost.com/dc-md-va/2026/12/11/4m-luxury-cars-200k-jail-consultant-other-ways-dc-spent-money/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/TYEGCMGFANGULIOELBGBJ3LIEQ_size-normalized.jpg&w=1440",
+      "publishedAt": "2026-12-11T11:00:01Z",
+      "lang": "en",
+      "source": {
+        "id": "f16dc396e088c7c707eabe9d7479e7a2",
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f29439be4d1811718808d0c80c2b754d",
+      "title": "Tamil Nadu plans real-time digital tracking of mineral mining, transport and revenue collection to strengthen monitoring and enforcement",
+      "description": "CHENNAI: Tamil Nadu will soon have a comprehensive, real-time database on its mineral resources with the state govt granting in-principle approval for a",
+      "content": "TN has approved a Rs 3-crore allocation in its 2026–27 revised budget to prepare a detailed project report for a digital mineral governance platform (AI-image used for representation)\nCHENNAI: Tamil Nadu will soon have a comprehensive, real-time data... [1187 chars]",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-plans-real-time-digital-tracking-of-mineral-mining-transport-and-revenue-collection-to-strengthen-monitoring-and-enforcement/articleshow/136652362.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136652538,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-11T11:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "21a72fea9497ddede54b79af70d50b08",
+      "title": "FBI chief accused of covering up cyberattack",
+      "description": "US lawmaker accuses FBI chief Kash Patel of covering up a cyberattack on the National Crime Information Center database. Read more at straitstimes.com.",
+      "content": "WASHINGTON – A US lawmaker has accused FBI director Kash Patel of covering up a major cyberattack targeting a crime database in November , the agency’s second reported cybersecurity breach since September.\nDemocratic US Representative Jamie Raskin sa... [1657 chars]",
+      "url": "https://www.straitstimes.com/world/united-states/us-lawmaker-accuses-fbi-chief-of-covering-up-cyberattack",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/be25da4e8580e51516965b92246b3fe76b5bb0e89a00358d5f43177294ba07de?t=og",
+      "publishedAt": "2026-12-11T10:25:00Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "38040bf94104ee842399926a98a57351",
+      "title": "New MOTs rules in force as drivers reminded to keep vehicles 'legally roadworthy'",
+      "description": "New MOT rules have come into force to tackle fraud and bogus certificates, requiring garages to photograph vehicles and upload images to a national database, with fines or bans possible for rule-breakers",
+      "content": "New MOT rules have come into force to tackle fraud and bogus certificates, requiring garages to photograph vehicles and upload images to a national database, with fines or bans possible for rule-breakers\nUpdated MOT regulations have been introduced, ... [2046 chars]",
+      "url": "https://www.chroniclelive.co.uk/news/motoring/motoring-news/new-mots-rules-force-drivers-35040619",
+      "image": "https://i2-prod.chroniclelive.co.uk/article32357019.ece/ALTERNATES/s1200d/0_MOT-Certificate.jpg",
+      "publishedAt": "2026-12-11T10:20:58Z",
+      "lang": "en",
+      "source": {
+        "id": "3396ad417e0d2903accd5a027a93503e",
+        "name": "Evening Chronicle",
+        "url": "https://www.chroniclelive.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "6f22901fff8621e56189b9aa459e4f63",
+      "title": "Integris Medtech adopts fair disclosure code for UPSI under SEBI norms",
+      "description": "Integris Medtech Limited adopted a Code of Practices for Fair Disclosure of UPSI under SEBI PIT Regulations, 2015. The Board approved the Code on December 11, 2026, effective from November 28, 2026. Compliance Officer designated as Chief Investor Relations Officer to oversee disclosures. Framework mandates need-to-know basis for sharing UPSI and maintains a structured digital database.",
+      "content": "Integris Medtech Limited adopted a Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information (UPSI) on December 11, 2026. The Board of Directors approved the framework in compliance with Regulation 8(1) of the SE... [11114 chars]",
+      "url": "https://scanx.trade/stock-market-news/companies/integris-medtech-adopts-fair-disclosure-code-upsi-under-sebi-norms/58529421",
+      "image": "https://news-images.dhan.co/integris-medtech-adopts-fair-disclosure-code-upsi-under-sebi-norms.jpg",
+      "publishedAt": "2026-12-11T10:10:32Z",
+      "lang": "en",
+      "source": {
+        "id": "f746366686e467440a63dd26dbb72053",
+        "name": "scanx.trade",
+        "url": "https://scanx.trade",
+        "country": "in"
+      }
+    }
+  ]
+}

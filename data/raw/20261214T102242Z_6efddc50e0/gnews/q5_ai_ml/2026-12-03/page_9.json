@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 110,
+  "articles": [
+    {
+      "id": "bf105d1211a3a97928637d546df142df",
+      "title": "What Is Ether? Deepinder Goyal's AI Platform Can Build Apps Without Coding",
+      "description": "Deepinder Goyal has opened Eternal's AI platform Ether to businesses worldwide. Built by Zomato engineers, it lets employees create apps, automate tasks and build AI agents in minutes without coding., Technology & Science, Times Now",
+      "content": "Deepinder Goyal's New AI Platform Ether Lets Anyone Build Apps Without Coding (AI-generated)\nDeepinder Goyal is making headlines again. This time, the business mogul has announced a new AI platform, Ether, to create apps, automate everyday tasks and ... [2284 chars]",
+      "url": "https://www.timesnownews.com/technology-science/what-is-ether-deepinder-goyals-ai-platform-can-build-apps-without-coding-article-156605472",
+      "image": "https://images.timesnownews.com/thumb/msid-156605508,thumbsize-3071813,width-1280,height-720,resizemode-75/156605508.jpg",
+      "publishedAt": "2026-12-03T10:13:23Z",
+      "lang": "en",
+      "source": {
+        "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+        "name": "Times Now",
+        "url": "https://www.timesnownews.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "8956e7243e64007462e2d3d27ad513c2",
+      "title": "CNA Explains: What’s an AI agent and should you let it pay your bills?",
+      "description": "Personal AI agents are designed to make life easier, from booking appointments to managing grocery lists. But experts say giving them access to accounts and apps comes with risks.",
+      "content": "SINGAPORE: From paying bills and ordering groceries to booking appointments, personal artificial intelligence agents promise to take some of the hassle out of everyday life.\nBut that convenience comes with a catch.\nTo work effectively, AI agents ofte... [5269 chars]",
+      "url": "https://www.channelnewsasia.com/singapore/personal-ai-agents-assistants-risks-household-chores-6601856",
+      "image": "https://dam.mediacorp.sg/image/upload/s--bHUsKLjx--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/03/screenshot_2026-12-03_155659.png?itok=SL2uGWAu",
+      "publishedAt": "2026-12-03T09:13:48Z",
+      "lang": "en",
+      "source": {
+        "id": "09131c39169c9c96230862dc4c1fa727",
+        "name": "CNA",
+        "url": "https://www.channelnewsasia.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "9790617bfb1ae9a536cddde694367d6b",
+      "title": "12 months; businesses must focus on value creation: Industry leaders",
+      "description": "Artificial intelligence (AI) agents could enable individuals to launch and manage one-person startups, while businesses need to move beyond adopting advanced models and focus on converting AI technology into tangible business value, industry leaders said at the Global Technology Summit 2026.",
+      "content": "New Delhi [India], December 3 (ANI): Artificial intelligence (AI) agents could enable individuals to launch and manage one-person startups, while businesses need to move beyond adopting advanced models and focus on converting AI technology into tangi... [2437 chars]",
+      "url": "https://www.tribuneindia.com/news/business/ai-agents-may-enable-one-person-startups-in-6-12-months-businesses-must-focus-on-value-creation-industry-leaders/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTViMTU1MWUwLWVlZjgtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-12-03T09:02:59Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2c60ee100b20f6b2ebb80b391be7b6ac",
+      "title": "AI agents may enable one-person startups in 6-12 months; businesses must focus on value creation: Industry leaders",
+      "description": "Artificial intelligence (AI) agents could enable individuals to launch and manage one-person startups, while businesses need to move beyond adopting advanced models and focus on converting AI technology into tangible business value, industry leaders said at the Global Technology Summit 2026.",
+      "content": "New Delhi [India], December 3 (ANI): Artificial intelligence (AI) agents could enable individuals to launch and manage one-person startups, while businesses need to move beyond adopting advanced models and focus on converting AI technology into tangi... [2263 chars]",
+      "url": "https://www.livemint.com/technology/ai-agents-may-enable-one-person-startups-in-6-12-months-businesses-must-focus-on-value-creation-industry-leaders-11796288387976.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png",
+      "publishedAt": "2026-12-03T08:59:47Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9ceecb21e540d654b54a0c2ca5a9a660",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "description": "Perplexity blocked an autonomous AI agent seeking AWS credentials, while related attacks obtained cloud credentials at two other companies.",
+      "content": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to h... [5132 chars]",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1700-nu-rw-lo-l85-e365/Perplexity-ai.jpg",
+      "publishedAt": "2026-12-03T08:56:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a96d7446652563c6487564a0ab95ed06",
+      "title": "AI agents may enable one-person startups in 6-12 months; businesses must focus on value creation: Industry leaders",
+      "description": "Artificial intelligence (AI) agents could enable individuals to launch and manage one-person startups, while businesses need to move beyond adopting advanced models and focus on converting AI technology into tangible business value, industry leaders said at the Global Technology Summit 2026.",
+      "content": "New Delhi [India], December 3 (ANI): Artificial intelligence (AI) agents could enable individuals to launch and manage one-person startups, while businesses need to move beyond adopting advanced models and focus on converting AI technology into tangi... [823 chars]",
+      "url": "https://www.aninews.in/news/business/ai-agents-may-enable-one-person-startups-in-6-12-months-businesses-must-focus-on-value-creation-industry-leaders20261203142342/",
+      "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261203085330-thumbnail-320x180-70.jpg",
+      "publishedAt": "2026-12-03T08:53:42Z",
+      "lang": "en",
+      "source": {
+        "id": "f282f77e41f55d72f00fefcaccc92954",
+        "name": "ANI (Asian News International)",
+        "url": "https://www.aninews.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "dfdb58afb54852a59928137646239abc",
+      "title": "Malt launches AI agent search to bridge the gap between business needs and expertise",
+      "description": "/PRNewswire/ -- Malt, Europe's leading freelance management platform, has launched AI agent search, a conversational agent designed to help businesses define...",
+      "content": "You shouldn't need to be an expert in the skills you're hiring for to write a good brief; Malt's new feature diagnoses the skills gap and matches you with the right experts at the right time.\nLONDON, Dec. 3, 2026 /PRNewswire/ -- Malt, Europe's leadin... [2601 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/malt-launches-ai-agent-search-to-bridge-the-gap-between-business-needs-and-expertise-302956106.html",
+      "image": "https://i.ytimg.com/vi/FB55faFFbT8/hqdefault.jpg",
+      "publishedAt": "2026-12-03T08:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "4565b3dcb89deaeffdfdc6c11b730a89",
+      "title": "Emergent moves beyond vibe coding, builds AI agents to run small businesses",
+      "description": "Emergent is launching multiple AI agents to automate functions for small businesses, enhancing operations and efficiency. The agents will assist in marketing, customer support, and finance, thereby reducing the need for dedicated teams. A new Ads Agent, developed in partnership with Google, will help businesses create digital ad campaigns. This platform will allow entrepreneurs to manage their ideas autonomously with minimal input.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/emergent-moves-beyond-vibe-coding-builds-ai-agents-to-run-small-businesses/articleshow/136408541.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-50246,resizemode-75,msid-136408541/tech/artificial-intelligence/emergent-moves-beyond-vibe-coding-builds-ai-agents-to-run-small-businesses.jpg",
+      "publishedAt": "2026-12-03T08:25:50Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "480501aae79421eed456c387980d3157",
+      "title": "Wialon to showcase AI agents and AI-powered fleet solutions at GITEX Global 2026",
+      "description": "At Expo City Dubai, Wialon will show how telematics service providers can connect Wialon data to the AI tools they already use, and how built-in AI agents take routine setup off their plate.",
+      "content": "At Expo City Dubai, Wialon will show how telematics service providers can connect Wialon data to the AI tools they already use, and how built-in AI agents take routine setup off their plate.\nVILNIUS, Lithuania, Dec. 3, 2026 /PRNewswire/ -- Wialon wil... [3423 chars]",
+      "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/pr-newswire/wialon-to-showcase-ai-agents-and-ai-powered-fleet-solutions-at-gitex-global-2026/2482759",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/03/1334811.jpg",
+      "publishedAt": "2026-12-03T08:23:53Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "02cfb4829a9b8155e1a3982f65a9b6b4",
+      "title": "Wialon to showcase AI agents and AI-powered fleet solutions at GITEX Global 2026",
+      "description": "/PRNewswire/ -- Wialon will showcase its AI agents and tools for fleet digitalization at GITEX Global 2026, December 8–11 at Expo City Dubai. Live demos will...",
+      "content": "At Expo City Dubai, Wialon will show how telematics service providers can connect Wialon data to the AI tools they already use, and how built-in AI agents take routine setup off their plate.\nVILNIUS, Lithuania, Dec. 3, 2026 /PRNewswire/ -- Wialon wil... [3114 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/wialon-to-showcase-ai-agents-and-ai-powered-fleet-solutions-at-gitex-global-2026-302955816.html",
+      "image": "https://mmx.prnewswire.com/media/MS2046510/Cover-Wialon-AI.jpg?id=OA3110908&p=facebook",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    }
+  ]
+}

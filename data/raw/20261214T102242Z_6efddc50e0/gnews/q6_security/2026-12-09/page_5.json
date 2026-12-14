@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 50,
+  "articles": [
+    {
+      "id": "3eff506e48dc4437625942beb5cf656d",
+      "title": "Anthropic Bars Claude From Developing Ways To Break Widely Used Cryptography Encryption: Here's Why",
+      "description": "Anthropic has updated its usage policy to prohibit Claude AI from developing methods to break widely used cryptography, citing its models",
+      "content": "Anthropic has updated its Usage Policy to prohibit using its Claude AI models to develop new or improved methods of breaking widely used cryptography, the company said in a product changelog. The ban also covers using Claude to solve the mathematical... [2735 chars]",
+      "url": "https://www.freepressjournal.in/tech/anthropic-bars-claude-from-developing-ways-to-break-widely-used-cryptography-encryption-heres-why",
+      "image": "https://media.assettype.com/freepressjournal/2026-06-13/li22xwf1/Untitled-design-2026-06-13T115106.959.jpg",
+      "publishedAt": "2026-12-09T03:56:55Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d1b4c4e842f2f40bf3f15fe31c6d95f4",
+      "title": "Anthropic bans Claude from cracking internet encryption as AI gets too good at breaking security codes",
+      "description": "Anthropic has barred all Claude users from researching ways to crack standard and post-quantum encryption. The restrictions follow cryptography tests that raised concerns among US federal agencies.",
+      "content": "Anthropic has put a strict new ban on its Claude AI models. Users can no longer use the chatbot to look for ways to break the encryption that keeps the internet safe.\nThe company announced on Tuesday that these tougher safety rules are now live on it... [3377 chars]",
+      "url": "https://www.indiatoday.in/technology/news/story/anthropic-bans-claude-from-cracking-internet-encryption-as-ai-gets-too-good-at-breaking-security-codes-3057332-2026-12-09",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/amazons-holding-could-be-valued-at-around-150-billion--against-an-investment-of-nearly-13-billion-1855541-16x9.jpg?VersionId=6j8pF0j49FgHfOxJNQJKJaL46vLiOK78",
+      "publishedAt": "2026-12-09T02:54:56Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4e338221d949375fc20f7b0416ddfe1f",
+      "title": "Is bitcoin dead, for real this time?",
+      "description": "A cryptography breakthrough would be the final nail in the coffin | Business News",
+      "content": "Many obituaries for bitcoin have, to be sure, been written before: precisely 477 times since 2010, if a tracker at 99bitcoins.com is to be believed. Yet the latest doom-mongering feels different. On December 2nd America’s National Security Agency and... [3473 chars]",
+      "url": "https://www.hindustantimes.com/business/is-bitcoin-dead-for-real-this-time-101796783999238.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/photo-1694219782948-afcab5c095d3_1796784133364_03Q5_1796784139301_5Dbl_88bc8093-cee0-44a0-bb3d-bfdd9e996cc1_ZB8T.jpg",
+      "publishedAt": "2026-12-09T02:43:47Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "8794c24d9609ce104e071335d34807ce",
+      "title": "Anthropic restricts Claude from helping users develop ways to break encryption",
+      "description": "Artificial intelligence company Anthropic has updated its Usage Policy to prohibit the use of its Claude models to develop new or improved methods to break widely used cryptography, as it expands safeguards against the potential misuse of advanced AI capabilities.",
+      "content": "Washington [US], December 9 (ANI): Artificial intelligence company Anthropic has updated its Usage Policy to prohibit the use of its Claude models to develop new or improved methods to break widely used cryptography, as it expands safeguards against ... [2541 chars]",
+      "url": "https://www.tribuneindia.com/news/business/anthropic-restricts-claude-from-helping-users-develop-ways-to-break-encryption/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTIxODk1NzMwLWYzNzgtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-09T02:27:45Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2f7189c5e35edd7dc9b7b21458555e51",
+      "title": "Anthropic Updates Claude Usage Policy, Bans AI Use To Develop Methods To Break Cryptography",
+      "description": "The safeguards cover research aimed at finding new attacks on today's standard algorithms and on their post-quantum replacements.",
+      "content": "Anthropic has updated its Usage Policy to prohibit the use of Claude to develop novel or improved methods of breaking widely used cryptography, and has expanded its cyber safeguards to enforce the rule.\nThe company announced the changes on Tuesday, s... [2734 chars]",
+      "url": "https://www.ndtvprofit.com/business/anthropic-updates-claude-usage-policy-bans-ai-use-to-develop-methods-to-break-cryptography-12437202",
+      "image": "https://c.ndtvimg.com/2026-11/49he4ido_anthropics-billiondollar-valuation_625x300_04_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-09T01:49:18Z",
+      "lang": "en",
+      "source": {
+        "id": "73aabc646bff1356a46223f250cc6b52",
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a0c019995d81556f65458827341d56e7",
+      "title": "Anthropic bars Claude from being used for breaking encryption",
+      "description": "Anthropic is banning AI-generated code-breaking techniques to protect digital cryptography, following similar moves and security discussions with the NSA.",
+      "content": "Anthropic said Tuesday it will begin banning customers from using its AI models to create new or improved code-breaking techniques, as part of a growing effort to curb the spread of technology that threatens the cryptographic protocols underpinning t... [5298 chars]",
+      "url": "https://www.cnbctv18.com/technology/anthropic-bars-claude-from-being-used-for-breaking-encryption-20051021.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/08/untitled-design-2026-08-11t180618078-2026-08-17b4bd3d20c949082291a8bfae182ea2.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-09T01:38:08Z",
+      "lang": "en",
+      "source": {
+        "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ec6a7271fb5ceb72135a22fc15d75816",
+      "title": "Malaysia moves to lock down official secrets with mandatory encryption policy",
+      "description": "KUALA LUMPUR, Dec 9 — Encryption of sensitive public sector data and official government secrets during storage and transmission is mandatory under the National Cryptography...",
+      "content": "KUALA LUMPUR, Dec 9 — Encryption of sensitive public sector data and official government secrets during storage and transmission is mandatory under the National Cryptography Policy, Deputy Digital Minister Datuk Wilson Ugak Kumbong said.\nHe said the ... [2912 chars]",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/09/malaysia-moves-to-lock-down-official-secrets-with-mandatory-encryption-policy/246512",
+      "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/09/378748.webp",
+      "publishedAt": "2026-12-09T01:28:00Z",
+      "lang": "en",
+      "source": {
+        "id": "cc589abcee543815a82a8b2856ebe9ed",
+        "name": "Malay Mail",
+        "url": "https://www.malaymail.com",
+        "country": "my"
+      }
+    },
+    {
+      "id": "adc7e899d65dabaac336ee18de6e26b0",
+      "title": "Anthropic’s Frontier Models to Restrict AI",
+      "description": "Anthropic has introduced safeguards across its three most advanced Claude models to restrict research into new methods of breaking widely used cryptography.",
+      "content": "Anthropic rolled out new safeguards across its three most advanced AI models on Tuesday, restricting their ability to help users develop new methods to break widely used cryptography, amid mounting concerns over AI-powered advances in cryptanalysis.\n... [2026 chars]",
+      "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9C6HHYE90V166EYK9P56FD0/hi-how-to-use-ai-to-research.jpg",
+      "publishedAt": "2026-12-09T01:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "89726dd24a4d78041c65af3b4a364b31",
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8fc093d9848bfa3ab5fbadce6c1067f0",
+      "title": "Anthropic bars Claude from breaking encryption amid NSA warning over cybersecurity vulnerabilities",
+      "description": "The revised rules also prohibit efforts \"to solve the mathematical problems\" that form the foundation of cryptography.",
+      "content": "Anthropic, the artificial intelligence (AI) company behind Claude, revised its policies on Tuesday to bar the model from being used to break encryption, as concerns mount over weaknesses in existing cybersecurity standards.\nThe San Francisco-based fi... [2627 chars]",
+      "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-bars-claude-from-breaking-encryption-amid-nsa-warning-over-cybersecurity-vulnerabilities-101796769833314.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/ANTHROPIC-STOCKS--0_1796770149655_OBXz_1796770166079_3mp1_0cddc262-8b5b-45e3-8af9-f74e84e359de_cGJc.JPG",
+      "publishedAt": "2026-12-09T01:02:10Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e5ece4b2ea80f7dbc47f6b8051f87a49",
+      "title": "AI helped find a weakness in internet security - what it means for your digital privacy",
+      "description": "AI models are beginning to undermine cryptography – in theory. But potential future AIs pose a threat to your privacy today. Here’s how.",
+      "content": "Anthropic researchers using artificial intelligence found a weakness in the math that underlies widely used cryptography in October 2026, according to a report in The New York Times. OpenAI researchers largely reproduced the finding in November, the ... [5846 chars]",
+      "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+      "image": "https://images.theconversation.com/files/777462/original/file-20261209-62-uv44qu.jpg?ixlib=rb-4.1.1&rect=0%2C351%2C4256%2C2128&q=45&auto=format&w=1356&h=668&fit=crop",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "78289f4d19c868d072c67a84199f13c5",
+        "name": "The Conversation",
+        "url": "https://theconversation.com",
+        "country": "au"
+      }
+    }
+  ]
+}

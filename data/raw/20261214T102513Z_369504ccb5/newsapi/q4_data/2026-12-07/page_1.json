@@ -1,0 +1,760 @@
+{
+  "status": "ok",
+  "totalResults": 58,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "cipherjim",
+      "title": "Show HN: Pgtk – PostgreSQL's parser and type checker, in pure Rust",
+      "description": "PostgreSQL's own understanding of SQL, as Rust libraries: a parser, catalog model and type checker that agree with the server, with no server. - freshtonic/pgtk",
+      "url": "https://github.com/freshtonic/pgtk",
+      "urlToImage": "https://opengraph.githubassets.com/e1499ec093ce27affb742b6723eab18b1763f0d76031d0cbc5159a0b96e184ef/freshtonic/pgtk",
+      "publishedAt": "2026-12-07T23:52:00Z",
+      "content": "PostgreSQL's own understanding of SQL, as Rust libraries.\r\npgtk parses SQL the way PostgreSQL parses it. It knows the database the way the system catalog\r\nknows it. It finds the type of each expressi… [+8758 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [88a5954e]: Refs #37372 -- Adjusted bilateral Lookup batch handling test. The ...",
+      "description": "Refs #37372 -- Adjusted bilateral Lookup batch handling test.\n\n\nThe test added in 1eb6104c5805 reproduces the batched SQL and params\nmisalignment issue of CVE-2026-132092 by relying on the Value(None).as_sql()\ncode path returning no parameters, which is no lo…",
+      "url": "https://github.com/django/django/commit/88a5954e4f3f97e2c19accc14a58ac1d9b2d9dfa",
+      "urlToImage": "https://opengraph.githubassets.com/cd7d00c54c7a6a902d3a3d6067d721b5c3e37348416ef906d49a415ba6b25fa0/django/django/commit/88a5954e4f3f97e2c19accc14a58ac1d9b2d9dfa",
+      "publishedAt": "2026-12-07T22:33:13Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Attackmagazine.com"
+      },
+      "author": "ericadmin",
+      "title": "Max For Live Vs The Extensions SDK: What’s The Difference?",
+      "description": "<!-- wp:paragraph -->\nThere are two ways to customise Ableton Live, but which one is best, and which should you choose for what?\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\nEver since its introduction in 2009, Max for Live has been a staple for augmenting A…",
+      "url": "https://www.attackmagazine.com/technique/tutorials/max-for-live-vs-the-extensions-sdk-whats-the-difference/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T21:27:49Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Growth Is Growth: How RAFI Measures Business Expansion - ETF Database",
+      "description": "Growth Is Growth: How RAFI Measures Business Expansion  ETF Database",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkxyMlljNHFkcUU2eU5JZ2w5NE13N2ZMakM0TkRMOUE5ZDh5SWZfdk9FQTB6T3lCaHZPMW01VDhkbTVGcEtiLXV3ZEtqd0VOcldrOXYzOGl5TFNNUEMtamlrTnhsWjFqZzBaT1h3a1JrRHBVa0h2c1I0bGUwQjF3LVVKVlZZQm92NG95VWhR?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jA5goTkBWUwZJq7SSR5nADKToUk56khPt8wLmDotQpDW0VCsITmYEUdylHOSJH6w34wtX29BT_1Y8YoqKQpgi4ZdF4iyWlf",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T21:11:15Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Punch"
+      },
+      "author": "Princess Etuk",
+      "title": "Nigeria records drop in livestock antibiotic use – Minister",
+      "description": "Livestock Minister Idi Maiha says Nigeria has recorded a remarkable drop in antimicrobial use in livestock, citing data from the WOAH ANIMUSE database.\n\nRead More: https://punchng.com/nigeria-records-drop-in-livestock-antibiotic-use-minister/",
+      "url": "https://punchng.com/nigeria-records-drop-in-livestock-antibiotic-use-minister/",
+      "urlToImage": "https://cdn.punchng.com/wp-content/uploads/2026/06/06004923/Alhaji-Idi-Mukhtar-Maiha-is-the-Minister-of-Livestock-Development-846x630.webp",
+      "publishedAt": "2026-12-07T21:06:58Z",
+      "content": "Nigeria has recorded a significant decline in the use of antimicrobials in the livestock sector, the Minister of Livestock Development, Idi Maiha, has said.\r\nThe minister disclosed this in his goodwi… [+4782 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "DST Bench 1.0 Preview Released: Real-Time Storage Analyzer and Benchmark",
+      "description": "Spanish developer DBD has released a public preview of DST Bench 1.0, a Windows tool for benchmarking storage devices and monitoring their activity in real time. It measures bandwidth, latency, and IOPS, with live read and write graphs for the whole system or…",
+      "url": "https://www.techpowerup.com/355559/dst-bench-1-0-preview-released-real-time-storage-analyzer-and-benchmark",
+      "urlToImage": "https://www.techpowerup.com/img/H8VBA0MTZruHBfRB.jpg",
+      "publishedAt": "2026-12-07T20:49:14Z",
+      "content": "Spanish developer DBD has released a public preview of DST Bench 1.0, a Windows tool for benchmarking storage devices and monitoring their activity in real time. It measures bandwidth, latency, and I… [+1098 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "100 Consistently Profitable Stocks Held Up as Tech Slid - ETF Database",
+      "description": "100 Consistently Profitable Stocks Held Up as Tech Slid  ETF Database",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMioAFBVV95cUxQSS1scDRJZG04QXNJR3EyRTNDQ3E5Wk1vUGl0UmliUzRpZ0xVZS1QQzhyRXNFU19BcXMxYkhmaGVIRlhubm9GVWVIWkRUX3NjWTV0Zno5X2dGOGlRT3BVbFZMM0FVRHVXM3pYa3RDRHZCOXBfd1gwazJSb1p2N1J3eUdjWmhwaGxrRWFaQjNrMnRlcjRfdi10SUJSSy1DUVFS?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCqmJ9IUPvFDzJG2T1RPpVzJcMijlKn-1rs2_05xSaXn5Qi4FaEZtCMLAHKXYrwk_ryEZypwCb7GGDDfvsp-995oMDPCBBt",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T20:15:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Lifestyle Desk",
+      "title": "Meet Sarthak Sidhant, 18, the Jharkhand student who questioned his own Class 12 result and ended up making voter lists searchable",
+      "description": "Sarthak Sidhant, an innovative 18-year-old from Jharkhand, has revolutionized access to public voter information by creating a searchable database from digitized voter lists. Employing Optical Character Recognition technology, his team effectively transformed…",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/meet-sarthak-sidhant-18-the-jharkhand-student-who-questioned-his-own-class-12-result-and-ended-up-making-voter-lists-searchable/articleshow/136541273.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136541388/136541388.jpg",
+      "publishedAt": "2026-12-07T20:12:21Z",
+      "content": "Most teenagers are juggling board results and college forms. Sarthak Sidhant, 18, from Jharkhand, ended up doing something else: taking on a problem that had frustrated researchers for years. His tea… [+2651 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Alex Jiang, Zero Qu, Ognjen Marinkovic",
+      "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+      "description": "* Run batch vector search directly on lakehouse data in open table formats with the NEAREST BY SQL join.\r\n* Batch vector search in the lakehouse supports a variety of applications, including entity resolution and data deduplication. \r\n* Accelerate approximate…",
+      "url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+      "urlToImage": "https://www.databricks.com/sites/default/files/blog_images/accelerating-vector-search-in-the-lakehouse-with-blog-img-og.png",
+      "publishedAt": "2026-12-07T19:00:00Z",
+      "content": "Were excited to announce the Beta of Vector Optimization, which uses a vector index to accelerate approximate nearest-neighbor (ANN) searches. For customers running vector search on lakehouse data wi… [+7385 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kineviz.com"
+      },
+      "author": "bgoosman",
+      "title": "Show HN: Kineviz, AI powered link analysis for investigations",
+      "description": "I work on Kineviz, a graph tool for investigators. You put a name, email, or phone number on a canvas, pull in related data, and trace the connections. The graph keeps the source for each link, so someone else can verify it. Every project has a built-in graph…",
+      "url": "https://kineviz.com/investigations",
+      "urlToImage": "https://static1.squarespace.com/static/65bd22167cb09e68ca0b7af9/t/68659f7645873901973c7a7c/1782430971402/",
+      "publishedAt": "2026-12-07T18:29:19Z",
+      "content": "The handover\r\nKineviz is built so that handing over a case is the easy part. Kineviz Agent records every step it takes, and every finding links to the records that support it.\r\nSo each conclusion in … [+584 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Gammadyne Mailer 75.0",
+      "description": "Description: Gammadyne Mailer is essential software for automating a business's email marketing and other types of email operations. Without automation, email marketing is slow, tedious, and ineffective. Gammadyne Mailer solves these problems by automating th…",
+      "url": "https://post.rlsbb.cc/gammadyne-mailer-75-0/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:24:05Z",
+      "content": "Description: Gammadyne Mailer is essential software for automating a business's email marketing and other types of email operations. Without automation, email marketing is slow, tedious, and ineffect… [+4398 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Valentina Studio Pro 18.6.0",
+      "description": "Description: Create, administer, query and explore DuckDB, ValentinaDB, MongoDB, MySQL, MariaDB, PostgreSQL, MS SQL Server & SQLite databases for free. Valentina Studio is your universal database management tool for working with DuckDB, MariaDB, MySQL, MongoD…",
+      "url": "https://post.rlsbb.cc/valentina-studio-pro-18-6-0/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:20:56Z",
+      "content": "Description: Create, administer, query and explore DuckDB, ValentinaDB, MongoDB, MySQL, MariaDB, PostgreSQL, MS SQL Server &amp; SQLite databases for free. \r\nValentina Studio is your universal databa… [+1673 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Valentina Server 18.6.0",
+      "description": "Description: Valentina Server combines a world class Enterprise Reports Server and two Database Servers into a single, powerful solution. Valentina Server includes Valentina Reports Server, Valentina Forms Server, and two database servers: ValentinaDB Server …",
+      "url": "https://post.rlsbb.cc/valentina-server-18-6-0/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:20:35Z",
+      "content": "Description: Valentina Server combines a world class Enterprise Reports Server and two Database Servers into a single, powerful solution. \r\nValentina Server includes Valentina Reports Server, Valenti… [+1762 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Chess King 2027 v27.0.0.2700",
+      "description": "Description: Complete Affordable Chess Analysis Package. Play against the computer, analyze your games with Stockfish, and study openings with the GigaKing 2027 database of 9,180,859 games and its opening tree. Keep your own games in a separate database for r…",
+      "url": "https://post.rlsbb.cc/chess-king-2027-v27-0-0-2700/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:19:36Z",
+      "content": "Description: Complete Affordable Chess Analysis Package. Play against the computer, analyze your games with Stockfish, and study openings with the GigaKing 2027 database of 9,180,859 games and its op… [+1412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "anuragojha2004",
+      "title": "Show HN: Magpie, an open-source trace database for AI agents in Rust",
+      "description": "The open-source trace store for AI agents: full-text search, whole-trace queries and token and cost sums in one Rust engine. A library or one OpenTelemetry server. - magpiedb/magpie",
+      "url": "https://github.com/magpiedb/magpie",
+      "urlToImage": "https://opengraph.githubassets.com/38915eb9597d8c55ce218dff04711dced5014d0368fb0608b5542d3756398f78/magpiedb/magpie",
+      "publishedAt": "2026-12-07T18:17:23Z",
+      "content": "A trace store for AI agents. Full-text search over prompts and replies, whole-trace queries and token/cost sums, in one Rust engine built on Tantivy.\r\nDocs · Quick start · OpenTelemetry · Queries · L… [+7613 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Arxiv.org"
+      },
+      "author": "Jayabrata Bhaduri",
+      "title": "Is there a topological signature of spontaneous thought in sleep? A pre-registered test on pre-awakening EEG and dream reports",
+      "description": "Dreaming is the most extended form of spontaneous thought, but it is accessible only through reports given after waking. Objective markers of whether a sleeper was experiencing anything would open it to neuroscience. Because spontaneous thought is increasingl…",
+      "url": "https://arxiv.org/abs/2612.11605",
+      "urlToImage": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "publishedAt": "2026-12-07T18:11:45Z",
+      "content": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\r\nBoth individuals and organizations that work with arXivLabs have embraced and acce… [+257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Cloanto C64 Forever 11.3.4 Plus Edition",
+      "description": "Description: When the C64 was launched by Commodore in 1982 it immediately set the standard for 8-bit home computers. Its low cost, superior graphics, high quality sound and a massive 64 KB of RAM positioned it as the winner in the home computer wars, knockin…",
+      "url": "https://post.rlsbb.cc/cloanto-c64-forever-11-3-4-plus-edition/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:07:48Z",
+      "content": "Description: When the C64 was launched by Commodore in 1982 it immediately set the standard for 8-bit home computers. Its low cost, superior graphics, high quality sound and a massive 64 KB of RAM po… [+3193 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Watchdog Anti-Virus 1.9.107",
+      "description": "Description: Our antivirus software offers robust security with a focus on advanced protection. STOP EXPLOITSPrevents hacker attacks by identifying and blocking vulnerabilities. REAL TIME PROTECTIONInstantly defends against malware and cyber threats as they e…",
+      "url": "https://post.rlsbb.cc/watchdog-anti-virus-1-9-107/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:04:43Z",
+      "content": "Description: Our antivirus software offers robust security with a focus on advanced protection. \r\nSTOP EXPLOITSPrevents hacker attacks by identifying and blocking vulnerabilities. \r\n REAL TIME PROTEC… [+763 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Queze.net"
+      },
+      "author": "Florian Quèze",
+      "title": "Florian Quèze: Reproducing CI-only failures on a fast Linux machine",
+      "description": "When a test fails in CI but not on my workstation, these are the commands I use to make my machine behave more like a CI machine.\nRun the test many times\n--verify is what the Test Verify job runs: the test 10 times in one browser, 5 times in a fresh browser e…",
+      "url": "https://blog.queze.net/post/2026/12/07/Reproducing-CI-only-failures-on-a-fast-workstation",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:01:00Z",
+      "content": "When a test fails in CI but not on my workstation, these are the commands I use to make my machine behave more like a CI machine.\r\nRun the test many times\r\n--verify is what the Test Verify job runs: … [+3968 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "I made Excel and SQL crunch a million rows, and I’m rethinking my spreadsheets - MakeUseOf",
+      "description": "I made Excel and SQL crunch a million rows, and I’m rethinking my spreadsheets  MakeUseOf",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGVfVlZ2cWhLaDlDNHVwZlY0blBhT2c2VE5iaEw0UVRiRndrRHFBX3UzX0E4RjVxZkp5YlI4aUNScFUtX3NtTm9PV2t6SlVGMlJTdV9CZndlUEM4ZXlpTzhrc0lJWTMwSW0yU2YzWDdTLTFDYjNPVlFRQ1FlSHlueGc0TjJEYVk?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDzFcBSbY4kLS7BwlBTAH0JhDluDzEyVWn16H4JJl1AuLQyJl5-2Ul14iRE-2DaM6-F-73hcXlwOpQdrB_ZQXykZuZvGBMm",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:00:17Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Oracle Stock Falls Below $100: Is It Too Cheap to Pass Up?",
+      "description": "Database giant Oracle (NYSE:ORCL) has seen its valuation get crushed this year. Down more than 50% since January, Oracle's stock isn't only trading at a 52-week low, but it's now at levels it hasn't been at in more than three years.\nThe sell-off has been extr…",
+      "url": "https://biztoc.com/x/1f3633f6720bc0b9",
+      "urlToImage": "https://cdn.biztoc.com/1f3633f6720bc0b9_s.webp",
+      "publishedAt": "2026-12-07T17:39:41Z",
+      "content": "Database giant Oracle (NYSE:ORCL) has seen its valuation get crushed this year. Down more than 50% since January, Oracle's stock isn't only trading at a 52-week low, but it's now at levels it hasn't … [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Mischa Sigtermans",
+      "title": "Laravel Phone for Rust",
+      "description": "Laravel Phone for Rust: phone number validation, formatting and database columns for Laravel for Rust - mischasigtermans/laravel-phone-rust",
+      "url": "https://github.com/mischasigtermans/laravel-phone-rust",
+      "urlToImage": "https://opengraph.githubassets.com/2aa0c77b9f048f40e197db6de46fc80a6baae45f219b76c31ca9d9529974dd4a/mischasigtermans/laravel-phone-rust",
+      "publishedAt": "2026-12-07T17:00:00Z",
+      "content": "Laravel Phone for Rust validates, formats and stores phone numbers in a Laravel for Rust app.\r\nTry it live on mischa.sigtermans.me.\r\nRequires Rust 1.99 and laravel-rust 0.2.\r\ncargo add laravel-phone-… [+3105 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Ravi Rangaswamy, Vinodh Simon, Eric Griffen, Adithya Nanduri",
+      "title": "How Verana Health accelerated clinical research and patient treatments with Databricks Genie",
+      "description": "* Verana Health built Agent Claire for Life Sciences on Databricks Genie Agents, enabling life sciences teams to explore regulatory-grade real-world data in natural language.\r\n* Genie Agents run on Unity Catalog governance and deploy as code with Declarative …",
+      "url": "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
+      "urlToImage": "https://www.databricks.com/sites/default/files/blog_images/how-verana-health-accelerated-clinical-research-and-blog-img-og.png",
+      "publishedAt": "2026-12-07T16:45:00Z",
+      "content": "Verana Health converts raw, unstructured clinical data into high-fidelity, regulatory-grade datasets that help life sciences organizations generate real-world evidence (RWE). At the center of this wo… [+10655 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Syncovery Premium 12.11.5.122",
+      "description": "Description: Create your first sync or backup job step by step, with explanations of the main settings you need to make. Each job (or profile) works with two paths – source and destination, or just the left and right path (since profiles can be 2-way copy tas…",
+      "url": "https://post.rlsbb.cc/syncovery-premium-12-11-5-122/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T16:36:53Z",
+      "content": "Description: Create your first sync or backup job step by step, with explanations of the main settings you need to make. Each job (or profile) works with two paths source and destination, or just the… [+3514 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Elon Musk Says ‘Surprising’ That Bill Gates ‘Does Not Understand’ Technology: ‘He Doesn’t Even Try’",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/1b55c5f87c4f32ee",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-07T16:21:51Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Austin Blake",
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "description": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays in…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21941-featured-image.png",
+      "publishedAt": "2026-12-07T16:20:15Z",
+      "content": "CNX Resources, a natural gas producer headquartered in Canonsburg, Pennsylvania, built governed enterprise AI on Amazon Bedrock with AWS Premier Tier Services Partner Pariveda. Its first workload, an… [+17097 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Bryan Lu",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "description": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and d…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22448-featured-image.png",
+      "publishedAt": "2026-12-07T16:15:32Z",
+      "content": "A biomedical research question can require a sequence of database queries to identify a phenotype, locate a study, and inspect candidate genes or variants. Many of these tasks share database schemas,… [+16205 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Andrey Belyaev",
+      "title": "Stop Grepping SQL logs – Ask the Hibernate Debugger Instead",
+      "description": "When an endpoint runs too many queries or returns unexpected data, SQL logs are often the first place you look. But this approach requires matching each statement to its parameter values, transaction, and calling code. The Hibernate Debugger, a plugin for Int…",
+      "url": "https://blog.jetbrains.com/idea/2026/12/stop-grepping-sql-logs-ask-the-hibernate-debugger-instead/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/IJ-social-BlogSocialShare-1280x720-1.png",
+      "publishedAt": "2026-12-07T16:01:41Z",
+      "content": "IntelliJ IDEATutorialsWhen an endpoint runs too many queries or returns unexpected data, SQL logs are often the first place you look. But this approach requires matching each statement to its paramet… [+16422 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Greenbone.net"
+      },
+      "author": "Greenbone AG",
+      "title": "GreenboneOS: CIS MySQL 8.4 Benchmark: New Compliance Scan for MySQL Enterprise Edition",
+      "description": "Greenbone now audits MySQL Enterprise Edition 8.4 against the CIS Oracle MySQL Enterprise Edition 8.4 Benchmark v1.1.0. The new compliance policy is part of the OPENVAS ENTERPRISE FEED and runs with OPENVAS SCAN. A patched database server can still be set up …",
+      "url": "https://www.greenbone.net/en/blog/cis-mysql-8-4-benchmark-scan/",
+      "urlToImage": "https://www.greenbone.net/wp-content/uploads/EN_cis-mysql-8-4-benchmark-scan.jpeg",
+      "publishedAt": "2026-12-07T15:09:29Z",
+      "content": "Greenbone now audits MySQL Enterprise Edition 8.4 against the CIS Oracle MySQL Enterprise Edition 8.4 Benchmark v1.1.0. The new compliance policy is part of the OPENVAS ENTERPRISE FEED and runs with … [+3058 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Apoorva Joshi",
+      "title": "4 Reliability Patterns for Production AI Applications",
+      "description": "Reliability is a core requirement of production-grade applications. In modern AI applications, this means planning for failures you don’t control: a provider rate-limits you at peak traffic, an endpoint goes down, a model returns malformed output, or a respon…",
+      "url": "https://www.mongodb.com/company/blog/technical/4-reliability-patterns-production-ai-applications",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltd05dc117ef94e00c/6b105902247fd265698a7b68/4_Reliability_Patterns_for_Produciton_AI_Applications_Meta.png",
+      "publishedAt": "2026-12-07T15:00:02Z",
+      "content": "Reliability is a core requirement of production-grade applications. In modern AI applications, this means planning for failures you dont control: a provider rate-limits you at peak traffic, an endpoi… [+24964 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lipinskijakub.pl"
+      },
+      "author": "Jakub",
+      "title": "Oxidize - speed up your Laravel app with Rust, one route at a time",
+      "description": "Serve selected routes with Laravel Rust alongside your Laravel PHP app. Both apps share a domain, database and user sessions.",
+      "url": "https://oxidize.lipinskijakub.pl/",
+      "urlToImage": "https://oxidize.lipinskijakub.pl/og.png",
+      "publishedAt": "2026-12-07T15:00:00Z",
+      "content": "Pick a rule to trace a request.Browser\r\nYour users visit one domain. URLs, cookies and bookmarks stay exactly as they are.\r\nProxy\r\nIn production, your reverse proxy sends each path to one of the two … [+750 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Agustín Gallego",
+      "title": "Testing Jev, an AI Classification API, on 7,000 Database Texts",
+      "description": "In this blog post, we’ll look at how well Jev, TypeSafe AI’s “System One” model, tags database texts: which technology a text is about, what topic it covers, and whether it’s about any of the technologies we chose at all. We sent it about 17,200 requests on a…",
+      "url": "https://www.percona.com/blog/testing-jev-an-ai-classification-api-on-7000-database-texts/",
+      "urlToImage": "https://www.percona.com/wp-content/uploads/2026/12/1-per_technology_f1.png",
+      "publishedAt": "2026-12-07T14:54:48Z",
+      "content": "In this blog post, we’ll look at how well Jev, TypeSafe AI’s “System One” model, tags database texts: which technology a text is about, what topic it covers, and whether it’s about any of the technol… [+24611 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Hsiu-Ling Huang, Chuan-Yu Kung, Pei-Tseng Kung, Chang-Hung Tsai, Wen-Chen Tsai",
+      "title": "Association between the COVID-19 pandemic and suicide risk in patients with newly diagnosed cancer: A nationwide cohort study",
+      "description": "Background Patients with cancer are at increased risk of suicide, particularly following diagnosis. The COVID-19 pandemic has been associated with adverse mental health outcomes; however, its impact on suicide-related outcomes among patients with newly diagno…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364148",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364148.g001&size=inline",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "Citation: Huang H-L, Kung C-Y, Kung P-T, Tsai C-H, Tsai W-C (2026) Association between the COVID-19 pandemic and suicide risk in patients with newly diagnosed cancer: A nationwide cohort study. PLoS … [+32252 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Chicago Reader"
+      },
+      "author": "Max Blaisdell, Sam Stecklow",
+      "title": "Not all those who wander are listed",
+      "description": "This story is part of an investigative series coproduced by the Chicago Reader and Invisible Institute. You can read part one here and find the Invisible Institute’s Brady officer database here. In 2015, then Chicago police sergeant David De Mato lied to two …",
+      "url": "https://chicagoreader.com/news/not-all-those-who-wander-are-listed/",
+      "urlToImage": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/Brady-List-2-by-Mike-Centeno-for-Chicago-Reader_Main-FINAL_websocial.jpg?fit=1600%2C1280&ssl=1",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "This story is part of an investigative series coproduced by the Chicago Reader and Invisible Institute. You can read part one here and find the Invisible Institute’s Brady officer database here.\r\nIn … [+18795 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Wen Li Zhonghua Wan Jiaxin Lu Xiuzhi Lv Zifen Wan Dan Zhao",
+      "title": "SSTR2 as a potential off-target candidate in tirzepatide-associated gastrointestinal adverse events in Obstructive Sleep Apnea: Integrating FAERS database with network toxicology and molecular docking",
+      "description": "Objective To systematically evaluate the characteristics of adverse drug events (ADEs) associated with tirzepatide in cases with obstructive sleep apnea (OSA) listed as the treatment indication in the FAERS database and explore its potential toxicological mec…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364055",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364055.g005&size=inline",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "Introduction\r\nObstructive sleep apnea (OSA) syndrome is a respiratory sleep disorder characterized by recurrent partial or complete collapse of the upper airway during the night [13]. Approximately 2… [+50694 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Momna Hassnain, Tahir Mehmood, Khudhayr Abdullah Rashedi, Tariq Saleh Alshammari",
+      "title": "Fusing wavelet and STFT features with multiple windows for urban sound classification",
+      "description": "The classification of urban sounds is difficult due to events in environmental recordings being non-stationary and overlapping.This study aims to study the influence of window function for the Short-Time Fourier Transform (STFT) in the deep learning of the Ur…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362763",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0362763.g005&size=inline",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "Abstract\r\nThe classification of urban sounds is difficult due to events in environmental recordings being non-stationary and overlapping.This study aims to study the influence of window function for … [+24955 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) Biostar Introduces the Edgecomp MS-U304 Fanless Industrial Edge Computing System",
+      "description": "BIOSTAR, a leading manufacturer of edge AI solutions, industrial computers, motherboards, graphics cards, and storage devices, today introduced the EdgeComp MS-U304, a compact fanless industrial edge computing system powered by the Intel Core 3 304 processor …",
+      "url": "https://www.techpowerup.com/355547/biostar-introduces-the-edgecomp-ms-u304-fanless-industrial-edge-computing-system",
+      "urlToImage": "https://www.techpowerup.com/img/USzYC0lDfhoNbRL7.jpg",
+      "publishedAt": "2026-12-07T13:02:33Z",
+      "content": "BIOSTAR, a leading manufacturer of edge AI solutions, industrial computers, motherboards, graphics cards, and storage devices, today introduced the EdgeComp MS-U304, a compact fanless industrial edge… [+2604 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Envkit.net"
+      },
+      "author": "Ziad Talaat",
+      "title": "Run Laravel for Rust locally on Windows or macOS with EnvKit",
+      "description": "Laravel for Rust (beta) in EnvKit 1.0.3: New project → Laravel (Rust) installs Rust, the build tools and the database, and works around the Windows CLI bug.",
+      "url": "https://envkit.net/blog/laravel-for-rust-in-envkit",
+      "urlToImage": "https://envkit.net/laravel-rust/og.png",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "content": "On December 1 Laravel released the first beta of Laravel for Rust (Laravel calls it Laravel Rust): the Laravel way of building apps, written in Rust on Axum and Tokio, with Inertia, React and Vite on… [+7416 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Acrlog.org"
+      },
+      "author": "Eleanor Ball",
+      "title": "“AI slop” in Library Databases",
+      "description": "Earlier this year, Emily Zerrener and her colleagues at Salisbury University published “I Bought Slop: A Conversation on the Accidental Purchase of AI-Generated Material.” In this article, they shared reflections on navigating the deluge of AI-generated mater…",
+      "url": "https://acrlog.org/2026/12/07/ai-slop/",
+      "urlToImage": "https://acrl.ala.org/acrlinsider/wp-content/uploads/ACRL-Square-1.jpg",
+      "publishedAt": "2026-12-07T11:33:00Z",
+      "content": "Earlier this year, Emily Zerrener and her colleagues at Salisbury University published I Bought Slop: A Conversation on the Accidental Purchase of AI-Generated Material. In this article, they shared … [+3640 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Broadcom Tests AI Trade, SailPoint Priced For Biggest Swing - Broadcom (NASDAQ:AVGO)",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/e95887efb3524937",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-07T11:30:36Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hyttechat.com"
+      },
+      "author": "patrickhener",
+      "title": "Show HN: Hytte – Single-binary, always-on E2E-encrypted team chat in Go",
+      "description": "A warm little cabin for your team: self-hosted, end-to-end encrypted team chat in a single Go binary. No external database, no passphrases, no tracking.",
+      "url": "https://hyttechat.com/",
+      "urlToImage": "https://hyttechat.com/img/social.png",
+      "publishedAt": "2026-12-07T10:53:15Z",
+      "content": "Encrypted in the browser, by default\r\nEvery channel, private channel, DM, reaction, file and link preview is encrypted with AES-256-GCM and signed with Ed25519. Your login password unlocks your keys … [+1137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Reason"
+      },
+      "author": "Charles Oliver",
+      "title": "Brickbat: Eyes Everywhere",
+      "description": "St. Petersburg, Florida, police officer Jonathan Reisz resigned after an internal investigation found that he had repeatedly misused law enforcement databases…\nThe post Brickbat: Eyes Everywhere appeared first on Reason.com.",
+      "url": "https://reason.com/2026/12/07/brickbat-eyes-everywhere/",
+      "urlToImage": "https://reason.com/wp-content/uploads/2026/12/Police-Flock-1200x675.jpg",
+      "publishedAt": "2026-12-07T09:00:37Z",
+      "content": "St. Petersburg, Florida, police officer Jonathan Reisz resigned after an internal investigation found that he had repeatedly misused law enforcement databases to obtain personal information about a w… [+428 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Ahmed_elemam",
+      "title": "Encrypted SQL Server Database ? GLDATA.mdf (Mimic)",
+      "description": "Encrypted SQL Server Database  GLDATA.mdf (Mimic) - posted in Ransomware Help & Tech Support: Topic Title:\nNeed Help Identifying Ransomware and Recovering Encrypted SQL Server Database (MDF Files)\n \nHello,\nI am seeking help from ransomware specialists to ide…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820357/encrypted-sql-server-database-gldatamdf-mimic/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-07T08:35:35Z",
+      "content": "Topic Title:Need Help Identifying Ransomware and Recovering Encrypted SQL Server Database (MDF Files)\r\nHello,\r\nI am seeking help from ransomware specialists to identify the ransomware variant that en… [+2324 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": null,
+      "title": "Need Help Recovering Encrypted SQL Server Database ? GLDATA.mdf",
+      "description": "Need Help Recovering Encrypted SQL Server Database  GLDATA.mdf - posted in Ransomware Help & Tech Support: Topic Title:\nNeed Help Identifying Ransomware and Recovering Encrypted SQL Server Database (MDF Files)\n\n\n\nHello,\nI am seeking help from ransomware spec…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820357/need-help-recovering-encrypted-sql-server-database-gldatamdf/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-07T08:35:35Z",
+      "content": "Topic Title:Need Help Identifying Ransomware and Recovering Encrypted SQL Server Database (MDF Files)\r\nHello,\r\nI am seeking help from ransomware specialists to identify the ransomware variant that en… [+2324 chars]"
+    },
+    {
+      "source": {
+        "id": "bloomberg",
+        "name": "Bloomberg"
+      },
+      "author": "Bloomberg",
+      "title": "AI threats to markets are becoming real, SEBI says",
+      "description": "SEBI’s warning follows a string of cyberattacks targeting critical infrastructure worldwide, from battery maker LG Energy Solution Ltd. to government databases and financial markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/sv5ctc/article71773312.ece/alternates/LANDSCAPE_1200/2026-11-20T145330Z_1987475542_RC2HH0ABCPJ3_RTRMADP_3_INDIA-SEBI-FOREIGN-INVESTORS.JPG",
+      "publishedAt": "2026-12-07T08:24:19Z",
+      "content": "The threat from artificial intelligence to the security of financial markets is increasingly immediate, according to India’s market regulator as it calls for global collaboration on the issue. https:… [+2227 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+      "description": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on wi…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "content": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step … [+892 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+      "description": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapph…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "content": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by cu… [+606 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+      "description": "Microsoft built it a custom Azure SQL Server SKU that couldn&rsquo;t initially cope",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186990399",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T07:52:06Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Steef-Jan Wiggers",
+      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+      "description": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback t…",
+      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg",
+      "publishedAt": "2026-12-07T07:51:00Z",
+      "content": "AWS relaunched Amplify at re:Invent, and the service now includes web hosting, a managed PostgreSQL database, authentication, and a Data API generated from that database, all billed on one monthly pl… [+5708 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Undeadly.org"
+      },
+      "author": null,
+      "title": "In -current, dbupdate(8) is now invoked weekly",
+      "description": "dbupdate(8),\nthe system database update utility (on which we\nreported previously),\nis now invoked from\n/etc/weekly\nin -current.\nTheo de Raadt (deraadt@) made the\nchange:\n\n\nCVSROOT:/cvs\nModule name:src\nChanges by:deraadt@cvs.openbsd.org2026/12/06 08:04:53\n\nMod…",
+      "url": "http://undeadly.org/cgi?action=article;sid=20261207064011",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T06:40:11Z",
+      "content": "Copyright ©\r\n2004-2008Daniel Hartmeier.\r\nAll rights reserved.\r\nArticles and comments are copyright their respective authors,\r\nsubmission implies license to publish on this web site.\r\nContents of the … [+316 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Simon Sharwood",
+      "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+      "description": "Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope",
+      "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
+      "urlToImage": "https://image.theregister.com/248518.webp?width=1200",
+      "publishedAt": "2026-12-07T05:50:29Z",
+      "content": "Cloudy contracting-as-a-service platform Docusign has shifted its flagship eSignature service into Azure, largely because it couldnt reliably procure the hardware needed to scale it on-prem.\r\nDocusig… [+5036 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "SK Hynix, TSMC Reportedly Look to Cut Dependence on Nvidia Amid Jensen Huang's Woes",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/df1b0fcc787bd062",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-07T05:43:17Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Omega8.cc"
+      },
+      "author": "Adam",
+      "title": "Omega8.cc: An Airlock Has Two Doors",
+      "description": "In the first week of December encryption made the front pages twice, first with a quantum algorithm against lattice cryptography from an AI lab, then with a US government warning about AI discoveries which touch some cryptography in use today. No practical at…",
+      "url": "https://omega8.cc/blog/an-airlock-has-two-doors",
+      "urlToImage": "https://omega8.cc/images/0/c/8/d/3/0c8d39ad88d5b2f753bf9e608acdeb16d7dbe375-an-airlock-has-two-doors-anime-halo.png",
+      "publishedAt": "2026-12-07T04:38:00Z",
+      "content": "In the first week of December encryption made the front pages twice over, first with a quantum algorithm from an AI lab against the mathematics under the encryption which the internet is busy moving … [+14854 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Minethatdata.com"
+      },
+      "author": "Unknown",
+      "title": "An Observation After 36 Years In Ecommerce",
+      "description": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "url": "https://blog.minethatdata.com/2026/12/an-observation-after-36-years-in.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2gzqq-X2vJNNXcwdAW-xJEmBEPiwfj5IuJet_aJSIQdhsKOhp0ef5Pv9r1zLHZ9X1skUQJJFj2Wn873QfRHGOCWN32qBJ3Ekji5JA_2fRuyeLwgrNV__qqDYul5ndP2l6W7n9Wi6qcieDSosvUrrPALqYkOk6LnxXJJFJIstFp4_hhohaIKY8Bg/w1200-h630-p-k-no-nu/image.png",
+      "publishedAt": "2026-12-07T03:10:00Z",
+      "content": "Any endeavor that can be optimized will be optimized. Once optimized, it will be broken by rebels who refuse governance.\r\nThat's some AI slop right there. I didn't ask for the mugs, books, pickleball… [+991 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sqlauthority.com"
+      },
+      "author": "Pinal Dave",
+      "title": "Database Health Check for Year End: Twelve Things to Run",
+      "description": "A database health check before the holidays takes one afternoon, and it is the cheapest insurance you will buy this year.\nFirst appeared on Database Health Check for Year End: Twelve Things to Run",
+      "url": "https://blog.sqlauthority.com/2026/12/07/database-health-check-for-year-end/",
+      "urlToImage": "https://blog.sqlauthority.com/wp-content/uploads/2026/09/02-database-health-check-for-year-end.webp",
+      "publishedAt": "2026-12-07T01:30:00Z",
+      "content": "A database health check before the holidays takes one afternoon, and it is the cheapest insurance you will buy this year.\r\nYou do not need a week for this. Twelve checks, one afternoon, a notepad. Th… [+6737 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gossiplankanews.com"
+      },
+      "author": "Unknown",
+      "title": "Property tax delayed until completion of database and valuation framework",
+      "description": "Citing IMF documents, reports indicate that the implementation of the property tax recommended by the International Monetary Fund (IMF) has been delayed until late next year, as the government expects to further improve the property database and valuation fra…",
+      "url": "https://english.gossiplankanews.com/2026/12/property-tax-delayed-until-completion.html",
+      "urlToImage": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vTrF87mcAVMgtNSRdWROtMOVIehVDREJtkt8wBzELDTu3F1gb727AuWw8DTZ23FSh1FoT1tiDswys2gUldyF16QH_k2allCWnEZS5iFNCFhoVzwHKxlN12yn4b8eogMnZJOKcNtPcxeZWDmAwhjkNiLFSk6jFhdzg9SPU=w1200-h675-p-k-no-nu",
+      "publishedAt": "2026-12-07T00:30:08Z",
+      "content": "Citing IMF documents, reports indicate that the implementation of the property tax recommended by the International Monetary Fund (IMF) has been delayed until late next year, as the government expect… [+1817 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sqlservercentral.com"
+      },
+      "author": "Imran2629",
+      "title": "Fixing Incorrect Sales Totals Caused by Joins in SQL Server",
+      "description": "This article shows a common problem that slips into T-SQL joins when an aggregate is used with DISTINCT.\nThe post Fixing Incorrect Sales Totals Caused by Joins in SQL Server appeared first on SQLServerCentral.",
+      "url": "https://www.sqlservercentral.com/articles/fixing-incorrect-sales-totals-caused-by-joins-in-sql-server",
+      "urlToImage": "https://www.sqlservercentral.com/wp-content/uploads/2026/10/img_6acf1eb1ebf1f.png",
+      "publishedAt": "2026-12-07T00:00:36Z",
+      "content": "A sales report may run without errors and still return incorrect totals. This can happen when an order has multiple items and multiple payments, and both tables are joined before the amounts are calc… [+10299 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Pgpool Global Development Group",
+      "title": "Pgpool-II 4.8 beta1 released",
+      "description": "Pgpool Global Development Group is pleased to announce the availability of Pgpool-II 4.8 beta1. \nThis is not intended to be used in production but it is close to the release version. So users are encouraged to test it out.\nPgpool-II is a tool to add useful fe…",
+      "url": "https://www.postgresql.org/about/news/pgpool-ii-48-beta1-released-3462/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "Pgpool Global Development Group is pleased to announce the availability of Pgpool-II 4.8 beta1. \r\nThis is not intended to be used in production but it is close to the release version. So users are en… [+753 chars]"
+    }
+  ]
+}

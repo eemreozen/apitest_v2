@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 25,
+  "articles": [
+    {
+      "id": "0566a4d3dcbeecabbb4dc93ad1d0c0b7",
+      "title": "How Does Apple iCloud Keychain Keep Your Logins And Passkeys Secure?",
+      "description": "Keychain employs end-to-end encryption, two-factor authentication and more.",
+      "content": "Apple asks you to put a lot of trust in its security practices, no doubt. Just consider what your iPhone 18 Pro is capable of. If it were compromised by spy-grade malware like Pegasus, an attacker might literally be able to see and hear everything yo... [3373 chars]",
+      "url": "https://www.engadget.com/2319602/apple-icloud-keychain-how-keeps-logins-passwords-secure/",
+      "image": "https://www.engadget.com/img/gallery/how-does-apple-icloud-keychain-keep-your-logins-and-passkeys-secure/l-intro-1794430397.jpg",
+      "publishedAt": "2026-11-30T13:15:00Z",
+      "lang": "en",
+      "source": {
+        "id": "549a7a859b2345bbe231b00e7244ef99",
+        "name": "Engadget",
+        "url": "https://www.engadget.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "538638ce4736101570eb632deaad9f41",
+      "title": "Mr. Huang goes (back) to Washington",
+      "description": "In today's edition: Nvidia on Capitol Hill. Plus: 3D printing, Anthropic, cryptography, Google, Microchip Technology, Samsung, Siemens, SpaceX, South Korea, Tilly Norwood.",
+      "content": "Amid all the hubbub—and stock swings—about L’affaires Huang are persistent and serious questions about the durability of the AI boom. What’s clear to this author: None of that actually hinges on leather jackets, alas, and little is likely to be revea... [5540 chars]",
+      "url": "https://fortune.com/2026/11/30/mr-huang-goes-back-to-washington/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2297228289.jpg?resize=1200,600",
+      "publishedAt": "2026-11-30T11:33:18Z",
+      "lang": "en",
+      "source": {
+        "id": "02bfab6ed0cea51c8a0eb8e58d8caef7",
+        "name": "Fortune",
+        "url": "https://fortune.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "77166980857d126e4bed42476ed43f8e",
+      "title": "Has AI Cracked Banking & Bitcoin Encryption? Anthropic Engineer's Cryptography Post Sparks Fears",
+      "description": "An Anthropic engineer",
+      "content": "A one-line post on X has set off fears that AI may have broken the encryption protecting online banking, payments and cryptocurrencies. No public evidence supports that claim, and the people involved have moved to cool the speculation.\nThe post that ... [2784 chars]",
+      "url": "https://www.freepressjournal.in/tech/has-ai-cracked-banking-bitcoin-encryption-anthropic-engineers-cryptography-post-sparks-fears",
+      "image": "https://media.assettype.com/freepressjournal/2026-11-16/rojcx5bh/Untitled-Design-2026-11-16T091208.446.jpg",
+      "publishedAt": "2026-11-30T10:53:16Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "0a1d8f4b5857ac561eaf98e759614947",
+      "title": "AI and cryptography: Rumors of cracked encryption",
+      "description": "Rumors are circulating that AI may have cracked established encryption methods. A new expert group aims to assess the research.",
+      "content": "Twenty-one cryptography experts from academia and industry have formed the Cryptography Incident Review Group (CIRG). They aim to assess new findings on the vulnerabilities of cryptographic methods and advise on how attack capabilities can be disclos... [2773 chars]",
+      "url": "https://www.heise.de/en/news/AI-and-cryptography-Rumors-of-cracked-encryption-11542526.html",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/4/0/5/shutterstock_2267597197-97d749b9272accd3.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+      "publishedAt": "2026-11-30T10:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "165f98c53fa93f5fbe7b94a6d1e55949",
+        "name": "Heise Online",
+        "url": "https://www.heise.de",
+        "country": "de"
+      }
+    },
+    {
+      "id": "c7bf8a2567d510f0454920210a7e4c8a",
+      "title": "Cryptography experts to offer guidance on security challenges",
+      "description": "A group of expert cryptography researchers and academics has formed a review body to “help navigate cryptanalytic advances”.",
+      "content": "The Cryptography Incident Review Group consists of 21 individuals working at leading universities and industry organisations in Europe, the US and Asia.\nA group of expert cryptography researchers and academics has formed a review body to “help naviga... [2133 chars]",
+      "url": "https://www.siliconrepublic.com/enterprise/cryptography-experts-to-offer-guidance-on-security-challenges-ai-quantum",
+      "image": "https://www.siliconrepublic.com/wp-content/uploads/2024/08/AdobeStock_125812100.jpeg",
+      "publishedAt": "2026-11-30T09:06:30Z",
+      "lang": "en",
+      "source": {
+        "id": "59749bcce0ec90ed59071c45c44738b7",
+        "name": "Siliconrepublic.com",
+        "url": "https://www.siliconrepublic.com",
+        "country": "ie"
+      }
+    },
+    {
+      "id": "5146645cbd3d922a05fff7bf14b4fcf5",
+      "title": "When Elon Musk amplified rumours that AI cracked encryption, this Indian-origin MIT professor stepped up to calm the internet: Why cryptography experts want students to pay attention",
+      "description": "Elon Musk's brief response to rumours that an artificial intelligence laboratory may have cracked one of the world's widely used encryption standards has",
+      "content": "As speculation spreads about an AI breakthrough involving RSA-2048 encryption, MIT professor Vinod Vaikuntanathan has called for large-scale testing of existing security systems, stronger cryptographic methods and greater investment in research.(AI I... [4628 chars]",
+      "url": "https://timesofindia.indiatimes.com/education/news/when-elon-musk-amplified-rumours-that-ai-cracked-encryption-this-indian-origin-mit-professor-stepped-up-to-calm-the-internet-why-cryptography-experts-want-students-to-pay-attention/articleshow/136286980.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136287121,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-11-30T08:02:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4a35b527606eead73c9e17ce83a73d24",
+      "title": "Could new AI breakthroughs weaken Internet's encryption? 21 cryptographers come together to assess risks",
+      "description": "A group of 21 leading cryptographers has formed the Cryptography Incident Review Group (CIRG) to assess potential threats to encryption systems amid growing concerns about AI's ability to advance code-breaking.",
+      "content": "In recent months, several cybersecurity incidents have raised concerns about how advanced artificial intelligence (AI) models and systems could expose vulnerabilities, weaken existing security measures, and increase the risk of sophisticated cyberatt... [2637 chars]",
+      "url": "https://www.businesstoday.in/technology/news/story/could-new-ai-breakthroughs-weaken-internets-encryption-21-cryptographers-come-together-to-assess-risks-570229-2026-11-30",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202611/6b0d162466361-cybersecurity-302226949-16x9.png",
+      "publishedAt": "2026-11-30T06:23:13Z",
+      "lang": "en",
+      "source": {
+        "id": "76a2f820b104591b97fed1b0932cec38",
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "03e47b19f856241a6dfa62c0380f0a86",
+      "title": "Ripple Veteran Pokes Fun at Claim About Breaking Bitcoin’s Cryptography",
+      "description": "Ripple veteran David Schwartz joked that \"a simple division\" could crack Bitcoin’s cryptography after an X user said AI had derived a public key from a private key. Several XRP accounts appeared to take him seriously.",
+      "content": "On Nov. 30, Ripple veteran David Schwartz joked that it might be possible to crack Bitcoin's cryptography using \"a simple division.\" Several XRP accounts seemed to take him seriously.\n\"Absolutely shook,\" wrote X user zak, claiming that a frontier AI ... [2356 chars]",
+      "url": "https://u.today/ripple-veteran-pokes-fun-at-claim-about-breaking-bitcoins-cryptography",
+      "image": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2026-11/IMG_6774.jpeg",
+      "publishedAt": "2026-11-30T05:24:46Z",
+      "lang": "en",
+      "source": {
+        "id": "6330fe7e7b8cfc9b8540c05881fcc289",
+        "name": "U.Today",
+        "url": "https://u.today",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "047bd847b1b16de28878a423e23af505",
+      "title": "Top cryptographers form group amid rumors AI could crack encryption",
+      "description": "A new Cryptography Incident Review Group has been formed by academic and industry cryptographers to address potential encryption vulnerabilities and advances in cryptanalysis.",
+      "content": "Steve Weis, a veteran security researcher and engineer at Anthropic, announced the formation of CIRG. He clarified that it is an independent review group for cryptography work, not affiliated with Anthropic.\nThe group's establishment comes as people ... [1297 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/top-cryptographers-form-group-amid-rumors-ai-could-crack-encryption/story",
+      "image": "https://i.cdn.newsbytesapp.com/images/l142_10561796008159.jpg",
+      "publishedAt": "2026-11-30T04:42:14Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e55e8f180d43a744355f16d2906dead7",
+      "title": "Bank of England warns UK firms to act now on quantum security",
+      "description": "UK regulator emphasised need for speed on cryptography vulnerability at industry roundtable",
+      "content": null,
+      "url": "https://www.risk.net/risk-management/7964743/bank-of-england-warns-uk-firms-to-act-now-on-quantum-security",
+      "image": "https://www.risk.net/sites/default/files/styles/metatag_image_large_webp/public/2026-11/Bank%20of%20England%20and%20skyscrapers%20at%20night%20Getty%201414071453.jpg.webp?h=888391c5&itok=WRXd26WV",
+      "publishedAt": "2026-11-30T04:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "e9ffcda79e63b215e396971c62694624",
+        "name": "Risk.net",
+        "url": "https://www.risk.net",
+        "country": "gb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 5,
+  "articles": [
+    {
+      "id": "e2951020802e2df7a1eb037f8ad7476d",
+      "title": "New computational methods narrow search for hidden magnetic structures",
+      "description": "A database of known magnetic materials provided a test bed for methods that could expand the hunt for unconventional phases.",
+      "content": "A crystal can contain an intricate arrangement of tiny magnetic arrows even when the material as a whole shows almost no magnetism. These arrows, called spins, can point in different directions and cancel one another out.\nYet their precise arrangemen... [5603 chars]",
+      "url": "https://interestingengineering.com/science/symmetry-shortcuts-for-hidden-magnetic-arrangements",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/magnetic-arrangements.jpg",
+      "publishedAt": "2026-11-29T15:06:54Z",
+      "lang": "en",
+      "source": {
+        "id": "1a6c3258d04827f52d40713ad8166b1b",
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e1edc87421c0ba40885b43eff8000d2a",
+      "title": "See Cuyahoga County home sales, other property transfer details for October (searchable database)",
+      "description": "Search by owner name, street or city for the latest Cuyahoga County real estate transactions over the last several years.",
+      "content": "CLEVELAND, Ohio - The cleveland.com database of home sales and other property transfer details has been updated with transactions for October 2026.\nSearch the home sales database at this link for all transfers since 2019. The database is searchable b... [280 chars]",
+      "url": "https://www.cleveland.com/news/2026/11/see-cuyahoga-county-home-sales-other-property-transfer-details-for-october-searchable-database.html",
+      "image": "https://www.cleveland.com/resizer/v2/QBHF6NXQ2BFG3LTT6HBXOMBWHE.jpg?auth=b8c381547b31778239a77b5cfeab649b4d76d591761ac7740c7095d4d9e00082&width=1280&smart=true",
+      "publishedAt": "2026-11-29T15:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "eaf5a1696e3a3efe5fc7abfba0588eeb",
+        "name": "cleveland.com",
+        "url": "https://www.cleveland.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3a9fcee03b9a2bee5710bf63ae43da85",
+      "title": "India's DIGIT platform bug puts data of billions at risk",
+      "description": "India's DIGIT platform, serving two billion citizens across ten countries, has a critical SQL injection vulnerability that requires urgent patching by thousands of organizations.",
+      "content": "DIGIT is a modular suite that provides common services like authentication and payment collection.\nIt is widely used in India, with all state and union territory governments using the platform. Over 20,000 local government entities also use DIGIT.\nTh... [1273 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/sql-injection-vulnerability-in-india-s-digit-platform-puts-citizens-at-risk/story",
+      "image": "https://i.cdn.newsbytesapp.com/images/l95420261129140438.jpeg",
+      "publishedAt": "2026-11-29T08:34:55Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d5301fae2600e7c969a32c280b2aa203",
+      "title": "CERT-In warns digit flaw can alter birth or death records",
+      "description": "India's DIGIT platform, used by over 20,000 government organizations, has a critical SQL injection vulnerability that risks unauthorized access to sensitive databases.",
+      "content": "Heads up: CERT-In just flagged a big security flaw in the DIGIT platform, which powers public services for over 20,000 government bodies across India.\nThis bug could let hackers sneak into sensitive databases and even change things like birth or deat... [504 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/cert-in-warns-digit-flaw-can-alter-birth-or-death-records/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_16891795937012.jpg",
+      "publishedAt": "2026-11-29T07:24:39Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7e3949398da35d49d686b800394af2f7",
+      "title": "India's DIGIT platform has SQL injection bug: Government databases at risk",
+      "description": "CERT has flagged a serious security flaw in one of India’s free e-government platforms -- DIGIT. The platform has been reportedly used by more than 20,000 government organisations. The vulnerability could allow hackers to access, modify or delete sensitive database information like birth and death certificates, tax records and more without authentication.",
+      "content": "A free government software platform, DIGIT, developed and used across India and several other countries, reportedly has a serious security problem that could put sensitive citizen data at risk. CERT issued a serious warning on its website on November... [2984 chars]",
+      "url": "https://www.indiatoday.in/technology/news/story/indias-digit-platform-has-sql-injection-bug-government-databases-at-risk-3049526-2026-11-29",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/cert-in-has-issued-a-warning-for-android-users-in-india-081815736-16x9.jpg?VersionId=ziqBMCWU_E_fi4OtIyNyg.ZEWefxBw6w",
+      "publishedAt": "2026-11-29T07:09:01Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    }
+  ]
+}

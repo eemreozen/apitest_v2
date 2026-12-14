@@ -1,0 +1,138 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 8,
+  "articles": [
+    {
+      "id": "6ab8917ef87d0416779cae630a77146c",
+      "title": "Cloudflare open-sources Infire, its AI engine, as new models outpace it",
+      "description": "Cloudflare has released its Rust inference engine Infire as open source, saying keeping it current with new AI models took too much time from research.",
+      "content": "Cloudflare has open-sourced Infire, the Rust inference engine it built to get more out of each GPU, as a research reference under Apache 2.0. It says Infire beat SGLang in its own tests but is a generation behind on new models. It will not use Infire... [1654 chars]",
+      "url": "https://thenextweb.com/news/cloudflare-open-sources-infire-rust-inference-engine",
+      "image": "https://media.thenextweb.com/2026/12/glowing-globe-gpu-chip-server-isometric-illustration.jpg",
+      "publishedAt": "2026-12-11T16:43:12Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "87aa9e634b5c5da0ca6bb453ea0168c3",
+      "title": "I play my original Xbox games in Xemu on my PC, and they look better than ever at 4K",
+      "description": "This free open-source emulator breathes new life into Microsoft's first console without sacrificing its nostalgic charm.",
+      "content": "For reasons I can't quite explain, I've never tried original Xbox emulation — at least until now. So finally, after years of wanting to test an Xbox emulator, I carved out the time to take Xemu for a spin.\nIt doesn't really make sense that it's taken... [6060 chars]",
+      "url": "https://www.xda-developers.com/i-play-my-original-xbox-games-xemu-on-my-pcthey-look-better-than-ever-4k/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/xemu-halo-2.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T16:30:23Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e8464b9a6364107f4ddacf9f45127558",
+      "title": "I replaced my entire Microsoft 365 subscription with free open-source apps",
+      "description": "The zero-dollar productivity stack",
+      "content": "Ever since I completed my college, I treated my Microsoft 365 subscription as a non-negotiable part of my productivity. But as Microsoft started bloating these apps with unnecessary AI add-ons and hiked the prices, I decided to see if I could replica... [4814 chars]",
+      "url": "https://www.xda-developers.com/i-replaced-my-entire-microsoft-365-subscription-with-free-open-source-apps/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/onlyoffice-feature.png?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T14:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a37f94b9526212f0c0d08f4d5eb80a51",
+      "title": "I found a free Brick alternative that helped me cut my screen time in half",
+      "description": "You don't have to pay to curb your phone addiction. This free open-source app for iOS works just like Brick. Android users have options too.",
+      "content": "ZDNET’s power user brief\nFoqos is a free app that makes it harder to access distracting apps on your phone.\nIt’s only compatible with iPhone, Mac, and iPad. (But Android users have options.)\nIt forces you to scan codes to start and end sessions, with... [6294 chars]",
+      "url": "https://www.zdnet.com/tech/foqos-app-review-brick-alternative/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/foqos.jpg",
+      "publishedAt": "2026-12-11T12:54:00Z",
+      "lang": "en",
+      "source": {
+        "id": "e3ea77287229069329f8a7580f62ec08",
+        "name": "ZDNet",
+        "url": "https://www.zdnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "cd6b66e73db3dfec5669f790d23c47a2",
+      "title": "If you’re not automating routine work, you’re not a very good businessman: Sorin's Subeer Monga",
+      "description": "AI agents are taking over the checkbox jobs inside Indian companies, says the Sorin Investments partner, as founders swap costly frontier models for open-source ones and India's doubling economy sets up a market that will pay for AI.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/if-youre-not-automating-routine-work-youre-not-a-very-good-businessman-sorins-subeer-monga/articleshow/136650779.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-243164,resizemode-75,msid-136650779/ai/ai-insights/if-youre-not-automating-routine-work-youre-not-a-very-good-businessman-sorins-subeer-monga.jpg",
+      "publishedAt": "2026-12-11T10:04:18Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "5889af02c7665e783ac39cab1a5bd5b4",
+      "title": "Assault on Freedom: The Push to KYC Your AI Is a War on Open Intelligence",
+      "description": "They Are Going to KYC Your AI The next assault on open-source AI will not arrive as a ban on model downloads. It will arrive as paperwork. An identity requirement. A bipartisan group of U.S. lawmakers is pushing legislation that would require platforms like Hugging Face and GitHub to collect your government-issued ID before you […]",
+      "content": "They Are Going to KYC Your AI\nThe next assault on open-source AI will not arrive as a ban on model downloads. It will arrive as paperwork. An identity requirement. A bipartisan group of U.S. lawmakers is pushing legislation that would require platfor... [11375 chars]",
+      "url": "https://www.naturalnews.com/2026-12-11-assault-on-freedom-push-to-kyc-ai.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/open-weight-ai-models-kyc-identity-verification-first-amendment-ai-7925-3eea6886-original.jpg",
+      "publishedAt": "2026-12-11T05:55:27Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b33a9de0265ec30e98b6dc159f3856b2",
+      "title": "Voice AI Started Speaking India's Language in 2026",
+      "description": "From indigenous speech models and open-source language infrastructure to voice-enabled government services and enterprise agents, the sector saw several major",
+      "content": "For years, much of India's digital world has spoken in English. People who were more comfortable in regional languages often had to navigate unfamiliar websites, follow instructions in another language or depend on someone else to access a service.\nI... [6495 chars]",
+      "url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026",
+      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1796904565913-gxz3tj.webp&v=2",
+      "publishedAt": "2026-12-11T04:21:10Z",
+      "lang": "en",
+      "source": {
+        "id": "628299239469ffa8b7dbb809aabbcc2e",
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2a40160dcec014d32319b9a5ff2d2910",
+      "title": "I replaced my entire office suite on Android with one lightweight open source app",
+      "description": "I got tired of bloated office apps",
+      "content": "Most default office suite apps, like Google Docs or Microsoft Word, require constant connectivity and are quite bloated.\nFor someone like me who needs to access and edit documents quickly, using bloated apps started to get annoying.\nIn most cases, I ... [4272 chars]",
+      "url": "https://www.androidpolice.com/fossify-documents-office-apps-android/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pxl_20261208_075414450-portrait.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T00:00:10Z",
+      "lang": "en",
+      "source": {
+        "id": "3855a489b685d9599a636250ed950d3c",
+        "name": "Android Police",
+        "url": "https://www.androidpolice.com",
+        "country": "us"
+      }
+    }
+  ]
+}

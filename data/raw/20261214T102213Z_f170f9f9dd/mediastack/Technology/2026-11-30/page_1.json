@@ -1,0 +1,82 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 6,
+    "total": 6
+  },
+  "data": [
+    {
+      "author": "Anna Heim",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "description": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-30T22:40:40+00:00"
+    },
+    {
+      "author": null,
+      "title": "Cyber Monday hi-fi deals LIVE: we're hunting down the best savings on speakers, turntables, CD players, headphones and more - What Hi-Fi?",
+      "description": "Cyber Monday hi-fi deals LIVE: we're hunting down the best savings on speakers, turntables, CD players, headphones and more&nbsp;&nbsp;What Hi-Fi?The Audio and Hi-Fi Deals of Cyber Monday 2026: Speakers, Vinyl, Headphones and More&nbsp;&nbsp;Gear PatrolUK's best Cyber Monday deals on CD players, 4K Blu-ray players, turntables – final hours for Black Friday sales discounts&nbsp;&nbsp;T3The top 5 clicked music deals this Cyber Weekend&nbsp;&nbsp;MusicRadarCyber Monday 2026 Gift Guide: Hi-Fi and Home Theater Deals&nbsp;&nbsp;eCoustics",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkMyUER0d25ROWw4ZzB6UmhMTEVfR0VXeWdtUWNsQUVuMWFINzFzMGNCNTRMSTU0RW1pMnpuR2cxckp4OFlRS1N0Mk5XWTBhN2JPZDZsNkpiczhNazFUU3dpTG1IME9mTlRtaWFjbW9TSGdfb2hIZXR3?oc=5",
+      "source": "Google News Technology GB",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-11-30T17:40:26+00:00"
+    },
+    {
+      "author": "Brad Bourque",
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "description": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still do. This is, quite possibly, your last chance to save on the wishlist items that you’re looking to buy ahead of the holidays.Our team has been hard at work over the holiday weekend, surfacing the best deals we can find on our favorite gadgets that we’ve tested and can heartily recommend. It’s worth...",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-30T14:38:57+00:00"
+    },
+    {
+      "author": "Lauren Feiner",
+      "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
+      "description": "President Donald Trump may still be celebrating Jensen Huang's return to Nvidia as CEO after his direct intervention, but the vibe on Capitol Hill remains tense. Even several of the president's allies are hesitant about Huang's reinstatement after just 11 days, where the company's board flipped from unanimously accepting his resignation to welcoming him back with open arms.Huang's resignation came after reports surfaced that he was engaged in a romantic relationship with Alice Huang (no relation), a woman who runs the Singaporean AI infrastructure company Megaspeed and whom US intelligence...",
+      "url": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-30T14:36:43+00:00"
+    },
+    {
+      "author": "Andrew Webster",
+      "title": "GTA VI just got a gigantic update with all kinds of fixes",
+      "description": "A little over a week after launch, Rockstar has put out a huge update for Grand Theft Auto VI that includes important fixes and smaller tweaks that cover just about every aspect of the game. Perhaps most notable is an update for a glitch that unlocked the game's frame rate on Xbox consoles; Rockstar says that it has \"fixed an issue that resulted in incorrect framerate on Xbox Series X and S consoles after resuming the game.\" Other changes include fixes for some game-breaking bugs, glitches that made it impossible to switch between characters, and autosave issues.This isn't the first update for...",
+      "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-30T13:40:28+00:00"
+    },
+    {
+      "author": "Les Shu",
+      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+      "description": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
+      "url": "https://www.wired.com/story/amazon-cyber-monday-deals-11-30-2026/",
+      "source": "Wired",
+      "image": "https://media.wired.com/photos/6b05be76befd568d19cd5dfe/master/pass/Amazon-Black-Friday-Deals-Are-Now-Live-Ahead-of-Thanksgiving.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-30T09:43:42+00:00"
+    }
+  ]
+}

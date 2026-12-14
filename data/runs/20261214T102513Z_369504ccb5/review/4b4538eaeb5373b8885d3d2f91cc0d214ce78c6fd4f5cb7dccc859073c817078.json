@@ -1,0 +1,643 @@
+{
+  "status": "ok",
+  "totalResults": 50,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Hristo Stoyanov, Jonathan Katz",
+      "title": "Running real-time analytics directly on Postgres storage",
+      "description": "- Lakehouse//RT now reads Lakebase Postgres storage directly, so you can run real-time analytics on live application data without a pipeline, without a second copy, and without adding load to the database your application runs on.\r\n- This is LTAP, and it’s ma…",
+      "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-12/lakehouse-rt-cover.png",
+      "publishedAt": "2026-12-09T23:17:23Z",
+      "content": "We recently announced that Lakehouse//RT can now run analytical queries directly on Lakebase Postgres storage. If you're a Lakebase user, this means you can run real-time analytics on your live appli… [+26329 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Giacomo Masseroni",
+      "title": "Generate Laravel models from an existing database for Laravel Rust",
+      "description": "Generate Laravel Rust models from an existing database (port of laravel-models-generator) - giacomomasseron/laravel-rust-models-generator",
+      "url": "https://github.com/giacomomasseron/laravel-rust-models-generator",
+      "urlToImage": "https://opengraph.githubassets.com/0cef96f80e81ad311598ab2b9839e306b713f9b877c3513e0f597953bf3ce8f8/giacomomasseron/laravel-rust-models-generator",
+      "publishedAt": "2026-12-09T21:00:00Z",
+      "content": "A Laravel Rust port of giacomomasseron/laravel-models-generator. It reads your database and writes #[model] structs into src/models/, with their relationships and, optionally, factories.\r\nlaravel lar… [+29306 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "CVE-2026-120352: Apache Airflow FAB provider: FAB auth manager issues API tokens without a valid password for accounts that have no local password",
+      "description": "Posted by Shahar Epstein on Dec 09Severity: critical \n\nAffected versions:\n\n- Apache Airflow FAB provider 2.0.0 before 3.12.0\n\nDescription:\n\nIn the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager's API token endpoint (POST \n/au…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1068",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-09T19:54:20Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Shahar Epstein &lt;shahar () apache org&gt;Date: Wed, 09 Dec 2026 19:41:52 +0000\r\nSeverity: critical \r\nAffected versions:\r\n- Apache Airflow FAB provider 2.0.0 be… [+1747 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Automatic Data Processing (ADP) Stock May Be Reasonable Following Raised Outlook",
+      "description": "Automatic Data Processing has ridden a strong multi year run and a stream of cash flow focused headlines, so the live question is whether the current share price still lines up with what its cash flows can support. For an investor thinking about ADP today, th…",
+      "url": "https://biztoc.com/x/3480fe9575bf31ce",
+      "urlToImage": "https://cdn.biztoc.com/3480fe9575bf31ce_s.webp",
+      "publishedAt": "2026-12-09T19:20:42Z",
+      "content": "Automatic Data Processing has ridden a strong multi year run and a stream of cash flow focused headlines, so the live question is whether the current share price still lines up with what its cash flo… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Starlin Daniel Raj",
+      "title": "Kovai.co’s Document360 Cuts Database Write Latency by 54% with MongoDB 9.0",
+      "description": "This guest blog post comes from Starlin Daniel Raj, Technical Architect at Kovai.co. With thousands of customers around the world, Kovai.co provides revenue growth solutions that help organizations everywhere elevate their top and bottom lines effortlessly by…",
+      "url": "https://www.mongodb.com/company/blog/innovation/kovai-cos-document360-cuts-database-write-latency-by-54-percent-with-9-0",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/blt82d5da9a01319959/6b1829237cdb854d17f58a00/Kovaico_Document360_Customer_Blog_Meta.png",
+      "publishedAt": "2026-12-09T19:00:01Z",
+      "content": "This guest blog post comes from Starlin Daniel Raj, Technical Architect at Kovai.co. With thousands of customers around the world, \r\nKovai.co provides revenue growth solutions that help organizations… [+8242 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "description": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshi…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T18:06:00Z",
+      "content": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated per… [+819 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Sudeep Singh Sr Manager",
+      "title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+      "description": "IntroductionIn November 2026, Zscaler ThreatLabz identified a campaign conducted by an unidentified Chinese-speaking threat actor. The threat actor utilized Cairn, an open source agentic offensive framework (AOF), along with the DeepSeek-Flash-Cyber AI model …",
+      "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/cairn_blog_cover.jpg",
+      "publishedAt": "2026-12-09T18:05:58Z",
+      "content": "ThreatLabz analyzed the prompts used by the threat actor to guide the AI-assisted attacks and identified several repeatable operational playbooks. Based on our analysis, the threat actor extensively … [+6597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Philipotoole.com"
+      },
+      "author": null,
+      "title": "Teaching distributed SQLite to agree on what time it is",
+      "description": "rqlite is a lightweight, open-source, fault-tolerant relational database built on SQLite and the Raft consensus protocol. v10.9.0 is out now, and for the first time every node in a cluster agrees on what CURRENT_TIMESTAMP means. The fix was not to rewrite the…",
+      "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+      "urlToImage": "https://philipotoole.com/wp-content/uploads/2026/12/vfs-1.png",
+      "publishedAt": "2026-12-09T17:32:46Z",
+      "content": "rqlite is a lightweight, open-source, fault-tolerant relational database built on SQLite and the Raft consensus protocol.\r\nv10.9.0 is out now, and for the first time every node in a cluster agrees on… [+6163 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Native SQLite Manager 1.36.0",
+      "description": "Native SQLite Manager is an minimalist SQLite database manager. Application features Support for many versions of SQLite Support for SQLCipher SQLite extensions support Autocompletion and syntax highlighting Customizable themes SQL formatter Export data to CS…",
+      "url": "https://post.rlsbb.cc/native-sqlite-manager-1-36-0/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:28:28Z",
+      "content": "Native SQLite Manager is an minimalist SQLite database manager. \r\nApplication features\r\n<ul><li>Support for many versions of SQLite</li><li>Support for SQLCipher</li><li>SQLite extensions support</li… [+343 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Data Guardian 8.0.1",
+      "description": "Data Guardian is a secure database application. Security and privacy are two of the most important issues in today's world; leaving passwords on sticky notes around your computer simply will not cut it anymore. Data Guardian is a secure database application w…",
+      "url": "https://post.rlsbb.cc/data-guardian-8-0-1/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:27:47Z",
+      "content": "Data Guardian is a secure database application. Security and privacy are two of the most important issues in today's world; leaving passwords on sticky notes around your computer simply will not cut … [+1163 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "Spambot - Critical - PHP object injection - SA-CONTRIB-2026-0387",
+      "description": "Project: \r\nSpambot \r\nProject machine name: \r\nspambot\r\nDate: \r\n2026-December-09\r\nSecurity risk: \r\nCritical 17 ∕ 25 AC:Complex/A:None/CI:All/II:All/E:Theoretical/TD:Uncommon\r\nVulnerability: \r\nPHP object injection\r\nAffected versions: \r\nCVE IDs: \r\nCVE-2026-148960…",
+      "url": "https://www.drupal.org/sa-contrib-2026-0387",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:05:54Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "DBeaver Ultimate 26.3.0",
+      "description": "Description: DBeaver Ultimate a full-featured database management tool with an easy connection process to AWS, Microsoft Azure, and GCP databases via Cloud Explorer. This tool allows to work with different databases located in any region and quickly switch be…",
+      "url": "https://post.rlsbb.cc/dbeaver-ultimate-26-3-0/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:03:26Z",
+      "content": "Description: DBeaver Ultimate a full-featured database management tool with an easy connection process to AWS, Microsoft Azure, and GCP databases via Cloud Explorer. This tool allows to work with dif… [+1782 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Omgubuntu.co.uk"
+      },
+      "author": "Joey Sneddon",
+      "title": "Zorin OS 18.2 released with new default browser",
+      "description": "A new version of Zorin OS is available for download with a new default web browser and better handling of Windows software users attempt to install. Zorin OS 18.2 is based on Ubuntu 24.04 LTS, which is supported until 2029 with critical and high-impact securi…",
+      "url": "https://www.omgubuntu.co.uk/2026/12/zorin-os-18-2-released",
+      "urlToImage": "https://www.omgubuntu.co.uk/wp-content/uploads/2026/12/zorin-os-18.2.webp",
+      "publishedAt": "2026-12-09T17:00:00Z",
+      "content": "A new version of Zorin OS is available for download with a new default web browser and better handling of Windows software users attempt to install.\r\nZorin OS 18.2 is based on Ubuntu 24.04 LTS, which… [+3060 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Acquia.com"
+      },
+      "author": "Martin Anderson-Clutz",
+      "title": "Acquia.com - Drupal Blog: Drupal 12 Under the Hood: The Dependency Upgrades Nobody Talks About",
+      "description": "Drupal 12 updates core dependencies like PHP 8.5, Symfony 8, and newer databases, bringing major security and performance boosts. Upgrade now!",
+      "url": "https://www.acquia.com/blog/drupal-12-under-hood-dependency-upgrades-nobody-talks-about",
+      "urlToImage": "https://www.acquia.com/sites/default/files/media/image/2026-12/Group%201000002032.png",
+      "publishedAt": "2026-12-09T16:35:30Z",
+      "content": "In my last post, I argued that Drupal 12 is a release about subtraction: fewer database queries per page, less JavaScript, and a smaller core. This post is about what Drupal 12 adds, and most of it l… [+9268 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GSMArena.com"
+      },
+      "author": "Siddharth",
+      "title": "Here's your first look at the upcoming Infinix Note 70 Pro",
+      "description": "Details about the successor to the Infinix Note 60 Pro first surfaced online in October, when the alleged Note 70 Pro appeared on the EEC database and Geekbench. Now, a new leak has given us our first look at the upcoming phone through a set of purported rend…",
+      "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_infinix_note_70_pro-news-75837.php",
+      "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/infinix-note-70-pro-leaked-renders/-1220x526/gsmarena_000.jpg",
+      "publishedAt": "2026-12-09T16:31:02Z",
+      "content": "Details about the successor to the Infinix Note 60 Pro first surfaced online in October, when the alleged Note 70 Pro appeared on the EEC database and Geekbench. Now, a new leak has given us our firs… [+1157 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [f10b8bd]: Fixed #37525 -- Stopped resolving annotation names after relations. A ...",
+      "description": "Fixed #37525 -- Stopped resolving annotation names after relations.\n\n\nA lookup after a relation could use an annotation from the base query\nand generate SQL for the wrong column. Resolve base query annotations\nonly at the start of the lookup path.",
+      "url": "https://github.com/django/django/commit/f10b8bdb493e9dddea3cd3ac52ddf6a32cf35a1b",
+      "urlToImage": "https://opengraph.githubassets.com/732816a111118bd4b97b21fe4dfb2e240b98171ba9699c4819806bc76d89e1a6/django/django/commit/f10b8bdb493e9dddea3cd3ac52ddf6a32cf35a1b",
+      "publishedAt": "2026-12-09T15:49:17Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Richard Scott",
+      "title": "MongoDB in Asia Pacific and Japan: Our Vision, Our Customers, and the Opportunity Ahead",
+      "description": "A few months ago, I joined MongoDB to lead the company's business across Asia Pacific and Japan (APJ), where we serve thousands of customers with more than 1,200 employees. After meeting with customers across industries, I thought I'd lay out my vision for th…",
+      "url": "https://www.mongodb.com/company/blog/culture/asia-pacific-japan-our-vision-customers-opportunity-ahead",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltfe3bee7877352896/Meta_Generic.png",
+      "publishedAt": "2026-12-09T15:00:00Z",
+      "content": "A few months ago, I joined MongoDB to lead the company's business across Asia Pacific and Japan (APJ), where we serve thousands of customers with more than 1,200 employees. After meeting with custome… [+6224 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Sinisa Markovic",
+      "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+      "description": "A second cyber security incident in four days has forced Australian retail giant Woolworths to shut down online shopping and its Everyday Rewards loyalty program. Last week, the company disclosed that cyber criminals had accessed a customer database holding a…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/05092050/data_breach-2.webp",
+      "publishedAt": "2026-12-09T14:42:03Z",
+      "content": "A second cyber security incident in four days has forced Australian retail giant Woolworths to shut down online shopping and its Everyday Rewards loyalty program.\r\nLast week, the company disclosed th… [+2499 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "vkuprin",
+      "title": "Show HN: I Benchmarked Grep vs. Serena vs. Semble for Claude Code",
+      "description": "I benchmarked grep vs. Serena vs. Semble vs. Serena + Semble (so 4 different cases). And simple grep is just as good or better, with no extra overengineerred solution.I was very surprised by that; I even redid my benchmarks multiple times to be sure. Wow, but…",
+      "url": "https://github.com/vkuprin/grep-vs-serena-vs-semble",
+      "urlToImage": "https://opengraph.githubassets.com/e985a4b8f359d964a8bd949c2a7a390c2de50c476b615284ea783b3ab618e5d1/vkuprin/grep-vs-serena-vs-semble",
+      "publishedAt": "2026-12-09T14:19:14Z",
+      "content": "Does a coding agent find the right code better with plain grep, with\r\nSerena (symbols and references), with\r\nSemble (search by meaning), or with both? This repo\r\nmeasures it, and ships the plugin tha… [+9076 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "How Stable Outlook At ADP Has Changed Its Investment Story",
+      "description": "Automatic Data Processing reiterated a broadly stable employment backdrop and maintained its full year outlook at a recent Nasdaq Morgan Stanley conference, pointing to 4% to 7% employer services new business bookings growth and continued expansion beyond pay…",
+      "url": "https://biztoc.com/x/b8e7438f57c9211a",
+      "urlToImage": "https://cdn.biztoc.com/b8e7438f57c9211a_s.webp",
+      "publishedAt": "2026-12-09T14:18:55Z",
+      "content": "Automatic Data Processing reiterated a broadly stable employment backdrop and maintained its full year outlook at a recent Nasdaq Morgan Stanley conference, pointing to 4% to 7% employer services new… [+142 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Quarb.org"
+      },
+      "author": "deyanovich",
+      "title": "Show HN: Regex for Trees (Quarb)",
+      "description": "The premise is simple: you know regex, you know your file system. Regex matches strings character by character. Look at your file system path /path/to/file as a sequence of \"/x\"-shaped atomic units consisting of a navigation operator (\"/\") and a name (\"x\") ea…",
+      "url": "https://quarb.org/articles/regex-for-trees.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T14:17:58Z",
+      "content": "The quantifier algebra you already know,\r\nmoved from characters to path steps:\r\nliterals, classes, alternation, quantifiers,\r\ngreedy and lazy, anchors, captures and backreferences,\r\neach with its tre… [+25490 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "tim_yas",
+      "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+      "description": "Official MCP server for YourAppSpace Core — Visual Schema Designer, Data Grid UI, REST APIs, and Row/Field-Level Security for AI coding agents (Claude Code, Cursor, Codex). - yourappspace/yourappsp...",
+      "url": "https://github.com/yourappspace/yourappspace-mcp",
+      "urlToImage": "https://opengraph.githubassets.com/bf7e0134a2fef4072778085bad51d491b92535b8cdb4da0492bbd371e9aa7439/yourappspace/yourappspace-mcp",
+      "publishedAt": "2026-12-09T14:05:34Z",
+      "content": "Give AI coding agents (Claude Code, Cursor, OpenAI Codex CLI, JetBrains AI Assistant) a structured backend with a built-in Visual Schema Designer, Data Grid UI, auto-generated REST APIs, and Row/Fiel… [+10499 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "arjin",
+      "title": "Microsoft Patch Tuesday ธันวาคม 2026 แก้ไขช่องโหว่ 1,329 รายการ มีช่องโหว่ .NET Framework ระดับร้ายแรงด้วย",
+      "description": "Microsoft Patch Tuesday ธันวาคม 2026 แก้ไขช่องโหว่ 1,329 รายการ มีช่องโหว่ .NET Framework ระดับร้ายแรงด้วย\n\n \n Body\r\n\n ไมโครซอฟท์ออกแพตช์ของเดือนธันวาคม 2026 หรือ Patch Tuesday แก้ไขช่องโหว่ 1,329 รายการ มีทั้ง Windows, Office, SQL Server และอื่น ๆ\r\n\nในแพตช์ร…",
+      "url": "https://www.blognone.com/node/152357",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/8f3ec3b71bc8b5d0a50ac69808f67658.jpg",
+      "publishedAt": "2026-12-09T13:22:04Z",
+      "content": "2026 Patch Tuesday 1,329 Windows, Office, SQL Server \r\nCVE-2026-142748 .NET CVSS 9.8 NemesIIS ASP.NET .NET Framework \r\n KB5137299 KB5137282 Windows 11 .NET 5+ .NET Core \r\n: Cyberscoop"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [0d27781]: Refs #37373 -- Prevented reusing the same alias in extra() and ...",
+      "description": "Refs #37373 -- Prevented reusing the same alias in extra() and annotate().\n\n\nBefore, when using the same alias in extra() and annotate(), both aliases were\nevaluated by the database. The one from annotate() \"won\" in terms of assignment\nto a model instance or …",
+      "url": "https://github.com/django/django/commit/0d27781fae8fc6b2c2abdd859191559b184f6e68",
+      "urlToImage": "https://opengraph.githubassets.com/549db327d67bd4053695ed3e5eb124f2a7959d7b1be9a5abf62164873d0968c4/django/django/commit/0d27781fae8fc6b2c2abdd859191559b184f6e68",
+      "publishedAt": "2026-12-09T13:18:48Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\nRefs #37373 -- Prevented reusing the same alias in extra() and annotate().\r\nBefore, when using the same alias in extra() … [+656 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [775ec03]: Fixed #37373 -- Deprecated QuerySet.extra(select, where, order_by). ...",
+      "description": "Fixed #37373 -- Deprecated QuerySet.extra(select, where, order_by).\n\n\nThe documentation has hinted at an eventual deprecation since the addition of\nthe Expressions API which introduced the RawSQL expression that can now be used\nin annotate(), filter(), and or…",
+      "url": "https://github.com/django/django/commit/775ec034c9592ac994cea2b80abdc8575cf2244f",
+      "urlToImage": "https://opengraph.githubassets.com/e9aa2f513b210f0cd43272b4c674202f180e6b67196d11a34b27d4585300ee7e/django/django/commit/775ec034c9592ac994cea2b80abdc8575cf2244f",
+      "publishedAt": "2026-12-09T13:18:48Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\nFixed #37373 -- Deprecated QuerySet.extra(select, where, order_by).\r\nThe documentation has hinted at an eventual deprecat… [+1257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Brentozar.com"
+      },
+      "author": "Brent Ozar",
+      "title": "How to Do a Free Database Health Check with ChatGPT, Claude, or Copilot",
+      "description": "You’ve got a Azure SQL DB, Amazon RDS SQL Server, or Microsoft SQL Server, and you wanna know if it’s healthy, or why it’s slow. Short answer: copy/paste this into your prompt: “Go to https://github.com/BrentOzarULTD/SQL-Server-First-Responder-Kit, read the r…",
+      "url": "https://www.brentozar.com/archive/2026/12/how-to-do-a-free-database-health-check-with-chatgpt-claude-or-copilot/",
+      "urlToImage": "https://www.brentozar.com/wp-content/uploads/2026/12/how-to-do-a-free-database-health-check-with-chatgpt-claude-or-copilot-1796755194.png?omgimg",
+      "publishedAt": "2026-12-09T13:15:16Z",
+      "content": "You’ve got a Azure SQL DB, Amazon RDS SQL Server, or Microsoft SQL Server, and you wanna know if it’s healthy, or why it’s slow.\r\nShort answer: copy/paste this into your prompt: “Go to https://github… [+5369 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Automatic Data Processing (ADP) Dividend Hike Keeps Valuation Questions Front And Center",
+      "description": "Automatic Data Processing (ADP) lifted its quarterly dividend from $1.70 to $1.90, extending a 52-year streak of annual increases and putting the payout policy firmly in focus for income-oriented investors.\nAt a share price of $321.71, Automatic Data Processi…",
+      "url": "https://biztoc.com/x/5d47fb4dca41ffd1",
+      "urlToImage": "https://cdn.biztoc.com/5d47fb4dca41ffd1_s.webp",
+      "publishedAt": "2026-12-09T13:03:29Z",
+      "content": "Automatic Data Processing (ADP) lifted its quarterly dividend from $1.70 to $1.90, extending a 52-year streak of annual increases and putting the payout policy firmly in focus for income-oriented inv… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Hannes Brecher",
+      "title": "Leak: Samsung Galaxy S27 combats price increases with surprising downgrade",
+      "description": "The Samsung Galaxy S27 is apparently getting a major downgrade, at least for the base model, according to an entry in an import database. Samsung appears to be making compromises to avoid raising the starting price too sharply amid the DRAM crisis.",
+      "url": "https://www.notebookcheck.net/Leak-Samsung-Galaxy-S27-combats-price-increases-with-surprising-downgrade.1472872.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Galaxy-S2731.jpg",
+      "publishedAt": "2026-12-09T12:18:00Z",
+      "content": "The Samsung Galaxy S27 will reportedly cost no more than the Galaxy S26 ($849 on Amazon) in at least some regions. That's somewhat surprising given the rapidly rising cost of RAM and NAND flash stora… [+1185 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lse.ac.uk"
+      },
+      "author": "David Kampmann, Christiaen Christophe, Alok Singh, Neetu Kushwaha, Smriti Jalihal, Ben Caldecott",
+      "title": "Global ethylene production database: asset-level evidence of committed emissions and carbon lock-in in the petrochemical industry",
+      "description": "Kampmann, D. ORCID logo , Christiaen, C., Singh, A., Kushwaha, N., Jalihal, S. & Caldecott, B. (2026). Global ethylene production database: asset-level evidence of committed emissions and carbon lock-in in the petrochemical industry. Cleaner Production Letter…",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/142494/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T11:57:01Z",
+      "content": "Global production of ethylene, a primary building block for plastics, is expanding rapidly despite the urgent need to reduce greenhouse gas emissions from the chemical sector. This study quantifies t… [+1533 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sergiu Gatlan",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "description": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg",
+      "publishedAt": "2026-12-09T11:56:28Z",
+      "content": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday.\r\nAs Microsoft acknowledge… [+2221 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sarfraz Khan",
+      "title": "HWiNFO Brings Early NVIDIA RTX 60 GPU Support, Hinting At The Next-Gen RTX 60 Series",
+      "description": "One of the popular hardware monitoring utilities has added early support for the next-gen NVIDIA graphics cards, but this doesn't confirm any launch timeframe. HWiNFO's Upcoming Build to Bring Early Support for the NVIDIA Rubin GPUs, the First One to do so We…",
+      "url": "https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/01/NVIDIA-GeForce-RTX-60-Rubin-GR20x-GPUs.jpg",
+      "publishedAt": "2026-12-09T11:53:50Z",
+      "content": "One of the popular hardware monitoring utilities has added early support for the next-gen NVIDIA graphics cards, but this doesn't confirm any launch timeframe.\r\nWe keep seeing hardware monitoring sof… [+1671 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "DW (English)"
+      },
+      "author": "Dmytro Hubenko",
+      "title": "Meta loses appeal against EU's ban on targeted advertising",
+      "description": "The European Union's second-highest court rejected Meta's challenge to the bloc's limits on targeted advertising. The judges cited the scale and intrusive nature of the data processing affecting millions of users.",
+      "url": "https://www.dw.com/en/meta-loses-appeal-against-eus-ban-on-targeted-advertising/a-80179087",
+      "urlToImage": "https://static.dw.com/image/80147111_804.jpg",
+      "publishedAt": "2026-12-09T11:48:00Z",
+      "content": "The European Union's General Court on Wednesday dismissed Meta Platforms' lawsuit challenging the ban on targeted advertising based on contractual necessity or legitimate interest. In doing so, the c… [+2883 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Omar Sohail",
+      "title": "Intel’s Core Ultra 9 4950K Nova Lake-S Desktop CPU Obtains Up To A 13% Multi-Core Lead Over Core Ultra 9 285K And Ryzen 9 9950X In New Geekbench Leak",
+      "description": "Intel’s upcoming flagship desktop processor, the Core Ultra 9 4950K built on the Nova Lake-S architecture, was recently spotted in a Geekbench AI leak, and now, the CPU’s Geekbench 5 scores for single-core and multi-core have also been shared on the database.…",
+      "url": "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Intel-Core-Ultra-9-4950K-desktop-CPU.jpg",
+      "publishedAt": "2026-12-09T11:09:40Z",
+      "content": "Intels upcoming flagship desktop processor, the Core Ultra 9 4950K built on the Nova Lake-S architecture, was recently spotted in a Geekbench AI leak, and now, the CPUs Geekbench 5 scores for single-… [+3943 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bloomidea.com"
+      },
+      "author": null,
+      "title": "BloomIdea: Target Drupal Commerce promotions and payment methods by the visitor's country",
+      "description": "You want a 10% promotion for shoppers in Spain, or MB WAY offered only to customers in Portugal. Drupal Commerce has conditions for that, and they all read the customer's address. On the product page and in the cart there is no address yet: the customer types…",
+      "url": "https://bloomidea.com/en/blog/target-drupal-commerce-promotions-and-payment-methods-visitors-country",
+      "urlToImage": "https://bloomidea.com/sites/default/files/styles/og_image/public/blog/commerce-visitor-country-condition-hero.png?itok=A7ahsveQ",
+      "publishedAt": "2026-12-09T10:58:01Z",
+      "content": "You want a 10% promotion for shoppers in Spain, or MB WAY offered only to customers in Portugal. Drupal Commerce has conditions for that, and they all read the customer's address. On the product page… [+3869 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "AFP",
+      "title": "Australian govt meets with supermarkets after cyberattack",
+      "description": "Woolworths said hackers accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/australian-govt-meets-with-supermarkets-after-cyberattack",
+      "urlToImage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/wp-content/uploads/2026/02/1954bde3-woolworths-ai-afp-27_02_26.webp",
+      "publishedAt": "2026-12-09T10:52:00Z",
+      "content": "Australia's supermarket industry is highly concentrated, with Woolworths controlling 38% of grocery sales nationally. (AFP pic)\nSYDNEY: Australia's major supermarkets held an emergency meeting with t… [+3013 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aps.org"
+      },
+      "author": "Daniel Franta",
+      "title": "Optical response of polycrystalline gold: Free-bound coupling within a physically consistent dispersion model",
+      "description": "Accurate knowledge of the optical properties of gold is important not only for optical design and radiometric calibration but also for understanding the microscopic mechanisms governing the optical response of metals. In this work, the optical constants and a…",
+      "url": "https://link.aps.org/doi/10.1103/qhq9-v72h",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T10:00:00Z",
+      "content": "Accurate knowledge of the optical properties of gold is important not only for optical design and radiometric calibration but also for understanding the microscopic mechanisms governing the optical r… [+2256 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Saurabh Thakur",
+      "title": "Can a similar-sounding brand name land you in legal trouble? FAQs on trademark checks in India",
+      "description": "Businesses in India must ensure their chosen brand names are distinctive and do not infringe on existing trademarks. They should conduct thorough searches using official trademark databases to avoid legal issues. Approval from the Ministry of Corporate Affair…",
+      "url": "https://timesofindia.indiatimes.com/legal/news/can-a-similar-sounding-brand-name-land-you-in-legal-trouble-faqs-on-trademark-checks-in-india/articleshow/136586014.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136586186/136586186.jpg",
+      "publishedAt": "2026-12-09T08:36:34Z",
+      "content": "NEW DELH: Is a company name approved by the Ministry of Corporate Affairs (MCA) enough to start using it as a brand? Can a similar-sounding name land a business in legal trouble? Can two companies us… [+5073 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days",
+      "description": "Microsoft December Patch Tuesday fixes 1,329 flaws, including two actively exploited vulnerabilities. Microsoft closes out 2026 with a massive Patch Tuesday, addressing 1,329 vulnerabilities across Windows, Office, Exchange Server, Azure, SQL Server and other…",
+      "url": "https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2014/12/Microsoft-Patch-Tuesday-Exchange-server.png",
+      "publishedAt": "2026-12-09T08:09:28Z",
+      "content": "Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days\r\nMicrosoft closes out 2026 with a massive Patch Tuesday, addressing 1,329 vulnerabilities across Windows, Office,… [+5743 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+      "description": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition i…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "content": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included … [+1254 chars]"
+    },
+    {
+      "source": {
+        "id": "al-jazeera-english",
+        "name": "Al Jazeera English"
+      },
+      "author": null,
+      "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+      "description": "Woolworths shuts online shopping after hackers breached a customer database with 14 million customer records.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+      "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T041420Z_731767238_RC244PAX5X9D_RTRMADP_3_AUSTRALIA-CYBER-1796796837.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-09T07:58:31Z",
+      "content": "Australia has hosted an emergency meeting with top supermarkets following a cyberattack on its biggest grocer, the latest in a series of artificial intelligence (AI)-led hacks targeting the countrys … [+2132 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Alessio Palumbo",
+      "title": "Injustice 3 Key Art and Three Screenshots Leak a Day Before Geoff Keighley’s The Game Awards, Showing off Superman, Batman, and Batgirl",
+      "description": "We're now a single day away from The Game Awards 2026, and the first major leak has appeared: X user Intercelluar (who previously leaked the Rayman Legends Retold logo and some Assassin's Creed Black Flag Resynced details) has posted the key art and three in-…",
+      "url": "https://wccftech.com/injustice-3-key-art-screenshots-leak-superman-batman-batgirl/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Injustice-3-Art-Leak.jpg",
+      "publishedAt": "2026-12-09T07:45:22Z",
+      "content": "We're now a single day away from The Game Awards 2026, and the first major leak has appeared: X user Intercelluar (who previously leaked the Rayman Legends Retold logo and some Assassin's Creed Black… [+1664 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lifedev.net"
+      },
+      "author": "LifeDev Editorial Team",
+      "title": "Notion vs Obsidian: Which Note App Fits You?",
+      "description": "Notion and Obsidian solve the same problem in opposite ways. Notion is a cloud workspace built for sharing, databases and teamwork. Obsidian keeps your notes as plain Markdown files in a folder on your own device. Choose Notion if you work with other people, …",
+      "url": "https://lifedev.net/2026/12/notion-vs-obsidian/",
+      "urlToImage": "https://lifedev.net/wp-content/uploads/2026/12/notion-vs-obsidian.jpg",
+      "publishedAt": "2026-12-09T07:30:00Z",
+      "content": "Notion and Obsidian solve the same problem in opposite ways. Notion is a cloud workspace built for sharing, databases and teamwork. Obsidian keeps your notes as plain Markdown files in a folder on yo… [+6380 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Minethatdata.com"
+      },
+      "author": "Unknown",
+      "title": "Bad Business Results, Growing Viable Assortment",
+      "description": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "url": "https://blog.minethatdata.com/2026/12/bad-business-results-growing-viable.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnMsWHM3_OWrNyQrXIz_qnYVlj9ddhGCjNRV-hQITuWn8LYc8X2SdzMlg26f0xD_9tPWnBNb3AZk2YAZs__ksyYHp1O-K1R_9nFkWAeZzpC5g3yvfhcE79qKMin-eO57Jo2-ieCS27iJdyzYaawuy5xm9kQlYfulakg-G2gmlIcHYMSCqxDry7-Q/w1200-h630-p-k-no-nu/mtd_20261206.png",
+      "publishedAt": "2026-12-09T03:10:00Z",
+      "content": "I worked with a company that had a growing Viable Assortment and terrible business results. When this happens, somebody on the merchandising team is up to something (or in 2026 is being told to do so… [+1838 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "cameron prince",
+      "title": "Media/File Audit",
+      "description": "Media/File Audit helps you keep your media and files clean by finding unused media entities, unused files, media that point to missing files, and files whose physical assets are missing. It provides four admin reports with sorting, pagination, and bulk-delete…",
+      "url": "https://www.drupal.org/project/mf_audit",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T02:37:00Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Flxsql.com"
+      },
+      "author": "alevyinroc",
+      "title": "How AI Has Changed the Way We Work - T-SQL Tuesday #205",
+      "description": "This month’s T-SQL Tuesday is hosted by Kellyn Pot’Vin-Gorman, and she’s asking how AI has changed our day-to-day work and life.\nConfession up front: AI helped write this post. Not...\nThe post How AI Has Changed the Way We Work - T-SQL Tuesday #205 appeared f…",
+      "url": "https://flxsql.com/2026/12/08/t-sql-tuesday-205-how-has-ai-changed-work/",
+      "urlToImage": "https://flxsql.com/images/sqltuesday.png",
+      "publishedAt": "2026-12-09T02:01:58Z",
+      "content": "This months T-SQL Tuesday is hosted by Kellyn PotVin-Gorman, and shes asking how AI has changed our day-to-day work and life.\r\nConfession up front: AI helped write this post. Not by writing the whole… [+262 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.com"
+      },
+      "author": "Deepak Mahto",
+      "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 6: Small Functions, Big Wins",
+      "description": "Read time: ~5 minutes\n\n\n\n\nEvery code base has a utils schema full of helpers PostgreSQL never shipped. PostgreSQL 19 retires a few of them.\r\n\n\n\n\n\nThis is Part 6 of my series on what’s new in PostgreSQL 19 for application developers. [part 1 – insert-on-confli…",
+      "url": "https://databaserookies.wordpress.com/2026/12/09/exploring-postgresql-19-part-6-small-functions-big-wins/",
+      "urlToImage": "https://databaserookies.wordpress.com/wp-content/uploads/2026/12/blue-modern-simple-animated-tutorial-online-course-youtube-thumbnail21.png",
+      "publishedAt": "2026-12-09T02:00:00Z",
+      "content": "Read time: ~5 minutes\r\nEvery code base has a utils schema full of helpers PostgreSQL never shipped. PostgreSQL 19 retires a few of them.\r\nThis is Part 6 of my series on what’s new in PostgreSQL 19 fo… [+7689 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "Helen Livingstone",
+      "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+      "description": "Days earlier, the grocer's database containing customer details had also been breached.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+      "publishedAt": "2026-12-09T00:33:11Z",
+      "content": "Local media reported that the disruption was also affecting Woolworths' internal systems, including its phone systems, email and stock management.\r\nOn Friday, Woolworths said hackers had accessed the… [+954 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Hackers on Dark Web claim access to 2.7 billion records of JP Morgan, including 38 million customer profiles; bank denies report; says: We have found ...",
+      "description": "A hacker on the Dark Web claims to be selling JPMorgan Chase's database containing over 2.7 billion records. The bank has issued a statement denying any evidence of a data breach. This claim comes shortly after a cyberattack targeting third-party service prov…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/hackers-on-dark-web-claim-access-to-2-7-billion-records-of-jp-morgan-including-38-million-customer-profiles-bank-denies-report-says-we-have-found-/articleshow/136576556.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136576565/136576565.jpg",
+      "publishedAt": "2026-12-09T00:05:08Z",
+      "content": "An actor on an underground forum on Dark Web claimed to be offering JPMorgan Chase database of more than 2.7 billion records across 24 linked datasets, about 1.8TB raw (roughly 410 GB compressed). Th… [+2697 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Jerry Peng, Navneeth Nair, Jay Palaniappan, Dattatraya Walake",
+      "title": "Spark is now the best engine for batch and real-time processing",
+      "description": "- Major architecture improvements: Spark Real-Time Mode (RTM) delivers up to 100x lower latency than micro-batch mode, and Spark 4.3 saves progress in the background with asynchronous progress tracking to eliminate processing pauses. On a stateless pipeline, …",
+      "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-12/01-banner-og-2400x1256.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "If you run Apache Spark and need millisecond latency, the answer had previously been adding a second engine, such as Apache Flink. That means two systems to deploy, two security models and two skill … [+10678 chars]"
+    }
+  ]
+}

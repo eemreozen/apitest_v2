@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 21,
+  "articles": [
+    {
+      "id": "09adccc9feb8f0a3ab1692130b4ab829",
+      "title": "Context Labs to Provide Open-Source Data Infrastructure for Carbon Measures' First In-Country Pilot",
+      "description": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.CAMBRIDGE, Mass., Dec. 1, 2026 /CNW/",
+      "content": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.\nCAMBRIDGE, Mass., Dec. 1, 2026 /CNW/ — Context Labs B.V. (“Context Labs”), the AI Data Infrastructure company, today announced it w... [5826 chars]",
+      "url": "https://www.nugget.ca/press-releases/pr-newswire/context-labs-to-provide-open-source-data-infrastructure-for-carbon-measures-first-in-country-pilot/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/12/context-labs-image.jpg?resize=1200,1200",
+      "publishedAt": "2026-12-01T13:52:35Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "5b5e5247546044160db0bb12e4f904c9",
+      "title": "Context Labs to Provide Open-Source Data Infrastructure for Carbon Measures' First In-Country Pilot",
+      "description": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.CAMBRIDGE, Mass., Dec. 1, 2026 /CNW/",
+      "content": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.\nCAMBRIDGE, Mass., Dec. 1, 2026 /CNW/ — Context Labs B.V. (“Context Labs”), the AI Data Infrastructure company, today announced it w... [5826 chars]",
+      "url": "https://www.thewhig.com/press-releases/pr-newswire/context-labs-to-provide-open-source-data-infrastructure-for-carbon-measures-first-in-country-pilot/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/context-labs-image.jpg?resize=1200,1200",
+      "publishedAt": "2026-12-01T13:52:03Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "f308cfe1a5e846a655a636e6d3901949",
+      "title": "Context Labs to Provide Open-Source Data Infrastructure for Carbon Measures' First In-Country Pilot",
+      "description": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.CAMBRIDGE, Mass., Dec. 1, 2026 /CNW/",
+      "content": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.\nCAMBRIDGE, Mass., Dec. 1, 2026 /CNW/ — Context Labs B.V. (“Context Labs”), the AI Data Infrastructure company, today announced it w... [5826 chars]",
+      "url": "https://financialpost.com/press-releases/pr-newswire/context-labs-to-provide-open-source-data-infrastructure-for-carbon-measures-first-in-country-pilot/",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/context-labs-image.jpg?resize=1200,1200",
+      "publishedAt": "2026-12-01T13:51:31Z",
+      "lang": "en",
+      "source": {
+        "id": "2492bcb79914b2ce3d9867453dae22ac",
+        "name": "Financial Post",
+        "url": "https://financialpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "07e6e1901d1c0fce80cb56a6b56ee49a",
+      "title": "Context Labs to Provide Open-Source Data Infrastructure for Carbon Measures' First In-Country Pilot",
+      "description": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.CAMBRIDGE, Mass., Dec. 1, 2026 /CNW/",
+      "content": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.\nCAMBRIDGE, Mass., Dec. 1, 2026 /CNW/ — Context Labs B.V. (“Context Labs”), the AI Data Infrastructure company, today announced it w... [5826 chars]",
+      "url": "https://nationalpost.com/press-releases/pr-newswire/context-labs-to-provide-open-source-data-infrastructure-for-carbon-measures-first-in-country-pilot/",
+      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/context-labs-image.jpg?resize=1200,1200",
+      "publishedAt": "2026-12-01T13:51:25Z",
+      "lang": "en",
+      "source": {
+        "id": "21429acfcc768f50c40264e7c8cbe16c",
+        "name": "National Post",
+        "url": "https://nationalpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "c9b0247ed040b64fc72a4747c1b97caa",
+      "title": "Nvidia’s RTX Spark laptops now support Linux.",
+      "description": "Nvidia is enabling support for Ubuntu and Omarchy with its RTX Spark laptops and mini PCs today. While Ubuntu supports a wide range of RTX Spark devices, Omarchy only works with Asus and Dell laptops right now. You’ll need the latest firmware update for your device, and Asus laptops will require an extra update before they can use a bootable USB drive to install Ubuntu or Omarchy. Qualcomm’s Snapdragon X2 laptops are getting Linux support next year.\n[Link: NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device | https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/ | NVIDIA Blog]",
+      "content": "T\nExternal Link\nNvidia’s RTX Spark laptops now support Linux.\nNvidia is enabling support for Ubuntu and Omarchy with its RTX Spark laptops and mini PCs today. While Ubuntu supports a wide range of RTX Spark devices, Omarchy only works with Asus and D... [947 chars]",
+      "url": "https://www.theverge.com/news/1047884/nvidia-rtx-spark-laptops-linux-support",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nvidia-rtx-spark.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "publishedAt": "2026-12-01T12:34:24Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5cfc24d7d0d1499d498af2bf8b991c01",
+      "title": "German AI researcher found dead ‘in pool of blood’ at Bhopal home",
+      "description": "Philipp Emanuel Weidmann, 41, was an independent researcher in artificial intelligence and the creator of Heretic, an open-source software project used to modify the behaviour of large language models",
+      "content": "He cautioned that AI would become “the lens through which you see the world, not just a tool for getting things done”, arguing that the ability to shape that lens independently was “nothing less than the fight for the humanity in you”.\nHe ended the p... [1917 chars]",
+      "url": "https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/",
+      "image": "https://images.indianexpress.com/2026/12/Philipp-Emanuel-Weidmann-researcher-.jpg",
+      "publishedAt": "2026-12-01T10:42:48Z",
+      "lang": "en",
+      "source": {
+        "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "8113f3dc6f9f942b37d24f9b879dfdfa",
+      "title": "Soket AI lines up $27 million funding package, releases EKA model open-weights",
+      "description": "Soket AI has secured an impressive $27 million funding package, bolstered by notable government backing. The company proudly presents its EKA AI model, now available on Hugging Face under an open-source license. Following enhancements based on previous evaluations and safety measures, Soket AI is set to increase compute access for future models targeting up to 120 billion parameters, projecting revenue generation to commence in 2027 as pilot projects advance.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/soket-ai-lines-up-27-million-funding-package-releases-eka-model-open-weights/articleshow/136322341.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-59002,resizemode-75,msid-136322341/tech/artificial-intelligence/soket-ai-lines-up-27-million-funding-package-releases-eka-model-open-weights.jpg",
+      "publishedAt": "2026-12-01T09:04:36Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f66272f2355459837219db6eabc35eed",
+      "title": "Mother-son duo killed in Jammu road accident, Panun Kashmir expresses grief",
+      "description": "A woman and her son were killed after being hit by a load carrier here on Monday, officials said. Lovely Bhat and her son Mohit Bhat, working as an assistant compiler in a government department, were crossing a road when they were hit by a rashly driven load carrier at Domana on the outskirts of Jammu city",
+      "content": "Jammu, Dec 01: A woman and her son were killed after being hit by a load carrier here on Monday, officials said.\nLovely Bhat and her son Mohit Bhat, working as an assistant compiler in a government department, were crossing a road when they were hit ... [927 chars]",
+      "url": "https://www.greaterkashmir.com/jammu-kashmir/mother-son-duo-killed-in-jammu-road-accident-panun-kashmir-expresses-grief-12855975",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/wp-content/uploads/2024/11/accident.jpg",
+      "publishedAt": "2026-12-01T07:36:29Z",
+      "lang": "en",
+      "source": {
+        "id": "45feb5d82cbb4a21911b36edd4bb175a",
+        "name": "Greater Kashmir",
+        "url": "https://www.greaterkashmir.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "08874776177710005d7ac754ab71d36c",
+      "title": "Creator of popular AI uncensoring tool Heretic found dead in Bhopal home a day after chilling GitHub goodbye",
+      "description": "German developer Philipp Emanuel Weidmann was found dead at his Bhopal home after archiving Heretic on GitHub. Police are investigating the cause as the open-source AI community mourns and debates the project's future.",
+      "content": "The global open-source AI community is in shock after Philipp Emanuel Weidmann, the German developer behind the popular AI uncensoring tool Heretic, was found dead at his home in Bhopal, Madhya Pradesh.\nWeidmann, 41, lived in Bhopal’s Sarvdharam Colo... [2875 chars]",
+      "url": "https://www.indiatoday.in/technology/news/story/creator-of-popular-ai-uncensoring-tool-heretic-found-dead-in-bhopal-home-a-day-after-chilling-github-goodbye-3051013-2026-12-01",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/philipp-emanuel-weidmann-012357870-16x9_0.jpg?VersionId=kmLr5D9RZNHS9jBkXLFM6Kwl0i5EGB_q",
+      "publishedAt": "2026-12-01T07:25:20Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "86074df25db0b8f1652cb92084ce8316",
+      "title": "Amazon Web Services’ Project C2 catches rare bugs top AI models miss, company says it has found 800-plus bugs in open source software",
+      "description": "Amazon Web Services (AWS) has launched Project Code Confidence, or Project C2, a new way to find software bugs that even the most advanced AI models",
+      "content": "Amazon Web Services (AWS) has launched Project Code Confidence, or Project C2, a new way to find software bugs that even the most advanced AI models overlook. Introduced at the annual AWS re:Invent 2026 cloud and AI conference in Las Vegas, the tool ... [3101 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-project-c2-catches-rare-bugs-top-ai-models-miss-company-says-it-has-found-800-plus-bugs-in-open-source-software/articleshow/136316104.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136316164,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-01T06:14:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

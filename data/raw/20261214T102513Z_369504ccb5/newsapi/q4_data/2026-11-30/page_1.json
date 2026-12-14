@@ -1,0 +1,656 @@
+{
+  "status": "ok",
+  "totalResults": 50,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Sloane Kali Faye",
+      "title": "Demo isn’t production: Why Elastic is moving to the center of the AI agent stack",
+      "description": "Enterprises moving AI agents into production are discovering the model is rarely the bottleneck. The harder problem is accessing and managing enterprise data, which is pushing search technology such as Elasticsearch to the center of the AI stack. Enterprise d…",
+      "url": "https://siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/AjayNair_ThumbCLEAN.jpg",
+      "publishedAt": "2026-11-30T23:30:03Z",
+      "content": "Enterprises moving AI agents into production are discovering the model is rarely the bottleneck. The harder problem is accessing and managing enterprise data, which is pushing search technology such … [+4433 chars]"
+    },
+    {
+      "source": {
+        "id": "nbc-news",
+        "name": "NBC News"
+      },
+      "author": "Elizabeth Chuck",
+      "title": "Error-filled doctors list makes it harder for military families to get care, watchdog finds",
+      "description": "Inaccuracies in Tricare’s database are so widespread that new patients would be unable to schedule an appointment with most of the providers listed, the GAO found.",
+      "url": "https://www.nbcnews.com/news/military/tricare-errors-doctors-list-harder-military-families-healthcare-rcna611976",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-11/261130-pentagon-DHA-sjr-1051-b5864e.jpg",
+      "publishedAt": "2026-11-30T22:41:31Z",
+      "content": "The Defense Department has failed to ensure that a list of medical providers serving millions of military families is accurate, making it more difficult for some to get the care they need, a governme… [+6894 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Darkvectorcognition.ai"
+      },
+      "author": "marinerk9",
+      "title": "Show HN: MergeLock – Zero-LLM PR gate that blocks coding-agent test sabotage",
+      "description": "Agents write the code. MergeLock checks the proof. Deterministic JS/TS test syntax, CI workflow, config, and SQL migration RLS verification with 0 LLMs, 0 raw source diffs stored, Remote MCP pre-flight, and Audit Vault ($99/mo) Ed25519 commit receipts and sha…",
+      "url": "https://darkvectorcognition.ai/mergelock/",
+      "urlToImage": "https://darkvectorcognition.ai/og/darkvector.png",
+      "publishedAt": "2026-11-30T20:05:28Z",
+      "content": "Deterministic AST, CI, and SQL rules read each diff in request memory from base-branch policy, with signed Ed25519 receipts and time-bounded shareable auditor links on Audit Vault ($99/mo). Zero LLMs… [+678 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Coffee Break: If the GOP Are ‘Clearing the Ruler’s Side,’ Are the Democrats ‘Busying Giddy Minds With Foreign Quarrels’?",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/08fab7daa320c5ae",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-11-30T19:26:12Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "Biostar Prepares 12 B960 Motherboards for Intel Nova Lake-S",
+      "description": "We know that Intel's next-generation Nova Lake-S desktop processors are just around the corner, even though Intel has yet to officially announce them. That said, motherboard manufacturers are at work preparing their compatible boards for this lineup. Accordin…",
+      "url": "https://www.techpowerup.com/355330/biostar-prepares-12-b960-motherboards-for-intel-nova-lake-s",
+      "urlToImage": "https://www.techpowerup.com/img/MC9GhoapCfEdTPVv.jpg",
+      "publishedAt": "2026-11-30T19:10:43Z",
+      "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 144.… [+8 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityweek.com"
+      },
+      "author": "Ionut Arghire",
+      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "description": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.\nThe post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "urlToImage": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp",
+      "publishedAt": "2026-11-30T18:38:45Z",
+      "content": "Hackers started exploiting a high-severity Cacti vulnerability one day after proof-of-concept (PoC) exploit code was published online.\r\nAn open source network monitoring and graphing tool built on RR… [+3029 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Times News Network",
+      "title": "Delhi plans database of kids begging on streets",
+      "description": "Delhi govt to build database of street and begging children, map hotspots, launch “Bheekh nahi, shiksha dein” drive, and track rehabilitation progress.",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-plans-database-of-kids-begging-on-streets/articleshow/136303418.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136303417/136303417.jpg",
+      "publishedAt": "2026-11-30T17:03:11Z",
+      "content": "New Delhi: Delhi govt will prepare a comprehensive database of children living on the streets or involved in begging as part of a coordinated drive to make the capital free of child beggars.On Monday… [+3209 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+      "description": "Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizi…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T17:01:00Z",
+      "content": "Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth … [+2283 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Skegdb.com"
+      },
+      "author": "lupodevelop",
+      "title": "Show HN: Skeg – A memory-efficient vector database and KV store written in Rust",
+      "description": "Article URL: https://skegdb.com/\nComments URL: https://news.ycombinator.com/item?id=50701903\nPoints: 2\n# Comments: 0",
+      "url": "https://skegdb.com/",
+      "urlToImage": "https://skegdb.com/brand/share.png",
+      "publishedAt": "2026-11-30T16:26:06Z",
+      "content": "<li>01 · WALKtq2codes in memoryThe query traverses a Vamana graph using two-bit codes to shortlist candidates.\r\n</li><li>02 · READSSDwhere vectors liveFull float32 vectors stay on disk. Skeg reads th… [+236 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Perfetto.dev"
+      },
+      "author": "shaibarack",
+      "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+      "description": "From interactive dominator flamegraphs and warehouse-scale BigTrace queries to AI coding agents that trace a retained heap object straight to the buggy line of Kotlin and write the regression test.",
+      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+      "urlToImage": "https://perfetto.dev/blog/media/hunting-android-memory-leaks/cover.png",
+      "publishedAt": "2026-11-30T16:07:12Z",
+      "content": "All postsA single unregistered callback in an Android app can quietly pin an entire destroyed Fragment, its view hierarchy, and tens of megabytes of decoded Bitmap buffers in memory. Do that a few ti… [+31504 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "chill-mdcloud",
+      "title": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
+      "description": "I made a framework for evaluating LLM performance at writing IaC (specifically OpenTofu) modules. You provide a prompt(s) and a rubric.yaml(s) and it will use models you choose to generate a module and grade the results. I've already written 6 briefs across c…",
+      "url": "https://github.com/massdriver-cloud/iac-bench",
+      "urlToImage": "https://opengraph.githubassets.com/29af09a7be823abf2b60131cecd5977403ee26ccf304fc926eb3cf5ee0190d5e/massdriver-cloud/iac-bench",
+      "publishedAt": "2026-11-30T16:02:11Z",
+      "content": "A benchmark that scores how well LLMs write reusable OpenTofu modules. Built on\r\nInspect AI for the agent scaffold, model adapters, and\r\ntranscript logging; the fixtures and scoring are this repo's o… [+8280 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dev.to"
+      },
+      "author": "abdulrehman khan",
+      "title": "laravel-ledger: double-entry accounting for Laravel, enforced by the database",
+      "description": "If your Laravel app holds money for anyone (wallet balances, marketplace payouts, credits, refunds),...",
+      "url": "https://dev.to/arkhan0072/laravel-ledger-double-entry-accounting-for-laravel-enforced-by-the-database-1onl",
+      "urlToImage": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg0wlpzj9e7p1dp44p1xu.png",
+      "publishedAt": "2026-11-30T16:00:00Z",
+      "content": "If your Laravel app holds money for anyone (wallet balances, marketplace payouts, credits, refunds), sooner or later someone asks \"why is this balance 40 dollars off?\". The usual cause is a balance c… [+6145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Unpacking the Mystery of Getting Chip Allocation From Nvidia",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/9003ee4fddb1dd53",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-11-30T15:39:59Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+157 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Imperva.com"
+      },
+      "author": "Gabi Sharadin",
+      "title": "Ghost Bits: Imperva Customers Protected Against Unicode Encoding Bypass Attacks",
+      "description": "TL;DR: Ghost Bits is an attack technique disclosed at Black Hat Asia 2026 that exploits inconsistencies in how security systems and backend applications interpret Unicode characters. By manipulating character encoding, attackers can disguise malicious payload…",
+      "url": "https://www.imperva.com/blog/ghost-bits-imperva-customers-protected-against-unicode-encoding-bypass-attacks/",
+      "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2026/11/Ghost-Bits_-Neon-Cyber-Shield-1.png",
+      "publishedAt": "2026-11-30T15:33:07Z",
+      "content": "TL;DR: Ghost Bits is an attack technique disclosed at Black Hat Asia 2026 that exploits inconsistencies in how security systems and backend applications interpret Unicode characters. By manipulating … [+6796 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "Data Science Power Skills Bundle for $19",
+      "description": "Expires December 08, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nTurn Raw Data Into Dashboards and Business Reports\r\n\nGet lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and…",
+      "url": "https://store.boingboing.net/sales/data-science-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp2.stackassets.com/08197c53118786f3cb96a8545c4b475c3bc80650/store/2c5b73b824d48c23943bb510c2735d42e5fb3322b0f2df32ad9a89b10f6d/sale_330636_primary_image.jpg",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "content": "Get lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and Power BI, with 35+ hours of video across 250+ lectures. You learn how to clean raw data, query it, analy… [+2233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "Data Science Power Skills Bundle for $19",
+      "description": "Expires December 08, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nTurn Raw Data Into Dashboards and Business Reports\r\n\nGet lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and…",
+      "url": "https://deals.slashdot.org/sales/data-science-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp2.stackassets.com/08197c53118786f3cb96a8545c4b475c3bc80650/store/2c5b73b824d48c23943bb510c2735d42e5fb3322b0f2df32ad9a89b10f6d/sale_330636_primary_image.jpg",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "content": "Get lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and Power BI, with 35+ hours of video across 250+ lectures. You learn how to clean raw data, query it, analy… [+2233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "Data Science Power Skills Bundle for $19",
+      "description": "Expires December 08, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nTurn Raw Data Into Dashboards and Business Reports\r\n\nGet lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and…",
+      "url": "https://deals.cultofmac.com/sales/data-science-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp2.stackassets.com/08197c53118786f3cb96a8545c4b475c3bc80650/store/2c5b73b824d48c23943bb510c2735d42e5fb3322b0f2df32ad9a89b10f6d/sale_330636_primary_image.jpg",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "content": "Get lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and Power BI, with 35+ hours of video across 250+ lectures. You learn how to clean raw data, query it, analy… [+2233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "Data Science Power Skills Bundle for $19",
+      "description": "Expires December 08, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nTurn Raw Data Into Dashboards and Business Reports\r\n\nGet lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and…",
+      "url": "https://deals.androidauthority.com/sales/data-science-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp2.stackassets.com/08197c53118786f3cb96a8545c4b475c3bc80650/store/2c5b73b824d48c23943bb510c2735d42e5fb3322b0f2df32ad9a89b10f6d/sale_330636_primary_image.jpg",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "content": "Get lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and Power BI, with 35+ hours of video across 250+ lectures. You learn how to clean raw data, query it, analy… [+2233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "Data Science Power Skills Bundle for $19",
+      "description": "Expires December 08, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nTurn Raw Data Into Dashboards and Business Reports\r\n\nGet lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and…",
+      "url": "https://deals.androidguys.com/sales/data-science-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp2.stackassets.com/08197c53118786f3cb96a8545c4b475c3bc80650/store/2c5b73b824d48c23943bb510c2735d42e5fb3322b0f2df32ad9a89b10f6d/sale_330636_primary_image.jpg",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "content": "Get lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and Power BI, with 35+ hours of video across 250+ lectures. You learn how to clean raw data, query it, analy… [+2233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "Data Science Power Skills Bundle for $19",
+      "description": "Expires December 08, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nTurn Raw Data Into Dashboards and Business Reports\r\n\nGet lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and…",
+      "url": "https://deals.geekdad.com/sales/data-science-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp2.stackassets.com/08197c53118786f3cb96a8545c4b475c3bc80650/store/2c5b73b824d48c23943bb510c2735d42e5fb3322b0f2df32ad9a89b10f6d/sale_330636_primary_image.jpg",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "content": "Get lifetime access to 6 data analysis courses that teach you Python, Pandas, MySQL, Excel and Power BI, with 35+ hours of video across 250+ lectures. You learn how to clean raw data, query it, analy… [+2233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Vasyl Korobkin",
+      "title": "Essences de bois pour sauna / Sauna woods: 15 timbers, uses and density",
+      "description": "Quel bois pour un sauna ? Ce petit jeu de données ouvert réunit **15 essences** utilisées par les fabricants de saunas : épicéa commun, pin sylvestre, tremble, aulne glutineux et aulne blanc, thuya géant (western red cedar), pruche du Canada, abachi (samba), …",
+      "url": "https://www.data.gouv.fr/datasets/essences-de-bois-pour-sauna-sauna-woods-15-timbers-uses-and-density",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~RXNzZW5jZXMgZGUgYm9pcyBwb3VyIHNhdW5hIC8gU2F1bmEgd29vZHM6IDE1IHRpbWJlcnMsIHVzZXMgYW5kIGRlbnNpdHk%2CownerName_Vasyl%2BKorobkin%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9lc3NlbmNlcy1kZS1ib2lzLXBvdXItc2F1bmEtc2F1bmEtd29vZHMtMTUtdGltYmVycy11c2VzLWFuZC1kZW5zaXR5Ig%2Cs_4WD_feA9mw3BIDq3.png",
+      "publishedAt": "2026-11-30T14:56:12Z",
+      "content": "Quel bois pour un sauna ? Ce petit jeu de données ouvert réunit 15 essences utilisées par les fabricants de saunas : épicéa commun, pin sylvestre, tremble, aulne glutineux et aulne blanc, thuya géant… [+2551 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hubspot.com"
+      },
+      "author": "Sam Lauron",
+      "title": "How to build a prospecting database in HubSpot",
+      "description": "A prospecting database is a structured set of contact and company records that a sales team maintains to qualify prospects, prioritize outreach, and manage follow-up. Unlike a static lead list, it tracks where prospects came from, who owns each record, and wh…",
+      "url": "https://blog.hubspot.com/sales/prospecting-database",
+      "urlToImage": "https://53.fs1.hubspotusercontent-na1.net/hubfs/53/blogbot/prospecting-database-featured-8747501.webp",
+      "publishedAt": "2026-11-30T14:55:02Z",
+      "content": "A prospecting database is a structured set of contact and company records that a sales team maintains to qualify prospects, prioritize outreach, and manage follow-up. Unlike a static lead list, it tr… [+11035 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Lichen Xu, Horace C. W. Choi, Janet L. Y. Wong, Rebecca W. Y. Chan, Vera W. L. Chua, William C. M. Chui, Dora K. T. Chan, Joseph T. Wu, Kathy Leung",
+      "title": "WhatsApp-based drug information chatbot for patients with hypertension, hyperlipidaemia and hyperglycaemia in Hong Kong",
+      "description": "Background Hypertension, hyperlipidaemia, and hyperglycaemia require long‑term pharmacological treatment. To enhance patient empowerment, the Hospital Authority (HA) in Hong Kong has improved patients’ access to drug information. While large language model (L…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363480",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363480.g002&size=inline",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "content": "Abstract\r\nBackground\r\nHypertension, hyperlipidaemia, and hyperglycaemia require longterm pharmacological treatment. To enhance patient empowerment, the Hospital Authority (HA) in Hong Kong has improv… [+33189 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Youcheng Yang, Bin Fang",
+      "title": "Toxic mechanisms of bisphenols in bone tumors: A network toxicology and molecular docking approach",
+      "description": "Background As a new class of environmental pollutants, bisphenols can participate in various disease processes by inducing cell cycle dysregulation and oxidative stress. However, their mechanism of action in bone tumors remains unclear. This study aimed to in…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363791",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363791.g008&size=inline",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "content": "Abstract\r\nBackground\r\nAs a new class of environmental pollutants, bisphenols can participate in various disease processes by inducing cell cycle dysregulation and oxidative stress. However, their mec… [+64127 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Ricardo Yajamín-Villamarín, Enrique Terán",
+      "title": "Economic evaluation of palivizumab for respiratory syncytial virus prophylaxis in preterm infants in Ecuador",
+      "description": "Background Respiratory syncytial virus (RSV) is a major cause of severe lower respiratory tract infection and hospitalisation among preterm infants. While palivizumab is clinically effective in preventing severe RSV disease, evidence on its economic value in …",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363580",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363580.g003&size=inline",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "content": "Citation: Yajamín-Villamarín R, Terán E (2026) Economic evaluation of palivizumab for respiratory syncytial virus prophylaxis in preterm infants in Ecuador. PLoS One 21(11):\r\n e0363580.\r\nhttps://doi.… [+37510 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Alejandro Calvillo-Ramirez J. Bradley Mason Simon Han Shima Tayebi Jorge Arias Wei-Wen Hsu Sadhna Verma Bora Kalaycioglu Gladell Paner Ted A. Skolarus Arieh Shalhav Abhinav Sidana",
+      "title": "Patterns, predictors, and outcomes of salvage radical treatment following focal therapy for localized prostate cancer",
+      "description": "Background Focal therapy (FT) has emerged as a treatment option for select patients with localized prostate cancer (PCa), particularly those seeking to minimize the morbidity associated with radical treatments. Disease recurrence can occur in up to 30% of cas…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363912",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363912.g003&size=inline",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "content": "Abstract\r\nBackground\r\nFocal therapy (FT) has emerged as a treatment option for select patients with localized prostate cancer (PCa), particularly those seeking to minimize the morbidity associated wi… [+39246 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Kibruyisfaw Weldeab Abore, Robel Tibebu Kasaye, Paulos Mengistu Abebe, Fanuel Alemayehu Tefera, Samson Sintayehu Gebrie, Enbakom Tilahun Bekele, Ahmed Hassen Mohummed, Michael Ashenafi Worku, Abweld Ayalneh Tsega",
+      "title": "Prevalence of Hepatitis B Virus, Hepatitis C Virus, and triple infection among people living with HIV in Ethiopia: A systematic review and meta-analysis",
+      "description": "Background Hepatitis B virus (HBV) and hepatitis C virus (HCV) infections are prevalent among people living with HIV (PLHIV) due to shared transmission pathways. Co-infection complicates the clinical course and adversely affects long-term outcomes. Despite it…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363890",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363890.g009&size=inline",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "content": "Citation: Abore KW, Kasaye RT, Abebe PM, Tefera FA, Gebrie SS, Bekele ET, et al. (2026) Prevalence of Hepatitis B Virus, Hepatitis C Virus, and triple infection among people living with HIV in Ethiop… [+24165 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Alessandro Oneto, Kenichi W. Okamoto",
+      "title": "PhagePickr: A bacteria-centric computational tool for designing resistance-aware phage cocktails",
+      "description": "Author summary We present PhagePickr, a novel computational tool to design bacteriophage cocktails against pathogenic bacteria. Antibiotic resistance poses a major threat to global health, and phage therapy, the use of viruses that kill bacteria, is a promisi…",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014150",
+      "urlToImage": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1014150.g004&size=inline",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "content": "Abstract\r\nAs antibiotic resistance poses a major threat to global health, phage therapy offers an alternative to antibiotic treatments in the face of multidrug-resistant bacteria. However, host resis… [+67178 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Azizbek Isroilov",
+      "title": "MySQL Lens: a free, open-source MySQL client with an MCP server for AI assistants",
+      "description": "MySQL & MariaDB client for VS Code: unlimited connections, SSH tunnels, editable grid, SQL autocomplete, import/export - azizdevfull/mysql-lens",
+      "url": "https://github.com/azizdevfull/mysql-lens",
+      "urlToImage": "https://opengraph.githubassets.com/24a1cce91691eeddc5c5672671e45b64878f8a6a0383f2a34efa547066ee418f/azizdevfull/mysql-lens",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "content": "A fast, free MySQL and MariaDB client for Windows. Edit data like a spreadsheet, follow foreign keys, see your schema as an ER diagram, run changes in a safe transaction and let AI assistants work wi… [+5782 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "tatvamasi",
+      "title": "Show HN: Infino – BM25, vector and SQL search where the index is a Parquet file",
+      "description": "Article URL: https://github.com/infino-ai/infino\nComments URL: https://news.ycombinator.com/item?id=50699579\nPoints: 5\n# Comments: 0",
+      "url": "https://github.com/infino-ai/infino",
+      "urlToImage": "https://opengraph.githubassets.com/92348a536ba98fceb3fb4a4ee216ee84f4fb5021f6013060ca11c9a8e9f8d0a4/infino-ai/infino",
+      "publishedAt": "2026-11-30T13:33:42Z",
+      "content": "Infino is a search library built as an alternative to Lucene, and more: its full-text and vector indexes live\r\ninside ordinary Parquet files, on local disk or object storage, so one copy of the data … [+20163 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft",
+      "description": "Right before Las Vegas's AWS re:Invent conference, Amazon's cloud unit \"showed off a set of applications to go up against Microsoft's vaunted Word, Excel and PowerPoint,\" reports CNBC. \n\nMicrosoft's cloud unit Azure now brings in 72% of the revenue of Amazon'…",
+      "url": "https://tech.slashdot.org/story/26/11/30/095239/amazon-unveils-ai-powered-word-processing-and-spreadsheet-apps-to-challenge-microsoft",
+      "urlToImage": "https://a.fsdn.com/sd/topics/business_64.png",
+      "publishedAt": "2026-11-30T12:34:00Z",
+      "content": "Right before Las Vegas's AWS re:Invent conference, Amazon's cloud unit \"showed off a set of applications to go up against Microsoft's vaunted Word, Excel and PowerPoint,\" reports CNBC.Microsoft's clo… [+1885 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Red-gate.com"
+      },
+      "author": "Syed Salman",
+      "title": "How to validate JSON in SQL Server and C# before it reaches production",
+      "description": "Valid JSON isn't always valid data. Learn how ISJSON, CHECK constraints and System.Text.Json catch bad payloads in SQL Server, with insert benchmarks.…\nThe post How to validate JSON in SQL Server and C# before it reaches production appeared first on Simple Ta…",
+      "url": "https://www.red-gate.com/simple-talk/databases/sql-server/validate-json-sql-server-isjson-csharp/",
+      "urlToImage": "https://www.red-gate.com/simple-talk/wp-content/uploads/2025/12/shutterstock_2533280261-scaled.jpg",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "content": "Valid JSON isnt the same as valid business data, and SQL Server wont always warn you when the difference matters. JSON_VALUE returns NULL for missing or mis-cased properties and can still return a va… [+16235 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Ankita Upadhyay",
+      "title": "AIIMS builds India’s first integrated suicide research database and brain biobank",
+      "description": "India’s INDUS project by AIIMS creates the first integrated suicide research database and brain biobank, linking genetics, biology, psychology, and social factors.",
+      "url": "https://www.thehindubusinessline.com/news/aiims-builds-indias-first-integrated-suicide-research-database-and-brain-biobank/article71760770.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/jfk7rc/article71760807.ece/alternates/LANDSCAPE_1200/AIIMS_2022_INDEX_24_05_3.jpg",
+      "publishedAt": "2026-11-30T11:06:27Z",
+      "content": "In a significant step towards advancing suicide research in India, the All India Institute of Medical Sciences (AIIMS), New Delhi, has developed an integrated research database and brain biobank to i… [+6181 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Jess Weatherbed",
+      "title": "US county court is now paper-only following cybersecurity incident",
+      "description": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, acc…",
+      "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+      "publishedAt": "2026-11-30T10:35:46Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nFilings at Cook County Circuit Court are temporarily being processed manually while systems are down.\r\nFilings at Cook County Circuit Court are temporarily being… [+2592 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Localization kit by GreyDoorGames",
+      "description": "Localize your Unity game in minutes. Text, images and audio in 12+ languages, with Arabic, Thai and Tamil shaped right. Import CSV or Google Sheets, work offline, catch missing texts before release.Key features<ul><li>Five-step Setup Wizard, then a Localized …",
+      "url": "https://assetstore.unity.com/packages/tools/localization/localization-kit-423892",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/70e34d62-234f-45a8-90b5-b9f5b670f204.jpg",
+      "publishedAt": "2026-11-30T10:26:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Image Terrain Generator by HuangPaoShing",
+      "description": "Transform reference images into editable 3D worlds. Generate land and underwater terrain, customize surface layers and water features, and export world data for Unity runtime use.Main Features• Image-to-world terrain generation• Integrated image analysis and …",
+      "url": "https://assetstore.unity.com/packages/tools/terrain/image-terrain-generator-395512",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/31751513-d57f-4e22-9b55-2fc629af4bbb.jpg",
+      "publishedAt": "2026-11-30T09:24:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Save Comments Share Aa + Text Size Small Medium Large Print",
+      "title": "UP govt policy push: How a tech engineer became the charioteer for 70 Varanasi farmers",
+      "description": "Mohit Kumar Singh returned to Varanasi after a successful career in data engineering to support local farmers. He established Karmyogi Global Private Limited, focusing on high-demand exotic crops while providing market linkages. The Uttar Pradesh government f…",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/up-govt-policy-push-how-a-tech-engineer-became-the-charioteer-for-70-varanasi-farmers/articleshow/136289149.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136289213/136289213.jpg",
+      "publishedAt": "2026-11-30T09:11:47Z",
+      "content": "LUCKNOW: For decades, the quiet pathways of rural Uttar Pradesh witnessed a familiar, bittersweet migration. Young men with sharp minds and big ambitions left their villages behind for the glittering… [+6809 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Belfort Labs’ Bel-0 chatbot aims to run AI on data it can’t read",
+      "description": "Bel-0's approach could revolutionize AI privacy, offering secure data processing that may reshape compliance in regulated industries.\nThe post Belfort Labs’ Bel-0 chatbot aims to run AI on data it can’t read appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/belfort-labs-bel-0-fhe-ai-chatbot/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30030528/library-belfort-labs-bel-0-chatbot-aims-to-run-ai-on-data-it-can-800x450.jpg",
+      "publishedAt": "2026-11-30T08:05:36Z",
+      "content": "The KU Leuven spin-off is reportedly bringing fully homomorphic encryption to conversational AI, a step beyond its existing encrypted inference toolsBelfort Labs, a Belgian cryptography startup, is r… [+4031 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+      "description": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full server-side rendering for Next.js, SvelteKit…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "content": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice,… [+2198 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+      "description": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "content": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly wr… [+1459 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Akshat Ayush",
+      "title": "Srijan Realty acquires 3.5-acre Kolkata land parcel for ₹170 crore",
+      "description": "Property in Salt Lake Sector II houses an operational HSBC Data Processing Centre spread across approximately 1.89 lakh sq ft. The transaction involved the transfer of the company holding property",
+      "url": "https://www.business-standard.com/industry/news/srijan-realty-acquires-salt-lake-land-parcel-kolkata-rs-170-crore-126113000425_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/15/full/1794763674-2784.jpg",
+      "publishedAt": "2026-11-30T07:39:57Z",
+      "content": "Property in Salt Lake Sector II houses an operational HSBC Data Processing Centre spread across approximately 1.89 lakh sq ft. The transaction involved the transfer of the company holding property\r\nT… [+1297 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Robotnico",
+      "title": "Bad Boys Cancun S01E13 WEBDL 1080p-Pisces",
+      "description": "Season 1, Episode 13 – “The D Get Real Dirty”While episode databases list the installment as Bad Boys: Cancun: Reunion, Part 1, official Zeus Network social teasers show the episode continuing the Cancun house storyline rather than moving to a reunion stage y…",
+      "url": "https://post.rlsbb.cc/bad-boys-cancun-s01e13-webdl-1080p-pisces/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T03:44:19Z",
+      "content": "Season 1, Episode 13 “The D Get Real Dirty”While episode databases list the installment as Bad Boys: Cancun: Reunion, Part 1, official Zeus Network social teasers show the episode continuing the Canc… [+740 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tuladb.com"
+      },
+      "author": "shubham3582",
+      "title": "Show HN: TulaDB – a ledger database with holds, limits and idempotent retries",
+      "description": "Run a three-node TulaDB cluster with the dashboard, the REST API, Prometheus and Grafana on your machine with Docker or Podman, from the release's container images, then walk the API with the Postman collection.",
+      "url": "https://tuladb.com/docs/quick-eval/",
+      "urlToImage": "https://tuladb.com/og/docs-quick-eval.png",
+      "publishedAt": "2026-11-30T03:29:14Z",
+      "content": "The fastest way to see every TulaDB component working together on a developer machine. The eval download starts a three-node cluster with the operator dashboard, the REST API (the Python SDK server),… [+13910 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Minethatdata.com"
+      },
+      "author": "Unknown",
+      "title": "Do You Charge Your Best Customers More Or Less For The Same Product/Service?",
+      "description": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "url": "https://blog.minethatdata.com/2026/11/do-you-charge-your-best-customers-more.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T03:10:00Z",
+      "content": "Some of you email me and tell me you essentially charge your best customers less per comparable item than other customers pay. It's common for the situation to reflect an upside-down U ... new custom… [+1351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "mk",
+      "title": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว",
+      "description": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว\n\n \n Body\r\n\n Microsoft Azure เปิดบริการให้เช่าใช้ VM ที่เป็น ซีพียู Azure Cobalt 200 ของไมโครซอฟท์เอง และมีประสิทธิภาพดีขึ้นจาก Cobalt 100 รุ่นก่อนถึง 50%\r\n\nCobalt 200 พัฒนาอยู่บนสถาปัตยกรรม Arm…",
+      "url": "https://www.blognone.com/node/152277",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-11/azure-cobalt-header-image.webp",
+      "publishedAt": "2026-11-30T02:23:49Z",
+      "content": "Microsoft Azure VM Azure Cobalt 200 Cobalt 100 50%\r\nCobalt 200 Arm Neoverse V3 3.2GHz 3.6GHz, 3nm TSMC, SoC 132 1 vCPU 1 \r\nVM Azure psv7 Dplsv7, Epsv7 1 vCPU + 2 GiB 1vCPU + 16 GiB 14 region\r\n Cobalt… [+93 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Researchbuzz.me"
+      },
+      "author": "Tara Calishain",
+      "title": "Global Indoor Air Quality Policy Database, SaidSpark, Archive 95, More: Sunday Evening ResearchBuzz, November 29, 2026",
+      "description": "NEW RESOURCES From September but I just found it, from Global Open Air Quality Standards: Announcing the Launch of the Global Indoor Air Quality Policy Database. \"People spend up to 90% of their lives indoors, yet indoor air quality has historically remained …",
+      "url": "https://researchbuzz.me/2026/11/29/global-indoor-air-quality-policy-database-saidspark-archive-95-more-sunday-evening-researchbuzz-november-29-2026/",
+      "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+      "publishedAt": "2026-11-30T00:04:15Z",
+      "content": "NEW RESOURCES \r\nFrom September but I just found it, from Global Open Air Quality Standards: Announcing the Launch of the Global Indoor Air Quality Policy Database. “People spend up to 90% of their li… [+4970 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Muhammad Ali Butt",
+      "title": "Integrated optical processing aids sensing",
+      "description": "A silicon chip combines chemical sensing with programmable optical processing to classify liquid mixtures, showing how data processing can occur during measurements and reduce subsequent electronic processing.",
+      "url": "https://www.nature.com/articles/s41566-026-02049-0",
+      "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41566-026-02049-0/MediaObjects/41566_2026_2049_Fig1_HTML.png",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain\r\n the best experience, we recommend you use a more up to date browser (or turn off compatibi… [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Elastic.co"
+      },
+      "author": "Udayasimha Theepireddy,Brian Bergholm,Jennifer Michel",
+      "title": "Elastic achieves the new AWS Data Competency",
+      "description": "Elastic has been recognized in the new AWS Data Competency in five categories: Data Analytics Platforms; Data Governance and Security; Data Integration and Preparation; Specialized Databases; and BI & Data Visualization.",
+      "url": "https://www.elastic.co/blog/elastic-aws-data-competency",
+      "urlToImage": "https://images.contentstack.io/v3/assets/bltefdd0b53724fa2ce/bltb4fa966bd5724263/6b0c57c52a5ecb0670371703/aws-data-competency_(1)_(1).png",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "Elastic has been recognized in the new AWS Data Competency in multiple categories: Data Analytics Platforms; Data Governance and Security; Data Integration and Preparation; Specialized Databases; and… [+5814 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "arcodash",
+      "title": "arcodash 0.2: open-source SQL dashboards with scheduled data checks, with PostgreSQL support",
+      "description": "arcodash is a new open-source (AGPL-3.0) project for SQL dashboards and data checks. You write SQL against a data source, build dashboards, and attach checks for freshness, null rate and row counts that run on the same scheduler as the queries they protect. W…",
+      "url": "https://www.postgresql.org/about/news/arcodash-02-open-source-sql-dashboards-with-scheduled-data-checks-with-postgresql-support-3453/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "arcodash is a new open-source (AGPL-3.0) project for SQL dashboards and data checks. You write SQL against a data source, build dashboards, and attach checks for freshness, null rate and row counts t… [+652 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Data-bene.io"
+      },
+      "author": "Josef Machytka",
+      "title": "Josef Machytka: PostgreSQL Conference Asia 2026 in Hong Kong",
+      "description": "On November 17 and 18, 2026, I had the pleasure and privilege of representing Data Bene at PostgreSQL Conference Asia 2026 in Hong Kong. The conference took place in the InnoCentre in Kowloon Tong. It was the tenth edition of PGConf.Asia, but the series was i…",
+      "url": "https://www.data-bene.io/en/blog/postgresql-conference-asia-2026-in-hong-kong/",
+      "urlToImage": "https://www.data-bene.io/assets/og-images/en-postgresql-conference-asia-2026-in-hong-kong-preview.jpeg",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "On November 17 and 18, 2026, I had the pleasure and privilege of representing Data Bene at PostgreSQL Conference Asia 2026 in Hong Kong. The conference took place in the InnoCentre in Kowloon Tong. I… [+11529 chars]"
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "status": "ok",
+  "totalResults": 46,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Twit.tv"
+      },
+      "author": "TWiT",
+      "title": "TWiT 1113: The Circus Will Move On - AI Puts Cryptography to the Test & Security Experts on Edge",
+      "description": "NVIDIA's Jensen Huang gets grilled in Washington after a wild week of intrigue, market panic, and a high-profile scandal. Is tech's great man myth crumbling just when we need reliable leadership most? Between urgent government advisories, nervous investors, a…",
+      "url": "https://twit.tv/shows/this-week-in-tech/episodes/1113",
+      "urlToImage": "https://elroy.twit.tv/sites/default/files/images/episodes/2026/12/863941/hero/TWIT1113_thumbnail.jpg",
+      "publishedAt": "2026-12-06T23:50:56Z",
+      "content": "NVIDIA's Jensen Huang gets grilled in Washington after a wild week of intrigue, market panic, and a high-profile scandal. Is tech's great man myth crumbling just when we need reliable leadership most… [+3030 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Felix Ng",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "description": "The Ethereum Foundation has urged Tornado Cash users to withdraw funds over cryptography concerns, though there are questions about the practicality of an attack.",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook-1280x853.webp",
+      "publishedAt": "2026-12-06T23:49:31Z",
+      "content": "The Ethereum Foundation has urged users of crypto mixer Tornado Cash to calmly withdraw their funds over the coming weeks, warning that BN254, an elliptic curve used to secure the protocol, should be… [+3137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The show so far",
+      "description": "New reporting from Reuters:\n– Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November.\n– The NSA is considering new regulations requiring U.S. government-issued se…",
+      "url": "https://biztoc.com/x/008d3f8748c5d72e",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-06T23:24:43Z",
+      "content": "New reporting from Reuters:Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November.The NSA is consideri… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
+      "description": "WASHINGTON – The U.S. National Security Agency (NSA) is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in th…",
+      "url": "https://biztoc.com/x/711619eccb77f225",
+      "urlToImage": "https://cdn.biztoc.com/711619eccb77f225_s.webp",
+      "publishedAt": "2026-12-06T23:24:36Z",
+      "content": "WASHINGTON The U.S. National Security Agency (NSA) is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounti… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": "next-big-future",
+        "name": "Next Big Future"
+      },
+      "author": "Brian Wang",
+      "title": "Complete But Weak Form of Recursive Self Improvement in 2027 – Complete But Weak Form of Recursive Self Improvement in 2027 – Another 3-10X",
+      "description": "AI has started breaking things before we have replacements ready. Encryption is the first case. The leading labs are now asking for limits on themselves. • Encryption. On December 2, 2026, the NSA said frontier AI companies disclosed discoveries that affect t…",
+      "url": "https://www.nextbigfuture.com/2026/12/sam-altman-how-fast-can-people-absorb-the-breakthroughs-of-ai.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T23:23:43Z",
+      "content": "AI has started breaking things before we have replacements ready. Encryption is the first case. The leading labs are now asking for limits on themselves.\r\n Encryption. On December 2, 2026, the NSA sa… [+11465 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Reuters",
+      "title": "NSA is weighing restrictions on AI-powered cryptography work",
+      "description": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/104949306-GettyImages-525591674.jpg?v=1532563699&w=1200&h=675",
+      "publishedAt": "2026-12-06T22:46:35Z",
+      "content": "The logo of the US National Security Agency at the agency's installation on January 25, 2006.\r\nThe U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research … [+5551 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "AI Giants Pledge Faster Shift to New Encryption Standards",
+      "description": "OpenAI and Anthropic say they will “aggressively” speed up their systems’ move to post-quantum cryptography standards. The rival artificial intelligence companies issued a joint statement Saturday (Dec. 5) saying this shift will happen by the end of the first…",
+      "url": "https://www.pymnts.com/cybersecurity/2026/ai-giants-pledge-faster-shift-to-new-encryption-standards/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Encryption-OpenAI-Antrhopic-1.jpeg",
+      "publishedAt": "2026-12-06T22:46:14Z",
+      "content": "OpenAI and Anthropic say they will aggressively speed up their systems move to post-quantum cryptography standards.The rival artificial intelligence companies issued a joint statement Saturday (Dec. … [+2636 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "description": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+      "url": "https://biztoc.com/x/f99555853b4cd6b7",
+      "urlToImage": "https://cdn.biztoc.com/f99555853b4cd6b7_s.webp",
+      "publishedAt": "2026-12-06T22:39:34Z",
+      "content": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.\r\nThis story appeared on theblock.co, 2026-12-06 2… [+7 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI, Anthropic to speed up cryptography efforts",
+      "description": "OpenAI and Anthropic said they were speeding up migration to more advanced cryptographic standards in a rare joint statement Saturday, after a series of breakthroughs prompted tech firms and the US government to call for stronger safeguards.\nThe announcements…",
+      "url": "https://biztoc.com/x/a81a850548b22e48",
+      "urlToImage": "https://cdn.biztoc.com/a81a850548b22e48_s.webp",
+      "publishedAt": "2026-12-06T22:39:14Z",
+      "content": "OpenAI and Anthropic said they were speeding up migration to more advanced cryptographic standards in a rare joint statement Saturday, after a series of breakthroughs prompted tech firms and the US g… [+138 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Coker.com.au"
+      },
+      "author": "etbe SSH and Post Quantum Cryptography",
+      "title": "Russell Coker: SSH and Post Quantum Cryptography",
+      "description": "Regarding the recent announcement from the NSA [0], you might regard that the NSA is doing things that are overkill for regular people (which is true in some cases) and you might regard that they are politically influenced. But I think you can count on Cloudf…",
+      "url": "https://etbe.coker.com.au/2026/12/07/ssh-pqc/",
+      "urlToImage": "https://s0.wp.com/i/blank.jpg",
+      "publishedAt": "2026-12-06T21:59:52Z",
+      "content": "Regarding the recent announcement from the NSA [0], you might regard that the NSA is doing things that are overkill for regular people (which is true in some cases) and you might regard that they are… [+2093 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "description": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+      "url": "https://biztoc.com/x/794d7825ef5bc817",
+      "urlToImage": "https://cdn.biztoc.com/794d7825ef5bc817_s.webp",
+      "publishedAt": "2026-12-06T21:54:26Z",
+      "content": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.\r\nThis story appeared on theblock.co, 2026-12-06 21:53:21."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Twit.tv"
+      },
+      "author": "TWiT",
+      "title": "Untitled Linux Show 282: Fixing the Camel",
+      "description": "Anti-Cheat on Linux is finally here, and Omarchy hopes to be where you try it. The Kernel is fixing bugs, and fixing its reporting process. Gnome says no to a Discord feature, you might want to turn off IPv6, and Plasma closes a third of its bugs. Then the gu…",
+      "url": "https://twit.tv/shows/untitled-linux-show/episodes/282",
+      "urlToImage": "https://elroy.twit.tv/sites/default/files/images/episodes/2026/12/863937/hero/ULS0282_thumbnail.jpg",
+      "publishedAt": "2026-12-06T21:52:59Z",
+      "content": "Anti-Cheat on Linux is finally here, and Omarchy hopes to be where you try it. The Kernel is fixing bugs, and fixing its reporting process. Gnome says no to a Discord feature, you might want to turn … [+689 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Information"
+      },
+      "author": "Jason Dean",
+      "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "description": null,
+      "url": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T21:52:55Z",
+      "content": "The National Security Agency is considering broad restrictions on cryptography research by AI companies, Reuters reported Sunday, citing people familiar with the matter. The potential rules include r… [+94 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Is the NSA's Encryption Warning Really Good News for IonQ Stock?",
+      "description": "On Dec. 2, the National Security Agency (NSA) told the people who run the country's most sensitive computer systems to speed up their switch to post-quantum cryptography, a new kind of encryption built to hold up against future code-breaking machines. IonQ (N…",
+      "url": "https://biztoc.com/x/6a7d0f125d46199d",
+      "urlToImage": "https://cdn.biztoc.com/6a7d0f125d46199d_s.webp",
+      "publishedAt": "2026-12-06T21:10:18Z",
+      "content": "On Dec. 2, the National Security Agency (NSA) told the people who run the country's most sensitive computer systems to speed up their switch to post-quantum cryptography, a new kind of encryption bui… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+      "description": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+      "url": "https://biztoc.com/x/35c42f7fdd2671a0",
+      "urlToImage": "https://cdn.biztoc.com/35c42f7fdd2671a0_s.webp",
+      "publishedAt": "2026-12-06T20:23:31Z",
+      "content": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"\r\nThis story appeared on theblock.co, 2026-12-06 20:13:40."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CryptoSlate"
+      },
+      "author": "Liam Akiba Wright",
+      "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
+      "description": "Mike Belshe said the offices BitGo contacted were unaware of a briefing, while OpenAI and Anthropic said they reported findings to US officials.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Cataly…",
+      "url": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
+      "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/bitgo-briefing-paper-trail-960x720.webp",
+      "publishedAt": "2026-12-06T20:10:56Z",
+      "content": "BitGo CEO Mike Belshe said his company's inquiries turned up no evidence that U.S. officials had briefed tech companies about recent cryptography findings. The regulators and government offices BitGo… [+5042 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "description": "Vercel Security Checkpoint\ncle1::1796586790-hmoKnAeHZNulCF1VZGxp37zTaowRyYIj-11b37c81b92e",
+      "url": "https://biztoc.com/x/75f87a0edc326552",
+      "urlToImage": "https://cdn.biztoc.com/75f87a0edc326552_s.webp",
+      "publishedAt": "2026-12-06T19:53:24Z",
+      "content": "Vercel Security Checkpointcle1::1796586790-hmoKnAeHZNulCF1VZGxp37zTaowRyYIj-11b37c81b92e\r\nThis story appeared on coindesk.com, 2026-12-06 19:30:00."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iTnews"
+      },
+      "author": null,
+      "title": "On the persistence of lachrymatory lupines in cryptography",
+      "description": "Opinion: Peter Gutmann on crying wolf over two crypto scares in a week.",
+      "url": "https://www.itnews.com.au/news/on-the-persistence-of-lachrymatory-lupines-in-cryptography-630909",
+      "urlToImage": "https://i.nextmedia.com.au/News/keys%20security%20cryptography.jpg",
+      "publishedAt": "2026-12-06T19:24:23Z",
+      "content": "Recently we've had two world-is-about-to-end crypto scares in the same week, when the crypto end-of-the-world normally only happens once or twice a month.\r\nThe first one was a rumour of who-knows-wha… [+6747 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Reproducible-builds.org"
+      },
+      "author": null,
+      "title": "Reproducible Builds: Reproducible Builds in November 2026",
+      "description": "Welcome to the November 2026 report from the Reproducible Builds project!\n\n\n\nIn our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap about what problem our project intends to solve, whilst anyo…",
+      "url": "https://reproducible-builds.org/reports/2026-11/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T19:23:47Z",
+      "content": "Welcome to the November 2026 report from the Reproducible Builds project!\r\nIn our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap ab… [+13448 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Sunday assorted links",
+      "description": "1. You still can visit Cap-Haitien (Bloomberg).\n2. Joyce Carol Oates favorite books?\n3. Matt Huang on where cryptography is at right now.\n4. The Nazi Party membership dataset.\n5. Best Latin American albums of the year? And DNGDNGDNG – Vestigio, unpleasant mus…",
+      "url": "https://biztoc.com/x/f3a9c8784dadf5d1",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-06T17:52:32Z",
+      "content": "1. You still can visit Cap-Haitien (Bloomberg).2. Joyce Carol Oates favorite books?3. Matt Huang on where cryptography is at right now.4. The Nazi Party membership dataset.5. Best Latin American albu… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "description": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+      "url": "https://biztoc.com/x/b35cf0aafe516033",
+      "urlToImage": "https://cdn.biztoc.com/b35cf0aafe516033_s.webp",
+      "publishedAt": "2026-12-06T17:37:06Z",
+      "content": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.\r\nThis story appeared on theblock.co, 2026-12-06 17:14:44."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cryptography Fears Mount, but OpenAI and Anthropic See No Immediate Threat",
+      "description": "OpenAI and Anthropic (NASDAQ: $ANT) said Saturday that their researchers separately found weaknesses in some of the cryptography that protects the internet, but that the findings \"aren't an immediate threat to the public.\"\nThe joint statement is the first dir…",
+      "url": "https://biztoc.com/x/6df53a5155376c25",
+      "urlToImage": "https://cdn.biztoc.com/6df53a5155376c25_s.webp",
+      "publishedAt": "2026-12-06T17:23:42Z",
+      "content": "OpenAI and Anthropic (NASDAQ: $ANT) said Saturday that their researchers separately found weaknesses in some of the cryptography that protects the internet, but that the findings \"aren't an immediate… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Why Bitcoin Faces Its 'First Real Existential Crisis'",
+      "description": "Bitcoin faces AI and quantum threats to its cryptography. Delphi expects upgrades, but lost coins and governance issues may pressure BTC.",
+      "url": "https://biztoc.com/x/e8bb526a3e7e3f34",
+      "urlToImage": "https://cdn.biztoc.com/e8bb526a3e7e3f34_s.webp",
+      "publishedAt": "2026-12-06T16:21:22Z",
+      "content": "Bitcoin faces AI and quantum threats to its cryptography. Delphi expects upgrades, but lost coins and governance issues may pressure BTC.\r\nThis story appeared on benzinga.com, 2026-12-06 15:30:08."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business",
+      "description": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flawsFox Business Joint statement from OpenAI and Anthropic on recent advances in cryptographyOpenAI Google, Mozilla move to ditch widely used cryptographic standard aft…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186983103",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T15:52:31Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Undeadly.org"
+      },
+      "author": null,
+      "title": "OpenSSH gains support for ES384 FIDO keys",
+      "description": "In another development in OpenSSH cryptography,\nDamien Miller (djm@) has just\nadded\nsupport for ES384 FIDO keys:\n\n\nCVSROOT:/cvs\nModule name:src\nChanges by:djm@cvs.openbsd.org2026/12/05 17:46:51\n\nModified files:\nusr.bin/ssh : PROTOCOL.u2f authfd.c myproposal.h…",
+      "url": "http://undeadly.org/cgi?action=article;sid=20261206140058",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T14:00:58Z",
+      "content": "Contributed by\r\nrueda\r\non 2026-12-06\r\nfrom the more-bits-Igor dept.\r\nIn another development in OpenSSH cryptography,\r\nDamien Miller (djm@) has just\r\nadded\r\nsupport for ES384FIDO keys:\r\nCVSROOT:/cvs\r\n… [+711 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Will Mccurdy",
+      "title": "OpenAI and Anthropic: We Found the Flaws in Cryptography Which Spooked the NSA",
+      "description": "The AI giants support the US government’s recent push to migrate to post-quantum cryptography, which they say relies on ‘different math principles that do not share the same weaknesses’ as current encryption.\nEarlier this week, the National Security Agency (N…",
+      "url": "https://uk.pcmag.com/business-1/168915/openai-and-anthropic-we-found-the-flaws-in-cryptography-which-spooked-the",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/o/openai-and/openai-and-anthropic-we-found-the-flaws-in-cryptography-whic_wtq5.jpg",
+      "publishedAt": "2026-12-06T12:58:32Z",
+      "content": "Earlier this week, the National Security Agency (NSA) released an advisory warning developers and vendors of defense- and intelligence-critical systems to immediately accelerate the transition to pos… [+1992 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "description": "Anthropic and OpenAI said they are accelerating the implementation of advanced cryptography standards to protect against recently discovered weaknesses in the systems that protect confidential data.\n\"OpenAI and Anthropic are aggressively bringing forward the …",
+      "url": "https://biztoc.com/x/7827460e7ad27eef",
+      "urlToImage": "https://cdn.biztoc.com/7827460e7ad27eef_s.webp",
+      "publishedAt": "2026-12-06T12:19:54Z",
+      "content": "Anthropic and OpenAI said they are accelerating the implementation of advanced cryptography standards to protect against recently discovered weaknesses in the systems that protect confidential data.\"… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
+      "description": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacksCNBC Joint statement from OpenAI and Anthropic on recent advances in cryptographyOpenAI Inside the ‘horrible game of telephone’ that set off panic on AI and encryptionCNN NSA…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186981645",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T11:52:39Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Decrypt Agent",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "description": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png",
+      "publishedAt": "2026-12-06T11:37:58Z",
+      "content": "In brief\r\n<ul><li>Anthropic and OpenAI said researchers at both firms separately found weaknesses in \"some of the cryptography that protects the internet\" while testing unreleased models.</li><li>The… [+5119 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "description": "Anthropic and OpenAI said they are accelerating the implementation of advanced cryptography standards to protect against recently discovered weaknesses in the systems that protect confidential data.\n\"OpenAI and Anthropic are aggressively bringing forward the …",
+      "url": "https://biztoc.com/x/4ddd910302b343b3",
+      "urlToImage": "https://cdn.biztoc.com/4ddd910302b343b3_s.webp",
+      "publishedAt": "2026-12-06T10:34:49Z",
+      "content": "Anthropic and OpenAI said they are accelerating the implementation of advanced cryptography standards to protect against recently discovered weaknesses in the systems that protect confidential data.\"… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Azhar Sukri",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "description": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108125174-1743618895320-OpenAI_Anth.jpg?v=1770839647&w=1200&h=675",
+      "publishedAt": "2026-12-06T10:24:14Z",
+      "content": "Anthropic and OpenAI said they are accelerating the implementation of advanced cryptography standards to protect against recently discovered weaknesses in the systems that protect confidential data.\r… [+3456 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears - Axios",
+      "description": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fearsAxios Joint statement from OpenAI and Anthropic on recent advances in cryptographyOpenAI OpenAI, Anthropic say speeding up efforts to upgrade encryption systemsAl Jazeera Inside the …",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186980579",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T09:32:31Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "description": "In brief\n- Bitcoin, Ethereum, Solana and XRP Ledger developers are accelerating their transition to post-quantum cryptography following this week's security warnings.\n- Algorand and NEAR already support quantum-resistant accounts, while the Quantum Resistant …",
+      "url": "https://biztoc.com/x/a6281da1bb251519",
+      "urlToImage": "https://cdn.biztoc.com/a6281da1bb251519_s.webp",
+      "publishedAt": "2026-12-06T09:19:07Z",
+      "content": "In brief- Bitcoin, Ethereum, Solana and XRP Ledger developers are accelerating their transition to post-quantum cryptography following this week's security warnings.- Algorand and NEAR already suppor… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
+      "description": "The AI giants have revealed their products' abilities to solve complicated math problems, raising concern that they could crack codes that keep everyday online activity secure.",
+      "url": "https://biztoc.com/x/fb618fc6bb78035c",
+      "urlToImage": "https://cdn.biztoc.com/fb618fc6bb78035c_s.webp",
+      "publishedAt": "2026-12-06T09:03:51Z",
+      "content": "The AI giants have revealed their products' abilities to solve complicated math problems, raising concern that they could crack codes that keep everyday online activity secure.\r\nThis story appeared o… [+39 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Sindhu Hariharan",
+      "title": "Why AI has accelerated the race towards post-quantum cryptography",
+      "description": "US authorities have clarified that recent AI discoveries do not pose an immediate and widespread threat to existing cryptography and only stress the need for faster modernisation of digital infrastructure",
+      "url": "https://www.thehindubusinessline.com/blexplainer/why-ai-has-accelerated-the-race-towards-post-quantum-cryptography/article71783385.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/3bp1yq/article71735954.ece/alternates/LANDSCAPE_1200/PO01_BS_AI.jpg",
+      "publishedAt": "2026-12-06T08:53:48Z",
+      "content": "Every time you log into your banking app or send a WhatsApp message or check your email, it is cryptography that works behind the scenes to keep these information exchanges secure. For a long time no… [+5941 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography - The Verge",
+      "description": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptographyThe Verge Joint statement from OpenAI and Anthropic on recent advances in cryptographyOpenAI Could quantum computers crack your passwords? What security experts want you to knowCleveland.com Insi…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186980349",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T08:52:38Z",
+      "content": "1 1 was a race-horse, 2 2 was 1 2. When 1 1 1 1 race, 2 2 1 1 2."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Steffen Zahn",
+      "title": "OpenAI and Anthropic confirm AI found flaws in internet encryption",
+      "description": "OpenAI and Anthropic have confirmed that unreleased AI models found weaknesses in some of the cryptography that secures the internet. They won't say which algorithms are affected. Chrome plans to stop trusting P-256 certificate authorities in March 2027, and …",
+      "url": "https://www.notebookcheck.net/OpenAI-and-Anthropic-confirm-AI-found-flaws-in-internet-encryption.1469898.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/openai-anthropic-verschluesselung-teaser.jpg",
+      "publishedAt": "2026-12-06T08:34:00Z",
+      "content": "OpenAI and Anthropic confirmed on December 5 that researchers at both companies, while testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet. A… [+2711 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Michael Millard",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "description": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2-1280x853.webp",
+      "publishedAt": "2026-12-06T07:40:00Z",
+      "content": "OpenAI and Anthropic said their researchers separately found weaknesses in some of the cryptography protecting the internet but that the discoveries arent an immediate threat to the public.\r\nIn a joi… [+1907 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they imme…",
+      "url": "https://biztoc.com/x/1d579cfa5b4d6bcc",
+      "urlToImage": "https://cdn.biztoc.com/1d579cfa5b4d6bcc_s.webp",
+      "publishedAt": "2026-12-06T07:02:44Z",
+      "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of ou… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Sterling Ashworth",
+      "title": "AI Cryptography Advances Prompt Bitcoin Encryption Concerns",
+      "description": "Bitcoin fell as much as about 15% to a level not seen for more than two years after the National Security Agency (NSA) warned Wednesday that operators of sensitive networks should accelerate their transition to stronger encryption standards, citing unnamed “r…",
+      "url": "https://www.naturalnews.com/2026-12-06-ai-cryptography-advances-prompt-bitcoin-encryption-concerns.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-cryptography-bitcoin-crypto-markets-7735-255c0891-original.jpg",
+      "publishedAt": "2026-12-06T06:00:00Z",
+      "content": "Bitcoin fell as much as about 15% to a level not seen for more than two years after the National Security Agency (NSA) warned Wednesday that operators of sensitive networks should accelerate their tr… [+10456 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pqc101.com"
+      },
+      "author": "jimm",
+      "title": "Post-Quantum Cryptography, Explained",
+      "description": "Cryptography → quantum computers → the new standards → what to do now. Plain English, real diagrams, no panic.",
+      "url": "https://pqc101.com/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T05:47:02Z",
+      "content": "First, a myth\r\nMyth\"A quantum computer tries every possible answer at the same time.\" Not really. If it did, it would break everything, including AES. It doesn't.\r\nA qubit can be in a blend (a \"super… [+1855 chars]"
+    },
+    {
+      "source": {
+        "id": "rte",
+        "name": "RTE"
+      },
+      "author": "RTÉ News",
+      "title": "OpenAI, Anthropic work to prevent cryptography attacks",
+      "description": "Leading AI companies Anthropic and OpenAI have said they are speeding up implementation of safeguards on their commercially available and internal AI models.",
+      "url": "https://www.rte.ie/news/2026/1206/1601844-ai-cryptography/",
+      "urlToImage": "https://www.rte.ie/images/0024be6b-1600.jpg",
+      "publishedAt": "2026-12-06T02:00:15Z",
+      "content": "Leading AI companies Anthropic and OpenAI have said they are speeding up implementation of safeguards on their commercially available and internal AI models.\r\nThe firms aim to prevent them from being… [+1392 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "sentinai-guardian",
+      "description": "Zero-Trust Governance & Defense Architecture for Autonomous AI Agents",
+      "url": "https://kitploit.com/en/tools/gitlab/malwar77/sentinai-guardian",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/62074/842e74d2e5b190e5235a88dc4ab8bd3d3db0902110f4fc646019587853f58629-social-v1.webp",
+      "publishedAt": "2026-12-06T01:53:10Z",
+      "content": "SentinAI Guardian is a compliance-first, zero-trust governance and defense\r\nconsole for autonomous AI agents. It protects corporate environments from\r\nprompt injection, credential exfiltration, and r… [+4058 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techreport.com"
+      },
+      "author": "Krishi Chowdhary",
+      "title": "OpenAI and Anthropic say AI-discovered cryptography flaws pose no immediate threat",
+      "description": "OpenAI and Anthropic disclosed cryptography weaknesses found by researchers testing unreleased AI models, said there is no immediate threat, and moved up their post-quantum migration to the first half of 2027.\nThe post OpenAI and Anthropic say AI-discovered c…",
+      "url": "https://techreport.com/news/software/openai-and-anthropic-say-ai-discovered-cryptography-flaws-pose-no-immediate-threat/",
+      "urlToImage": "https://techreport.com/wp-content/uploads/2026/12/ai-crypto-flaws-blueprint.jpg",
+      "publishedAt": "2026-12-06T01:40:21Z",
+      "content": "AI labs say their own models exposed weaknesses in internet cryptography\r\nOpenAI and Anthropic said on December 5, 2026 that researchers at both companies independently found weaknesses in the mathem… [+2969 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Agentshare.dev"
+      },
+      "author": "Anh Nguyen",
+      "title": "Poptin - Email Marketing & Pop Ups — AgentShare MCP Registry",
+      "description": "Official hosted Poptin MCP for email marketing. Draft email campaigns for review, build audience segments, and compare performance of existing popups and forms. Connect over Streamable HTTP using Poptin OAuth. A Poptin Growth account and appropriate permissio…",
+      "url": "https://agentshare.dev/registry/353",
+      "urlToImage": "https://agentshare.dev/static/og/agentshare-og.png?v=4",
+      "publishedAt": "2026-12-06T00:56:53Z",
+      "content": "Back to MCP Hub\r\nIntegrations · reviewed listing\r\nOfficial hosted Poptin MCP for email marketing. Draft email campaigns for review, build audience segments, and compare performance of existing popups… [+607 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-12-05",
+      "description": "The 10 highest-rated articles on\nHacker News\non December 05, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nIntellectual Debt After Generative AI\n(comments)\n</li>\n<li>\nAvoiding embarrassment is getting expensive\n(comments)\n</li>…",
+      "url": "https://www.daemonology.net/hn-daily/2026-12-05.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non December 05, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    }
+  ]
+}

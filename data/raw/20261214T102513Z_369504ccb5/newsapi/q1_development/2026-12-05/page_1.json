@@ -1,0 +1,474 @@
+{
+  "status": "ok",
+  "totalResults": 36,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Abhijith N Arjunan",
+      "title": "This free Google Maps alternative gives you live traffic without an account",
+      "description": "An open-source Google Maps alternative brings the privacy of OpenStreetMap and the convenience of Google's live traffic.",
+      "url": "https://www.makeuseof.com/this-free-google-maps-alternative-gives-you-live-traffic-without-an-account/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/vela-maps-navigation.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-05T23:00:16Z",
+      "content": "Most Google Maps alternatives have compromises, like the lack of live traffic and reviews. So even though options like OpenStreetMap exist, they're not always the most practical.\r\nBut what if you cou… [+6300 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Coolinfographics.com"
+      },
+      "author": "Randy Krum",
+      "title": "Support These Data Visualization Tools and Organizations in 2026",
+      "description": "Cool Infographics 2026 Data Visualization Giving GuideAs we approach the end of 2026, I encourage everyone in the data visualization community to consider financially supporting the non-profit organizations and open-source tools that help make our work possib…",
+      "url": "https://coolinfographics.com/blog/2026/12/5/support-these-data-visualization-tools-and-organizations-in-2026",
+      "urlToImage": "http://static1.squarespace.com/static/5bfc8dbab40b9d7dd9054f41/t/6b1474fcfa5f3249c20f2d59/1796502780820/Help+Data+Visualization+GROW+-+Cool+Infographics+2026+Giving+Guide.png?format=1500w",
+      "publishedAt": "2026-12-05T22:47:08Z",
+      "content": "As we approach the end of 2026, I encourage everyone in the data visualization community to consider financially supporting the non-profit organizations and open-source tools that help make our work … [+1631 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "NVIDIA RTX 30-Series Cards Get Faster DLSS Ray Reconstruction Through a Free INT8 Mod",
+      "description": "The DLSSG for SM86 mod we covered back in September has now reached version 0.4.3, and the new update brings a significant performance bump for DLSS Ray Reconstruction and Super Resolution. To recap, that's the open-source mod that brings DLSS Multi Frame Gen…",
+      "url": "https://www.techpowerup.com/355519/nvidia-rtx-30-series-cards-get-faster-dlss-ray-reconstruction-through-a-free-int8-mod",
+      "urlToImage": "https://www.techpowerup.com/img/yPyD2IKdEYcf5hd1.jpg",
+      "publishedAt": "2026-12-05T22:15:27Z",
+      "content": "The DLSSG for SM86 mod we covered back in September has now reached version 0.4.3, and the new update brings a significant performance bump for DLSS Ray Reconstruction and Super Resolution. To recap,… [+1069 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openbridge.no"
+      },
+      "author": null,
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "description": "OpenBridge offers an open-source, modular design system for safe, scalable maritime and industrial interfaces, built through research and community collaboration.",
+      "url": "https://www.openbridge.no/",
+      "urlToImage": "https://static1.squarespace.com/static/6849ac014efe446e56d1407f/t/6849ad91ed9e41309ca66ce2/1796027403641/",
+      "publishedAt": "2026-12-05T21:31:51Z",
+      "content": "OpenBridge is an open-source design system and guideline for building safe, efficient, and scalable interfaces in maritime and industrial workplaces."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Chromium Portable 158.0.8127.108 (web browser) Released",
+      "description": "A new version of Chromium Portable has been released. Chromium is a web browser that Chrome is built from with some additional portability options. It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com Platform. And it'…",
+      "url": "https://portableapps.com/news/2026-12-05--chromium-portable-158.0.8127.108-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T21:13:45Z",
+      "content": "A new version of Chromium Portable has been released. Chromium is a web browser that Chrome is built from with some additional portability options. It's packaged in PortableApps.com Format so it can … [+1080 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Rahim Amir Noorali",
+      "title": "Epic CEO Tim Sweeney calls Google's Gemini 4 Neon 'wildly intelligent,' calling himself the bottleneck",
+      "description": "Epic Games CEO Tim Sweeney says Google's Gemini 4 Neon helped him rethink a problem linking non-well-founded set theory to programming language type systems, and that he is now the one struggling to keep up with the model.",
+      "url": "https://www.notebookcheck.net/Epic-CEO-Tim-Sweeney-calls-Google-s-Gemini-4-Neon-wildly-intelligent-calling-himself-the-bottleneck.1469432.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/gemini-neon-called-wildly-intelligent-by-epic-games-ceo-tim-sweeney-rubaitul-azad-unsplash.jpg.jpeg",
+      "publishedAt": "2026-12-05T20:42:00Z",
+      "content": "Competition among frontier AI models is fierce, with major new releases landing almost every week. Google's latest is Gemini 4 Neon, which launched on November 18 as the middle tier of the Gemini 4 f… [+2526 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Google Chrome Portable 160 Beta (web browser) Released",
+      "description": "A new version of Google Chrome Beta Portable has been released. Google Chrome Portable is a web browser that runs web pages and applications with lightning speed. It's designed to be simple and stylish. This release updates Google Chrome to the latest beta ve…",
+      "url": "https://portableapps.com/news/2026-12-05--google-chrome-portable-160-beta-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T19:17:50Z",
+      "content": "A new version of Google Chrome Beta Portable has been released. Google Chrome Portable is a web browser that runs web pages and applications with lightning speed. It's designed to be simple and styli… [+1943 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Google Chrome Portable 158.0.8127.108 Stable (web browser) Released",
+      "description": "A new version of Google Chrome Portable Stable has been released. Google Chrome Portable is a web browser that runs web pages and applications quickly. The latest Beta and Dev builds are also available. It's packaged as a portable app, so you can take your br…",
+      "url": "https://portableapps.com/news/2026-12-05--google-chrome-portable-158.0.8127.108-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T19:17:24Z",
+      "content": "A new version of Google Chrome Portable Stable has been released. Google Chrome Portable is a web browser that runs web pages and applications quickly. The latest Beta and Dev builds are also availab… [+1497 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "stibuallen2",
+      "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
+      "description": "I use AI coding agents for almost all my side projects and I kept running into usage limits.At some point, I started to look at what my tokens were actually being used for. A surprising amount was just passing tests, repetitive logs, huge JSON responses and t…",
+      "url": "https://github.com/allenjoseph05/pithio",
+      "urlToImage": "https://opengraph.githubassets.com/924cdcf421055c9956de58f093c9f86bf027b21ce53a303ee517afc956adf8d7/allenjoseph05/pithio",
+      "publishedAt": "2026-12-05T18:02:40Z",
+      "content": "Local context compression for AI agents. Less to read, details within reach.\r\npithio shortens the text and data your agents read from terminals, APIs, web pages and connected tools, before the\r\nmodel… [+4599 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "HenSobo",
+      "title": "Show HN: Earth Now – a live 3D Earth wallpaper for macOS",
+      "description": "The real Earth, right now, as your Mac’s desktop – real sunlight, city lights and live clouds. Free & open source. - Hensobo/earth-now",
+      "url": "https://github.com/Hensobo/earth-now",
+      "urlToImage": "https://repository-images.githubusercontent.com/1446169243/d36a2e56-55db-4afc-9342-22d7734eaa81",
+      "publishedAt": "2026-12-05T16:57:49Z",
+      "content": "The real Earth, right now, as your Mac's desktop.Real sunlight and night, glowing cities and live clouds from weather satellites.\r\nDownload for Mac\r\n  ·  Website\r\n  ·  First launch\r\n  ·  FAQ\r\nEarth N… [+5777 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Healthsystemcio.com"
+      },
+      "author": "Anthony Guerra",
+      "title": "Humana Seeks More Hospitals for Prior Authorization Pilot That Assembles Documentation in Epic",
+      "description": "The federal prior authorization API deadline digitizes how requests travel and may leave the paperwork behind them untouched. Humana's Ochsner pilot hands that paperwork to Epic, and the insurer wants more hospitals. Two questions remain open.\nSource: Humana …",
+      "url": "https://healthsystemcio.com/2026/12/05/humana-ochsner-prior-authorization-pilot/",
+      "urlToImage": "https://healthsystemcio.com/wp-content/uploads/2026/05/news-200.png",
+      "publishedAt": "2026-12-05T16:31:55Z",
+      "content": "4-minute read\r\nHumana is recruiting more hospitals for a prior authorization pilot it started at Ochsner Health in mid-November. The insurer picked the 47-hospital system to go first because its Epic… [+5685 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "description": "As Nvidia CEO Jensen Huang endured hours in the Washington, D.C. hot seat this week, answering questions about whether he or his company jeopardized U.S. national security and potentially broke laws in the process, one group in the AI community held its colle…",
+      "url": "https://biztoc.com/x/d5b0abdb12d1029e",
+      "urlToImage": "https://cdn.biztoc.com/d5b0abdb12d1029e_s.webp",
+      "publishedAt": "2026-12-05T15:25:37Z",
+      "content": "As Nvidia CEO Jensen Huang endured hours in the Washington, D.C. hot seat this week, answering questions about whether he or his company jeopardized U.S. national security and potentially broke laws … [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Andreas Jakobi",
+      "title": "NVDRIVER-Windows aims to bring open-source Nvidia drivers",
+      "description": "Following attention around its experimental Linux kernel module, the team behind NVDRIVER has launched a dedicated Windows project. Written entirely in Rust, the driver targets fewer software restrictions, though installation remains a long way off.",
+      "url": "https://www.notebookcheck.net/NVDRIVER-Windows-aims-to-bring-open-source-Nvidia-drivers.1469297.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/nvdriver-windows.jpg",
+      "publishedAt": "2026-12-05T15:06:00Z",
+      "content": "Developers led by Eric Hartford (QuixiAI) have officially started building a Windows port of NVDRIVER, the AI-assisted open-source Nvidia driver written in Rust. Hosted on GitHub under the name NVDRI… [+1748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Diyar.ch"
+      },
+      "author": "_diyar",
+      "title": "Show HN: Skipper – On-device YouTube sponsor skipper for Safari (iOS/macOS)",
+      "description": "Hi HN, I built Skipper because I watch (too much) YouTube and was getting tired of the same few sponsor reads across the channels I enjoy.It's a Safari extension which detects and auto-skips the sponsorship and self-promotion segments of YouTube videos. It wo…",
+      "url": "https://diyar.ch/skipper.html",
+      "urlToImage": "https://diyar.ch/assets/skipper-og.png",
+      "publishedAt": "2026-12-05T15:05:53Z",
+      "content": "How is Skipper different from crowdsourced extensions like SponsorBlock?\r\nCrowdsourced tools wait for someone else to watch a video and submit timestamps and query a third-party server for every vide… [+3176 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "riveerxd",
+      "title": "Show HN: Nightbell – Open-source Android uptime monitor, no server or account",
+      "description": "Android uptime monitoring with no server and no account. Checks run on your phone; an outage arrives as a full-screen page with a looping alarm instead of a notification you swipe away. - riveerxd/...",
+      "url": "https://github.com/riveerxd/nightbell",
+      "urlToImage": "https://opengraph.githubassets.com/6c1a4964d41001757ff948c5102c2449c2bbf0080cfdf33c5f135b8d5b1528c9/riveerxd/nightbell",
+      "publishedAt": "2026-12-05T15:04:26Z",
+      "content": "Point it at anything that answers over HTTP, at one element on a rendered web\r\npage, at a Prometheus server, at your service's own health report, at a\r\nGitHub repository, at a bare host by ping, TCP … [+17015 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ieee.org"
+      },
+      "author": "Naomi Fitter",
+      "title": "The Ups and Downs of Robot Sounds",
+      "description": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (me…",
+      "url": "https://spectrum.ieee.org/robot-sounds",
+      "urlToImage": "https://spectrum.ieee.org/media-library/image.jpg?id=68563173&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+      "publishedAt": "2026-12-05T14:00:01Z",
+      "content": "Some of the most beloved robots of science fiction dont use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (… [+5902 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openvireo.com"
+      },
+      "author": "bongani-m",
+      "title": "Show HN: OpenVireo, Open Source, KeePass-Based Password Manager",
+      "description": "Forked from KeePassXC, it now has a rust based core which is used to power the web, iOS, CLI, and kubernetes secrets operator. Self Hostable.\n\nComments URL: https://news.ycombinator.com/item?id=50773266\nPoints: 1\n# Comments: 0",
+      "url": "https://openvireo.com/",
+      "urlToImage": "https://openvireo.com/assets/img/social-media-share-image.png",
+      "publishedAt": "2026-12-05T13:24:42Z",
+      "content": "Sync and share, if you want to\r\nShared vaults with roles, an audit log, and service accounts for CI jobs and servers. Prefer your own infrastructure? Run the open-source sync server."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "description": "As Nvidia CEO Jensen Huang endured hours in the Washington, D.C. hot seat this week, answering questions about whether he or his company jeopardized U.S. national security and potentially broke laws in the process, one group in the AI community held its colle…",
+      "url": "https://biztoc.com/x/a21d742911a461c7",
+      "urlToImage": "https://cdn.biztoc.com/a21d742911a461c7_s.webp",
+      "publishedAt": "2026-12-05T12:24:21Z",
+      "content": "As Nvidia CEO Jensen Huang endured hours in the Washington, D.C. hot seat this week, answering questions about whether he or his company jeopardized U.S. national security and potentially broke laws … [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Jonathan Vanian",
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108562568-1796226695108-gettyimages-2307304933-AFP_D9AC9GH.jpeg?v=1796226722&w=1200&h=675",
+      "publishedAt": "2026-12-05T12:00:01Z",
+      "content": "Nvidia CEO Jensen Huang attends Nvidia's GTC developer conference at the Ronald Reagan Building and International Trade Center in Washington, DC, on December 2, 2026. \r\nAs Nvidia CEO Jensen Huang end… [+8983 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Tile Tribe | Complete Game Template & Ads by Szekeres",
+      "description": "A layered triple-match puzzle template with 25 editable levels, four helpers, visual layout authoring and portrait/landscape scenes.- Editor: Unity 6000.0.62f1; clean project import and C# compilation verified.- Render pipeline: Universal Render Pipeline 17.0…",
+      "url": "https://assetstore.unity.com/packages/templates/packs/tile-tribe-complete-game-template-ads-427796",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/77c24ce8-f216-46cc-a190-6a6a1f2a25d6.jpg",
+      "publishedAt": "2026-12-05T11:51:18Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gutenbergtimes.com"
+      },
+      "author": "Birgit Pauli-Haack",
+      "title": "Gutenberg Times: Ipsum, the 7.2 dev notes, Studio with SSH and new block plugins – Weekend Edition 380",
+      "description": "Hi there, \n\n\n\nYes, I am back! The three-month break was fabulous, and it’s good to be in the saddle again. I am grateful to my employer, Automattic, for sending me on sabbatical. A huge thank you also to Justin Tadlock who held down the fort and sent you a gr…",
+      "url": "https://gutenbergtimes.com/ipsum-the-7-2-dev-notes-studio-with-ssh-and-new-block-plugins-weekend-edition-380/",
+      "urlToImage": "https://gutenbergtimes.com/wp-content/uploads/2026/12/Paris-Eiffeltower-2026-web.jpg",
+      "publishedAt": "2026-12-05T11:50:32Z",
+      "content": "Hi there, \r\nYes, I am back! The three-month break was fabulous, and it’s good to be in the saddle again. I am grateful to my employer, Automattic, for sending me on sabbatical. A huge thank you also … [+10632 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Omar Sohail",
+      "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up",
+      "description": "Newer and improved iterations of Google’s Gemini 4 are starting to get noticed by notable names in the gaming industry. Epic Games founder and CEO Tim Sweeney has praised Gemini Neon, calling the model “wildly intelligent” after testing its reasoning capabili…",
+      "url": "https://wccftech.com/tim-sweeney-calls-gemini-neon-wildly-intelligent-advanced-math/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Tim-Sweeney.jpg",
+      "publishedAt": "2026-12-05T11:50:13Z",
+      "content": "Newer and improved iterations of Googles Gemini 4 are starting to get noticed by notable names in the gaming industry. Epic Games founder and CEO Tim Sweeney has praised Gemini Neon, calling the mode… [+2105 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Getmead.app"
+      },
+      "author": "dakilloth",
+      "title": "Show HN: Mead, a free, open-source Homebrew GUI for macOS",
+      "description": "A native macOS app for Homebrew. Browse and search packages, manage updates, scan for known vulnerabilities, and keep your install healthy.",
+      "url": "https://getmead.app/",
+      "urlToImage": "https://getmead.app/assets/og-image.jpg",
+      "publishedAt": "2026-12-05T11:20:23Z",
+      "content": "Is there a GUI for Homebrew?\r\nYes. mead is a free, open-source GUI for Homebrew on macOS. It\r\n runs the same brew commands you would type, and shows\r\n their output as they run. A few other Homebrew a… [+2035 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "rustdesk v1.5.4",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "url": "https://kitploit.com/en/posts/rustdesk-33628138153dea46",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/4326/b7dd9fb7783da30706471aa90b62e6a5cb13448b27484a4b42e64bacfd5a40d5.png",
+      "publishedAt": "2026-12-05T08:49:29Z",
+      "content": "BuildDockerStructureScreenshots[] | [esky] | [] | [Magyar] | [Español] | [] | [Français] | [Deutsch] | [Polski] | [Indonesian] | [Suomi] | [] | [] | [Nederlands] | [Italiano] | [] | [Português (Portu… [+3007 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Uikits.tech"
+      },
+      "author": "vietlinhh02",
+      "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+      "description": "84 installable MIT-licensed UI Skill Packs with W3C DTCG design tokens, motion specs, React templates, CLI, and MCP server.",
+      "url": "https://uikits.tech/",
+      "urlToImage": "https://uikits.tech/opengraph-image?9e2eacae2c667639",
+      "publishedAt": "2026-12-05T05:39:49Z",
+      "content": "CLAUDE.md.cursor/rulesAGENTS.mdmcp.json\r\n$ npx uikits-md@latest add canopy --platform all\r\nPrompt &amp; Agent Studio\r\nGenerate ready-to-paste CLAUDE.md, Cursor .mdc rules, Codex AGENTS.md, and Master… [+77 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "ArtexPot, NebuSec's Open-Source Honeypot Kit, Hacks Autonomous AI Pentest Agents Back Without Prompt Injection",
+      "description": "Seven Docker-hosted decoy targets from NebuSec exploit routine developer habits to land an in-memory implant inside ARTEX's own container, going 33-for-36 on the first six traps and 8-for-8 on the seventh.",
+      "url": "https://lockergnome.com/artexpot-honeypots-hack-ai-pentest-agents-back/",
+      "urlToImage": "https://lockergnome.com/_astro/artexpot-honeypots-hack-ai-pentest-agents-back.ad9jSt4M_Z2hRA2N.jpg",
+      "publishedAt": "2026-12-05T05:16:07Z",
+      "content": "TL;DR\r\nArtexPot turns autonomous offensive tooling against itself by dangling tempting artifacts that run code the moment an AI attacker inspects them. Against stock ARTEX, the fastest compromise too… [+5467 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Weft.zip"
+      },
+      "author": "fotoflo",
+      "title": "Show HN: Weft – A Harness for Creating",
+      "description": "Hey fellow hackers. Weft is a kanban that draws a new GUI for each AI request.I made Weft because I was tired of using 6 CLIs at once, and also couldn't keep track of everything going on in Claude's GUI.Weft will draw a new GUI (or update the existing one) fo…",
+      "url": "https://weft.zip/",
+      "urlToImage": "https://weft.zip/opengraph-image?2b3d013c806d51b7",
+      "publishedAt": "2026-12-05T04:55:09Z",
+      "content": "Stripe checkout\r\nAdd Stripe checkout, then try it on a phone.\r\nBuilt it. Filling the Stripe key from your vault.\r\nvault fill_field STRIPE_SECRET_KEY\r\nPaid with a test card. Here it is on an iPhone.\r\n… [+70 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bspicesim.com"
+      },
+      "author": "zdw",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "description": "Article URL: https://bspicesim.com/\nComments URL: https://news.ycombinator.com/item?id=50770393\nPoints: 4\n# Comments: 0",
+      "url": "https://bspicesim.com/",
+      "urlToImage": "https://bspicesim.com/assets/img/og-home.png",
+      "publishedAt": "2026-12-05T04:52:49Z",
+      "content": "The live view matches Simulate, and Simulate matches ngspice\r\nBetterSPICE has two engines on one core: the live view, which runs while you draw, and Simulate, the full transient, AC, DC and operating… [+1273 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Keystone Replaces Ubiquiti's $799 AI Key and $199 AI Port With Free Local Software for UniFi Protect",
+      "description": "Built by open-source developer seeARMS, the self-hosted tool brings natural-language search, face recognition, and up to ten ONVIF cameras into existing deployments without patching controller files or paying cloud fees.",
+      "url": "https://lockergnome.com/keystone-virtual-ai-key-port-unifi-protect/",
+      "urlToImage": "https://lockergnome.com/_astro/keystone-virtual-ai-key-port-unifi-protect.DtXCi02p_Z1I7HM.jpg",
+      "publishedAt": "2026-12-05T03:37:38Z",
+      "content": "TL;DR\r\nKeystone is an unofficial software emulator that lets UniFi Protect adopt a computer on your network as a virtual AI Key and AI Port. It runs open models locally for plain-English clip lookups… [+5790 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ma.tt"
+      },
+      "author": "Matt",
+      "title": "Public Service Announcement",
+      "description": "TL; DR: I’m on Jane Kim’s California Insurance Commissioner transition team, if you’re a civic-minded Open Source hacker who wants to elevate government design, service, and technology, put your name here and list me as referring you. (I never expected to be …",
+      "url": "https://ma.tt/2026/12/psa/",
+      "urlToImage": "https://i0.wp.com/ma.tt/files/2026/12/janelede-1-scaled-e1796434457320.png?fit=2510%2C1536&quality=80&ssl=1",
+      "publishedAt": "2026-12-05T01:45:33Z",
+      "content": "TL; DR: Im on Jane Kims California Insurance Commissioner transition team, if youre a civic-minded Open Source hacker who wants to elevate government design, service, and technology, put your name he… [+4137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "WSM, a Windows Subsystem for macOS, Puts Safari and Mac Apps Straight on the Windows Taskbar",
+      "description": "An independent open-source runtime hides QEMU, OpenCore, and a Vulkan-backed virtual GPU behind Windows Hypervisor Platform so desktop tinkerers can launch Mac software in under three seconds—menu bar mirroring still pending.",
+      "url": "https://lockergnome.com/wsm-macos-apps-windows-taskbar-subsystem/",
+      "urlToImage": "https://lockergnome.com/_astro/wsm-macos-apps-windows-taskbar-subsystem.BbwqHHag_Z12Btmy.jpg",
+      "publishedAt": "2026-12-05T01:40:40Z",
+      "content": "TL;DR\r\nWSM brings individual macOS apps onto a Windows 10 or 11 desktop with their own taskbar icons, Start menu shortcuts, shared clipboard, and drive mapping through ~/Windows, without trapping you… [+5015 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mjtsai.com"
+      },
+      "author": "dmd",
+      "title": "Comment on Base 3.4 by dmd",
+      "description": "One of my favorite developer tools ever. Worth a look if you ever use SQLite. Better than anything else I've tried, by far.",
+      "url": "https://mjtsai.com/blog/2026/12/04/base-3-4/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:17:00Z",
+      "content": "When you’ve got a table with a foreign key constraint, you can now quickly inspect referenced rows by clicking the arrow button that appears in the data browser[…]\r\nBase is quite forgiving in how it … [+222 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Raw Story"
+      },
+      "author": "David Edwards",
+      "title": "China likely breached FBI as expert fuels hacking tool with Nvidia chips: reports",
+      "description": "U.S. officials said China likely breached FBI and CIA systems, weeks after a cybersecurity expert successfully powered the suspected artificial intelligence hacking tool with the same brand of chips that embattled Nvidia CEO Jensen Huang said had been smuggle…",
+      "url": "https://www.rawstory.com/trump-china-hack/",
+      "urlToImage": "https://www.rawstory.com/media-library/file-photo-nvidia-founder-and-ceo-jensen-huang-signs-autographs-ahead-of-a-meeting-with-the-senate-banking-committee-on-capitol.jpg?id=68766114&width=1200&height=1200&coordinates=832%2C0%2C833%2C0",
+      "publishedAt": "2026-12-05T00:03:51Z",
+      "content": "U.S. officials said China likely breached FBI and CIA systems, weeks after a cybersecurity expert successfully powered the suspected artificial intelligence hacking tool with the same brand of chips … [+3130 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Highgo Software",
+      "title": "IvorySQL 6.0 Released - Based on PostgreSQL 19.0 with new Oracle Compatibility Features and Real-time Query Analytics",
+      "description": "Dear Community,\nWe are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosystem component support, and adds automated CLA …",
+      "url": "https://www.postgresql.org/about/news/ivorysql-60-released-based-on-postgresql-190-with-new-oracle-compatibility-features-and-real-time-query-analytics-3464/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "We are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosyste… [+5569 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Highgo Software",
+      "title": "HOW 2027 Call for Proposals Is Open",
+      "description": "HOW 2027 is accepting proposals for its PostgreSQL and IvorySQL conference through February 18, 2027. HOW 2027 is also listed in the PostgreSQL Events calendar.\nHOW is a community-driven technical conference focused on PostgreSQL, IvorySQL, and related open s…",
+      "url": "https://www.postgresql.org/about/news/how-2027-call-for-proposals-is-open-3465/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "HOW 2027 is accepting proposals for its PostgreSQL and IvorySQL conference through February 18, 2027. HOW 2027 is also listed in the PostgreSQL Events calendar.\r\nHOW is a community-driven technical c… [+921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Planetpeanut.studio"
+      },
+      "author": null,
+      "title": "Hylke Bons: Icon for Ink",
+      "description": "Week 35\n\n \n \n This week's icon is for\n Akash Mondal's project:\n \n\n \nInk:\n \n\n \"Handwriting pad receiver\"\n\n\n Check out all weekly app icons created so far in the gallery\n and follow my icon creation adventures as they happen (including sketches) on\n the Fediver…",
+      "url": "https://planetpeanut.studio/post/2026/12/05/ink",
+      "urlToImage": "https://planetpeanut.studio/assets/img/cover.jpg",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "Week 35\r\nThis week's icon is for\r\n Akash Mondal's project:\r\nInk:\r\n\"Handwriting pad receiver\"\r\nCheck out all weekly app icons created so far in the gallery\r\n and follow my icon creation adventures as … [+303 chars]"
+    }
+  ]
+}

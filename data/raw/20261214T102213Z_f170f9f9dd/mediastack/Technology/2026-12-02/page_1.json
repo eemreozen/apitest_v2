@@ -1,0 +1,82 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 6,
+    "total": 6
+  },
+  "data": [
+    {
+      "author": "Beth Mole",
+      "title": "Iowa scientists back up EPA findings of little-to-no lead from Army detonation",
+      "description": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "source": "arstechnica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-02T21:41:40+00:00"
+    },
+    {
+      "author": "Sarah Perez",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "description": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-02T20:53:33+00:00"
+    },
+    {
+      "author": "Amanda Silberling",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "description": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-02T20:46:53+00:00"
+    },
+    {
+      "author": "Tripp Mickle",
+      "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
+      "description": "In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.",
+      "url": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+      "source": "The New York Times",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-gtc-01-qgpf/02biz-jensen-gtc-01-qgpf-mediumSquareAt3X.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-02T17:50:16+00:00"
+    },
+    {
+      "author": "Kirsten Korosec",
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "description": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-02T14:50:26+00:00"
+    },
+    {
+      "author": null,
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'willful blindness' in Chinese spy scandal",
+      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Technology",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+      "category": "technology",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-02T04:45:43+00:00"
+    }
+  ]
+}

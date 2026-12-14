@@ -1,0 +1,201 @@
+{
+  "status": "ok",
+  "totalResults": 16,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "lew",
+      "title": "Laravel ออกเฟรมเวิร์คเพิ่มภาษา Go และ Rust",
+      "description": "Laravel ออกเฟรมเวิร์คเพิ่มภาษา Go และ Rust\n\n \n Body\r\n\n Laravel เว็บเฟรมเวิร์คยอดนิยมของภาษา PHP เปิดตัวเวอร์ชันภาษา Rust และ Go ออกมาติดๆ กันสองวัน โดยทั้งสองเฟรมเวิร์คไม่ได้แปลงจาก Laravel PHP เดิมมาตรงๆ แต่พยายามสร้างเฟรมเวิร์คใหม่ที่มีรูปแบบการเขียนตรงกับภ…",
+      "url": "https://www.blognone.com/node/152318",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/232143ac-069f-489d-9910-f5a83e3f9558.webp",
+      "publishedAt": "2026-12-05T23:46:39Z",
+      "content": "Laravel PHP Rust Go Laravel PHP Laravel routing, middleware, session, authentication, database model, queue, mail, workflow, testing\r\nTaylor Otwell Laravel AI (type-safe) Go Rust Go , Rust \r\n - Larav… [+18 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "This tool lets you know if your local police department uses Flock cameras",
+      "description": "Free, crowdsourced databases are the best way to spot surveillance cameras in your neighborhood.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186974187",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T14:52:33Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "wallabydesigns",
+      "title": "Show HN: I benchmarked Larust against Laravel Rust (~27x faster)",
+      "description": "Now that Laravel Rust is available, I wanted to see how the two compared. I ran some basic SQLite tests against both, and I’m pretty happy with the results.Read 101 posts (API):\nLarust: ~80,875 req/s \nLaravel Rust: ~3,025 req/sCreate a post:\nLarust: 337 req/s…",
+      "url": "https://github.com/WallabyDesigns/Larust",
+      "urlToImage": "https://repository-images.githubusercontent.com/1331548017/c5167172-c7a3-459a-a557-45eba4b51598",
+      "publishedAt": "2026-12-05T14:48:06Z",
+      "content": "A Laravel-shaped web framework for Rust. Larust gives Laravel developers a\r\nfamiliar application structurerouting, validation, templates, an ORM, and\r\nxr CLI commands, while keeping the underlying ap… [+9168 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "BreachForums leak was copied on handover day in August, not stolen in November",
+      "description": "Ransomnews says the bf.st BreachForums dump was copied on 11 August, not in a November breach, as a new admin took over. Check the file, not the claim. The BreachForums database that a rival forum published on 1 December wasn’t stolen in November. The files s…",
+      "url": "https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2026/12/image-8.png",
+      "publishedAt": "2026-12-05T14:03:53Z",
+      "content": "BreachForums leak was copied on handover day in August, not stolen in November\r\nThe BreachForums database that a rival forum published on 1 December wasn’t stolen in November. The files say it was co… [+8512 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bitdefender.com"
+      },
+      "author": "Graham Cluley",
+      "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
+      "description": "Australian supermarket Woolworths has disclosed that hackers broke into a customer database containing the personal information of up to 14 million members of its Everyday Rewards loyalty scheme.\n\nStolen information includes names, dates of birth, email addre…",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
+      "urlToImage": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/woolworths.jpeg",
+      "publishedAt": "2026-12-05T12:11:20Z",
+      "content": "Australian supermarket Woolworths has disclosed that hackers broke into a customer database containing the personal information of up to 14 million members of its Everyday Rewards loyalty scheme.\r\nSt… [+2238 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The New Republic"
+      },
+      "author": "Parker Molloy",
+      "title": "The Right’s “Liberal Bias” Con Is Alive and Well",
+      "description": "On Tuesday, Vice President JD Vance went to Samford University in Birmingham, Alabama, to give a speech about where Republicans go after a bad midterm, and somewhere in there he got to artificial intelligence—or “S.I.,” the term Trump ordered federal agencies…",
+      "url": "https://newrepublic.com/article/218637/liberal-bias-vance-musk-ai",
+      "urlToImage": "https://images.newrepublic.com/1d12290865db1bb66b1f94a2f52344021e30ad31.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+      "publishedAt": "2026-12-05T11:00:00Z",
+      "content": "In February, Federal Trade Commission Chairman Andrew Ferguson sent Apples then-CEO Tim Cook a warning letter, prompted by reports that Apple News systematically boosts left-wing sources and suppress… [+1298 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "deux-titres",
+      "title": "Show HN: Laravel-go-tenancy – Configurable multitenancy for Laravel Go",
+      "description": "Use domain, subdomain, path, origin, etc... to identify tenant on request. \nEnables separate databases, caches, assets, etc...\nMIT licensed. Check out the GH Pages site above to see if it would be useful for you.\n\nComments URL: https://news.ycombinator.com/it…",
+      "url": "https://martinshaw.github.io/laravel-go-tenancy/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T10:47:06Z",
+      "content": "When a tenant initializes, bootstrappers swap database, cache,\r\n filesystem, queue, and session into the request context. End tears\r\n them down cleanly.\r\nBootstrappers docs"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Sindhu Kannan",
+      "title": "The fingerprint never forgets: A look at how a national fingerprint database is changing crime detection in Tamil Nadu",
+      "description": "In 2016, burglars in Chennai’s Kotturpuram stole gold jewellery, leading to a long investigation. After nearly seven years, NAFIS helped identify a suspect using fingerprints from Keralam. The system has been instrumental in solving 1,433 cases in Tamil Nadu …",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/the-fingerprint-never-forgets-a-look-at-how-a-national-fingerprint-database-is-changing-crime-detection-in-tamil-nadu/articleshow/136477208.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136477371/136477371.jpg",
+      "publishedAt": "2026-12-05T10:32:06Z",
+      "content": "In 2016, burglars stole 450 sovereigns of gold jewellery from a magistrate’s house in Chennai’s Kotturpuram. Nearly seven years later, the National Automated Fingerprint Identification System (NAFIS)… [+2466 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Speakerdeck.com"
+      },
+      "author": "Tatasuro Hisamori",
+      "title": "AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -",
+      "description": "ENGINEERING COMMUNITY / 15 MIN AIが運用する時代の SaaS DB構成考察 ― re:Invent 2026での発表を添えて ― 人間中心の DB Branching AI中心の運用 開発者が操作・管理 安全な試行錯誤 制約の中で自律実行 AIに運用を任せられる DBは、どんな構成か？ AI-NATIVE SAAS DATABASE / re:Invent 2026 01 / 12 01 / EXPERIENCE...",
+      "url": "https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx",
+      "urlToImage": "https://files.speakerdeck.com/presentations/0bf5cf92f24e43ffad6a7ff8f55678f9/slide_0.jpg?41645700",
+      "publishedAt": "2026-12-05T08:10:43Z",
+      "content": "Annual Pro sale · Save $30\r\nShare with private links, password protection, and more control over your work."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "lanyueos",
+      "title": "Show HN: Duckcat – A native desktop SQL client for DuckDB",
+      "description": "Article URL: https://github.com/mengdu/duckcat\nComments URL: https://news.ycombinator.com/item?id=50771157\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/mengdu/duckcat",
+      "urlToImage": "https://opengraph.githubassets.com/69e135f912a40af2a731ca043a7d2b2908bd7a3196199f488faef3fd6e9f451f/mengdu/duckcat",
+      "publishedAt": "2026-12-05T07:27:04Z",
+      "content": "A fast, native desktop SQL client for DuckDB.\r\nBuilt in Go with MyGo and duckdb-go, Duckcat delivers a GPU-rendered native interface for writing SQL, exploring attached databases, and inspecting larg… [+3003 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Now It's Woolworths: Hackers Breach Database Of 14 Million Australian Customer Records",
+      "description": "Now It's Woolworths: Hackers Breach Database Of 14 Million Australian Customer Records\n \nAuthored by AAP via The Epoch Times,\nCybercriminals gained access to a database with about 14 million Australian customer records, in another major blow to supermarket gi…",
+      "url": "https://biztoc.com/x/70d15cd02ab3722e",
+      "urlToImage": "https://cdn.biztoc.com/70d15cd02ab3722e_s.webp",
+      "publishedAt": "2026-12-05T04:05:25Z",
+      "content": "Now It's Woolworths: Hackers Breach Database Of 14 Million Australian Customer Records\r\nAuthored by AAP via The Epoch Times,Cybercriminals gained access to a database with about 14 million Australian… [+142 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "HexaCluster",
+      "title": "pgbadger v13.4 has been released",
+      "description": "Jonkoping, Sweden - December 04, 2026\npgBadger\npgBadger is a PostgreSQL performance analyzer, built for speed with\nfully detailed reports based on your PostgreSQL log files.\npgBadger 13.4 was released today, this is a maintenance release that fixes\nissues and…",
+      "url": "https://www.postgresql.org/about/news/pgbadger-v134-has-been-released-3463/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "Jonkoping, Sweden - December 04, 2026\r\npgBadger\r\npgBadger is a PostgreSQL performance analyzer, built for speed with\r\nfully detailed reports based on your PostgreSQL log files.\r\npgBadger 13.4 was rel… [+4240 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Highgo Software",
+      "title": "IvorySQL 6.0 Released - Based on PostgreSQL 19.0 with new Oracle Compatibility Features and Real-time Query Analytics",
+      "description": "Dear Community,\nWe are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosystem component support, and adds automated CLA …",
+      "url": "https://www.postgresql.org/about/news/ivorysql-60-released-based-on-postgresql-190-with-new-oracle-compatibility-features-and-real-time-query-analytics-3464/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "We are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosyste… [+5569 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Highgo Software",
+      "title": "HOW 2027 Call for Proposals Is Open",
+      "description": "HOW 2027 is accepting proposals for its PostgreSQL and IvorySQL conference through February 18, 2027. HOW 2027 is also listed in the PostgreSQL Events calendar.\nHOW is a community-driven technical conference focused on PostgreSQL, IvorySQL, and related open s…",
+      "url": "https://www.postgresql.org/about/news/how-2027-call-for-proposals-is-open-3465/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "HOW 2027 is accepting proposals for its PostgreSQL and IvorySQL conference through February 18, 2027. HOW 2027 is also listed in the PostgreSQL Events calendar.\r\nHOW is a community-driven technical c… [+921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "HexaCluster",
+      "title": "pg_dbms_job v2.1 released",
+      "description": "Jonkoping, Sweden - December 04, 2026\nPostgreSQL DBMS_JOB compatibility extension\npg_dbms_job is a new PostgreSQL extension to create, manage and use Oracle-style DBMS_JOB scheduled job. The use and behavior is just like with the DBMS_JOB Oracle package.\nRele…",
+      "url": "https://www.postgresql.org/about/news/pg_dbms_job-v21-released-3466/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "Jonkoping, Sweden - December 04, 2026\r\nPostgreSQL DBMS_JOB compatibility extension\r\npg_dbms_job is a new PostgreSQL extension to create, manage and use Oracle-style DBMS_JOB scheduled job. The use an… [+3427 chars]"
+    }
+  ]
+}

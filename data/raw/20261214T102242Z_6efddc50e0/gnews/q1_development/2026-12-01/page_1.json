@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 21,
+  "articles": [
+    {
+      "id": "f9e175df42f04019e8767c9a24a79c95",
+      "title": "There's a lot of open-source robotics data all of a sudden",
+      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "content": "Hugging Face released its semi-annual State of Open Source report on Tuesday, and one nugget of data stood out: robotics data is now the second most popular form of dataset on the platform in 2026, beating out every other category except text generat... [458 chars]",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200",
+      "publishedAt": "2026-12-01T20:50:04Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c4b823a0308c21fd22ea06bd6cdfafe1",
+      "title": "Vectorize AI, Inc. Becomes Hindsight AI, Bringing Its Agent Memory Platform Under a New Name",
+      "description": "The company’s rebrand aligns its identity with Hindsight, its open-source memory layer for AI agents, while preserving the product’s underlying mission and availability.",
+      "content": "The company’s rebrand aligns its identity with Hindsight, its open-source memory layer for AI agents, while preserving the product’s underlying mission and availability.\nBoulder, CO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Vectorize AI, Inc. now operates a... [2926 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/vectorize-ai-inc-becomes-hindsight-ai-bringing-its-agent-memory-platform-under-a-new-name/2481508",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-01T17:35:57Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "86857af5c6b04210ccb9e04e187ee52b",
+      "title": "AI-Assisted Open-Source NVIDIA Driver Aims To Strip Away GPU Software Restrictions, Boosts Tesla V100 Memory Bandwidth By Nearly 27%",
+      "description": "nvdriver is an AI-assisted open-source NVIDIA Linux driver targeting GPU software restrictions and delivering nearly 27% higher Tesla V100 memory bandwidth.",
+      "content": "An ambitious new open-source project is taking aim at NVIDIA's software-enforced GPU restrictions. Dubbed nvdriver, the AI-assisted, reverse-engineered Linux kernel driver promises to unlock previously restricted hardware capabilities, deliver compat... [3041 chars]",
+      "url": "https://wccftech.com/ai-assisted-open-source-nvidia-driver-aims-to-strip-away-gpu-software-restrictions-boosts-tesla-v100-memory-bandwidth-by-nearly-27/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-1920x640.jpg",
+      "publishedAt": "2026-12-01T16:20:28Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a6ec6165da07dc6aac9c24dd2a70b4d5",
+      "title": "Windscribe launches an open-source tool to bypass VPN blocks",
+      "description": "Hydra promises to hide your Windscribe connection behind your own private IP address in minutes, without storing keys or logs on your server",
+      "content": "Windscribe released Hydra, an open-source Linux tool that turns any server with a public IPv4 address into a private VPN entry point\nHydra promises to help bypass aggressive network blocks and keeps your real IP hidden from Windscribe's VPN servers\nI... [4652 chars]",
+      "url": "https://www.techradar.com/vpn/vpn-privacy-security/twice-the-privacy-half-the-roadblocks-windscribe-launches-a-new-open-source-tool-to-bypass-vpn-blocks",
+      "image": "https://cdn.mos.cms.futurecdn.net/8AH8FnX3WpcrsYEzQ3qPLR-1920-80.jpg",
+      "publishedAt": "2026-12-01T16:17:37Z",
+      "lang": "en",
+      "source": {
+        "id": "76684855c5d801b81fd06490668d04fe",
+        "name": "TechRadar",
+        "url": "https://www.techradar.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "fe2d487e988ca0c16b138de28a2aa4c2",
+      "title": "I ditched Gemini's desktop app for its open source rival that does the same job for free",
+      "description": "The same experience, without the subscription",
+      "content": "Google's Gemini desktop app has been a convenient part of my workflow.\nHowever, the more I relied on AI, the more I started questioning why everything needed to happen in the cloud.\nI wanted something that offered greater privacy, more flexibility wi... [6134 chars]",
+      "url": "https://www.androidpolice.com/ditched-geminis-desktop-app-for-its-open-source-rival-that-does-same-job-for-free/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/running-lm-studio-on-mac.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-01T16:00:10Z",
+      "lang": "en",
+      "source": {
+        "id": "3855a489b685d9599a636250ed950d3c",
+        "name": "Android Police",
+        "url": "https://www.androidpolice.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "615f3efadb504c0844c3f000fca4b2cd",
+      "title": "iOS 27.3 Will Let You Buy App Subscriptions for Groups",
+      "description": "Apple is preparing to let App Store users buy app subscriptions for groups of up to 100 people, with new developer tools coming in iOS 27.3.",
+      "content": "Apple is preparing to let App Store users buy app subscriptions for groups of up to 100 people, with new developer tools coming in iOS 27.3.\nAccording to Apple's developer documentation, the feature, called \"Group Purchases,\" lets one person pay for ... [1476 chars]",
+      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-subscriptions-for-groups/",
+      "image": "https://images.macrumors.com/t/on82wv5858RI4ckSlMLJ1hrpSPY=/2250x/article-new/2022/01/iOS-App-Store-General-Feature-Desaturated.jpg",
+      "publishedAt": "2026-12-01T15:22:40Z",
+      "lang": "en",
+      "source": {
+        "id": "10216cb8fabd0accd5eb967c97fc37ab",
+        "name": "MacRumors",
+        "url": "https://www.macrumors.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "332d05e934ef96efde99d9dd7c6040b7",
+      "title": "Algorand adds EVM assets to Pera Wallet and opens Solidity compiler testing",
+      "description": "Pera Wallet adds ERC-20 support and cross-chain swaps, while Algorand opens early testing for a compiler that brings Solidity contracts to its network.",
+      "content": "Algorand announced on December 1 that Pera Wallet can now manage supported ERC-20 tokens alongside Algorand assets. The company also opened early testing for a compiler designed to let developers write smart contracts in Solidity and deploy them on A... [927 chars]",
+      "url": "https://www.cryptobreaking.com/algorand-pera-wallet-evm-solidity/",
+      "image": "https://www.cryptobreaking.com/wp-content/uploads/2026/12/algorand-evm-support.jpg",
+      "publishedAt": "2026-12-01T15:05:26Z",
+      "lang": "en",
+      "source": {
+        "id": "03f4f74aaa0a44ccbb846a1630123293",
+        "name": "Crypto Breaking News",
+        "url": "https://www.cryptobreaking.com",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "87bd3295bb248dda00976ac4523fc41e",
+      "title": "Context Labs to Provide Open-Source Data Infrastructure for Carbon Measures' First In-Country Pilot",
+      "description": "/PRNewswire/ -- Context Labs B.V. (\"Context Labs\"), the AI Data Infrastructure company, today announced it will provide open-source data infrastructure for...",
+      "content": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.\nCAMBRIDGE, Mass., Dec. 1, 2026 /PRNewswire/ -- Context Labs B.V. (\"Context Labs\"), the AI Data Infrastructure company, today announ... [5572 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/context-labs-to-provide-open-source-data-infrastructure-for-carbon-measures-first-in-country-pilot-302954077.html",
+      "image": "https://mmx.prnewswire.com/media/MS2045026/Context-Labs-Image.jpg?id=OA3108319&p=facebook",
+      "publishedAt": "2026-12-01T14:21:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "22d742b435c27077b62a2a39e746dd01",
+      "title": "Safe Bitcoin Fix That Needs No Network Upgrade",
+      "description": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
+      "content": "Fireblocks has released open-source research that it says makes quantum-resistant Bitcoin transactions roughly 20 times cheaper, giving institutional holders a way to shield their coins from a future quantum threat without waiting for a network-wide ... [2359 chars]",
+      "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png",
+      "publishedAt": "2026-12-01T14:01:03Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0b28249442616e58df8e9b501a12b023",
+      "title": "Context Labs to Provide Open-Source Data Infrastructure for Carbon Measures' First In-Country Pilot",
+      "description": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.CAMBRIDGE, Mass., Dec. 1, 2026 /CNW/",
+      "content": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.\nCAMBRIDGE, Mass., Dec. 1, 2026 /CNW/ — Context Labs B.V. (“Context Labs”), the AI Data Infrastructure company, today announced it w... [5826 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/pr-newswire/context-labs-to-provide-open-source-data-infrastructure-for-carbon-measures-first-in-country-pilot/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/context-labs-image.jpg?resize=1200,1200",
+      "publishedAt": "2026-12-01T13:52:57Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    }
+  ]
+}

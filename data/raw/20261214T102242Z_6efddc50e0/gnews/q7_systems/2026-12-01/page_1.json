@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 58,
+  "articles": [
+    {
+      "id": "7e99fe6d068deffb4ec54896c7f365dc",
+      "title": "Amazon invests up to $100 million in AI and robotics labs",
+      "description": "Amazon plans to invest up to $100 million in AI and robotics labs by Lila Sciences to accelerate the discovery of new materials, focusing on sustainability and innovation.",
+      "content": "Amazon is putting up to $100 million into AI and robotics labs with Lila Sciences, all under the banner of Amazon Discovery Labs.\nThe big goal? Inventing new materials to boost tech innovation and help the planet, like making data centers run cleaner... [404 chars]",
+      "url": "https://www.newsbytesapp.com/news/business/amazon-invests-up-to-100-million-in-ai-and-robotics-labs/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_12251796165604.jpg",
+      "publishedAt": "2026-12-01T22:54:25Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "cbf0de0f80033cd5b2ffd40398ed2e3f",
+      "title": "Amazon to invest up to $100 million in AI, robotics labs with Lila Sciences",
+      "description": "Amazon plans to invest up to $100 million in Lila Sciences' AI and robotics labs to develop new materials for data centres, fuels and packaging.",
+      "content": "Amazon.com plans to spend ​up to $100 million on ‌AI and robotics laboratories run ​by startup ⁠Lila Sciences to speed up its search for new materials under ‌a program launched on Tuesday, executives from both ‌companies told Reuters.\nThe program, ‌c... [770 chars]",
+      "url": "https://www.thehindubusinessline.com/news/science/amazon-to-invest-up-to-100-million-in-ai-robotics-labs-to-develop-new-materials/article71766925.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/iloq2y/article71766949.ece/alternates/LANDSCAPE_1200/2026-10-29T212722Z_965372419_RC2LSCAVG552_RTRMADP_3_AMAZON-COM-RESULTS.JPG",
+      "publishedAt": "2026-12-01T22:38:44Z",
+      "lang": "en",
+      "source": {
+        "id": "680f00482cbf9f314921fefd917871d9",
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f9e175df42f04019e8767c9a24a79c95",
+      "title": "There's a lot of open-source robotics data all of a sudden",
+      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "content": "Hugging Face released its semi-annual State of Open Source report on Tuesday, and one nugget of data stood out: robotics data is now the second most popular form of dataset on the platform in 2026, beating out every other category except text generat... [458 chars]",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200",
+      "publishedAt": "2026-12-01T20:50:04Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "616f486bd6356c8ccb758556c7331cc0",
+      "title": "Agility Robotics has a workhorse humanoid robot coming to the market",
+      "description": "BTIG launches coverage of Agility Robotics with a Buy rating and $12 price target, citing Digit v5's 50-lb payload and 20-hour operation.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4677899-agility-robotics-has-a-workhorse-humanoid-robot-coming-to-the-market",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2223715503/image_2223715503.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-01T20:05:53Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8d8291dd83afb39f7438ed1c78232b92",
+      "title": "VC investments in humanoids have doubled from 2025",
+      "description": "Humanoid robotics VC investment more than doubles year over year, while broader robotics funding reaches $11B year to date, Dealroom data shows.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4678297-vc-investments-in-humanoids-have-doubled-from-2025",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2237066700/image_2237066700.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-01T19:47:29Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "dbe464dd1123f62f390c908d8cf77de1",
+      "title": "Apple Releases Firmware Update for Beats 360",
+      "description": "Apple today released new firmware for the Beats 360 over-ear headphones that came out earlier this year.",
+      "content": "Apple today released new firmware for the Beats 360 over-ear headphones that came out earlier this year. The firmware has a 4A306 version number, up from the prior 4A262 firmware.\nWe don't know what's included in the firmware update, but Apple may sh... [639 chars]",
+      "url": "https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306/",
+      "image": "https://images.macrumors.com/t/Hgz4ORJJeybFBTFQGXikhqS8D-o=/1792x/article-new/2026/08/Beats-360-Feature.jpg",
+      "publishedAt": "2026-12-01T19:31:54Z",
+      "lang": "en",
+      "source": {
+        "id": "10216cb8fabd0accd5eb967c97fc37ab",
+        "name": "MacRumors",
+        "url": "https://www.macrumors.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5c361c8c79255b106fe9857a6a070760",
+      "title": "Addverb expands into semiconductor plant robotics as semiconductor demand grows",
+      "description": "Addverb is expanding beyond its core warehouse automation business by developing advanced robotics and targeting semiconductor plants as new customers.",
+      "content": "Addverb, known for automating warehouses, is now branching out into advanced robotics and building tech for semiconductor plants.\nWhile most of its money still comes from warehouse automation, the company sees big opportunities as demand for semicond... [520 chars]",
+      "url": "https://www.newsbytesapp.com/news/business/addverb-expands-into-semiconductor-plant-robotics-as-semiconductor-demand-grows/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_3571796149948.jpg",
+      "publishedAt": "2026-12-01T18:33:31Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "85a80a15cc5b47f5ad5d8613d10ddb5a",
+      "title": "Beyond the warehouse: Addverb bets on advanced robotics and chip plants",
+      "description": "A Noida-based robotics company is protecting its core warehouse business while it builds advanced robotics into a second growth engine and eyes semiconductor plants as new customers.",
+      "content": "India’s robotics industry is drawing fresh attention, with companies pushing into artificial intelligence, advanced robotics and humanoid machines. Addverb is taking a more measured route. Ankur Yadav, Chief Strategy Officer at the Noida-based compan... [3411 chars]",
+      "url": "https://www.indiatoday.in/authors/story/beyond-the-warehouse-addverb-bets-on-advanced-robotics-and-chip-plants-3051390-2026-12-01",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/beyond-the-warehouse-addverb-bets-on-advanced-robotics-and-chip-plants-015322210-16x9_0.png?VersionId=LfN6cRvoX4d2BgxDcoFSkm0iN2vkQUJs",
+      "publishedAt": "2026-12-01T18:18:27Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6b7421f69cbd42059ae7e13f13723c02",
+      "title": "What to know as China tightens export controls on advanced robots",
+      "description": "China has rolled out new export controls for some advanced robots, including four-legged robot dogs, with possible military use, in a move that experts say underscores the growing strategic importance of robotics in national security.",
+      "content": "HONG KONG — China has rolled out new export controls for some advanced robots, including four-legged robot dogs, with possible military use, in a move that experts say underscores the growing strategic importance of robotics in national security.\nThe... [6604 chars]",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/01/what-to-know-as-china-tightens-export-controls-on-advanced-robots-citing-national-security/",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/4KWMKINAFGZDEDR7KH5OWF34UQ.jpg?smart=true&auth=990ae609276cb15838c550ef083f03686d07ea6fcde5314acf87fc5c5cd0ad53&width=1200&height=630",
+      "publishedAt": "2026-12-01T17:49:17Z",
+      "lang": "en",
+      "source": {
+        "id": "1b697445987e8a33f6c82842e17d60d9",
+        "name": "Bnn Bloomberg",
+        "url": "https://www.bnnbloomberg.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "9a91019b4f0886ada2f3d6be308cb6a0",
+      "title": "Construction robotics startup TerraFirma raises $290M at $2.9B valuation to build the world’s largest robotic construction fleet",
+      "description": "TerraFirma is betting the future of construction will be built by robotic excavators, bulldozers, and wheel loaders controlled by operators sitting miles from job sites. Investors are putting another $290 million behind that vision. The Austin, Texas-based construction robotics startup announced on Tuesday that it has raised $290 million in Series B funding at a",
+      "content": "TerraFirma is betting the future of construction will be built by robotic excavators, bulldozers, and wheel loaders controlled by operators sitting miles from job sites. Investors are putting another $290 million behind that vision.\nThe Austin, Texas... [5358 chars]",
+      "url": "https://techstartups.com/2026/12/01/construction-robotics-startup-terrafirma-raises-290m-at-2-9b-valuation-to-build-the-worlds-largest-robotic-construction-fleet/",
+      "image": "https://techstartups.com/wp-content/uploads/2026/07/TerraFirma-960x595.jpg",
+      "publishedAt": "2026-12-01T17:41:20Z",
+      "lang": "en",
+      "source": {
+        "id": "a3b1ce1267ce02959f0b6a7bc018cec4",
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com",
+        "country": "us"
+      }
+    }
+  ]
+}

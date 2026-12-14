@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 23,
+  "articles": [
+    {
+      "id": "9584e36082c0c362401a22512d8d2e74",
+      "title": "SLED: Former Colleton County deputy charged with misconduct in office",
+      "description": "A former Colleton County Sheriff’s Office deputy has been charged with misconduct in office after state investigators alleged he used a law-enforcement database for personal reasons unrelated to his official duties.",
+      "content": "COLLETON COUNTY, S.C. (WCSC) — A former Colleton County Sheriff’s Office deputy has been charged with misconduct in office after state investigators alleged he used a law-enforcement database for personal reasons unrelated to his official duties.\nThe... [1189 chars]",
+      "url": "https://www.live5news.com/2026/12/04/sled-former-colleton-county-deputy-charged-with-misconduct-office/",
+      "image": "https://gray-wcsc-prod.gtv-cdn.com/resizer/v2/G4RB7DCF6ZCOLL5B3IXOIDRJRE.jpg?auth=74b581ac31e6596bcea6d9daee8402e930c40b7ea50d2b9bf400074f9b11e9b4&width=1200&height=600&smart=true",
+      "publishedAt": "2026-12-04T20:49:55Z",
+      "lang": "en",
+      "source": {
+        "id": "e7b4d14003cc89c64a689f1c38723ef5",
+        "name": "Live 5 News WCSC",
+        "url": "https://www.live5news.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f624e532114da92eda8de438014bde63",
+      "title": "NCAA creates new database to help athletes make an informed transfer portal choice",
+      "description": "Determining fair-market value and fit remains an inexact science for college athletes in the rampant transfer portal era. The NCAA is trying to lend a helping hand.",
+      "content": "TJ Horton, a Ball State running back who gobbled up 1,104 all-purpose yards, just entered the transfer portal, according to 247Sports. Now comes the tricky part: Figuring out how those gaudy numbers at Ball State translate elsewhere.\nDetermining fair... [2509 chars]",
+      "url": "https://edition.cnn.com/2026/12/04/sport/ncaa-transfer-portal-database",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/2021-06-12t041615z-1157648989-mt1usatoday16244099-rtrmadp-3-track-field-ncaa-championships.jpg?c=16x9&q=w_800,c_fill",
+      "publishedAt": "2026-12-04T18:00:15Z",
+      "lang": "en",
+      "source": {
+        "id": "26269dbc42635df9af8c24f3cdab8e37",
+        "name": "Cable News Network",
+        "url": "https://edition.cnn.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "edd1564190469f101b13e482d5250abc",
+      "title": "NCAA creates new database to help athletes make an informed transfer portal choice",
+      "description": "By Dana O’Neil, CNN (CNN) — TJ Horton, a Ball State running back who gobbled up 1,104 all-purpose yards, just entered the transfer portal, according",
+      "content": "By Dana O’Neil, CNN\n(CNN) — TJ Horton, a Ball State running back who gobbled up 1,104 all-purpose yards, just entered the transfer portal, according to 247Sports. Now comes the tricky part: Figuring out how those gaudy numbers at Ball State translate... [2537 chars]",
+      "url": "https://krdo.com/sports/cnn-sports/2026/12/04/ncaa-creates-new-database-to-help-athletes-make-an-informed-transfer-portal-choice/",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "publishedAt": "2026-12-04T18:00:15Z",
+      "lang": "en",
+      "source": {
+        "id": "efaafb02d34a4a267f22c3b80bd225c1",
+        "name": "KRDO",
+        "url": "https://krdo.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c83391d33111bfa4936109dc320e1f58",
+      "title": "NCAA creates new database to help athletes make an informed transfer portal choice",
+      "description": "By Dana O’Neil, CNN (CNN) — TJ Horton, a Ball State running back who gobbled up 1,104 all-purpose yards, just entered the transfer portal, according to 247Sports. Now comes the tricky part: Figuring out how those gaudy numbers at Ball State translate elsewhere. Determining fair-market value and fit remains an inexact science for college athletes",
+      "content": "By Dana O’Neil, CNN\n(CNN) — TJ Horton, a Ball State running back who gobbled up 1,104 all-purpose yards, just entered the transfer portal, according to 247Sports. Now comes the tricky part: Figuring out how those gaudy numbers at Ball State translate... [2537 chars]",
+      "url": "https://abc17news.com/sports/cnn-sports/2026/12/04/ncaa-creates-new-database-to-help-athletes-make-an-informed-transfer-portal-choice/",
+      "image": "https://abc17news.b-cdn.net/abc17news.com/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXg5YTJ1bnAwMDBkM2I2dDVjNm41bnhi-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDlhMjh4YTAwNXAyN25zODF6bzJncHo-860x573.jpg",
+      "publishedAt": "2026-12-04T18:00:15Z",
+      "lang": "en",
+      "source": {
+        "id": "d5a02d07558c5563d72576efc406e608",
+        "name": "ABC17News.com",
+        "url": "https://abc17news.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0ffdf1ee62a627ff0d82e4351237bdde",
+      "title": "How AI-Native Data Formats Are Replacing Parquet and Iceberg, According to Experts",
+      "description": "Parquet and Apache Iceberg have long been the go-to options for data lake storage. They excel at providing columnar storage and enabling large-scale analytical queries.",
+      "content": "Parquet and Apache Iceberg have long been the go-to options for data lake storage. They excel at providing columnar storage and enabling large-scale analytical queries. However, they are not well suited to the nature of interaction with AI agents. AI... [9278 chars]",
+      "url": "https://techbullion.com/how-ai-native-data-formats-are-replacing-parquet-and-iceberg-according-to-experts/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/featured-52.jpg",
+      "publishedAt": "2026-12-04T16:43:36Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "f42f19929cf1146b1d2a923d50502580",
+      "title": "Where Kansas football’s Lance Leipold ranks in Big 12 coach salaries",
+      "description": "With the release of USA TODAY's annual database of FBS head coach salaries, where does KU football’s Lance Leipold fits in for the Big 12, and nationally?",
+      "content": "LAWRENCE — Kansas football’s Lance Leipold ranks third among publicly available head coaching salaries in the Big 12 Conference for 2026, according to USA TODAY’s annual salary database.\nThe database, which obtained 127 head coaching pay numbers from... [2088 chars]",
+      "url": "https://www.cjonline.com/story/sports/college/hawk-zone/2026/12/04/kansas-football-lance-leipold-big-12-coach-salaries-rank/93083407007/",
+      "image": "https://www.cjonline.com/gcdn/authoring/authoring-images/2026/09/12/NTCJ/91725764007-20260911-kansas-fball-vs-missouri-en-048.jpg?crop=5183,2916,x0,y0&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-04T15:43:45Z",
+      "lang": "en",
+      "source": {
+        "id": "239ac197106b8caad1009178d28bed13",
+        "name": "Topeka Capital-Journal",
+        "url": "https://www.cjonline.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "722a8bb4062d098d0d275f3907042ea0",
+      "title": "Rayner faces legal challenge over landlord database",
+      "description": "UK’s largest landlord body argues online register puts ‘fundamental right to privacy and personal safety’ at risk",
+      "content": "Labour faces a legal challenge over Angela Rayner’s plans to publish landlords’ personal details online, days before the database is set to be introduced.\nThe Ministry of Housing plans to roll out its Private Rented Sector (PRS) register to improve t... [3505 chars]",
+      "url": "https://www.telegraph.co.uk/money/property/buy-to-let/rayner-faces-legal-challenge-over-landlord-database/",
+      "image": "https://www.telegraph.co.uk/content/dam/money/2026/12/04/TELEMMGLPICT000513994916_17963916857080_trans_NvBQzQNjv4Bq7g3BlB9L7t8qGwHOWTOWKrIHJiEponlWvQVD8CVJhbo.jpeg?impolicy=OG-Standard",
+      "publishedAt": "2026-12-04T14:19:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bff0cd3b8c64dceaada8841bea814f65",
+        "name": "The Telegraph",
+        "url": "https://www.telegraph.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "f0b9f68321dfbd02b8ec957d6b7964e0",
+      "title": "Montreal CMA: Supply Growth Accelerates as Buyers Take a Cautious Approach",
+      "description": "L’ÎLE-DES-SŒURS, Quebec, Dec. 04, 2026 (GLOBE NEWSWIRE) -- The Quebec Professional Association of Real Estate Brokers (QPAREB) has just released its residential real estate market statistics for the month of November 2026. The most recent market statistics for the Montreal Census Metropolitan Area (CMA) are based on the real estate brokers’ Centris provincial database.",
+      "content": "L’ÎLE-DES-SŒURS, Quebec, Dec. 04, 2026 (GLOBE NEWSWIRE) -- The Quebec Professional Association of Real Estate Brokers (QPAREB) has just released its residential real estate market statistics for the month of November 2026. The most recent market stat... [5556 chars]",
+      "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/globenewswire/montreal-cma-supply-growth-accelerates-as-buyers-take-a-cautious-approach/2483857",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1336963.jpg",
+      "publishedAt": "2026-12-04T14:05:23Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "5b9cddd825430e483d252e072c442c58",
+      "title": "India Gets National Database of Skill Trainers: What is Skill Instructor Registry And How it Benefits Skill Trainers",
+      "description": "Presently, information about trainers working with Industrial Training Institutes (ITIs), training institutions and various skill development programmes is spread across multiple schemes and databases. This fragmentation often makes it difficult for institutions and government agencies to identify and access qualified professionals when required. The new registry seeks to address this gap by bringing trainer-related information onto a unified digital platform.",
+      "content": "42\nIn a major push to strengthen India’s skill development ecosystem, Union Minister Jayant Chaudhary on Friday launched the Skill Instructor Registry (SIR), a national digital platform designed to bring trainers and instructors from across the count... [3494 chars]",
+      "url": "https://www.newsx.com/india/india-gets-national-database-of-skill-trainers-what-is-skill-instructor-registry-and-how-it-benefits-skill-trainers-297010/",
+      "image": "https://www.newsx.com/wp-content/uploads/2026/12/skill-instructor-registry.jpg",
+      "publishedAt": "2026-12-04T12:53:06Z",
+      "lang": "en",
+      "source": {
+        "id": "90a6e6fbc82cfa821ac49fdb5c404789",
+        "name": "NewsX",
+        "url": "https://www.newsx.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e36173f0020835ec374550cb28e1320c",
+      "title": "Sunday Times Parent Power Guide 2027 lists schools in Tonbridge, Sevenoaks and Dartford among best in UK",
+      "description": "Five Kent schools have been named among the best in the UK following the publication of a database of more than 2,000 schools.",
+      "content": "Five Kent schools have been named among the best in the UK.\nThe Sunday Times Parent Power Guide 2027 has revealed schools in Tonbridge, Sevenoaks and Dartford are among the top 10 in their category for the south east.\nThree Kent schools have ranked a... [2162 chars]",
+      "url": "https://www.kentonline.co.uk/kent/news/kent-schools-named-among-best-in-country-in-sunday-times-gui-348114/",
+      "image": "https://www.kentonline.co.uk/_media/img/M8K16536F7EIA0BF8CYM.jpg",
+      "publishedAt": "2026-12-04T10:18:56Z",
+      "lang": "en",
+      "source": {
+        "id": "bd5334f11d6df8539ffad4ffc70e3f89",
+        "name": "Kent Online",
+        "url": "https://www.kentonline.co.uk",
+        "country": "gb"
+      }
+    }
+  ]
+}

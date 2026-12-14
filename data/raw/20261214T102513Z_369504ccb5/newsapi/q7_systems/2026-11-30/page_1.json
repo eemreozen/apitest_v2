@@ -1,0 +1,955 @@
+{
+  "status": "ok",
+  "totalResults": 73,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "moshe weitzman",
+      "title": "The dr console application accepts a kernel.class context value",
+      "description": "Change record status: \r\nPublished\r\nProject: \r\nDrupal core\r\nIntroduced in branch: \r\n12.1.x\r\nIntroduced in version: \r\n12.1.0\r\nIssue links: \r\nhttps://www.drupal.org/node/3638095\r\nDescription: \r\n\\Drupal\\Core\\Command\\DrupalApplication reads a new optional kernel.c…",
+      "url": "https://www.drupal.org/node/3638156",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T23:46:31Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Samsung Prepares To Enter Humanoid Robot Race, Raising Stakes For China's Unitree",
+      "description": "Samsung Prepares To Enter Humanoid Robot Race, Raising Stakes For China's Unitree\n \nSamsung Electronics is preparing to enter the humanoid robotics market, with its first model set to debut at the Consumer Electronics Show in Las Vegas in January. The move co…",
+      "url": "https://biztoc.com/x/d11b9536dc12986f",
+      "urlToImage": "https://cdn.biztoc.com/d11b9536dc12986f_s.webp",
+      "publishedAt": "2026-11-30T23:44:12Z",
+      "content": "Samsung Prepares To Enter Humanoid Robot Race, Raising Stakes For China's Unitree\r\nSamsung Electronics is preparing to enter the humanoid robotics market, with its first model set to debut at the Con… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": null,
+      "title": "OpenMouse Open-Source Mouse and Keyboard Utility Gets Standalone Desktop App",
+      "description": "OpenMouse, the open-source, browser-based mouse and keyboard configuration utility that came about in August, has officially launched as a standalone desktop app, officially giving users the choice between opening a Chromium browser to configure their periphe…",
+      "url": "https://www.techpowerup.com/355346/openmouse-open-source-mouse-and-keyboard-utility-gets-standalone-desktop-app",
+      "urlToImage": "https://www.techpowerup.com/img/6vpF1FMgoDoYk8rd.jpg",
+      "publishedAt": "2026-11-30T23:22:43Z",
+      "content": "OpenMouse, the open-source, browser-based mouse and keyboard configuration utility that came about in August, has officially launched as a standalone desktop app, officially giving users the choice b… [+764 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sinocism.com"
+      },
+      "author": "Bill Bishop",
+      "title": "Kim Jong Un to make state visit to PRC; Stock market rescue underway; Robotics export controls; US warns on PRC business environment",
+      "description": "There has been no announced November Politburo meeting. Skipping a mention of the November meeting is not unprecedented; there were no announced November 2022 or 2024 meetings. We should hear from the Politburo in the next week or so, as they usually meet in …",
+      "url": "https://sinocism.com/p/kim-jong-un-to-make-state-visit-to",
+      "urlToImage": "https://substack-post-media.s3.amazonaws.com/public/images/66b196cf-afe8-4696-acee-5aed35281cd3_2962x1684.png",
+      "publishedAt": "2026-11-30T23:16:51Z",
+      "content": "There has been no announced November Politburo meeting. Skipping a mention of the November meeting is not unprecedented; there were no announced November 2022 or 2024 meetings. We should hear from th… [+1222 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": null,
+      "title": "AI-Assisted Open-Source NVIDIA Driver Boosts Linux GPU Performance by Up To 23%",
+      "description": "A new open-source NVIDIA driver has been published for Linux, and it's making some impressive performance claims. Nvdriver, which the developer describes as a \"clean-room, open-source, Rust Linux kernel driver,\" designed to be a drop-in replacement for the NV…",
+      "url": "https://www.techpowerup.com/355342/ai-assisted-open-source-nvidia-driver-boosts-linux-gpu-performance-by-up-to-23",
+      "urlToImage": "https://www.techpowerup.com/img/vUSWxFrNioErYylp.jpg",
+      "publishedAt": "2026-11-30T23:06:19Z",
+      "content": "A new open-source NVIDIA driver has been published for Linux, and it's making some impressive performance claims. Nvdriver, which the developer describes as a \"clean-room, open-source, Rust Linux ker… [+1126 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "Kodamo EssenceFM 8.0b Adds A More Characterful FM Engine, New Effects",
+      "description": "Kodamo's free EssenceFM 8.0b firmware update revises the FM engine, adds a steeper filter and four effects, improves modulation and expands MIDI synchronization for the built-in sequencer.… Read More Kodamo EssenceFM 8.0b Adds A More Characterful FM Engine, N…",
+      "url": "https://www.synthtopia.com/content/2026/11/30/kodamo-essencefm-8-0b-firmware-update/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/11/kodamo-essencefm-firmware-8-0b.webp",
+      "publishedAt": "2026-11-30T22:31:26Z",
+      "content": "Kodamo has released firmware 8.0b for its EssenceFM synthesizer, a substantial update that changes the instrument’s FM sound engine, adds new effects and improves several performance and editing feat… [+1621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": "B1G_Mac",
+      "title": "XTEINK X4 Pro 4.3\" Magnetic Pocket eReader w/ Front Light $84 + Free S&H",
+      "description": "https://www.xteink.com/products/x...et-ereader \n \nAlternatively available from Amazon exclusively for Prime members for $87 [amazon.com].[LIST][*]*Unlocked Firmware Freedom:* A pure developer...",
+      "url": "https://slickdeals.net/f/20437971-xteink-x4-pro-4-3-pocket-magsafe-ereader-w-front-light-84",
+      "urlToImage": "https://slickdeals.net/attachment/7/9/1/8/3/5/450x450/22686792.thumb",
+      "publishedAt": "2026-11-30T22:16:11Z",
+      "content": "I got it for $68 on Tik Tok. It's pretty snappy and works well once you install a custom firmware (I used CrossInk https://github.com/uxjulia/CrossInk).The \"pogo\" connector is a joke. The magnet is s… [+1046 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "description": "US companies like Tesla still depend heavily on China&rsquo;s robotics supply chain.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186917851",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T22:12:51Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "nabiscoman",
+      "title": "Colorizing Icons in 6.10",
+      "description": "Hello,\n\nI've just recently gotten a PB ink color 3, and am trying to add some color to the icons (thanks much to all the people who have done this in earlier versions of the firmware).\n\nBased on what I can see, 6.10 on an ink color is somewhat different in th…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=bd0a1b8e98ac9d2f0454f612bca3d498&p=4625833#post4625833",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T21:37:32Z",
+      "content": "Hello,I've just recently gotten a PB ink color 3, and am trying to add some color to the icons (thanks much to all the people who have done this in earlier versions of the firmware).\r\nBased on what I… [+528 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "blobcatz",
+      "title": "NickelDrop - send books and links to your Kobo from anywhere",
+      "description": "Hey everyone, I want to show off a thing I made for myself. Previously I used the LocalSend plugin for KOReader, but I didn't like having to start KOReader just to send a book to my Kobo, or both devices having to be on the same network. :coffeebreak:\n\n*Nicke…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=aa73ab33a28cf41bf4413da13de5839d&p=4625830#post4625830",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T21:32:06Z",
+      "content": "Hey everyone, I want to show off a thing I made for myself. Previously I used the LocalSend plugin for KOReader, but I didn't like having to start KOReader just to send a book to my Kobo, or both dev… [+1392 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Attackmagazine.com"
+      },
+      "author": "ericadmin",
+      "title": "Not Afraid To Brick: How Serum Ended Up Running On A Cheap Chinese Synth",
+      "description": "<!-- wp:paragraph {\"className\":\"wp-block-paragraph\"} -->\nM-VAVE’s open-source FM-1 is the hardware story of the year, with even Steve Duda of Xfer Records porting Serum to the cheap-as-chips FM synth. Here’s how this craziness happened.\n<!-- /wp:paragraph -->…",
+      "url": "https://www.attackmagazine.com/features/long-read/not-afraid-to-brick-how-serum-ended-up-running-on-a-cheap-chinese-synth/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T21:29:01Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Usb2shell.com"
+      },
+      "author": "matanyall",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "description": "A malicious USB device can make the Linux kernel run a command of its choice as root. Nobody needs to log in, mount anything or click anything.",
+      "url": "https://usb2shell.com/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T21:26:04Z",
+      "content": "TL;DR\r\n<ul><li>CVE-2026-98232 is a stack out-of-bounds bug in the Linux SCSI core (scsi_cdl_enable()). It is reached while the kernel automatically scans a newly connected USB storage device.</li><li… [+5612 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Viral Gandhi Zscaler",
+      "title": "ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase",
+      "description": "IntroductionThe internet of things (IOT) and operational technology (OT) attack surface isn’t diminishing, it’s accelerating in lockstep with adoption. Compounding this growth, AI-assisted vulnerability research is helping attackers find and weaponize flaws i…",
+      "url": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/ot_iot_blogheader_700x467px_02.jpg",
+      "publishedAt": "2026-11-30T21:14:46Z",
+      "content": "Zscaler secures IoT and OT environments through a cloud-native, AI-driven Zero Trust architecture delivered as part of the Zero Trust Branch\r\n. Rather than extending the corporate network to every si… [+2184 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'clk-fixes-for-linus-v7.4' of git://git.kernel.org/pub/scm/linux/kernel/git/clk/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=19cc08c1a6a650f8e54c0461ff198be6448f425d",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T21:12:04Z",
+      "content": "Pull clk fixes from Brian Masney:\n \"Qualcomm Glymur GCC:\n\n - Use collapse voting for PCIe and PCIe PHY power domains shared with\n other masters, including domains enabled by boot firmware\n\n - Retain … [+830 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Jon Martindale",
+      "title": "Game-Stuttering Problem Traced to Gigabyte GPU's RGB Lighting Controls",
+      "description": "Gigabyte has reportedly fired the team responsible for this weird bug.\nA Gigabyte GPU owner has traced in-game stuttering to the GPU's RGB lighting microcontroller. Due to a conflict with the Nvidia driver, every time the lighting changed, game performance gl…",
+      "url": "https://uk.pcmag.com/graphics-cards/168803/game-stuttering-problem-traced-to-gigabyte-gpus-rgb-lighting-controls",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/g/game-stutt/game-stuttering-problem-traced-to-gigabyte-gpus-rgb-lighting_bvzr.jpg",
+      "publishedAt": "2026-11-30T20:17:42Z",
+      "content": "A Gigabyte GPU owner has traced in-game stuttering to the GPU's RGB lighting microcontroller. Due to a conflict with the Nvidia driver, every time the lighting changed, game performance glitched. The… [+1768 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "YouTube"
+      },
+      "author": "andrewstuart",
+      "title": "Show HN: Color TV from almost any microcontroller [video]",
+      "description": "Article URL: https://www.youtube.com/watch?v=D9kGSuBCQdQ\nComments URL: https://news.ycombinator.com/item?id=50705293\nPoints: 1\n# Comments: 0",
+      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DD9kGSuBCQdQ",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T19:57:11Z",
+      "content": "Your browser isnt supported anymore. Update it to get the best YouTube experience and our latest features. Learn more\r\nRemind me later"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "New Galaxy A35 update brings November 2026 security patch",
+      "description": "Samsung has released a new software update for the Galaxy A35. It brings the November 2026 security patch, which addresses 179 vulnerabilities present in the previous firmware, making the phone more secure than before. The brand seems to be rolling out the up…",
+      "url": "https://www.sammobile.com/news/new-galaxy-a35-update-brings-november-2026-security-patch/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2024/05/Galaxy-A35-back-design.jpg",
+      "publishedAt": "2026-11-30T19:28:28Z",
+      "content": "Samsung has released a new software update for the Galaxy A35. It brings the November 2026 security patch, which addresses 179 vulnerabilities present in the previous firmware, making the phone more … [+751 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Vicbona",
+      "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+      "description": "Hi HN. I've been building Cubebot for the past few months and wanted to share it here. It's open source (Apache-2.0) and self-hosted. The idea is simple: instead of an AI chat that forgets everything when you close the tab, you get a team of agents that live …",
+      "url": "https://github.com/vicotrbb/cubebot",
+      "urlToImage": "https://repository-images.githubusercontent.com/1433538793/15b2194d-96c0-4dc5-803b-90d84cab2c40",
+      "publishedAt": "2026-11-30T19:19:16Z",
+      "content": "Persistent AI agents on infrastructure you control.\r\nCubebot is a self-hosted platform for a team of AI agents that live with you. Each agent has its own name, memory, workspace and computer. You wor… [+6998 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Serve Robotics Targets 2027 Deployments With Expanded Nvidia Deal",
+      "description": "Serve Robotics shares rise after expanding its Nvidia collaboration to improve autonomous vehicle connectivity.",
+      "url": "https://biztoc.com/x/9d9c1345cf4f77e6",
+      "urlToImage": "https://cdn.biztoc.com/9d9c1345cf4f77e6_s.webp",
+      "publishedAt": "2026-11-30T19:11:25Z",
+      "content": "Serve Robotics shares rise after expanding its Nvidia collaboration to improve autonomous vehicle connectivity.\r\nThis story appeared on benzinga.com, 2026-11-30 18:56:06."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "LinnStrument App Brings Expressive Instrument To iOS, Mac",
+      "description": "Developer Geert Bevin introduces a new LinnStrument app with a touch-focused interface, alongside firmware 2.4.0 and expanded open-source tools for customizing and developing the expressive MIDI controller.… Read More LinnStrument App Brings Expressive Instru…",
+      "url": "https://www.synthtopia.com/content/2026/11/30/linnstrument-app-brings-expressive-instrument-to-ios-mac/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/11/linnstrument-app.jpg",
+      "publishedAt": "2026-11-30T18:16:06Z",
+      "content": "Developer Geert Bevin let us know about a new LinnStrument app for iOS &amp; macOS that brings the expressive MIDI instrument’s firmware to a touch-focused software interface.\r\nThe app runs the same … [+1846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Glary Utilities Pro 6.51.0.55",
+      "description": "Description: Glary Utilities is the number-one all-in-one utility for cleaning and maintaining your PC. It includes more than 20 tools to maximize your computer's performance. One-click MaintenanceOne-click maintenance Integrates frequently used functions tog…",
+      "url": "https://post.rlsbb.cc/glary-utilities-pro-6-51-0-55/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T18:11:31Z",
+      "content": "Description: Glary Utilities is the number-one all-in-one utility for cleaning and maintaining your PC. It includes more than 20 tools to maximize your computer's performance. \r\nOne-click Maintenance… [+2226 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "H&R Block Tax Software Deluxe + State 2026 for Windows/Mac [Online Code] for $39",
+      "description": "Expires December 17, 2125 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nSimplify Your Federal and State Returns with Expert-Backed Guidance\r\n\nThe 2026 tax season is approaching! Make filing easier with H&R Block…",
+      "url": "https://deals.androidguys.com/sales/h-r-block-tax-software-deluxe-state-2026-for-windows-mac-online-code?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp0.stackassets.com/21bdd6c5c93ab2baf3e5c64766fc6fd13a7c1501/store/382d0da11b7e78576b2fe4b01177023b74c15196277c6cf6a11c5aacb53c/sale_330641_primary_image.jpg",
+      "publishedAt": "2026-11-30T18:00:00Z",
+      "content": "The 2026 tax season is approaching! Make filing easier with H&amp;R Block.\r\nH&amp;R Block Deluxe Tax Software is designed to help tax filers make the most of their deductions on homes and investments… [+2921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "H&R Block Tax Software Deluxe + State 2026 for Windows/Mac [Online Code] for $39",
+      "description": "Expires December 17, 2125 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nSimplify Your Federal and State Returns with Expert-Backed Guidance\r\n\nThe 2026 tax season is approaching! Make filing easier with H&R Block…",
+      "url": "https://store.boingboing.net/sales/h-r-block-tax-software-deluxe-state-2026-for-windows-mac-online-code?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp0.stackassets.com/21bdd6c5c93ab2baf3e5c64766fc6fd13a7c1501/store/382d0da11b7e78576b2fe4b01177023b74c15196277c6cf6a11c5aacb53c/sale_330641_primary_image.jpg",
+      "publishedAt": "2026-11-30T18:00:00Z",
+      "content": "The 2026 tax season is approaching! Make filing easier with H&amp;R Block.\r\nH&amp;R Block Deluxe Tax Software is designed to help tax filers make the most of their deductions on homes and investments… [+2921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "H&R Block Tax Software Deluxe + State 2026 for Windows/Mac [Online Code] for $39",
+      "description": "Expires December 17, 2125 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nSimplify Your Federal and State Returns with Expert-Backed Guidance\r\n\nThe 2026 tax season is approaching! Make filing easier with H&R Block…",
+      "url": "https://deals.geekdad.com/sales/h-r-block-tax-software-deluxe-state-2026-for-windows-mac-online-code?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp0.stackassets.com/21bdd6c5c93ab2baf3e5c64766fc6fd13a7c1501/store/382d0da11b7e78576b2fe4b01177023b74c15196277c6cf6a11c5aacb53c/sale_330641_primary_image.jpg",
+      "publishedAt": "2026-11-30T18:00:00Z",
+      "content": "The 2026 tax season is approaching! Make filing easier with H&amp;R Block.\r\nH&amp;R Block Deluxe Tax Software is designed to help tax filers make the most of their deductions on homes and investments… [+2921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "H&R Block Tax Software Deluxe + State 2026 for Windows/Mac [Online Code] for $39",
+      "description": "Expires December 17, 2125 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nSimplify Your Federal and State Returns with Expert-Backed Guidance\r\n\nThe 2026 tax season is approaching! Make filing easier with H&R Block…",
+      "url": "https://deals.cultofmac.com/sales/h-r-block-tax-software-deluxe-state-2026-for-windows-mac-online-code?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp0.stackassets.com/21bdd6c5c93ab2baf3e5c64766fc6fd13a7c1501/store/382d0da11b7e78576b2fe4b01177023b74c15196277c6cf6a11c5aacb53c/sale_330641_primary_image.jpg",
+      "publishedAt": "2026-11-30T18:00:00Z",
+      "content": "The 2026 tax season is approaching! Make filing easier with H&amp;R Block.\r\nH&amp;R Block Deluxe Tax Software is designed to help tax filers make the most of their deductions on homes and investments… [+2921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "H&R Block Tax Software Deluxe + State 2026 for Windows/Mac [Online Code] for $39",
+      "description": "Expires December 17, 2125 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nSimplify Your Federal and State Returns with Expert-Backed Guidance\r\n\nThe 2026 tax season is approaching! Make filing easier with H&R Block…",
+      "url": "https://deals.slashdot.org/sales/h-r-block-tax-software-deluxe-state-2026-for-windows-mac-online-code?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp0.stackassets.com/21bdd6c5c93ab2baf3e5c64766fc6fd13a7c1501/store/382d0da11b7e78576b2fe4b01177023b74c15196277c6cf6a11c5aacb53c/sale_330641_primary_image.jpg",
+      "publishedAt": "2026-11-30T18:00:00Z",
+      "content": "The 2026 tax season is approaching! Make filing easier with H&amp;R Block.\r\nH&amp;R Block Deluxe Tax Software is designed to help tax filers make the most of their deductions on homes and investments… [+2921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechSpot"
+      },
+      "author": null,
+      "title": "H&R Block Tax Software Deluxe + State 2026 for Windows/Mac [Online Code] for $39",
+      "description": "Expires December 17, 2125 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nSimplify Your Federal and State Returns with Expert-Backed Guidance\r\n\nThe 2026 tax season is approaching! Make filing easier with H&R Block…",
+      "url": "https://store.techspot.com/sales/h-r-block-tax-software-deluxe-state-2026-for-windows-mac-online-code?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=techspot",
+      "urlToImage": "https://cdnp0.stackassets.com/21bdd6c5c93ab2baf3e5c64766fc6fd13a7c1501/store/382d0da11b7e78576b2fe4b01177023b74c15196277c6cf6a11c5aacb53c/sale_330641_primary_image.jpg",
+      "publishedAt": "2026-11-30T18:00:00Z",
+      "content": "The 2026 tax season is approaching! Make filing easier with H&amp;R Block.\r\nH&amp;R Block Deluxe Tax Software is designed to help tax filers make the most of their deductions on homes and investments… [+2921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "H&R Block Tax Software Deluxe + State 2026 for Windows/Mac [Online Code] for $39",
+      "description": "Expires December 17, 2125 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nSimplify Your Federal and State Returns with Expert-Backed Guidance\r\n\nThe 2026 tax season is approaching! Make filing easier with H&R Block…",
+      "url": "https://deals.androidauthority.com/sales/h-r-block-tax-software-deluxe-state-2026-for-windows-mac-online-code?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp0.stackassets.com/21bdd6c5c93ab2baf3e5c64766fc6fd13a7c1501/store/382d0da11b7e78576b2fe4b01177023b74c15196277c6cf6a11c5aacb53c/sale_330641_primary_image.jpg",
+      "publishedAt": "2026-11-30T18:00:00Z",
+      "content": "The 2026 tax season is approaching! Make filing easier with H&amp;R Block.\r\nH&amp;R Block Deluxe Tax Software is designed to help tax filers make the most of their deductions on homes and investments… [+2921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Logisticsviewpoints.com"
+      },
+      "author": "Angeline Fernandes",
+      "title": "Exotec and First Supply: How a 5PM Cutoff Became a Competitive Weapon",
+      "description": "Ask a plumbing contractor what matters most and the answer is rarely “robotics.” It is whether the parts show up tomorrow morning so the crew can finish the job. That simple expectation sits at the center of one of the more instructive warehouse automation st…",
+      "url": "https://logisticsviewpoints.com/2026/11/30/exotec-and-first-supply-how-a-5pm-cutoff-became-a-competitive-weapon/",
+      "urlToImage": "https://logisticsviewpoints.com/wp-content/uploads/2026/11/image-6.gif",
+      "publishedAt": "2026-11-30T17:52:45Z",
+      "content": "Ask a plumbing contractor what matters most and the answer is rarely “robotics.” It is whether the parts show up tomorrow morning so the crew can finish the job. That simple expectation sits at the c… [+4921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Logisticsviewpoints.com"
+      },
+      "author": "Angeline Fernandes",
+      "title": "Amazon, DHL and Locus Robotics: Robotic Picking Is Approaching a Turning Point",
+      "description": "For two decades, warehouse automation has been very good at moving things and much less good at grabbing them. Conveyors, shuttles, AS/RS grids and mobile robots can carry a tote across a building in seconds. But at the end of that journey there is usually a …",
+      "url": "https://logisticsviewpoints.com/2026/11/30/amazon-dhl-and-locus-robotics-robotic-picking-is-approaching-a-turning-point/",
+      "urlToImage": "https://logisticsviewpoints.com/wp-content/uploads/2026/11/image-5.gif",
+      "publishedAt": "2026-11-30T17:50:56Z",
+      "content": "For two decades, warehouse automation has been very good at moving things and much less good at grabbing them. Conveyors, shuttles, AS/RS grids and mobile robots can carry a tote across a building in… [+5579 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Smartthings.com"
+      },
+      "author": null,
+      "title": "Aeotec Smart Home Hub 2, Aeotec Smart Home Hub, ThingsOne Smart Home Hub, SmartThings Hub 2018 (v3), and SmartThings Hub 2015 (v2) Firmware Update",
+      "description": "THIS IS A SCHEDULED EVENT Nov 30, 18:00 UTC  -  Dec 5, 02:00 UTC Nov 30, 17:06 UTC Scheduled - Hub firmware version 0.63.7 will be released to the following Hub models starting Monday, 30-November-2026:- Samsung SmartThings Hub 2015 (Hub v2)- Samsung SmartThi…",
+      "url": "https://status.smartthings.com/incidents/7rkyhp3b5b9k",
+      "urlToImage": "https://dka575ofm4ao0.cloudfront.net/assets/logos/favicon-2b86ed00cfa6258307d4a3d0c482fd733c7973f82de213143b24fc062c540367.png",
+      "publishedAt": "2026-11-30T17:20:37Z",
+      "content": "Subscribe to updates for Aeotec Smart Home Hub 2, Aeotec Smart Home Hub, ThingsOne Smart Home Hub, SmartThings Hub 2018 (v3), and SmartThings Hub 2015 (v2) Firmware Update via email and/or text messa… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=95c201c4d3b78d2a1f273f40b13106a566de6272",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T17:20:10Z",
+      "content": "Pull virtio fixes from Michael Tsirkin:\n \"Just a bunch of small fixes all over the place. Nothing stands out\n much.\n\n A new test in tools - given we had a bunch of issues around logging\n discovered r… [+1086 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Root"
+      },
+      "author": "Angela Wilson",
+      "title": "The Woman Behind ‘AI Emma’ Breaks Her Silence",
+      "description": "If you haven’t been living under a rock, chances are you’ve seen AI Emma on your timelines—or even spoken to the hyper-realistic Black avatar yourself. Now, the real Black woman behind the viral sensation is breaking her silence to answer the internet’s most …",
+      "url": "https://www.theroot.com/the-woman-behind-ai-emma-breaks-her-silence-2000137639",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T16:03:33Z",
+      "content": "If you haven’t been living under a rock, chances are youve seen AI Emma on your timelinesor even spoken to the hyper-realistic Black avatar yourself. Now, the real Black woman behind the viral sensat… [+4784 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ubergizmo"
+      },
+      "author": "Paulo Montenegro",
+      "title": "Android Apps Are Back On Windows 11 26H2 Thanks To This Simple Free Tool",
+      "description": "Windows 11 26H2 has gained a free, unofficial method for running Android applications natively on a PC. Known as WSA-Next, this independent open-source project created by developer Marek Wesołowski brings Android 15 and the Google Play Store to Microsoft’s de…",
+      "url": "https://www.ubergizmo.com/2026/11/android-apps-windows-11/",
+      "urlToImage": "https://i0.wp.com/cdnbunny.ubergizmo.com/wp-content/uploads/2026/11/Windows-11-Android-15.jpg",
+      "publishedAt": "2026-11-30T16:00:34Z",
+      "content": "Windows 11 26H2 has gained a free, unofficial method for running Android applications natively on a PC. Known as WSA-Next, this independent open-source project created by developer Marek Wesoowski br… [+2035 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ubergizmo"
+      },
+      "author": "Paulo Montenegro",
+      "title": "Forgot The Movie Name? Lenovo’s New Portable Display Finds It From One Scene",
+      "description": "Lenovo has officially introduced the Lecoo AI Portable Smart Display, a versatile 24.5-inch portable screen equipped with a built-in battery and HDMI input. The device is designed to function as an external second monitor for a laptop during work hours and op…",
+      "url": "https://www.ubergizmo.com/2026/11/lenovos-new-portable-display/",
+      "urlToImage": "https://i0.wp.com/cdnbunny.ubergizmo.com/wp-content/uploads/2026/11/lenovo-lecoo-ai-smart-display-featured.jpg",
+      "publishedAt": "2026-11-30T16:00:06Z",
+      "content": "Lenovo has officially introduced the Lecoo AI Portable Smart Display, a versatile 24.5-inch portable screen equipped with a built-in battery and HDMI input. The device is designed to function as an e… [+2016 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TelecomTV"
+      },
+      "author": "TelecomTV Staff",
+      "title": "What’s up with… Ericsson, Telekom Malaysia, Verizon",
+      "description": "Differentiated connectivity offerings up 34% in past 6 monthsTelekom Malaysia strikes robotics partnershipVerizon eyes $6bn deal for FiberCo Fidium",
+      "url": "https://www.telecomtv.com/content/5g/what-s-up-with-ericsson-telekom-malaysia-verizon-56788/",
+      "urlToImage": "https://assets.telecomtv.com/assets/telecomtv/ericsson-mobility-report-november-2026-23627.jpeg?w=1280",
+      "publishedAt": "2026-11-30T15:42:38Z",
+      "content": "In today’s industry news roundup: Ericsson’s latest mobility report reveals operators are increasingly launching differentiated connectivity packages to monetise 5G; Telekom Malaysia partners with Ag… [+10727 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Provideocoalition.com"
+      },
+      "author": "PVC News Staff",
+      "title": "Zoom releases free H6essential firmware 4.0, adds multitrack mode",
+      "description": "Zoom H6essential firmware 4.0 adds overdub, punch-in and stereo mixdown. [...]Read More... from Zoom releases free H6essential firmware 4.0, adds multitrack mode",
+      "url": "https://www.provideocoalition.com/zoom-h6essential-firmware-4-0-multitrack-mode/",
+      "urlToImage": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a22c7d.jpg",
+      "publishedAt": "2026-11-30T15:16:13Z",
+      "content": "Zoom has released firmware 4.0 for the H6essential, adding multitrack recording with overdub, punch-in/out, file import and stereo mixdown. The Zoom update is a free download from the H6essential sup… [+2369 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biziday.ro"
+      },
+      "author": "Tiberiu",
+      "title": "Prima intervenție live de implantologie dentară asistată robotic din România are loc pe 11 decembrie 2026, la Cluj-Napoca. Medicii participanți o pot urmări în cadrul evenimentului organizat de către Stoma Robotics. (P)",
+      "description": "Pe 11 decembrie, la Cluj-Napoca, Dr.Moga-Rogoz Adrian Teodor inserează un implant dentar cu ajutorul brațului robotic YakeBot, în fața unei săli de medici. Intervenția se transmite în direct din clinica MR Dentalmed Boutique Clinic în Sala de Conferință și es…",
+      "url": "https://www.biziday.ro/prima-interventie-live-de-implantologie-dentara-asistata-robotic-din-romania-are-loc-pe-11-decembrie-2026-la-cluj-napoca-medicii-participanti-o-pot-urmari-in-cadrul-evenimentului-organizat-de-catre/",
+      "urlToImage": "https://cdn.biziday.ro/wp-content/uploads/2026/11/Stoma-Robotics-Live_Visual4.png",
+      "publishedAt": "2026-11-30T14:39:50Z",
+      "content": "Pe 11 decembrie, la Cluj-Napoca, Dr.Moga-Rogoz Adrian Teodor insereaz un implant dentar cu ajutorul braului robotic YakeBot, în faa unei sli de medici. Intervenia se transmite în direct din clinica M… [+4101 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Armbian.com"
+      },
+      "author": "Michael Robinson",
+      "title": "ARMBIAN: Armbian Newsletter November 2026",
+      "description": "Armbian 26.11 reflects a year of significant development, with AI-assisted engineering contributing to at least doubled productivity and improvements in code quality, documentation, usability, and release consistency. Key priorities include systematic kernel …",
+      "url": "https://blog.armbian.com/armbian-newsletter-november-2026/",
+      "urlToImage": "https://blog.armbian.com/content/images/size/w1200/2026/11/40f45283-87e4-4cf3-ac4b-786d6e0d7ac5.png",
+      "publishedAt": "2026-11-30T14:36:14Z",
+      "content": "Github Highlights\r\nThis cycle advances three fronts: kernel branch progression and SoC maintenance, expanded board coverage, and improvements to the first-boot and desktop user experience.\r\nOn the ke… [+234 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Mihai Matei",
+      "title": "Samsung may unveil its HE and HR next-gen robots at CES 2027",
+      "description": "Last summer, Samsung established a new division dedicated to robotics, called Samsung RX. Led by Lee Dongkun under the supervision of TM Roh, the division could unveil its first products soon. According to industry sources cited by Korean media, Samsung plans…",
+      "url": "https://www.sammobile.com/news/samsung-he-hr-next-gen-robots-ces-2027/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2022/01/exynos-2200-worried-robot.jpg",
+      "publishedAt": "2026-11-30T14:26:11Z",
+      "content": "Last summer, Samsung established a new division dedicated to robotics, called Samsung RX. Led by Lee Dongkun under the supervision of TM Roh, the division could unveil its first products soon.\n\n\n\nAcc… [+1869 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Armbian.com"
+      },
+      "author": "Michael Robinson",
+      "title": "ARMBIAN: Armbian 26.11",
+      "description": "With the release of Armbian 26.11, we want to take a moment to look back on a remarkable year of development and change.One of the biggest shifts this year has been bringing artificial intelligence into how we work. AI-assisted engineering has at least double…",
+      "url": "https://blog.armbian.com/armbian-26-11/",
+      "urlToImage": "https://blog.armbian.com/content/images/size/w1200/2026/11/fall_fixed.webp",
+      "publishedAt": "2026-11-30T14:09:31Z",
+      "content": "With the release of Armbian 26.11, we want to take a moment to look back on a remarkable year of development and change.\r\nOne of the biggest shifts this year has been bringing artificial intelligence… [+1654 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Armbian.com"
+      },
+      "author": "Michael Robinson",
+      "title": "ARMBIAN: Armbian desktop: changes from August to November 2026",
+      "description": "SummaryBetween August and November 2026, Armbian desktops on Debian trixie, Debian forky and Ubuntu resolute got a new desktop (Hyprland), a graphical first-run wizard, a Software Updater, and the latest NVIDIA driver from the Armbian repository. Most of the …",
+      "url": "https://blog.armbian.com/armbian-desktop-changes-from-august-to-november-2026/",
+      "urlToImage": "https://blog.armbian.com/content/images/size/w1200/2026/11/00-greeter.webp",
+      "publishedAt": "2026-11-30T14:07:50Z",
+      "content": "Between August and November 2026, Armbian desktops on Debian trixie, Debian forky and Ubuntu resolute got a new desktop (Hyprland), a graphical first-run wizard, a Software Updater, and the latest NV… [+3810 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
+      "description": "At Amazon’s EWR9 fulfillment center in Carteret, New Jersey, robots move 46,000 yellow shelf pods holding about 18 million items around a 300,000-square-foot robotics field. | Photo: Amelia Holowaty Krales / The Verge \nOn a rainy November morning, I find myse…",
+      "url": "https://biztoc.com/x/2bab4e66aea047ae",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-11-30T14:07:19Z",
+      "content": "At Amazons EWR9 fulfillment center in Carteret, New Jersey, robots move 46,000 yellow shelf pods holding about 18 million items around a 300,000-square-foot robotics field. | Photo: Amelia Holowaty K… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Oleg Zinovyev",
+      "title": "Getting Started With QNX® Projects in CLion",
+      "description": "QNX is a Unix-like real-time operating system used where C and C++ code must be fast, predictable, and maintainable for many years. It powers digital cockpits, medical devices, and robots – from robotic arms on factory lines to autonomous mobile robots in war…",
+      "url": "https://blog.jetbrains.com/clion/2026/11/getting-started-with-qnx/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/11/CL-social-BlogSocialShare-1280x720-1-2.png",
+      "publishedAt": "2026-11-30T13:48:30Z",
+      "content": "NewsTips &amp; TricksQNXis a Unix-like real-time operating system used where C and C++ code must be fast, predictable, and maintainable for many years. It powers digital cockpits, medical devices, an… [+13407 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "jzb",
+      "title": "Security updates for Monday",
+      "description": "Security updates have been issued by Debian (chromium, cifs-utils, cups, dnsdist, ironic, libdbi-perl, libde265, libzstd, patch, postfixadmin, rails, request-tracker5, roundcube, ruby-rmagick, symfony, and zlib), Fedora (assimp, bcftools, caddy, clamav, cri-o…",
+      "url": "https://lwn.net/Articles/1110572/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T13:45:03Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": null,
+      "title": "Man's death prompts apricot kernel poison warning",
+      "description": "Joseph Robinson dies after eating too many apricot kernels, a seed within the fruit's stone.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d9rnkn2wlo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af5f/live/8de4f3d0-ecd4-11f1-9bde-a990e3a760d4.jpg",
+      "publishedAt": "2026-11-30T13:21:05Z",
+      "content": "A coroner has called for warning labels to be added to packets of apricot kernels after a man died from cyanide poisoning caused by eating too many.\r\nJoseph Robinson, known as Joe, was found unrespon… [+1456 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cdn77.com"
+      },
+      "author": "Daniel Sedlak",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "description": "How we traced intermittent nginx throughput drops to cgroup memory pressure and contributed a patch to the Linux kernel.",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "urlToImage": "https://images.prismic.io/cdn77-blog/sKgtw9P7RKYTqoid_CDN77-download-speed-graph_miniatura_4.jpg?auto=format,compress&rect=0,0,2047,1178&w=1460&h=840",
+      "publishedAt": "2026-11-30T13:15:32Z",
+      "content": "One day, a customer was complaining about slow download speeds from one of our edge servers. Since the internet is full of unpredictability, complaints like that occasionally happen, but this time, t… [+8727 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Grandtheorem.com"
+      },
+      "author": "sircodesalot",
+      "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
+      "description": "Hi all!I've been working on a robotics framework called Nylon that lets you do rapid Robotics development on Raspberry Pi - Linux Free.At its core, Nylon is a combination OS/VM/Runtime with a language interface used for writing bare metal robotics without all…",
+      "url": "https://nylon.grandtheorem.com/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T12:53:04Z",
+      "content": "Nothing underneath\r\nYour program runs as a Nylon isolate, directly on the hardware. No Linux, no middleware.\r\nA crash stays in your program\r\nCrash isolation. Even after a failure, the board keeps run… [+616 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "rreyes1979",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "description": "Article URL: https://github.com/QuixiAI/nvdriver\nComments URL: https://news.ycombinator.com/item?id=50698903\nPoints: 15\n# Comments: 9",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "urlToImage": "https://opengraph.githubassets.com/82da2db701922a0175a8a8d452c5ca4ab413fabdc3aaf77572eaeb1ac08f2a75/QuixiAI/nvdriver",
+      "publishedAt": "2026-11-30T12:24:47Z",
+      "content": "nvdriver (nvidia_rs.ko) is a clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs built to be a drop-in replacement for NVIDIA's proprietary kernel driver while giving you back… [+12632 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ZDNet"
+      },
+      "author": "Steven Vaughan-Nichols",
+      "title": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
+      "description": "‘Tell your AI companion to get its act together,’ Linus Torvalds snarled at an experienced maintainer. Here’s what happened.",
+      "url": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
+      "urlToImage": "https://www.zdnet.com/wp-content/uploads/sites/3/image-2-1.png?resize=1200,675",
+      "publishedAt": "2026-11-30T12:23:44Z",
+      "content": "<ul><li>Torvalds flames a huge pull request with thousands of unnecessary lines. </li><li>The maintainer apologized and offered an explanation.</li><li>Torvalds values AI if developers use it properl… [+3394 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
+      "description": "In 2024, Ethan Kurzweil, Kristina Shen, and Mark Goldberg were keeping a secret—but there were some close calls. \nThe three were talking about teaming up to start a new VC firm and were planning to leave their respective, established firms in the process (Kur…",
+      "url": "https://biztoc.com/x/e7a188cff92dfa9b",
+      "urlToImage": "https://cdn.biztoc.com/e7a188cff92dfa9b_s.webp",
+      "publishedAt": "2026-11-30T12:20:24Z",
+      "content": "In 2024, Ethan Kurzweil, Kristina Shen, and Mark Goldberg were keeping a secretbut there were some close calls. The three were talking about teaming up to start a new VC firm and were planning to lea… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Chemistry targets $500M second fund for physical AI and robotics",
+      "description": "Chemistry's focus on physical AI and robotics could accelerate innovation in real-world applications, impacting industries and investment trends.\nThe post Chemistry targets $500M second fund for physical AI and robotics appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/chemistry-500m-fund-physical-ai-robotics/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30071409/library-chemistry-targets-500m-second-fund-for-physical-ai-and-r-800x450.jpg",
+      "publishedAt": "2026-11-30T12:14:17Z",
+      "content": "The San Francisco firm founded by alumni of Bessemer, Andreessen Horowitz and Index is reportedly oversubscribed on a fund aimed at AI that operates in the real worldChemistry, the venture firm that … [+2836 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Allie Garfinkle",
+      "title": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
+      "description": "Chemistry has raised $500 million for its second fund, the firm exclusively confirmed to Fortune. That’s up from their $350 million first fund in 2024.",
+      "url": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-55255-PM-1.png",
+      "publishedAt": "2026-11-30T11:53:10Z",
+      "content": "In 2024, Ethan Kurzweil, Kristina Shen, and Mark Goldberg were keeping a secretbut there were some close calls. The three were talking about teaming up to start a new VC firm and were planning to lea… [+4719 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": null,
+      "title": "Linux-Kernel 7.4: Wegen KI werden 9.000 Codezeilen aus Linux-Kernel entfernt",
+      "description": "Ein Treiber aus der Anfangszeit von Linux wird nicht mehr genutzt. Viele LLMs sehen das als Sicherheitsrisiko an. (Linux, KI)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Flinux-kernel-7-4-wegen-ki-werden-9-000-codezeilen-aus-linux-kernel-entfernt-2611-215806.html&referer=https%3A%2F%2Ft.co%2Fbc09c9193d",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T11:26:01Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "POLITICO.eu"
+      },
+      "author": "Pieter Haeck",
+      "title": "EU must lead on robotics, Commission AI envoy says",
+      "description": "Jim Hagemann Snabe has unveiled his preliminary recommendations for deploying AI to yield the highest value for Europe.",
+      "url": "https://www.politico.eu/article/eu-must-lead-on-robotics-commission-ai-envoy-says/",
+      "urlToImage": "https://www.politico.eu/cdn-cgi/image/width=1200,height=675,fit=crop,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-1246946458-scaled.jpg",
+      "publishedAt": "2026-11-30T11:17:15Z",
+      "content": "Snabe's recommendation is to turn Europe into \"the global benchmark for physical AI\" and the \"place that builds the best robot, trains the intelligence that runs them and proves them in real-world de… [+982 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Zoltan Vardai",
+      "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+      "description": "YZI Labs is the latest crypto-native investment firm to broaden its investment mandate to emerging technologies, including robotics and AI.",
+      "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P034YN3F5GPFSZVW08HSHK/hi-banks-and-blockchain-binance-1280x853.webp",
+      "publishedAt": "2026-11-30T11:16:39Z",
+      "content": "YZi Labs, the investment company formerly known as Binance Labs, invested more in robotics than in blockchain and crypto projects in 2025 and 2026.\r\nYZi Labs deployed $242 million to robotics-linked … [+895 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "dimibe",
+      "title": "Show HN: Eprobe – On-demand Linux eBPF TUI to replace strace under load",
+      "description": "eprobe is a high-performance, single-binary tactical incident response utility that abstracts the complexity of kernel-level tracing. Built specifically for Site Reliability Engineers (SREs), L3 Es...",
+      "url": "https://github.com/eprobe-dev/eprobe",
+      "urlToImage": "https://opengraph.githubassets.com/943c01d92764855281ea3432b188ef9dfafa5e41e91d42593a8adabbf82dcb3a/eprobe-dev/eprobe",
+      "publishedAt": "2026-11-30T10:58:15Z",
+      "content": "Collect kernel, application, and security signals on demand (no installation or 24/7 daemon required).Analyze live telemetry locally in the terminal TUI or online in the eprobe.io Web Console.Export … [+16974 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Linux kernel rewrites its security bug reporting rules",
+      "description": "Linus Torvalds merged an update to the Linux kernel’s security bug reporting guide ahead of Linux 7.4-rc5. The update explains where to send reports, when to follow up, and why fixes for bugs found with AI tools are handled publicly. Willy Tarreau, who prepar…",
+      "url": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/27060121/compliance-1500.webp",
+      "publishedAt": "2026-11-30T10:57:11Z",
+      "content": "Linus Torvalds merged an update to the Linux kernels security bug reporting guide ahead of Linux 7.4-rc5. The update explains where to send reports, when to follow up, and why fixes for bugs found wi… [+4861 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Tesla expects AI5 chip volume production by April 2027 as Optimus gets priority",
+      "description": "Tesla's focus on AI5 for robotics over vehicles highlights a strategic shift towards AI and robotics, potentially redefining industry priorities.\nThe post Tesla expects AI5 chip volume production by April 2027 as Optimus gets priority appeared first on Crypto…",
+      "url": "https://cryptobriefing.com/tesla-ai5-chip-optimus-april-2027/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30041929/library-tesla-expects-ai5-chip-volume-production-by-april-2027-a-800x450.jpg",
+      "publishedAt": "2026-11-30T09:19:36Z",
+      "content": "Elon Musk says Tesla's next-generation AI5 chip will power Optimus robots and training clusters while cars stay on AI4 hardwareTesla’s most powerful in-house chip will go into its robots. The cars wi… [+3304 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Lily Hess",
+      "title": "Ubtech targets industrial automation with Walker S3's 2,070-TOPS humanoid robot platform",
+      "description": "Ubtech Robotics unveiled a new humanoid robot model, the Walker S3, on November 29, which boasts improvements in intelligence and hardware. The industrial robot is set to launch as humanoids gradually begin entering commercial applications, but whether this d…",
+      "url": "https://www.digitimes.com/news/a20261130VL216/humanoid-robot-commercial-industrial-demand.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261130VL216_files/2_b.jpg",
+      "publishedAt": "2026-11-30T09:00:13Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Lifestyle Desk",
+      "title": "Meet Shriraj Shinde and Aarohi Ujgare, two Pune government school students who designed a multilingual app that can work without internet and earned places at a robotics competition in South Korea",
+      "description": "Shriraj Shinde and Aarohi Ujgare have created an innovative multilingual app named Schovera, designed to streamline school activities. This offline-capable app is particularly beneficial for rural areas with poor internet connectivity. Their success at the Ro…",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/meet-shriraj-shinde-and-aarohi-ujgare-two-pune-government-school-students-who-designed-a-multilingual-app-that-can-work-without-internet-and-earned-places-at-a-robotics-competition-in-south-korea/articleshow/136284983.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136285286/136285286.jpg",
+      "publishedAt": "2026-11-30T08:27:12Z",
+      "content": "Two students from a rural government school in Pune district have taken their classroom project to an international stage. Shriraj Shinde, a Class 6 student, and Aarohi Ujgare, who studies in Class 7… [+3727 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Shine Jacob",
+      "title": "Intuitive Surgical to invest ₹820 crore in Tamil Nadu robotics unit",
+      "description": "The facility at the SIPCOT Medical Devices Park in Oragadam will initially manufacture the company's da Vinci 5 robotic-assisted surgical platform, marking its first manufacturing presence in India",
+      "url": "https://www.business-standard.com/companies/news/intuitive-surgical-to-invest-820-crore-in-tamil-nadu-robotics-unit-126113000468_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-11/20/full/1763579609-6605.jpg",
+      "publishedAt": "2026-11-30T08:24:22Z",
+      "content": "The facility at the SIPCOT Medical Devices Park in Oragadam will initially manufacture the company's da Vinci 5 robotic-assisted surgical platform, marking its first manufacturing presence in India\r\n… [+4182 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "War on the Rocks"
+      },
+      "author": "Nathanael Cheng",
+      "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
+      "description": "On Oct. 28, the White House announced the long-awaited results of last year’s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determ…",
+      "url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
+      "urlToImage": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48795-e973acfeaee9.jpg",
+      "publishedAt": "2026-11-30T08:00:53Z",
+      "content": "On Oct. 28, the White House announced the long-awaited results of last year’s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for mo… [+16813 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+      "description": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "content": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly wr… [+1459 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Samsung's first humanoid robot may debut at CES 2027",
+      "description": "Samsung may unveil its first humanoid robot at CES 2027 in January. According to Reuters, the company's Robotics eXperience unit recently demonstrated a working prototype to the board at its Seoul hub, focusing on full-body control and how the robot handles o…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/samsungs-first-humanoid-robot-may-debut-at-ces-2027/articleshow/136286099.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136286167/136286167.jpg",
+      "publishedAt": "2026-11-30T07:23:17Z",
+      "content": "Samsung is getting ready to show the world its first humanoid robot, possibly as early as CES 2027 in January. According to Reuters, the company's new robotics unit has already demonstrated a working… [+2027 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "BL Chennai Bureau",
+      "title": "US-based medical technology company Intuitive to set up a facility near Chennai with an investment of ₹820 crore",
+      "description": "Intuitive plans a ₹820 crore manufacturing facility near Chennai, first India site for da Vinci 5 systems, boosting robotics and medical-device jobs.",
+      "url": "https://www.thehindubusinessline.com/companies/us-based-medical-technology-company-intuitive-to-set-up-a-facility-near-chennai-with-an-investment-of-820-crore/article71760138.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/news/jy2vqh/article71760137.ece/alternates/LANDSCAPE_1200/NOV-30-D.jpg",
+      "publishedAt": "2026-11-30T07:22:11Z",
+      "content": "Intuitive, the US-based medical technology company, will establish its first manufacturing facility in India at the SIPCOT Medical Devices Park in Oragadam near Chennai at an investment of 820 crore … [+2214 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Knarra.com"
+      },
+      "author": "mhsantonu",
+      "title": "Show HN: Knarra – Self-hosted Laravel commerce with 1-click Shopify migrator",
+      "description": "Self-hosted DTC commerce operating system with native Returns/RMA & Store Credit, COGS & live profit margins, 1-click Shopify & WooCommerce migration, Google Shopping & Meta feeds, multi-warehouse inventory, and zero monthly platform fees.",
+      "url": "https://knarra.com/",
+      "urlToImage": "https://knarra.com/images/og-share.png",
+      "publishedAt": "2026-11-30T06:47:00Z",
+      "content": "Laravel Commerce Core\r\nDomain Engine &amp; REST API v1\r\nClean domain-driven architecture covering catalog, inventory, cart, orders, returns, store credit, and webhooks tested cleanly in CI.\r\nConnecte… [+856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ozbargain.com.au"
+      },
+      "author": "Dyl",
+      "title": "ECOVACS DEEBOT X11 PRO Omni Robot Vacuum&Roller Mop $699 (RRP $2,699) Delivered @ ECOVACS Robotics via Amazon AU",
+      "description": "Unsure on reviews, haven’t looked yet. It seems to be an ATL though. Features: [Perpetual PowerBoost Cleaning] Experience uninterrupted whole-home coverage up to 1000m² with …",
+      "url": "https://www.ozbargain.com.au/node/986630",
+      "urlToImage": "https://files.ozbargain.com.au/n/30/986630l.jpg?h=1178ca1a",
+      "publishedAt": "2026-11-30T06:41:57Z",
+      "content": "All trademarks are owned by their respective owners.OzBargain is an independent community website which has no association with nor endorsement by the respective trademark owners.\r\nCopyright © 2006-2… [+32 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "Reuters",
+      "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
+      "description": "The US$319 million Omoda & Jaecoo plant in Hung Yen province near Hanoi has an initial production capacity of 120,000 vehicles a year.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/vietnam-china-jv-launches-autos-factory-starts-building-chip-robotics-plants",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T04:38:00Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "Reuters",
+      "title": "Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi",
+      "description": "A joint venture between Vietnam's Geleximco Group and Chinese automaker Chery Automobile has launched a new plant. This facility in Hung Yen province will have an initial production capacity of 120,000 vehicles annually. Total investment in the project is exp…",
+      "url": "https://m.economictimes.com/news/international/business/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-plants-near-hanoi/articleshow/136279263.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136279315,resizemode-4,width-1200,height-900,imgsize-101082,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-11-30T02:10:34Z",
+      "content": "HANOI, - A joint venture between Vietnam's Geleximco Group and Chinese automaker Chery Automobile has launched a new automobile plant and broken ground on semiconductor and robotics manufacturing fac… [+857 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mitchellrepublic.com"
+      },
+      "author": "Marcus Traxler, The Daily Republic, Mitchell, S.D",
+      "title": "Kernel gymnastics moves into new era, emphasizing goals and successes",
+      "description": "Nov. 29—MITCHELL — It's a new season and a new challenge for the Mitchell Kernel gymnastics team in 2026. For 13 years, Mitchell has had either a first- or second-place finish at the Class AA state meet at season's end, including as state runner-ups in 2025 a…",
+      "url": "https://www.mitchellrepublic.com/sports/prep/kernel-gymnastics-moves-into-new-era-emphasizing-goals-and-successes",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+      "publishedAt": "2026-11-30T00:47:00Z",
+      "content": "Nov. 29MITCHELL It's a new season and a new challenge for the Mitchell Kernel gymnastics team in 2026.\r\nFor 13 years, Mitchell has had either a first- or second-place finish at the Class AA state mee… [+4205 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Scott Herold, Erwan Gallen, Sean Cohen",
+      "title": "Red Hat delivers Day 0 support for NVIDIA Vera Rubin platform",
+      "description": "Enterprise AI infrastructure innovation is happening at a rapid pace. When a new accelerated computing platform reaches general availability, teams often wait months for a supported operating system, hardware drivers, and OEM systems they can buy with confide…",
+      "url": "https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-AI-ML-pattern-blue.png",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "Enterprise AI infrastructure innovation is happening at a rapid pace. When a new accelerated computing platform reaches general availability, teams often wait months for a supported operating system,… [+2846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Lee Hannah, Zack Kass, Will O’Brien",
+      "title": "Fisheries are smarter — but will they be sustainable?",
+      "description": "Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
+      "url": "https://www.nature.com/articles/d41586-026-03886-3",
+      "urlToImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03886-3/d41586-026-03886-3_54030414.jpg",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "Each year, sections of the Gulf of St Lawrence are closed to lobster fishing for weeks or months until endangered northern right whales (Eubalaena glacialis) clear this part of eastern Canada. The fi… [+10125 chars]"
+    }
+  ]
+}

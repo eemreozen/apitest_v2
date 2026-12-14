@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Deepen Desai EVP, Chief Security Officer",
+      "title": "Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography",
+      "description": "IntroductionPost-quantum cryptography (PQC) has been on the radar of enterprise security leaders for the past several years but has largely been treated as a multi-year compliance horizon. However, recent advances in AI-assisted cryptographic research have he…",
+      "url": "https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/pqc_cover.jpg",
+      "publishedAt": "2026-12-04T20:27:08Z",
+      "content": "Zscaler has invested in building post-quantum cryptography capabilities that address core requirements. \r\nEstablishing cryptographic posture\r\nZscaler's inline architecture  provides automated, contin… [+3307 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Steef-Jan Wiggers",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "description": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a server…",
+      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/en/headerimage/generatedHeaderImage-1795956570083.jpg",
+      "publishedAt": "2026-12-04T08:13:00Z",
+      "content": "Microsoft recently made Azure HorizonDB generally available, providing teams a managed PostgreSQL-compatible database that separates compute from storage and runs vector search, hybrid retrieval, and… [+5767 chars]"
+    }
+  ]
+}

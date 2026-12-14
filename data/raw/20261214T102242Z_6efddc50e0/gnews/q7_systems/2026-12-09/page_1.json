@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 35,
+  "articles": [
+    {
+      "id": "9f4e1edf051b630fef2f72a132a08512",
+      "title": "Future takes centre stage at education expo",
+      "description": "SGCCI’s Global Education and Skill Expo 2026 in Surat (Dec 11–13) features 45+ stalls, career guidance, and AI, robotics and 3D printing demos.",
+      "content": "Education expo in Surat to showcase global opportunities and innovations in AI and robotics\nSurat: The Southern Gujarat Chamber of Commerce and Industry (SGCCI) will organise the fourth Global Education and Skill Expo 2026 from Dec 11 to 13 at Sarasa... [1228 chars]",
+      "url": "https://timesofindia.indiatimes.com/city/surat/future-takes-centre-stage-at-education-expo/articleshow/136603159.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136603158,width-1280,height-720,imgsize-2547921,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-09T22:59:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2941cb8013b148b415c70fe04a131f61",
+      "title": "Google Home Speaker, Nest Wifi Pro firmware updates rolling out",
+      "description": "With the latest Google Home release notes, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and...",
+      "content": "With the latest Google Home release notes, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect.\nThe Google Home Speaker and Nest Mini benefit from “device setup and Wi-Fi connectivity improvements” a... [1145 chars]",
+      "url": "https://9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Google-Home-Speaker-12.jpg?quality=82&strip=all&resize=1200,628",
+      "publishedAt": "2026-12-09T19:18:23Z",
+      "lang": "en",
+      "source": {
+        "id": "151292b021d31d91d452f04b0b225727",
+        "name": "9to5Google",
+        "url": "https://9to5google.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "71c390f662903e09cfb343a02fd54ae5",
+      "title": "Siemens and Manitoba Hydro take the electrical digital twin to the next level",
+      "description": "Siemens acquires the operations and team behind Manitoba Hydro International's PSCAD software to further develop and commercialize the technologyCombining",
+      "content": "Siemens acquires the operations and team behind Manitoba Hydro International’s PSCAD software to further develop and commercialize the technology\nCombining PSCAD with Gridscale X PSS E expands Siemens’ electrical digital twin capabilities to microsec... [7514 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/pr-newswire/siemens-and-manitoba-hydro-take-the-electrical-digital-twin-to-the-next-level/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/siemens-canada-siemens-and-manitoba-hydro-take-the-electrica.jpg?resize=1200,191",
+      "publishedAt": "2026-12-09T18:15:10Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "bf86171c08b4b5e6300a91edcd4aca4c",
+      "title": "Siemens and Manitoba Hydro take the electrical digital twin to the next level",
+      "description": "Siemens acquires the operations and team behind Manitoba Hydro International's PSCAD software to further develop and commercialize the technologyCombining",
+      "content": "Siemens acquires the operations and team behind Manitoba Hydro International’s PSCAD software to further develop and commercialize the technology\nCombining PSCAD with Gridscale X PSS E expands Siemens’ electrical digital twin capabilities to microsec... [7514 chars]",
+      "url": "https://www.nugget.ca/press-releases/pr-newswire/siemens-and-manitoba-hydro-take-the-electrical-digital-twin-to-the-next-level/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/12/siemens-canada-siemens-and-manitoba-hydro-take-the-electrica.jpg?resize=1200,191",
+      "publishedAt": "2026-12-09T18:14:45Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "7545c8403c3c9f2c006f5444054be426",
+      "title": "Siemens and Manitoba Hydro take the electrical digital twin to the next level",
+      "description": "Siemens acquires the operations and team behind Manitoba Hydro International's PSCAD software to further develop and commercialize the technologyCombining",
+      "content": "Siemens acquires the operations and team behind Manitoba Hydro International’s PSCAD software to further develop and commercialize the technology\nCombining PSCAD with Gridscale X PSS E expands Siemens’ electrical digital twin capabilities to microsec... [7514 chars]",
+      "url": "https://lfpress.com/press-releases/pr-newswire/siemens-and-manitoba-hydro-take-the-electrical-digital-twin-to-the-next-level/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/siemens-canada-siemens-and-manitoba-hydro-take-the-electrica.jpg?resize=1200,191",
+      "publishedAt": "2026-12-09T18:14:22Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "e544dc91b64c79f2378e93c168e76f91",
+      "title": "Siemens and Manitoba Hydro take the electrical digital twin to the next level",
+      "description": "Siemens acquires the operations and team behind Manitoba Hydro International's PSCAD software to further develop and commercialize the technologyCombining",
+      "content": "Siemens acquires the operations and team behind Manitoba Hydro International’s PSCAD software to further develop and commercialize the technology\nCombining PSCAD with Gridscale X PSS E expands Siemens’ electrical digital twin capabilities to microsec... [7514 chars]",
+      "url": "https://www.thewhig.com/press-releases/pr-newswire/siemens-and-manitoba-hydro-take-the-electrical-digital-twin-to-the-next-level/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/siemens-canada-siemens-and-manitoba-hydro-take-the-electrica.jpg?resize=1200,191",
+      "publishedAt": "2026-12-09T18:14:08Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "3045bdf903dfff28980861727b207c19",
+      "title": "Siemens and Manitoba Hydro take the electrical digital twin to the next level",
+      "description": "Siemens acquires the operations and team behind Manitoba Hydro International's PSCAD software to further develop and commercialize the technologyCombining",
+      "content": "Siemens acquires the operations and team behind Manitoba Hydro International’s PSCAD software to further develop and commercialize the technology\nCombining PSCAD with Gridscale X PSS E expands Siemens’ electrical digital twin capabilities to microsec... [7514 chars]",
+      "url": "https://financialpost.com/press-releases/pr-newswire/siemens-and-manitoba-hydro-take-the-electrical-digital-twin-to-the-next-level/",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/siemens-canada-siemens-and-manitoba-hydro-take-the-electrica.jpg?resize=1200,191",
+      "publishedAt": "2026-12-09T18:13:28Z",
+      "lang": "en",
+      "source": {
+        "id": "2492bcb79914b2ce3d9867453dae22ac",
+        "name": "Financial Post",
+        "url": "https://financialpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "f5aa7413974ba704caaed24ffd2481a1",
+      "title": "Siemens and Manitoba Hydro take the electrical digital twin to the next level",
+      "description": "Siemens acquires the operations and team behind Manitoba Hydro International's PSCAD software to further develop and commercialize the technologyCombining",
+      "content": "Siemens acquires the operations and team behind Manitoba Hydro International’s PSCAD software to further develop and commercialize the technology\nCombining PSCAD with Gridscale X PSS E expands Siemens’ electrical digital twin capabilities to microsec... [7514 chars]",
+      "url": "https://nationalpost.com/press-releases/pr-newswire/siemens-and-manitoba-hydro-take-the-electrical-digital-twin-to-the-next-level/",
+      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/siemens-canada-siemens-and-manitoba-hydro-take-the-electrica.jpg?resize=1200,191",
+      "publishedAt": "2026-12-09T18:13:23Z",
+      "lang": "en",
+      "source": {
+        "id": "21429acfcc768f50c40264e7c8cbe16c",
+        "name": "National Post",
+        "url": "https://nationalpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "d6515006234cea46a06e9fb2c8788bbf",
+      "title": "Geekplus RoboShuttle Hyper Named IFOY AWARD 2027 Finalist, Highlighting High Throughput in a Compact Footprint",
+      "description": "BEIJING, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Geekplus (HKEX: 2590), a global leader in intelligent robotics, today announced that RoboShuttle Hyper (RS Hyper) has been named a finalist in the Robot Warehouse System category of the International Intralogistics and Forklift Truck of the Year (IFOY) Award 2027. As a climbing-robot tote-to-person solution, RS Hyper is built for high-throughput operations within a compact footprint, including micro-fulfillment centers (MFCs), regional distribution hubs, and quick-commerce fulfillment operations.",
+      "content": "BEIJING, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Geekplus (HKEX: 2590), a global leader in intelligent robotics, today announced that RoboShuttle Hyper (RS Hyper) has been named a finalist in the Robot Warehouse System category of the International Intralo... [3311 chars]",
+      "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/geekplus-roboshuttle-hyper-named-ifoy-award-2027-finalist-highlighting-high-throughput-in-a-compact-footprint/2487111",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/09/1343400.jpg",
+      "publishedAt": "2026-12-09T17:33:49Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "471a95e10d00da70c51751cd062963ae",
+      "title": "Geekplus RoboShuttle Hyper Named IFOY AWARD 2027 Finalist, Highlighting High Throughput in a Compact Footprint",
+      "description": "BEIJING, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Geekplus (HKEX: 2590), a global leader in intelligent robotics, today announced that RoboShuttle Hyper (RS",
+      "content": "BEIJING, Dec. 10, 2026 (GLOBE NEWSWIRE) — Geekplus (HKEX: 2590), a global leader in intelligent robotics, today announced that RoboShuttle Hyper (RS Hyper) has been named a finalist in the Robot Warehouse System category of the International Intralog... [3282 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/geekplus-roboshuttle-hyper-named-ifoy-award-2027-finalist-highlighting-high-throughput-in-a-compact-footprint/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MzA0OCM4MDA4MDkxIzUwMDE1ODU5Mw==",
+      "publishedAt": "2026-12-09T17:17:44Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    }
+  ]
+}

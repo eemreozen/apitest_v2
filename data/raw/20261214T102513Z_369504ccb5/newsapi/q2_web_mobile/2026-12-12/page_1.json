@@ -1,0 +1,227 @@
+{
+  "status": "ok",
+  "totalResults": 17,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Arnorehn.de"
+      },
+      "author": "pumphaus",
+      "title": "Show HN: CosmoQt – Compile a GUI app once, run it everywhere",
+      "description": "Made a Cosmopolitan build of Qt with SDL as a backend for actually portable GUI apps on Linux and Windows.\n\nComments URL: https://news.ycombinator.com/item?id=50870671\nPoints: 1\n# Comments: 0",
+      "url": "https://www.arnorehn.de/blog/2026/12/12/cosmoqt-compile-a-gui-app-once-run-it-everywhere/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T22:48:45Z",
+      "content": "Made a Cosmopolitan build of Qt with SDL as a backend for actually portable GUI apps on Linux and Windows.Source: https://gitlab.com/pumphaus/cosmoqtSlate example (APE binary here):\r\nToday on HN I sa… [+3988 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kennelbench.pet"
+      },
+      "author": "baalimago",
+      "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+      "description": "Everyone keeps saying that Rust is the perfect LLM language for software engineering. I wanted to know if that is true.To find out I setup a series of 18 OpenAPI specs, each building on the next. Then I told agentic harnesses to implement the spec, one sessio…",
+      "url": "https://kennelbench.pet/",
+      "urlToImage": "https://kennelbench.pet/og.png",
+      "publishedAt": "2026-12-12T19:43:17Z",
+      "content": "MeasureTokensSpendAgent timeBuild timeBuild CPUCode linesService CPUp99 latency\r\n<ul><li>first try</li><li>2after fix rounds</li><li>too slow</li><li>still failing</li><li>not reached</li></ul>\r\nKNL-… [+574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mehdiish",
+      "title": "Show HN: API-shadow – replay real traffic to prove a rewritten API didn't change",
+      "description": "Record real HTTP traffic, replay it against your rewritten API, get a precise noise-filtered diff. Catches silent Pydantic v1→v2 contract changes. CLI + MCP server for coding agents. - Mehdi-charfi...",
+      "url": "https://github.com/Mehdi-charfi/api-shadow",
+      "urlToImage": "https://opengraph.githubassets.com/6931e8d5d68911825c02e88b3e531b7edc8b37cabb67369acb5143f5f3906182/Mehdi-charfi/api-shadow",
+      "publishedAt": "2026-12-12T18:43:34Z",
+      "content": "Prove your rewritten API behaves exactly like the old one. Record real traffic, replay it, diff every field. Local, deterministic, no account.\r\nA reverse proxy records what your API really receives a… [+12071 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fzakaria.com"
+      },
+      "author": "Farid Zakaria",
+      "title": "QEMU is wasting your time",
+      "description": "NixOS tests are one of the best parts of nixpkgs and heavily underutilized. You can define tests based on a set of declarative NixOS configurations and use a Python shell to interact with them through QEMU as the backend. It’s like Docker Compose but good.",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T17:52:08Z",
+      "content": "NixOS tests are one of the best parts of nixpkgs and heavily underutilized. You can define tests based on a set of declarative NixOS configurations and use a Python shell to interact with them throug… [+4821 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gutenbergtimes.com"
+      },
+      "author": "Birgit Pauli-Haack",
+      "title": "Gutenberg Times: Release week: WordPress 7.2 “Vince”, WP-CLI 3.0, AI Experiments 1.6, Gutenberg 24.6 – Weekend Edition 381",
+      "description": "Howdy,\n\n\n\nAfter a virtual meetup with my team, my second week back had me diving head first into the WordPress community at WordCamp Athens. I met so many new people and caught up with friends I hadn’t seen in years. It was lovely. I tweeted a few pictures.\n\n…",
+      "url": "https://gutenbergtimes.com/release-week-7-2-wp-cli-3-0-gutenberg-24-6-weekend-edition-381/",
+      "urlToImage": "https://gutenbergtimes.com/wp-content/uploads/2026/12/Alps-in-December-by-Birgit-Pauli-Haack-web.jpg",
+      "publishedAt": "2026-12-12T16:21:22Z",
+      "content": "Howdy,\r\nAfter a virtual meetup with my team, my second week back had me diving head first into the WordPress community at WordCamp Athens. I met so many new people and caught up with friends I hadn’t… [+10070 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sponsored by Digital.ai",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "description": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond de…",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "urlToImage": "https://www.bleepstatic.com/content/posts/2026/12/09/mobile-app-attack.jpg",
+      "publishedAt": "2026-12-12T14:10:19Z",
+      "content": "Written by Daniel Shugrue, Product Marketing at Digital.ai\r\nAmid all of the mind-bending reports about AI-fueled attacks in the past few months, you’d be forgiven if you missed this gem reported by A… [+7905 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "實惠第三方平台疑遭黑客入侵　私隱公署指約 133.9 萬名會員資料或受影響",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1797081211640\"} -->\n連鎖家品店實惠表示，第三方供應商提供的平台懷疑遭黑客入侵，部分會員資料曾被未經授權人士存取。私隱專員公署於 12 月 12 日回覆傳媒查詢時披露兩宗通報，其中一宗初步可能涉及約 133.9 萬名會員。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"canvasClassName\":\"cnvs-block-cor…",
+      "url": "https://www.newmobilelife.com/2026/12/12/pricerite-member-data-breach/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/hero-16.jpg",
+      "publishedAt": "2026-12-12T13:16:09Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1797081211640\"} -->\n連鎖家品店實惠表示，第三方供應商提供的平台懷疑遭黑客入侵，部分會員資料曾被未經授權人士存取。私隱專員公署於 12 月 12 日回覆傳媒查詢時披露兩宗通報，其中一宗初步可能涉及約 133.9 萬名會員。\n<!-- /wp:parag… [+1728 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "Smart AI Agents",
+      "description": "eBook Details: Paperback: 471 pages Published: December 11, 2026 Language: English ISBN-10: 1809316383 ISBN-13: 978-1809316387 eBook Description: Smart AI Agents: Build Self-Learning Agents That Reuse Reasoning and Reduce LLM Costs. Build cost-efficient, self…",
+      "url": "https://www.wowebook.org/smart-ai-agents/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/Smart-AI-Agents.webp",
+      "publishedAt": "2026-12-12T11:40:18Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 471 pages</li><li>Published: December 11, 2026</li><li>Language: English</li><li>ISBN-10: 1809316383</li><li>ISBN-13: 978-1809316387</li></ul>eBook Description:\r\nSm… [+287 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for ‘forgiveness’",
+      "description": "OpenAI has introduced GPT-6.3 Astra, a model aimed at coding, design, and other professional tasks. CEO Sam Altman apologized for an earlier release and said Astra even created its own launch video. Subscribers now get triple usage limits, while API speeds ri…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/articleshow/136679115.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136679146/136679146.jpg",
+      "publishedAt": "2026-12-12T11:24:04Z",
+      "content": "OpenAI has launched its newest flagship artificial intelligence (AI) model, GPT-6.3 Astra, taking direct aim at rival models from Google and Anthropic, and prompting a candid apology from CEO Sam Alt… [+2851 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Open-electronics.org"
+      },
+      "author": "oeadmin",
+      "title": "A robot that charges a Tesla by itself: how Mew463’s project works",
+      "description": "Mew463 built a robot that plugs the charging cable into a Tesla Model 3 on its own, using a Raspberry Pi 5, an ESP32C3, lidar, a camera and the Tessie API. Here is how it works and what you need to rebuild it.\nThe post A robot that charges a Tesla by itself: …",
+      "url": "https://www.open-electronics.org/a-robot-that-charges-a-tesla-by-itself-how-mew463s-project-works/",
+      "urlToImage": "https://www.open-electronics.org/wp-content/uploads/2026/11/ei-106636.webp",
+      "publishedAt": "2026-12-12T09:00:00Z",
+      "content": "Mew463’s robot does something simple to describe and complicated to build: it connects the charging cable to its author’s Tesla Model 3 by itself. It positions itself under the car, inserts the plug … [+3427 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "hzqtc",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "description": "Prefer a ready-built native iPad app instead of self-hosting? If you’d rather skip the Vercel setup, GitHub forks, and config files, I also built a native iPadOS version — Solari: Always-On Display (iPadOS 15+) — that works out of the box:\nZero hosting or API…",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T06:23:05Z",
+      "content": "Prefer a ready-built native iPad app instead of self-hosting?\r\nIf you’d rather skip the Vercel setup, GitHub forks, and config files, I also built a native iPadOS version Solari: Always-On Display (i… [+9495 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Press Trust of India",
+      "title": "5 workers dead after gas leak at Maharashtra chemical manufacturing unit",
+      "description": "Five workers were killed and some others injured after a suspected nitric acid gas leak at a chemical manufacturing unit in Maharashtra's Chhatrapati Sambhajinagar on Saturday, police said.\nThe accident occurred at Harman Finochem Limited, a company that manu…",
+      "url": "https://www.business-standard.com/india-news/5-workers-dead-after-gas-leak-at-maharashtra-chemical-manufacturing-unit-126121200234_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-03/12/full/1773337254-1942.jpg",
+      "publishedAt": "2026-12-12T05:57:27Z",
+      "content": "Five workers were killed and some others injured after a suspected nitric acid gas leak at a chemical manufacturing unit in Maharashtra's Chhatrapati Sambhajinagar on Saturday, police said.\r\nThe acci… [+1026 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cleanjobdata.com"
+      },
+      "author": "asadullahjan",
+      "title": "Show HN: CleanJobData – Deduplicated job postings from 30 ATS boards",
+      "description": "Structured job data API for job boards and AI apps. Listings from ATS platforms and company career sites in one normalized JSON feed. Free trial, no card.",
+      "url": "https://cleanjobdata.com/",
+      "urlToImage": "https://cleanjobdata.com/opengraph-image",
+      "publishedAt": "2026-12-12T05:39:31Z",
+      "content": "Don't want to build it yourself?Branded frontend, real listings from day one, job search, employer posting, resume parsing. Designed, built, and kept running after launch.\r\nSee how it works"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "witchcraft_fex",
+      "description": "Modular offensive security toolkit and automation engine exposing pentesting, OSINT, forensics, web and vulnerability scanning, payload generation, and rule-based playbooks via CLI, WebUI, and API.",
+      "url": "https://kitploit.com/en/tools/github/cosmic-zip/witchcraft_fex",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/66106/7781d89c029e152821491df4c6584ad914a7ac50101ee40b542be083607bcdfd-social-v1.webp",
+      "publishedAt": "2026-12-12T02:58:21Z",
+      "content": "GitHub top language\r\nYour OPSEC companion. Run witchcraft help or witchcraft manual (for the complete manual)\r\nWhat it's about?\r\nWitchcraftFEX Are much more than a simple hacking script, is a cyberde… [+6342 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "arjin",
+      "title": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น, จัดการและสร้างวิดีโอได้ดีกว่าเดิม",
+      "description": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น, จัดการและสร้างวิดีโอได้ดีกว่าเดิม\n\n \n Body\r\n\n OpenAI อัปเดตโมเดลปัญญาประดิษฐ์ขั้นสูง GPT-6.3 Astra เป็นเวลาไม่ถึงหนึ่งเดือนจากเวอร์ชัน 6.2 ก่อนหน้านี้ โดย OpenAI บอกว่าโมเดลใหม่นี้ฉลาดขึ้น เร็วขึ้น แ…",
+      "url": "https://www.blognone.com/node/152387",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/maxresdefault.jpg",
+      "publishedAt": "2026-12-12T02:41:58Z",
+      "content": "OpenAI GPT-6.3 Astra 6.2 OpenAI \r\nGPT6.3 Astra OpenAI Persistant Codex Responses API \r\n - \r\nGPT6.3 Astra Plus ChatGPT Codex 3 GPT-6.2 Astra ChatGPT Plus, Pro Business API GPT-6.2 Astra 8/40 1M / 0.40… [+18 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈",
+      "description": "今日热点导览\n <ul>\n <li>Anthropic CEO：黄仁勋、扎克伯格不懂AI</li>\n <li>Meta宣布推出“大脑感知解码器”</li>\n <li>羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名</li>\n <li>山姆回应闲鱼150元开会员：无法进店不予负责</li>\n <li>财政部拟于12月18日续发1100亿元3年期附息国债</li>\n <li>一年两针长效HIV预防药国内获批</li>\n </ul>\n TOP 3大新闻\n 特朗普签令：拟对严重暴力罪行未成年嫌犯按成人起诉\n 当地时间…",
+      "url": "https://36kr.com/p/4108550207473416?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T01:13:35Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Betalist.com"
+      },
+      "author": "BetaList",
+      "title": "BatchData – Property data APIs, skip tracing, and a hosted MCP server",
+      "description": "Property data APIs, skip tracing, and a hosted MCP server",
+      "url": "https://betalist.com/startups/batchdata",
+      "urlToImage": "https://resize.imagekit.co/QpJW4zWRQ34zs7fgsFW4ieg49tkLh19p6ClinBrTByE/plain/s3://betalist-production/ucttau696hs2x97khp24pq28rai5",
+      "publishedAt": "2026-12-12T00:00:01Z",
+      "content": "BatchData is an API-first U.S. real estate data platform. Developers, proptech teams, lenders, insurers, investors, and home services companies use it to search and enrich property records, find and … [+356 chars]"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 15,
+    "total": 15
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "'I really enjoyed that' - Allen into UK quarter-final",
+      "description": "Northern Ireland's Mark Allen continues his return to snooker with an impressive victory over four-time world champion John Higgins in a last-16 thriller at the UK Championship.",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf93/live/7e2deb40-ef40-11f1-a094-5fdc692f3e33.png",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T23:52:30+00:00"
+    },
+    {
+      "author": null,
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Business",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+      "category": "business",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T22:51:27+00:00"
+    },
+    {
+      "author": null,
+      "title": "King Charles and Idris Elba to appear as double act for charity film",
+      "description": "The monarch and the movie star mark the 50th anniversary of the King's Trust by discussing how it has helped young people.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - UK",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca3d/live/a6c37f30-ef53-11f1-a094-5fdc692f3e33.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T19:57:11+00:00"
+    },
+    {
+      "author": null,
+      "title": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
+      "description": "Libby Carter, whose newlywed son died in an Oregon truck crash, joined Homeland Security as it announced 5,188 arrests over illegally issued CDLs.",
+      "url": "https://www.foxnews.com/politics/angel-mom-blames-newsom-cdl-policies-newlyweds-deaths-dhs-announces-5188-illegal-trucker-arrests",
+      "source": "FOX News - Most Popular",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/libby-carter-presser-1.jpg?ve=1&tl=1",
+      "category": "general",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-03T18:55:12+00:00"
+    },
+    {
+      "author": null,
+      "title": "Clubs scramble after Labor’s loss wipes out $50m worth of funding - Herald Sun",
+      "description": "Clubs scramble after Labor’s loss wipes out $50m worth of funding&nbsp;&nbsp;Herald Sun",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPM1BaM3lxZEg0QWJrVWhQWV9YQnRVQVBORmVLa3hLTC1BU1FiTm9HZDIwUkpPQXF6OEcydkhFX1JXMVI4c21SZ3VhMnF4Y2IwSEZ6RGcyc3l0Zy1nZjBsZkRyYVo3T0NfVV9WVC13RUN1ZGFtZlpHNXhaaEhrNF9BN3BfeVk0QXhHM1lZSjRaQ2Fvc0NHLWhaTHg1cEg4dUFSVXF2aXAxWGc1ajZSbnRzMmhfZ3lfSDBvdVEyOW1BbXRZTXFJQ1lqNVdsT2dJc1JEb1kzOWJSLU5FTGlqb1h0eTJfVkhfQmlpcGtzSU80ZjVMX0lrbmIzZ2dTY0dVQQ?oc=5",
+      "source": "Google News Sports AU",
+      "image": null,
+      "category": "sports",
+      "language": "en",
+      "country": "au",
+      "published_at": "2026-12-03T18:50:12+00:00"
+    },
+    {
+      "author": null,
+      "title": "David Jason says online allegations of being a 'sexual predator' are 'nasty and false'",
+      "description": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Entertainment & Arts",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg",
+      "category": "entertainment",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T18:02:18+00:00"
+    },
+    {
+      "author": null,
+      "title": "Health board reintroduces mandatory face masks as flu cases rise",
+      "description": "The measures come as flu numbers rose by nearly 40% in the last week of November, according to the latest data from Public Health Scotland.",
+      "url": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Health",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21ea/live/c686c6c0-ef11-11f1-bd44-5519a705eaf5.jpg",
+      "category": "health",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T16:48:05+00:00"
+    },
+    {
+      "author": null,
+      "title": "I can do better when racing Leclerc, says Hamilton",
+      "description": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T15:48:27+00:00"
+    },
+    {
+      "author": null,
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "description": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Business",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+      "category": "business",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T14:53:09+00:00"
+    },
+    {
+      "author": null,
+      "title": "Severe drought status lifted in parts of southern England",
+      "description": "The status for parts of Cornwall, Devon, Dorset, and Somerset has been lifted.",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g738689mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6972/live/35131dc0-ef0b-11f1-bd44-5519a705eaf5.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T12:50:22+00:00"
+    },
+    {
+      "author": null,
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "description": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T10:52:23+00:00"
+    },
+    {
+      "author": null,
+      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+      "description": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Business",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png",
+      "category": "business",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T09:50:12+00:00"
+    },
+    {
+      "author": null,
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Latin America & Caribbean",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T09:49:12+00:00"
+    },
+    {
+      "author": null,
+      "title": "British runner critical after Colombia crash",
+      "description": "Mike Humphreys was close to completing his run along the length of South America for MND.",
+      "url": "https://www.bbc.co.uk/news/articles/crp3e903v723o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e2f/live/ef661a40-eeea-11f1-99a1-253766e7ad8b.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-03T08:56:05+00:00"
+    },
+    {
+      "author": null,
+      "title": "Libs promised to axe stamp duty for first home buyers — but there’s a ‘sneaky’ five year twist - Herald Sun",
+      "description": "Libs promised to axe stamp duty for first home buyers — but there’s a ‘sneaky’ five year twist&nbsp;&nbsp;Herald SunFrom first homes to potholes – what happens now?&nbsp;&nbsp;Endeavour Hills Hallam Doveton Star Journal",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZTd6MExRVHMzdV9EUHZrazZGV3FWLWJUMjEwZDdDb2VzRzJZb0dZZWtIaVhlRThBWndkejNyXzMwOEV3NkRJMUE2OTBPZkx6Wm1iSjdCV1o4Q1dMdzVhTVZKV2ViSzFnQjBlZkR1UFFIdXBidDROSVFhdlFxcndhTFMtNWlJSFJNa0hVZmNVS0RpUXJUa1pyQmJmVVA5bE96Ulp4elhMZC1WU2tMQmlsdk9vY3Q2SVB2RGN1RmNwc2wwaXlUa1h1dmp0RVRpVmF4S1FSQm5MRlJJUlItYXI1Vm9ha3pvX01kQ0gxWDFZcGFlaXZyaGlpY042NnE4RkVQWkJPbk45LTF4WE1nLVJHdVJQclZacDFyeHpHTUtn?oc=5",
+      "source": "Google News Business AU",
+      "image": null,
+      "category": "business",
+      "language": "en",
+      "country": "au",
+      "published_at": "2026-12-03T01:48:20+00:00"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 47,
+  "articles": [
+    {
+      "id": "719bfc462db2e21b25ad94edc945b7b9",
+      "title": "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
+      "description": "LONDON, Dec 4 (Reuters) - The Bank of England (BoE) is stepping up pressure on lenders to ⁠move to post-quantum cryptography as soon as possible, according to two people briefed ‌on the discussion, accelerating earlier demands giving banks years to adapt.",
+      "content": "LONDON, Dec 4 (Reuters) - The Bank of England (BoE) is stepping up pressure onlenders to ⁠move to post-quantum cryptography as soon as possible, according to two people briefed ‌on the discussion, accelerating earlier demands giving banks years to ad... [2066 chars]",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/bank-of-england-urged-lenders-to-upgrade-quantum-security-as-soon-as-possible-sources-say",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/05/4247402.jpg",
+      "publishedAt": "2026-12-04T23:40:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1e30d944d63d9090db5a2c2e28a8772f",
+        "name": "The Star",
+        "url": "https://www.thestar.com.my",
+        "country": "my"
+      }
+    },
+    {
+      "id": "5e5af469dd406283d580ab184e80d497",
+      "title": "Thailand may speed up quantum transition",
+      "description": "Thailand's National Cyber Security Agency (NCSA) is considering accelerating the country's post-quantum cryptography (PQC) roadmap following a major wake-up call from the US government and global tech leaders, urging organisations to adopt stronger encryption systems before advanced quantum computers become powerful enough to break them.",
+      "content": null,
+      "url": "https://www.bangkokpost.com/business/general/3366685/thailand-may-speed-up-quantum-transition",
+      "image": "https://static.bangkokpost.com/media/content/dcx/2026/12/05/6329690_700.jpg",
+      "publishedAt": "2026-12-04T22:28:00Z",
+      "lang": "en",
+      "source": {
+        "id": "91120a92e0d24e24fbffb6d0affabfe6",
+        "name": "Bangkok Post",
+        "url": "https://www.bangkokpost.com",
+        "country": "th"
+      }
+    },
+    {
+      "id": "b82c212b07af47a1f4cf2e5b759ed0eb",
+      "title": "Evercore ISI says post-quantum cryptography urgency potential tailwind for IBM",
+      "description": "Evercore ISI analyst Amit Daryanani told investors that the growing urgency around post-quantum cryptography adds another potential tailwind for...",
+      "content": "Evercore ISI analyst Amit Daryanani told investors that the growing urgency around post-quantum cryptography adds another potential tailwind for IBM (IBM) broadly across its infrastructure, software, and consulting businesses. The firm contends that ... [254 chars]",
+      "url": "https://markets.businessinsider.com/news/stocks/evercore-isi-says-post-quantum-cryptography-urgency-potential-tailwind-for-ibm-1036826748",
+      "image": "https://markets.businessinsider.com/favicon-32x32.png",
+      "publishedAt": "2026-12-04T22:00:32Z",
+      "lang": "en",
+      "source": {
+        "id": "bce8b9fcd331f3552e3dcf603b83b80e",
+        "name": "Markets Insider",
+        "url": "https://markets.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a8da39e6ad4b8ae25064039e89686d3a",
+      "title": "Radware Helps Customers Accelerate Post-Quantum Cryptography Readiness",
+      "description": "Existing capabilities across its application delivery and security portfolio are designed to help enterprises begin their transition to quantum-resistant cryptography today",
+      "content": "Existing capabilities across its application delivery and security portfolio are designed to help enterprises begin their transition to quantum-resistant cryptography today\nMAHWAH, N.J., Dec. 04, 2026 (GLOBE NEWSWIRE) -- Radware® (NASDAQ: RDWR), a gl... [7213 chars]",
+      "url": "https://www.manilatimes.net/2026/12/05/tmt-newswire/globenewswire/radware-helps-customers-accelerate-post-quantum-cryptography-readiness/2484025",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1337239.jpg",
+      "publishedAt": "2026-12-04T20:08:09Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "0564a5419936f48639bdffd7f409a72a",
+      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "description": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
+      "content": "Cathie Wood's ARK Invest bought approximately $36.8 million worth of crypto-related stocks and Bitcoin ETF shares on Thursday, increasing its exposure to the industry as investors fled the market over fears that advances in AI and quantum computing c... [2646 chars]",
+      "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg",
+      "publishedAt": "2026-12-04T20:06:06Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "53839148b79de2bca02cd1af648f052c",
+      "title": "Anthropic's quantum lattice cryptography breakthrough shakes crypto, but Bitcoin and Ethereum stay safe: why BTC and ETH investors have no immediate reason to worry about quantum encryption fears",
+      "description": "Is Bitcoin safe from Anthropic's quantum lattice research? Crypto fell, but Anthropic's quantum lattice research is not the proven cause. Bitcoin fell 3.98% to $50,712.67, Ether dropped 3.52% to $1,554.59 and the Nasdaq Crypto Index lost 5.25%. The papers target ML-KEM and ML-DSA, not the elliptic-curve signatures protecting BTC and ETH. Anthropic says the work has no practical consequences, so investors have no immediate quantum reason to sell.",
+      "content": "Synopsis\nIs Bitcoin safe from Anthropic's quantum lattice research? Crypto fell, but Anthropic's quantum lattice research is not the proven cause. Bitcoin fell 3.98% to $50,712.67, Ether dropped 3.52% to $1,554.59 and the Nasdaq Crypto Index lost 5.2... [5351 chars]",
+      "url": "https://economictimes.indiatimes.com/world/us/anthropics-quantum-lattice-cryptography-breakthrough-shakes-crypto-but-bitcoin-and-ethereum-stay-safe-why-btc-and-eth-investors-have-no-immediate-reason-to-worry-about-quantum-encryption-fears/articleshow/136457855.cms",
+      "image": "https://img.etimg.com/thumb/msid-136457983,width-1200,height-900,imgsize-100150,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-04T18:18:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "8c1ffd283d9f368e26a6fd0249603f69",
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "description": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+      "content": "Elon Musk sought to reassure cryptocurrency investors Friday, saying recent advances in artificial intelligence do not pose an immediate threat to their digital assets, a day after fears over the security of modern cryptography triggered one of Bitco... [3294 chars]",
+      "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png",
+      "publishedAt": "2026-12-04T18:15:47Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8bf23fc45a7c625c6c1b01ebe7714224",
+      "title": "Italy races to bolster cyber defences against quantum attacks",
+      "description": "Italy works to meet EU post-quantum cryptography deadline Read more at straitstimes.com.",
+      "content": "MILAN, Dec 4 - Italy is working to meet an end-2026 deadline set by the European Union to strengthen the country's cyber defences against any future quantum-powered attacks, two officials briefed on the matter said.\nEU member states in June 2025 adop... [1721 chars]",
+      "url": "https://www.straitstimes.com/world/europe/italy-working-to-meet-year-end-deadline-for-quantum-safe-migration-strategy-sources-say",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f133fb68b884bf271187b628779247f5ca98bcc098530cfa7f856257ff2e7ac8?t=og",
+      "publishedAt": "2026-12-04T18:03:47Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "0b03d59578fcfd15c04405e7423c45da",
+      "title": "Will AI Really Defeat Cryptography?",
+      "description": "There's no immediate threat. But we can't afford to dismiss the breakthrough by Anthropic.",
+      "content": "It's a funny old business, cryptography. Nobody has a clue what we do. Then, all of a sudden, we're front-page news.\nI've spent nearly three decades working in one of the more obscure corners of mathematics.\nIt happens to protect everything you've ev... [5216 chars]",
+      "url": "https://www.newsweek.com/will-ai-really-defeat-cryptography-12795248",
+      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2305371880.jpg?w=1200&crop=1",
+      "publishedAt": "2026-12-04T18:02:50Z",
+      "lang": "en",
+      "source": {
+        "id": "5b07f2eba74fc799fd5d1ee46c5bafc3",
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6ef629985c59b9847368d9b616161454",
+      "title": "AI breakthrough rattles Bitcoin: Why are fears over post-quantum cryptography triggering a sell-off?",
+      "description": "Bitcoin fell sharply amid concerns that advances in AI could eventually threaten encryption standards used by cryptocurrencies. Officials say there is no immediate widespread risk, while Bitcoin developers and other blockchain networks are exploring post-quantum security solutions.",
+      "content": "Bitcoin has come under fresh pressure lately, with its value falling further below the $50,000 mark, as concerns over advances in artificial intelligence (AI) and their potential implications for global encryption standards rattle cryptocurrency mark... [3972 chars]",
+      "url": "https://www.livemint.com/market/stock-market-news/ai-breakthrough-rattles-bitcoin-why-are-fears-over-post-quantum-cryptography-triggering-a-selloff-11796398396627.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/Bitcoin_1796402063873_hXIp_1796402070131_4njC_0737_1796405406731_eUWm_1796405406883_cdEm_d8eb6430-c4ac-4f66-ad6a-e7a60e4d938f_1o0P.jpg",
+      "publishedAt": "2026-12-04T17:34:57Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 9,
+  "articles": [
+    {
+      "id": "3e477773837e49441d7942a300e34ae1",
+      "title": "Corvic AI and IndyKite Partner to Address Enterprise AI Agent Intelligence and Governance",
+      "description": "Corvic AI and IndyKite announced a strategic partnership to address these challenges by combining enterprise data engineering, contextual intelligence, and agent authority.",
+      "content": "As artificial intelligence moves beyond chatbots and into autonomous enterprise applications, businesses are confronting a challenge that extends beyond generating accurate answers. They must determine what AI agents should know, how they should inte... [7844 chars]",
+      "url": "https://techbullion.com/corvic-ai-and-indykite-partner-to-address-enterprise-ai-agent-intelligence-and-governance/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/AI-Agent-Intelligence-and-Governance.png",
+      "publishedAt": "2026-12-09T20:08:46Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "143656869978ba14582e1aa6bf34a03d",
+      "title": "'You're fired!' EU moves to ban algorithmic sacking",
+      "description": "A leaked draft of the Commission's Quality Jobs Act bans algorithms from firing workers, outlaws practices such as brain data processing and emotion tracking, lets unions request reviews of flawed systems with compensation for harm, and creates an EU-wide right to disconnect.",
+      "content": "The European Commission is set to present a draft law that bans unethical uses of artificial intelligence (AI) in the workplace, stops machines from firing workers and gives staff the right to have the algorithms that manage them reviewed and contest... [3238 chars]",
+      "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+      "image": "https://images.euronews.com/articles/stories/10/02/71/88/1200x675_cmsv2_63cb2c6b-1eb1-5ea6-9e70-cee4ad83da32-10027188.jpg",
+      "publishedAt": "2026-12-09T15:15:46Z",
+      "lang": "en",
+      "source": {
+        "id": "3d24c816061d69b2e23b8583aed9b447",
+        "name": "Euronews",
+        "url": "https://www.euronews.com",
+        "country": "fr"
+      }
+    },
+    {
+      "id": "3d87d5aa4515b211d32dccbe86813790",
+      "title": "The retrieval architecture that gets AI to production",
+      "description": "Explore how hybrid retrieval, vector search, embedding models, and optimized retrieval infrastructure help enterprise AI applications scale while balancing relevance, latency, and cost.",
+      "content": "Presented by Elastic\nAs organizations build their own AI applications and agents, the same failure mode keeps showing up: applications that handle a flawless demo are falling apart in production. The surprising part? It’s usually not the model’s faul... [9343 chars]",
+      "url": "https://venturebeat.com/infrastructure/the-retrieval-architecture-that-gets-ai-to-production",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/wMdpHebsTzgqfPS1Ozw5f/5561c6e359939a4f9843a8d2eab79ac2/Gemini_Generated_Image_r43nxur43nxur43n.jpeg?w=800&q=75",
+      "publishedAt": "2026-12-09T15:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b669a363e34e1a8211e6f2cd9c5420a4",
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ccd26c026f5286b725223b15b4e0c3be",
+      "title": "Swara Baby Products submits fair disclosure code for UPSI compliance",
+      "description": "Swara Baby Products submitted its Code of Practices for Fair Disclosure of UPSI to NSE and BSE on December 9, 2026. The code was approved by the Board on June 27, 2026, to comply with SEBI PIT Regulations, 2015. A Structured Digital Database will track UPSI sharing for at least eight years. The Compliance Officer oversees disclosures, ensuring uniform dissemination to avoid selective trading.",
+      "content": "Swara Baby Products Limited submitted its Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information (UPSI) to the National Stock Exchange of India and BSE Limited. The submission, made under Regulation 8(2) of th... [7413 chars]",
+      "url": "https://scanx.trade/stock-market-news/companies/swara-baby-products-submits-fair-disclosure-code-upsi-compliance/58363027",
+      "image": "https://news-images.dhan.co/swara-baby-products-submits-fair-disclosure-code-upsi-compliance.jpg",
+      "publishedAt": "2026-12-09T11:57:15Z",
+      "lang": "en",
+      "source": {
+        "id": "f746366686e467440a63dd26dbb72053",
+        "name": "scanx.trade",
+        "url": "https://scanx.trade",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b1d0b8324270f665880e4c9bb57d441a",
+      "title": "Future-Ready Finance Careers: 6 skills every commerce graduate should develop",
+      "description": "Grads can stand out by learning tools such as Excel, SQL, Python, and Power BI; using AI responsibly; and strengthening analytical thinking and communication.",
+      "content": "A commerce degree gives you a strong foundation in accounting, taxation, economics, and business law. That foundation matters, and it opens many doors. But finance today looks different from what it did even a few years ago. Employers are looking for... [639 chars]",
+      "url": "https://www.hindustantimes.com/education/features/futureready-finance-careers-6-skills-every-commerce-graduate-should-develop-101796813255607.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/photo-1631511258193-252ab3da6b8b_1796813580710_yP0z_1796813587660_1sfc_408c0315-d841-49cb-8ca7-7e6131bc5962_KI13.jpg",
+      "publishedAt": "2026-12-09T11:07:30Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "df786341582311ba6610a45ce38e572f",
+      "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+      "description": "Woolworths shuts online shopping after hackers breached a customer database with 14 million customer records.",
+      "content": "Australia has hosted an emergency meeting with top supermarkets following a cyberattack on its biggest grocer, the latest in a series of artificial intelligence (AI)-led hacks targeting the country’s major companies.\nWoolworths, which controls nearly... [2390 chars]",
+      "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T041420Z_731767238_RC244PAX5X9D_RTRMADP_3_AUSTRALIA-CYBER-1796796837.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-09T07:58:31Z",
+      "lang": "en",
+      "source": {
+        "id": "8ed6c6b6dec4f35a4963354fb78b9754",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com",
+        "country": "qa"
+      }
+    },
+    {
+      "id": "270c3cba46e990cf549dad7fcce07a90",
+      "title": "Woolworths switches off online shopping in Australia and New Zealand as its cyber crisis spreads",
+      "description": "Four days after telling the ASX that cyber criminals had raided its customer database, Woolworths Group has done something far more drastic. It has pulled the plug on online...",
+      "content": "Four days after telling the ASX that cyber criminals had raided its customer database, Woolworths Group has done something far more drastic. It has pulled the plug on online shopping.\nWoolworths Supermarkets in Australia and New Zealand, BIG W and Mi... [17576 chars]",
+      "url": "https://itwire.com/business-it-news/security/woolworths-switches-off-online-shopping-in-australia-and-new-zealand-as-its-cyber-crisis-spreads",
+      "image": "https://media.itwire.com/2026/12/09/woolworths-switches-off-online-shopping-in-australia-and-new-zealand-as-its-cyber-crisis-spreads-79b2c34fa199.webp",
+      "publishedAt": "2026-12-09T00:16:05Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "d62f141b74d564fd3d46c9bbf7e87502",
+      "title": "BDMS tightens security after data leak",
+      "description": "Bangkok Dusit Medical Services Plc (BDMS) is stepping up measures to safeguard its patient database and coordinating with state agencies, following reports of a partial leak of hospital patient data.",
+      "content": "Bangkok Dusit Medical Services Plc (BDMS) is stepping up measures to safeguard its patient database and coordinating with state agencies, following reports of a partial leak of hospital patient data.\n.krowten SMDB eht ni slatipsoh ta stneitap fo atad... [1770 chars]",
+      "url": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak",
+      "image": "https://static.bangkokpost.com/media/content/dcx/2026/12/09/6334344_700.jpg",
+      "publishedAt": "2026-12-09T00:15:00Z",
+      "lang": "en",
+      "source": {
+        "id": "91120a92e0d24e24fbffb6d0affabfe6",
+        "name": "Bangkok Post",
+        "url": "https://www.bangkokpost.com",
+        "country": "th"
+      }
+    },
+    {
+      "id": "cac3a66577b8db6d29aabe1f7e58104c",
+      "title": "Hackers on Dark Web claim access to 2.7 billion records of JP Morgan, including 38 million customer profiles; bank denies report; says: We have found ...",
+      "description": "An actor on an underground forum on Dark Web claimed to be offering JPMorgan Chase database of more than 2.7 billion records across 24 linked datasets,",
+      "content": "Representative Image\nAn actor on an underground forum on Dark Web claimed to be offering JPMorgan Chase database of more than 2.7 billion records across 24 linked datasets, about 1.8TB raw (roughly 410 GB compressed). The data is said to include 38 m... [2991 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/hackers-on-dark-web-claim-access-to-2-7-billion-records-of-jp-morgan-including-38-million-customer-profiles-bank-denies-report-says-we-have-found-/articleshow/136576556.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136576565,width-1280,height-720,imgsize-61464,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 19,
+  "articles": [
+    {
+      "id": "2f2bb6cbb03589400bfd6237a14c06e4",
+      "title": "How encryption works, and why AI has cryptographers worried",
+      "description": "AI is getting better at solving the kinds of math problems we count on to keep our digital secrets safe. What does that mean for the future of cryptography?",
+      "content": "Over the past few weeks, cryptography has been all over the news, fueled by rumors, vague announcements and lots of social media posts. The National Security Agency urged a rapid switch to quantum-resistant encryption, seemingly following weaknesses ... [6770 chars]",
+      "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/",
+      "image": "https://static.scientificamerican.com/dam/asset/84f5a2a0-5f29-4931-bbfe-1a292dee1562/cryptography-cracking.jpg?m=1797019677.259&w=1200",
+      "publishedAt": "2026-12-11T20:43:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9290338c23f31e3f547a2dbfa1c52c03",
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0c677f69af081ef38a8d354c65fe8af3",
+      "title": "Help at hand for banks, insurers to prepare early for attack: Framework to assess quantum risks unveiled",
+      "description": "Developed in consultation with India's financial regulators, the framework would help institutions identify vulnerabilities in their IT infrastructure, servers and networks, and suggest a migration pathway towards post-quantum cryptography.",
+      "content": "Synopsis\nDeveloped in consultation with India's financial regulators, the framework would help institutions identify vulnerabilities in their IT infrastructure, servers and networks, and suggest a migration pathway towards post-quantum cryptography.\n... [2947 chars]",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/help-at-hand-for-banks-insurers-to-prepare-early-for-attack-framework-to-assess-quantum-risks-unveiled/articleshow/136665415.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-46928,resizemode-75,msid-136665415/industry/banking/finance/banking/help-at-hand-for-banks-insurers-to-prepare-early-for-attack-framework-to-assess-quantum-risks-unveiled.jpg",
+      "publishedAt": "2026-12-11T18:40:28Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "fff5cd505d6db410ce2355f8a5fbaeb5",
+      "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+      "description": "A group of cryptography experts say preventing researchers from using models such as Claude to crack codes makes it harder to find new vulnerabilities",
+      "content": "Dozens of cybersecurity experts have criticized leading artificial intelligence companies for adding antihacking measures to their models and said this could stall research into how to make the Internet safer.\nIn a letter dated December 11, researche... [2633 chars]",
+      "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+      "image": "https://static.scientificamerican.com/dam/asset/7a61d9fc-eb43-4bda-b162-77e7cc75d050/Anthropic.jpg?m=1797019545.173&w=1200",
+      "publishedAt": "2026-12-11T17:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9290338c23f31e3f547a2dbfa1c52c03",
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "18269f011cd95f1d42e1172446776e8f",
+      "title": "AI risk to world’s cryptography systems is a ticking time bomb",
+      "description": "The recent developments lend new urgency to research into alternative forms of cryptography.",
+      "content": "Eight of the world’s biggest technology companies have issued an extraordinary joint warning that urges businesses and organisations to upgrade to advanced encryption “as soon as possible”.\nThe joint statement follows a revelation by the US National ... [5610 chars]",
+      "url": "https://scroll.in/article/1097564/ai-risk-to-worlds-cryptography-systems-is-a-ticking-time-bomb",
+      "image": "https://sc0.blr1.cdn.digitaloceanspaces.com/book/216910-mpwefbpvbl-1796641417.jpg",
+      "publishedAt": "2026-12-11T16:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "41ffcb0a7e770544afd8def89d1e0674",
+        "name": "Scroll.in",
+        "url": "https://scroll.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "027db7d6d6a360bb6e27fa141efd4a1e",
+      "title": "Quantum Work, Reviews Bitcoin Design",
+      "description": "Block said Thursday it is speeding up post-quantum work across Cash App, Square, Bitkey and Proto, and welcomed the bitcoin developers’ cryptography upgrade design.",
+      "content": "Block (XYZ) said Thursday that it is speeding up its post-quantum security work across Cash App, Square, its Bitkey bitcoin wallet, its Proto mining business and its corporate systems, and that it welcomes a cryptography upgrade design from a group o... [3838 chars]",
+      "url": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Maxi-Jack-Dorsey-Unveils-Chat-App.jpg",
+      "publishedAt": "2026-12-11T14:55:00Z",
+      "lang": "en",
+      "source": {
+        "id": "c7b51016224e0beee4dede7dac97511e",
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "125eb9d72394d357417f1181f88027cb",
+      "title": "ECB considers cryptographic agility to protect digital euro",
+      "description": "ECB-DIGITAL EURO/CRYPTOGRAPHY:ECB considers 'cryptographic agility' to protect digital euro",
+      "content": "MILAN, Dec 11 (Reuters) - The European Central Bank hopes to design the IT infrastructure of its digital euro in a way that will make it easier to adapt its cryptographic algorithms to ever-changing cyber threats, a senior policymaker said on Friday.... [1385 chars]",
+      "url": "https://www.livemint.com/technology/ecb-considers-cryptographic-agility-to-protect-digital-euro-11796999563722.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
+      "publishedAt": "2026-12-11T14:32:43Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "53656a4bd3c596d289fc9904919120f0",
+      "title": "Bitcoin's $52 billion dilemma: Will it freeze Satoshi Nakamoto's fortune to save itself?",
+      "description": "As concerns grow over the potential threat posed by quantum computing to Bitcoin's cryptography, the cryptocurrency community is debating whether vulnerable holdings, including an estimated 1.1 million coins attributed to Satoshi Nakamoto, should be frozen, restricted or left untouched.",
+      "content": "The race to safeguard Bitcoin against the next generation of computing has brought a once-unthinkable proposition into the open: that protecting the cryptocurrency may require freezing the roughly $52 billion fortune attributed to its supposed creato... [6798 chars]",
+      "url": "https://www.moneycontrol.com/news/business/bitcoin-s-quantum-threat-revives-debate-over-freezing-satoshi-nakamoto-s-52-billion-fortune-14102007.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261211134946_satoshi-nakamoto-bitcoin.png",
+      "publishedAt": "2026-12-11T13:55:31Z",
+      "lang": "en",
+      "source": {
+        "id": "fd3677545b80d5db7541de8e111d27ba",
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "8a949b320a37d1169892978f9dcf2d10",
+      "title": "MiniMax restricts M4 after it proved unexpectedly strong at cryptography",
+      "description": "Only vetted institutions can test the internal model that kept M4’s full cryptography skills. MiniMax shares jumped as much as 21% on Friday.",
+      "content": "Only vetted research institutes, companies and developers will get to test the strongest version of MiniMax’s newest AI model, the Shanghai-based lab said on Friday. Called MiniMax Internal Model, it keeps abilities in areas such as cryptography. Min... [3155 chars]",
+      "url": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model",
+      "image": "https://media.thenextweb.com/2026/10/minimax-logo-phone-ai-letters-background.jpg",
+      "publishedAt": "2026-12-11T13:45:07Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "078319e47ccc1f3b2fb442106632ecd3",
+      "title": "What's next for Windows in 2027? The Windows Central Podcast talks visual refresh, post-quantum cryptography, and AI destroying humanity",
+      "description": "On this episode of the Windows Central Podcast: Breaking down what a visual refresh for Windows might look like, and the alarming warnings around AI and encryption.",
+      "content": "In Episode 413 of the Windows Central Podcast, Daniel Rubino and Zac Bowden examine Microsoft's roadmap for Windows 11 version 27H2, detailing reports of a subtle visual refresh planned for late 2027. Rather than launching a full-blown Windows 12 dur... [3279 chars]",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/whats-next-for-windows-in-2027-the-windows-central-podcast-talks-visual-refresh-post-quantum-cryptography-and-ai-destroying-humanity",
+      "image": "https://cdn.mos.cms.futurecdn.net/hPutQdZQe4uCjDCpgLk3HH-2393-80.png",
+      "publishedAt": "2026-12-11T13:38:02Z",
+      "lang": "en",
+      "source": {
+        "id": "15e838c11ec107f2fad197ea48c6cc48",
+        "name": "Windows Central",
+        "url": "https://www.windowscentral.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "fad02435269bb9f28deda37476db0875",
+      "title": "UBS sees narrowing window for encryption upgrades as AI advances",
+      "description": "UBS says AI advances narrow the window for post-quantum cryptography; two labs moved migration targets to the first half of 2027 from 2030-35.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4681601-ubs-sees-narrowing-window-for-encryption-upgrades-as-ai-advances",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1397047849/image_1397047849.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-11T13:30:22Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    }
+  ]
+}

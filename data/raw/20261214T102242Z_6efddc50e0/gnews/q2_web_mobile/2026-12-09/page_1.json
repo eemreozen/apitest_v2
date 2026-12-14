@@ -1,0 +1,154 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 9,
+  "articles": [
+    {
+      "id": "ba1b8d74d4f82f24fea8274c7e94340c",
+      "title": "EPFO crackdown: Retirement fund body to tap GST, Income Tax and other agencies to track unregistered firms",
+      "description": "According to the BS report, the EPFO is already pulling GST records through three APIs and has signed a pact with the Government e-Marketplace (GeM).",
+      "content": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ... [2316 chars]",
+      "url": "https://www.livemint.com/news/india/epfo-crackdown-retirement-fund-body-to-tap-gst-income-tax-and-other-agencies-to-track-unregistered-firms-11796819733226.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/EPFO_1732593790192_1796822938021_82nn_79c93d13-c913-4920-9895-e5cc9b7a09c9_tmlj.PNG",
+      "publishedAt": "2026-12-09T13:32:40Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "5dd0542a49905145cf6db64cae205101",
+      "title": "WhatsApp May Allow Third-Party AI Bots in Chats, But There's A Catch",
+      "description": "WhatsApp is reportedly testing a new Agents feature that could let users connect up to five third-party AI assistants using API keys.",
+      "content": "WhatsApp is reportedly testing a new Agents feature that could let users connect up to five third-party AI assistants using API keys.\nWhatsApp is exploring a way to bring AI agents from other companies directly into its messaging app. The feature cou... [3334 chars]",
+      "url": "https://www.news18.com/tech/whatsapp-may-allow-third-party-ai-bots-in-chats-but-theres-a-catch-10459238.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/WhatsApp-AI-2026-12-cf86c6a4ecef7cc7f2435ec00e4a7d68-1200x675.jpg",
+      "publishedAt": "2026-12-09T07:28:57Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "97bfc3d86f639d02f155895e4fa1a205",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "description": "Microsoft patches a record 1,329 security flaws, including two actively exploited vulnerabilities in Azure API Management and Exchange Server.",
+      "content": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\nOf these vulnerabilities, 811 security flaws have been addresse... [6991 chars]",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1700-nu-rw-lo-l85-e365/ms-code.png",
+      "publishedAt": "2026-12-09T06:22:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b98db8944e06a4cac46603dbe68a4c2c",
+      "title": "Meta Releases Muse Ember 1.1 With 30% Lower API Pricing",
+      "description": "The company said it has reduced prices for new input and output tokens by 30%, while cached input reads are now 50% cheaper.",
+      "content": "Meta has released Muse Ember 1.1, an updated version of its AI model, with improved agentic tasks, coding and multimodal capabilities, alongside a 30% reduction in input and output token prices.\nMuse Ember 1.1 is available through the Meta Model API ... [1767 chars]",
+      "url": "https://analyticsindiamag.com/ai-news/meta-releases-muse-ember-11-with-30-lower-api-pricing",
+      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1769243010830-b8d6fa8e-9dbe-4384-bc8a-9ebe4efe84f1-82mf5u.webp&v=2",
+      "publishedAt": "2026-12-09T05:50:56Z",
+      "lang": "en",
+      "source": {
+        "id": "628299239469ffa8b7dbb809aabbcc2e",
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "df8e17504455356aef278f017f8f5b98",
+      "title": "AI agent audit trails: What regulators actually need to see",
+      "description": "By Tyler Akidau for Redpanda Think about an agent that reviews credit applications. It denies one, the applicant complains, and a regulator asks the obvious question: Why was this application rejected? For many enterprises running agents today, the honest answer is uncomfortable. The agent was handed an API key, pointed at the data, and that",
+      "content": "By Tyler Akidau for Redpanda\nThink about an agent that reviews credit applications. It denies one, the applicant complains, and a regulator asks the obvious question: Why was this application rejected? For many enterprises running agents today, the h... [9113 chars]",
+      "url": "https://abc17news.com/stacker-ai/2026/12/08/ai-agent-audit-trails-what-regulators-actually-need-to-see/",
+      "image": "https://abc17news.b-cdn.net/abc17news.com/2026/12/Redpanda-AI-agent-audit-trails.jpg",
+      "publishedAt": "2026-12-09T05:40:18Z",
+      "lang": "en",
+      "source": {
+        "id": "d5a02d07558c5563d72576efc406e608",
+        "name": "ABC17News.com",
+        "url": "https://abc17news.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6a0129950bb8201639fec9c346904ca5",
+      "title": "Google Launches Nano Banana 3 With Precise Image Editing, Editable Text & 8K Upscaling: What's New",
+      "description": "Google launched Nano Banana 3, its most precise AI image model yet, offering individual element editing, editable layers, transparent backgrounds and 8K upscaling. API pricing starts at $0.034 per image.",
+      "content": "Google has introduced Nano Banana 3, which it calls its most precise image model yet. The model lets teams edit single elements of an image instead of regenerating the whole picture. The new image model, aimed at businesses, is available through the ... [2046 chars]",
+      "url": "https://www.freepressjournal.in/tech/google-launches-nano-banana-3-with-precise-image-editing-editable-text-8k-upscaling-whats-new",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-09/1tyioy8s/nanobanana3.png",
+      "publishedAt": "2026-12-09T04:43:04Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e61268584e9b5f5e3a594cd6d72b78c3",
+      "title": "Sean Strickland claims Israel Adesanya’s UFC decline is ‘by design’ as he criticizes promotion",
+      "description": "Sean Strickland thinks the UFC never gave Israel Adesanya a chance to maintain his legacy towards the backend of his career. This past Saturday, Israel Adesanya suffered his fifth loss in a row when he was beaten by Roman Kopylov in the UFC Saudi Arabia main event.",
+      "content": "Sean Strickland thinks the UFC never gave Israel Adesanya a chance to maintain his legacy towards the backend of his career.\nThis past Saturday, Israel Adesanya suffered his fifth loss in a row when he was beaten by Roman Kopylov in the UFC Saudi Ara... [1704 chars]",
+      "url": "https://www.yardbarker.com/mma/articles/sean_strickland_claims_israel_adesanyas_ufc_decline_is_by_design_as_he_criticizes_promotion/s1_17651_44685344",
+      "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
+      "publishedAt": "2026-12-09T02:11:30Z",
+      "lang": "en",
+      "source": {
+        "id": "8d71923b22fd94776aed4dd1c611fd91",
+        "name": "Yardbarker",
+        "url": "https://www.yardbarker.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3f6ec9789ae910d6dabd7d96bbcde3d8",
+      "title": "YepAPI’s Pay-As-You-Go SEO Data API Suite Reaches 49 Endpoints",
+      "description": null,
+      "content": null,
+      "url": "https://www.apg-wi.com/online_features/press_releases/yepapi-s-pay-as-you-go-seo-data-api-suite-reaches-49-endpoints/article_9a462143-72f7-5871-8d6f-8c8d67c7f334.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/apg-wi.com/content/tncms/assets/v3/editorial/6/a8/6a83c698-364e-528a-b882-0bc6387106cf/6b1913e312cbf.image.jpg?crop=1080%2C567%2C0%2C20",
+      "publishedAt": "2026-12-09T00:30:01Z",
+      "lang": "en",
+      "source": {
+        "id": "1f12cbd96a5e81993e89c183ea1216a5",
+        "name": "APG-WI",
+        "url": "https://www.apg-wi.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "09877ab28aae19523879d5454e8e279d",
+      "title": "US Gasoline, Distillate Inventories See Huge Gains",
+      "description": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4",
+      "content": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4. In the week prior, US crude oil inventories fell 1.191 million barrels.\nCommercial crude oil in... [2204 chars]",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_bpvc7iw2xe.jpg",
+      "publishedAt": "2026-12-09T00:12:26Z",
+      "lang": "en",
+      "source": {
+        "id": "1fc0d2b0cf3d92c9d8bfae0b4ee9b6ce",
+        "name": "OilPrice",
+        "url": "https://oilprice.com",
+        "country": "us"
+      }
+    }
+  ]
+}

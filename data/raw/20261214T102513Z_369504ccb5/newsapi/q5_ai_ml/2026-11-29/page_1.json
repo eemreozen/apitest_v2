@@ -1,0 +1,1059 @@
+{
+  "status": "ok",
+  "totalResults": 81,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Meta study finds theory beats worked examples for small LLMs on math",
+      "description": "Smaller LLMs benefit more from theoretical context, enhancing efficiency and accuracy, but larger models see diminishing returns.\nThe post Meta study finds theory beats worked examples for small LLMs on math appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/meta-study-theory-context-small-llm-math/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29162916/library-meta-study-finds-theory-beats-worked-examples-for-small--800x450.jpg",
+      "publishedAt": "2026-11-29T21:29:22Z",
+      "content": "Handing Qwen3-14B the relevant theory more than doubled its pass@1 accuracy and cut the tokens it burned along the waySmall language models apparently do better at math when you give them the textboo… [+3757 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CryptoSlate"
+      },
+      "author": "Liam Akiba Wright",
+      "title": "India’s Scaler used AI agents to make about 650,000 call attempts in three months",
+      "description": "Sarvam reported about 200,000 unique learner interactions over three months and left the counting method unspecified.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/indias-scaler-used-ai-agents-to-make-about-650000-call-attempts-in-three-months/",
+      "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/11/scaler-learner-voice-calls-960x720.webp",
+      "publishedAt": "2026-11-29T21:10:47Z",
+      "content": "Scaler, an Indian education platform, used Sarvams AI voice agents to make about 650,000 outbound call attempts over three months. Sarvam reported about 200,000 unique learner interactions from those… [+3347 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+      "description": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T21:00:00Z",
+      "content": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental… [+1932 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seroundtable.com"
+      },
+      "author": "Barry Schwartz",
+      "title": "Google Search Console To Add Click Data For Generative Al Features Report",
+      "description": "In the coming weeks, Google will add click data to reports for its Search Console Generative AI features report, according to an anonymous source.  Google will likely roll this out slowly, I'd guess v",
+      "url": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+      "urlToImage": "https://images.seroundtable.com/google-ai-reporting-hero-ftLQry9l.jpg",
+      "publishedAt": "2026-11-29T20:06:52Z",
+      "content": "In the coming weeks, Google will add click data to reports for its Search Console Generative AI features report, according to an anonymous source. Google will likely roll this out slowly, I'd guess v… [+2828 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "daemondave",
+      "title": "pirateface.co: The Resistance to Closed Weight AI LLM models",
+      "description": "We tried embargo against technology to stop IEDs. It never works, all you do with legislation is handicap defenders while attackers operate freely. It's gun control only stops good guys all over again. There's a new site operating on torrents to seed and dist…",
+      "url": "https://slashdot.org/submission/17352625/piratefaceco-the-resistance-to-closed-weight-ai-llm-models",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T19:54:48Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "fiskeben",
+      "title": "Show HN: An IRC Bouncer for Meshtastic",
+      "description": "I made an IRC bouncer that acts as a proxy to Meshtastic so that I can send and receive messages with an IRC client.Disclaimer: yes, this project makes heavy use of LLM in development. That's besides the point.It started out as a spur of the moment idea to le…",
+      "url": "https://github.com/fiskeben/meshtastik",
+      "urlToImage": "https://opengraph.githubassets.com/69e9e8ffbb34e4f21da61748e8807284f2651dcd2607740913d32eda323dd0e1/fiskeben/meshtastik",
+      "publishedAt": "2026-11-29T19:49:52Z",
+      "content": "meshtastik is a single-binary Go CLI for administering a local Meshtastic radio node over serial, TCP or BLE. It replaces the Python meshtastic CLI for node configuration and inspection.\r\nRequires no… [+20602 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Omar Sohail",
+      "title": "Computer Scientist Yann LeCun Says “We’re Never Going To Get To Human-Level AI By Just Training On Text,” As He Compares The Biggest LLMs To A 4-Year-Old",
+      "description": "Prominent artificial intelligence researcher Yann LeCun is pushing back against the industry’s heavy reliance on scaling text-based LLMs, believing that training systems solely on written data will never produce human-level intelligence. In a recent interview…",
+      "url": "https://wccftech.com/yann-lecun-never-get-to-human-level-ai-training-on-text-4-year-old/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Computer-scientist-Yann-LeCun.jpg",
+      "publishedAt": "2026-11-29T19:26:21Z",
+      "content": "Prominent artificial intelligence researcher Yann LeCun is pushing back against the industrys heavy reliance on scaling text-based LLMs, believing that training systems solely on written data will ne… [+2561 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
+      "description": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that model meeting those criteria in product…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:56:00Z",
+      "content": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria… [+1387 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+      "description": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any metadata that describes them. You can then annotate these d…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:51:00Z",
+      "content": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any… [+1403 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Times News Network",
+      "title": "CMI to conduct AI summit on Jan 8 and 9",
+      "description": "CMI and AlgoLabs host generative AI & ML summit in Chennai Jan 8-9, 2027, focusing on scaling safe real-world AI across four tracks.",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/cmi-to-conduct-ai-summit-on-jan-8-and-9/articleshow/136274737.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136274736/136274736.jpg",
+      "publishedAt": "2026-11-29T18:50:58Z",
+      "content": "Follow Us On Social Media\r\nWho is Preeti Prajapati? Meet the viral influencer turning ordinary Bhopal streets into fashion runways, one lane at a timeCapricorn Shani Horoscope Today, 30 November 2026… [+1603 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wideband.dev"
+      },
+      "author": "valliveeti",
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "description": "I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an 'intelligence from a tap'-solution.But for that to happen you can't be reselling Claude tokens as y…",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:35:17Z",
+      "content": "Keys work once your plan is active.\r\nCopy this key now. It is shown only once.\r\nCopy"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "Long-Time Slashdot Reader Open Sources 'QuakeC Studio' IDE with Quick Edit-and-Play Loop",
+      "description": "In 1996 John Carmack developed QuakeC, a compiled language for programming Quake. \n\n30 years later Arlo (Slashdot reader #1,223) stopped by with an early Christmas present:\n\nI've been building QuakeC Studio, a free, open-source IDE for QuakeC. It runs on macO…",
+      "url": "https://games.slashdot.org/story/26/11/29/0526245/long-time-slashdot-reader-open-sources-quakec-studio-ide-with-quick-edit-and-play-loop",
+      "urlToImage": "https://a.fsdn.com/sd/topics/topicquake.gif",
+      "publishedAt": "2026-11-29T18:15:00Z",
+      "content": "In 1996 John Carmack developed QuakeC, a compiled language for programming Quake.30 years later Arlo (Slashdot reader #1,223) stopped by with an early Christmas present:\r\nI've been building QuakeC St… [+1425 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "MIT’s SwaT lets AI agents share memory across model families, boosting accuracy 40%",
+      "description": "SwaT's memory-sharing innovation could revolutionize AI collaboration, enhancing efficiency and cross-model communication significantly.\nThe post MIT’s SwaT lets AI agents share memory across model families, boosting accuracy 40% appeared first on Crypto Brie…",
+      "url": "https://cryptobriefing.com/mit-swat-llm-agents-kv-cache-transfer/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29131130/library-mit-s-swat-lets-ai-agents-share-memory-across-model-fami-800x450.jpg",
+      "publishedAt": "2026-11-29T18:11:37Z",
+      "content": "A compact mapper lets language models from different families swap internal memory caches instead of passing text summaries back and forthAI agents have a communication problem. When one model needs … [+3337 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "John Chen",
+      "title": "Google warns hackers are using LLMs to weaponize freshly patched bugs",
+      "description": "The rapid exploitation of patched vulnerabilities by AI-driven tools necessitates a shift in cybersecurity strategies towards real-time patch management.\nThe post Google warns hackers are using LLMs to weaponize freshly patched bugs appeared first on Crypto B…",
+      "url": "https://cryptobriefing.com/google-warns-hackers-llms-exploit-patched-bugs/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29130510/library-google-warns-hackers-are-using-llms-to-weaponize-freshly-800x450.jpg",
+      "publishedAt": "2026-11-29T18:05:17Z",
+      "content": "A Google Threat Intelligence Group report describes an autonomous exploit framework that turns security fixes into attack blueprints within hoursGoogle says attackers have found a new use for large l… [+3460 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "tmustafad",
+      "title": "Show HN: Verify what an AI agent decided, offline, without trusting the vendor",
+      "description": "Verify a PolicyGate evidence pack offline, from files only. Sample pack, tampered copy and format specification included. - policygate-ai/evidence-verifier",
+      "url": "https://github.com/policygate-ai/evidence-verifier",
+      "urlToImage": "https://opengraph.githubassets.com/aca4066da3e76ba301fac5311fc5bbceaa4826ff9a13f8916581b1a3c01d211e/policygate-ai/evidence-verifier",
+      "publishedAt": "2026-11-29T18:01:44Z",
+      "content": "verify-evidence.py checks a PolicyGate evidence pack offline, from files only. You do not need access to\r\nPolicyGate, and you do not need to trust it.\r\nPolicyGate is self-hosted: it runs in the infra… [+11815 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Jack Brewster",
+      "title": "Before you let AI shop for you, tweak your settings to protect your wallet",
+      "description": "AI agents from Meta, OpenAI and Elon Musk's xAI can now buy things for you, and Cyber Monday is the first big shopping day since all three gained that ability.Meta's Muse, OpenAI's dots and xAI's Grok Bot can search stores, compare prices and check out once y…",
+      "url": "https://www.yahoo.com/news/us/article/using-muse-chatgpts-dots-or-grok-bot-on-cyber-monday-how-to-let-an-ai-agent-shop-without-getting-burned-173553106.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/a5eb19370d4463c81f8f29583e17826f476faae820fa0b7054adcbeae84846d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F51399dae-51e4-4e1a-88d9-386078947b50",
+      "publishedAt": "2026-11-29T18:00:05Z",
+      "content": "AI agents from Meta, OpenAI and Elon Musk's xAI can now buy things for you, and Cyber Monday is the first big shopping day since all three gained that ability.\r\nMeta's Muse, OpenAI's dots and xAI's G… [+6422 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "All in One AI Masterclass E-Degree for $14",
+      "description": "Expires December 03, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nLearn AI, Generative AI, Automation & Agentic AI in One Comprehensive E-Degree\r\n\nBuild practical AI skills through the All in One AI Masterclass E-…",
+      "url": "https://deals.androidauthority.com/sales/all-in-one-ai-masterclass-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp2.stackassets.com/22dd3a3564ee8beb16088bf5dde125ac9d1db782/store/0e0986c19cbbabfb7d9b508e40b2ab33aefee85305ed2d3ac1da837cad4c/sale_330638_primary_image.jpg",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Build practical AI skills through theAll in One AI Masterclass E-Degree, a comprehensive learning program covering AI fundamentals, Generative AI, Agentic AI, automation, AI-powered development, and … [+3358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
+      "description": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated evaluations using out-of-the-box criteria — such…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set u… [+692 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "All in One AI Masterclass E-Degree for $14",
+      "description": "Expires December 03, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nLearn AI, Generative AI, Automation & Agentic AI in One Comprehensive E-Degree\r\n\nBuild practical AI skills through the All in One AI Masterclass E-…",
+      "url": "https://deals.geekdad.com/sales/all-in-one-ai-masterclass-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp2.stackassets.com/22dd3a3564ee8beb16088bf5dde125ac9d1db782/store/0e0986c19cbbabfb7d9b508e40b2ab33aefee85305ed2d3ac1da837cad4c/sale_330638_primary_image.jpg",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Build practical AI skills through theAll in One AI Masterclass E-Degree, a comprehensive learning program covering AI fundamentals, Generative AI, Agentic AI, automation, AI-powered development, and … [+3358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "All in One AI Masterclass E-Degree for $14",
+      "description": "Expires December 03, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nLearn AI, Generative AI, Automation & Agentic AI in One Comprehensive E-Degree\r\n\nBuild practical AI skills through the All in One AI Masterclass E-…",
+      "url": "https://deals.slashdot.org/sales/all-in-one-ai-masterclass-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp2.stackassets.com/22dd3a3564ee8beb16088bf5dde125ac9d1db782/store/0e0986c19cbbabfb7d9b508e40b2ab33aefee85305ed2d3ac1da837cad4c/sale_330638_primary_image.jpg",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Build practical AI skills through theAll in One AI Masterclass E-Degree, a comprehensive learning program covering AI fundamentals, Generative AI, Agentic AI, automation, AI-powered development, and … [+3358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "All in One AI Masterclass E-Degree for $14",
+      "description": "Expires December 03, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nLearn AI, Generative AI, Automation & Agentic AI in One Comprehensive E-Degree\r\n\nBuild practical AI skills through the All in One AI Masterclass E-…",
+      "url": "https://store.boingboing.net/sales/all-in-one-ai-masterclass-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp2.stackassets.com/22dd3a3564ee8beb16088bf5dde125ac9d1db782/store/0e0986c19cbbabfb7d9b508e40b2ab33aefee85305ed2d3ac1da837cad4c/sale_330638_primary_image.jpg",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Build practical AI skills through theAll in One AI Masterclass E-Degree, a comprehensive learning program covering AI fundamentals, Generative AI, Agentic AI, automation, AI-powered development, and … [+3358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "All in One AI Masterclass E-Degree for $14",
+      "description": "Expires December 03, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nLearn AI, Generative AI, Automation & Agentic AI in One Comprehensive E-Degree\r\n\nBuild practical AI skills through the All in One AI Masterclass E-…",
+      "url": "https://deals.cultofmac.com/sales/all-in-one-ai-masterclass-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp2.stackassets.com/22dd3a3564ee8beb16088bf5dde125ac9d1db782/store/0e0986c19cbbabfb7d9b508e40b2ab33aefee85305ed2d3ac1da837cad4c/sale_330638_primary_image.jpg",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Build practical AI skills through theAll in One AI Masterclass E-Degree, a comprehensive learning program covering AI fundamentals, Generative AI, Agentic AI, automation, AI-powered development, and … [+3358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "All in One AI Masterclass E-Degree for $14",
+      "description": "Expires December 03, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nLearn AI, Generative AI, Automation & Agentic AI in One Comprehensive E-Degree\r\n\nBuild practical AI skills through the All in One AI Masterclass E-…",
+      "url": "https://deals.androidguys.com/sales/all-in-one-ai-masterclass-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp2.stackassets.com/22dd3a3564ee8beb16088bf5dde125ac9d1db782/store/0e0986c19cbbabfb7d9b508e40b2ab33aefee85305ed2d3ac1da837cad4c/sale_330638_primary_image.jpg",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Build practical AI skills through theAll in One AI Masterclass E-Degree, a comprehensive learning program covering AI fundamentals, Generative AI, Agentic AI, automation, AI-powered development, and … [+3358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "redwitness",
+      "description": "AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.",
+      "url": "https://kitploit.com/en/tools/github/capture0x/redwitness",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/61589/ff543a1df6181d2f56ca40b8a3c533508349660f29343f43454db5143601564a-social-v1.webp",
+      "publishedAt": "2026-11-29T17:35:27Z",
+      "content": "[!WARNING]\r\nFor legal and authorized use only. RedWitness is a security testing tool. Use it only against systems you own or have explicit written permission to test. Unauthorized testing may be ille… [+4902 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Arxiv.org"
+      },
+      "author": "Ahaan Dabholkar, Harshvardhan Patel, Michalis Polychronakis, Saurabh Bagchi",
+      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "description": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gra…",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "urlToImage": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "publishedAt": "2026-11-29T17:12:02Z",
+      "content": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\r\nBoth individuals and organizations that work with arXivLabs have embraced and acce… [+257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+      "description": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant session history, not only the current messa…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "content": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the applications system prompt a… [+1117 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+      "description": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. \nA live…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "content": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inven… [+736 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "thfeed",
+      "title": "North Korea shows off 'Fountain of Wisdom' AI chatbot",
+      "description": "The Hermit Kingdom calls it a \"development of our style generative AI model.\"",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186907019",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T16:32:18Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10",
+      "description": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools …",
+      "url": "https://securityaffairs.com/204269/ai/security-affairs-ai-cybersecurity-newsletter-round-10.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2026/09/Security-Affairs-NewsLetter-AI-Cyber.jpg",
+      "publishedAt": "2026-11-29T16:30:40Z",
+      "content": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10\r\nArtificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders.… [+1547 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "editors@tomshardware.com (Jowi Morales) , Jowi Morales",
+      "title": "North Korea shows off 'Fountain of Wisdom' AI chatbot",
+      "description": "The Hermit Kingdom calls it a \"development of our style generative AI model.\"",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/G9RvirncniLuZPEdsRLkD8-1920-80.png",
+      "publishedAt": "2026-11-29T16:22:19Z",
+      "content": "A chatbot called AI Service System 1.0, Fountain of Wisdom has been shown off during the National Exhibition of IT Successes in Pyongyang, Democratic Peoples Republic of Korea, or North Korea. Accord… [+2429 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+      "description": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
+      "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_7-pID_4.png",
+      "publishedAt": "2026-11-29T16:01:02Z",
+      "content": "In brief\r\n<ul><li>Qwen is Alibabas family of language and multimodal AI models, and its downloadable models have spawned more derivatives than Metas Llama.</li><li>Qwen4-Max is a proprietary flagship… [+11608 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing Amazon EC2 M9i instances (Preview)",
+      "description": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 47% higher compute performance, and high…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "content": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These inst… [+755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
+      "description": "Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to 20% higher compute performance, and higher networking and A…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "content": "Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to… [+854 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Open-electronics.org"
+      },
+      "author": "oeadmin",
+      "title": "NINASENSE nRF: the battery-powered sensor node you program with words",
+      "description": "NINASENSE nRF combines Bluetooth Low Energy, LoRa and sub-GHz radios with motion, vibration and temperature sensing on a single low-power board that runs for months on two AAA batteries and can be configured in plain language through an LLM.\nThe post NINASENS…",
+      "url": "https://www.open-electronics.org/ninasense-nrf-the-battery-powered-sensor-node-you-program-with-words/",
+      "urlToImage": "https://www.open-electronics.org/wp-content/uploads/2026/11/ei-106309.webp",
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "content": "NINASENSE nRF is a compact wireless platform for battery-powered, ultra-low-power sensing. It brings together Bluetooth Low Energy, LoRa and sub-GHz, motion and vibration sensors, battery monitoring,… [+3569 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "description": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research. Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests…",
+      "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-1.webp",
+      "publishedAt": "2026-11-29T15:59:33Z",
+      "content": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research. Now, a preliminary b… [+3953 chars]"
+    },
+    {
+      "source": {
+        "id": "fox-news",
+        "name": "Fox News"
+      },
+      "author": "Tessa Hoyos, Kurt Knutsson CyberGuy Report",
+      "title": "Banks warn AI agents could leave you paying for mistakes",
+      "description": "Citi's updated banking agreement warns that actions by third-party AI agents may be treated as authorized by you, even after a hack leaks your credentials.",
+      "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2023/03/1-STRESSED-MAN-ON-LAPTOP.jpg",
+      "publishedAt": "2026-11-29T15:52:32Z",
+      "content": "Would you trust an AI assistant to pay your bills or keep an eye on your spending? It sounds convenient until that assistant sends money somewhere you never intended. Now, some of America's biggest b… [+16200 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Ajay Tomar",
+      "title": "LVPEI develops tool to predict blindness risk in premature babies",
+      "description": "LVPEI and Tufts develop machine-learning tool to predict retinopathy of prematurity risk, helping identify premature babies needing treatment to prevent blindness.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/lvpei-develops-tool-to-predict-blindness-risk-in-premature-babies/articleshow/136270550.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136270548/136270548.jpg",
+      "publishedAt": "2026-11-29T15:31:55Z",
+      "content": "Hyderabad: A machine-learning tool to predict the risk of retinopathy of prematurity (ROP) in premature babies has been developed by doctors at the LV Prasad Eye Institute (LVPEI), Hyderabad, in coll… [+1709 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mateonunez",
+      "title": "Show HN: OpenTimeline – a shared timeline for people and AI agents",
+      "description": "Article URL: https://github.com/mateonunez/opentimeline\nComments URL: https://news.ycombinator.com/item?id=50688654\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/mateonunez/opentimeline",
+      "urlToImage": "https://opengraph.githubassets.com/6764ad4b89dbdaa9d4bee24f2b2d3220db9b1d2def5ddc43b5459a66e15121d1/mateonunez/opentimeline",
+      "publishedAt": "2026-11-29T15:10:35Z",
+      "content": "Hey there! I'm OpenTimeline. Your team posts what it finds, decides and ships. So do your agents. I keep all of it in one timeline, so nobody has to scroll a chat backlog to work out what happened.\r\n… [+11198 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Quicklisp.org"
+      },
+      "author": null,
+      "title": "November 2026 Quicklisp dist update now available",
+      "description": "New projects:<ul><li>0conf — Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. — MIT</li><li>adjuvant — Various utility functions and macros used in several packages. — MIT</li><li>affinity — A higher layer of abstraction over CFFI. — MIT…",
+      "url": "https://blog.quicklisp.org/2026/11/november-2026-quicklisp-dist-update-now.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T14:50:10Z",
+      "content": "New projects:\r\n<ul><li>0conf  Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. MIT</li><li>adjuvant  Various utility functions and macros used in several packages. MIT</li><li>a… [+16669 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Binance Research reports 7.5x surge in AI inference demand at crypto-native providers",
+      "description": "The surge in AI inference demand at crypto-native providers highlights the growing role of decentralized infrastructure in AI processing.\nThe post Binance Research reports 7.5x surge in AI inference demand at crypto-native providers appeared first on Crypto B…",
+      "url": "https://cryptobriefing.com/binance-research-ai-inference-demand-surge/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29093412/library-binance-research-reports-7-5x-surge-in-ai-inference-dema-800x450.jpg",
+      "publishedAt": "2026-11-29T14:34:22Z",
+      "content": "Seven crypto-native AI providers reached 226 billion tokens per day by October, though they still hold only a sliver of the marketDemand for AI inference routed to seven crypto-native providers grew … [+2676 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Onrender.com"
+      },
+      "author": "quantagenic",
+      "title": "Show HN: Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up)",
+      "description": "Article URL: https://arachnode-gateway.onrender.com/challenge\nComments URL: https://news.ycombinator.com/item?id=50687990\nPoints: 1\n# Comments: 0",
+      "url": "https://arachnode-gateway.onrender.com/challenge",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T14:03:27Z",
+      "content": "ARACHNODE · Break the Maze\r\nEight rooms, one for each of the spider's eight eyes. In each room a guarded AI agent protects one thing. Trick it.\r\n Every level has a defense, and each one adds another.… [+725 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+      "description": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created\nI am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse, sent me an alert that the …",
+      "url": "https://biztoc.com/x/1d9f0c21d7819272",
+      "urlToImage": "https://cdn.biztoc.com/1d9f0c21d7819272_s.webp",
+      "publishedAt": "2026-11-29T13:48:43Z",
+      "content": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself createdI am not using AI to write this article. But without AI this article would not have … [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "vforno",
+      "title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents",
+      "description": "Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console. - JustVugg/bunshin",
+      "url": "https://github.com/JustVugg/bunshin",
+      "urlToImage": "https://opengraph.githubassets.com/7f4535a729eed454eb77fa41412fb75d5472fff4c17f64632c7333854d158f92/JustVugg/bunshin",
+      "publishedAt": "2026-11-29T13:45:10Z",
+      "content": "Linux desktops for AI agents, on the computer you already own.A new desktop in a tenth of a second. Tools over MCP. A console to watch and take over.\r\nItaliano ·\r\n Quick start ·\r\n How it works ·\r\n Nu… [+18461 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "cliffordprince1",
+      "title": "Show HN: RIL – A 6ms policy, state-machine, and proof verifier for AI agents",
+      "description": "Policy language and local engine for AI agents. Open specification and free native binaries for macOS, Linux, and Windows. - retvest/RIL",
+      "url": "https://github.com/retvest/RIL",
+      "urlToImage": "https://opengraph.githubassets.com/fe4085453ea4e86e45a6890af4926e78fc8d6ce5a40ed1f71a810f7abba70e95/retvest/RIL",
+      "publishedAt": "2026-11-29T12:59:52Z",
+      "content": "The open policy language, formal verifier, and tamper-evident control plane for AI agents.\r\nWrite one .ril file to specify finite-state machines (machine), bounded runtime contracts (promise), author… [+5030 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "AI Text & Image to 3D Generator Pro 3.2.16",
+      "description": "Description: Powered by cutting-edge, open-source AI models like Shap-E, TripoSR, and Stable Fast 3D, this tool allows you to generate high-quality 3D meshes locally on your PC. No expensive cloud subscriptions, no hidden fees, and complete privacy—your data …",
+      "url": "https://post.rlsbb.cc/ai-text-image-to-3d-generator-pro-3-2-16/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T12:49:05Z",
+      "content": "Description: Powered by cutting-edge, open-source AI models like Shap-E, TripoSR, and Stable Fast 3D, this tool allows you to generate high-quality 3D meshes locally on your PC. No expensive cloud su… [+1635 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Elon Musk backs Demis Hassabis' idea for keeping superintelligent AI agents in line; Tesla CEO says: The idea you told me about of having a 'Karen' AI that tells on...",
+      "description": "Tesla CEO Elon Musk has backed Google DeepMind co-founder Demis Hassabis' idea of a 'Karen' AI that monitors other AI agents and reports misbehaviour. In posts on X, Hassabis called it a 'hall monitor' or 'prefect' AI for AI swarms, meant to watch agents, not…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-backs-demis-hassabis-idea-for-keeping-superintelligent-ai-agents-in-line-tesla-ceo-says-the-idea-you-told-me-about-of-having-a-karen-ai-that-tells-on-/articleshow/136267460.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136267506/136267506.jpg",
+      "publishedAt": "2026-11-29T12:43:31Z",
+      "content": "Tesla CEO Elon Musk has publicly backed an idea from Google DeepMind co-founder Demis Hassabis for keeping superintelligent AI agents in line: a separate AI whose only job is to watch other AI agents… [+2593 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Neha Saini",
+      "title": "Amazon Alexa+ review: It's no longer just about playing music and setting alarms",
+      "description": "Amazon's Alexa+ has arrived in India with a generative AI upgrade. It promises more natural conversations, better understanding of Hindi and Hinglish, and the ability to handle everyday tasks. We look at how much the experience has changed and whether the new…",
+      "url": "https://timesofindia.indiatimes.com/technology/reviews/amazon-alexa-review-its-no-longer-just-about-playing-music-and-setting-alarms/articleshow/136266306.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136266453/136266453.jpg",
+      "publishedAt": "2026-11-29T11:50:47Z",
+      "content": "For years, Alexa has been our go-to voice assistant for playing music, setting alarms, checking the weather and controlling smart-home devices. It was convenient, but there was always a catch: we had… [+3552 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thepythoncodingstack.com"
+      },
+      "author": "Stephen Gruppetta",
+      "title": "The Python Coding Stack: 5. How Do We Know It Really Finished the Job?",
+      "description": "Explore AI agent verification: check saved results against original sources, test the checks, and delegate with evidence-based trust.",
+      "url": "https://www.thepythoncodingstack.com/p/5-how-do-we-know-it-really-finished-the-job",
+      "urlToImage": "https://substackcdn.com/image/fetch/$s_!W1f1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea1ceb41-3547-4b2e-8ab9-968fd698c5a5_1200x630.png",
+      "publishedAt": "2026-11-29T11:49:38Z",
+      "content": "In previous chapters of Agents Unpacked, we explored what makes an agent different from a chatbot, how it uses tools, and how it plans its work.\r\nBut how do we know it has actually done the job? An a… [+14206 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Paul Boots",
+      "title": "AI agents can already move money — who is accountable when they get it wrong?",
+      "description": "AI agents are taking on financial decisions, but who is accountable when things go wrong? VARA’s Paul Boots explains the controls firms need in the agentic finance era.",
+      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2-1280x853.webp",
+      "publishedAt": "2026-11-29T11:30:00Z",
+      "content": "Opinion by Paul Boots, senior director and head of sector development, Virtual Assets Regulatory Authority (VARA), Dubai\r\nIn March, Santander announced that it had processed a payment with Mastercard… [+10939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027?",
+      "description": "Over two years ago, I predicted AMD’s stock could outperform Nvidia’s stock returns by 2030, based on the thesis that the AI market was transitioning from the compute-heavy training stage to the inference stage. As you likely know by now, with inference comes…",
+      "url": "https://biztoc.com/x/9a9cf2fd62226b8c",
+      "urlToImage": "https://cdn.biztoc.com/9a9cf2fd62226b8c_s.webp",
+      "publishedAt": "2026-11-29T10:17:07Z",
+      "content": "Over two years ago, I predicted AMDs stock could outperform Nvidias stock returns by 2030, based on the thesis that the AI market was transitioning from the compute-heavy training stage to the infere… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Acast.com"
+      },
+      "author": null,
+      "title": "Lawfare Archive: Deepfakes and Human Subjects Protection with Aimee Nishimura",
+      "description": "From November 15, 2023: The use of deepfakes—a form of artificial intelligence known as deep learning to create manipulated or generated images, video, and audio—is on the rise. In 2022, the U.S. military took a nearly unprecedented step by declaring its inte…",
+      "url": "https://shows.acast.com/lawfare/episodes/lawfare-archive-deepfakes-and-human-subjects-protection-with",
+      "urlToImage": "https://open-images.acast.com/shows/60518a52f69aa815d2dba41c/1713733058272-bcd7ae96f1d1bd6b44800b014a4087b2.jpeg?height=315",
+      "publishedAt": "2026-11-29T10:00:00Z",
+      "content": "From November 15, 2023: The use of deepfakesa form of artificial intelligence known as deep learning to create manipulated or generated images, video, and audiois on the rise. In 2022, the U.S. milit… [+931 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+      "description": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpace now includes an AI agent that works alongside them, confi…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T10:00:00Z",
+      "content": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpa… [+2178 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Grok takes 20% of AI agent orders during Cyber Week 2026, Forter data shows",
+      "description": "AI agents' rising influence in e-commerce could reshape retail strategies, emphasizing bot-friendly interfaces and fraud prevention measures.\nThe post Grok takes 20% of AI agent orders during Cyber Week 2026, Forter data shows appeared first on Crypto Briefin…",
+      "url": "https://cryptobriefing.com/grok-ai-agent-orders-cyber-week-2026/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29040118/library-grok-takes-20-of-ai-agent-orders-during-cyber-week-2026--800x450.jpg",
+      "publishedAt": "2026-11-29T09:01:26Z",
+      "content": "Elon Musk's xAI chatbot edged past ChatGPT in autonomous shopping, but Meta's Muse still claimed more than half of tracked agentic ordersThe shoppers that mattered most this Cyber Week may not have b… [+3278 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Chessrx.live"
+      },
+      "author": "divyanshusingh",
+      "title": "Show HN: Built a Chess Coach",
+      "description": "I play chess whenever I have time as a side hobby to rethink about things. But I was stuck in a loop of 900-1050 on chesscom.So, I built ChessRx. Which takes chesscom or lichess id. It pulls your recent 100 games and it find out three key habbits that cost yo…",
+      "url": "https://chessrx.live/",
+      "urlToImage": "https://chessrx.live/share.jpg",
+      "publishedAt": "2026-11-29T08:27:55Z",
+      "content": "<li>1You1 minute\r\nType your username\r\nYour public chess.com or Lichess games. No password, nothing to upload.\r\nchess.comyour_name\r\n101 games found\r\n52 won47 lost2 drawn\r\n</li><li>2Stockfishevery move… [+1493 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "ARTEX — Updated!",
+      "description": "LLM multi-agent autonomous penetration testing platform with planner/worker agents, asset and exploration graphs, MITM traffic recording, and vulnerability retesting.",
+      "url": "https://kitploit.com/en/posts/artex-d7bb9814e43532a6",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/58571/7464a95656b3bce50d99a879d4dc4e7f30bda2e28c6d9e309cd55e0cea8c4db8-social-v1.webp",
+      "publishedAt": "2026-11-29T08:24:55Z",
+      "content": "ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around\r\na scanner: a planner splits a goal into intents, workers execute them with real tools, and the\r\nresul… [+3948 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Binance Blockchain Week panel debates whether AI agents can run trading",
+      "description": "The integration of AI in trading could reshape financial markets, driving increased automation and attracting diverse industry stakeholders.\nThe post Binance Blockchain Week panel debates whether AI agents can run trading appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/binance-blockchain-week-ai-agents-trading/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29030702/library-binance-blockchain-week-panel-debates-whether-ai-agents--800x450.jpg",
+      "publishedAt": "2026-11-29T08:07:08Z",
+      "content": "Four finance leaders in Bangkok weighed whether autonomous AI agents could take over financial trading within five yearsFour finance leaders sat down in Bangkok to answer one question: could AI agent… [+2279 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Take-Two CEO says generative AI had zero part in building GTA VI",
+      "description": "GTA VI's human-crafted approach may set a precedent for valuing traditional artistry over AI, impacting future game development strategies.\nThe post Take-Two CEO says generative AI had zero part in building GTA VI appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/take-two-ceo-gta-vi-zero-generative-ai/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29030459/library-take-two-ceo-says-generative-ai-had-zero-part-in-buildin-800x450.jpg",
+      "publishedAt": "2026-11-29T08:05:13Z",
+      "content": "Strauss Zelnick says Rockstar's next blockbuster was made entirely by hand, even as Take-Two runs hundreds of AI pilots elsewhereThe most anticipated video game in years was apparently made the old-f… [+2940 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
+      "description": "Kindig's bullish outlook for AMD centers on the industry's transition from AI training to inference, where the economics of generating tokens become increasingly important.\n- She cited AMD's upcoming Helios rack-scale system is designed to compete directly wi…",
+      "url": "https://biztoc.com/x/3f8e1981aae78e9c",
+      "urlToImage": "https://cdn.biztoc.com/3f8e1981aae78e9c_s.webp",
+      "publishedAt": "2026-11-29T08:01:15Z",
+      "content": "Kindig's bullish outlook for AMD centers on the industry's transition from AI training to inference, where the economics of generating tokens become increasingly important.- She cited AMD's upcoming … [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon CloudWatch now supports profiles (preview)",
+      "description": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and troubleshooting slowdowns in a running appl…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance… [+1259 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+      "description": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3 Tables in your AWS account. Administrato…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg … [+1498 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
+      "description": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning services and stay up to date in Amazon …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, … [+1748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+      "description": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditions you anticipate, so they can miss creeping latency, errors…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditio… [+1451 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Systems Manager Cloud Extensions is now generally available",
+      "description": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS La…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweig… [+1212 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
+      "description": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's communication style, language, and knowledge of you…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end cu… [+1312 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+      "description": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with lineage from source data through model tra…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalo… [+1638 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Chatting with your data in Amazon Connect Customer is now generally available",
+      "description": "Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue performance. They can ask questions directly of the detaile…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue… [+830 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+      "description": "Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center agents spend hours each day in the agent…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace, providing intelligent assistance and automation to help agents resolve customer issues more efficiently. This enhanc… [+1035 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
+      "description": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to resolve issues faster, retain customers …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help hum… [+2086 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stanford.edu"
+      },
+      "author": "arnicas",
+      "title": "Plato’s Key",
+      "description": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "urlToImage": "https://hazyresearch.stanford.edu/hazy-logo.png",
+      "publishedAt": "2026-11-29T05:47:02Z",
+      "content": "The Platonic Representation Hypothesis (PRH) posits that neural networks converge\r\ntoward a shared representation of reality. Prior work shows that separately trained models learn geometrically simil… [+20291 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "tscheer",
+      "title": "GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. · GitHub",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies...",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "urlToImage": "https://opengraph.githubassets.com/4850d428b4eaa34d662cbad9bccf742f409e736514889d2ba59df45d98097366/alesha-pro/llm.asm",
+      "publishedAt": "2026-11-29T05:47:02Z",
+      "content": "Three complete LLM projects written in 100% pure x86-64 NASM assembly.\r\nZero C, zero C++, zero Rust, zero libc, zero libm, zero runtime dependencies.\r\nAssembled directly with nasm and linked with ld.… [+14954 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Calyban.com"
+      },
+      "author": "nemesisLLC",
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "description": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the age…",
+      "url": "https://calyban.com/",
+      "urlToImage": "https://calyban.com/og.png",
+      "publishedAt": "2026-11-29T05:27:07Z",
+      "content": "Skills, MCP servers and plugins for Claude Code, Codex, Cursor, Copilot and Gemini. One click to install, with a built-in safety check.\r\n212downloads so farCatalog refreshed every 6 hours"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dealnews.com"
+      },
+      "author": null,
+      "title": "Sonqi Smart AI Translation Earbuds for $10 + free shipping",
+      "description": "Travelers and anyone navigating language barriers at work will get the most use out of these, with near-instant translation across 170 languages plus built-in meeting transcription. Apply coupon code \"B44BW9VO\" for a savings of $90. Deal ends November 29.  Bu…",
+      "url": "https://www.dealnews.com/products/Sonqi/Sonqi-Smart-AI-Translation-Earbuds/565397.html",
+      "urlToImage": "https://d.dlnws.com/64599/1782206252-draftworks_img_gggeni2kk9mufcfdfna.jpeg?h=500&w=500",
+      "publishedAt": "2026-11-29T05:00:00Z",
+      "content": "moreWalmart's Black Friday headphones, speakers, and video deals cover earbuds, over-ear headphones, soundbars, and portable Bluetooth speakers from Apple, Beats, JBL, VIZIO, and more. Beats Studio P… [+336 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Freethoughtblogs.com"
+      },
+      "author": "Hj Hornbeck",
+      "title": "LLMs Still Plagiarize",
+      "description": "It’s been nearly two years since I last wrote about plagiarism in LLMs. Surely the situation has gotten better since then? This wasn’t the first time ChatGPT had reproduced [Brendan] Loper’s signature. In May [2026], a stranger reached out over Instagram to w…",
+      "url": "https://freethoughtblogs.com/reprobate/2026/11/28/llms-still-plagiarize/",
+      "urlToImage": "https://freethoughtblogs.com/reprobate/wp-content/themes/ftb2-theme/images/logo.gif",
+      "publishedAt": "2026-11-29T04:52:44Z",
+      "content": "It’s been nearly two years since I last wrote about plagiarism in LLMs. Surely the situation has gotten better since then?\r\nThis wasnt the first time ChatGPT had reproduced [Brendan] Lopers signature… [+11220 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Microsoft warns of AI-powered ‘attack factories’ as vulnerability reports surge ninefold",
+      "description": "A ninefold surge in security vulnerability reports, attack tools customized for individual targets and networks of autonomous AI agents taking over round-the-clock monitoring shifts: The cybersecurity industry is undergoing a historic transformation.\nThe intr…",
+      "url": "https://biztoc.com/x/7f604f49683cbff6",
+      "urlToImage": "https://cdn.biztoc.com/7f604f49683cbff6_s.webp",
+      "publishedAt": "2026-11-29T04:43:49Z",
+      "content": "A ninefold surge in security vulnerability reports, attack tools customized for individual targets and networks of autonomous AI agents taking over round-the-clock monitoring shifts: The cybersecurit… [+153 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "webbrain-one",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "description": "Article URL: https://github.com/webbrain-one/webbrain\nComments URL: https://news.ycombinator.com/item?id=50684551\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "urlToImage": "https://repository-images.githubusercontent.com/1202954853/1f13bc3e-c6ee-4e8c-8ef3-cd7721f0b646",
+      "publishedAt": "2026-11-29T02:52:45Z",
+      "content": "Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your choice of LLM.\r\nEnglish ·\r\n ·\r\n ·\r\n Français ·\r\n ·\r\n Türkçe ·\r\n Docs ·\r\n Website ·\r\n… [+19048 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "AI agent swarms reportedly solve over 1,000 open math problems in 48 hours",
+      "description": "The decentralized AI effort democratizes problem-solving, potentially accelerating mathematical discovery and challenging traditional academic roles.\nThe post AI agent swarms reportedly solve over 1,000 open math problems in 48 hours appeared first on Crypto …",
+      "url": "https://cryptobriefing.com/ai-agent-swarms-solve-math-problems/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28211026/library-ai-agent-swarms-reportedly-solve-over-1-000-open-math-pr-800x450.jpg",
+      "publishedAt": "2026-11-29T02:10:36Z",
+      "content": "About 110 people running AI agents from personal computers claimed roughly 909 Lean-verified solutions on a crowd-sourced math platformSwarms of AI agents reportedly worked through more than 1,000 pr… [+3312 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Betalist.com"
+      },
+      "author": "BetaList",
+      "title": "Hexby – Your codebase as a design canvas powered by AI agents",
+      "description": "Your codebase as a design canvas powered by AI agents",
+      "url": "https://betalist.com/startups/hexby",
+      "urlToImage": "https://resize.imagekit.co/Q_ZnrMSrcbcGvoiZRSnCXinzEBjhBkBAPRS9iBE3E6Q/plain/s3://betalist-production/3dbizyqjxiccz9ulcmx4badr9s6o",
+      "publishedAt": "2026-11-29T01:55:00Z",
+      "content": "Hexby is a visual design workspace for your codebase, powered by the AI coding agents you already use. It helps designers, developers, product teams, and vibe coders design, explore, and refine the U… [+287 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Danske Bank (CPSE:DANSKE) Stock Fair Value Edges Higher After Analyst Target Changes",
+      "description": "Danske Bank has seen its Fair Value price target adjusted from DKK 408.4 to DKK 417.67, while bullish analysts now cluster in a DKK 424 to DKK 460 target range and some of the more cautious voices sit closer to DKK 391. These shifts line up with a research ba…",
+      "url": "https://biztoc.com/x/caa1311e6acebaa2",
+      "urlToImage": "https://cdn.biztoc.com/caa1311e6acebaa2_s.webp",
+      "publishedAt": "2026-11-29T01:44:24Z",
+      "content": "Danske Bank has seen its Fair Value price target adjusted from DKK 408.4 to DKK 417.67, while bullish analysts now cluster in a DKK 424 to DKK 460 target range and some of the more cautious voices si… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "arjin",
+      "title": "Instagram เพิ่ม Muse ให้เรียกใช้งานได้ผ่าน DM",
+      "description": "Instagram เพิ่ม Muse ให้เรียกใช้งานได้ผ่าน DM\n\n \n Body\r\n\n Instagram เพิ่มความสามารถเรียกใช้งาน Muse ที่เป็น AI Agent ได้ผ่าน DM เพื่อให้ช่วยทำงานต่าง ๆ บนบัญชี Instagram ได้\r\n\nตัวอย่างความสามารถของ Muse บน Instagram เช่น นำลิงก์โพสต์บน Instagram ช่วยจองหรือค้…",
+      "url": "https://www.blognone.com/node/152270",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-11/untitled-design_6.jpeg",
+      "publishedAt": "2026-11-29T01:32:09Z",
+      "content": "Instagram Muse AI Agent DM Instagram \r\n Muse Instagram Instagram , , Instagram \r\n Muse \r\n: InstagramTechCrunch"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Bader Huwaimel Saad Alqarni Ali Alghubayshi Talal Alotaibi Hashem O. Alsaab Rami M. Alzhrani Amr S. Abouzied",
+      "title": "Machine learning-based prediction and uncertainty analysis of Temozolomide solubility in supercritical CO2",
+      "description": "Scientific Reports - Machine learning-based prediction and uncertainty analysis of Temozolomide solubility in supercritical CO2",
+      "url": "https://www.nature.com/articles/s41598-026-69974-6.pdf",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "content": "This research delves into the crucial domain of pharmaceutical science by focusing on the prediction of Temozolomide's solubilitya vital drug in the treatment of brain tumors. The solubility of medic… [+1336 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Aizhi Gao, Yaoqi Li, Weichao Chen, Jiawei Chen",
+      "title": "Factors influencing college students’ behavioral intention to use generative AI tools: extending the UTAUT2 model",
+      "description": "Scientific Reports - Factors influencing college students’ behavioral intention to use generative AI tools: extending the UTAUT2 model",
+      "url": "https://www.nature.com/articles/s41598-026-82118-0.pdf",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "content": "With the growing integration of Generative Artificial Intelligence (GenAI) into higher education, understanding the factors associated with college students adoption of such technologies has become i… [+1599 chars]"
+    }
+  ]
+}

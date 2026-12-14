@@ -1,0 +1,22 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 1,
+    "total": 1
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "Cutaneous tuberculosis masquerading as sarcoidosis in an immunocompetent migrant - Oxford Academic",
+      "description": "Cutaneous tuberculosis masquerading as sarcoidosis in an immunocompetent migrant&nbsp;&nbsp;Oxford Academic",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfd0VtdnZiSF9faEFUTld6S1ZjY1pWSDN3WkhmcDlVLWlqOVJTWVlzYWtsSFAwNU9NUGVuc1V4OXN2ZVB2MkVLSzJvSGRNZl9rY0N1XzVuRDJQTXhUN1ZrMmp1VjhLZGtNQ3NnTjl0a1I5R2tzRndN?oc=5",
+      "source": "Google News Technology CA",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "ca",
+      "published_at": "2026-12-12T02:23:26+00:00"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 17,
+  "articles": [
+    {
+      "id": "ec7cb46ab18d4b8706fa34741935eb8f",
+      "title": "Xbox Series X and S Games Could Get Anywhere From 2% to 16% Shader Performance Gains From a Brand-New Mesa-Based AMD Compiler",
+      "description": "Xbox has announced a series of improvements to the Game Development Kit, including a new Mesa-based AMD Compiler for better performance.",
+      "content": "XBOX Chief Technology Officer (CTO) Scott Van Vliet has just announced a series of improvements to the Game Development Kit (GDK) for developers.\nDespite Rockstar Games already using AMD FSR 4 in the Xbox Series S version of Grand Theft Auto VI, the ... [2263 chars]",
+      "url": "https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Hero_Xbox_CLI-HD-1920x1080.jpeg",
+      "publishedAt": "2026-12-02T22:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "943cef7ab41925128248d109ab8cabb4",
+      "title": "Haiqu launches open-source framework for early fault-tolerant quantum computing research",
+      "description": "The open-source framework combines a new QECX code-sharing standard, a quantum error-correction compiler and simulation tools to help researchers evaluate algorithms for quantum processors operating between NISQ and fully fault-tolerant architectures.",
+      "content": "A central objective of Orqid is to enable researchers to investigate how different error-correction approaches perform under realistic hardware constraints\nCredit: Haiqu\nThe open-source framework combines a new QECX code-sharing standard, a quantum e... [689 chars]",
+      "url": "https://www.scientific-computing.com/article/haiqu-launches-open-source-framework-early-fault-tolerant-quantum-computing-research",
+      "image": "https://www.scientific-computing.com/themes/custom/bootstrap_sass_lse/images/faviconSCW.ico",
+      "publishedAt": "2026-12-02T20:18:21Z",
+      "lang": "en",
+      "source": {
+        "id": "63fec970d50112ee9b8bc1418d9c5872",
+        "name": "Scientific Computing World",
+        "url": "https://www.scientific-computing.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "06832c754eb4d845677df236f5998e5d",
+      "title": "Quantum Machines releases open-source software to accelerate spin-qubit research",
+      "description": "The QUAM and QUAlibrate framework automates device configuration and calibration, aiming to reduce the time researchers spend tuning silicon and other semiconductor-based spin-qubit processors",
+      "content": "Quantum Machines' new framework aims to address calibration challenges through device abstraction, allowing researchers to interact with a digital representation of their quantum chip while the software manages the underlying hardware settings.\nCredi... [730 chars]",
+      "url": "https://www.scientific-computing.com/article/quantum-machines-releases-open-source-software-accelerate-spin-qubit-research",
+      "image": "https://www.scientific-computing.com/themes/custom/bootstrap_sass_lse/images/faviconSCW.ico",
+      "publishedAt": "2026-12-02T20:00:22Z",
+      "lang": "en",
+      "source": {
+        "id": "63fec970d50112ee9b8bc1418d9c5872",
+        "name": "Scientific Computing World",
+        "url": "https://www.scientific-computing.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6f08fea0b832314eb66c33afbdf59813",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "description": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "content": "For the first week of November, Perplexity fended off a relentless AI-powered cyberattack, according to a detailed post-mortem published by the company on Wednesday.\nIn broad strokes, it’s a familiar story: The attacker spent a few days quietly gathe... [1072 chars]",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+      "publishedAt": "2026-12-02T19:29:16Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9caf8f952c0eff45de1fb86f49b1a11a",
+      "title": "I replaced Google Photos, iCloud Photos, and Amazon Photos with one open-source alternative",
+      "description": "My memories deserve a better home",
+      "content": "Between Google Photos, iCloud Photos, and Amazon Photos, my digital memories were scattered across three different platforms. While each service has its strengths, I wanted a single destination for my photos and videos that worked seamlessly across m... [5153 chars]",
+      "url": "https://www.xda-developers.com/replaced-google-photos-icloud-photos-amazon-photos-with-open-source-alt/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/ente-running-on-windows-samsung-phone.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-02T19:01:26Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c2deb8de05e4aef80cbb68ed17d0f691",
+      "title": "Cloudflare buys Varlock to keep AI coding agents away from secrets",
+      "description": "Cloudflare has bought Varlock, an open-source tool that replaces loose .env files with a schema so AI coding agents can use secrets without seeing them.",
+      "content": "Cloudflare has acquired Varlock, an open-source tool for managing API keys and app settings, for undisclosed terms. Varlock stays MIT-licensed, and the team will work on Cloudflare Secrets Store instead of a hosted Varlock service. Cloudflare pitches... [1285 chars]",
+      "url": "https://thenextweb.com/news/cloudflare-varlock-secrets-ai-coding-agents",
+      "image": "https://media.thenextweb.com/2026/12/varlock-cloudflare-logos.jpg",
+      "publishedAt": "2026-12-02T17:33:20Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "fcc7b994887fec83b13c139ac7e4872f",
+      "title": "NASA launches foundation model to support medical research",
+      "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth. BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes, identify genes associated with different conditions and predict drug sensitivity across different cancer types.",
+      "content": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth. BridgeRNA is a foundation model that can help research... [4258 chars]",
+      "url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/nasa-launches-foundati.jpg",
+      "publishedAt": "2026-12-02T16:40:22Z",
+      "lang": "en",
+      "source": {
+        "id": "0a4c92a1a91d0994627a96e134064d69",
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "68dfe11408371c651b686993c1d5d377",
+      "title": "MGRDPR University wins two national geospatial awards",
+      "description": "MGRDPR University wins two National Geospatial Awards 2026 for open-source geospatial education, research, and innovation.",
+      "content": "Mahatma Gandhi Rural Development and Panchayat Raj (MGRDPR) University, Gadag, received two awards at the National Geospatial Awards 2026 organised by Space and Geospatial FOSSEE, IIT Bombay, on Tuesday.\nThe university received the Best University – ... [1016 chars]",
+      "url": "https://www.thehindu.com/news/national/karnataka/mgrdpr-university-wins-two-national-geospatial-awards/article71765345.ece",
+      "image": "https://th-i.thgim.com/public/incoming/86yzbd/article71769566.ece/alternates/LANDSCAPE_1200/2699_1_12_2026_18_29_53_1_02HUBLINATIONALAWARD.JPG",
+      "publishedAt": "2026-12-02T13:45:31Z",
+      "lang": "en",
+      "source": {
+        "id": "b33a42ef1c098421f66aad47a76d6a3c",
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "eea79013ad229b46efb05d5ee4266205",
+      "title": "Morning Minute: Amazon and Google Release Open",
+      "description": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.",
+      "content": "Morning Minute is a daily newsletter written by Tyler Warner. The analysis and opinions expressed are his own and do not necessarily reflect those of Decrypt. And check out our daily news show 'FOMO HOUR' covering all of the top stories and market ac... [6026 chars]",
+      "url": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/11/developer-decrypt-style-gID_7.jpg",
+      "publishedAt": "2026-12-02T13:33:23Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "dc8b33bf0ef0a67fa1df871a80a65fda",
+      "title": "Midea Invited to NVIDIA GTC 2026, Empowering AI Factories with Innovative Containerized Architecture",
+      "description": "WASHINGTON, Dec. 2, 2026 /PRNewswire/ -- On November 30, NVIDIA GTC 2026 opened in Washington, D.C., gathering global technology leaders to explore frontier topics such as high-speed networking for AI infrastructure, digital twins and energy-efficiency optimization, secure agent development, and open-source model deployment. As a participating company in NVIDIA's MGX ecosystem, Midea was invited to attend.",
+      "content": "WASHINGTON, Dec. 2, 2026 /PRNewswire/ -- On November 30, NVIDIA GTC 2026 opened in Washington, D.C., gathering global technology leaders to explore frontier topics such as high-speed networking for AI infrastructure, digital twins and energy-efficien... [3746 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/midea-invited-to-nvidia-gtc-2026-empowering-ai-factories-with-innovative-containerized-architecture/2482013",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1333342.jpg",
+      "publishedAt": "2026-12-02T13:18:30Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

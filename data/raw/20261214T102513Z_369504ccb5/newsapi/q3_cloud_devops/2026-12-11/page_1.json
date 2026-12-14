@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "totalResults": 6,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Diogo Carleto",
+      "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+      "description": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observabili…",
+      "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/",
+      "urlToImage": "http://assets.infoq.com/resources/en/infoQ-logo-big.jpg",
+      "publishedAt": "2026-12-11T16:09:00Z",
+      "content": "The Quarkus team has released Quarkus 4.0, which raises the minimum Java version to 21, moves the networking layer to Eclipse Vert.x 5 and Netty 4.2, and upgrades to Jackson 3, CDI 5.0, and Hibernate… [+5074 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Diogo Carleto",
+      "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+      "description": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observabili…",
+      "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/",
+      "urlToImage": "http://assets.infoq.com/resources/en/infoQ-logo-big.jpg",
+      "publishedAt": "2026-12-11T16:09:00Z",
+      "content": "The Quarkus team has released Quarkus 4.0, which raises the minimum Java version to 21, moves the networking layer to Eclipse Vert.x 5 and Netty 4.2, and upgrades to Jackson 3, CDI 5.0, and Hibernate… [+5074 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Chris Groves",
+      "title": "The Blueprint: How Cisco IT Rebuilt Its Own Workplace Network for the Future",
+      "description": "Cisco IT modernized 100+ sites by unifying security, observability, and networking into a single platform. Discover how this shift generated $1.6M in annual savings and a 90-95% drop in network issues, creating a blueprint for the modern workplace.",
+      "url": "https://blogs.cisco.com/cisco-on-cisco/the-blueprint-how-cisco-it-rebuilt-its-own-workplace-network-for-the-future",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/Penn1_BrandLibrary_DSC9270_FPO_v2-600x400-bf06395.jpg",
+      "publishedAt": "2026-12-11T14:00:13Z",
+      "content": "The modern workplace has outgrown the networks built to support it. Cisco IT faced that reality head-on, reimagining how they refresh networks across 100+ locations. By unifying networking with secur… [+5913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+      "description": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team’s own infrastructure, and Grafana Gavel-1, a family of d…",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-11T12:38:00Z",
+      "content": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a t… [+5946 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
+      "description": "N-able, Inc. has made Cove Data Protection for Google Workspace generally available, allowing managed service providers and IT teams to protect Gmail, Drive, Calendar, and Contacts from a single cloud-native backup dashboard alongside Microsoft 365, servers, …",
+      "url": "https://biztoc.com/x/5c5195c17f584d6d",
+      "urlToImage": "https://cdn.biztoc.com/5c5195c17f584d6d_s.webp",
+      "publishedAt": "2026-12-11T09:24:54Z",
+      "content": "N-able, Inc. has made Cove Data Protection for Google Workspace generally available, allowing managed service providers and IT teams to protect Gmail, Drive, Calendar, and Contacts from a single clou… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Jochen Schroder",
+      "title": "Expanding your migration paths: What’s new in Red Hat’s migration toolkit for virtualization 5",
+      "description": "As organizations navigate shifting hypervisor licensing models, aging infrastructure, and the pressure to consolidate virtualized and cloud-native estates onto a single platform, migrating virtual machines (VMs) smoothly at scale has become a top operational …",
+      "url": "https://www.redhat.com/en/blog/expanding-your-migration-paths-whats-new-red-hats-migration-toolkit-virtualization-5",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-virtualization-pattern-1.png",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "As organizations navigate shifting hypervisor licensing models, aging infrastructure, and the pressure to consolidate virtualized and cloud-native estates onto a single platform, migrating virtual ma… [+6023 chars]"
+    }
+  ]
+}

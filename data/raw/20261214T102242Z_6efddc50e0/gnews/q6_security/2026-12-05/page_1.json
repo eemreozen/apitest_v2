@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 45,
+  "articles": [
+    {
+      "id": "38c249f8144a8a67343856ac1ffcd6dc",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "description": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The",
+      "content": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week’s U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the ... [3952 chars]",
+      "url": "https://www.europesays.com/3423883/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796511490.jpeg",
+      "publishedAt": "2026-12-05T22:58:08Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "85767080adca0479eb94d9705dad6abd",
+      "title": "Math and Computer Science Have Been Upended. Is Medicine Vulnerable?",
+      "description": "You’d have to hiding in a cave in recent months without taking in what has been happening in mathematics and computer science, even now with cryptography, all",
+      "content": "You’d have to hiding in a cave in recent months without taking in what has been happening in mathematics and computer science, even now with cryptography, all with the growing power of AI. Yet another one today. Whether physics is next up was the sub... [4104 chars]",
+      "url": "https://www.europesays.com/3423743/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796505850.jpeg",
+      "publishedAt": "2026-12-05T21:24:08Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b39e83229e5698b15c6e9beff2e254a6",
+      "title": "OpenAI, Anthropic rush to tighten AI safeguards after finding cryptography flaws in internet security",
+      "description": "Anthropic and OpenAI say they found weaknesses in some of the cryptography that protects the internet and are now speeding up safeguards.",
+      "content": "Anthropic and OpenAI said on Saturday that they are speeding up safeguards on their commercial and internal AI models. The aim is to stop the models from being used to attack the cryptography that protects the internet. Cryptography is the coding tha... [1821 chars]",
+      "url": "https://www.hindustantimes.com/world-news/us-news/openai-anthropic-rush-to-tighten-ai-safeguards-after-finding-cryptography-flaws-in-internet-security-101796500290004.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/OPENAI-REVENUE--0_1793057767089_1796500623182_ZHca_1796500623401_sOup_9b68c3c0-3005-4b8d-9b1b-c3e30f06088c_RlQn.JPG",
+      "publishedAt": "2026-12-05T21:05:24Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f761f0ae983321d2952ea3f937556fb8",
+      "title": "OpenAI and Anthropic find longstanding cryptography weaknesses, urge post-quantum adoption",
+      "description": "OpenAI and Anthropic revealed cryptographic vulnerabilities, stating they aren't an immediate threat, while advocating for a transition to post-quantum cryptography.",
+      "content": "Researchers at OpenAI and Anthropic have separately found some old weaknesses in cryptography, but they're reassuring everyone there's no immediate danger.\nThese flaws have always existed in the math behind current security systems.\nStill, both compa... [668 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/openai-and-anthropic-find-longstanding-cryptography-weaknesses-urge-post-quantum-adoption/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_18981796504125.jpg",
+      "publishedAt": "2026-12-05T20:56:26Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "00333832e983bb8836a9910c0714a2b7",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "content": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.\nEarlier this week, the National Security Agency released a statement with other security agencie... [2904 chars]",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "publishedAt": "2026-12-05T20:22:40Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e4bb45878045e24af52356a48eaee9bf",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "description": "Two of the biggest AI firms, Anthropic and OpenAI, back the US government’s call to speed up the adoption of post-quantum cryptography after discovering weaknesses.",
+      "content": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.\nTwo of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.\nThe Verge Daily\nA free daily dig... [314 chars]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "publishedAt": "2026-12-05T19:49:32Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2361adc1f312c17b1ec5add48dd9b95c",
+      "title": "Anthropic, OpenAI Say Encryption Flaws No Immediate Threat",
+      "description": "Anthropic and OpenAI said AI-found weaknesses in internet cryptography aren't an immediate threat, sparking a brief bitcoin bounce toward $45,000.",
+      "content": "Anthropic and OpenAI said on Saturday that weaknesses their AI models found in some of the cryptography protecting the internet “aren’t an immediate threat to the public,” a statement that briefly pushed bitcoin back toward $45,000 after a week of qu... [3914 chars]",
+      "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-OpenAI-Say-AI-Found-Encryption-Flaws-Pose-No-Immediate-Threat.jpg",
+      "publishedAt": "2026-12-05T19:48:22Z",
+      "lang": "en",
+      "source": {
+        "id": "c7b51016224e0beee4dede7dac97511e",
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ee87a01370360b9207c4403d4cf61e94",
+      "title": "Anthropic, OpenAI fast-track AI safeguards to protect internet encryption from cyberattacks",
+      "description": "Anthropic and OpenAI said on Saturday they are speeding up implementation of safeguards on their commercially available and internal AI models to prevent them from being used to attack the cryptography that protects the internet.",
+      "content": "Anthropic and OpenAI said Saturday they were accelerating the deployment of safeguards across their commercial and internal AI models to prevent the technology from being exploited to undermine the cryptography that secures the internet.\nThe decision... [1527 chars]",
+      "url": "https://www.firstpost.com/tech/anthropic-openai-fast-track-ai-safeguards-to-protect-internet-encryption-from-cyberattacks-14064781.html",
+      "image": "https://images.firstpost.com/uploads/2026/10/Firstpost-1920x1080-35-2026-10-5eea8cb94d373b29facd25d7078543aa-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-05T19:34:59Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "10bb5538a4fe1237c36d302481479251",
+      "title": "OpenAI, Anthropic accelerate post-quantum shift to H1 2027 after cryptographic discoveries",
+      "description": "OpenAI and Anthropic said their researchers independently uncovered cryptographic weaknesses that are unrelated to Anthropic’s recent lattice cryptography research and pose no immediate threat to the public.",
+      "content": "50+ Live Trades a month\nLive Trades 50+ calls/month\n1-6 Months ACTIVE\nPotential upside* 25.24%\nAI giants OpenAI and Anthropic are accelerating their migration to post-quantum cryptography standards, targeting the first half of 2027 instead of several... [4327 chars]",
+      "url": "https://www.moneycontrol.com/artificial-intelligence/openai-anthropic-accelerate-post-quantum-shift-to-h1-2027-after-cryptographic-discoveries-article-14096900.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/03/20260329072028_Altman-Amodei.jpg",
+      "publishedAt": "2026-12-05T19:23:42Z",
+      "lang": "en",
+      "source": {
+        "id": "fd3677545b80d5db7541de8e111d27ba",
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6b98ccdf0a9535169c33aa27aac93269",
+      "title": "AI companies say their discovery of cyber risks prompted cryptography push",
+      "description": "Anthropic and OpenAI said they reported their findings to the government and have been working to determine how and when to disclose the vulnerabilities.",
+      "content": "Anthropic and OpenAI said Saturday that their artificial intelligence models independently uncovered weaknesses in encryption systems that protect sensitive information online, prompting the companies to accelerate their efforts to adopt new security... [283 chars]",
+      "url": "https://www.washingtonexaminer.com/policy/technology/4824334/anthropic-openai-cybersecurity-weakness-cryptography/",
+      "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/iStock-2215793110.jpg?resize=1200,683",
+      "publishedAt": "2026-12-05T19:13:37Z",
+      "lang": "en",
+      "source": {
+        "id": "eaeeaeaa1e329f65d3a921c9c867fd7b",
+        "name": "Washington Examiner",
+        "url": "https://www.washingtonexaminer.com",
+        "country": "us"
+      }
+    }
+  ]
+}

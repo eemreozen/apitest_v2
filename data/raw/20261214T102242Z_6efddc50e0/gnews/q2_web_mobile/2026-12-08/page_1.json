@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 13,
+  "articles": [
+    {
+      "id": "ad0d8e75a44d32e28ce8a0e59c44ca4a",
+      "title": "U.S. crude stockpiles rose 2.2M barrels last week, API says",
+      "description": "The American Petroleum Institute reportedly shows a build of 2.2M barrels of oil in US commercial stockpiles for the week ending December 4,",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4680578-u-s-crude-stockpiles-rose-2_2m-barrels-last-week-api-says",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/969855842/image_969855842.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-08T23:30:25Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "050ce3efe424bc6c9619034373b80c9b",
+      "title": "Google's Nano Banana 3 is here and now lets you spot-edit AI images, upscale to 8K, and export SVGs via API",
+      "description": "Nano Banana 3 introduces native scene decomposition, allowing users to split any flat image into separate, editable background, object, and text layers",
+      "content": "Google’s AI division Google DeepMind today released Nano Banana 3, its most precise AI image generation and editing model to date, alongside a redesigned visual editing interface in the Gemini app.\nUnlike earlier iterations of Nano Banana—and most co... [18261 chars]",
+      "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/1p52hOyu6uB6qYqn53R6QY/123592a5db47c9de754319ec9e132aa4/Gemini_Generated_Image_wl3oh7wl3oh7wl3o.jpeg?w=800&q=75",
+      "publishedAt": "2026-12-08T19:58:47Z",
+      "lang": "en",
+      "source": {
+        "id": "b669a363e34e1a8211e6f2cd9c5420a4",
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ce0c093292a8b97e0ff0bd7b7ac8e23f",
+      "title": "Google’s Nano Banana 3 lets you edit one object without touching the rest",
+      "description": "Nano Banana 3 edits a single object while the rest of the image stays intact, outputs transparent backgrounds and costs $0.034 per 1K image via the API.",
+      "content": "Google released Nano Banana 3 on Tuesday, the third generation of its AI image model. Users can now pick out a single object in an image and edit only that. The rest of the scene stays untouched. Google calls it its best and most precise image model ... [2915 chars]",
+      "url": "https://thenextweb.com/news/google-nano-banana-3-image-model-layers-object-editing",
+      "image": "https://media.thenextweb.com/2026/12/google-nano-banana-3-woven-rugs-header.jpg",
+      "publishedAt": "2026-12-08T17:28:21Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c97ed457aa163ba692d75b8ac394cccd",
+      "title": "AEO API launches an AI visibility API for developers building AI search tracking into their products and workflows",
+      "description": "AEO API today launched its AI visibility API, a developer platform for answer engine optimization (AEO), also called generative engine optimization (GEO). It brings AI visibility tracking, citation intelligence, answer accuracy checks, site audits and reporting into one REST API.",
+      "content": "AEO API today launched its AI visibility API, a developer platform for answer engine optimization (AEO), also called generative engine optimization (GEO). It brings AI visibility tracking, citation intelligence, answer accuracy checks, site audits an... [2954 chars]",
+      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/plentisoft/aeo-api-launches-an-ai-visibility-api-for-developers-building-ai-search-tracking-into-their-products-and-workflows/2486177",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-08T16:34:16Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "23d6aeeaf712852caabe7709e1592a34",
+      "title": "Meta is launching a new version of its efficient AI model.",
+      "description": "Muse Ember 1.1, which follows the Muse Ember model announced in November, is “smarter across agents, coding, and multimodal work, at about half the cost per task,” Meta says. It’s available starting today in Muse Code and the Meta Model API.\n[Link: Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier | https://research.meta.ai/blog/muse-ember-1-1 | Meta AI Research]",
+      "content": "J\nExternal Link\nMeta is launching a new version of its efficient AI model.\nMuse Ember 1.1, which follows the Muse Ember model announced in November, is “smarter across agents, coding, and multimodal work, at about half the cost per task,” Meta says. ... [684 chars]",
+      "url": "https://www.theverge.com/tech/1051965/meta-is-launching-a-new-version-of-its-efficient-ai-model",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-08T16:24:53Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b1aec1ca6bb90c405091799d6b349b7e",
+      "title": "AEO API launches an AI visibility API for developers building AI search tracking into their products and workflows",
+      "description": "AEO API today launched its AI visibility API, a developer platform for answer engine optimization (AEO), also called generative engine optimization (GEO). It brings AI visibility tracking, citation intelligence, answer accuracy checks, site audits and reporting into one REST API.",
+      "content": "New York, New York–(Newsfile Corp. – December 8, 2026) – AEO API today announced the availability of its AI visibility API, a developer-first platform for teams that want to build AI visibility into their own software without building a collection, p... [2607 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/aeo-api-launches-an-ai-visibility-api-for-developers-building-ai-search-tracking-into-their-products-and-workflows/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-12-08T16:13:11Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "0f8e81c7e6f5d3b3620dfe3337013aa1",
+      "title": "AEO API launches an AI visibility API for developers building AI search tracking into their products and workflows",
+      "description": "AEO API today launched its AI visibility API, a developer platform for answer engine optimization (AEO), also called generative engine optimization (GEO). It brings AI visibility tracking, citation intelligence, answer accuracy checks, site audits and reporting into one REST API.",
+      "content": "New York, New York–(Newsfile Corp. – December 8, 2026) – AEO API today announced the availability of its AI visibility API, a developer-first platform for teams that want to build AI visibility into their own software without building a collection, p... [2607 chars]",
+      "url": "https://www.nugget.ca/press-releases/newsfile/aeo-api-launches-an-ai-visibility-api-for-developers-building-ai-search-tracking-into-their-products-and-workflows/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-12-08T16:12:57Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "c0ed6bf4290a367c20ee69c47141a3bb",
+      "title": "AEO API launches an AI visibility API for developers building AI search tracking into their products and workflows",
+      "description": "AEO API today launched its AI visibility API, a developer platform for answer engine optimization (AEO), also called generative engine optimization (GEO). It brings AI visibility tracking, citation intelligence, answer accuracy checks, site audits and reporting into one REST API.",
+      "content": "New York, New York–(Newsfile Corp. – December 8, 2026) – AEO API today announced the availability of its AI visibility API, a developer-first platform for teams that want to build AI visibility into their own software without building a collection, p... [2607 chars]",
+      "url": "https://lfpress.com/press-releases/newsfile/aeo-api-launches-an-ai-visibility-api-for-developers-building-ai-search-tracking-into-their-products-and-workflows/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-12-08T16:12:44Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "a1b4f542193ebe7ddac93901099bc7bb",
+      "title": "AEO API launches an AI visibility API for developers building AI search tracking into their products and workflows",
+      "description": "AEO API today launched its AI visibility API, a developer platform for answer engine optimization (AEO), also called generative engine optimization (GEO). It brings AI visibility tracking, citation intelligence, answer accuracy checks, site audits and reporting into one REST API.",
+      "content": "New York, New York–(Newsfile Corp. – December 8, 2026) – AEO API today announced the availability of its AI visibility API, a developer-first platform for teams that want to build AI visibility into their own software without building a collection, p... [2607 chars]",
+      "url": "https://www.thewhig.com/press-releases/newsfile/aeo-api-launches-an-ai-visibility-api-for-developers-building-ai-search-tracking-into-their-products-and-workflows/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-12-08T16:12:35Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "b704b70e3d5cdfffc449c26cc2463594",
+      "title": "Cloudflare and Nebius plan integrated security and traffic services for AI applications",
+      "description": "Cloudflare and Nebius plan to offer security, traffic management and delivery services for AI apps on Nebius Cloud through its API and console.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4680357-cloudflare-and-nebius-plan-integrated-security-and-traffic-services-for-ai-applications",
+      "image": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+      "publishedAt": "2026-12-08T14:19:42Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    }
+  ]
+}

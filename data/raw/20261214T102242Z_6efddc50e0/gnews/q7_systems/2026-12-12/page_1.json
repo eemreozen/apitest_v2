@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 11,
+  "articles": [
+    {
+      "id": "ff991ba30e3c63981006d1c5f3fc359c",
+      "title": "3 Engineering stocks eye robotics and physical AI. One already has Rs 900 cr in orders",
+      "description": "As robotics, humanoids, and industrial automation gain traction, three Indian engineering companies are expanding into this emerging market.",
+      "content": "Against this backdrop, three Indian engineering companies are building capabilities across the evolving robotics and automation ecosystem.\nOne is a leading player in automotive components and precision engineering, supplying global customers across i... [11639 chars]",
+      "url": "https://www.financialexpress.com/market/stock-insights/3-engineering-stocks-eye-robotics-and-physical-ai-one-already-has-rs-900-cr-in-orders/4408280/",
+      "image": "https://images.financialexpressdigital.com/2026/12/tobo.jpg",
+      "publishedAt": "2026-12-12T23:45:00Z",
+      "lang": "en",
+      "source": {
+        "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+        "name": "The Financial Express",
+        "url": "https://www.financialexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "df564441799cd3fc8201c77476c40c54",
+      "title": "GALLERY: Ten teams face off in Northern Ontario VEX V5 Robotics Competition",
+      "description": "Korah's Wired Weirdos are a standout team at the event",
+      "content": "White Pines Collegiate hosted the Northern Ontario VEX V5 Robotics Competition today.\nTeens from five high schools, including ADSB’s Korah, Superior Heights, Central Algoma Secondary School, H-SCDSB’s St. Mary’s College and Val Caron’s L'Horizon Cath... [2445 chars]",
+      "url": "https://www.sootoday.com/local-news/gallery-ten-teams-face-off-in-northern-ontario-vex-v5-robotics-competition-13125075",
+      "image": "https://www.vmcdn.ca/f/files/sootoday/images/education/school-boards/adsb/robotics/20261212-robot-dt-01.jpg;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-12-12T19:30:15Z",
+      "lang": "en",
+      "source": {
+        "id": "0ce70f407e0fa82ddaeeb29243aa8210",
+        "name": "SooToday",
+        "url": "https://www.sootoday.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "1ecf2ef2b3f10a7407d3500300b1bbc7",
+      "title": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity",
+      "description": "A 12-year-old HTC One M8 stuck in an Android 5 bootloop since 2015 was revived using an uncensored Qwen4-35B-A3B local LLM paired with Hermes Agent",
+      "content": "An uncensored version of Qwen4-35B-A3B became a useful local LLM for the practical troubleshooting of soft-bricked smartphones, as one owner of a 12-year-old HTC One M8 who couldn’t get the device to work since 2015 successfully revived the classic f... [2403 chars]",
+      "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/HTC-One-M8-3.jpg",
+      "publishedAt": "2026-12-12T16:38:47Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "970658ab1811175de2e39bd4cbb3ddda",
+      "title": "EDUBOT AI learning platform introduced at Nidamanoor Model School",
+      "description": "EDUBOT AI learning platform launched at Telangana Model School, Nidamanoor, offering AI, robotics and analytics-based lessons, offline access and teacher support.",
+      "content": "Hyderabad: Students of Telangana Model School, Nidamanoor, in Nalgonda district, gained access to the EDUBOT AI Learning Platform on Thursday through an initiative by NavanTara AI Learning Foundation. The programme was inaugurated by Nagarjuna Sagar ... [1456 chars]",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/edubot-ai-learning-platform-introduced-at-nidamanoor-model-school/articleshow/136682579.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136682578,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-12T14:03:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7a1caa4b37ca8e0c31ca9c9ed0f01704",
+      "title": "Inside the self-driving labs racing to discover new materials",
+      "description": "More companies and academic facilities are combining robotics with AI to create platforms that plan multiple experiments before executing them.",
+      "content": null,
+      "url": "https://www.washingtonpost.com/health/2026/12/12/inside-self-driving-labs-racing-discover-new-materials/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/G743ZNERTE6IHFQVAY3I64ACRU.jpg&w=1440",
+      "publishedAt": "2026-12-12T14:00:53Z",
+      "lang": "en",
+      "source": {
+        "id": "f16dc396e088c7c707eabe9d7479e7a2",
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3c56e752d89d74ea9d0f1d029cd0f7db",
+      "title": "Meet Vivaan Shah, Mumbai schoolboy who built two Braille devices and won robotics championship in South Korea",
+      "description": "Vivaan Shah identified the difficulties faced by children with visual impairments while learning Braille and decided to develop a solution that would allow them to practise without relying on a computer or constant assistance from teachers.",
+      "content": "A young schoolboy from Mumbai has developed two innovative machines to help visually impaired children learn and practise Braille independently, earning international recognition for his work.\nVivaan Shah identified the difficulties faced by children... [2885 chars]",
+      "url": "https://www.livemint.com/news/india/meet-vivaan-shah-mumbai-schoolboy-who-built-two-braille-devices-and-won-robotics-championship-in-south-korea-11797077822619.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/Untitled_design_-_2026-12-12T181119.330_1797079294876_o245_1797079303260_Pvut_36af00ee-db77-4287-a840-475a27a78d74_eB3e.png",
+      "publishedAt": "2026-12-12T13:01:51Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9dc8a03fa0cce5f6f125a69451c9a69e",
+      "title": "Amazon's Fauna is building 'robots for everyone.' It's still early",
+      "description": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "content": "Rob Cochran, the CEO of Fauna Robotics, tells one of his Sprout humanoid robots to fetch him a Red Bull from a lineup of three drinks sitting on a table.\nThe 3.5-foot-tall, 50-pound robot walks nimbly across the room and reaches with its grippers for... [4262 chars]",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1920&h=1080",
+      "publishedAt": "2026-12-12T13:00:01Z",
+      "lang": "en",
+      "source": {
+        "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
+        "name": "CNBC",
+        "url": "https://www.cnbc.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "579ded4c7aca8ce01c36ede63e53336c",
+      "title": "Inside VEYRA Capital with Konstantin Katsev",
+      "description": "Konstantin Katsev of VEYRA Capital explains how the investment office backs companies from AI procurement and construction robotics to bike repairs.",
+      "content": "Property management, mobile bike repairs, construction robotics and AI procurement are not obvious neighbours in an investment portfolio. For VEYRA Capital, the connection starts with the work each business does for its customers.\nVenture Partner Kon... [11075 chars]",
+      "url": "https://thenextweb.com/news/inside-veyra-capital-konstantin-katsev",
+      "image": "https://media.thenextweb.com/2026/12/konstantin-katsev-portrait-dark-blazer.jpg",
+      "publishedAt": "2026-12-12T12:26:10Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2715adf8819971588b2bbc6a5b9de663",
+      "title": "Three IITs are betting Rs 1,450 crore on deeptech. What it means for career options",
+      "description": "Three IITs are backing India's deeptech startup ecosystem through a combined funding commitment of around Rs 1,450 crore. From semiconductors and aerospace to AI and robotics, here's what deeptech means, which companies could hire, what skills students need and how much these careers may pay.",
+      "content": "Imagine working on a semiconductor chip that could power India's next generation of electronics, designing a robot for a factory, developing technology for satellites or building an AI system that can solve a problem conventional software cannot.\nThe... [7866 chars]",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/iit-bombay-madras-and-kanpur-back-deeptech-startups-jobs-skills-and-salaries-explained-educ-3059706-2026-12-12",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/iit-bombay--madras-and-kanpur-back-deeptech-startups-jobs--skills-and-salaries-explained-125349947-16x9_0.png?VersionId=_tyQ0Jxksbs4EwT4gkNlPvVHAqWzd0LW",
+      "publishedAt": "2026-12-12T09:31:27Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ebaa172081dd4e4168292147cde4ab6b",
+      "title": "University 2035 to run a browser-based robotics hackathon",
+      "description": "University 2035 and Sverkh will hold an online hackathon for robotics, electronics and programming on December 16–19. Secondary-school and university students aged 14 and up can enter individually. The competition runs in the Sverkh Education platform’s browser-based simulators.",
+      "content": "University 2035 and Sverkh will hold an online hackathon for robotics, electronics and programming on December 16–19. Secondary-school and university students aged 14 and up can enter individually. The competition runs in the Sverkh Education platfor... [606 chars]",
+      "url": "https://forklog.com/hub/en/ai/university-2035-to-run-a-browser-based-robotics-hackathon/",
+      "image": "https://forklog.com/hub/assets/hub-social.53a89d582ca8.jpg",
+      "publishedAt": "2026-12-12T07:30:41Z",
+      "lang": "en",
+      "source": {
+        "id": "e8a6f4e442b16fd1b769d81525dd6761",
+        "name": "http://forklog.com/",
+        "url": "https://forklog.com",
+        "country": "ru"
+      }
+    }
+  ]
+}

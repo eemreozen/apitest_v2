@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 12,
+  "articles": [
+    {
+      "id": "40adec5139353ba9860161cce6dc91fe",
+      "title": "Student held for 'stealing' SBI customers' data",
+      "description": "Maharashtra Cyber has arrested a 20-year-old Kerala student for allegedly stealing and selling around 3.75 lakh SBI customer records on the dark web. The accused, who allegedly operated under the name 'drazexx', had developed an API to distribute the stolen data. Police traced him through digital footprints, IP addresses and a covert operation.",
+      "content": "Synopsis\nMaharashtra Cyber has arrested a 20-year-old Kerala student for allegedly stealing and selling around 3.75 lakh SBI customer records on the dark web. The accused, who allegedly operated under the name 'drazexx', had developed an API to distr... [1614 chars]",
+      "url": "https://economictimes.indiatimes.com/news/india/student-held-for-stealing-sbi-customers-data/articleshow/136666558.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-89336,resizemode-75,msid-136666558/news/india/student-held-for-stealing-sbi-customers-data.jpg",
+      "publishedAt": "2026-12-11T20:03:39Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "fb4ddb707776029b5f1a0c50006ed0d7",
+      "title": "SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours: 3D Blind-Evaluation Win Over Opus 5.5 at About 1/11 the Task Cost",
+      "description": "One API key connects developers to more than 2,000 models and APIs, with sandboxes and Skills for building personal agents",
+      "content": "One API key connects developers to more than 2,000 models and APIs, with sandboxes and Skills for building personal agents\nSAN FRANCISCO, Dec. 12, 2026 /PRNewswire/ -- SandBase, an AI agent infrastructure company serving developers, recently raised s... [4655 chars]",
+      "url": "https://www.manilatimes.net/2026/12/12/tmt-newswire/pr-newswire/sandbase-raises-multimillion-dollar-seed-round-tests-minimax-m4-across-1000-sandboxes-in-24-hours-3d-blind-evaluation-win-over-opus-55-at-about-111-the-task-cost/2488738",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1346519.jpg",
+      "publishedAt": "2026-12-11T17:28:53Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "0737d828aeafc0f053cec66da14c6e45",
+      "title": "Maharashtra Cyber Arrests 20-Year-Old BCA Student From Kerala For Allegedly Selling Data Of 3.75 Lakh SBI Customers On Dark Web",
+      "description": "Maharashtra Cyber has arrested a 20-year-old BCA student from Kerala for allegedly selling data of 3.75 lakh SBI customers on the dark web. The accused, who operated as ‘drazexx’, allegedly developed an API to commercialise the stolen records. Investigators are tracing buyers and probing whether other hackers were involved.",
+      "content": "Navi Mumbai, December 11, 2026: A 20-year-old BCA student from Kerala has been arrested by Maharashtra Cyber for allegedly selling confidential data of 3.75 lakh State Bank of India (SBI) customers on the dark web.\nThe accused, Mohammed Ansil, allege... [3483 chars]",
+      "url": "https://www.freepressjournal.in/mumbai/maharashtra-cyber-arrests-20-year-old-bca-student-from-kerala-for-allegedly-selling-data-of-375-lakh-sbi-customers-on-dark-web",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-11/ctq5ium7/Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Queen-Of-All-Mayhem-2026-12-11T215624.075.png",
+      "publishedAt": "2026-12-11T16:27:33Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "83523e682be8d4b512a01d4810fad495",
+      "title": "Product Portfolio, Eyes Growth in Domestic and Global Markets",
+      "description": "Chandigarh, India (NewsVoir) Syschem India Limited, a Chandigarh Tricity-based pharmaceutical company with an established presence across India, has taken a strategic step towards diversifying its business by entering the Sterile Active Pharmaceutical Ingredients (Sterile APIs) segment through a loan licence...",
+      "content": "Chandigarh, India (NewsVoir)\nSyschem India Limited, a Chandigarh Tricity-based pharmaceutical company with an established presence across India, has taken a strategic step towards diversifying its business by entering the Sterile Active Pharmaceutica... [4152 chars]",
+      "url": "https://www.tribuneindia.com/news/business/syschem-india-enters-sterile-api-segment-with-nine-product-portfolio-eyes-growth-in-domestic-and-global-markets-2-2/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTZkMTJmZGIwLWY1NjEtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-11T12:47:05Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "dfb750b8c3f967152f023c122e78ec5a",
+      "title": "Microsoft issues emergency patch for exploited IIS web server flaw",
+      "description": "Microsoft released an out-of-band update for CVE-2026-105519, a critical IIS web server flaw that attackers are already exploiting.",
+      "content": "Microsoft released an emergency security update on Thursday for a critical flaw in Internet Information Services (IIS), the web server built into Windows and Windows Server, after finding that attackers were already exploiting it.\nThe flaw, tracked a... [1798 chars]",
+      "url": "https://thenextweb.com/news/microsoft-iis-emergency-patch-cve",
+      "image": "https://media.thenextweb.com/2026/10/microsoft-logo-experience-center-new-york.jpg",
+      "publishedAt": "2026-12-11T11:12:09Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8814d0831a9e6ee76261d7e39ef83288",
+      "title": "Google Gemini's New AI Models Can Transcribe Audio, Identify Speakers In 93 Languages: Here's How It Works",
+      "description": "Google has made the models available through its Gemini API and AI Studio, with transcription capabilities also coming to YouTube and Chrome.",
+      "content": "Google has introduced two new artificial intelligence models, Gemini Transcribe 1 and Gemini Transcribe Live 1, designed to convert spoken audio into text. The models cater to different requirements, from transcribing live conversations and phone cal... [2626 chars]",
+      "url": "https://www.ndtvprofit.com/technology/google-geminis-new-ai-models-can-transcribe-audio-identify-speakers-in-93-languages-heres-how-it-works-12449838",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-h.width-1600.format-webp.webp?im=FaceCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-11T10:36:26Z",
+      "lang": "en",
+      "source": {
+        "id": "73aabc646bff1356a46223f250cc6b52",
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "13959f7a2f7bf15ecde250f95463ea66",
+      "title": "Three strikes for IIS: ASD's ACSC issues its third warning in two days as more Microsoft web server flaws come under attack",
+      "description": "If you look after a Windows web server, ASD's Australian Cyber Security Centre would like a word. Again.",
+      "content": "If you look after a Windows web server, ASD's Australian Cyber Security Centre would like a word. Again.\nThe ACSC has issued its third alert in two days. It covers two more vulnerabilities in Microsoft's Internet Information Services (IIS), on top of... [14488 chars]",
+      "url": "https://itwire.com/business-it-news/security/three-strikes-for-iis-asds-acsc-issues-its-third-warning-in-two-days-as-more-microsoft-web-server-flaws-come-under-attack",
+      "image": "https://media.itwire.com/2026/12/11/three-strikes-for-iis-asds-acsc-issues-its-third-warning-in-two-days-as-more-microsoft-web-server-flaws-come-under-attack-f76d0c7fea76.webp",
+      "publishedAt": "2026-12-11T10:34:35Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "82274fff9a649551ee594ab6ac8cc937",
+      "title": "Product Portfolio, Eyes Growth in Domestic and Global Markets",
+      "description": "Chandigarh [India], December 11: Syschem India Limited, a Chandigarh Tricity-based pharmaceutical company with an established presence across India, has taken a strategic step towards diversifying its business by entering the Sterile Active Pharmaceutical Ingredients (Sterile APIs) segment through a loan licence arrangement at Derabassi, Punjab. Production of the company's new Sterile API portfolio, comprising nine products, is expected to commence within the next 30 days, marking an important milestone in its growth and business expansion strategy.",
+      "content": "NewsVoir\nChandigarh [India], December 11: Syschem India Limited, a Chandigarh Tricity-based pharmaceutical company with an established presence across India, has taken a strategic step towards diversifying its business by entering the Sterile Active ... [4086 chars]",
+      "url": "https://www.tribuneindia.com/news/business/syschem-india-enters-sterile-api-segment-with-nine-product-portfolio-eyes-growth-in-domestic-and-global-markets/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTJmNzI3MzQwLWY1NGUtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-11T10:32:30Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d5514b04a95f1c5c4fa87554c8fe1c5c",
+      "title": "Instinct is launching its own app as it gets kicked off WhatsApp.",
+      "description": "CEO Noah Shinn says the app is out now on Android, and in early access on iOS. The company fell foul of Meta’s longstanding business terms limiting AI assistants over WhatsApp’s API, though not in the EU, where authorities rejected those terms. Instinct is also available on Signal, Telegram, iMessage, and now Google Messages.\n[Link: Noah Shinn (@noahrshinn) on X | https://x.com/noahrshinn/status/2131117076299579729 | X (formerly Twitter)]",
+      "content": "D\nExternal Link\nInstinct is launching its own app as it gets kicked off WhatsApp.\nCEO Noah Shinn says the app is out now on Android, and in early access on iOS. The company fell foul of Meta’s longstanding business terms limiting AI assistants over W... [775 chars]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054683/instinct-is-launching-its-own-app-as-it-gets-kicked-off-whatsapp",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-11T10:13:55Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5530a68804e091a629f80d9f7427a9a5",
+      "title": "Microsoft issues emergency IIS web server patch CVE-2026-105519 available now",
+      "description": "Microsoft has released an urgent patch for a critical vulnerability in its Internet Information Services (IIS) web server, which is currently being actively exploited by attackers.",
+      "content": "Microsoft just dropped an emergency update to fix a big security hole in its Internet Information Services (IIS) web server.\nThe bug, CVE-2026-105519, could let hackers sneak past protections and grab sensitive information or even take over servers.\n... [676 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/microsoft-issues-emergency-iis-web-server-patch-cve-2026-105519-available-now/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_12061796980850.jpg",
+      "publishedAt": "2026-12-11T09:21:52Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    }
+  ]
+}

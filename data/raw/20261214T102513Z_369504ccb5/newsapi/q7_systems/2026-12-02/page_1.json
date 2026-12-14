@@ -1,0 +1,851 @@
+{
+  "status": "ok",
+  "totalResults": 65,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Fortnite Finally Comes To Linux",
+      "description": "BrianFagioli writes: Fortnite is officially playable on Linux in beta through Proton, thanks to Easy Anti-Cheat (EAC) for Linux v2. The new implementation does not install a kernel module, instead relying on existing Linux kernel security features, eBPF logic…",
+      "url": "https://games.slashdot.org/story/26/12/02/2258223/fortnite-finally-comes-to-linux",
+      "urlToImage": "https://a.fsdn.com/sd/topics/games_64.png",
+      "publishedAt": "2026-12-02T23:00:00Z",
+      "content": "Fortnite is officially playable on Linux in beta through Proton, thanks to Easy Anti-Cheat (EAC) for Linux v2. The new implementation does not install a kernel module, instead relying on existing Lin… [+539 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "Boredhanyou",
+      "title": "[GUI Plugin] Title Metadata Organizer",
+      "description": "*Title Metadata Organizer  1.0.0*\n\nTitle Metadata Organizer is a plugin that identifies and extracts titles, authors, and creator circles from existing book titles and populates the corresponding metadata fields in Calibre.\n\nI developed this plugin primarily…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=438351f7105b35c30861ad47006fc484&p=4626294#post4626294",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:51:54Z",
+      "content": "Title Metadata Organizer  1.0.0Title Metadata Organizer is a plugin that identifies and extracts titles, authors, and creator circles from existing book titles and populates the corresponding metada… [+5330 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BrianFagioli",
+      "title": "Fortnite finally comes to Linux",
+      "description": "Fortnite is officially playable on Linux in beta through Proton, thanks to Easy Anti-Cheat for Linux v2. The new implementation does not install a kernel module, instead relying on existing Linux kernel security features, eBPF logic, and a system service. Sup…",
+      "url": "https://slashdot.org/submission/17352727/fortnite-finally-comes-to-linux",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:46:16Z",
+      "content": "Fortnite is officially playable on Linux in beta through Proton, thanks to Easy Anti-Cheat for Linux v2. The new implementation does not install a kernel module, instead relying on existing Linux ker… [+484 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Arxiv.org"
+      },
+      "author": "Tianyi Chen, Sihan Chen, Xiaoyi Qu, Dan Zhao, Ruomei Yan, Goksen Can, Fang Zhou, Jean-Pascal Billaud, Sanjabi Maziar, Jason Li, Lacaille Philippe, Zejun Huang, Kunyu Cai, Christina Huang, Ramakrishna Anil, Daqi Sun, Mingfu Liang, Chongyang Bai, Henry Ma, Zaiwei Zhang, Yanhui Guo, Dian Yu, Qi Feng, Ankit Peshin, Yufei Li, Wang Zhou, Xu Zhe, Kevin Huang, Brooke Bian, Luming Liang, Yuzhen Huang, Mei Shike, Yetim Yavuz, Liyuan Li, Li Chao, Gaoxiang Liu, Sandeep Pandey, Liu Xi, Frank Shyu, Luke Simon",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "description": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an ide…",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "urlToImage": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "publishedAt": "2026-12-02T21:29:11Z",
+      "content": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\r\nBoth individuals and organizations that work with arXivLabs have embraced and acce… [+257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abhijeet Mishra",
+      "title": "When will your Galaxy phone get the S27’s new AI features? Here’s what Samsung’s track record says",
+      "description": "Over the last few weeks, we’ve discovered several new Galaxy AI features Samsung is working on. They’re hidden in the One UI 9.5 beta firmware, and we expect them to debut on the Galaxy S27 series. Shorts will turn photos and videos into shareable clips, whil…",
+      "url": "https://www.sammobile.com/news/when-will-galaxy-s27-ai-features-come-older-galaxy-phones/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2025/04/Galaxy-S25-Ultra-review-Galaxy-AI.jpg",
+      "publishedAt": "2026-12-02T21:16:02Z",
+      "content": "Over the last few weeks, we’ve discovered several new Galaxy AI features Samsung is working on. They’re hidden in the One UI 9.5 beta firmware, and we expect them to debut on the Galaxy S27 series.\n\n… [+1755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": "Dheemanth Manur",
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "description": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "urlToImage": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/cuda-tile-simt-stanford-bunny-featured.gif",
+      "publishedAt": "2026-12-02T21:00:51Z",
+      "content": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result. The compiler maps those operations to … [+15441 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'uml-fixes-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/uml/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0810bd27d7bbccb4f579f1fbb1afc98687c4c7c3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T20:47:58Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": null,
+      "title": "Keychron Launches F6 Ultra Wireless Gaming Macro Pad in Collaboration With KAZ Roguelite Indie Game",
+      "description": "Keychron has expanded its macro pad line-up, introducing the F6 Ultra, a new wireless five-key (and a rotary knob) keypad designed in collaboration with the indie game KAZ. The F6 Ultra KAZ SE has a plastic housing with KAZ branding printed on the front of th…",
+      "url": "https://www.techpowerup.com/355423/keychron-launches-f6-ultra-wireless-gaming-macro-pad-in-collaboration-with-kaz-roguelite-indie-game",
+      "urlToImage": "https://www.techpowerup.com/img/3BGBAGsc50bEIDBY.jpg",
+      "publishedAt": "2026-12-02T20:44:03Z",
+      "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 144.… [+8 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
+      "description": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a unified hardware-accelerated matrix API, alongside several im…",
+      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg",
+      "publishedAt": "2026-12-02T20:25:39Z",
+      "content": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a u… [+4351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation",
+      "description": "Dyna Robotics\nTayfun Coskun/Anadolu via Getty Images\nDyna Robotics is in talks to raise $300 million at a $3 billion valuation.\nIts robots fold napkins for Din Tai Fung and towels for hotel chain Best Western.\nDyna expects to have hundreds of robots deployed …",
+      "url": "https://biztoc.com/x/4b52cb90eeae10f8",
+      "urlToImage": "https://cdn.biztoc.com/4b52cb90eeae10f8_s.webp",
+      "publishedAt": "2026-12-02T20:23:56Z",
+      "content": "Dyna RoboticsTayfun Coskun/Anadolu via Getty ImagesDyna Robotics is in talks to raise $300 million at a $3 billion valuation.Its robots fold napkins for Din Tai Fung and towels for hotel chain Best W… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Rya Jetha",
+      "title": "Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation",
+      "description": "Bay Area-based Dyna Robotics expects to have hundreds of robots deployed by the first half of 2027.",
+      "url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12",
+      "urlToImage": "https://i.insider.com/6b106e91f9d01f423d07037d?width=1200&format=jpeg",
+      "publishedAt": "2026-12-02T20:08:41Z",
+      "content": "A startup whose robots can fold napkins and towels could soon be worth $3 billion.\r\nDyna Robotics is in talks to raise $300 million at a $3 billion valuation, according to a person familiar with the … [+2154 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "AMD Zen 6 Could Let You Undervolt Each Ryzen Chiplet Separately",
+      "description": "Yuri Bubliy, the developer behind the HYDRA tuning tool and Ryzen DRAM calculator, has published the first part of his Zen 6 firmware findings. The most interesting addition is PBO Nitro, which is a new tier that sits above Basic and Advanced. While AMD hasn'…",
+      "url": "https://www.techpowerup.com/355424/amd-zen-6-could-let-you-undervolt-each-ryzen-chiplet-separately",
+      "urlToImage": "https://www.techpowerup.com/img/X14x2O9SZk1ubhSY.jpg",
+      "publishedAt": "2026-12-02T20:02:07Z",
+      "content": "Yuri Bubliy, the developer behind the HYDRA tuning tool and Ryzen DRAM calculator, has published the first part of his Zen 6 firmware findings. The most interesting addition is PBO Nitro, which is a … [+1558 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Raw Story"
+      },
+      "author": "Daniel Hampton",
+      "title": "NSA 'red alert' sets off mass freakout over 'nuclear secrets' threat: 'This isn't good'",
+      "description": "National security veterans sounded the alarm Wednesday after the National Security Agency told operators of the nation's most sensitive systems to \"immediately accelerate\" a switch to stronger encryption, citing discoveries by top artificial intelligence comp…",
+      "url": "https://www.rawstory.com/national-security/",
+      "urlToImage": "https://www.rawstory.com/media-library/paris-france-april-20-2026-a-smartphone-displaying-the-nsa-seal-photo-credit-samuel-boivin-shutterstock.jpg?id=68816928&width=1200&height=1200&coordinates=167%2C0%2C167%2C0",
+      "publishedAt": "2026-12-02T19:11:24Z",
+      "content": "National security veterans sounded the alarm Wednesday after the National Security Agency told operators of the nation's most sensitive systems to \"immediately accelerate\" a switch to stronger encryp… [+2597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform",
+      "description": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium",
+      "url": "https://biztoc.com/x/d23fadfaffea21fd",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T19:08:14Z",
+      "content": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium\r\nThis story appeared on financialpost.com, 2026-12-02… [+9 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ubuntu.com"
+      },
+      "author": "Florencia Cabral Berenfus",
+      "title": "Snap your robot’s ROS 2 Lyrical apps on core26",
+      "description": "ROS 2 Lyrical Luth, Ubuntu 26.04 LTS and Ubuntu Core 26 establish a new foundation for long-term robotics deployments. Learn how to package Lyrical applications on core26, choose between bundled and content-shared ROS 2 runtimes, and prepare your robot fleet …",
+      "url": "https://ubuntu.com/blog/snap-your-robots-ros-2-lyrical-apps-on-core26",
+      "urlToImage": "https://ubuntu.com/wp-content/uploads/0722/Lulu-Blog-feature-images-1.png",
+      "publishedAt": "2026-12-02T18:44:11Z",
+      "content": "The Ubuntu robotics stack is ready for the next 15 years. The new ROS 2 LTS Lyrical Luth, based on Ubuntu 26.04 LTS (Resolute Raccoon), and Ubuntu Core 26 are both now available to your robots.\r\nWhy … [+7637 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "description": "The National Security Agency (NSA) is urging owners and operators of national security systems to immediately accelerate their transition to post-quantum cryptography, citing recent discoveries by frontier AI companies that threaten existing cryptographic sys…",
+      "url": "https://yro.slashdot.org/story/26/12/02/1758224/nsa-advises-immediate-transition-to-post-quantum-cryptography",
+      "urlToImage": "https://a.fsdn.com/sd/topics/ai_64.png",
+      "publishedAt": "2026-12-02T18:00:00Z",
+      "content": "Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside … [+826 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Bloomberg",
+      "title": "Azim Premji puts $1.5 billion into venture firm to back AI, hardware",
+      "description": "Azim Premji has committed $1.5 billion to Premji Invest's fifth fund, which plans to invest in about 25 companies across AI, chips, hardware and robotics.",
+      "url": "https://www.business-standard.com/technology/tech-news/azim-premji-puts-1-5-billion-into-venture-firm-to-back-ai-hardware-126120201498_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/12/full/1783877255-5242.jpg",
+      "publishedAt": "2026-12-02T17:57:51Z",
+      "content": "India’s ninth-richest person, Azim Premji, has channeled $1.5 billion through his endowment into venture capital firm Premji Invest for its fifth fund, which will back artificial intelligence and har… [+2475 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "China’s robotics sector is split on how to best train machines: Make them copy humans, or have them learn on their own",
+      "description": "Two Chinese robotics founders clashed at Fortune‘s Brainstorm Tech International conference in Macau on Wednesday over a central question: whether intelligent machines can learn by copying humans.\n“We human beings are so arrogant,” said Tianlan Shao, founder …",
+      "url": "https://biztoc.com/x/f56c5eb005a35f2f",
+      "urlToImage": "https://cdn.biztoc.com/f56c5eb005a35f2f_s.webp",
+      "publishedAt": "2026-12-02T17:36:11Z",
+      "content": "Two Chinese robotics founders clashed at Fortunes Brainstorm Tech International conference in Macau on Wednesday over a central question: whether intelligent machines can learn by copying humans.We h… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'mmc-v7.4-rc1-2' of git://git.kernel.org/pub/scm/linux/kernel/git/ulfh/mmc",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0df89587a56e0f0392a9d5380334fb87ec4f2690",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T17:32:08Z",
+      "content": "Pull MMC fixes from Ulf Hansson:\n \"MMC core:\n - Saturate erase timeout instead of overflowing\n - Use GFP_NOIO for SD cache flush buffers\n - Fix probing of SDIO functions on ACPI systems\n - Mark the e… [+2210 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'keys-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/jarkko/linux-tpmdd",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=305f5f74b6933d33fdefc217c4b9a8021098b515",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T17:27:43Z",
+      "content": "Pull key fixes from Jarkko Sakkinen:\n\n - Synchronize key_instantiate_and_link() and key_reject_and_link() with\n unregister_key_type() using SRCU, so that a concurrent type removal\n does not fail on n… [+907 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": null,
+      "title": "(Cert. Refurb) Lenovo LOQ Essential: 15.6\" FHD+ IPS 144Hz, Ryzen 7 7735HS, RTX 4050, 16GB DDR5, 512GB SSD $679.99",
+      "description": "eCoupon at chekcout: OUTLET20 \n \n*SPECS:*[list][*]Processor: AMD Ryzen™ 7 7735HS Processor (3.20 GHz up to 4.75 GHz)[*]Operating System: Windows 11 Home 64[*]Graphic Card: NVIDIA® GeForce RTX™ 4050...",
+      "url": "https://slickdeals.net/f/20461974-cert-refurb-lenovo-loq-essential-15-6-fhd-ips-144hz-ryzen-7-7735hs-rtx-4050-16gb-ddr5-512gb-ssd-679-99",
+      "urlToImage": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/22746669.thumb",
+      "publishedAt": "2026-12-02T17:06:12Z",
+      "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor… [+26 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webminal.org"
+      },
+      "author": "giis",
+      "title": "Show HN: Write your first Linux kernel module only using a browser",
+      "description": "Start with basic Linux Kernel module lessons. It uses https://github.com/pithings/unkernel runs Linux as WebAssembly in the tab. Inside it, gcc builds your module and QEMU boots a small Linux 6.18 kernel to load it into. Build and boot take a minute or two ea…",
+      "url": "https://www.webminal.org/static/kernellab/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T16:56:28Z",
+      "content": "Loading"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Supriya Roy",
+      "title": "Premji Invest earmarks $1.5 bn for US bets on AI, chips",
+      "description": "Premji Invest earmarks $1.5B for its fifth US fund to invest across stages in AI, chips, robotics and life sciences, backed by Azim Premji Foundation endowment.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/premji-invest-earmarks-1-5-bn-for-us-bets-on-ai-chips/articleshow/136384585.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136384583/136384583.jpg",
+      "publishedAt": "2026-12-02T16:51:55Z",
+      "content": "Bengaluru: Premji Invest has earmarked $1.5 billion for its fifth US fund, drawing on the endowment that supports Azim Premji Foundation. The fund will back early-stage startups, finance growing busi… [+1618 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Nicholas Gordon",
+      "title": "China’s robotics sector is split on how to best train machines: Make them copy humans, or have them learn on their own",
+      "description": "“It’s a hoax that robots learn from human behavior,” Mech-Mind Robotics founder Tianlan Shao said at Fortune Brainstorm Tech International.",
+      "url": "https://fortune.com/2026/12/02/china-robots-training-imitation-reinforcement/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/55685255678_137b90047d_o-e1796228271192.jpg",
+      "publishedAt": "2026-12-02T16:49:53Z",
+      "content": "Two Chinese robotics founders clashed at Fortunes Brainstorm Tech International conference in Macau on Wednesday over a central question: whether intelligent machines can learn by copying humans.We h… [+4645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Harold Fritts",
+      "title": "Supermicro and VAST Data Fit 2.95PB of Raw Flash in a 1U DBox With 32 E1.L Bays and Dual AMD EPYC Canisters",
+      "description": "Supermicro has announced a 1U all-flash DBox co-designed with VAST Data that holds 2.95PB of raw capacity across 32 E1.L SSD bays. The dual-node system combines storage-class memory (SCM) with high-capacity QLC flash and serves as the storage layer for the VA…",
+      "url": "https://www.storagereview.com/news/supermicro-vast-data-dbox-2-95pb-1u-e1l-all-flash",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Storagereview-supermicro-vast.jpeg",
+      "publishedAt": "2026-12-02T16:24:39Z",
+      "content": "Supermicro has announced a 1U all-flash DBox co-designed with VAST Data that holds 2.95PB of raw capacity across 32 E1.L SSD bays. The dual-node system combines storage-class memory (SCM) with high-c… [+7404 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "Smoit",
+      "title": "Firmware Update Firmware update 5.20.3 with integration for Google Drive and Microsoft OneDrive",
+      "description": "Amazon has just announced a new update that includes a highly anticipated feature: integration with Google Drive and Microsoft OneDrive.\n\nI havent had a chance to test it yet, but its something Ive been really looking forward to.\n\nHere are the update notes…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=a2e3929d0d5cbd13b76348c3be474ce2&p=4626240#post4626240",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T16:23:38Z",
+      "content": "Version 5.20.3 – November 2026Here's what's new:\r\nAuto-refine handwriting: Scribe cleans up your handwriting in real time, so your notes are more legible and easier to revisit. No extra steps needed:… [+1053 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ubergizmo"
+      },
+      "author": "Paulo Montenegro",
+      "title": "Windows 11 27H2 Tests Sleeker Design And Lighter System Footprint",
+      "description": "Windows 11 27H2 is shaping up to be a major operating system update from Microsoft, introducing not only targeted under-the-hood improvements and new features but also refreshed visual design elements. According to reports from Windows Central, this release w…",
+      "url": "https://www.ubergizmo.com/2026/12/windows-11-27h2-sleeker/",
+      "urlToImage": "https://i0.wp.com/cdnbunny.ubergizmo.com/wp-content/uploads/2026/12/windows-11-27h2-thumb-scaled.jpg",
+      "publishedAt": "2026-12-02T16:00:11Z",
+      "content": "Windows 11 27H2 is shaping up to be a major operating system update from Microsoft, introducing not only targeted under-the-hood improvements and new features but also refreshed visual design element… [+1876 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Open-electronics.org"
+      },
+      "author": "oeadmin",
+      "title": "Sylphide OS: an 80s-style desktop on a microcontroller",
+      "description": "Sylphide OS is a general-purpose operating system for microcontroller-based computers that recreates the desktop experience of 1980s home computers, complete with menus, windows, a window manager and icons, even on boards without an MMU.\nThe post Sylphide OS:…",
+      "url": "https://www.open-electronics.org/sylphide-os-an-80s-style-desktop-on-a-microcontroller/",
+      "urlToImage": "https://www.open-electronics.org/wp-content/uploads/2026/11/ei-106285.webp",
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "Sylphide OS is a general-purpose operating system for computers built around microcontrollers. The goal is to offer an environment similar to the home computers of the 1980s, so a desktop with menus,… [+3304 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TmoNews"
+      },
+      "author": "Jordan",
+      "title": "T-Mobile’s Network Is Now Running Robots and AI Cameras at an LA Stadium",
+      "description": "Magenta fam, the Un-carrier’s network is doing more than moving your texts and TikToks. Nokia and Nvidia now have real AI apps, including fan-greeting robots, running on T-Mobile’s 5G network at a Los Angeles sports venue. Nokia announced (via PhoneArena) the…",
+      "url": "https://www.tmonews.com/2026/12/t-mobiles-network-is-now-running-robots-and-ai-cameras-at-an-la-stadium/",
+      "urlToImage": "https://www.tmonews.com/wp-content/uploads/2024/11/t-mobile.jpg",
+      "publishedAt": "2026-12-02T15:18:35Z",
+      "content": "Magenta fam, the Un-carrier’s network is doing more than moving your texts and TikToks. Nokia and Nvidia now have real AI apps, including fan-greeting robots, running on T-Mobile’s 5G network at a Lo… [+2191 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openchannels.fm"
+      },
+      "author": "Bob Dunn",
+      "title": "Open Channels FM: The Power of Open: How Transparency Shapes Security, AI, and Music Tech",
+      "description": "Red Hat accelerates fixes, Reflection AI shares open weights, and musicians get creative with new firmware tools.",
+      "url": "https://openchannels.fm/the-power-of-open-how-transparency-shapes-security-ai-and-music-tech/",
+      "urlToImage": "https://i0.wp.com/openchannels.fm/wp-content/uploads/2026/07/Open-Channels-News-Podcast-Cover.png?fit=1500%2C1500&quality=80&ssl=1",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Robert Jacobi: Welcome to Open Channels News. I’m your host, Robert Jacobi. Today, Red Hat explains what happens when the clock starts ticking faster on security fixes. Reflection AI makes the case f… [+3863 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Sinisa Markovic",
+      "title": "WhatsApp starts logging out iPhone users on older iOS versions",
+      "description": "Opening an infected website is enough to compromise an iPhone running an older version of iOS, with no app download or extra click needed, WhatsApp warned. The Meta-owned service says it is taking “immediate steps” to protect users. Accounts that show signs o…",
+      "url": "https://www.helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/14095902/whatsapp-1500.webp",
+      "publishedAt": "2026-12-02T14:42:58Z",
+      "content": "Opening an infected website is enough to compromise an iPhone running an older version of iOS, with no app download or extra click needed, WhatsApp warned.\r\nThe Meta-owned service says it is taking “… [+1748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Mihai Matei",
+      "title": "Galaxy AI Now Nudge will get Audio Eraser support on One UI 9.5",
+      "description": "We've discovered another neat feature hidden inside Samsung's One UI 9.5 beta firmware. It brings the existing Audio Eraser feature to the forefront. The feature is optional. It can be turned on or off, but when enabled, it will automatically show the Audio E…",
+      "url": "https://www.sammobile.com/news/galaxy-ai-now-nudge-audio-eraser-support-one-ui-9-5/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/08/Galaxy-S26-FE-Now-Nudge.jpg",
+      "publishedAt": "2026-12-02T14:13:23Z",
+      "content": "We've discovered another neat feature hidden inside Samsung's One UI 9.5 beta firmware. It brings the existing Audio Eraser feature to the forefront.\r\nThe feature is optional. It can be turned on or … [+937 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "jzb",
+      "title": "Security updates for Wednesday",
+      "description": "Security updates have been issued by AlmaLinux (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, p…",
+      "url": "https://lwn.net/Articles/1111100/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T14:05:07Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GSMArena.com"
+      },
+      "author": "Sagar",
+      "title": "Samsung Galaxy S26 series receives second One UI 9.5 beta update",
+      "description": "The Samsung Galaxy S26 series is now receiving its second One UI 9.5 beta update, following last month's first beta update.\n\n[#InlinePriceWidget,14320,1#]\n\nThe One UI 9.5 Beta 2 update is rolling out for the Galaxy S26, Galaxy S26+, and Galaxy S26 Ultra in Ge…",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php",
+      "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s26-series-one-ui-9-5-beta-2-update/-1220x526/gsmarena_001.jpg",
+      "publishedAt": "2026-12-02T14:03:02Z",
+      "content": "The Samsung Galaxy S26 series is now receiving its second One UI 9.5 beta update, following last month's first beta update.\r\nSamsung Galaxy S26 Ultra\r\nThe One UI 9.5 Beta 2 update is rolling out for … [+1659 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "djbclark",
+      "title": "Open-source AI coding skill & Firmware 6.0+ dev guide for Rakuten Kobo (PRs welcome!)",
+      "description": "Hi folks,\n\nIf you use AI coding assistants (Claude Code, Codex, Gemini, Cursor, etc.) while hacking on a Rakuten Kobo running *Firmware 6.0+* (6.0.279225+, e.g. Clara Colour, Clara BW, Libra Colour), you've probably noticed how quickly models steer you wrong …",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=59ee1fa1a3e771b7f5a7c1677ca69e1a&p=4626215#post4626215",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T12:57:34Z",
+      "content": "Hi folks,If you use AI coding assistants (Claude Code, Codex, Gemini, Cursor, etc.) while hacking on a Rakuten Kobo running Firmware 6.0+ (6.0.279225+, e.g. Clara Colour, Clara BW, Libra Colour), you… [+2273 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA",
+      "description": "Highlights:\n- Patient-specific digital twins can now support vital organs including brain, liver and heart\n- A major MedTech milestone integrating CT, MRI and physiological data for advanced clinical planning\nCHICAGO, December 02, 2026--(BUSINESS WIRE)--L&T T…",
+      "url": "https://biztoc.com/x/96ad32d7de44c2ad",
+      "urlToImage": "https://cdn.biztoc.com/96ad32d7de44c2ad_s.webp",
+      "publishedAt": "2026-12-02T11:49:18Z",
+      "content": "Highlights:- Patient-specific digital twins can now support vital organs including brain, liver and heart- A major MedTech milestone integrating CT, MRI and physiological data for advanced clinical p… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": "Marc Stöckel",
+      "title": "Mittels KI-Analyse: 5.000 potenzielle Schwachstellen in der Fritzbox entdeckt",
+      "description": "Fritz hat KI auf die Router-Firmware der Fritzbox angesetzt. Dabei sollen 5.000 mögliche Lücken gefunden worden sein. Die Bearbeitung dauert Monate. (Sicherheitslücke, Netzwerk)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fmittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html&referer=https%3A%2F%2Ft.co%2Fcd969953ea",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T11:46:01Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abhijeet Mishra",
+      "title": "One UI 9.5 beta 2 gives us a new clue about Galaxy AI Shorts feature",
+      "description": "Samsung is working on a way to turn your photos and videos into short clips you can share using Galaxy AI, a feature we discovered in the first One UI 9.5 beta for the Galaxy S26 series. Called Shorts, the feature was hidden in the first beta firmware, and we…",
+      "url": "https://www.sammobile.com/news/one-ui-9-5-beta-2-new-clue-galaxy-ai-shorts-feature/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/09/Galaxy-S26-FE-review-14.jpg",
+      "publishedAt": "2026-12-02T10:55:49Z",
+      "content": "Samsung is working on a way to turn your photos and videos into short clips you can share using Galaxy AI, a feature we discovered in the first One UI 9.5 beta for the Galaxy S26 series.\r\nCalled Shor… [+1196 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Swati Bharadwaj",
+      "title": "Telangana to showcase startup ecosystem at Invest Telangana Summit",
+      "description": "Telangana to showcase 13,622 startups at Invest Telangana Summit’s Startup Arena, featuring deeptech, aerospace, health, AI, robotics, energy; Dec 10–13.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-to-showcase-startup-ecosystem-at-invest-telangana-summit/articleshow/136369586.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "publishedAt": "2026-12-02T10:22:50Z",
+      "content": "Hyderabad: Telangana’s startup ecosystem is all set to take centre stage at Invest Telangana Global Summit, with a dedicated Startup Arena being set up at Bharat Future City to showcase innovations b… [+1955 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "小米发布Xiaomi-Robotics-U1",
+      "description": "36氪获悉，今天，小米发布Xiaomi-Robotics-U1：面向具身智能，将基于机器人状态的多视角场景生成，与基于指令的通用多视角编辑统一在同一个模型中。作为具身领域首个通用多视角生成与编辑模型，Xiaomi-Robotics-U1支持迁移、替换、添加、移除、移动五类操作，让一句自然语言指令，同时作用于机器人的头部与双腕观测。",
+      "url": "https://36kr.com/newsflashes/4094916401595143?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T10:04:22Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "On Running Is Going Back to College—And Its New Lab Partnership Could Change How Your Shoes Are Made",
+      "description": "Swiss sportswear giant On is teaming up with ETH Zurich’s Exercise Physiology Lab to study hard biomechanics, advanced materials, and next-gen robotics.",
+      "url": "https://biztoc.com/x/1a2bde701da942b2",
+      "urlToImage": "https://cdn.biztoc.com/1a2bde701da942b2_s.webp",
+      "publishedAt": "2026-12-02T09:44:45Z",
+      "content": "Swiss sportswear giant On is teaming up with ETH Zurichs Exercise Physiology Lab to study hard biomechanics, advanced materials, and next-gen robotics.\r\nThis story appeared on inc.com, 2026-12-02 09:… [+5 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Rohan Das",
+      "title": "Zoho Schools of Learning takes a new form, pivots to medical instruments, chip design and robotics",
+      "description": "Zoho Schools of Learning will stop paying stipends and guaranteeing jobs to students, citing unusual market conditions and muted hiring at the company.",
+      "url": "https://www.thehindubusinessline.com/news/education/zoho-schools-of-learning-takes-a-new-form-pivots-to-medical-instruments-chip-design-and-robotics/article71767971.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/nkmsdn/article71768043.ece/alternates/LANDSCAPE_1200/zoho%20logo.jpg",
+      "publishedAt": "2026-12-02T09:05:26Z",
+      "content": "Zoho Schools of Learning, a skill-focused training programme from SaaS major Zoho that serves as an alternative to traditional colleges, is taking a new direction.\r\nWith poor job proespects in the so… [+2378 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Zoe Skyforest",
+      "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
+      "description": "Classic game consoles once existed at a balance between performance and what the market could reasonably bear in terms of price point. They generally cost a fair whack, meaning you had to choose yo…",
+      "url": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/11/1015511790260318277-e1796088596209.png",
+      "publishedAt": "2026-12-02T09:00:27Z",
+      "content": "Classic game consoles once existed at a balance between performance and what the market could reasonably bear in terms of price point. They generally cost a fair whack, meaning you had to choose your… [+1230 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Sanjay Sharma",
+      "title": "Telangana Class 8 student builds adaptive learning robot, wins district science exhibition and earns selection for state-level competition",
+      "description": "B Aneesh Mittu, an eighth-grade student from Karimnagar, Telangana, has won first place at a district-level science exhibition for his project, 'Adaptive Learning Robot and System'. Presented under the Mathematical Modelling and Computational Thinking categor…",
+      "url": "https://timesofindia.indiatimes.com/education/news/telangana-class-8-student-builds-adaptive-learning-robot-wins-district-science-exhibition-and-earns-selection-for-state-level-competition/articleshow/136364018.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136364585/136364585.jpg",
+      "publishedAt": "2026-12-02T07:32:09Z",
+      "content": "An eighth-grade student from Karimnagar, Telangana, has secured first place at a district-level science exhibition with a project exploring the intersection of robotics, mathematics and personalised … [+3323 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ipspace.net"
+      },
+      "author": null,
+      "title": "Amazing: Running Linux in Your Browser",
+      "description": "Julien Dhaille pointed me to an awesome project: A real Linux kernel, compiled to WebAssembly, so it can run in a web browser. Open unkernel.dev and you’ll have a running Linux desktop in a few seconds.\nIt’s obviously “a bit” slow, but it was responsive enoug…",
+      "url": "https://blog.ipspace.net/2026/12/worth-reading-linux-in-browser/",
+      "urlToImage": "https://blog.ipspace.net/images/og-image.png",
+      "publishedAt": "2026-12-02T07:01:00Z",
+      "content": "Julien Dhaille pointed me to an awesome project: A real Linux kernel, compiled to WebAssembly, so it can run in a web browser. Open unkernel.dev and you’ll have a running Linux desktop in a few secon… [+565 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Jingyue Hsiao",
+      "title": "Amazon commits up to US$100 million to AI-driven materials research with Lila Sciences",
+      "description": "Amazon has launched Amazon Discovery Labs, a program committing up to US$100 million to speed up research across the company by pairing its research teams with AI and robotics labs from startup Lila Sciences, powered by AWS. The company announced the program …",
+      "url": "https://www.digitimes.com/news/a20261202PR200/amazon-materials-aws-data-packaging.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261202PR200_files/1_2b.jpg",
+      "publishedAt": "2026-12-02T06:58:00Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Science Desk",
+      "title": "A seven-year-old boy from Shrewsbury who had never walked took his first steps",
+      "description": "In a heartwarming development, Ellison Fishwick, a young boy with mobility challenges, experienced the joy of walking for the first time through the innovative Trexo Robotics exoskeleton. His mother remains optimistic that this advancement will not only enhan…",
+      "url": "https://timesofindia.indiatimes.com/world/uk/a-seven-year-old-boy-from-shrewsbury-who-had-never-walked-took-his-first-steps-using-a-robotic-exoskeleton-during-a-trial-in-wales-his-family-is-now-seeking-65000-to-buy-the-equipment-that-helped-him-move/articleshow/136313558.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136314120/136314120.jpg",
+      "publishedAt": "2026-12-02T06:40:00Z",
+      "content": "Sometimes, determination begins with nothing more than the desire to take that very first step. And this was made possible for a young seven-year-old boy with the help of a robotic exoskeleton.Accord… [+3496 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "VentureBeat"
+      },
+      "author": null,
+      "title": "Hybrid AI: Match Each Agent to the Right Cloud",
+      "description": "VB Intelligence 78% of enterprises running AI agents traced at least one confident but wrong answer to missing or inconsistent business context in the past six months. The fix isn't a better model — it's a better operational foundation. Carsten Thoma, Preside…",
+      "url": "https://venturebeat.com/video/hybrid-ai-match-each-agent-to-the-right-cloud",
+      "urlToImage": "https://images.ctfassets.net/jdtwqhzvc2n1/3JRaMef1CengkOGcpYISGK/022638d09014af2cb2ccc15746a2ad52/Carsten_laughing_01_48_2x.png?w=800&q=75",
+      "publishedAt": "2026-12-02T06:15:00Z",
+      "content": "The interview transcript below has been edited for length and clarity.\r\nRob Strechay: Our October VentureBeat Intelligence survey shows that there's a gap in what enterprises expect from what they're… [+23770 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Jenny List",
+      "title": "A Frequency Generator for Not a Lot",
+      "description": "There are many ways to generate a square wave, and given the availability of phase-locked-loop-based clock generator chips, it’s easy enough to do so from a microcontroller. But the microcontroller …read more",
+      "url": "https://hackaday.com/2026/12/01/a-frequency-generator-for-not-a-lot/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/mega-hurts-featured.jpg",
+      "publishedAt": "2026-12-02T06:00:59Z",
+      "content": "There are many ways to generate a square wave, and given the availability of phase-locked-loop-based clock generator chips, it’s easy enough to do so from a microcontroller. But the microcontroller c… [+926 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Richyen.com"
+      },
+      "author": null,
+      "title": "Richard Yen: PostgreSQL 19 GIN VACUUM: When the Index Outgrows the Cache",
+      "description": "Also posted in Microsoft Blog for PostgreSQL\n\nTrying Out GIN VACUUM in PostgreSQL 19\n\nPostgreSQL 19 improves how VACUUM reads GIN indexes during cleanup, allowing that path to use streaming reads. I was curious how much of a difference that would make in prac…",
+      "url": "http://richyen.com/postgres/2026/12/02/postgresql_gin_vacuum.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T06:00:00Z",
+      "content": "Also posted in Microsoft Blog for PostgreSQL\r\nTrying Out GIN VACUUM in PostgreSQL 19\r\nPostgreSQL 19 improves how VACUUM reads GIN indexes during cleanup, allowing that path to use streaming reads. I … [+10575 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "Xpeng plans to sell Turing chips to rival automakers and robotics companies",
+      "description": "Xpeng plans to supply its in-house Turing AI chips to other automakers and robotics companies, extending a technology business that could also offer AI models and autonomous-driving systems, president Brian Gu said in a CNBC interview. Gu said Xpeng has moved…",
+      "url": "https://technode.com/2026/12/02/xpeng-plans-to-sell-turing-chips-to-rival-automakers-and-robotics-companies/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-02T05:13:04Z",
+      "content": "Xpeng plans to supply its in-house Turing AI chips to other automakers and robotics companies, extending a technology business that could also offer AI models and autonomous-driving systems, presiden… [+761 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "AgiBot reportedly raises billions of yuan at valuation above $9 billion",
+      "description": "Chinese humanoid robotics company AgiBot has completed a new funding round worth several billion yuan, pushing its valuation above RMB 60 billion, or roughly $9 billion, according to Caijing. The financing follows an October fundraising plan that targeted RMB…",
+      "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-02T05:11:59Z",
+      "content": "Chinese humanoid robotics company AgiBot has completed a new funding round worth several billion yuan, pushing its valuation above RMB 60 billion, or roughly $9 billion, according to Caijing.\r\nThe fi… [+741 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "This-week-in-rust.org"
+      },
+      "author": null,
+      "title": "This Week In Rust: This Week in Rust 680",
+      "description": "Hello and welcome to another issue of This Week in Rust!\nRust is a programming language empowering everyone to build reliable and efficient software.\nThis is a weekly summary of its progress and community.\nWant something mentioned? Tag us at\n@thisweekinrust.b…",
+      "url": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T05:00:00Z",
+      "content": "Hello and welcome to another issue of This Week in Rust!\r\nRust is a programming language empowering everyone to build reliable and efficient software.\r\nThis is a weekly summary of its progress and co… [+6115 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "Lucia",
+      "title": "XPENG’s IRON humanoid robot eyes 2027 sales at an EV-like price",
+      "description": "A humanoid robot named IRON took the stage at XPENG’s eighth annual AI Day in Guangzhou on Nov. 25, greeting the audience and answering questions from Chinese and international reporters. For a company better known for its electric vehicles, the appearance ma…",
+      "url": "https://technode.com/2026/12/02/xpengs-iron-humanoid-robot-eyes-2027-sales-at-an-ev-like-price/",
+      "urlToImage": "https://technode.com/wp-content/uploads/2026/12/%E5%B0%81%E9%9D%A2.pic_.jpg",
+      "publishedAt": "2026-12-02T03:52:12Z",
+      "content": "Every Wednesday and Friday, TechNodes Briefing newsletter delivers a roundup of the most important news in China tech, straight to your inbox.\r\nA humanoid robot named IRON took the stage at XPENGs ei… [+4055 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Twit.tv"
+      },
+      "author": "TWiT",
+      "title": "Security Now 1107: Did AI Crack Quantum Crypto?",
+      "description": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to debates over Cloudf…",
+      "url": "https://twit.tv/shows/security-now/episodes/1107",
+      "urlToImage": "https://elroy.twit.tv/sites/default/files/images/episodes/2026/12/863893/hero/SN1107_thumbnail.jpg",
+      "publishedAt": "2026-12-02T03:51:10Z",
+      "content": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algo… [+1507 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "低空经济 起飞前的最后一公里 | 36氪 2026WISE商业之王大会",
+      "description": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。\n 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。\n 接下来，3…",
+      "url": "https://36kr.com/p/4094484997407494?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T03:46:22Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Kernel Raises $60 Million to Help AI Agents Make Payments",
+      "description": "Kernel raised $60 million in a Series B funding round to continue growing its browser infrastructure for artificial intelligence agents, the company said in a Tuesday (Dec. 1) press release. The round came a year after Kernel’s seed and Series A, brought the …",
+      "url": "https://biztoc.com/x/ab222171fe672246",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T02:56:27Z",
+      "content": "Kernel raised $60 million in a Series B funding round to continue growing its browser infrastructure for artificial intelligence agents, the company said in a Tuesday (Dec. 1) press release. The roun… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SoyaCincau.com"
+      },
+      "author": "Alexander Wong",
+      "title": "Mr.Robot opens Robotique at Mid Valley Megamall KL, featuring over 30 robotics and AI gadgets",
+      "description": "Malaysian robotics and artificial intelligence (AI) company Mr.Robot has opened Robotique, its first robotics and AI lifestyle store, at Mid Valley Megamall in Kuala Lumpur. Officially opened on 1st December 2026, the store features over 30 products from 15 i…",
+      "url": "https://soyacincau.com/2026/12/02/mr-robot-robotique-mid-valley-kl-robotics-ai-gadgets/",
+      "urlToImage": "https://soyacincau.com/wp-content/uploads/2026/12/261202-robotique-mr-robot-mid-valley-launch-02-scaled.jpg",
+      "publishedAt": "2026-12-02T02:36:46Z",
+      "content": "Malaysian robotics and artificial intelligence (AI) company Mr.Robot has opened Robotique, its first robotics and AI lifestyle store, at Mid Valley Megamall in Kuala Lumpur.\r\nOfficially opened on 1st… [+2133 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'media/v7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/mchehab/linux-media",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3f963696da4447986959d4a25c2ed69433ca3665",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T02:00:27Z",
+      "content": "Pull media fixes from Mauro Carvalho Chehab:\n\n - two videobuf2 core fixes related to finish prepared buffers on mmap\n lock and at VIDIOC_REMOVE_BUFS ioctl\n\n - Intel iPU6:\n - fix image height calculus… [+1183 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'drm-fixes-2026-12-02' of https://gitlab.freedesktop.org/drm/kernel",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a4e3ddc683aed1e464b607defe73a0b4c69ec531",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T01:57:45Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Levi Li",
+      "title": "Commentary: China reins in robot software and joints, and Unitree, DEEP Robotics, and AgiBot feel it first",
+      "description": "After two years of aggressive overseas expansion by Chinese robot makers, Beijing has applied the brakes with a new export control policy.",
+      "url": "https://www.digitimes.com/news/a20261202PD205/robot-software-expansion-beijing-revenue.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261202PD205_files/1_b.jpg",
+      "publishedAt": "2026-12-02T01:15:03Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Kernel Raises $60 Million to Help AI Agents Make Payments",
+      "description": "Kernel raised $60 million in a Series B funding round to continue growing its browser infrastructure for artificial intelligence agents, the company said in a Tuesday (Dec. 1) press release. The round came a year after Kernel’s seed and Series A, brought the …",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/kernel-raises-60-million-to-help-ai-agents-make-payments/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Kernal-AI-infrastructure-1.png?quality=82",
+      "publishedAt": "2026-12-02T01:12:46Z",
+      "content": "Kernel raised $60 million in a Series B funding round to continue growing its browser infrastructure for artificial intelligence agents, the company said in a Tuesday (Dec. 1) press release.The round… [+2148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ZDNet"
+      },
+      "author": "Jack Wallen",
+      "title": "Pop!_OS just became my favorite OS, hands down – here’s why",
+      "description": "Every Linux fan (and computer user) should give this a try to see how an operating system should be.",
+      "url": "https://www.zdnet.com/tech/pop_os-26-04-release-favorite-os/",
+      "urlToImage": "https://www.zdnet.com/wp-content/uploads/sites/3/pop2604hero.jpg?resize=1200,675",
+      "publishedAt": "2026-12-02T01:00:07Z",
+      "content": "<ul><li>Pop!_OS 26.04 is now available.</li><li>The latest release offers a polished UI and more native apps.</li><li>You can download 26.04 from the System76 site or wait for the upgrade to land.</l… [+6626 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mitchellrepublic.com"
+      },
+      "author": "Landon Dierks, The Daily Republic, Mitchell, S.D",
+      "title": "Kernel girls emphasize intensity to open Wes Morgan's second stint as head coach",
+      "description": "Dec. 1—MITCHELL — A new, yet familiar, era for Mitchell High School girls basketball is underway. Wes Morgan is back in the head coaching chair for the Kernels after six seasons as an assistant coach between the MHS boys and girls programs. While the Mitchell…",
+      "url": "https://www.mitchellrepublic.com/sports/prep/kernel-girls-emphasize-intensity-to-open-wes-morgans-second-stint-as-head-coach",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+      "publishedAt": "2026-12-02T00:49:00Z",
+      "content": "Dec. 1MITCHELL A new, yet familiar, era for Mitchell High School girls basketball is underway.\r\nWes Morgan is back in the head coaching chair for the Kernels after six seasons as an assistant coach b… [+2324 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "Tarek Ziade",
+      "title": "Tarek Ziadé: HF: Year One",
+      "description": "I joined Hugging Face last January after two years of building AI in Firefox\nat Mozilla. Moving from a browser vendor to the company that fights for OSS for AI\nwas quite exciting. This is a recap post of (almost) year one at Hugging Face.\n\nAI coding as a tool…",
+      "url": "https://tarekziade.github.io/2026/12/02/hf-year-one/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "2026-12-02\r\nI joined Hugging Face last January after two years of building AI in Firefox\r\nat Mozilla. Moving from a browser vendor to the company that fights for OSS for AI\r\nwas quite exciting. This … [+11646 chars]"
+    }
+  ]
+}

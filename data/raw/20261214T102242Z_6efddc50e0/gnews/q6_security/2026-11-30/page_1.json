@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 25,
+  "articles": [
+    {
+      "id": "b333b11b1b55a33941703ab596e3143d",
+      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+      "description": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography",
+      "content": null,
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+      "image": "https://i.guim.co.uk/img/media/c64c5cfa9580006a22de4e2a88917fcdc62633e7/780_0_5500_4400/master/5500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2e806f0244e724b4f83960638c1e9056",
+      "publishedAt": "2026-11-30T23:48:14Z",
+      "lang": "en",
+      "source": {
+        "id": "01558c024928d45cf320f6f75eede787",
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "607f4642ec3dd3085f318ca0e9b963e2",
+      "title": "Anthropic’s cryptography result is real but theoretical, cryptographers say",
+      "description": "A US government source told New Scientist Anthropic’s work is theoretical, and MIT’s Yael Tauman Kalai says it won’t threaten today’s encryption.",
+      "content": "Anthropic’s unpublished cryptography result is real, but it is a theoretical advance rather than a working attack on today’s encryption. So says a cryptographer who says he has a copy. A member of a new review group for cryptography breaks agrees.\nNa... [3171 chars]",
+      "url": "https://thenextweb.com/news/anthropic-cryptography-result-theoretical-not-rsa",
+      "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
+      "publishedAt": "2026-11-30T21:53:26Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ece9946e3e29518d03d116304476dee7",
+      "title": "Top 6 PQC readiness tools for CISOs planning a quantum-safe program",
+      "description": "It usually starts with a small request. A customer's security questionnaire suddenly has a line about post-quantum cryptography, or the audit committee wants an update before...",
+      "content": "GUEST OPINION: It usually starts with a small request. A customer's security questionnaire suddenly has a line about post-quantum cryptography, or the audit committee wants an update before its next meeting, and the CISO is asked to sum up the compan... [12317 chars]",
+      "url": "https://itwire.com/guest-articles/guest-opinion/top-6-pqc-readiness-tools-for-cisos-planning-a-quantum-safe-program",
+      "image": "https://media.itwire.com/2026/11/30/top-6-pqc-readiness-tools-for-cisos-planning-a-quantum-safe-program-76d3062f1d76.webp",
+      "publishedAt": "2026-11-30T21:46:59Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "621629df6fa69546ef1bd1ccce665071",
+      "title": "Anthropic Cryptography Breakthrough Sparks Security Concerns",
+      "description": "Leading cryptographers form a new review group as Anthropic prepares to reveal a potentially significant breakthrough in cryptography.",
+      "content": "A group of 21 prominent cryptographers has launched the Cryptography Incident Review Group (CIRG), a body that says it will help the field respond if someone finds a way to break the math behind widely used encryption. The group went public over the ... [7842 chars]",
+      "url": "https://gizmodo.com/top-cryptographers-form-emergency-group-in-case-ai-breaks-the-internet-2000846932",
+      "image": "https://gizmodo.com/app/uploads/2026/11/Anthropic-1200x675.jpg",
+      "publishedAt": "2026-11-30T18:35:43Z",
+      "lang": "en",
+      "source": {
+        "id": "18c2a6429621fbedc49891aa7c847ec6",
+        "name": "Gizmodo",
+        "url": "https://gizmodo.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c536825b8c2c9dcb0293ca0c1384b191",
+      "title": "The World Can't Afford To Wait For Cryptography To Break",
+      "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
+      "content": "Submitted by QTR's Fringe Finance\nOver the past week, extraordinary rumors have circulated across the technology and cryptography communities. Speculation has ranged from claims that artificial intelligence had discovered a way to break RSA encryptio... [6236 chars]",
+      "url": "https://www.zerohedge.com/markets/world-cant-afford-wait-cryptography-break",
+      "image": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/Screenshot%202026-11-30%20at%2008.39.31.jpg?itok=mClr8vwO",
+      "publishedAt": "2026-11-30T18:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "26f1ac0f127e346707d5f2a114f4ceaf",
+        "name": "ZeroHedge",
+        "url": "https://www.zerohedge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e7fb3692a864101994f1016dc29f8df5",
+      "title": "Anthropic To Make Announcement On Post-Quantum Encryption Security: Report",
+      "description": "Rumours of a major and potentially disruptive development in cryptography have been circulating for days, in part fanned by social media chatter by cryptographers and the formation of a new group known as the Cryptography Incident Review Group.",
+      "content": "Washington:\nThe AI company Anthropic plans an announcement to do with the security of post-quantum encryption, three people familiar with the matter told Reuters, following days of speculation it had found a significant vulnerability in one of the ma... [2550 chars]",
+      "url": "https://www.ndtv.com/world-news/anthropic-to-make-announcement-on-post-quantum-encryption-security-report-12398723",
+      "image": "https://c.ndtvimg.com/2026-05/44jeg4kk_anthropic_625x300_07_May_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-11-30T18:29:06Z",
+      "lang": "en",
+      "source": {
+        "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b4816ca86c31fc06c0d0362d7291d30d",
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "description": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+      "content": "AI has, in recent months, tossed the world into enough uncharted waters that anyone could be forgiven for thinking that its next victim could be the encryption we all rely on. Solving math problems that humans have failed to crack for years is all fu... [8255 chars]",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/191:100/w_1280,c_limit/113026-Abtrophic.jpg",
+      "publishedAt": "2026-11-30T18:02:03Z",
+      "lang": "en",
+      "source": {
+        "id": "b683218c3952d77a76b7bda7512f2f6e",
+        "name": "WIRED",
+        "url": "https://www.wired.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "131a2d558afcd9b51d1e735d6a34e5ef",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "description": "Frontier labs may have broken one of the key pillars of cryptography. This is what it could mean",
+      "content": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.\nA frontier lab is rumored to be sitting on a mathematical b... [7180 chars]",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+      "publishedAt": "2026-11-30T16:40:30Z",
+      "lang": "en",
+      "source": {
+        "id": "63fb9bccf05610a30851df4c2d33289f",
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e721a3fdff3539c6e09070215ff6e3a2",
+      "title": "RSA breached? Researcher says Anthropic has made significant cryptography breakthrough using Claude",
+      "description": "Anthropic is preparing to publish research on a significant cryptographic discovery made using Claude. Cryptographer Nadim Kobeissi says the finding is substantial but does not involve RSA encryption.",
+      "content": "Anthropic is preparing to publish research on a significant cryptographic discovery made with the help of its AI model Claude. A cryptographer who has seen the findings says the breakthrough is real and big, but has clarified that it does not involve... [2396 chars]",
+      "url": "https://www.indiatoday.in/technology/news/story/rsa-breached-researcher-says-anthropic-has-made-significant-cryptography-breakthrough-using-claude-3050594-2026-11-30",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/anthropic--ai-engineers--ai-135952663-16x9_0.jpg?VersionId=q67hZcf5KGQdExxGvr4itTxwKnoyqiNn",
+      "publishedAt": "2026-11-30T14:44:47Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e2c86ba4f218a1103ff44f96d4045700",
+      "title": "Claude-Found Cryptography Breakthrough Won't Affect RSA",
+      "description": "Cryptographer Nadim Kobeissi says Anthropic's upcoming cryptanalysis result is \"very significant,\" but it does not concern RSA.",
+      "content": "Anthropic has reportedly found a cryptography breakthrough, with the result appearing to come entirely from prompting Claude. Several industry figures have weighed in on the development since Sunday, though Anthropic has not published any findings ye... [2470 chars]",
+      "url": "https://coingape.com/anthropics-claude-found-cryptography-breakthrough-wont-affect-rsa-says-nadim-kobeissi/",
+      "image": "https://coingape.com/wp-content/uploads/2026/11/Anthropics-Claude-Found-Cryptography-Breakthrough-Wont-Affect-RSA-Says-Nadim-Kobeissi-1224x689.png",
+      "publishedAt": "2026-11-30T14:10:25Z",
+      "lang": "en",
+      "source": {
+        "id": "4ed63e86c0ccd22ea875486a3ec6aad4",
+        "name": "CoinGape",
+        "url": "https://coingape.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "status": "ok",
+  "totalResults": 33,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+      "description": "AI-assisted cryptanalysis adds another reason to worry",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186940341",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T23:32:30Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Information"
+      },
+      "author": "Tiffany Li",
+      "title": "NSA Advises Immediate Switch to Post-Quantum Cryptography After AI Findings",
+      "description": null,
+      "url": "https://www.theinformation.com/briefings/nsa-advises-immediate-switch-post-quantum-cryptography-ai-findings",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T22:17:47Z",
+      "content": "The National Security Agency on Wednesday called for an upgrade in all National Security Systems, which are federal information systems of a certain cybersecurity sensitivity, to accelerate their tra… [+93 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+      "description": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.",
+      "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
+      "publishedAt": "2026-12-02T22:16:02Z",
+      "content": "In brief\r\n<ul><li>The NSA urged national security system operators to immediately accelerate their transition to post-quantum cryptography.</li><li>AI companies privately disclosed discoveries affect… [+3432 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Brandon Vigliarolo",
+      "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+      "description": "AI-assisted cryptanalysis adds another reason to worry",
+      "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "urlToImage": "https://image.theregister.com/226933.webp?width=1200",
+      "publishedAt": "2026-12-02T21:59:00Z",
+      "content": "For years, we've been hearing that powerful quantum computers could make much of today's public-key cryptography obsolete. Now, the US National Security Agency would like to inform you that, given re… [+3996 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Samantha Subin",
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "description": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108553257-1795011104926-108553257-1794934447351-gettyimages-2271847749-boivin-notitle260421_npQYY.jpg?v=1795011114&w=1200&h=675",
+      "publishedAt": "2026-12-02T20:37:27Z",
+      "content": "The National Security Agency on Wednesday urged businesses to immediately upgrade digital systems to combat emerging artificial intelligence risks following a significant encryption breakthrough.\r\n\"T… [+1090 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "alchaplinsky",
+      "title": "Show HN: Rowel – An on-device secrets manager with no account and no server",
+      "description": "I ditched 1Password back in 2019, moving to my own app that encrypts and stores your sensitive data on your device. This was an app that I was mostly developing for my own needs. But recently I thought I'd take it a bit further, as passwords are not the only …",
+      "url": "https://github.com/fwdai/rowel",
+      "urlToImage": "https://repository-images.githubusercontent.com/194523292/d9283829-222e-48d6-b9b4-4ed4ef4a0930",
+      "publishedAt": "2026-12-02T20:37:06Z",
+      "content": "Download it directly every link gives you the newest release:\r\nThese names have no version in them, so they always resolve to the newest\r\nrelease from the next release onwards. Until that one is out,… [+8949 chars]"
+    },
+    {
+      "source": {
+        "id": "next-big-future",
+        "name": "Next Big Future"
+      },
+      "author": "Brian Wang",
+      "title": "NSA Advises Get Off RSA Now to Post Quantum Standards",
+      "description": "The NSA (National Security Agency) advises an Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems because Frontier SI [“super intelligence”] companies have engaged with the U.S. government to responsibly disclose recent disc…",
+      "url": "https://www.nextbigfuture.com/2026/12/nsa-advises-get-off-rsa-now-to-post-quantum-standards.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T20:16:05Z",
+      "content": "The NSA (National Security Agency) advises an Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems because\r\nFrontier SI [super intelligence] companies have engaged w… [+3922 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
+      "description": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.",
+      "url": "https://biztoc.com/x/ebec82c797953a0d",
+      "urlToImage": "https://cdn.biztoc.com/ebec82c797953a0d_s.webp",
+      "publishedAt": "2026-12-02T20:09:07Z",
+      "content": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.\r\nThis story appeared on theblock.co, 2026-12-02 1… [+7 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Scottaaronson.blog"
+      },
+      "author": "Scott",
+      "title": "Facts only",
+      "description": "This morning, the NSA put out a press release advising “Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems,” because: Frontier SI [“super intelligence”] companies have engaged with the U.S. government to responsibly disclos…",
+      "url": "https://scottaaronson.blog/?p=10430",
+      "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvc2NvdHRhYXJvbnNvbi5ibG9nXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIxXC8xMFwvY3JvcHBlZC1KYWNrZXQuZ2lmIiwidHh0IjoiU2h0ZXRsLU9wdGltaXplZCIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMjk1MjA1ODB9.siOtN7gHw4tefA_rZickBw4GfI6tPxGgOQ1AXr2ZoOQMQ",
+      "publishedAt": "2026-12-02T19:50:53Z",
+      "content": "This morning, the NSA put out a press release advising “Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems,” because:\r\nFrontier SI [“super intelligence”] companies… [+940 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI is coming for cryptography",
+      "description": "Our podcast on science and technology. This week, is the maths that keeps the internet private in danger?",
+      "url": "https://biztoc.com/x/fd988701c29c3e34",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T19:38:01Z",
+      "content": "Our podcast on science and technology. This week, is the maths that keeps the internet private in danger?\r\nThis story appeared on economist.com, 2026-12-02 19:00:15."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "\"Adversaries Are Already Collecting\": NSA Tells Agencies To Go Post-Quantum \"Immediately\" After AI Discoveries",
+      "description": "\"Adversaries Are Already Collecting\": NSA Tells Agencies To Go Post-Quantum \"Immediately\" After AI Discoveries\n \nThe National Security Agency on Wednesday told the owners, operators and vendors of National Security Systems to \"immediately accelerate the trans…",
+      "url": "https://biztoc.com/x/d078175a23e0268d",
+      "urlToImage": "https://cdn.biztoc.com/d078175a23e0268d_s.webp",
+      "publishedAt": "2026-12-02T19:23:06Z",
+      "content": "\"Adversaries Are Already Collecting\": NSA Tells Agencies To Go Post-Quantum \"Immediately\" After AI Discoveries\r\nThe National Security Agency on Wednesday told the owners, operators and vendors of Nat… [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bitcoinfoundation.org"
+      },
+      "author": "Eddie Muller",
+      "title": "White House and NSA See No Immediate, Widespread AI Threat to Cryptography",
+      "description": "The White House, NSA and CISA see no immediate, widespread AI cryptography threat but urge faster security upgrades as new AI research advances.\nThe post White House and NSA See No Immediate, Widespread AI Threat to Cryptography appeared first on Bitcoin Foun…",
+      "url": "https://bitcoinfoundation.org/news/bitcoin/white-house-and-nsa-see-no-immediate-widespread-ai-threat-to-cryptography/",
+      "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/white-house-and-nsa-see-no-immediate-widespread-ai-threat-to-cryptography.webp",
+      "publishedAt": "2026-12-02T19:21:32Z",
+      "content": "Three U.S. agencies said Wednesday, December 2, that recent AI discoveries do not pose an immediate and widespread cryptography threat, while urging faster security upgrades. The White House Office o… [+4727 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "description": "The National Security Agency (NSA) is urging owners and operators of national security systems to immediately accelerate their transition to post-quantum cryptography, citing recent discoveries by frontier AI companies that threaten existing cryptographic sys…",
+      "url": "https://yro.slashdot.org/story/26/12/02/1758224/nsa-advises-immediate-transition-to-post-quantum-cryptography",
+      "urlToImage": "https://a.fsdn.com/sd/topics/ai_64.png",
+      "publishedAt": "2026-12-02T18:00:00Z",
+      "content": "Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside … [+826 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "OpenID Connect / OAuth client - Critical - Access bypass - SA-CONTRIB-2026-346",
+      "description": "Project: \r\nOpenID Connect / OAuth client\r\nProject machine name: \r\nopenid_connect\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nCritical 15 ∕ 25 AC:Complex/A:None/CI:Some/II:All/E:Theoretical/TD:Uncommon\r\nVulnerability: \r\nAccess bypass\r\nAffected versions: \r\nCVE …",
+      "url": "https://www.drupal.org/sa-contrib-2026-346",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:22:11Z",
+      "content": "This module lets users log in to Drupal through an external OpenID Connect provider.\r\nThe module can link a remote identity to an existing Drupal account with the same email address through a databas… [+457 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "OpenID Connect / OAuth client - Moderately critical - Improper authentication - SA-CONTRIB-2026-345",
+      "description": "Project: \r\nOpenID Connect / OAuth client\r\nProject machine name: \r\nopenid_connect\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nModerately critical 14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All\r\nVulnerability: \r\nImproper authentication\r\nAffected v…",
+      "url": "https://www.drupal.org/sa-contrib-2026-345",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:20:48Z",
+      "content": "This module lets users log in to Drupal through an external OpenID Connect provider.\r\nThe module does not consistently enforce password-reset restrictions for accounts connected to an external provid… [+270 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "description": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connect…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and appl… [+1760 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Information"
+      },
+      "author": "Tiffany Li",
+      "title": "Why Anthropic’s Cryptography Findings Spooked Encryption Experts",
+      "description": null,
+      "url": "https://www.theinformation.com/articles/anthropics-cryptography-findings-spooked-encryption-experts",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T15:01:25Z",
+      "content": "In recent weeks, the drumbeat of math breakthroughs from OpenAI and Anthropic has resembled a “Knives Out” plot. After a series of clues—in the form of vague social media posts from employees, claims… [+1150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5Mac"
+      },
+      "author": "Arin Waichulis",
+      "title": "Security Bite: November in review, from spyware on the App Store to Full Disk Access changes",
+      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specifi…",
+      "url": "https://9to5mac.com/2026/12/02/security-bite-november-in-review-from-spyware-on-the-app-store-to-full-disk-access-changes/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?resize=1200,628",
+      "publishedAt": "2026-12-02T14:52:55Z",
+      "content": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to man… [+5086 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Did Anthropic just break encryption? – podcast",
+      "description": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough…",
+      "url": "https://biztoc.com/x/9e9ef91c578b6037",
+      "urlToImage": "https://cdn.biztoc.com/9e9ef91c578b6037_s.webp",
+      "publishedAt": "2026-12-02T14:32:48Z",
+      "content": "For days, rumours circulated that leading AI companies were sitting on a bombshell revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monda… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Kate Boronkay",
+      "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+      "description": "CISA’s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, work the shortest clocks first, and prove the fixes with Tenab…",
+      "url": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/a%20bod%2026-04%20compliance%20playbook%20for%20federal%20agencies.png",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "CISAs BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, wor… [+13228 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "刷臉、按指紋就能登入！密碼金鑰比傳統更安全 換機漏1步恐鎖死",
+      "description": "登入網站或App時，不必再費心記住一長串密碼，只要透過臉部辨識、指紋辨識或PIN碼，就能完成登入。近年愈來愈多網站及網路服務支援密碼金鑰（Passkeys），不僅讓登入程序更加簡單，安全性也比傳統密碼高，能有效防範網路釣魚詐騙。不過，使用者也應了解密碼金鑰的儲存及同步機制，以免手機遺失或更換新機時，無法順利登入原帳戶。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ebfe534d-677c-40cd-8431-f28393df54d6",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T13:05:20Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Hong Kong urges public to adopt ‘zero-trust’ mindset after huge personal data leak",
+      "description": "Hong Kong’s major financial regulators have issued a joint statement urging the public to beware of potential scams, after at least seven major insurance firms in the city suffered data leaks amid a wave of cyberattacks.\n“The public and the banks need to adop…",
+      "url": "https://biztoc.com/x/eed851f33b70f1a9",
+      "urlToImage": "https://cdn.biztoc.com/eed851f33b70f1a9_s.webp",
+      "publishedAt": "2026-12-02T11:46:11Z",
+      "content": "Hong Kongs major financial regulators have issued a joint statement urging the public to beware of potential scams, after at least seven major insurance firms in the city suffered data leaks amid a w… [+137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Realinvestmentadvice.com"
+      },
+      "author": "Michael Lebowitz",
+      "title": "Cybersecurity Stocks Benefit From A Surge In AI Hacks",
+      "description": "Microsoft Outlook went down for hours, the FAA grounded all flights, several major banks and brokerages experienced system shutdowns, and the NSA's internal classified network suffered an outage. Before this recent ominous spate of problems, we began writing …",
+      "url": "https://realinvestmentadvice.com/resources/blog/cybersecurity-stocks-benefit-from-a-surge-in-ai-hacks/",
+      "urlToImage": "https://realinvestmentadvice.com/wp-content/uploads/2026/12/AI-Cyber-Security-e1796139758454.png",
+      "publishedAt": "2026-12-02T09:17:00Z",
+      "content": "Microsoft Outlook went down for hours, the FAA grounded all flights, several major banks and brokerages experienced system shutdowns, and the NSA’s internal classified network suffered an outage. Bef… [+10360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Insurance Journal"
+      },
+      "author": "Phoebe Seers",
+      "title": "UK Watchdog Urges Banks to Prepare for AI-Driven Cryptography Risks",
+      "description": "Britain’s financial watchdog warned the banking industry on Tuesday to develop contingency plans to protect encryption systems from rapid advances in artificial intelligence, although the boss of Lloyds Bank played down fears of an immediate risk. Katharine B…",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/02/894071.htm",
+      "urlToImage": "https://www.insurancejournal.com/app/uploads/2026/12/digital-security-cryptography-490870761-AdobeStock-scaled.jpeg",
+      "publishedAt": "2026-12-02T06:10:24Z",
+      "content": "Katharine Braddick, chief executive of the Prudential Regulation Authority, told lawmakers she was “very concerned” about potential vulnerabilities in cryptography, the technology underpinning the se… [+2582 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cesarsotovalero.net"
+      },
+      "author": null,
+      "title": "Your model is a dependency",
+      "description": "Every application that calls a large language model takes on a dependency that can change behavior under the same name, runs on infrastructure you cannot see, and disappears on a published schedule. This post applies two decades of software supply chain pract…",
+      "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+      "urlToImage": "https://www.cesarsotovalero.net/img/posts/2026/2026-11-26/rail-network-map_squared.jpg",
+      "publishedAt": "2026-12-02T05:18:07Z",
+      "content": "In December 2021, a critical flaw in Log4j, a small Java logging library used almost everywhere, sent organizations around the world scrambling to answer one question: where do we use it?1\r\nTeams wit… [+21490 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Risky.biz"
+      },
+      "author": "James Wilson",
+      "title": "Risky Business #862 -- I love the smell of ARTEX in the morning",
+      "description": "On this week’s show Patrick Gray and James Wilson are joined by former DARPA official and defence tech startup CEO Perri Adams, to talk through the week’s cybersecurity news, including:\n\n<ul>\n <li>Anthropic’s cryptography papers are as disappointing as socks …",
+      "url": "https://risky.biz/RB862/",
+      "urlToImage": "https://risky.biz/static/img/RB-OG-Social.jpg",
+      "publishedAt": "2026-12-02T05:15:56Z",
+      "content": "Presented by\r\nOn this weeks show Patrick Gray and James Wilson are joined by former DARPA official and defence tech startup CEO Perri Adams, to talk through the weeks cybersecurity news, including:\r\n… [+2666 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Twit.tv"
+      },
+      "author": "TWiT",
+      "title": "Security Now 1107: Did AI Crack Quantum Crypto?",
+      "description": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to debates over Cloudf…",
+      "url": "https://twit.tv/shows/security-now/episodes/1107",
+      "urlToImage": "https://elroy.twit.tv/sites/default/files/images/episodes/2026/12/863893/hero/SN1107_thumbnail.jpg",
+      "publishedAt": "2026-12-02T03:51:10Z",
+      "content": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algo… [+1507 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "James Peckham",
+      "title": "Anthropic’s Cryptography Research Is Real, But It Won’t Break Encryption",
+      "description": "The frontier developer also announced a slowdown in its Claude releases, with its next model not coming until early next year.\nThe online AI community swirled with speculation over the weekend after rumors spread that Anthropic's Claude had discovered vulnera…",
+      "url": "https://me.pcmag.com/en/ai/38736/anthropics-cryptography-research-is-real-but-it-wont-break-encryption",
+      "urlToImage": "https://sm.pcmag.com/pcmag_me/news/a/anthropics/anthropics-cryptography-research-is-real-but-it-wont-break-e_jzxy.jpg",
+      "publishedAt": "2026-12-02T03:48:31Z",
+      "content": "The online AI community swirled with speculation over the weekend after rumors spread that Anthropic's Claude had discovered vulnerabilities in modern cryptographic standards, the technology that pow… [+3580 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bitcoinfoundation.org"
+      },
+      "author": "Eddie Muller",
+      "title": "Anthropic Releases Four Cryptography Papers, Says No Practical Threat",
+      "description": "Anthropic cryptography research produced four papers and a theoretical quantum attack, but reviewers say Bitcoin and today’s encryption remain secure.\nThe post Anthropic Releases Four Cryptography Papers, Says No Practical Threat appeared first on Bitcoin Fou…",
+      "url": "https://bitcoinfoundation.org/news/companies/anthropic-releases-four-cryptography-papers-says-no-practical-threat/",
+      "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/anthropic-releases-four-cryptography-papers-says-no-practical-threat.webp",
+      "publishedAt": "2026-12-02T03:20:59Z",
+      "content": "Anthropic published four cryptography research papers on December 1, and the headline finding comes with a shrug. A Claude-assisted discovery sharpens a theoretical quantum attack, the company said, … [+5002 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": "Dr Johannes B. Ullrich",
+      "title": "Anthropic Lattice Crypto; Authenticator iOS Crash; Raspberry Pi OS; Fake Game Cheats (Dec 2nd 2026)",
+      "description": "Anthropic's lattice-cryptography findings are not a practical threat; a Google Authenticator update crashed on iOS 27; Raspberry Pi OS is moving to daily images and optional browsers; JFrog found thousands of Hugging Face Spaces pushing malware as game cheats…",
+      "url": "https://isc.sans.edu/podcastdetail/10200",
+      "urlToImage": "https://isc.sans.edu/images/podcast1400.jpg",
+      "publishedAt": "2026-12-02T02:00:02Z",
+      "content": "Anthropic's lattice-cryptography findings are not a practical threat; a Google Authenticator update crashed on iOS 27; Raspberry Pi OS is moving to daily images and optional browsers; JFrog found tho… [+2559 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-12-01",
+      "description": "The 10 highest-rated articles on\nHacker News\non December 01, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nRoc version 0.1.0, eight years in the making\n(comments)\n</li>\n<li>\nWe Must Pace the Frontier, Part 2\n(comments)\n</li>\n<l…",
+      "url": "https://www.daemonology.net/hn-daily/2026-12-01.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non December 01, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Gurpreet Singh, Shujaur Mufti, Adel Zaalouk",
+      "title": "Securing the autonomous enterprise: Zero-trust for agentic AI with Red Hat AI, Red Hat OpenShift, and NVIDIA BlueField as part of Red Hat AI Factory with NVIDIA",
+      "description": "The architectural shift: Trusted mode versus zero-trust modeTo understand the security leap, we must look at how the infrastructure control plane is managed and where workloads reside. Modern environments co-locate infrastructure workloads (like networking an…",
+      "url": "https://www.redhat.com/en/blog/securing-autonomous-enterprise-zero-trust-agentic-ai-red-hat-ai-red-hat-openshift-and-nvidia-bluefield-part-red-hat-ai-factory-nvidia",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-AI-ML-illoA-blue.png",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "The architectural shift: Trusted mode versus zero-trust mode\r\nTo understand the security leap, we must look at how the infrastructure control plane is managed and where workloads reside. Modern envir… [+10546 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Altahir Saad Ahmed, Ali Raza, Abed Saif Ahmed Alghawli, Suzan Hassan Bakhit, Muhammad Farman",
+      "title": "Simulation based evaluation of an integrated post quantum cryptography and trust aware mesh framework for IoT networks",
+      "description": "Scientific Reports - Simulation based evaluation of an integrated post quantum cryptography and trust aware mesh framework for IoT networks",
+      "url": "https://www.nature.com/articles/s41598-026-81897-w.pdf",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "<li>Department of Computer Science, College of Computer Engineering and Sciences, Prince Sattam Bin Abdulaziz University, Al-Kharj, Saudi Arabia\r\nAltahir Saad Ahmed, Abed Saif Ahmed Alghawli &amp; Su… [+677 chars]"
+    }
+  ]
+}

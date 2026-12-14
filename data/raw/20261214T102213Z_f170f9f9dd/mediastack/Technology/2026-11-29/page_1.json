@@ -1,0 +1,46 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 3,
+    "total": 3
+  },
+  "data": [
+    {
+      "author": "Anthony Ha",
+      "title": "Is the newsletter business slowing down?",
+      "description": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-29T20:20:12+00:00"
+    },
+    {
+      "author": "Cameron Faulkner",
+      "title": "The best Cyber Monday deals you can already shop",
+      "description": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are still available, and while there’s no guarantee, it’s possible those that have expired may return for Cyber Monday.Ahead of the busy shopping season, we sorted through thousands of deals to find the ones truly worth sharing, focused on the products and services we’ve tested here at The Verge...",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-29T15:14:23+00:00"
+    },
+    {
+      "author": "Simon Hill",
+      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+      "description": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
+      "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/",
+      "source": "Wired",
+      "image": "https://media.wired.com/photos/6b0787cf9b9296e3443e5e49/master/pass/The-Best-Black-Friday-Toy-Deals.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-29T13:10:28+00:00"
+    }
+  ]
+}

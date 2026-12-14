@@ -1,0 +1,26 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 11,
+  "articles": [
+    {
+      "id": "84f54f7b12732cb5c4856ffdaec7d3c2",
+      "title": "party AI agents using API keys: Report",
+      "description": "WhatsApp is reportedly testing a new Agents feature that will allow users to connect up to five third-party AI agents using WhatsApp-generated API keys. Users could chat with these agents directly in the app and customise their names and profile pictures.",
+      "content": "WhatsApp is gearing up to connect third-party AI agents right to their accounts. This popped up in some fresh screenshots, where there is a new ‘Agents’ section in the app’s settings, so you could add external assistants and chat with them on WhatsAp... [2171 chars]",
+      "url": "https://www.indiatvnews.com/technology/news/whatsapp-may-soon-let-users-add-third-party-ai-agents-using-api-keys-report-2026-12-10-1061484",
+      "image": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/whatsapp-3-1796878883.jpg",
+      "publishedAt": "2026-12-10T05:21:11Z",
+      "lang": "en",
+      "source": {
+        "id": "143b993b193f72147f3de29ebcfbf505",
+        "name": "India TV News",
+        "url": "https://www.indiatvnews.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "status": "ok",
+  "totalResults": 16,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Imperva.com"
+      },
+      "author": "Shaked Vax",
+      "title": "Two Breaches, One Day: How Secure Are the Keys in Your Management APIs?",
+      "description": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security On November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers didn’t bother trying to break the data plane. They went straig…",
+      "url": "https://www.imperva.com/blog/two-breaches-one-day-how-secure-are-the-keys-in-your-management-apis/",
+      "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2023/06/Shodan.jpg",
+      "publishedAt": "2026-11-29T23:43:22Z",
+      "content": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security\r\nOn November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers d… [+9250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Imperva.com"
+      },
+      "author": "Shaked Vax",
+      "title": "The Management-Plane Blind Spot",
+      "description": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security On November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers didn’t bother trying to break the data plane. They went straig…",
+      "url": "https://www.imperva.com/blog/the-management-plane-blind-spot/",
+      "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2023/06/Shodan.jpg",
+      "publishedAt": "2026-11-29T23:43:22Z",
+      "content": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security\r\nOn November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers d… [+9250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Andrew Fenton",
+      "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
+      "description": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg",
+      "publishedAt": "2026-11-29T23:10:47Z",
+      "content": "Has Claude made a Lattice breakthrough?\r\nA leading researcher in the newly formed Cryptography Incident Review Group has dismissed many of the rumors about AI breaking cryptography as flat out wrong,… [+9322 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
+      "description": "Coinbase says it has uncovered no proof that artificial intelligence advances threaten the security of its customers’ assets. The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the science u…",
+      "url": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2022/10/PYMNTS_2022_open_graph_1280x720.jpg",
+      "publishedAt": "2026-11-29T22:55:18Z",
+      "content": "Coinbase says it has uncovered no proof that artificial intelligence advances threaten the security of its customers assets.The cryptocurrency exchange issued this statement Saturday (Nov. 28) in res… [+2690 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New York Post"
+      },
+      "author": "Anthony Blair",
+      "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography",
+      "description": "\"Does anyone at Anthropic understand how to actually communicate with human beings?\" one social media user wrote.",
+      "url": "https://nypost.com/2026/11/29/us-news/anthropic-engineer-sparks-ai-cybersecurity-panic-with-vague-cryptography-post/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150394402.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-11-29T21:55:43Z",
+      "content": "A top engineer at AI giant Anthropic sparked panic on Sunday after he made a vague post about cryptography amid rumors AI could be on the verge of cracking protocols that have secured the internet fo… [+2562 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New York Post"
+      },
+      "author": "Anthony Blair",
+      "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography",
+      "description": "\"Does anyone at Anthropic understand how to actually communicate with human beings?\" one social media user wrote.",
+      "url": "https://nypost.com/2026/11/29/tech/anthropic-engineer-sparks-ai-cybersecurity-panic-with-vague-cryptography-post/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150394402.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-11-29T21:55:43Z",
+      "content": "A top engineer at AI giant Anthropic sparked panic on Sunday after he made a vague post about cryptography amid rumors AI could be on the verge of cracking protocols that have secured the internet fo… [+2545 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "description": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
+      "url": "https://biztoc.com/x/1e26f1284948dcac",
+      "urlToImage": "https://cdn.biztoc.com/1e26f1284948dcac_s.webp",
+      "publishedAt": "2026-11-29T20:23:23Z",
+      "content": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.\r\nThis story appeared on theblock.co, 2026-11-29 19:53:07."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "As AI Solves More Math Problems, Experts Wonder if AI Labs are Sitting on Cryptography-Related Findings",
+      "description": "Scott Aaronson is a theoretical computer scientist at the University of Texas at Austin, cited in numerous Slashdot stories over the years. \n\n\nWednesday Aaronson posted on his blog:\n\n\nIt's now obvious that we'll be getting, not one-off solutions to this or th…",
+      "url": "https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings",
+      "urlToImage": "https://a.fsdn.com/sd/topics/math_64.png",
+      "publishedAt": "2026-11-29T14:30:00Z",
+      "content": "Scott Aaronson is a theoretical computer scientist at the University of Texas at Austin, cited innumerousSlashdotstoriesovertheyears.Wednesday Aaronson posted on his blog:\r\nIt's now obvious that we'l… [+4811 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ieee.org"
+      },
+      "author": "Stephen Cass",
+      "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+      "description": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics…",
+      "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+      "urlToImage": "https://spectrum.ieee.org/media-library/diagram-of-numbered-electronic-devices-from-satellite-and-sensors-to-computers-and-consoles.png?id=68751513&width=1200&height=600&coordinates=0%2C35%2C0%2C178",
+      "publishedAt": "2026-11-29T14:00:01Z",
+      "content": "Its time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty… [+1454 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
+      "description": "Coinbase said it does not think that any advances in AI pose an immediate, practical threat to the cryptography in use today.\n- According to the exchange, no one in public has shown a practical break of any major blockchain's signature in use.\n- One study fro…",
+      "url": "https://biztoc.com/x/b6eef0a560eb458b",
+      "urlToImage": "https://cdn.biztoc.com/b6eef0a560eb458b_s.webp",
+      "publishedAt": "2026-11-29T11:03:56Z",
+      "content": "Coinbase said it does not think that any advances in AI pose an immediate, practical threat to the cryptography in use today.- According to the exchange, no one in public has shown a practical break … [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Soldiersystems.net"
+      },
+      "author": "Eric G",
+      "title": "TRADOC’s Final Commander, Gen. Gary Brito (Ret.), Joins Qtonic Quantum Ahead of CNSA 2.0 Deadline",
+      "description": "Leading the Army Readiness Council, Brito brings 38 years of Army training and readiness leadership as national security systems move to post-quantum cryptography MIAMI, Nov. 23, 2026 — Gen. Gary M. Brito, U.S. Army (Ret.), the 18th and final commanding gener…",
+      "url": "https://soldiersystems.net/2026/11/29/tradocs-final-commander-gen-gary-brito-ret-joins-qtonic-quantum-ahead-of-cnsa-2-0-deadline/",
+      "urlToImage": "https://soldiersystems.net/wp-content/uploads/2026/11/image-1-24.jpeg",
+      "publishedAt": "2026-11-29T10:00:00Z",
+      "content": "Leading the Army Readiness Council, Brito brings 38 years of Army training and readiness leadership as national security systems move to post-quantum cryptography\r\nMIAMI, Nov. 23, 2026 — Gen. Gary M.… [+3284 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon CloudWatch now supports profiles (preview)",
+      "description": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and troubleshooting slowdowns in a running appl…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance… [+1259 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS announces the public preview of AWS IAM Credential Broker",
+      "description": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in ev…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP witho… [+1588 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "John Chen",
+      "title": "Coinbase assures clients assets are safe amid AI cryptography rumors",
+      "description": "Coinbase's proactive stance on cryptographic adaptability highlights the need for evolving security measures amid technological advancements.\nThe post Coinbase assures clients assets are safe amid AI cryptography rumors appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/coinbase-client-assets-safe-ai-cryptography-rumors/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28203532/library-coinbase-assures-clients-assets-are-safe-amid-ai-cryptog-800x450.jpg",
+      "publishedAt": "2026-11-29T01:35:40Z",
+      "content": "The exchange says no practical attack on major blockchain signature schemes has been shown, while it prepares for post-quantum standardsCoinbase has told clients their assets are safe. The statement … [+4415 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Estefano Gomez",
+      "title": "Coinbase reassures client asset safety amid AI cryptography rumors",
+      "description": "Coinbase's proactive stance on post-quantum cryptography highlights the industry's focus on long-term security amid evolving AI threats.\nThe post Coinbase reassures client asset safety amid AI cryptography rumors appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/coinbase-reassures-client-asset-safety-amid-ai-cryptography-rumors/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28203237/cb-image-M6HjjvK0-800x450.jpg",
+      "publishedAt": "2026-11-29T01:32:40Z",
+      "content": "Coinbase has addressed concerns regarding the security of client assets amidst circulating rumors of an artificial intelligence breakthrough capable of undermining modern cryptography. The company re… [+2236 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cirg.org"
+      },
+      "author": "Yael Tauman Kalai",
+      "title": "Cryptography Incident Review Group",
+      "description": "The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.",
+      "url": "https://cirg.org/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T01:10:45Z",
+      "content": "The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.\r\nWe advise on how to disclose a break, communicate with those affected, and plan for cryptographic res… [+76 chars]"
+    }
+  ]
+}

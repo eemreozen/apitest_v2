@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 28,
+  "articles": [
+    {
+      "id": "e51bc6a9a5e97f94018b7b6d8d4aa4c6",
+      "title": "Flex sees growth in robotics, drug delivery after spinoff",
+      "description": "Flex Ltd. is counting on its in-house plastics processing capabilities, proprietary automation technology and growth in robotics, medical devices and drug delivery to help drive sales and improve margins following its planned corporate spinoff.",
+      "content": null,
+      "url": "https://www.plasticsnews.com/processors/injection-molding/pn-flex-robotics-medical-devices-plastics-growth-strategy/",
+      "image": "https://www.plasticsnews.com/resizer/v2/XQM2BOKSLBEZFL6RYA4QEVYA74.png?auth=d9e4e551d69f8c73d597ba4a96592f31fa89a1f7d39d675fcea8036a2b1bd249",
+      "publishedAt": "2026-12-11T13:27:02Z",
+      "lang": "en",
+      "source": {
+        "id": "52ad51df743197bd4afeb0ee2e7e8cc5",
+        "name": "Plastics News ",
+        "url": "https://www.plasticsnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4bc8c2779fe8e8a7d0c5bf9287334e3c",
+      "title": "IEM-UEM Students And Faculty Visit Universities In Japan Under The Sakura Science Exchange Program",
+      "description": "IEM–UEM has developed significant academic and research strengths in Robotics, Artificial Intelligence (AI), the Internet of Things (IoT) and Quantum Computing.",
+      "content": "New Delhi [India], December 11: A delegation of five students from the Institute of Engineering & Management (IEM)–University of Engineering & Management (UEM), Kolkata, visited Japan to participate in the prestigious Sakura Science Exchange Program ... [2242 chars]",
+      "url": "https://www.outlookbusiness.com/spotlight/news-wire/iemuem-students-and-faculty-visit-universities-in-japan-under-the-sakura-science-exchange-program",
+      "image": "https://media.assettype.com/outlookbusiness/2026-12-11/xqsh4jrm/IEM–UEM-Students.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-11T13:13:37Z",
+      "lang": "en",
+      "source": {
+        "id": "c0017d351977ceb4ddc2cc7ec633c5cf",
+        "name": "Outlook Business",
+        "url": "https://www.outlookbusiness.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "62a40fc8a4443fe5a9055787239dafff",
+      "title": "Gix Internet Launches Carelee, Bringing AI, Robotics and Intelligent Orchestration to the $169 Billion U.S. Hospital-at-Home Market",
+      "description": "Gix Internet CEO: 'Carelee brings an Uber-like, on-demand matching and dispatch experience to home visits”",
+      "content": "Gix Internet CEO: \"Carelee brings an Uber-like, on-demand matching and dispatch experience to home visits”\nTEL AVIV, Israel, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Gix Internet Ltd. (Nasdaq: GIXI; TASE: GIX) (\"Gix” or the \"Company”), a dual-listed technol... [9170 chars]",
+      "url": "https://www.manilatimes.net/2026/12/11/tmt-newswire/globenewswire/gix-internet-launches-carelee-bringing-ai-robotics-and-intelligent-orchestration-to-the-169-billion-us-hospital-at-home-market/2488532",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1346152.jpg",
+      "publishedAt": "2026-12-11T12:48:24Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "e75b0abf6359dda82a9efba5e75315c8",
+      "title": "'Outstanding Talks': PM Modi Highlights Key Outcomes Of Czech Visit, Meets President Petr Pavel At Prague Castle",
+      "description": "Prime Minister Narendra Modi met Czech President Petr Pavel at Prague Castle after India and the Czech Republic elevated bilateral ties to a Strategic Partnership. Both countries aim to triple bilateral trade within five years while strengthening cooperation in artificial intelligence, robotics, clean energy, aerospace, talent mobility and emerging technologies.",
+      "content": "Prague, Dec 11: Prime Minister Narendra Modi met Czech President Petr Pavel for talks at Prague Castle on Friday.\nExternal Affairs Minister (EAM) S Jaishankar, National Security Advisor (NSA) Ajit Doval and other officials were also present during th... [2629 chars]",
+      "url": "https://www.freepressjournal.in/world/outstanding-talks-pm-modi-highlights-key-outcomes-of-czech-visit-meets-president-petr-pavel-at-prague-castle",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-11/tuv40gcu/HZPzWw5a4AEeU66.jpeg",
+      "publishedAt": "2026-12-11T12:36:50Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "74e18d514f0b35049cc1df49c592dee3",
+      "title": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race",
+      "description": "Experts say America is in front in AI software, but Beijing well ahead in bringing tech into physical world thanks to factories and military",
+      "content": "The US risks falling behind China in the global race to dominate the advanced robotics and “physical AI” industry, national security experts warned on Wednesday during a House Foreign Affairs Subcommittee on South and Central Asia hearing.\nWhile the ... [3889 chars]",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/us-lawmakers-experts-warn-china-holds-lead-in-physical-ai-robotics-arms-race",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/11/4257624.jpg",
+      "publishedAt": "2026-12-11T12:32:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1e30d944d63d9090db5a2c2e28a8772f",
+        "name": "The Star",
+        "url": "https://www.thestar.com.my",
+        "country": "my"
+      }
+    },
+    {
+      "id": "c0ee2dafbc1f2fee91e6156bc2cea145",
+      "title": "3 Top Stocks Poised For The Physical AI Boom",
+      "description": "The physical AI market is soaring as advances in robotics and intelligent automation create new growth opportunities for companies beyond the data center buildout.",
+      "content": "Dec 11, 2026, 7:30 AM ETLSCC, ADI, FANUY\nSummary\nThe global physical AI market is projected to reach $2.13T by 2035, driven by rising demand for robotics, AVs, and industrial automation.\nAs AI adoption extends from the digital to the physical world, ... [1533 chars]",
+      "url": "https://seekingalpha.com/article/4976913-3-top-stocks-poised-for-the-physical-ai-boom",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2301080118/image_2301080118.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-11T12:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3d5eafdfb0f7622b1d4ebf88f1231242",
+      "title": "Valuation to hit $54 billion by 2027",
+      "description": "Enterprise robotics: Gartner projects worldwide revenue will reach $54 billion in 2027 as labor shortages and physical AI drive adoption across new industries.",
+      "content": "Bengaluru: Worldwide revenue for enterprise smart robotics is set to jump 28.6 per cent to $54 billion in 2027, up from $42 billion in 2026, as labour shortages and advances in AI-powered vision and sensing push adoption beyond factories and warehous... [2297 chars]",
+      "url": "https://www.deccanherald.com/technology/smart-robotics-market-to-hit-54-billion-in-2027-as-versatile-robots-gain-ground-gartner-4250750",
+      "image": "https://media.assettype.com/deccanherald%2F2026-12-11%2Fmov6zriz%2FiStock-1150197773.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "publishedAt": "2026-12-11T12:22:15Z",
+      "lang": "en",
+      "source": {
+        "id": "9b153bd4f54b13f67b1b831d646a1548",
+        "name": "Deccan Herald",
+        "url": "https://www.deccanherald.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "0f3766467124a43d52424c5d945999d1",
+      "title": "Your Operating System Needs To Scale Before Your Markets Do",
+      "description": "The SCALE Operating System won’t save you if you’re entering the wrong market, but it can significantly increase your chances of getting the next one right.​​",
+      "content": "The SCALE Operating System​\nSCALE grew out of my experience with a large industrial program, product launches at a bank and a logistics service I helped expand into new countries. It works best in businesses where growth depends on large customers an... [3672 chars]",
+      "url": "https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2026/12/11/your-operating-system-needs-to-scale-before-your-markets-do/",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b1b129f292d0c8e94621606/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "publishedAt": "2026-12-11T12:15:00Z",
+      "lang": "en",
+      "source": {
+        "id": "a0300bc9a6e9d5b317bd6f614767231f",
+        "name": "Forbes",
+        "url": "https://www.forbes.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "75a9a8b9d227f416e4eed75ad54691df",
+      "title": "Kind AI Brain to Turn Goals Into Revenue : Wiseorg.ai",
+      "description": "Bengaluru (Karnataka) [India], December 11: Serial entrepreneurs Nishant Das and Avinash Upadhyay, founders of Cheerio AI and Wise Labs and among India’s leading AI entrepreneurs, today announced the launch of WiseOrg.ai, the world’s first resident (on-premises) AI platform. The platform is designed as an enterprise-wide AI operating system that connects with all data sources and builds a company brain intelligent enough to drive business outcomes. At the core of the company brain lies the intuitive detection of blind spots, followed by autonomous reporting and resolution through agentic actions while keeping the human approvers in loop.",
+      "content": "NewsVoir\nBengaluru (Karnataka) [India], December 11: Serial entrepreneurs Nishant Das and Avinash Upadhyay, founders of Cheerio AI and Wise Labs and among India’s leading AI entrepreneurs, today announced the launch of WiseOrg.ai, the world’s first r... [6522 chars]",
+      "url": "https://www.tribuneindia.com/news/business/wise-labs-unveils-first-of-its-kind-ai-brain-to-turn-goals-into-revenue-wiseorg-ai/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWE4ZWRmNDEwLWY1NTgtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-11T11:47:29Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "620443fc4b5f044e04ef1abadc810961",
+      "title": "In Photos: Robots Take Centre Stage At 2027 WAIC Hong Kong Global AI Conference",
+      "description": "The 2027 WAIC Hong Kong Global AI Conference showcases humanoid robots, AI-powered machines and the latest advances in robotics",
+      "content": null,
+      "url": "https://www.outlookindia.com/international/in-photos-robots-take-centre-stage-at-2027-waic-hong-kong-global-ai-conference",
+      "image": "https://cf-images.assettype.com/outlookindia/2026-12-11/y1z1x7og/2027-WAIC-Hong-Kong-Global-AI-Conference1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-11T11:07:07Z",
+      "lang": "en",
+      "source": {
+        "id": "b76d069607ae6330d5f65a02c543a320",
+        "name": "Outlook India",
+        "url": "https://www.outlookindia.com",
+        "country": "in"
+      }
+    }
+  ]
+}

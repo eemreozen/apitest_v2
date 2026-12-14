@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 27,
+  "articles": [
+    {
+      "id": "f4dea7eee6f4869a9204ed7cdb34ca71",
+      "title": "World’s oldest person Ethel Caterham dies at 117",
+      "description": "The world’s oldest person has died at the age of 117, the US-based Gerontology Research Group (GRG) and the LongeviQuest database have announced. Ethel...",
+      "content": null,
+      "url": "https://www.nzherald.co.nz/world/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/HJUD4SOABNGK5LY4MB4GHUA5NY/",
+      "image": "https://www.nzherald.co.nz/resizer/v2/434VACU5NZHZJMAJ5UOS2W3YVY.jpg?auth=97f2c8f0a48d8a3e33d5c429da89358cc09711ca1a1437034235d67927ebaf56&width=1200&height=675&quality=70&focal=1403%2C484&smart=false",
+      "publishedAt": "2026-12-11T22:39:37Z",
+      "lang": "en",
+      "source": {
+        "id": "321f3fa90dde0946a7b4a17731c0314d",
+        "name": "The New Zealand Herald",
+        "url": "https://www.nzherald.co.nz",
+        "country": "nz"
+      }
+    },
+    {
+      "id": "c30ac7cfab3454a379c696aa859896de",
+      "title": "PM Modi Among World Leaders Whose Passport Data Leaked In Cyberattack: Report",
+      "description": "The Nigerian government confirmed Thursday there had been a large-scale breach of its migration database.",
+      "content": "A cybersecurity researcher says he has published the passports of celebrities, world leaders and public figures, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan, after accessing millions of personal records on immigration syste... [4549 chars]",
+      "url": "https://www.ndtv.com/world-news/pm-modi-among-world-leaders-whose-passport-data-leaked-in-cyberattack-report-12452257",
+      "image": "https://c.ndtvimg.com/2024-06/2c4h1tuo_pm-modi_625x300_01_June_24.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-11T18:55:57Z",
+      "lang": "en",
+      "source": {
+        "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ec926dedbdb280c46ca28837e4072391",
+      "title": "Bradenton police lieutenant fired over unauthorized searches of ex",
+      "description": "A Bradenton police lieutenant has been fired for using a law enforcement license plate database to investigate his ex-girlfriend.",
+      "content": "A longtime Bradenton police lieutenant has been fired after an internal investigation found he repeatedly accessed confidential law enforcement databases without authorization, including searching for information connected to a former girlfriend.\nLt.... [2614 chars]",
+      "url": "https://www.heraldtribune.com/story/news/crime/2026/12/11/bradenton-police-lieutenant-fired-over-unauthorized-searches-of-ex/93193505007/",
+      "image": "https://www.heraldtribune.com/gcdn/authoring/authoring-images/2026/05/02/NSHT/89907105007-bradenton-police-department-fb-april-27-2025.jpg?crop=977,549,x306,y0&width=977&height=549&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-11T18:46:40Z",
+      "lang": "en",
+      "source": {
+        "id": "4a8966ab09903fecadfd9645c3ce0951",
+        "name": "Herald-Tribune",
+        "url": "https://www.heraldtribune.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c0d9d1823007fc28dd6ab1e936790cb8",
+      "title": "Delightful AI emerges from stealth with $12.5M to turn failed scientific experiments into AI training data",
+      "description": "Most failed scientific experiments never make it into published research. Years of laboratory work, unsuccessful drug trials, and clinical observations often sit in institutional databases, inaccessible to the AI models being built to make the next scientific breakthrough. A San Francisco startup sees a business opportunity in that discarded knowledge. Delightful AI emerged from stealth",
+      "content": "Most failed scientific experiments never make it into published research. Years of laboratory work, unsuccessful drug trials, and clinical observations often sit in institutional databases, inaccessible to the AI models being built to make the next s... [4855 chars]",
+      "url": "https://techstartups.com/2026/12/11/delightful-ai-emerges-from-stealth-with-12-5m-to-turn-failed-scientific-experiments-into-ai-training-data/",
+      "image": "https://techstartups.com/wp-content/uploads/2026/12/Delightful-AI-founders-960x605.jpg",
+      "publishedAt": "2026-12-11T17:26:17Z",
+      "lang": "en",
+      "source": {
+        "id": "a3b1ce1267ce02959f0b6a7bc018cec4",
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "18db8b303139b8d5751ee806bd9d5119",
+      "title": "A hacker exposed VIPs’ passports by probing weaknesses in an immigration database",
+      "description": "A researcher's report on how he was able to access the passports of luminaries such as Prince Harry and his wife Meghan through vulnerabilities in a migration d",
+      "content": "A researcher’s report on how he was able to access the passports of luminaries such as Prince Harry and his wife Meghan through vulnerabilities in a migration database is the latest example of cybersecurity weaknesses.\nThe hacker said he was making t... [4661 chars]",
+      "url": "https://wtop.com/national/2026/12/a-hacker-exposed-vips-passports-by-probing-weaknesses-in-an-immigration-database/",
+      "image": "https://wtop.com/wp-content/uploads/2026/12/Immigration_Data_Breach_68378-scaled.jpg",
+      "publishedAt": "2026-12-11T16:55:18Z",
+      "lang": "en",
+      "source": {
+        "id": "f0fc90dfc09bbf76d69b287e66a5d09d",
+        "name": "WTOP",
+        "url": "https://wtop.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d9f0a1e62afaeca8449f18ff61525241",
+      "title": "A hacker exposed VIPs' passports by probing weaknesses in an immigration database",
+      "description": "A researcher's report on how he was able to access the passports of luminaries such as Prince Harry and his wife Meghan through vulnerabilities in a migration database is the",
+      "content": null,
+      "url": "https://www.thestar.com/news/world/a-hacker-exposed-vips-passports-by-probing-weaknesses-in-an-immigration-database/article_dd7d04a2-1315-5060-824a-b4e55ddc2e8e.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/8e/a8e331b7-3b8f-52f7-a9ac-99b41d8c1ee1/6b1c2c118fa8b.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
+      "publishedAt": "2026-12-11T16:53:57Z",
+      "lang": "en",
+      "source": {
+        "id": "93e59eaaf800fc544a6df1a4fc5c0cdc",
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "887ed25ae158b184612f62da7e7dba5e",
+      "title": "A hacker exposed VIPs' passports by probing weaknesses in an immigration database",
+      "description": "A cybersecurity researcher has exposed vulnerabilities in migration databases, accessing VIP passports, including those of Prince Harry and Meghan. The researcher, Eaton Zveare, detailed how he hacked into border control",
+      "content": null,
+      "url": "https://www.dailygazette.com/ap/business/a-hacker-exposed-vips-passports-by-probing-weaknesses-in-an-immigration-database/article_70f83aa8-eb14-5dfe-956c-20db81a92a28.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/2/cb/2cbb100e-a286-5442-b0f1-2e6ba93986d9/6b1c2dec8bb3b.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+      "publishedAt": "2026-12-11T16:53:23Z",
+      "lang": "en",
+      "source": {
+        "id": "2fca9168eb49100853b1b3faf685d607",
+        "name": "Schenectady Gazette",
+        "url": "https://www.dailygazette.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "71a26bd89f0442317cb3e4d57468f61c",
+      "title": "PhilHealth, SSS, Pag-IBIG Fund unite to simplify services",
+      "description": "IN line with President Ferdinand Marcos Jr.’s directive to bring government services closer to the people, the Philippine Health Insurance Corp. (PhilHealth), the Social Security System (SSS), and the Home Development Mutual Fund (Pag-IBIG Fund) signed an agreement on Dec. 7, 2026, to explore the alignment and synchronization of their member databases. The agreement marks a major step toward making public service faster and more seamlessly connected for millions of Filipinos.",
+      "content": "IN line with President Ferdinand Marcos Jr.’s directive to bring government services closer to the people, the Philippine Health Insurance Corp. (PhilHealth), the Social Security System (SSS), and the Home Development Mutual Fund (Pag-IBIG Fund) sign... [1302 chars]",
+      "url": "https://www.manilatimes.net/2026/12/12/tmt-newswire/philhealth-sss-pag-ibig-fund-unite-to-simplify-services/2488432",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345976.jpg",
+      "publishedAt": "2026-12-11T16:08:00Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "82b79f0ccdb999d1a7c5efb121050401",
+      "title": "NoSQL Database Market to Hit USD 78.50 Billion by 2034 as AI Agents Need Real-Time Memory: Maximize Market Research",
+      "description": "/PRNewswire/ -- The Global NoSQL Database Market is valued at USD 17.60 billion in 2026 and is projected to reach USD 78.50 billion by 2034, growing at a CAGR...",
+      "content": "NoSQL database market size, share and forecast: document, key-value, wide-column, graph and multi-model databases, vector search and AI agent memory, database-as-a-service, MongoDB Atlas, Amazon DynamoDB, Azure Cosmos DB, Redis and Valkey, DRAM cost ... [14641 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/nosql-database-market-to-hit-usd-78-50-billion-by-2034-as-ai-agents-need-real-time-memory-maximize-market-research-302964645.html",
+      "image": "https://mmx.prnewswire.com/media/MS2052532/NoSQL-Database-Market.jpg?id=OA3127514&p=facebook",
+      "publishedAt": "2026-12-11T15:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "015e612d483cab8fab15399fec90f43a",
+      "title": "TMC Transformers adopts insider trading code effective from listing",
+      "description": "TMC Transformers adopted insider trading codes approved by the Board on May 21, 2026. Policies became effective from the date of listing on December 11, 2026. Pre-clearance required for trades exceeding ₹10,00,000 per quarter. Structured Digital Database maintained for eight years to track UPSI sharing.",
+      "content": "TMC Transformers (India) Limited adopted its Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information and Code of Conduct for Prevention of Insider Trading. The Board of Directors approved these codes on May 21,... [9866 chars]",
+      "url": "https://scanx.trade/stock-market-news/companies/tmc-transformers-adopts-insider-trading-code-effective-listing/58544069",
+      "image": "https://news-images.dhan.co/tmc-transformers-adopts-insider-trading-code-effective-listing.jpg",
+      "publishedAt": "2026-12-11T14:14:38Z",
+      "lang": "en",
+      "source": {
+        "id": "f746366686e467440a63dd26dbb72053",
+        "name": "scanx.trade",
+        "url": "https://scanx.trade",
+        "country": "in"
+      }
+    }
+  ]
+}

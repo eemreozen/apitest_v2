@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 41,
+  "articles": [
+    {
+      "id": "300a732e22914ea60023ae8ddbea3443",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "description": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "content": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end. The export controls could make it more difficult for foreign customers to access China’s unparalleled robotics... [5294 chars]",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+      "publishedAt": "2026-11-30T22:07:30Z",
+      "lang": "en",
+      "source": {
+        "id": "b7a61248c3383fb45a09d6a35a7e14df",
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b921e563628c7d25ccac374152f198df",
+      "title": "An unreleased Anthropic model found an 18-year-old flaw in server firmware",
+      "description": "Anthropic says an internal AI model found a critical pre-boot flaw in EDK II server firmware that audits missed for 18 years. Google's AI found it too.",
+      "content": "Anthropic says an unreleased internal model found CVE-2026-97631, a critical flaw in EDK II firmware code dating to 2008, and wrote a patch. Google’s AI found it independently. The fix is merged, but Anthropic expects updates to take months to reach ... [1429 chars]",
+      "url": "https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii",
+      "image": "https://media.thenextweb.com/2026/10/anthropic-wordmark-3d-render-purple-glass.jpg",
+      "publishedAt": "2026-11-30T19:11:02Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3b934e4743fdb04e72f12315d8007025",
+      "title": "Vietnam-China joint venture: Why are the two countries joining hands to build car, semiconductor and robotics plants?",
+      "description": "Vietnam's Geleximco Group and China's Chery Automobile have launched a $319 million car plant and begun building semiconductor and robotics factories.",
+      "content": "Bhanu Pratap\nBhanu Pratap is a journalist who reports and writes on foreign affairs, India’s foreign policy, geopolitics and strategic affairs. He closely follows diplomatic developments in New Delhi and has a keen interest in defence and national se... [1309 chars]",
+      "url": "https://www.livemint.com/news/world/vietnamchina-joint-venture-why-are-the-two-countries-joining-hands-to-build-car-semiconductor-and-robotics-plants-11796062104515.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/chinaaaa_1796062715876_ER5h_1796062720128_9Bes_343ff225-6c4b-4634-91a0-cfaba4a6b0e1_zDXX.png",
+      "publishedAt": "2026-11-30T18:34:14Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "0496c3ede75f4fe34c7f08c851b63b99",
+      "title": "PM Andy Burnham announces AI and robotics GCSEs for England",
+      "description": "British Prime Minister Andy Burnham has introduced a revamped school curriculum in England, featuring vocational GCSEs in AI and financial literacy to enhance practical skills.",
+      "content": "Big news for students in England: Prime Minister Andy Burnham just announced that schools will soon offer vocational GCSEs in artificial intelligence (AI) and robotics.\nThe goal? To help 14- to 16-year-olds pick up real-world skills that actually mat... [655 chars]",
+      "url": "https://www.newsbytesapp.com/news/world/pm-andy-burnham-announces-ai-and-robotics-gcses-for-england/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_20251796061035.jpg",
+      "publishedAt": "2026-11-30T17:55:06Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "3ae208918034210ee28e59d1669d875a",
+      "title": "Coroner issues apricot kernel warning after man dies from cyanide poisoning",
+      "description": "Joseph Robinson sadly died after consuming too much of the health food",
+      "content": "Joseph Robinson sadly died after consuming too much of the health food\nA coroner is calling for change after a man in his 20s accidentally overdosed on a heath food.\nJoseph Robinson, 26, was tragically found unresponsive in his bedroom in January thi... [2338 chars]",
+      "url": "https://www.chroniclelive.co.uk/news/uk-news/coroner-issues-apricot-kernel-warning-34988494",
+      "image": "https://i2-prod.chroniclelive.co.uk/article34988496.ece/ALTERNATES/s1200d/2_JS172773226.jpg",
+      "publishedAt": "2026-11-30T17:37:38Z",
+      "lang": "en",
+      "source": {
+        "id": "3396ad417e0d2903accd5a027a93503e",
+        "name": "Evening Chronicle",
+        "url": "https://www.chroniclelive.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "0e976da9079006e9e20ade1f6d2090f9",
+      "title": "UK includes AI, money skills in school curriculum overhaul",
+      "description": "British Prime Minister Andy Burnham has unveiled a revamped school curriculum for England, introducing vocational GCSEs in areas such as AI, robotics, engineering, healthcare and creative industries. The reforms aim to give technical and vocational education equal status with academic subjects, while strengthening practical skills, financial literacy and science education.",
+      "content": "British Prime Minister Andy Burnham on Monday unveiled what he dubbed a “21st-century” school curriculum, an overhauled package that includes artificial intelligence and money skills.\nUnder the plans, school students aged between 14 and 16 will be ab... [2554 chars]",
+      "url": "https://www.cnbctv18.com/world/uk-includes-ai-money-skills-in-school-curriculum-overhaul-20044757.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/10/1791858431_UDaRlXc9vx-artificial-intelligence-data-center-jun22jpg-BQFslfoxby.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-11-30T16:58:44Z",
+      "lang": "en",
+      "source": {
+        "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "dc93fa5ad40fa7d70ca70be54ed9088e",
+      "title": "Navi Mumbai To Host Canada-India Future Skills Summit 2026 In Vashi With Focus On AI, Robotics And Advanced Manufacturing",
+      "description": "The Canada-India Future Skills Summit 2026 will be held at the CIDCO Auditorium and Convention Centre in Vashi on December 1 and 2. Jointly organised by ITM Skills University and Canada",
+      "content": "Navi Mumbai: With a focus on preparing Maharashtra’s youth for emerging technologies and future industrial employment opportunities, the Canada-India Future Skills Summit 2026 will be held at the CIDCO Auditorium and Convention Centre in Vashi on Dec... [2203 chars]",
+      "url": "https://www.freepressjournal.in/mumbai/navi-mumbai-to-host-canada-india-future-skills-summit-2026-in-vashi-with-focus-on-ai-robotics-and-advanced-manufacturing",
+      "image": "https://media.assettype.com/freepressjournal/2026-11-30/sej6r0ft/Untitled-design-2026-11-30T213711.248.jpg",
+      "publishedAt": "2026-11-30T16:10:24Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "0bb68c1646cc3a97a5d29cc376ef74d8",
+      "title": "Agility Robotics climbs 19%, adding to Friday's surge",
+      "description": "Agility Robotics rises 19% to $7.91 after gaining nearly 14% over the prior five days; shares were down just over 35% over one month.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4677386-agility-robotics-climbs-19-adding-to-fridays-surge",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2228594931/image_2228594931.jpg?io=getty-c-og",
+      "publishedAt": "2026-11-30T16:02:22Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b51dcf792bfc9c648ba2ea7ea4eaea0b",
+      "title": "BMC To Inaugurate Mumbai’s First AI And Robotics Laboratory At Juhu",
+      "description": "BMC To Inaugurate Mumbai’s First AI And Robotics Laboratory At Juhu-Gandhigram Municipal School On December 2 - The newly constructed school will feature several technology-focused facilities, including a dedicated Artificial Intelligence and Robotics Laboratory, a fully equipped computer laboratory and a Science, Technology, Engineering and Mathematics (STEM) laboratory. Get Latest News on Mumbai only on lokmattimes.com",
+      "content": "The Brihanmumbai Municipal Corporation (BMC) is preparing to introduce a major technological upgrade to civic education with the inauguration of its first-ever state-of-the-art Artificial Intelligence (AI) and Robotics Laboratory. The facility will b... [5033 chars]",
+      "url": "https://www.lokmattimes.com/mumbai/bmc-to-inaugurate-mumbais-first-ai-and-robotics-laboratory-at-juhu-gandhigram-municipal-school-on-december-2-a525/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/images/1200x900/ai-robotics-lab-bmc_2026111194133.jpg",
+      "publishedAt": "2026-11-30T14:40:21Z",
+      "lang": "en",
+      "source": {
+        "id": "f2ddccedc9e60d844e7a1045928cad48",
+        "name": "Lokmat Times",
+        "url": "https://www.lokmattimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "81ecae795ed448b9914a274f9116efa2",
+      "title": "School changes LIVE: New GCSE rules among huge reforms for all pupils in England",
+      "description": "Sweeping changes to the GCSE curriculum outlined by the government today aim to boost life skills and introduce a host of new modern subjects, including robotics, data and AI",
+      "content": "Sweeping changes to the GCSE curriculum outlined by the government today aim to boost life skills and introduce a host of new modern subjects, including robotics, data and AI\n'Once-in-a-generation' changes to the GCSE curriculum will boost children's... [3089 chars]",
+      "url": "https://www.mirror.co.uk/news/politics/school-changes-gcse-lucy-powell-37929504",
+      "image": "https://i2-prod.mirror.co.uk/article37929593.ece/ALTERNATES/s1200d/2_Cabinet-Meeting-At-Downing-Street-London-England-United-Kingdom-17-Nov-2026.jpg",
+      "publishedAt": "2026-11-30T14:30:04Z",
+      "lang": "en",
+      "source": {
+        "id": "105bb16685822879671e4bad332aeec9",
+        "name": "The Mirror",
+        "url": "https://www.mirror.co.uk",
+        "country": "gb"
+      }
+    }
+  ]
+}

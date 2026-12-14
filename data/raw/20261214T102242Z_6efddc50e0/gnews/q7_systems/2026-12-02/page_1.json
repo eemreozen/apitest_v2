@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 57,
+  "articles": [
+    {
+      "id": "df0190cab5fbb39a187b657126af2c07",
+      "title": "Karnataka approves ₹997.50cr BRAINZ at aerospace park near Devanahalli",
+      "description": "The Karnataka Cabinet has approved a Rs 997.5-crore project to develop the Bengaluru Robotics and AI Innovation Zone near Devanahalli, enhancing the state's deep-tech capabilities.",
+      "content": null,
+      "url": "https://www.newsbytesapp.com/news/india/karnataka-approves-rs99750cr-brainz-at-aerospace-park-near-devanahalli/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_8551796249471.jpg",
+      "publishedAt": "2026-12-02T22:12:14Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6dfbcd9130477e5ed7a70e6ccb305d9d",
+      "title": "Bengaluru to get Rs 997.5-crore robotics and AI innovation hub near Devanahalli",
+      "description": "The Karnataka Cabinet approved the Rs 997.5-crore BRAINZ facility near Devanahalli. The project will connect research, industry, start-ups and investors across emerging deep-tech sectors.",
+      "content": "The Karnataka Cabinet on Wednesday approved the establishment of the Bengaluru Robotics and AI Innovation Zone (BRAINZ) near Devanahalli at an estimated cost of Rs 997.50 crore, in a major push to strengthen the state's capabilities in artificial int... [1412 chars]",
+      "url": "https://www.indiatoday.in/india/karnataka/story/bengaluru-robotics-ai-innovation-zone-karnataka-cabinet-approval-devanahalli-3052540-2026-12-03",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/there-is-a-possibility-of-change-in-karnataka-cabinet-100437538-16x9.jpg?VersionId=qoc54nJxMrIKatbSJ1vpyyRo5XctY8cZ",
+      "publishedAt": "2026-12-02T21:56:11Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "da6536855ff87e54d31491299c7564ce",
+      "title": "Dyna Robotics in Talks for $3 Billion Valuation",
+      "description": "Bay Area-based Dyna Robotics expects to have hundreds of robots deployed by the first half of 2027.",
+      "content": "A startup whose robots can fold napkins and towels could soon be worth $3 billion.\nDyna Robotics is in talks to raise $300 million at a $3 billion valuation, according to a person familiar with the deal. Venture firm DCVC is expected to be one of the... [1899 chars]",
+      "url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12",
+      "image": "https://i.insider.com/6b106ea25b0cf39c646b99a7?width=1200&format=jpeg",
+      "publishedAt": "2026-12-02T20:08:41Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d815e8345f672aad92e34d68267d3018",
+      "title": "Serve Robotics launches AI model for faster delivery robots",
+      "description": "San Francisco-based Serve Robotics announced on Wednesday, December 2, 2026, the rollout of its Serve Shared-Space Foundation Model, an end-to-end AI system engineered to help autonomous delivery...",
+      "content": "San Francisco-based Serve Robotics announced on Wednesday, December 2, 2026, the rollout of its Serve Shared-Space Foundation Model, an end-to-end AI system engineered to help autonomous delivery robots navigate crowded pedestrian environments faster... [1218 chars]",
+      "url": "https://www.thenews.com.pk/latest/1426145-serve-robotics-launches-ai-model-for-faster-delivery-robots",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-03/1426145_010445_updates.jpg",
+      "publishedAt": "2026-12-02T20:04:00Z",
+      "lang": "en",
+      "source": {
+        "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+        "name": "The News International",
+        "url": "https://www.thenews.com.pk",
+        "country": "pk"
+      }
+    },
+    {
+      "id": "9425971e2cbb225c1a9278581f16e47c",
+      "title": "Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform",
+      "description": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform.",
+      "content": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform.\nAtlas Lithium Corporation will utilize Term... [3867 chars]",
+      "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/globenewswire/terminal1-the-operating-system-built-for-public-companies-announced-today-that-atlas-lithium-corporation-nasdaqatlx-has-joined-the-terminal1-platform/2482447",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-02T18:55:54Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "5278ad8bf2e7d7cbf1a575cd905b0e62",
+      "title": "Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform",
+      "description": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium",
+      "content": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) — Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform.\nAtlas Lithium Corporation will utilize Termi... [3867 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/terminal1-the-operating-system-built-for-public-companies-announced-today-that-atlas-lithium-corporation-nasdaqatlx-has-joined-the-terminal1-platform/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4ODc2NyM3OTk2NTI1IzUwMDE3MTUyNw==",
+      "publishedAt": "2026-12-02T18:52:25Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "1ef9b098f9746e0017e42f1166ef81b3",
+      "title": "Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform",
+      "description": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium",
+      "content": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) — Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform.\nAtlas Lithium Corporation will utilize Termi... [3867 chars]",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/terminal1-the-operating-system-built-for-public-companies-announced-today-that-atlas-lithium-corporation-nasdaqatlx-has-joined-the-terminal1-platform/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4ODc2NyM3OTk2NTI1IzUwMDE3MTUyNw==",
+      "publishedAt": "2026-12-02T18:52:16Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "a1111806b7f5ea6ef0bb695b9474ec11",
+      "title": "Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform",
+      "description": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium",
+      "content": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) — Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform.\nAtlas Lithium Corporation will utilize Termi... [3867 chars]",
+      "url": "https://lfpress.com/press-releases/globe-newswire/terminal1-the-operating-system-built-for-public-companies-announced-today-that-atlas-lithium-corporation-nasdaqatlx-has-joined-the-terminal1-platform/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4ODc2NyM3OTk2NTI1IzUwMDE3MTUyNw==",
+      "publishedAt": "2026-12-02T18:52:09Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "66f99069d01ed8858245958a6630dcb3",
+      "title": "Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform",
+      "description": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium",
+      "content": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) — Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform.\nAtlas Lithium Corporation will utilize Termi... [3867 chars]",
+      "url": "https://www.thewhig.com/press-releases/globe-newswire/terminal1-the-operating-system-built-for-public-companies-announced-today-that-atlas-lithium-corporation-nasdaqatlx-has-joined-the-terminal1-platform/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4ODc2NyM3OTk2NTI1IzUwMDE3MTUyNw==",
+      "publishedAt": "2026-12-02T18:52:05Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "75ccb122921fbacfebfc005c485a50d7",
+      "title": "Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform",
+      "description": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Atlas Lithium",
+      "content": "West Palm Beach, Dec. 02, 2026 (GLOBE NEWSWIRE) — Terminal1, the operating system built for public companies, announced today that Atlas Lithium Corporation (NASDAQ:ATLX) has joined the Terminal1 platform.\nAtlas Lithium Corporation will utilize Termi... [3867 chars]",
+      "url": "https://financialpost.com/press-releases/globe-newswire/terminal1-the-operating-system-built-for-public-companies-announced-today-that-atlas-lithium-corporation-nasdaqatlx-has-joined-the-terminal1-platform/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4ODc2NyM3OTk2NTI1IzUwMDE3MTUyNw==",
+      "publishedAt": "2026-12-02T18:51:54Z",
+      "lang": "en",
+      "source": {
+        "id": "2492bcb79914b2ce3d9867453dae22ac",
+        "name": "Financial Post",
+        "url": "https://financialpost.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

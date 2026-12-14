@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 28,
+  "articles": [
+    {
+      "id": "dc3d3184038d35e41737991b024734ac",
+      "title": "Federal authorities have recorded twelve reports of attacks involving AI agents",
+      "description": "The Federal Office for Cyber Security has now received twelve reports of cyberattacks involving AI agents targeting critical infrastructure. Several of the attacks were successful, as a spokeswoman confirmed on Sunday in response to an enquiry from Keystone-SDA.",
+      "content": "One of the attacks was successful, a BACS spokesperson said. The German-language Swiss weekly NZZ am Sonntag was the first to report on the matter.\nThe federal office did not disclose which cantonal authority had been affected. It added that reports ... [1563 chars]",
+      "url": "https://www.swissinfo.ch/eng/various/federal-authorities-have-recorded-twelve-reports-of-attacks-involving-ai-agents/92495077",
+      "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/4c51af006201b5374d09294dc93ea836cb23d439-92495063.jpg?ver=f2345236&fit=1200,900",
+      "publishedAt": "2026-12-05T23:15:00Z",
+      "lang": "en",
+      "source": {
+        "id": "dcb757ba5480d7edec9ca152d58b7d3d",
+        "name": "Swissinfo (EN)",
+        "url": "https://www.swissinfo.ch",
+        "country": "ch"
+      }
+    },
+    {
+      "id": "cdaa7caaf47cc26d6a42874c7caaa8a2",
+      "title": "Elon Musk Puts Out Urgent Call For Online NVIDIA GB300 Clusters, Says SpaceX “Desperately” Seeks Compute For Grok Inference So Colossus 2 Can Focus Entirely On Training",
+      "description": "Elon Musk responded to a report on by issuing an urgent call for live NVIDIA GB300 clusters, revealing that SpaceX wants to rent immediate compute for Grok inference so its Colossus 2 supercomputer can focus solely on training",
+      "content": "SpaceX founder Elon Musk has recently weighed in on a report revolving around the softening of AI GPU hardware rates, stating that while rental prices for smaller graphics blocks are dipping, costs for massive, tightly networked clusters are climbing... [2244 chars]",
+      "url": "https://wccftech.com/elon-musk-urgent-call-online-nvidia-gb300-clusters-grok-inference-colossus-2/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Elon-Musk-3.jpg",
+      "publishedAt": "2026-12-05T22:28:53Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3a7e1c4752c51362cfb629df7fdd9fdd",
+      "title": "AI agent payments need consumer literacy first",
+      "description": "Singapore experts call for AI literacy and safeguards as agentic payments for bills and shopping move closer to launch Read more at straitstimes.com.",
+      "content": "SINGAPORE – Artificial intelligent bots that autonomously pay bills or buy coffee are on the horizon. But more work is needed to improve consumers’ understanding of these AI agents and the risks involved, said experts.\nWhat is needed urgently is a li... [5171 chars]",
+      "url": "https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/b1908fbef76a5069614275b99aec590306b8e2d1d1cc7c941709b62bd057b160?t=og",
+      "publishedAt": "2026-12-05T21:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "605b5857bb4afa15140900672a1f7382",
+      "title": "OCBC blocks AI agents from transacting on users’ behalf",
+      "description": "OCBC blocks AI agents like Muse from accessing banking services as banks tighten safeguards around autonomous transactions. Read more at straitstimes.com.",
+      "content": "SINGAPORE – OCBC Bank has blocked third-party artificial intelligence agents such as Meta’s Muse from accessing its banking platform, joining a growing list of banks that have moved against autonomous tools that can transact on behalf of users.\nMuse ... [5455 chars]",
+      "url": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f8faedf52682abba956fff1e1a71531c9061ed7949432cea62d0934bf9b64eae?t=og",
+      "publishedAt": "2026-12-05T21:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "25afddad7a3256c5ef4c2a4bf473ec94",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "description": "The FBI warns hackers are using AI agents to automate cyberattacks against government, law enforcement, and critical infrastructure worldwide.",
+      "content": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\nThe campaigns have be... [5254 chars]",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1700-nu-rw-lo-l85-e365/fbi-ai.png",
+      "publishedAt": "2026-12-05T17:28:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5546d25f278adcb95f8da8b4b3bca928",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "description": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "content": "AI has brought new life to different kinds of gadgets all around the world. We have seen new form factors and features with the Rabbit R1, the Humane Pin, the Plaud AI notetaker, Friend pendant, the OpenAI agent controller, and Sandbar’s Stream ring.... [4119 chars]",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
+      "publishedAt": "2026-12-05T16:15:00Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a2bb0fd54ce14f2c7ed20d2307c2073c",
+      "title": "Intel on Custom Xeon for AWS: Diamond Rapids M9i Previews Up to 67% Faster CPU Inference for Agentic AI",
+      "description": "Our partnership with Intel at AWS re:Invent 2026 in Las Vegas put us across from Alexander White, Intel’s Cloud AI Lead for Team AWS, to discuss how the two",
+      "content": "Our partnership with Intel at AWS re:Invent 2026 in Las Vegas put us across from Alexander White, Intel’s Cloud AI Lead for Team AWS, to discuss how the two companies co-engineer custom Xeon silicon for the cloud and what that work means for enterpri... [5927 chars]",
+      "url": "https://www.europesays.com/3423219/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/APhoto2-scaled-768x512.jpg",
+      "publishedAt": "2026-12-05T15:48:15Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c02c3ee6bb41dc15e738b0e3fe583dd4",
+      "title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead",
+      "description": "Alibaba's free Qwen4-35B-A3B impresses in independent benchmarks, delivering competitive local AI performance with modest memory requirements.",
+      "content": "The gap between locally hosted large language models (LLMs) and their proprietary, cloud-based counterparts continues to narrow. Following the release of Alibaba's Qwen4-35B-A3B, which we covered yesterday, independent benchmarks have shed light on j... [3003 chars]",
+      "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-17.jpg",
+      "publishedAt": "2026-12-05T15:30:14Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3916d64b00b3e694d58a2612f4f05e90",
+      "title": "Amazon Banks on Trust to Drive Business Adoption of AI Agents",
+      "description": "Amazon Web Services (AWS), the world's leading cloud provider, is betting that stronger safeguards and lower prices will win those businesses over, as Microsoft and Google close the gap.",
+      "content": "Las Vegas: Tech companies are promising that AI agents can now handle almost any task, but security worries are keeping many businesses from trusting them with real responsibility.\nAmazon Web Services (AWS), the world's leading cloud provider, is bet... [2874 chars]",
+      "url": "https://www.deccanchronicle.com/artificial-intelligence/amazon-banks-on-trust-to-drive-business-adoption-of-ai-agents-2011155",
+      "image": "https://www.deccanchronicle.com/h-upload/2026/09/18/2090334-amazon.jpg",
+      "publishedAt": "2026-12-05T14:53:04Z",
+      "lang": "en",
+      "source": {
+        "id": "214d496d625fc657723cf4da80cff8ce",
+        "name": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4c3ec0f1f2a8e2c83cf548e64e2c49a5",
+      "title": "Cloud 2.0 builds AI primitives as agents become developers",
+      "description": "Cloud 2.0 is arriving as AI agents become developers, driving demand for microVMs, faster security and app modernization, Stackpane's Sarbjeet Johal told theCUBE.",
+      "content": "The arrival of cloud 2.0 is following the script of the first public cloud era, with developers driving adoption, security acting as the gating issue and a new class of startups building on top of Amazon Web Services Inc.\nBut this time, the timeline ... [3750 chars]",
+      "url": "https://siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/image3-scaled.png",
+      "publishedAt": "2026-12-05T14:28:41Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    }
+  ]
+}

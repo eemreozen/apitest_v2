@@ -1,0 +1,58 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 13,
+  "articles": [
+    {
+      "id": "a6b598f63413274f0616fc96eb83a2d6",
+      "title": "Brazilian grid operator offers simulator to measure PV curtailment",
+      "description": "Brazil’s grid operator has released an open-source tool to simulate solar and wind curtailment under different supply and demand scenarios. The software enables stakeholders to assess hourly and seasonal generation constraints amid growing concerns over renewable energy curtailment.",
+      "content": "Brazil’s National Electric System Operator (ONS) has released an open-source tool to simulate wind and utility-scale solar curtailment across the country’s National Interconnected System (SIN).\nThe software, dubbed Curtailment – Balance de Demanda, e... [3424 chars]",
+      "url": "https://www.pv-magazine.com/2026/12/03/brazilian-grid-operator-offers-simulator-to-measure-pv-curtailment/",
+      "image": "https://www.pv-magazine.com/wp-content/uploads/2026/08/08020_ASSU_SOL_-_LADO_NORTE.jpg",
+      "publishedAt": "2026-12-03T06:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4967fce32bfc735983f0f39dcdba127",
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com",
+        "country": "de"
+      }
+    },
+    {
+      "id": "2166c308ae06010af7463dbe640a0b48",
+      "title": "KYC for AI: Why the Government Wants to Censor, Surveil and Control Your Access to AI",
+      "description": "KYC for AI Explained The next assault on open source AI will not arrive as a ban on model downloads. It will arrive as paperwork. A form. An identity check. A government-issued permission slip that says you, a grown adult sitting at your own kitchen table, are now authorized to run a language model on […]",
+      "content": "KYC for AI Explained\nThe next assault on open source AI will not arrive as a ban on model downloads. It will arrive as paperwork. A form. An identity check. A government-issued permission slip that says you, a grown adult sitting at your own kitchen ... [10946 chars]",
+      "url": "https://www.naturalnews.com/2026-12-03-why-government-wants-censor-surveil-control-ai-access.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/kyc-for-ai-open-source-ai-ai-licensing-7691-28acfa55-original.jpg",
+      "publishedAt": "2026-12-03T05:54:40Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9dbc5489c92929034b78380f49bfad94",
+      "title": "Joget Named a Major Contender in Everest Group's Application Development Platforms for AI Applications PEAK Matrix® Assessment 2026",
+      "description": "/PRNewswire/ -- Joget Inc., a global innovator in open-source agentic AI low-code application platforms for enterprise, today announced Joget DX has been named...",
+      "content": "Independent assessment of 24 providers recognizes Joget's approach to building and governing AI applications and agents.\nCOLUMBIA, Md., Dec. 3, 2026 /PRNewswire/ -- Joget Inc., a global innovator in open-source agentic AI low-code application platfor... [4000 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/joget-named-a-major-contender-in-everest-groups-application-development-platforms-for-ai-applications-peak-matrix-assessment-2026-302956213.html",
+      "image": "https://mmx.prnewswire.com/media/MS1412077/Joget-Logo.jpg?id=OA3112430&p=facebook",
+      "publishedAt": "2026-12-03T03:50:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    }
+  ]
+}

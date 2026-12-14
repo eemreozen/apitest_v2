@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 19,
+  "articles": [
+    {
+      "id": "9f480c635037c29116b1b71c4af90eea",
+      "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+      "description": "Enterprise AI adoption depends on trust, not just accuracy. Learn how citations, read-only access, and explicit write approvals make AI agents more reliable.",
+      "content": "Fifty-seven percent of enterprises have watched an AI agent be confidently wrong, according to VentureBeat's own survey of 101 companies this year. I would guess the real number is higher, because the wrong answers that matter are the ones nobody rep... [5661 chars]",
+      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/4WYm3OHJPD6SglvlgX1U1k/3fefce4a2df1c7de38062582015bd6ff/u7277289442_Make_--ar_169_--edit_httpss.mj.runYHBfdO0x4mQ_--v_6b0e136c-e401-408c-a540-c6ace8bdf4ce_0.png?w=800&q=75",
+      "publishedAt": "2026-12-06T23:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b669a363e34e1a8211e6f2cd9c5420a4",
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "08e8415c10e976cce5cc891a3b883aa2",
+      "title": "Godzilla Minus team won’t turn to generative AI.",
+      "description": "At a time when a number of respected Hollywood heavyweights are, if not embracing, at least not refusing to denounce AI, it’s reassuring to hear Godzilla Minus Zero producer Kazuaki Kishida told ScreenDaily:\n> “I can’t imagine Yamazaki-san being ever being satisfied with something like that,” said producer Kishida of his director. “For us, it’s all about craftsmanship and that’s what we enjoy. So why would we let AI do the thing that we enjoy?\n> “We make films because we enjoy being creative. What would be the point of handing that over to AI? We are obsessed with doing things in an analogue way.”",
+      "content": null,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051097/godzilla-minus-team-wont-turn-to-generative-ai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-06T22:08:05Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8fa4fa2dcde2a563bcd946d2a723012c",
+      "title": "AI journey: Banco Santa Cruz takes a careful path",
+      "description": "Banco Santa Cruz begins its AI journey with a careful, incremental approach, prioritizing data privacy and security while planning AI agents.",
+      "content": "One of the Dominican Republic’s largest and fastest-growing private banks is preparing to expand its use of AI. Banco Santa Cruz is taking an incremental approach to adoption, ensuring the necessary controls for data security and privacy are in place... [2150 chars]",
+      "url": "https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Luis-Motta-chief-innovation-officer-of-Banco-Santa-Cruz-AI-Factories-2026.png",
+      "publishedAt": "2026-12-06T20:11:06Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "54e88907abd60ac159472e7d5874a49a",
+      "title": "AI agents are ready to act. Is government ready to let them?",
+      "description": "An AI agent can resolve an IT incident in mere seconds. But can federal agencies verify what actions it was authorized to take, track the systems it",
+      "content": "An AI agent can resolve an IT incident in mere seconds. But can federal agencies verify what actions it was authorized to take, track the systems it interacted with, and pinpoint when human intervention was required?\nAs public sector organizations tr... [5495 chars]",
+      "url": "https://www.europesays.com/3425544/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796579857-768x439.webp",
+      "publishedAt": "2026-12-06T17:57:35Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "38b2fbad7cc4d959ec4932f22a65ffd9",
+      "title": "Apple explores dedicated App Store for AI agents",
+      "description": "Apple is reportedly in discussions about launching an App Store for AI agents as the company seeks innovative ways of transitioning iOS into the era of autonomous artificial intelligence.According...",
+      "content": "Apple is reportedly in discussions about launching an App Store for AI agents as the company seeks innovative ways of transitioning iOS into the era of autonomous artificial intelligence.\nAccording to Bloomberg, in one strategy considered by Apple, i... [949 chars]",
+      "url": "https://www.thenews.com.pk/latest/1426622-apple-explores-dedicated-app-store-for-ai-agents",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-06/1426622_105632_updates.jpg",
+      "publishedAt": "2026-12-06T17:56:00Z",
+      "lang": "en",
+      "source": {
+        "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+        "name": "The News International",
+        "url": "https://www.thenews.com.pk",
+        "country": "pk"
+      }
+    },
+    {
+      "id": "8f7c43e4bb39f281adcf54c9354ca6d3",
+      "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+      "description": "AI agents are beginning to rewrite their own prompts, tools, and workflows. Enterprises must shift how they build and govern them: The agent harness, not the underlying model, is a key competitive advantage.",
+      "content": "For two years, recursive self-improvement (RSI) sat in a strange corner of the AI conversation — alignment researchers argued about it, product teams ignored it, investors filed it under AGI timelines. That gap, however, is closing faster than most p... [10258 chars]",
+      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/2wuaIMEbPAxxTpaqlPDRfI/1fdc4b9cb8c52121e274751e71f0e0ef/u7277289442_How_to_cut_the_cost_of_running_AI_agents_by_reser_0e6d3745-7929-43c8-baa4-bdb3b479cab6_0.png?w=800&q=75",
+      "publishedAt": "2026-12-06T17:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b669a363e34e1a8211e6f2cd9c5420a4",
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7bafbc51541356f4c0bdfaebe4a85682",
+      "title": "Indian agentic AI firms gain users, chase sustainable revenue models",
+      "description": "Indian startups are building AI agents for everyday services such as Metro ticketing and bill payments, while payment firms explore secure ways to enable autonomous transactions",
+      "content": "Agentic AI offerings are autonomous software tools and platforms that plan, execute multi-step tasks and take actions across apps or the web on a user's behalf. These range from coding and research agents to enterprise workflow and customer-service s... [6034 chars]",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/indian-agentic-ai-firms-gain-users-chase-sustainable-revenue-models-126120600569_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/06/thumb/fitandfill/1200X628/1796572147-0367.jpg",
+      "publishedAt": "2026-12-06T16:00:57Z",
+      "lang": "en",
+      "source": {
+        "id": "44d394a4e765f82b49b452e4302a72b0",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9b593409b6c87e5e38cc4b565b6893af",
+      "title": "Apple explores bundling AI assistants automatically with App Store apps",
+      "description": "Apple is reportedly considering a new App Store model that bundles AI agents with apps, aiming to enhance its AI strategy while maintaining its current business framework.",
+      "content": "Apple is reportedly exploring an idea: you could get AI-powered assistants automatically bundled with your apps from the App Store.\nThis early-stage move is Apple's way of stepping up its AI game and staying in the race as smart tech keeps evolving.\n... [329 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/apple-explores-bundling-ai-assistants-automatically-with-app-store-apps/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_20941796572610.jpg",
+      "publishedAt": "2026-12-06T15:57:51Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "84744a67a11f793bb45779880d8eb1b9",
+      "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+      "description": "Crusader Kings 3's game director used generative AI to write events for the Silk & Silver DLC, and then didn't get his work double-checked",
+      "content": "Paradox Interactive released the $30 Silk & Silver DLC for Crusader Kings 3 in November and quickly found itself embroiled in a generative AI controversy. It turned out that the director of the grand strategy game used generative AI to write those pa... [2719 chars]",
+      "url": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-06T15:44:42Z",
+      "lang": "en",
+      "source": {
+        "id": "812689d196c4f757f8cd7c93422c4f09",
+        "name": "Polygon",
+        "url": "https://www.polygon.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "88b12387950c94432ebea683a369273f",
+      "title": "Apple explores new App Store model that could bundle AI agents with apps: Report",
+      "description": "Apple is reportedly exploring an AI agent marketplace that could let users install AI assistants alongside regular apps, as the company looks to rethink its approach to AI.",
+      "content": "Apple is looking to accelerate its AI push as competitors ramp up efforts to introduce new AI-powered features, smarter virtual assistants and AI-centric operating systems. According to a series of recent revelations by Bloomberg's Mark Gurman, Apple... [754 chars]",
+      "url": "https://www.firstpost.com/tech/apple-app-store-for-ai-agents-marketplace-ai-strategy-mark-gurman-report-14064866.html",
+      "image": "https://images.firstpost.com/uploads/2026/07/Firstpost-2026-07-03T175554.506-2026-07-f812ad708ef4f4315c716009905cbc03.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-06T15:41:30Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    }
+  ]
+}

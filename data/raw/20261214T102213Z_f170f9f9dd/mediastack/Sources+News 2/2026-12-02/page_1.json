@@ -1,0 +1,22 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 1,
+    "total": 1
+  },
+  "data": [
+    {
+      "author": "Lindsay Clark",
+      "title": "Capita pensions fiasco leaves nearly 100,000 waiting until 2029 for benefit options",
+      "description": "Civil service members face further delays addressing unlawful age discrimination, with corrections due by summer 2030",
+      "url": "https://www.theregister.com/public-sector/2026/12/02/capita-pensions-fiasco-leaves-nearly-100000-waiting-until-2029-for-benefit-options/5313739",
+      "source": "theregister",
+      "image": "https://image.theregister.com/?imageId=5239035&width=800",
+      "category": "general",
+      "language": "en",
+      "country": "uk",
+      "published_at": "2026-12-02T11:46:00+00:00"
+    }
+  ]
+}

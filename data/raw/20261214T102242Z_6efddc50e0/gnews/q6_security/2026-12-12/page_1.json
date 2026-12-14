@@ -1,0 +1,90 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 5,
+  "articles": [
+    {
+      "id": "6d33e308cba833351eb7fe099a91d9d3",
+      "title": "Cryptography Experts Slam Anthropic's Research Limits",
+      "description": "Cryptography researchers are furious that Anthropic restricted their ability to use Claude for their work.",
+      "content": "A coalition of cryptography experts and academics is slamming Anthropic's decision to limit types of cryptography research on its AI platforms.\nIn an open letter, the group said the restrictions have hamstrung their ability to test the encryption sys... [2072 chars]",
+      "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+      "image": "https://i.insider.com/6b1d8e2cb54e5809c74e14ff?width=1200&format=jpeg",
+      "publishedAt": "2026-12-12T18:48:23Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "731658605757e22821e2e1024339b73e",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "description": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "content": "Artificial intelligence models are getting good enough at mathematics and computer programming to discover security vulnerabilities that have escaped some of the cryptocurrency industry's most experienced developers for years.\nIn 2026, a researcher u... [6470 chars]",
+      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_5-pID_4.png",
+      "publishedAt": "2026-12-12T15:01:03Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "96f7a98df03fea56d3e9886e3e33aef6",
+      "title": "AI helped find a weakness in internet security. What does it mean for your digital privacy?",
+      "description": "AI researchers from Anthropic and OpenAI have uncovered a vulnerability in elliptic curve cryptography, prompting urgent calls for organizations to upgrade their online security amid concerns over future threats from advanced AI models",
+      "content": "Anthropic researchers using artificial intelligence found a weakness in the math that underlies widely used cryptography in October 2026, according to a report in The New York Times. OpenAI researchers largely reproduced the finding in November, the ... [6168 chars]",
+      "url": "https://www.rappler.com/technology/features/ai-found-weakness-internet-security-what-does-it-mean-digital-privacy/",
+      "image": "https://www.rappler.com/tachyon/2026/12/ai-cybersecurity-2026-scaled.jpg",
+      "publishedAt": "2026-12-12T04:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1290fbc1799ff6b270a6f8b7e9761c18",
+        "name": "Rappler",
+        "url": "https://www.rappler.com",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "774d237a4966c82e74547e7c28a6609f",
+      "title": "Beyond quantum computing: Why cryptographers are now thinking about ‘post-AI security’",
+      "description": "Cryptography expert Ron Steinfeld explains Anthropic’s cryptanalysis breakthrough, post-AI security, cryptographic agility and India’s transition to post-quantum cryptography.",
+      "content": "Much of the urgency surrounding the development and adoption of new cryptographic standards has thus far stemmed from the prospect of powerful quantum computers being able to break widely used cryptographic systems. Advances in AI models’ mathematica... [8581 chars]",
+      "url": "https://indianexpress.com/article/explained/explained-ai/post-ai-security-quantum-cryptography-anthropic-encryption-india-10996753/",
+      "image": "https://images.indianexpress.com/2026/12/PQC-interview.jpg",
+      "publishedAt": "2026-12-12T02:10:51Z",
+      "lang": "en",
+      "source": {
+        "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "70fb401eee10441244520862804c12ae",
+      "title": "Emergency upgrades ordered to shield digital signatures from quantum, AI risks",
+      "description": "In an order issued earlier this week, the apex regulator for public key infrastructure and digital signatures in India also mandated that all end-user digital security certificates (DSCs) be issued for a maximum period of one year to prepare for the migration of security architectures to post-quantum cryptography. The move has been necessitated by new risks emerging as a result of rapid advancements in artificial intelligence (Al), high-performance computing and evolving cryptanalytic capabilities, according to officials.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/tech/technology/emergency-upgrades-ordered-to-shield-digital-signatures-from-quantum-ai-risks/articleshow/136665318.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-94538,resizemode-75,msid-136665318/tech/technology/emergency-upgrades-ordered-to-shield-digital-signatures-from-quantum-ai-risks.jpg",
+      "publishedAt": "2026-12-12T00:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

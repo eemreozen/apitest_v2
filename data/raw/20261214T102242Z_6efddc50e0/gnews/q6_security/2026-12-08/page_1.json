@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 56,
+  "articles": [
+    {
+      "id": "18565f64c6d46b29c87268fde0d584c4",
+      "title": "Anthropic bans Claude bots from trying to break cryptography amid cybersecurity fears",
+      "description": "Anthropic has updated its usage policy to ban Claude AI models from attempting to break widely used cryptography following NSA warnings.",
+      "content": "Anthropic on Tuesday announced it is banning its AI models from trying to break cryptography – amid fears that the safeguards protecting virtually every corner of the internet could be vulnerable to attacks from bots.\n“Starting today, our Usage Polic... [3245 chars]",
+      "url": "https://nypost.com/2026/12/08/business/anthropic-bans-claude-bots-from-trying-to-break-cryptography-amid-cybersecurity-fears/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151463541.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-08T23:24:50Z",
+      "lang": "en",
+      "source": {
+        "id": "95a96a1867c4dac6f720e9d08d4c1b96",
+        "name": "New York Post",
+        "url": "https://nypost.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "82b033f5d5f84faf7802d201d380cc61",
+      "title": "Anthropic Bans Using Claude To Break Widely Used Cryptography",
+      "description": "The new rules follow a joint statement urging the adoption of post-quantum cryptography.",
+      "content": "Anthropic has updated its usage policy for Claude in response to growing concerns that AI models could break the cryptography used by real-world systems like banks or the internet. The Usage Policy now prohibits using Claude to develop novel or impro... [1578 chars]",
+      "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+      "image": "https://www.engadget.com/img/gallery/anthropic-bans-using-claude-to-break-widely-used-cryptography/l-intro-1796770427.jpg",
+      "publishedAt": "2026-12-08T22:55:09Z",
+      "lang": "en",
+      "source": {
+        "id": "549a7a859b2345bbe231b00e7244ef99",
+        "name": "Engadget",
+        "url": "https://www.engadget.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "da747770fa0941c385a4a24ae4941a6b",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "description": "Anthropic has announced safeguards that prevent users from using Claude to find new ways to break cryptography — the backbone of internet security.",
+      "content": null,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-12-08T21:31:00Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8ef698b3faf6a7119b2010ce4c26f8e6",
+      "title": "AI may threaten vital tool for digital security, NSA fears",
+      "description": "The encryption standard, known as elliptic curve cryptography, helps form a pillar of the digital economy, underpinning cryptocurrencies like bitcoin and banking transactions.",
+      "content": "WASHINGTON — Leading artificial intelligence models recently identified a weakness in a common encryption standard used widely on the internet, according to people with knowledge of the matter, raising fears among U.S. security officials that AI coul... [7270 chars]",
+      "url": "https://www.inquirer.com/news/nation-world/ai-national-security-break-encryption-elliptic-curve-cryptography-anthropic-openai-china-20261208.html",
+      "image": "https://www.inquirer.com/resizer/v2/ACDWZLUZQB7TACWQXUYYTVZ73Q.jpg?auth=4f353c43664638bebd560c099feee07f3d074c2d42dbbc04fd5357bc372d128f&width=760&height=507&smart=true",
+      "publishedAt": "2026-12-08T21:05:21Z",
+      "lang": "en",
+      "source": {
+        "id": "091dc78b9d3467c25d28c392b1c1c4c2",
+        "name": "The Philadelphia Inquirer",
+        "url": "https://www.inquirer.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "82fd48e89f333124a623fb9dda458177",
+      "title": "Anthropic restricts Claude’s cryptography work",
+      "description": "Anthropic said it is restricting the use of its Claude models to prevent them from breaking cryptography, days after word of AI advances set off alarms.",
+      "content": "Anthropic said Tuesday it is restricting the use of its Claude models to prevent them from breaking cryptography, days after word of AI advances set off alarms over the future vulnerability of some encryption systems designed to keep online informati... [4677 chars]",
+      "url": "https://www.cp24.com/news/world/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/",
+      "image": "https://www.cp24.com/resizer/v2/EJSRPXFE5VCNPLQGGA33WI5MCQ.jpg?smart=true&auth=11cc2f3d8f7280bfb31edcd139ff575506c39aa1ffa4522b84482bbd23f56ab9&width=1200&height=630",
+      "publishedAt": "2026-12-08T21:00:03Z",
+      "lang": "en",
+      "source": {
+        "id": "85e5403407038478a5e7d8d100ff8e8f",
+        "name": "CP24 Toronto",
+        "url": "https://www.cp24.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "9bbd2d2c67f50171ff72ad2163dec3f8",
+      "title": "Anthropic restricts Claude’s cryptography work",
+      "description": "Anthropic said it is restricting the use of its Claude models to prevent them from breaking cryptography, days after word of AI advances set off alarms.",
+      "content": null,
+      "url": "https://www.ctvnews.ca/world/article/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/",
+      "image": "https://www.ctvnews.ca/resizer/v2/EJSRPXFE5VCNPLQGGA33WI5MCQ.jpg?smart=true&auth=11cc2f3d8f7280bfb31edcd139ff575506c39aa1ffa4522b84482bbd23f56ab9&width=1200&height=630",
+      "publishedAt": "2026-12-08T21:00:03Z",
+      "lang": "en",
+      "source": {
+        "id": "e55c1af7919a90a5984858d4d76c5d39",
+        "name": "Ctv News Channel",
+        "url": "https://www.ctvnews.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "48fa312c5dead9c9fe31df29668b3c12",
+      "title": "Anthropic bans AI-assisted attempts to break internet encryption",
+      "description": "AI giant Anthropic will ban people from using its models to discover new ways to break widely used cryptography that underpins security for wide swaths of the internet.",
+      "content": null,
+      "url": "https://www.nbcnews.com/tech/security/anthropic-bans-users-trying-break-widely-used-cryptography-encryption-rcna613575",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-06/26060-anthropic-claude-mn-1230-9ae15b.jpg",
+      "publishedAt": "2026-12-08T20:45:16Z",
+      "lang": "en",
+      "source": {
+        "id": "77b86639d1384ac68141803ec5db27c0",
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "09ce298174218c50397686a6f6ff32a7",
+      "title": "Anthropic bans users from trying to break internet encryption with AI",
+      "description": "AI giant Anthropic is banning people from using its models to discover new ways to break widely used cryptography that underpins security for much of the i",
+      "content": "From DoorDash to the British government, hacked organizations say AI was involved\nAmong the scores of government agencies and companies that have been hacked in recent months, a trend has emerged: disclosures that AI played a part in the breaches.\nMi... [8394 chars]",
+      "url": "https://www.newsbreak.com/nbc-news-510074/5056500514361-anthropic-bans-users-from-trying-to-break-internet-encryption-with-ai",
+      "image": "https://img.particlenews.com/img/id/4PG6LH_1Ht2JHtN00",
+      "publishedAt": "2026-12-08T20:45:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b1d4059402c1c29e300549c97923e782",
+      "title": "Anthropic bans Claude from developing new ways to break encryption",
+      "description": "Anthropic’s Usage Policy now bars using Claude to build new attacks on widely used cryptography, days after its AI found flaws in internet encryption.",
+      "content": "Anthropic has changed its Usage Policy to ban using Claude to develop new or improved ways to break widely used cryptography. Safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2 and cover all users. It comes days after Anthropic and OpenAI said... [1631 chars]",
+      "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy",
+      "image": "https://media.thenextweb.com/2026/10/anthropic-wordmark-3d-render-purple-glass.jpg",
+      "publishedAt": "2026-12-08T20:29:49Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "41f38a057350f5364b7c99cebc70c75c",
+      "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
+      "description": "Bitcoin pared losses after Anthropic moved to restrict the use of its artificial intelligence models to break cryptography, as options traders continued to position for a prolonged bout of volatility.",
+      "content": "(Bloomberg) -- Bitcoin pared losses after Anthropic moved to restrict the use of its artificial intelligence models to break cryptography, as options traders continued to position for a prolonged bout of volatility.\nThe original cryptocurrency was li... [2355 chars]",
+      "url": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
+      "publishedAt": "2026-12-08T19:42:17Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    }
+  ]
+}

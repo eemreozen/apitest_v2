@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 10,
+  "articles": [
+    {
+      "id": "e4a3ddca54d51ded6f5deb747ba8bcf8",
+      "title": "Error-filled doctors list makes it harder for military families to get care, watchdog finds",
+      "description": "Inaccuracies in Tricare’s database are so widespread that new patients would be unable to schedule an appointment with most of the providers listed, the GAO found.",
+      "content": "The Defense Department has failed to ensure that a list of medical providers serving millions of military families is accurate, making it more difficult for some to get the care they need, a government watchdog report found.\nTricare, the military’s h... [6719 chars]",
+      "url": "https://www.nbcnews.com/news/military/tricare-errors-doctors-list-harder-military-families-healthcare-rcna611976",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261130-pentagon-DHA-sjr-1051-b5864e.jpg",
+      "publishedAt": "2026-11-30T22:41:31Z",
+      "lang": "en",
+      "source": {
+        "id": "77b86639d1384ac68141803ec5db27c0",
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "77681666b4d7fc6afd785da00b7610b6",
+      "title": "Struggling to make sense of the Cyber Monday mattress deals? Our interactive quiz will tell you which bed you'll love the most",
+      "description": "Answer a few simple questions and we'll draw from our database of 170+ tested mattresses to deliver the best-matched mattress (and deal) for you in today's Cyber Monday sales.",
+      "content": "Buying a new mattress can be confusing, with an online marketplace full of options all claiming to give you the sleep of your life. But with today's Cyber Monday mattress sales offering huge price drops on top-rated mattresses, you don't want to miss... [8868 chars]",
+      "url": "https://www.tomsguide.com/mattresses/cyber-monday-mattress-quiz-and-best-recommended-deals",
+      "image": "https://cdn.mos.cms.futurecdn.net/4qDPhfXWD7L52bMbCRgme4-2560-80.jpg",
+      "publishedAt": "2026-11-30T18:49:28Z",
+      "lang": "en",
+      "source": {
+        "id": "dcc4f4c6eb081eb8a9ee9cca215517f5",
+        "name": "Tom's Guide",
+        "url": "https://www.tomsguide.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a5b81df930d0e653ea38e5348a051c6a",
+      "title": "Canada Gazettes Consolidated Text of Income Tax Regulations",
+      "description": "The Canadian Official Gazette Nov. 26 published Regulation No. C.R.C., c. 945, on the consolidated text of the Income Tax Regulations, current as of Nov. 12. [Canada, Government Legal Database, ...",
+      "content": null,
+      "url": "https://news.bloombergtax.com/daily-tax-report/canada-gazettes-consolidated-text-of-income-tax-regulations-101",
+      "image": "https://news-cdn.bindg.com/indg/assets/news/images/Fallback-image.webp",
+      "publishedAt": "2026-11-30T17:35:59Z",
+      "lang": "en",
+      "source": {
+        "id": "2b5db686603d0197d748f18d2dc01aec",
+        "name": "Bloomberg Tax News",
+        "url": "https://news.bloombergtax.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1c552891a91a9aa1656551783698570b",
+      "title": "Srijan Realty buys Kolkata tech park owner for Rs 170 crore",
+      "description": "Srijan Realty Pvt Ltd has acquired Paharpur PragnyaTech Park Pvt Ltd for Rs 170 crore in Kolkata. The acquisition includes a data processing center operated by HSBC and spans 3.5 acres. The West Bengal government is focusing on infrastructure development to spur real estate activity in Kolkata. The repeal of the Urban Land Ceiling Act aims to attract fresh investment in the state.",
+      "content": "Synopsis\nSrijan Realty Pvt Ltd has acquired Paharpur PragnyaTech Park Pvt Ltd for Rs 170 crore in Kolkata. The acquisition includes a data processing center operated by HSBC and spans 3.5 acres. The West Bengal government is focusing on infrastructur... [2318 chars]",
+      "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/srijan-realty-buys-kolkata-tech-park-owner-for-rs-170-crore/articleshow/136295540.cms",
+      "image": "https://img.etimg.com/thumb/msid-136295716,width-1200,height-900,imgsize-220198,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-11-30T12:25:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6592ba52782b018fc35d0d919867dd97",
+      "title": "AIIMS Delhi launches INDUS, country's 1st suicide research project",
+      "description": "AIIMS New Delhi has launched the Indian Database for Understanding Suicide (INDUS), India's first integrated research database and brain biobank to study suicide.",
+      "content": "AIIMS Delhi just rolled out INDUS, the country's first big project to dig into why suicides happen, looking at everything from genetics and biology to personal stories and social factors.\nLed by Dr. Chittaranjan Behera, the team is combining data fro... [469 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/aiims-delhi-launches-indus-countrys-1st-suicide-research-project/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_2101796037255.jpg",
+      "publishedAt": "2026-11-30T11:15:22Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "c18cc465a61147c7b6ea063129552372",
+      "title": "AIIMS builds India’s first integrated suicide research database and brain biobank",
+      "description": "India’s INDUS project by AIIMS creates the first integrated suicide research database and brain biobank, linking genetics, biology, psychology, and social factors.",
+      "content": "In a significant step towards advancing suicide research in India, the All India Institute of Medical Sciences (AIIMS), New Delhi, has developed an integrated research database and brain biobank to investigate the biological, genetic, psychological a... [6098 chars]",
+      "url": "https://www.thehindubusinessline.com/news/aiims-builds-indias-first-integrated-suicide-research-database-and-brain-biobank/article71760770.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/jfk7rc/article71760807.ece/alternates/LANDSCAPE_1200/AIIMS_2022_INDEX_24_05_3.jpg",
+      "publishedAt": "2026-11-30T11:01:14Z",
+      "lang": "en",
+      "source": {
+        "id": "680f00482cbf9f314921fefd917871d9",
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ef48bec2e644fef5b7a34ef0612cb210",
+      "title": "From India to Industry Leader in America: Data Engineer Priyanka Kadiyala’s Inspiring Journey",
+      "description": "“Change is constant in technology and data, and adapting to these changes requires skill and passion for innovation,” mentions Priyanka Kadiyala, a data engineer at Rocket Mortgage who is actively shaping the future of data engineering. Kadiyala’s work in various data domains tells a story of personal achievement and illustrates the impact of data in […]",
+      "content": "“Change is constant in technology and data, and adapting to these changes requires skill and passion for innovation,” mentions Priyanka Kadiyala, a data engineer at Rocket Mortgage who is actively shaping the future of data engineering.\nKadiyala’s wo... [5166 chars]",
+      "url": "https://techbullion.com/from-india-to-industry-leader-in-america-data-engineer-priyanka-kadiyalas-inspiring-journey/",
+      "image": "https://techbullion.com/wp-content/uploads/2024/06/Screenshot-2026-10-28-192028.png",
+      "publishedAt": "2026-11-30T10:25:54Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "83f9317efc418ff3324b704742d1868b",
+      "title": "Nashik's Skyline Under Siege; Unauthorised Hoardings Raise Safety Concerns",
+      "description": "The absence of an updated, consolidated database raises serious questions about the civic body",
+      "content": "Nashik: Unauthorised advertising hoardings are increasingly becoming a concern across Nashik, with illegal structures and banners appearing on major roads, traffic junctions, public spaces and prominent locations. While the Nashik Municipal Corporati... [2740 chars]",
+      "url": "https://www.freepressjournal.in/pune/nashiks-skyline-under-siege-unauthorised-hoardings-raise-safety-concerns",
+      "image": "https://media.assettype.com/freepressjournal/2026-11-30/wy4qlwar/1001245120.jpg",
+      "publishedAt": "2026-11-30T07:12:40Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "16819f95f4743055e6208ecafac2fae0",
+      "title": "Institutional shareholder dissent falls further; MFs vote 88% in favour, with LIC at 98%: Report",
+      "description": "Institutional shareholder dissent in India declined further in the first half of FY27, with over 20% of institutional investors opposing 12.6% of resolutions. While 98% of these resolutions passed, mutual funds voted in favour of 88% and LIC backed 98%, according to a PRIME Database Group report.",
+      "content": "Institutional investors opposed more shareholder resolutions in India than they managed to block. In the first half of FY27, more than 20% of institutional shareholders voted against 12.6% of resolutions with available voting data on NSE main-board c... [5421 chars]",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/institutional-shareholder-dissent-falls-further-mfs-vote-88-in-favour-with-lic-at-98-report/articleshow/136285552.cms",
+      "image": "https://img.etimg.com/thumb/msid-136285597,width-1200,height-900,imgsize-153966,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-11-30T07:05:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a6970463399b6eaa1d1e7a4e354be2af",
+      "title": "Tech hiring in India may grow 12",
+      "description": "India’s technology hiring is expected to grow 12-15% in 2027, driven by demand for specialist skills in AI, cloud, cybersecurity and data engineering, according to a Quess Corp report. Global capability centres (GCCs) are expected to remain a key driver, while hiring is likely to focus on experienced professionals and roles linked to business outcomes.",
+      "content": "Synopsis\nIndia’s technology hiring is expected to grow 12-15% in 2027, driven by demand for specialist skills in AI, cloud, cybersecurity and data engineering, according to a Quess Corp report. Global capability centres (GCCs) are expected to remain ... [3389 chars]",
+      "url": "https://economictimes.indiatimes.com/jobs/fresher/tech-hiring-in-india-may-grow-12-15-in-2027-led-by-gccs/articleshow/136280548.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-109722,resizemode-75,msid-136280548/jobs/fresher/tech-hiring-in-india-may-grow-12-15-in-2027-led-by-gccs.jpg",
+      "publishedAt": "2026-11-30T03:34:14Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

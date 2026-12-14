@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 13,
+  "articles": [
+    {
+      "id": "f984b30f48e5d6cf6920f48eaee1b98f",
+      "title": "Nvidia joins third phase of Thai AI initiative",
+      "description": "The Digital Economy and Society (DES) Ministry is set to launch the AiPASS 3.0 phase in collaboration with chip supplier Nvidia by offering 50,000 free application programming interface (API) keys to eligible artificial intelligence (AI) developers.",
+      "content": "Developers offered 50,000 free API keys\nThe Digital Economy and Society (DES) Ministry is set to launch the AiPASS 3.0 phase in collaboration with chip supplier Nvidia by offering 50,000 free application programming interface (API) keys to eligible a... [2778 chars]",
+      "url": "https://www.bangkokpost.com/business/general/3366750/nvidia-joins-third-phase-of-thai-ai-initiative",
+      "image": "https://static.bangkokpost.com/media/content/20261205/c1_3366750_261205052503_700.jpg",
+      "publishedAt": "2026-12-04T22:03:00Z",
+      "lang": "en",
+      "source": {
+        "id": "91120a92e0d24e24fbffb6d0affabfe6",
+        "name": "Bangkok Post",
+        "url": "https://www.bangkokpost.com",
+        "country": "th"
+      }
+    },
+    {
+      "id": "77fd1529d5103808bed97cd179116dc6",
+      "title": "OpenLedger’s HeyOpen puts x402 payments on its AI agent API",
+      "description": "OpenLedger’s HeyOpen says its AI agent API supports x402 payments. The consumer app lists more than 200 models and a $12.99 monthly Pro plan.",
+      "content": "OpenLedger’s HeyOpen says it supports x402 payments for AI agents, giving its multi-model platform a way to handle transactions through the same kind of web request an agent uses to call an AI model or retrieve data.\nHeyOpen advertises an agent-facin... [4251 chars]",
+      "url": "https://crypto.news/openledger-heyopen-x402-ai-agent-payments/",
+      "image": "https://media.crypto.news/2026/07/ChatGPT-Image-Jul-2-2026-08_29_40-AM.webp",
+      "publishedAt": "2026-12-04T19:28:03Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "6c1b87f2e22c8e6e52c3e2f0d1e8409c",
+      "title": "New York Times shutting down APIs to protect unauthorized use of content",
+      "description": "The New York Times stops new API registrations and will delete existing keys beginning January 4, moving content access to paid commercial licenses.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4679691-new-york-times-shutting-down-apis-to-protect-unauthorized-use-of-content",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1970765919/image_1970765919.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-04T19:21:00Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f4c196f45e0f8654e857d431fc650a5b",
+      "title": "New York Times to shut down APIs to protect content from unauthorized use",
+      "description": "The New York Times is shutting down its APIs to protect its intellectual property, terminating existing keys and stopping new registrations by January 4.",
+      "content": "The New York Times said on Friday, December 4, it was shutting down its application programming interfaces (APIs) to protect its intellectual property from unauthorized use.\nAPIs let developers pull a publisher's content or data directly into their o... [286 chars]",
+      "url": "https://www.cnbctv18.com/technology/new-york-times-to-shut-down-apis-to-protect-content-from-unauthorized-use-20048691.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/ny-times-2026-12-450fe8b7e14e153d152975cbe8349341.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-04T18:04:35Z",
+      "lang": "en",
+      "source": {
+        "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "1f33b70810debbf97c5f03d3ab47184d",
+      "title": "12 Leading Food Delivery App Development Firms in 2027",
+      "description": "The food delivery industry is entering a new phase of digital transformation as artificial intelligence, intelligent logistics, automated order management, and personalized customer experiences reshape the way people order food.",
+      "content": "The food delivery industry is entering a new phase of digital transformation as artificial intelligence, intelligent logistics, automated order management, and personalized customer experiences reshape the way people order food.\nCustomers increasingl... [15744 chars]",
+      "url": "https://techbullion.com/12-leading-food-delivery-app-development-firms-in-2027/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/featured-51.jpg",
+      "publishedAt": "2026-12-04T16:40:43Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "e32430360ec7e0a00ce68eb1aa4ed383",
+      "title": "Peptide Development Labs Outlines VELEMPEX™ Drug Development and Commercial Peptide API Supply Strategy",
+      "description": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated marketsTORONTO, Dec. 04, 2026 (GLOBE",
+      "content": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated markets\nTORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT) (“PDL” or the “Company”) is pleased to outline it... [15154 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/peptide-development-labs-outlines-velempex-drug-development-and-commercial-peptide-api-supply-strategy/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTg0OSM3OTk5Mjg1IzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-04T13:08:45Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "8536d80b6342f020ff28a4695f998442",
+      "title": "Peptide Development Labs Outlines VELEMPEX™ Drug Development and Commercial Peptide API Supply Strategy",
+      "description": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated marketsTORONTO, Dec. 04, 2026 (GLOBE",
+      "content": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated markets\nTORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT) (“PDL” or the “Company”) is pleased to outline it... [15154 chars]",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/peptide-development-labs-outlines-velempex-drug-development-and-commercial-peptide-api-supply-strategy/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTg0OSM3OTk5Mjg1IzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-04T13:08:37Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "ff428e77083341d9bbaadc9bdef87e66",
+      "title": "Peptide Development Labs Outlines VELEMPEX™ Drug Development and Commercial Peptide API Supply Strategy",
+      "description": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated marketsTORONTO, Dec. 04, 2026 (GLOBE",
+      "content": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated markets\nTORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT) (“PDL” or the “Company”) is pleased to outline it... [15154 chars]",
+      "url": "https://lfpress.com/press-releases/globe-newswire/peptide-development-labs-outlines-velempex-drug-development-and-commercial-peptide-api-supply-strategy/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTg0OSM3OTk5Mjg1IzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-04T13:08:30Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "e959de201e6af1ff0f56dc35f110bca0",
+      "title": "Peptide Development Labs Outlines VELEMPEX™ Drug Development and Commercial Peptide API Supply Strategy",
+      "description": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated marketsTORONTO, Dec. 04, 2026 (GLOBE",
+      "content": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated markets\nTORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT) (“PDL” or the “Company”) is pleased to outline it... [15154 chars]",
+      "url": "https://www.thewhig.com/press-releases/globe-newswire/peptide-development-labs-outlines-velempex-drug-development-and-commercial-peptide-api-supply-strategy/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTg0OSM3OTk5Mjg1IzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-04T13:08:26Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "cd3ed7ea83e92f912bf2ab1fabb16fc6",
+      "title": "Peptide Development Labs Outlines VELEMPEX™ Drug Development and Commercial Peptide API Supply Strategy",
+      "description": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated marketsTORONTO, Dec. 04, 2026 (GLOBE",
+      "content": "Company advancing its proprietary drug candidate alongside GMP peptide API supply opportunities in regulated markets\nTORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT) (“PDL” or the “Company”) is pleased to outline it... [15154 chars]",
+      "url": "https://nationalpost.com/press-releases/globe-newswire/peptide-development-labs-outlines-velempex-drug-development-and-commercial-peptide-api-supply-strategy/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTg0OSM3OTk5Mjg1IzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-04T13:08:14Z",
+      "lang": "en",
+      "source": {
+        "id": "21429acfcc768f50c40264e7c8cbe16c",
+        "name": "National Post",
+        "url": "https://nationalpost.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

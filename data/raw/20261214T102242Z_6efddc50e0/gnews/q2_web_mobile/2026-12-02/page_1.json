@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 22,
+  "articles": [
+    {
+      "id": "491e853ab343f25320a0ea44a7fa4a60",
+      "title": "The 15% problem: why telcos need to look beyond the agent",
+      "description": "Accurate catalogues, common information models, TM Forum Open APIs and controlled access to operational capabilities become",
+      "content": "Agentic AI has become the telecoms industry’s favourite promise. Agents that diagnose a broadband fault, book the engineer, update the customer and apply the compensation. In a TM Forum survey of 68 operators, nearly three in four expected to adopt A... [6113 chars]",
+      "url": "https://techbullion.com/the-15-problem-why-telcos-need-to-look-beyond-the-agent/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/handsome-business-man-suit-headphones-with-microphone-holding-clipboard-looking-aside-cofused-displeased-sitting-table-offise-orange-background-scaled.jpg",
+      "publishedAt": "2026-12-02T16:12:16Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "338371d5dfec3b3cfd24af048f19ef9c",
+      "title": "​Streamlining Your Web Development With AI",
+      "description": "By staying open to what AI can do, you can work faster and create sites that will blow your clients away. ​",
+      "content": "Using AI For Web Development\nWhy use AI? The quick answer here is speed. I’ve found it can take many tweaks and versions to build even one page of a site without AI. Before AI appeared, that was accepted, but now that developers see how AI tools can ... [4421 chars]",
+      "url": "https://www.forbes.com/councils/forbesagencycouncil/2026/12/02/streamlining-your-web-development-with-ai/",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6abbf27421cb010bb5acfe65/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "a0300bc9a6e9d5b317bd6f614767231f",
+        "name": "Forbes",
+        "url": "https://www.forbes.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "155d5795da4f2c9c8e1d343c3f66f9a8",
+      "title": "Johnny Depp’s comeback cemented after ‘Ebenezer’ becomes faded star’s first film since 2018 to top $100M",
+      "description": "Depp is walking away with an eight-figure backend payout.",
+      "content": "The Johnny Depp gambit on “Ebenezer” appears to have paid off — handsomely so — not only for Josh Greenstein and Dana Goldberg who greenlit the film as their first project as Skydance film chiefs, but also for Depp himself who stands to walk away wit... [1438 chars]",
+      "url": "https://pagesix.com/2026/12/02/hollywood/johnny-depps-comeback-cemented-after-ebenezer-becomes-faded-stars-first-film-since-2018-to-top-100m/",
+      "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/newspress-collage-g9jdxnbbz-1796195053641.jpg?quality=75&strip=all&1796177140&w=1200",
+      "publishedAt": "2026-12-02T14:45:27Z",
+      "lang": "en",
+      "source": {
+        "id": "5bf31367ac8ac7affc99176f298e8744",
+        "name": "Page Six",
+        "url": "https://pagesix.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "09ac46042717bf9b02f9d46c3a5dbc76",
+      "title": "Johnny Depp makes triumphant return with ‘Ebenezer’ topping $100M at the box office",
+      "description": "Depp is walking away with an eight-figure backend payout.",
+      "content": "The Johnny Depp gambit on “Ebenezer” appears to have paid off — handsomely so — not only for Josh Greenstein and Dana Goldberg who greenlit the film as their first project as Skydance film chiefs, but also for Depp himself who stands to walk away wit... [1438 chars]",
+      "url": "https://pagesix.com/2026/12/02/hollywood/johnny-depp-makes-triumphant-return-with-ebenezer-topping-100m-at-the-box-office/",
+      "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/newspress-collage-g9jdxnbbz-1796195053641.jpg?quality=75&strip=all&1796177140&w=1200",
+      "publishedAt": "2026-12-02T14:45:27Z",
+      "lang": "en",
+      "source": {
+        "id": "5bf31367ac8ac7affc99176f298e8744",
+        "name": "Page Six",
+        "url": "https://pagesix.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7fcac0f4ae6329d1b1353081335d5cad",
+      "title": "Piramal Pharma to invest $50 million to expand API manufacturing capacity at Digwal plant in Telangana",
+      "description": "Piramal Pharma to invest $50M to expand API capacity at its Digwal, Telangana plant, adding 243 KL reactors and lifting total capacity ~30% to 1,070 KL.",
+      "content": "Hyderabad: Piramal Pharma Ltd on Wednesday informed the bourses that its contract development and manufacturing (CDMO) arm Piramal Pharma Solutions (PPS) will invest around $50 million in expanding active pharmaceutical ingredient (API) manufacturing... [1813 chars]",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/piramal-pharma-to-invest-50-million-to-expand-api-manufacturing-capacity-at-digwal-plant-in-telangana/articleshow/136377238.cms",
+      "image": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
+      "publishedAt": "2026-12-02T13:29:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6877e0c21d6a0eb1ed8b20fc85f4f849",
+      "title": "Piramal Pharma To Invest Rs 460 Cr To Expand API Capacity At Digwal Plant",
+      "description": "Piramal Pharma Ltd on Wednesday said it will invest USD 50 million (about Rs 460 crore) to expand drug substance manufacturing capacity at its Digwal facility in Telangana.",
+      "content": "New Delhi: Piramal Pharma Ltd on Wednesday said it will invest USD 50 million (about Rs 460 crore) to expand drug substance manufacturing capacity at its Digwal facility in Telangana. In a regulatory filing, the company said the Administrative Commit... [1150 chars]",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/piramal-pharma-to-invest-rs-460-cr-to-expand-api-capacity-at-digwal-plant-2010111",
+      "image": "https://www.deccanchronicle.com/h-upload/2026/12/02/2121240-piramalpharma.jpg",
+      "publishedAt": "2026-12-02T12:37:35Z",
+      "lang": "en",
+      "source": {
+        "id": "214d496d625fc657723cf4da80cff8ce",
+        "name": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "cbf50ade9e623844fefb6493c71cec8f",
+      "title": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
+      "description": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.The",
+      "content": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.\nThe expansion is driven by projected demand from key customers, with built-in flexibility to add a fu... [4921 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/pr-newswire/piramal-pharma-solutions-to-expand-api-manufacturing-capacity-at-its-digwal-india-facility/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/new-manufacturing-block-digwal.jpg?resize=1200,533",
+      "publishedAt": "2026-12-02T12:20:23Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "95e60bd597e6615839bdd6ab90ac2838",
+      "title": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
+      "description": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.The",
+      "content": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.\nThe expansion is driven by projected demand from key customers, with built-in flexibility to add a fu... [4921 chars]",
+      "url": "https://www.nugget.ca/press-releases/pr-newswire/piramal-pharma-solutions-to-expand-api-manufacturing-capacity-at-its-digwal-india-facility/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/12/new-manufacturing-block-digwal.jpg?resize=1200,533",
+      "publishedAt": "2026-12-02T12:20:00Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "d76b072b74aa2e32a998540d34f300ce",
+      "title": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
+      "description": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.The",
+      "content": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.\nThe expansion is driven by projected demand from key customers, with built-in flexibility to add a fu... [4921 chars]",
+      "url": "https://lfpress.com/press-releases/pr-newswire/piramal-pharma-solutions-to-expand-api-manufacturing-capacity-at-its-digwal-india-facility/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/new-manufacturing-block-digwal.jpg?resize=1200,533",
+      "publishedAt": "2026-12-02T12:19:37Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "5fe2ed3344a644440376d6acdc449aeb",
+      "title": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
+      "description": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.The",
+      "content": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.\nThe expansion is driven by projected demand from key customers, with built-in flexibility to add a fu... [4921 chars]",
+      "url": "https://www.thewhig.com/press-releases/pr-newswire/piramal-pharma-solutions-to-expand-api-manufacturing-capacity-at-its-digwal-india-facility/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/new-manufacturing-block-digwal.jpg?resize=1200,533",
+      "publishedAt": "2026-12-02T12:19:24Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

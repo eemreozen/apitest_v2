@@ -1,0 +1,42 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 2,
+  "articles": [
+    {
+      "id": "3f24ba787cc49e3e7a22137739ad3572",
+      "title": "Enterprise Technology News & Trends",
+      "description": "Track how software engineering, cloud architecture, and DevOps are evolving to support AI-first enterprise transformation.",
+      "content": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap\nVentureBeat’s internal coding benchmark reveals that prompt-caching economics and failure styles—not... [3123 chars]",
+      "url": "https://venturebeat.com/category/technology",
+      "image": "https://venturebeat.com/favicon.ico",
+      "publishedAt": "2026-12-04T19:44:49Z",
+      "lang": "en",
+      "source": {
+        "id": "b669a363e34e1a8211e6f2cd9c5420a4",
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4dc7a6dafccf2fd42a42d4e1ba2f984a",
+      "title": "Options Announces Integration of PrivateMind and AtlasVision to Deliver AI-Powered Operational Insight and Bespoke Reporting",
+      "description": "Options Technology (Options), the leading provider of trading infrastructure solutions to global financial services firms, today announced the integration of its PrivateMind AI platform with AtlasVision, its real-time network monitoring and observability solution.This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20261204679723/en/ By bringing AI into existing monitoring workflows, Options is reducing the time [...]",
+      "content": "Options Technology (Options), the leading provider of trading infrastructure solutions to global financial services firms, today announced the integration of its PrivateMind AI platform with AtlasVision, its real-time network monitoring and observabi... [3125 chars]",
+      "url": "https://www.cityam.com/options-announces-integration-of-privatemind-and-atlasvision-to-deliver-ai-powered-operational-insight-and-bespoke-reporting/",
+      "image": "https://mms.businesswire.com/media/20261204679723/en/2990600/4/Press_Release_Graphics_%2834%29.jpg",
+      "publishedAt": "2026-12-04T17:54:00Z",
+      "lang": "en",
+      "source": {
+        "id": "996b4ad0804caad8f61702c5d7917ec0",
+        "name": "City A.M.",
+        "url": "https://www.cityam.com",
+        "country": "gb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 14,
+  "articles": [
+    {
+      "id": "1184314c2338c411c85528b4ac813616",
+      "title": "Ministry to assess informal debt plan",
+      "description": "The Finance Ministry has ordered a comprehensive review of its master plan covering 5-10 years, calling for an assessment of the effectiveness of virtual banks, pico-finance operators and grassroots financial institutions, while promoting the development of a data lake to tackle informal debt, particularly among borrowers without collateral.",
+      "content": null,
+      "url": "https://www.bangkokpost.com/business/general/3368334/ministry-to-assess-informal-debt-plan",
+      "image": "https://static.bangkokpost.com/media/content/20261208/c1_3368334_261208050502_700.jpg",
+      "publishedAt": "2026-12-07T22:05:00Z",
+      "lang": "en",
+      "source": {
+        "id": "91120a92e0d24e24fbffb6d0affabfe6",
+        "name": "Bangkok Post",
+        "url": "https://www.bangkokpost.com",
+        "country": "th"
+      }
+    },
+    {
+      "id": "6e721b516810c0bd95e7010d29b38521",
+      "title": "Open-source AI software for automated processing of marine invertebrate cardiac data",
+      "description": "Changes in the heart rates of marine invertebrates can reflect their physiological responses to environmental factors such as water temperature and pollutants, serving as an important indicator for assessing ecological health. The Division of Science at Lingnan University has co-developed an automated cardiac data processing tool named \"CardiacDP,\" incorporating artificial intelligence (AI) technology. Through a novel algorithm, it identifies highly complex and variable cardiac data, increasing the average data utilization from about 76% to 91%. CardiacDP has now been released as an open-source tool, available for free download by researchers worldwide, helping them process prolonged data records more efficiently. The team hopes to provide a more efficient and practical cardiac analysis tool for marine monitoring, using technology to drive marine ecological conservation.",
+      "content": "Changes in the heart rates of marine invertebrates can reflect their physiological responses to environmental factors such as water temperature and pollutants, serving as an important indicator for assessing ecological health. The Division of Science... [5498 chars]",
+      "url": "https://phys.org/news/2026-12-source-ai-software-automated-marine.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/2026/lingnan-university-co-1.jpg",
+      "publishedAt": "2026-12-07T19:40:06Z",
+      "lang": "en",
+      "source": {
+        "id": "263578fdccd92a76494cd34055806fcc",
+        "name": "Phys.org",
+        "url": "https://phys.org",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "49efacd8ae1afffc2991231cb6067b82",
+      "title": "Bay Area pol helms bill to close loophole after San Jose Flock breach",
+      "description": "A Bay Area legislator is proposing a law that would explicitly make unauthorized access to sensitive automated license-plate reader data a crime, following a San Jose police scandal this past fall involving an officer who abused a database.",
+      "content": null,
+      "url": "https://www.mercurynews.com/2026/12/07/bay-area-legislator-proposes-bill-to-close-legal-gap-after-san-jose-cops-flock-breach-scandal/",
+      "image": "https://www.mercurynews.com/wp-content/uploads/2026/11/LGW-L-ANTIALPR-1120-8.jpg?w=3646&h=2431",
+      "publishedAt": "2026-12-07T19:32:43Z",
+      "lang": "en",
+      "source": {
+        "id": "17d7c2645f485578130862e0c8dd9480",
+        "name": "The Mercury News",
+        "url": "https://www.mercurynews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "cfc6c3f18d3ba3cf9edbfb07230e9fce",
+      "title": "AP Police Stations to Get Upgraded Fingerprint Software",
+      "description": "District IT Teams Receive Upgraded System; Police Personnel Told to Upload Fingerprints of All Arrested Persons to Central Database",
+      "content": "All police stations across Andhra Pradesh are being equipped with upgraded fingerprint identification software to strengthen criminal identification and improve investigation efficiency, particularly in inter-state crime cases.\nA state-level awarenes... [1305 chars]",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-police-stations-to-get-upgraded-fingerprint-software-2011817",
+      "image": "https://www.deccanchronicle.com/h-upload/2026/12/07/2123714-img8769.jpg",
+      "publishedAt": "2026-12-07T18:57:20Z",
+      "lang": "en",
+      "source": {
+        "id": "214d496d625fc657723cf4da80cff8ce",
+        "name": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "fb7bd20807a85b7b5a459fb9d67c4e1c",
+      "title": "Texas Comptroller Amends Rules on Data Processing Services",
+      "description": "The Texas Comptroller of Public Accounts adopted amendments to regulations concerning data processing services. The amendments exclude platform charges or fees from the definition of taxable data processing services by ...",
+      "content": "The Texas Comptroller of Public Accounts adopted amendments to regulations concerning data processing services. The amendments exclude platform charges or fees from the definition of taxable data processing services by defining “platform provider” as... [436 chars]",
+      "url": "https://news.bloombergtax.com/daily-tax-report/texas-comptroller-amends-rules-on-data-processing-services",
+      "image": "https://news-cdn.bindg.com/indg/assets/news/images/Fallback-image.webp",
+      "publishedAt": "2026-12-07T16:59:00Z",
+      "lang": "en",
+      "source": {
+        "id": "2b5db686603d0197d748f18d2dc01aec",
+        "name": "Bloomberg Tax News",
+        "url": "https://news.bloombergtax.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d02ee30cc003c2097d84f39aa973d2d8",
+      "title": "OceanBase to Make Middle East Debut at GITEX GLOBAL 2026, Expanding Global Footprint",
+      "description": "/PRNewswire/ -- OceanBase, a leading provider of unified distributed databases for the AI era, today announced its participation in GITEX GLOBAL 2026, taking...",
+      "content": "Company establishes localized regional operations and signs MOUs with Aladdin and Cognix ahead of the event\nDUBAI, UAE, Dec. 7, 2026 /PRNewswire/ -- OceanBase, a leading provider of unified distributed databases for the AI era, today announced its pa... [3245 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/oceanbase-to-make-middle-east-debut-at-gitex-global-2026-expanding-global-footprint-302959111.html",
+      "image": "https://www.prnewswire.co.uk/content/dam/prnewswire/icons/2019-Q4-PRN-Icon-32-32.png",
+      "publishedAt": "2026-12-07T12:32:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "35d06dd680b69c4a52846157aea8f0bf",
+      "title": "Michigan gas prices falling, with some stations posting below $3 a gallon",
+      "description": "GasBuddy's database shows that prices at some Southeast Michigan gas stations have fallen below $3 per gallon.",
+      "content": "Michigan gas prices have dropped to their lowest level since March, AAA-The Auto Club Group reports, and some gas stations in Metro Detroit have broken the $3-a-gallon mark.\nAAA's average price report for Monday of $3.40 per gallon, calculated overni... [325 chars]",
+      "url": "https://www.cbsnews.com/detroit/news/michigan-gas-prices-falling-with-some-stations-posting-below-3-a-gallon/",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/09/21/97d3711d-6271-4ee2-9b72-dab985426de7/thumbnail/1200x630/f777b49f109509cd9c52fc3642a3d245/gettyimages-1411781329.jpg",
+      "publishedAt": "2026-12-07T12:10:00Z",
+      "lang": "en",
+      "source": {
+        "id": "3a3847d645a619320aa3b3484581e395",
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ebbd1d1138b6310989b0ee5506037db9",
+      "title": "How we made the largest database of police body camera requests in Pa.",
+      "description": "PennLive and Penn State reviewed nearly 1,000 requests for body camera footage across nearly 100 departments.",
+      "content": "Editor’s note: This is the second in a four-part series about access to police body camera footage produced in partnership with Penn State University.\nWhen lawmakers passed Act 22 in 2017, civil rights activists condemned the legislation, claiming th... [5597 chars]",
+      "url": "https://www.pennlive.com/news/2026/12/how-we-made-the-largest-database-of-police-body-camera-requests-in-pa.html",
+      "image": "https://www.pennlive.com/resizer/v2/VYHCDYKUINBCDM3Z34O4FMFS6Y.jpeg?auth=eaae6af16ece6934961b721ccec2478a95f1f859ceb1b94d482a879aea78b76c&width=1280&smart=true",
+      "publishedAt": "2026-12-07T10:10:00Z",
+      "lang": "en",
+      "source": {
+        "id": "016c9538dd6aa60fb4f29fca8674d6b7",
+        "name": "Mechanicsburg Patriot News ",
+        "url": "https://www.pennlive.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5c76b4f472cac82083df55e7eff3088d",
+      "title": "AIIMS Builds India's First Suicide Research Database With 1,200 Blood And 650 Brain Samples",
+      "description": "AIIMS Delhi's INDUS project is studying blood and brain samples alongside psychological histories to investigate the biological, genetic and social factors associated with suicide and strengthen future prevention efforts., Health, Times Now",
+      "content": "The question of suicide has always been a big and complicated one. How do some people deal with the thoughts better than others, while some attempt and others are able to go through with it. For some the overwhelming emotional distress becomes a big ... [3204 chars]",
+      "url": "https://www.timesnownews.com/health/aiims-builds-indias-first-suicide-research-database-with-1200-blood-and-650-brain-samples-article-156627723",
+      "image": "https://images.timesnownews.com/thumb/msid-156627908,thumbsize-1278127,width-1280,height-720,resizemode-75/156627908.jpg",
+      "publishedAt": "2026-12-07T08:37:25Z",
+      "lang": "en",
+      "source": {
+        "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+        "name": "Times Now",
+        "url": "https://www.timesnownews.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "00923770fb6828f27fbd312b2645c26f",
+      "title": "Cyber criminals leak stolen Woolworths customer details online following massive database hack",
+      "description": "Woolworths has issued a major update about its customer data breach, which could impact up to 10.3 million Australians.",
+      "content": "Supermarket giant Woolworths has confirmed shoppers’ worst fears that cybercriminals have gained unauthorised access to its customer data base.\nIn a grim update on Monday, Woolworths said a sample of this data had made its way online.\nA group of Russ... [2694 chars]",
+      "url": "https://www.perthnow.com.au/news/technology/cyber-criminals-leak-stolen-woolworths-customer-details-online-following-massive-database-hack-c-23262300",
+      "image": "https://images.perthnow.com.au/publication/C-23262300/7712a9963c4ad7878c973a9af041a21f125c12ca-16x9-x0y0w1280h720.jpg?imwidth=1200",
+      "publishedAt": "2026-12-07T02:06:56Z",
+      "lang": "en",
+      "source": {
+        "id": "7f6e8514e9d8f8376aaa9a7229861518",
+        "name": "PerthNow",
+        "url": "https://www.perthnow.com.au",
+        "country": "au"
+      }
+    }
+  ]
+}

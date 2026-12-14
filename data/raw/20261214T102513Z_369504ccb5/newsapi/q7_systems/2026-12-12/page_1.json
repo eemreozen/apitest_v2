@@ -1,0 +1,487 @@
+{
+  "status": "ok",
+  "totalResults": 37,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "dhdurgee",
+      "title": "eBook reader for a child",
+      "description": "While I am a very satisfied user of my PW4 I am less satisfied with Amazon and their recent attempts to lock down everything possible. I blocked updates long ago and have not missed anything in my reading experience. The last straw for me was when they stoppe…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=3ed17929e1cb61c703f2140ac825fb48&p=4628430#post4628430",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T21:53:21Z",
+      "content": "While I am a very satisfied user of my PW4 I am less satisfied with Amazon and their recent attempts to lock down everything possible. I blocked updates long ago and have not missed anything in my re… [+818 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "TYPE-2 Turns a €35 ESP32-S3 and Copper Tape Into a Seven-Voice Touch Synth",
+      "description": "Student builder Alexandre Esnard released the firmware, 3D casing files, and custom motherboard Gerbers, though grabbing the wrong ESP32 pinout will short the board.",
+      "url": "https://lockergnome.com/type-2-esp32-s3-copper-tape-seven-voice-touch-synth/",
+      "urlToImage": "https://lockergnome.com/_astro/type-2-esp32-s3-copper-tape-seven-voice-touch-synth.CRFXt2Az_S29G4.jpg",
+      "publishedAt": "2026-12-12T21:34:20Z",
+      "content": "TL;DR\r\nThe TYPE-2 is a 35 open-source touch-capacitive synthesizer running a scratch-built C++ DSP engine on an ESP32-S3 chip. It delivers seven-voice polyphony, tube overdrive, analog slop, and dire… [+5164 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Oluwaseun Bamisile",
+      "title": "Windows Memory Integrity protects your kernel, but it can slow your games down",
+      "description": "It could tank your FPS a bit, but you still might want to leave it on.",
+      "url": "https://www.makeuseof.com/windows-memory-integrity-protects-kernel-slow-games/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/07/windows-memory-integrity.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-12T21:30:16Z",
+      "content": "Memory Integrity has been a hot topic over the last couple of months. Also known as Hypervisor-Protected Code Integrity (HVCI), it was first introduced in Windows 10, appearing in the April 2018 upda… [+6785 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "sblantipodi",
+      "title": "Show HN: Luciferin, high-performance ambient lighting for PCs, TVs and consoles",
+      "description": "Real time video capture and processing software for desktop and embedded systems, designed to drive Glow Worm Luciferin firmware and deliver a fast, responsive Ambient Lighting Experience.  - sblan...",
+      "url": "https://github.com/sblantipodi/firefly_luciferin",
+      "urlToImage": "https://repository-images.githubusercontent.com/265508166/066d8a12-5e07-4485-8831-ded821783b66",
+      "publishedAt": "2026-12-12T21:20:04Z",
+      "content": "Bring your games, movies, and shows beyond the screen.\r\nLuciferin fills your walls with the colors on screen, turning every scene into immersive ambient lighting. Capture your PC directly or connect … [+8229 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mlq.ai"
+      },
+      "author": "MLQ.ai Newsroom",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "description": "Security researcher Xusheng Li of Vector 35 used an AI agent to scan 814 public monitor firmware images across 303 models, extracting 12 HDCP 2.x private keys and programming an AMD/Xilinx FPGA board from scratch to decrypt protected 4K HDMI video including N…",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "urlToImage": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "content": "A security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other… [+725 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Modders Stuffed 277 Open-Source Firmware Builds, Including Doom and a Fart Machine, Into the £50-60 M-Vave FM-1 Synth",
+      "description": "Instead of locking down its budget handheld instrument with legal threats, the manufacturer backed hobbyists who flash custom bootloaders over USB, though sloppy AI-written builds can still brick the wrong hardware revision.",
+      "url": "https://lockergnome.com/m-vave-fm-1-pocket-synth-open-source-firmware-doom/",
+      "urlToImage": "https://lockergnome.com/_astro/m-vave-fm-1-pocket-synth-open-source-firmware-doom.DK_-kkjx_Z1VmKcw.jpg",
+      "publishedAt": "2026-12-12T21:14:02Z",
+      "content": "TL;DR\r\nHardware tinkerers cracked open the M-Vave FM-1, a pocket Yamaha DX7-inspired synthesizer with 27 silicone keys and a few kilobytes of memory, and turned it into a browser-flashable playground… [+4876 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Cheip OS Turns an Old Lumia 735 Into a Rust-Powered Linux Phone That Still Can't Make Calls",
+      "description": "Cheip Studio built a browser-installed operating system for 1 GB handsets that preserves Windows 10 Mobile dual-boot, though missing modem and camera drivers keep it off cellular networks for now.",
+      "url": "https://lockergnome.com/cheip-os-lumia-735-rust-linux-phone-no-calls/",
+      "urlToImage": "https://lockergnome.com/_astro/cheip-os-lumia-735-rust-linux-phone-no-calls.DmeXqJD5_Z266Pmb.jpg",
+      "publishedAt": "2026-12-12T20:23:07Z",
+      "content": "TL;DR\r\nCheip OS breathes life into retired hardware like the Lumia 735 using a GPU-rendered Rust interface atop mainline Linux and postmarketOS. You flash it over USB from Chrome or Edge, run Android… [+4431 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "rosshettel",
+      "title": "Inkpad 3 Color performance improvements",
+      "description": "My Inkpad Color 3 takes a very long time to be responsve from a cold boot, and it's a little frustrating\n\nDid some investigative digging and had Claude decompile the firmware to understand why - turns out the Home screen app calls for a ton of renders it does…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=5409ae2f3ceedbbff5f4f5e4e62b82f7&p=4628404#post4628404",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T20:04:36Z",
+      "content": "My Inkpad Color 3 takes a very long time to be responsve from a cold boot, and it's a little frustratingDid some investigative digging and had Claude decompile the firmware to understand why - turns … [+807 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Viktor Krapivin Crammed a 28 KB Bootloader Into a Font So an iPod Nano 5G Boots Rockbox Solo",
+      "description": "Flipping one cached verification flag in the private NAND partition lets a fifth-generation iPod nano wake straight into open-source firmware with no computer or button combo.",
+      "url": "https://lockergnome.com/ipod-nano-5g-rockbox-bootloader-inside-font/",
+      "urlToImage": "https://lockergnome.com/_astro/ipod-nano-5g-rockbox-bootloader-inside-font.BqTdT4c3_Z1e2HHg.jpg",
+      "publishedAt": "2026-12-12T19:57:08Z",
+      "content": "TL;DR\r\nViktor Krapivin built an untethered Rockbox boot chain for the iPod nano 5G by forging a device-signed private record that makes Apples normal bootloader trust a rigged font carrying a sub-28 … [+5783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'sched-urgent-2026-12-12' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=368c8aaaef5e76664339c54d364cd65e0a1970b0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:54:03Z",
+      "content": "Pull scheduler fixes from Ingo Molnar:\n\n - Fix PELT tracking bug on delayed wakeup (Chuyi Zhou)\n\n - Fix LLC scheduling performance regression by expanding\n SIS_UTIL scan depth for small LLC systems (… [+548 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'perf-urgent-2026-12-12' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b2b9d9a90507470ef5de629a96f9ec625c7c606a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:50:54Z",
+      "content": "Pull perf events fixes from Ingo Molnar:\n\n - Add missing read memory barrier in prepare_uprobe()\n (Masami Hiramatsu)\n\n - Skip remove_breakpoint() if UPROBE_COPY_INSN is not set\n (Masami Hiramatsu)\n\n … [+907 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "description": "Welcome to Kernel Panic, a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security. To receive this newsletter in your inbox each week, sign up here.\nWhen Jen Easterly was leaving her post in January 202…",
+      "url": "https://biztoc.com/x/1558f67a46294cef",
+      "urlToImage": "https://cdn.biztoc.com/1558f67a46294cef_s.webp",
+      "publishedAt": "2026-12-12T16:49:14Z",
+      "content": "Welcome to Kernel Panic, a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security. To receive this newsletter in your inbox each week, sign up… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Omar Sohail",
+      "title": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity",
+      "description": "An uncensored version of Qwen4-35B-A3B became a useful local LLM for the practical troubleshooting of soft-bricked smartphones, as one owner of a 12-year-old HTC One M8 who couldn’t get the device to work since 2015 successfully revived the classic former And…",
+      "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/HTC-One-M8-3.jpg",
+      "publishedAt": "2026-12-12T16:38:47Z",
+      "content": "An uncensored version of Qwen4-35B-A3B became a useful local LLM for the practical troubleshooting of soft-bricked smartphones, as one owner of a 12-year-old HTC One M8 who couldnt get the device to … [+2503 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity - Wccftech",
+      "description": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity  Wccftech",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMifkFVX3lxTE9HTzdoNkJEVEtzbWI1Z1N1Q2RWN2FXSjB0c3lRbFFLblMzXzI3UmUwR1Nsb1VkTXJLblNyQkZWY25mUU95T0JnVFlrdVBWWF9OS3A4WE1jd2lYZWNuUHBWRk9QZEFYbjdMeXZHSjNQc3NpMGNub2I2Z3BERzVqQdIBgwFBVV95cUxOU3FvVzl3dkFodUhySG1WNGRZTHFhSVdlbGVxTVJuQ0NFalBwZV9sRnFqdlppMUVMLXZ4enZwamhmMHlHMGlKU3VFakxkUnlRd0ZXMWo5ME9zOThpblNhdkZaT0Z3SEYzNndFV0E2UklUSmRpamZ0bnVIU1NqaHlvTUprMA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCGF5SDnwewjWis6_7MeWMkLAHiPkVHbbVAzBntW-TD6u1yEIi-nqhokprDaz5CT4dvy0P0hvVb8itjGz7jG7h4VpigbW5a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:38:47Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'locking-urgent-2026-12-12' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=017ef5d393833a8c12d45881a114330320984c28",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:35:35Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Draftable Desktop 26.12.0",
+      "description": "Description: Document Comparison Software for Desktop. Compare PDF, Word, PowerPoint & Excel documents side by side on your computer. Comparisons don't use the internet and your documents never leave your computer. For secure collaboration, export the compari…",
+      "url": "https://post.rlsbb.cc/draftable-desktop-26-12-0/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:10:55Z",
+      "content": "Description: Document Comparison Software for Desktop. Compare PDF, Word, PowerPoint &amp; Excel documents side by side on your computer. Comparisons don't use the internet and your documents never l… [+2621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "4DDiG Partition Manager 4.5.3.3",
+      "description": "Description: An All-in-One Disk Partition Manager. One-click migrate Windows OS to SSD without reinstalling system. Effectively clone your entire hard drive to backup your data or upgrade to a larger hard drive without data loss. Simply create WinPE bootable …",
+      "url": "https://post.rlsbb.cc/4ddig-partition-manager-4-5-3-3/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:08:42Z",
+      "content": "Description: An All-in-One Disk Partition Manager. One-click migrate Windows OS to SSD without reinstalling system. Effectively clone your entire hard drive to backup your data or upgrade to a larger… [+2638 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "PassFab 4EasyPartition 4.5.3.3",
+      "description": "Description: The most secure and professional system migration and all-in-one partition management tool. Quickly and safely migrate your Windows system to other hard disk or PC. 1-click to move to a new high-speed SSD, make your Windows boot faster. Convert M…",
+      "url": "https://post.rlsbb.cc/passfab-4easypartition-4-5-3-3/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T16:08:16Z",
+      "content": "Description: The most secure and professional system migration and all-in-one partition management tool. Quickly and safely migrate your Windows system to other hard disk or PC. 1-click to move to a … [+3467 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "eidonlabs",
+      "title": "Show HN: Erdős #7 exclusion frontier reproduced in Lean, kernel-checked",
+      "description": "Article URL: https://github.com/EidonLabsInc/proof-lab\nComments URL: https://news.ycombinator.com/item?id=50866344\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/EidonLabsInc/proof-lab",
+      "urlToImage": "https://repository-images.githubusercontent.com/1474385066/65b6f0bf-029b-4d6c-91ec-5864e5f8978d",
+      "publishedAt": "2026-12-12T15:27:51Z",
+      "content": "Formal verification at Eidon Labs Inc. The model proposes. The proof checker decides.\r\nThis repository is the public home of our proof lab's first hunt: Erds Problem #7, the Erds Selfridge odd coveri… [+3305 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "First Look: Behringer AQ64L – 64-Pad Clip Launch Grid With Custom Firmware Support",
+      "description": "Behringer offers a closer look at the AQ64L, an 8×8 RGB clip-launch controller with Ableton Live and FL Studio scripts, plus a developer kit for custom firmware.… Read More First Look: Behringer AQ64L – 64-Pad Clip Launch Grid With Custom Firmware Support",
+      "url": "https://www.synthtopia.com/content/2026/12/12/first-look-behringer-aq64l-64-pad-clip-launch-grid-with-custom-firmware-support/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/11/behringer-aq64l-midi-controller.png",
+      "publishedAt": "2026-12-12T14:41:51Z",
+      "content": "Behringer has published a new video showing the AQ64L, its 8×8 RGB grid controller for launching audio clips and triggering MIDI events in a DAW. The unit pairs 64 illuminated pads with 16 RGB functi… [+1388 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Inside the self-driving labs racing to discover new materials",
+      "description": "More companies and academic facilities are combining robotics with AI to create platforms that plan multiple experiments before executing them.",
+      "url": "https://biztoc.com/x/f845b189d435eaf3",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-12T14:29:30Z",
+      "content": "More companies and academic facilities are combining robotics with AI to create platforms that plan multiple experiments before executing them.\r\nThis story appeared on washingtonpost.com, 2026-12-12 … [+8 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Madhu Rasala",
+      "title": "EDUBOT AI learning platform introduced at Nidamanoor Model School",
+      "description": "EDUBOT AI learning platform launched at Telangana Model School, Nidamanoor, offering AI, robotics and analytics-based lessons, offline access and teacher support.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/edubot-ai-learning-platform-introduced-at-nidamanoor-model-school/articleshow/136682579.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136682578/136682578.jpg",
+      "publishedAt": "2026-12-12T14:03:12Z",
+      "content": "Hyderabad: Students of Telangana Model School, Nidamanoor, in Nalgonda district, gained access to the EDUBOT AI Learning Platform on Thursday through an initiative by NavanTara AI Learning Foundation… [+1826 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": null,
+      "title": "HP OmniBook 3: 16\" FHD+ IPS, Intel Core Ultra 7 355, 16GB DDR5, 1TB SSD w/ 2-Year HP Care Pack with Accidental Damage Protection $799.99",
+      "description": "Detailed Specifications:[list][*]Operating System: Windows 11 Home (Copilot+ PC)[*]Processor: Intel Core Ultra 7 355 (49 TOPS NPU)[*]Processor Speed: 1.7 GHz base, up to 4.7 GHz boost[*]CPU Cores /...",
+      "url": "https://slickdeals.net/f/20520966-hp-omnibook-3-16-fhd-ips-intel-core-ultra-7-355-16gb-ddr5-1tb-ssd-w-2-year-hp-care-pack-with-accidental-damage-protection-799-99",
+      "urlToImage": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/22904130.thumb",
+      "publishedAt": "2026-12-12T13:50:57Z",
+      "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor… [+26 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "description": "Rob Cochran, the CEO of Fauna Robotics, tells one of his Sprout humanoid robots to fetch him a Red Bull from a lineup of three drinks sitting on a table.\nThe 3.5-foot-tall, 50-pound robot walks nimbly across the room and reaches with its grippers for a can of…",
+      "url": "https://biztoc.com/x/9ed59435c2958c85",
+      "urlToImage": "https://cdn.biztoc.com/9ed59435c2958c85_s.webp",
+      "publishedAt": "2026-12-12T13:05:01Z",
+      "content": "Rob Cochran, the CEO of Fauna Robotics, tells one of his Sprout humanoid robots to fetch him a Red Bull from a lineup of three drinks sitting on a table.The 3.5-foot-tall, 50-pound robot walks nimbly… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Annie Palmer",
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "description": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1200&h=675",
+      "publishedAt": "2026-12-12T13:00:01Z",
+      "content": "Rob Cochran, the CEO of Fauna Robotics, tells one of his Sprout humanoid robots to fetch him a Red Bull from a lineup of three drinks sitting on a table. \r\nThe 3.5-foot-tall, 50-pound robot walks nim… [+4412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "Shane Downing",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "description": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+      "publishedAt": "2026-12-12T12:35:00Z",
+      "content": "HDCP 2.x, the copy protection on HDMI links, has been cracked with private keys extracted from Samsung, LG, and Asus monitor firmware, as detailed in a post by Xusheng Li on the Binary Ninja blog. Th… [+6920 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New Atlas"
+      },
+      "author": "Abhimanyu Ghoshal",
+      "title": "Robotic pitstop cleans out busy driverless taxis between rides",
+      "description": "Robotaxis need more than just the tech for safe autonomous driving. As the number of them on the road increases, so too does the need to maintain them on the daily. That's where a Redwood City-based startup believes it's found a productivity bottleneck – and …",
+      "url": "https://newatlas.com/transport/robotic-pitstop-cleans-robotaxis-aseon-labs-pods/",
+      "urlToImage": "https://assets.newatlas.com/dims4/default/8e28c64/2147483647/strip/true/crop/1200x630+0+85/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F96%2F3c%2F86c9174142d6bb1fc8c92991b05a%2Faseon-labs-pods-are-designed-to-inspect-clean-and-charge-robotaxis-all-in-a-single-box.jpg&na.image_optimisation=0",
+      "publishedAt": "2026-12-12T12:03:00Z",
+      "content": "Robotaxis need more than just the tech for safe autonomous driving. As the number of them on the road increases, so too does the need to maintain them on the daily. That's where a Redwood City-based … [+2854 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "43rumors.com"
+      },
+      "author": "Andre Mobile",
+      "title": "One article to rule them all, here are all the OM hacking",
+      "description": "There are now so many vibe coding projects that it’s time to make a roundup: OM System and Olympus Olympus PEN E-P7 — Caduceus · Phocean E-P7 · db firmware Firmware 1.1. The Caduceus developer tested v0.35 beta, released 23 November, on an E-P7. Release notes…",
+      "url": "https://www.43rumors.com/one-article-to-rule-them-all-here-are-all-the-om-hacking/",
+      "urlToImage": "https://www.43rumors.com/wp-content/uploads/2026/11/OM-hacks.png",
+      "publishedAt": "2026-12-12T11:58:44Z",
+      "content": "OM System and Olympus\r\nFirmware 1.1. The Caduceus developer tested v0.35 beta, released 23 November, on an E-P7. Release notes\r\n Video recording featuresHidden 8-bit log curve and a separately editab… [+15272 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "Meinuels",
+      "title": "Need internal SD card image (.img) for PocketBook 614W (sun5i, 4GB)",
+      "description": "I'm trying to revive my PocketBook 614W (Basic 2 / Wi-Fi) that froze overnight during a firmware update after a\n few years of inactivity. \n \n I inspected the original 4GB internal microSD card on Linux and found it has bad sectors starting around 431 MB\n (I/O…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=f45e469e736174016ee24cffe2a5aeda&p=4628312#post4628312",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T11:38:39Z",
+      "content": "I'm trying to revive my PocketBook 614W (Basic 2 / Wi-Fi) that froze overnight during a firmware update after afew years of inactivity. I inspected the original 4GB internal microSD card on Linux and… [+706 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ozbargain.com.au"
+      },
+      "author": "Hiphopopotamus",
+      "title": "[eBook] Free - Linux for Beginners, Shell Scripting, Python Programming for Beginners + More by Jason Cannon @ Amazon AU & US",
+      "description": "eBook AU link US link Linux for Beginners: An Introduction to the Linux Operating System and Command Line AU US Shell Scripting: How to Automate Command Line Tasks Using Bash …",
+      "url": "https://www.ozbargain.com.au/node/988649",
+      "urlToImage": "https://files.ozbargain.com.au/n/49/988649l.jpg?h=d00785d2",
+      "publishedAt": "2026-12-12T09:36:46Z",
+      "content": "All trademarks are owned by their respective owners.OzBargain is an independent community website which has no association with nor endorsement by the respective trademark owners.\r\nCopyright © 2006-2… [+32 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "SwitchBot Dashboard Hack Opens It to Open Firmware - Technology Org",
+      "description": "SwitchBot Dashboard Hack Opens It to Open Firmware  Technology Org",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlMzdDgxYUtlS1N4Vm1RTmlMRnN1WDJrUmk5ekhKSEx6WjRJVkZtYVpuS0tYWDZDWnE4VlhmZXVZcURLNmYzOWJwUXVzSm5yZXItakNubWtFSDNMZW03bmYyYl9RUFhmbXE1dGt0U1Z0TGdJUHFyTGsyUk5HSGgxdzB4VG82RVdvMklTMmg1UGFGX1NkNV9zamx2Yw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDXRcAbLB57-lxUlxLz1le4Z6UFgAOI8csKjw9QMM23jKLMUT9l5PpkedGrUiklXVgw3FpzXDU_5irrkD_p2mIDXSqdhE-k",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T08:53:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Iphonejd.com"
+      },
+      "author": "Jeff Richardson",
+      "title": "Podcast episode 272: Bucolic Blue Bliss, Mooseface Magic ⌚️ and the Cutest Little Apple TV Village ",
+      "description": "Brett Burney and I begin our last podcast episode of 2026 by discussing some interesting stories about Charles O’Rear and his Bliss photograph. Next, we discuss some of the operating system changes that we expect to be coming in just a few days. We also discu…",
+      "url": "https://www.iphonejd.com/iphone_jd/2026/12/podcast-272.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T07:15:30Z",
+      "content": "Brett Burney and I begin our last podcast episode of 2026 by discussing some interesting stories about Charles ORear and his Bliss photograph. Next, we discuss some of the operating system changes th… [+586 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
+      "description": "Posted by Mohammed al-Ramadany on Dec 11Hi,\n\nA note on topicality first: mt_wifi is MediaTek's proprietary Wi-Fi\naccess point driver, not open source software. I'm posting here\nbecause it ships in the stock firmware of many routers that people on\nthis list ru…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1132",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-12T06:50:16Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Mohammed al-Ramadany &lt;me () subjective work&gt;Date: Sat, 12 Dec 2026 09:22:04 +0300\r\nHi,\r\nA note on topicality first: mt_wifi is MediaTek's proprietary Wi-Fi… [+4468 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Scarlett Yu",
+      "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
+      "description": "The humanoid robotics industry is moving beyond technology demonstrations and proof-of-concept (POC) trials toward actual commercial deployment.",
+      "url": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261211PD213_files/2_b.jpg",
+      "publishedAt": "2026-12-12T06:16:42Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "Report: Ex-UK Football GM Pat Biondo put on leave before exit",
+      "description": "Open records obtained by the Kentucky Kernel reveal Biondo was placed on leave over a student-athlete agreement.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3dc3f86a-e56b-48bd-ac7d-30ba059bbeec",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T04:41:22Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nikonrumors.com"
+      },
+      "author": "NR] admin",
+      "title": "New DxO holiday sale is bringing back Black Friday prices: up to 50% off all software & gift card options (use code RUMORS)",
+      "description": "DxO just launched its Holiday Season 2026 sale, bringing back Black Friday pricing across its entire software lineup. From December 11, 2026, through January 3, 2027, you can save up to 50% on new licenses and eligible upgrades for macOS and Windows. Holiday …",
+      "url": "https://nikonrumors.com/2026/12/11/new-dxo-holiday-sale-is-bringing-back-black-friday-prices-up-to-50-off-all-software-gift-card-options-use-code-rumors.aspx/",
+      "urlToImage": "https://nikonrumors.com/wp-content/uploads/2026/12/new-DxO-holiday-sale-coupon-code-3.png",
+      "publishedAt": "2026-12-12T02:15:45Z",
+      "content": "DxO just launched its Holiday Season 2026 sale, bringing back Black Friday pricing across its entire software lineup. From December 11, 2026, through January 3, 2027, you can save up to 50% on new li… [+2910 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fstoppers"
+      },
+      "author": "Alex Cooke",
+      "title": "An Open-Source Hack Adds ProRes, 6K CinemaScope, and 100p Open Gate to the Lumix S9",
+      "description": "An open-source project posted to GitHub this week patches the Panasonic Lumix S9's firmware while the camera is running, adding Apple ProRes 422 and ProRes 422 HQ recording along with widescreen and open gate modes that aren't in the stock menu. The changes l…",
+      "url": "https://fstoppers.com/gear/open-source-hack-adds-prores-6k-cinemascope-and-100p-open-gate-lumix-s9-905913",
+      "urlToImage": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/lumix-s9-lead.jpg.webp?itok=b4I6mhMi",
+      "publishedAt": "2026-12-12T01:49:34Z",
+      "content": "An open-source project posted to GitHub this week patches the Panasonic Lumix S9's firmware while the camera is running, adding Apple ProRes 422 and ProRes 422 HQ recording along with widescreen and … [+5264 chars]"
+    }
+  ]
+}

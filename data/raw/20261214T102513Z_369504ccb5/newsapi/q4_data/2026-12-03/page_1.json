@@ -1,0 +1,669 @@
+{
+  "status": "ok",
+  "totalResults": 51,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Nvidia’s Desktop Chips Become China’s Fallback for AI Training",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/53a1fe50961b1810",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-03T22:34:49Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+157 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": null,
+      "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
+      "description": "Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST \nDescription: \nWe identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read …",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-209-aws/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T22:14:57Z",
+      "content": "Bulletin ID: 2026-209-AWSScope: AWSContent Type: Important (requires attention)Publication Date: 12/03/2026 12:00 PM PST\r\nDescription:\r\nKiro Crew is an open-source local agent orchestration layer for… [+1454 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Libsyn.com"
+      },
+      "author": null,
+      "title": "Theoretically We Are All Safe (or in Danger) - PSW #955",
+      "description": "In the security news: <ul> <li>Vulnerability database challenges</li> <li>Apache’s memory race</li> <li>AI agents face the sandbox test</li> <li>NFS 2 root</li> <li>ARTEX gets hacked back</li> <li>PXE ICMP RCE details</li> <li>Backdoored LoRA models</li> <li>…",
+      "url": "https://sites.libsyn.com/18678/theoretically-we-are-all-safe-or-in-danger-psw-955",
+      "urlToImage": "http://assets.libsyn.com/content/209595724?height=250&width=250&overlay=true",
+      "publishedAt": "2026-12-03T22:00:00Z",
+      "content": "Welcome to the Security Weekly Podcast Network, your all-in-one source for the latest in cybersecurity! This feed features a diverse lineup of shows, including Application Security Weekly, Business S… [+454 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Researchbuzz.me"
+      },
+      "author": "Tara Calishain",
+      "title": "Cited by AGI, Martin Luther, Edinburgh Cultural Heritage, More: Thursday Afternoon ResearchBuzz, December 3, 2026",
+      "description": "NEW RESOURCES Hungarian Research Network: AI Gives Mathematicians Their Due. \"Artificial intelligence is no longer simply drawing on mathematicians’ past work: it is now sharing the credit with them, and Hungarian researchers are receiving a substantial share…",
+      "url": "https://researchbuzz.me/2026/12/03/cited-by-agi-martin-luther-edinburgh-cultural-heritage-more-thursday-afternoon-researchbuzz-december-3-2026/",
+      "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+      "publishedAt": "2026-12-03T20:02:05Z",
+      "content": "NEW RESOURCES \r\nHungarian Research Network: AI Gives Mathematicians Their Due. “Artificial intelligence is no longer simply drawing on mathematicians past work: it is now sharing the credit with them… [+5246 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "vsunderland",
+      "title": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have",
+      "description": "Hi, I'm Victor one of the co-founders of Contrast.Our team built Lakeserve and open-source analytical database for open table foramts because we kept seeing that realtime (sub-second) analytics options required moving a secondary copy of the data custom forma…",
+      "url": "https://github.com/contrastdata/lakeserve",
+      "urlToImage": "https://opengraph.githubassets.com/94a7dc7c66adb9b636caad1ab76e2e03557897b6b5439a03bd58bd4c72d7c89c/contrastdata/lakeserve",
+      "publishedAt": "2026-12-03T19:32:49Z",
+      "content": "Realtime analytics on Apache Iceberg, compatible with Apache Spark Connect. Written in Rust.\r\nStatus: preview. See status.\r\nBenchmarks ·\r\n Quickstart ·\r\n Documentation ·\r\n Deploying ·\r\n Continuous in… [+5103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Roundtable.io"
+      },
+      "author": "Brad Schultz",
+      "title": "How Does Iowa Football's 2027 Class Compare To Rest Of Big Ten?",
+      "description": "After analyzing the major recruiting databases, here is the answer.",
+      "url": "https://roundtable.io/sports/ncaa/iowa/football/how-does-iowa-footballs-2027-class-compare-to-rest-of-big-ten",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/e7a88f293e05b3bbf39f43c9776206e09491cfcb87eb033ee7830372f47e78e3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_iowa_355%2Fb3c11c0b77f2ffdc3db86e50c521adbb.jpg",
+      "publishedAt": "2026-12-03T19:16:36Z",
+      "content": "Kirk Ferentz on how his team could stack up in the CFP.\r\nThere's a lot going on inside Iowa football's Hansen Football Performance Center.\r\nKirk Ferentz and his Hawkeyes are right on the doorstep of … [+3435 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+      "description": "AWS is previewing Aurora PostgreSQL features that give AI coding agents isolated databases for testing and replicate operational data into Apache Iceberg tables for analytics.\nAmong them is Aurora PostgreSQL, for which AWS is previewing the ability to create …",
+      "url": "https://biztoc.com/x/e5309c244ea1bc54",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-03T19:12:49Z",
+      "content": "AWS is previewing Aurora PostgreSQL features that give AI coding agents isolated databases for testing and replicate operational data into Apache Iceberg tables for analytics.Among them is Aurora Pos… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kelly Knight",
+      "title": "Supabase rebuilds its backend for agent-native governance",
+      "description": "AI agents and nontechnical employees are now building software, and the backends behind that software are struggling to keep up. At Supabase Inc., creating a database now happens at machine speed, which makes agent-native governance a security priority. Emplo…",
+      "url": "https://siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Kris-Talajic-head-of-sales-AMER-of-Supabase-Inc.-and-Harold-Gimenez-vice-president-of-product-and-technology-of-Supabase-AWS-re-Invent-2026.jpg",
+      "publishedAt": "2026-12-03T18:41:31Z",
+      "content": "AI agents and nontechnical employees are now building software, and the backends behind that software are struggling to keep up. At Supabase Inc., creating a database now happens at machine speed, wh… [+4365 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "johnsonkuan",
+      "title": "Show HN: Chowder: an open-source AI-native SQL engine for multimodal data",
+      "description": "Article URL: https://github.com/chowderai/chowder\nComments URL: https://news.ycombinator.com/item?id=50749322\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/chowderai/chowder",
+      "urlToImage": "https://opengraph.githubassets.com/72028451b9090c99376a691574ff33c0c2fa5b14f5245ca52ee49916a9af05e6/chowderai/chowder",
+      "publishedAt": "2026-12-03T17:30:21Z",
+      "content": "Chowder is an AI-native SQL engine for multimodal data analytics.\r\nRun SQL on documents, text, images, video, audio, and more. AI inference is part of the query plan.\r\nInstall Chowder with uv on macO… [+6899 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fast Company"
+      },
+      "author": "Yasmin Gagne",
+      "title": "Victoria’s Secret’s third quarter earnings show that CEO Hillary Super’s turnaround strategy is working",
+      "description": "Victoria’s Secret CEO Hillary Super has been supercharging all parts of the business lately: revamping core products, refreshing its marketing, and revitalizing its iconic fashion show. As I wrote in a new feature on Super’s turnaround plan, it appears to be …",
+      "url": "https://www.fastcompany.com/91652098/victorias-secrets-third-quarter-earnings",
+      "urlToImage": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-2-91652098-vs-3rd-q-earnings.jpg",
+      "publishedAt": "2026-12-03T17:30:00Z",
+      "content": "Victoria’s Secret CEO Hillary Super has been supercharging all parts of the business lately: revamping core products, refreshing its marketing, and revitalizing its iconic fashion show. As I wrote in… [+4585 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Chris Eubank, Justin Talbot, Chen Wang, Michael Zhang, Can Efeoglu",
+      "title": "Beyond the semantic model: composable metrics for AI agents",
+      "description": "* AI agents increasingly need to answer questions across independently governed business metrics, without data modelers having to anticipate every combination of metrics, dimensions, and filters in advance.\r\n* We're introducing two new capabilities in Unity C…",
+      "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+      "urlToImage": "https://www.databricks.com/sites/default/files/blog_images/beyond-the-semantic-model-composable-metrics-for-blog-img-og.png",
+      "publishedAt": "2026-12-03T17:21:08Z",
+      "content": "Traditional semantic models bring together the tables, relationships, and metrics needed to answer a set of business questions. This approach has worked well for BI, where the scope of analysis is of… [+20258 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Casey Meyer",
+      "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+      "description": "* OpenAlex, the free and open catalog of the world's research, moved its entire data pipeline from Postgres and Python scripts to Databricks.\r\n* Improving a big slice of the catalog used to take five to seven days on the old pipeline, and fixes took weeks to …",
+      "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+      "urlToImage": "https://www.databricks.com/sites/default/files/blog_images/how-openalex-went-from-week-long-batches-blog-img-og.png",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "OpenAlex is a non-profit that develops a free and open catalog of the world's research. It describes 445 million research works: articles, books, datasets and other scholarly outputs. These link to 9… [+11362 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Alpine Linux 3.25 Modernizes Its Lightweight Foundation With Kernel 7.3 and PostgreSQL 19",
+      "description": "by George Whittaker\r\n\n \n Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Released on December 3, 2026, the first v…",
+      "url": "https://www.linuxjournal.com/content/alpine-linux-325-modernizes-its-lightweight-foundation-kernel-73-and-postgresql-19",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Releas… [+50645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vyruss.org"
+      },
+      "author": "Jimmy Angelakos",
+      "title": "Jimmy Angelakos: ColdFront in London: PostgreSQL Meetup & Iceberg Europe Community Meetup",
+      "description": "As we're gearing up for the inaugural 1.0.0 release of pgEdge ColdFront, this is a good moment to show what it does. ColdFront transparently tiers PostgreSQL data to Apache Iceberg: your recent rows stay in Postgres, older rows move automatically to low-cost …",
+      "url": "https://vyruss.org/blog/coldfront-in-london-postgresql-meetup-iceberg-europe-community-meetup.html",
+      "urlToImage": "https://vyruss.org/blog/images/london2026_coldfront_hero.jpg",
+      "publishedAt": "2026-12-03T16:22:00Z",
+      "content": "ColdFront in London: PostgreSQL Meetup &amp; Iceberg Europe Community Meetup\r\nAs we're gearing up for the inaugural 1.0.0 release of pgEdge ColdFront, this is a good moment to show what it does. Cold… [+6169 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Apache OFBiz: CVE Announcements",
+      "description": "Posted by Jacopo Cappellato on Dec 03Multiple security vulnerabilities have been identified in Apache OFBiz.\n\n========================================\nAffected versions: Versions prior to 24.09.09.\n\nMitigation:\nUsers are advised to upgrade to Apache OFBiz 24.…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1002",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-03T16:16:15Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Jacopo Cappellato &lt;jacopoc () apache org&gt;Date: Thu, 3 Dec 2026 17:03:15 +0100\r\nMultiple security vulnerabilities have been identified in Apache OFBiz.\r\n===… [+4521 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "crediblejhj",
+      "title": "Show HN: I made a vector database that runs on an ESP32",
+      "description": "Livero is a small database engine which can store and search vector data in constrained environments like microcontroller and mobile devices. - beginner-jhj/livero",
+      "url": "https://github.com/beginner-jhj/livero",
+      "urlToImage": "https://opengraph.githubassets.com/08507493c0f9cdc63a95d1cc752ff225eb04b27395277ed75ee78dcdaf3ddfc7/beginner-jhj/livero",
+      "publishedAt": "2026-12-03T15:25:39Z",
+      "content": "English | \r\n<ul><li>Livero is a small database engine which can store and search vector data in constrained environments like microcontroller and mobile devices.\r\n</li><li>Runs on an ESP32-S3 board (… [+8319 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Despite Turmoil in AI Bonds & Stocks, Near-Exponential AI Spending Growth Continues",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/444791fb86627220",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-03T15:25:35Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Dungeon Shooter Maker by FlyCat",
+      "description": "The ultimate twin-stick dungeon shooter maker for Unity 6! Build guns, bullet-pattern bosses, rooms and floors in 20+ editors, no code. A complete playable roguelite included.<ul><li> Version: 1.0.0</li><li>✅ Verified Editor: Unity 6000.0.47f1 (Windows). Cl…",
+      "url": "https://assetstore.unity.com/packages/tools/game-toolkits/dungeon-shooter-maker-432914",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/c108969d-0d56-4cb7-b6b6-4693ca3f3991.jpg",
+      "publishedAt": "2026-12-03T14:13:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Andreas Jakobi",
+      "title": "LG B7 OLED 2027 leaks hint at efficient 2-layer panel",
+      "description": "Early listings in Asian energy certification databases reveal key efficiency upgrades for LG's upcoming 2027 entry-level OLED TV. Substantial power reductions on larger screen sizes point toward a new, lower-cost panel architecture ahead of CES 2027.",
+      "url": "https://www.notebookcheck.net/LG-B7-OLED-2027-leaks-hint-at-efficient-2-layer-panel.1467057.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/LG-OLED-B6-2026.jpg",
+      "publishedAt": "2026-12-03T14:03:00Z",
+      "content": "LG's upcoming 2027 entry-level television, the LG B7, has surfaced in regulatory energy databases in Hong Kong and Singapore. The listed power figures point to a notable hardware shift for the budget… [+1579 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Byte Bots - Complete Puzzle Game Template by UDEV Corp",
+      "description": "Picture colour-sort puzzle template: tap a box of nanobots, send them into the board and let them carry away every cube of their colour until the picture is cleared.<ul><li>Unity version: 6000.3.6f1</li><li>Current version: 1.0.0</li><li>Platforms: Android, i…",
+      "url": "https://assetstore.unity.com/packages/templates/packs/byte-bots-complete-puzzle-game-template-429000",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/b0b4f4bd-bedc-4d9e-91fc-015c24f040a9.jpg",
+      "publishedAt": "2026-12-03T14:01:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Madison Rose Catalano",
+      "title": "Tendon morphology in manual wheelchair users: A scoping review",
+      "description": "Tendons in the upper extremities are chronically loaded with manual wheelchair use, whereas tendons in the lower extremity are not. This scoping review aimed to characterize the extent and types of evidence on tendon morphology among manual wheelchair users. …",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364175",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364175.g003&size=inline",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "content": "Introduction\r\nIndividuals who use a manual wheelchair impose increased demand on their upper extremities for mobility and activities of daily living. This can contribute to a heightened level of shou… [+37423 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Ariel Yuhan Ong, Su-Hsun Liu, Louis Leslie, Siegfried K. Wagner, Steffen E. Petersen, Eduard Shantsila, Ines Lains, Nay Aung, Won Young Moon, Vijay Joshi, Negin Sanadgol, Chun Yin Benjamin Tsang, Pearse A. Keane, Praveer Singh, Riaz Qureshi, Tianjing Li, Kuang Hu",
+      "title": "Oculomics for cardiovascular risk prediction: Protocol for a living systematic review",
+      "description": "Background Cardiovascular disease (CVD) remains the leading cause of mortality worldwide. Accurate risk estimation is essential to avoid both unnecessary interventions and missed opportunities for prevention. However, widely used clinical risk prediction tool…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364202",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "content": "Citation: Ong AY, Liu S-H, Leslie L, Wagner SK, Petersen SE, Shantsila E, et al. (2026) Oculomics for cardiovascular risk prediction: Protocol for a living systematic review. PLoS One 21(12):\r\n e0364… [+29391 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Sergio Consoli, Lorenzo Bertolini Agnoletto, Nicolas Stefanovitch, Indaco Biazzo, Luigi Spagnolo, Laura Espinosa, Nikolaos I. Stilianakis",
+      "title": "Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches",
+      "description": "Accurate and timely extraction of epidemiological information from unstructured outbreak reports is critical for effective public health surveillance and response. Advances in generative artificial intelligence (AI), particularly large language models (LLMs),…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364093",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364093.g004&size=inline",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "content": "Introduction\r\nIn an era where the volume of real-time information continues to increase, it is essential for critical applications such as public health surveillance and epidemic intelligence to desi… [+77616 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Dong-Won Kang, Alison Chetlen, Shouhao Zhou, Li Wang, Douglas Leslie, Chan Shen",
+      "title": "Association between dense breast legislation and psychological distress among women undergoing screening mammography in the United States",
+      "description": "Background With growing adoption of dense breast legislation across the United States, real-world evidence on its impact on psychological distress remains limited. We examined the association between dense breast legislation and psychological distress using a…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363339",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363339.g001&size=inline",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "content": "Abstract\r\nBackground\r\nWith growing adoption of dense breast legislation across the United States, real-world evidence on its impact on psychological distress remains limited. We examined the associat… [+42750 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Lucas Tamagna-Darr",
+      "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+      "description": "AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation deci…",
+      "url": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/A%20costly%20disconnect%20between%20marketed%20vulnerability%20disclosures%20and%20practical%20reality.png",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "content": "AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, … [+14187 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "NiYun Chen RuiQi Liu Yang Yu KaiTong Hao Yuan Li HaoXiang Li XinDi Lü BingHong Gao",
+      "title": "Effects of different types of resistance training on post-exercise hypotension in adults: A systematic review and Bayesian network meta-analysis",
+      "description": "Objective To systematically compare the effects of different types of resistance training on post-exercise hypotension (PEH) in adults using Bayesian network meta-analysis, thereby providing evidence-based recommendations for optimizing clinical exercise pres…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364108",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364108.g006&size=inline",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "content": "Citation: Chen N, Liu R, Yu Y, Hao K, Li Y, Li H, et al. (2026) Effects of different types of resistance training on post-exercise hypotension in adults: A systematic review and Bayesian network meta… [+54028 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Researchbuzz.me"
+      },
+      "author": "Tara Calishain",
+      "title": "SWISS FILMS, url.space, Google, More: Thursday ResearchBuzz, December 3, 2026",
+      "description": "NEW RESOURCES SWISS FILMS: SWISS FILMS launches a new database. \"On December 1, the 'Swiss Film Database', is going live. With this comprehensive overhaul of its digital infrastructure, SWISS FILMS is laying the foundations for meeting the growing demands of …",
+      "url": "https://researchbuzz.me/2026/12/03/swiss-films-url-space-google-more-thursday-researchbuzz-december-3-2026/",
+      "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+      "publishedAt": "2026-12-03T13:01:34Z",
+      "content": "NEW RESOURCES \r\nSWISS FILMS: SWISS FILMS launches a new database. “On December 1, the ‘Swiss Film Database’, is going live. With this comprehensive overhaul of its digital infrastructure, SWISS FILMS… [+6186 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "Stephen",
+      "title": "Phun: Your pocket-sized dev playground. Spin up apps, break things, nobody is watching.",
+      "description": "Phun runs your PHP, Node.js and C# apps on your own machine, each at its own .test address over trusted HTTPS, with databases, cache and mail beside them. For macOS, Linux and Windows.",
+      "url": "https://cloudcake.github.io/phun/?utm_source=laravelnews&utm_medium=link&utm_campaign=laravelnews",
+      "urlToImage": "https://cloudcake.github.io/phun/og.png?v=d4e6246c27",
+      "publishedAt": "2026-12-03T13:00:00Z",
+      "content": "What Phun is\r\nPhun runs your apps on your own machine: PHP, Node.js, C#, Go, Rust and Python. Every web app you add is served at its own .test address over trusted HTTPS, with the PHP version or tool… [+1271 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "SpaceX-Tesla Merger May Be Easier Than Expected, Expert Says - Tesla (NASDAQ:TSLA)",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/e20680277f99018b",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-03T12:57:51Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Links 12/3/2026",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/a980c92aa2d8ebef",
+      "urlToImage": "https://cdn.biztoc.com/a980c92aa2d8ebef_s.webp",
+      "publishedAt": "2026-12-03T12:38:13Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "TD",
+      "title": "Running 1k Standalone SQLite Databases Inside SQL Server",
+      "description": "Why? How? What? When? Really?",
+      "url": "https://sqlartist.github.io/posts/running-1000-standalone-sqlite-databases-inside-sql-server/",
+      "urlToImage": "https://www.sqlartist.com/images/uploads/Load_1000_Sqlite_into_SQL%20Server.jpg",
+      "publishedAt": "2026-12-03T11:49:09Z",
+      "content": "Walking Into the Wrong Room\r\nWhen I walked into a UK government department a while back to work on their new enterprise data platform, I spent the first 15 minutes wondering if someone had muddled up… [+21581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "SoulFeature - RPG & Combat Framework by Muhammad Shakeel",
+      "description": "A complete, production-ready FPS and TPS RPG & Combat Framework for Unity. Features modular wand assembly, 10 elemental magic spells, crafting, inventory, dynamic day/night, and enemy AI.### Technical Specifications:• Render Pipeline: Universal Render Pipelin…",
+      "url": "https://assetstore.unity.com/packages/templates/systems/soulfeature-rpg-combat-framework-423886",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/54be768d-67f1-4efc-8424-daaa6aa9fe81.jpg",
+      "publishedAt": "2026-12-03T11:08:19Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mon-code.net"
+      },
+      "author": "Ulrich",
+      "title": "Handling dates and times in SQL queries with PostgreSQL",
+      "description": "PostgreSQL date and time functions with examples: now(), EXTRACT, date_trunc, to_char, interval, age(), generate_series, and their MySQL equivalents.",
+      "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+      "urlToImage": "https://www.mon-code.net/socimage/og_post_186.png",
+      "publishedAt": "2026-12-03T10:59:21Z",
+      "content": "Lire cet article en français\r\nBy Ulrich\r\n · published on December 3, 2026\r\nThis article is the PostgreSQL counterpart of handling dates and times with MySQL &amp; MariaDB. The needs are the same: get… [+19053 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Punch"
+      },
+      "author": "Emem Julius",
+      "title": "Police partner group to establish forensic DNA database",
+      "description": "The Nigeria Police Force and MyAfroDNA have launched the National Forensic Science and DNA Initiative in Abuja to build a forensic DNA database and lab.\n\nRead More: https://punchng.com/police-partner-group-to-establish-forensic-dna-database/",
+      "url": "https://punchng.com/police-partner-group-to-establish-forensic-dna-database/",
+      "urlToImage": "https://cdn.punchng.com/wp-content/uploads/2026/12/03110841/fore_1796292521-1200x630.webp",
+      "publishedAt": "2026-12-03T10:06:41Z",
+      "content": "The Nigeria Police Force, in partnership with MyAfroDNA, has launched the National Forensic Science and DNA Initiative to strengthen criminal investigations through scientific evidence and advance fo… [+4834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The American War",
+      "description": "Why have I been blocked?\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word…",
+      "url": "https://biztoc.com/x/4e292b78fcee32c2",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-03T09:35:36Z",
+      "content": "Why have I been blocked?This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that c… [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "HPE’s X10000 context graph gives AI agents a place to look",
+      "description": "ai and ml\n \n HPE’s X10000 context graph gives AI agents a place to look\n PARTNER CONTENT: HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone\n \n \n \n \n \n …",
+      "url": "https://biztoc.com/x/ac5ade4008cf1247",
+      "urlToImage": "https://cdn.biztoc.com/ac5ade4008cf1247_s.webp",
+      "publishedAt": "2026-12-03T09:20:45Z",
+      "content": "ai and ml\r\nHPEs X10000 context graph gives AI agents a place to lookPARTNER CONTENT: HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per… [+125 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Jobin Augustine",
+      "title": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 3 – numbers, tuning and bugs",
+      "description": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\r\n\n<ul>\n<li>Part 1: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN : Understand the benefits</li>\n<li>Part 2: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN : A walkthrough for DBAs</li>\n<li>Pa…",
+      "url": "https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-3-numbers-tuning-and-bugs/",
+      "urlToImage": "https://www.percona.com/wp-content/uploads/2026/12/wal_page_boundary.png",
+      "publishedAt": "2026-12-03T09:19:57Z",
+      "content": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\r\nIn Part 1, I explained how WAIT FOR LSN lets the application decide when to wait for a standby, instead of making every commit wait as synchronous repl… [+17562 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "autosport.com"
+      },
+      "author": null,
+      "title": "Top five roles on Motorsport Jobs this week",
+      "description": "1. Cadillac F1 Team - Team Kit Manager - SilverstoneThe Cadillac F1 Team is recruiting a Team Kit Manager.You will coordinate samples, team approvals, sponsor-logo changes, special-livery requirements and productions deadlines, build and maintain the roster, …",
+      "url": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10880020/10880020/",
+      "urlToImage": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg",
+      "publishedAt": "2026-12-03T09:17:53Z",
+      "content": "1. Cadillac F1 Team - Team Kit Manager - Silverstone\nThe Cadillac F1 Team is recruiting a Team Kit Manager.\nYou will coordinate samples, team approvals, sponsor-logo changes, special-livery requireme… [+2401 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "HPE’s X10000 context graph gives AI agents a place to look",
+      "description": "PARTNER CONTENT:  HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186948627",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T09:12:07Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Topeka Capital-Journal"
+      },
+      "author": "Wyatt D. Wheeler, Topeka Capital-Journal",
+      "title": "Where Kansas State football's Collin Klein ranks in Big 12 coach salaries",
+      "description": "USA TODAY released its annual database of FBS head coach salaries. Here's where Kansas State's Collin Klein ranks in the Big 12 and nationally.",
+      "url": "https://www.cjonline.com/story/sports/college/cat-zone/2026/12/03/collin-klein-kansas-state-football-salary-big-12/93051215007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/cc2ca7728466adf938edfa1498bb43bc74bb0f21ecaad55f3639049cbc0f7db0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-topeka-capital-journal%2Fbcf3873b751b9eb31f15e73925c563d7.jpg",
+      "publishedAt": "2026-12-03T09:04:54Z",
+      "content": "MANHATTAN Kansas State football coach Collin Klein ranked 10th among Big 12 publicly available head coaching salaries in 2026, according to USA TODAY's annual database of FBS head coach salaries.\r\nUS… [+3001 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreonit.com"
+      },
+      "author": "Fahri Cap",
+      "title": "fahri cap: How to investigate a slow PostgreSQL database: six checks, tested on PostgreSQL 18",
+      "description": "“The database is slow” is a symptom with about six common causes, and they need different fixes. Adding memory does nothing for a missing index. An index does nothing for a query stuck behind a lock. This article gives an order of checks for a slow PostgreSQL…",
+      "url": "https://www.oreonit.com/how-to-investigate-slow-postgresql-database/",
+      "urlToImage": "https://www.oreonit.com/wp-content/uploads/2026/12/cover-how-to-investigate-slow-postgresql-database-art.png",
+      "publishedAt": "2026-12-03T09:00:00Z",
+      "content": "“The database is slow” is a symptom with about six common causes, and they need different fixes. Adding memory does nothing for a missing index. An index does nothing for a query stuck behind a lock.… [+20781 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Brooke Anderson",
+      "title": "HPE’s X10000 context graph gives AI agents a place to look",
+      "description": "PARTNER CONTENT: HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621",
+      "urlToImage": "https://image.theregister.com/5312623.webp?width=1200",
+      "publishedAt": "2026-12-03T09:00:00Z",
+      "content": "Ask an AI agent for 3M's 2018 capital spending and vector search may hand it a page from Corning's 2017 annual report. Every 10-K has a cash flow statement, and to an embedding model they all look al… [+5851 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "PTI",
+      "title": "ECI denies RTI access to records of 14 objections by two election commissioners",
+      "description": "The Election Commission of India has declined to release documents concerning disagreements by election commissioners about voter registration issues. Two commissioners reportedly objected multiple times to voter database management over ten months. Commodore…",
+      "url": "https://m.economictimes.com/news/india/eci-denies-rti-access-to-records-of-14-objections-by-two-election-commissioners/articleshow/136408765.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136408863,resizemode-4,width-1200,height-900,imgsize-100018,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-03T08:08:18Z",
+      "content": "New Delhi: The Election Commission of India (ECI) has refused to disclose documents regarding alleged disagreements by two election commissioners over the addition of new voters and deletion of names… [+1942 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The Strange History of Future Sea Level Rise",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/7e25d05661dcbb51",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-03T08:04:39Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "Learn PostgreSQL, 3rd Edition",
+      "description": "eBook Details: Paperback: 786 pages Published: November 27, 2026 Language: English ISBN-10: 1806699370 ISBN-13: 978-1806699377 eBook Description: Learn PostgreSQL, 3rd Edition: Use, manage, and build secure and scalable databases with PostgreSQL 19. Learn Pos…",
+      "url": "https://www.wowebook.org/learn-postgresql-3rd-edition/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/Learn-PostgreSQL-3rd-Edition.webp",
+      "publishedAt": "2026-12-03T07:47:50Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 786 pages</li><li>Published: November 27, 2026</li><li>Language: English</li><li>ISBN-10: 1806699370</li><li>ISBN-13: 978-1806699377</li></ul>eBook Description:\r\nLe… [+213 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/51225b7c3e48e1eb",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-03T07:33:34Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GSMArena.com"
+      },
+      "author": "Vlad",
+      "title": "More OnePlus Pad Go 2r specs appear in a Google Play Console listing",
+      "description": "We've already seen the OnePlus Pad Go 2r in Google's supported devices list, and it also recently showed up in the Geekbench database with the MediaTek Helio G99 chipset, 6GB of RAM, and Android 17. Today a more detailed Play Console listing has appeared for …",
+      "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php",
+      "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-pad-go-2r-google-play-console/-1220x526/gsmarena_000.jpg",
+      "publishedAt": "2026-12-03T05:38:02Z",
+      "content": "We've already seen the OnePlus Pad Go 2r in Google's supported devices list, and it also recently showed up in the Geekbench database with the MediaTek Helio G99 chipset, 6GB of RAM, and Android 17. … [+744 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.com"
+      },
+      "author": "Deepak Mahto",
+      "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 2: SELECT expression INTO in PL/pgSQL",
+      "description": "Read time: ~7 minutes\n\n\n\n\nIn PL/pgSQL, SELECT expr INTO v and v := expr do the same thing. Until PostgreSQL 19, one of them was about 5x slower.\r\n\n\n\n\n\nThis is Part 2 of my series on what’s new in PostgreSQL 19 for application developers. Part 1 covered INSERT…",
+      "url": "https://databaserookies.wordpress.com/2026/12/03/exploring-postgresql-19-part-2-select-expression-into-plpgsql/",
+      "urlToImage": "https://databaserookies.wordpress.com/wp-content/uploads/2026/12/blue-modern-simple-animated-tutorial-online-course-youtube-thumbnail16.png",
+      "publishedAt": "2026-12-03T05:17:01Z",
+      "content": "Read time: ~7 minutes\r\nIn PL/pgSQL, SELECT expr INTO v and v := expr do the same thing. Until PostgreSQL 19, one of them was about 5x slower.\r\nThis is Part 2 of my series on what’s new in PostgreSQL … [+7436 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "tanin",
+      "title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+      "description": "Hi HN, I'm Tanin. I posted an earlier version of Superintendent here in 2021 (https://news.ycombinator.com/item?id=27871574). I've since rewritten it from scratch, and it's now free and open source (MIT).At Stripe, I reconciled millions of rows of CSV exports…",
+      "url": "https://news.ycombinator.com/item?id=50740545",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T03:56:54Z",
+      "content": "Hi HN, I'm Tanin. I posted an earlier version of Superintendent here in 2021 (https://news.ycombinator.com/item?id=27871574). I've since rewritten it from scratch, and it's now free and open source (… [+1322 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Minethatdata.com"
+      },
+      "author": "Unknown",
+      "title": "Assortment Size and Your 12-Month Buyer Rebuy Rate",
+      "description": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "url": "https://blog.minethatdata.com/2026/12/assortment-size-and-your-12-month-buyer.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsTNBatiZ9dzKvGK1jlwCRGuV_WVvxg8d03_mIYNHFt2BKzcJCoyrzaU6TxBB8rDKeQjh6UT01hbhGk44WHiG-su4oIrsc-3HkzmjndxKhN14__BMleliS4CnjjKf-w4zUxCS5szwGVtZwG3PNupuq6fulc1BdBl9CtdGeiv1Bsm851x8KjJupYg/w1200-h630-p-k-no-nu/image.png",
+      "publishedAt": "2026-12-03T03:10:00Z",
+      "content": "One of the revelations of the past year is the fact that many ecommerce brands contracted the size of their merchandise assortment (#tariffs).Was this a good idea?It depends on what your objectives a… [+1682 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "C9h.org"
+      },
+      "author": "C.J. Collier",
+      "title": "C.J. Collier: Bringing Non-Blocking I/O to Perl’s DBI: Looking for Community Feedback",
+      "description": "Disclaimer: The opinions stated here are my own, not those of my employer.\n\n\n\nOver my past two posts on bringing native gRPC, Protocol Buffers, and Cloud/GenAI SDKs and modern columnar I/O, vector search, and ML engines to Perl (now tracked across 35 distribu…",
+      "url": "https://wp.c9h.org/cj/2026/12/bringing-non-blocking-io-to-perls-dbi-looking-for-community-feedback/",
+      "urlToImage": "https://wp.c9h.org/cj/wp-content/uploads/2026/12/non-blocking-dbi-stack.png",
+      "publishedAt": "2026-12-03T00:50:58Z",
+      "content": "Disclaimer: The opinions stated here are my own, not those of my employer.\r\nOver my past two posts on bringing native gRPC, Protocol Buffers, and Cloud/GenAI SDKs and modern columnar I/O, vector sear… [+11022 chars]"
+    }
+  ]
+}

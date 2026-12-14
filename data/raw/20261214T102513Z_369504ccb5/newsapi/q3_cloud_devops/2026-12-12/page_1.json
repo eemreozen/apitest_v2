@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Realpython.com"
+      },
+      "author": null,
+      "title": "Quiz: Building Serverless Python Apps Using AWS Chalice",
+      "description": "Test your knowledge of AWS Chalice, from creating and running a project locally to deploying a serverless Python app on AWS Lambda.",
+      "url": "https://realpython.com/quizzes/aws-chalice-serverless-python/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T12:00:00Z",
+      "content": "In this quiz, you’ll test your understanding of\nBuilding Serverless Python Apps Using AWS Chalice.\nBy working through this quiz, you’ll revisit how serverless architecture works, how to\ncreate, run, … [+319 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "plainprince",
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom com...",
+      "url": "https://github.com/plainprince/pwb",
+      "urlToImage": "https://opengraph.githubassets.com/a85dd4abe8316ec5ece2e6b9f997d8857ec30cb9909e65008231338ab66b5ab1/plainprince/pwb",
+      "publishedAt": "2026-12-12T10:35:10Z",
+      "content": "A serverless web with native decentralized search and optional identifiability.\r\nNo central servers. No pools. No duplicate work. Indexing, ranking, verification, and domain allocation are all done b… [+6154 chars]"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 6,
+    "total": 6
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "Lacey Turner forced to withdraw from Strictly after injury",
+      "description": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Entertainment & Arts",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/34bf2a00-f661-11f1-8195-9b194497d3ab.jpg",
+      "category": "entertainment",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-12T20:22:18+00:00"
+    },
+    {
+      "author": "Beth Kissileff",
+      "title": "What Hanukkah asks of us in times of fear",
+      "description": "My husband survived the Tree of Life shooting eight years ago. This week, we lit Hanukkah candles in the room where an arsonist attacked Pennsylvania Governor Josh Shapiro's family, fulfilling the call to make our faith visible",
+      "url": "https://www.haaretz.com/opinion/2026-12-12/ty-article-opinion/.premium/what-hanukkah-asks-of-us-in-times-of-fear/000001a2-6b95-d0aa-a1ef-6bb7d9ba0000",
+      "source": "Haaretz - Opinion",
+      "image": "https://img.haarets.co.il/bs/000001a2-6b98-d76a-a9ee-7b9ca4650000/46/24/10367f9d49599798f95ecc42803e/440682.jpg?width=108&height=81",
+      "category": "general",
+      "language": "en",
+      "country": "il",
+      "published_at": "2026-12-12T19:27:18+00:00"
+    },
+    {
+      "author": null,
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "description": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-12T18:35:31+00:00"
+    },
+    {
+      "author": null,
+      "title": "Queens Park Rangers 3-2 Watford: Vale rescues Rs late on - BBC",
+      "description": "Queens Park Rangers 3-2 Watford: Vale rescues Rs late on&nbsp;&nbsp;BBCQueens Park Rangers 3-2 Watford: Harvey Vale scores stoppage-time winner for QPR&nbsp;&nbsp;Sky SportsTeam News: Two Changes At QPR As Ngakia Starts&nbsp;&nbsp;Watford FCOfficial website of Queens Park Rangers for the latest news from Loftus Road&nbsp;&nbsp;Queens Park Rangers FCQueens Park Rangers v Watford confirmed lineups and team news&nbsp;&nbsp;news.bet365.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aS1BFbmV5bEQ5VGVZa2NCaHNlWWFwLWh3b0RkY0MweVBxUHZqTUstMlFNZURGR3hqRVhOWUdUY2lhZFJCdGhaeDltODBZZ2ZPYV80V2RVLXVvcGJZdGlfRkw1cw?oc=5",
+      "source": "Google News Sports GB",
+      "image": null,
+      "category": "sports",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-12T15:25:57+00:00"
+    },
+    {
+      "author": null,
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-12T14:21:38+00:00"
+    },
+    {
+      "author": null,
+      "title": "Cutaneous tuberculosis masquerading as sarcoidosis in an immunocompetent migrant - Oxford Academic",
+      "description": "Cutaneous tuberculosis masquerading as sarcoidosis in an immunocompetent migrant&nbsp;&nbsp;Oxford Academic",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfd0VtdnZiSF9faEFUTld6S1ZjY1pWSDN3WkhmcDlVLWlqOVJTWVlzYWtsSFAwNU9NUGVuc1V4OXN2ZVB2MkVLSzJvSGRNZl9rY0N1XzVuRDJQTXhUN1ZrMmp1VjhLZGtNQ3NnTjl0a1I5R2tzRndN?oc=5",
+      "source": "Google News Technology CA",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "ca",
+      "published_at": "2026-12-12T02:23:26+00:00"
+    }
+  ]
+}

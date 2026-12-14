@@ -1,0 +1,760 @@
+{
+  "status": "ok",
+  "totalResults": 58,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "phillc73",
+      "title": "Show HN: Qocq – turn a Quint specification into kernel checked Rocq proofs",
+      "description": "Article URL: https://github.com/Mimosa-Grove/qocq\nComments URL: https://news.ycombinator.com/item?id=50767941\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/Mimosa-Grove/qocq",
+      "urlToImage": "https://opengraph.githubassets.com/0013feed3d88a37f7ac1686fd6e53584cb6934c7e87d8988f813688908cdb9ea/Mimosa-Grove/qocq",
+      "publishedAt": "2026-12-04T22:43:42Z",
+      "content": "Qocq turns a Quint specification into a Rocq file that\r\nthe proof checker verifies. A test only checks one run of a system. A proof checks\r\nevery run that the specification allows. Qocq provides that… [+5465 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gossiplankanews.com"
+      },
+      "author": "Unknown",
+      "title": "A preview of the new BMW 7 Series car before its introduction to the Sri Lankan market",
+      "description": "MELS Automobiles (Pvt) Ltd, the sole authorized importer and service provider for BMW automobiles in Sri Lanka, has successfully concluded a four-week private preview program at its showroom in Battaramulla ahead of the official introduction of the new BMW 7 …",
+      "url": "https://english.gossiplankanews.com/2026/12/a-preview-of-new-bmw-7-series-car.html",
+      "urlToImage": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_u0HdG3NwHngO9whnRWLrhuLA0E1ujytVQSprE-X9NEj6LYMwsuth3t6vMM2n1dmBlu4XVT44-_xG2RrnOBXOO4PT-xTpYl0rxvzbA5NpdLd9NbCQ5Q_7fIaI7bNzopRuUYApyoAaTAE_TrLPZZV6J0WcGmQBdJBTLexw=w1200-h675-p-k-no-nu",
+      "publishedAt": "2026-12-04T22:30:14Z",
+      "content": "MELS Automobiles (Pvt) Ltd, the sole authorized importer and service provider for BMW automobiles in Sri Lanka, has successfully concluded a four-week private preview program at its showroom in Batta… [+1925 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Dave Airlie",
+      "title": "Merge tag 'mediatek-drm-fixes-20261203' of https://git.kernel.org/pub/scm/linux/kernel/git/chunkuang.hu/linux into drm-fixes",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a11b38521a1204adac03fe85e5abab9f167b53e1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T22:10:33Z",
+      "content": "Mediatek DRM Fixes - 20261203\n\n1. mtk_hdmi: Set tz_disabled for mt8167\n2. mtk_hdmi: Improve the secure output bit toggle\n3. mtk_crtc: Look up connector routes in the CRTC's own mmsys\n4. mtk_crtc: Ski… [+734 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired",
+      "description": "A dispute over CEO Sankaet Pathak’s $4.6 million loan has erupted into a wrongful-termination lawsuit.",
+      "url": "https://biztoc.com/x/9fd334f5a9c0e114",
+      "urlToImage": "https://cdn.biztoc.com/9fd334f5a9c0e114_s.webp",
+      "publishedAt": "2026-12-04T22:00:55Z",
+      "content": "A dispute over CEO Sankaet Pathaks $4.6 million loan has erupted into a wrongful-termination lawsuit.\r\nThis story appeared on inc.com, 2026-12-04 21:41:44."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'platform-drivers-x86-v7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c3500c5ef648855b0063e763d3847688fe68711d",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T21:42:22Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "description": "A cash crunch has led a humanoid robotics company to miss payroll periods and to fire one of its co-founders after he asked the CEO to repay a company loan to purchase a luxury home. Such developments suggest an existential crisis for Foundation Future Indust…",
+      "url": "https://biztoc.com/x/bb87813bb64975ab",
+      "urlToImage": "https://cdn.biztoc.com/bb87813bb64975ab_s.webp",
+      "publishedAt": "2026-12-04T21:32:06Z",
+      "content": "A cash crunch has led a humanoid robotics company to miss payroll periods and to fire one of its co-founders after he asked the CEO to repay a company loan to purchase a luxury home. Such development… [+155 chars]"
+    },
+    {
+      "source": {
+        "id": "fox-news",
+        "name": "Fox News"
+      },
+      "author": "Kurt Knutsson CyberGuy Report",
+      "title": "Delivery robots are learning sidewalk manners",
+      "description": "Serve Robotics' Shared-Space Foundation Model helps delivery robots learn sidewalk etiquette, with CEO Ali Kashani reporting 20% faster moves in crowds.",
+      "url": "https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/serve-robotics-sidewalk-delivery-robot-people-1.jpg",
+      "publishedAt": "2026-12-04T21:30:38Z",
+      "content": "Have you ever been walking toward someone on a sidewalk and found yourself doing that awkward little dance where you both move in the same direction? Eventually, one of you stops and lets the other p… [+9090 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Dave Airlie",
+      "title": "Merge tag 'drm-misc-fixes-2026-12-04' of https://gitlab.freedesktop.org/drm/misc/kernel into drm-fixes",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f4d779ddb87df93d193db5a1f01feea1c9057c60",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T21:21:06Z",
+      "content": "Short summary of fixes pull:\n\namdgpu:\n- Fix timestamp misordering\n\nbridge:\n- lt9611uxc: Fix firmware update verification\n- nwl-dsi: Fix DSI disable logic\n- tc358762: Fix reset gpio handling\n\ncore:\n- … [+613 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'arm64-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4df3737acb8f5e3a8728d9669edfa0f738f7c05c",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T21:16:54Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "From Anduril To Unitree, Robotics Startups Attract $50B As VC Investors Chase Physical AI",
+      "description": "Robotics and physical AI startups raise $50.4 billion in venture funding through September, nearly double 2025’s total.",
+      "url": "https://biztoc.com/x/bcd59f8960911a0f",
+      "urlToImage": "https://cdn.biztoc.com/bcd59f8960911a0f_s.webp",
+      "publishedAt": "2026-12-04T21:00:56Z",
+      "content": "Robotics and physical AI startups raise $50.4 billion in venture funding through September, nearly double 2025s total.\r\nThis story appeared on benzinga.com, 2026-12-04 20:45:04."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Deepen Desai EVP, Chief Security Officer",
+      "title": "Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography",
+      "description": "IntroductionPost-quantum cryptography (PQC) has been on the radar of enterprise security leaders for the past several years but has largely been treated as a multi-year compliance horizon. However, recent advances in AI-assisted cryptographic research have he…",
+      "url": "https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/pqc_cover.jpg",
+      "publishedAt": "2026-12-04T20:27:08Z",
+      "content": "Zscaler has invested in building post-quantum cryptography capabilities that address core requirements. \r\nEstablishing cryptographic posture\r\nZscaler's inline architecture  provides automated, contin… [+3307 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tacitresearch.com"
+      },
+      "author": null,
+      "title": "Optimizing beyond the compiler with kernel‑checked equivalence proofs",
+      "description": "An agent rewrites hot functions in compiled programs and proves that each rewrite behaves like the original.",
+      "url": "https://tacitresearch.com/blog/proved-faster-machine-code/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T20:13:25Z",
+      "content": "For decades, compiler optimization has been an endeavor guided by heuristics: rules of thumb for when to inline, how far to unroll a loop, or which instructions to pick. Each optimization is tuned to… [+12850 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Googleblog.com"
+      },
+      "author": "Google Open Source",
+      "title": "This Week in Open Source for December 4, 2026",
+      "description": "Explore vibe-coded synth firmware, AI pull request gates, ACCESSIBILITY.md, Open-VSX security, OpenSSF Prague updates, and open CFPs in TWiOS #24.",
+      "url": "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4Zr7d1h4eBcORClvDrChYYm8lvEHl9k_5Al6zmVf6j2NvjDfHay7827jgSzRQbVMNzBkGBzj-62f_KsoM4WhFEbbe7Qfj5bvQRTBnFh6pPX4S1QHkajbXAOhpL133CqLiqhs8z479k294nmccA-w_O1bF_1nkVGj08xjzzuiU-1Mx5RB9VARKLXb4EX8/w1200-h630-p-k-no-nu/image.png",
+      "publishedAt": "2026-12-04T19:30:00Z",
+      "content": "by Daryl Ducharme\r\n, Open Source Programs Office\n\n\n\n\n\nA look around the world of open source\n\nFaster code generation changes who gets to build—and who ends up holding the bag when things break. From … [+6427 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PC Perspective"
+      },
+      "author": "Jeremy Hellstrom",
+      "title": "AI Joy, Yet Another 21 Year Old Linux Bug Discovered",
+      "description": "Happy Friday, here's a newly discovered Linux bug which dates back to 2006 that is unlikely to have ever been exploited but will be soon.  There are patches available for newer kernel…",
+      "url": "https://pcper.com/2026/12/ai-joy-yet-another-21-year-old-linux-bug-discovered/",
+      "urlToImage": "https://pcper.com/wp-content/uploads/2019/03/c264-podcast242-mp3-image.png",
+      "publishedAt": "2026-12-04T19:17:13Z",
+      "content": "Happy Friday, here’s a newly discovered Linux bug which dates back to 2006 that is unlikely to have ever been exploited but will be soon.  There are patches available for newer kernel versions, liste… [+660 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thephoblographer.com"
+      },
+      "author": "Chris Gampat",
+      "title": "The OM System OM1 Finally Gets the Features Everyone Wanted",
+      "description": "In 2022, the Phoblographer completed our review of the OM System OM1 and later added updates to it. Recently, I wondered if it was still a good camera in 2026 and we never reviewed its updated variant. In fact, when it was announced, I called it a glorified f…",
+      "url": "https://www.thephoblographer.com/2026/12/04/the-om-system-om1-finally-gets-the-features-everyone-wanted/",
+      "urlToImage": "https://www.thephoblographer.com/wp-content/uploads/2022/02/Chris-Gampat-The-Phoblographer-OM-System-OM1-Lifestyle-product-photo-770x1027.jpg",
+      "publishedAt": "2026-12-04T18:00:00Z",
+      "content": "In 2022, the Phoblographer completed our review of the OM System OM1 and later added updates to it. Recently, I wondered if it was still a good camera in 2026 and we never reviewed its updated varian… [+2613 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "nilsius",
+      "title": "NickelBar",
+      "description": "Hi all,\n\nAfter way too long of using a kindle I finally broke free and purchased a Kobo libra colour. I wanted the current time to show, which I could get in the beta software version. However, I did not really like the way it looked, or the lack of customiza…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=9d60b26d3cc533e97965c869732d0124&p=4626664#post4626664",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:48:28Z",
+      "content": "Hi all,After way too long of using a kindle I finally broke free and purchased a Kobo libra colour. I wanted the current time to show, which I could get in the beta software version. However, I did n… [+556 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "description": "Find insight on SentinelOne, Snowflake, Horizon Robotics and more in the latest Market Talks covering technology, media and telecom.",
+      "url": "https://biztoc.com/x/72c787b4eb123e8b",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-04T17:41:59Z",
+      "content": "Find insight on SentinelOne, Snowflake, Horizon Robotics and more in the latest Market Talks covering technology, media and telecom.\r\nThis story appeared on wsj.com, 2026-12-04 17:25:00."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'sched_ext-for-7.4-rc5-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/sched_ext",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1f9c740f15dae336d5dea23faf51e451e7e9f55b",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:34:12Z",
+      "content": "Pull sched_ext fixes from Tejun Heo:\n\n - The kfuncs that print messages for BPF schedulers read the format\n string with no length limit and could see it change between\n validation and use\n\n - An exit… [+1303 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'cgroup-for-7.4-rc5-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0d1a59c896ef79ae9bc6d68338c00c08bc1bd69d",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:31:48Z",
+      "content": "Pull cgroup fixes from Tejun Heo:\n\n - Writing a long fractional value to cpu.uclamp.min or cpu.uclamp.max\n could divide by zero, and negative fractional values lost their sign\n and were accepted\n\n - … [+546 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "KQED"
+      },
+      "author": "Cayla Mihalovich",
+      "title": "High School Robotics Club Prepares for Another World Championship",
+      "description": "A Central Valley high school robotics club is the best in the world.",
+      "url": "https://www.kqed.org/news/12112639/high-school-robotics-club-prepares-for-another-world-championship",
+      "urlToImage": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/unnamed-79-0cb36dfe.jpg",
+      "publishedAt": "2026-12-04T17:31:21Z",
+      "content": "<ul><li>High school robotics clubs have been around for decades, but not many can say theyre the best in the world. Well, thats the title that a team from a school district in Madera has earned more … [+2657 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'wq-for-7.4-rc5-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7a0622004b9ea92900be33c0f21da0a2c0f29d5c",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:22:51Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'nfsd-7.4-2' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=91fed31d37ba01f6fc57e948ff40d438a1ec949b",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:17:11Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'sound-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=47cee94623de673b71c27c69a23228c8eaaf6fe4",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:13:15Z",
+      "content": "Pull sound fixes from Takashi Iwai:\n \"A batch of small fixes across the sound subsystem. There are a few\n ALSA core fixes wrt OSS emulation, which have been added quickly as\n PoC was presented. Other… [+2369 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'mm-nonmm-hotfixes-stable-2026-12-03-14-02' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0d72e70dfd66108a44c9b6a8bb7f04b3e9b07ae1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:10:05Z",
+      "content": "Pull non-MM fixes from Andrew Morton:\n\n - \"ipc/msg: prevent reads after queue permission revocation\" (Hyunho\n Song):\n\n Prevent a blocked receiver from taking a message sent after IPC_SET\n revoked its… [+1229 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ieee.org"
+      },
+      "author": "Evan Ackerman",
+      "title": "Video Friday: The Robot You’ll Want to Hug",
+      "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.Humanoids 2026:…",
+      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "urlToImage": "https://spectrum.ieee.org/media-library/image.jpg?id=68826904&width=1200&height=600&coordinates=0%2C200%2C0%2C200",
+      "publishedAt": "2026-12-04T17:00:01Z",
+      "content": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few mont… [+4776 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ponoko.com"
+      },
+      "author": "Robin Mitchell",
+      "title": "Why Do Some Robots Feel Creepy?",
+      "description": "Image Source – CC BY-NC-SA\nEngineers at the University of Waikato set out to design a deliberately unsettling robot named Spike, yet found that people’s reactions ranged from discomfort to genuine affection. \nRead the full article here\nTop Stories This Week\n<…",
+      "url": "https://www.ponoko.com/blog/ponoko/why-do-some-robots-feel-creepy/",
+      "urlToImage": "https://www.ponoko.com/blog/wp-content/uploads/2026/11/0-2.jpg",
+      "publishedAt": "2026-12-04T17:00:00Z",
+      "content": "Engineers at the University of Waikato set out to design a deliberately unsettling robot named Spike, yet found that peoples reactions ranged from discomfort to genuine affection.\r\nRead the full arti… [+3346 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'mm-hotfixes-stable-2026-12-03-13-49' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=92d2746e2e6169138918209a813a4dbc14eaa473",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T16:35:43Z",
+      "content": "Pull MM fixes from Andrew Morton:\n\n - \"mm/damon: three fixes for idle_time overflow and damos_walk() hang\"\n (SJ Park):\n\n Fix a DAMOS walk which can wait forever when watermarks disable all\n schemes. … [+2364 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fujirumors.com"
+      },
+      "author": "Patrick",
+      "title": "Fujifilm Türkiye: Autofocus Firmware Update for 5th-Gen Cameras Coming, but X-T6 Hardware Still Has the Edge",
+      "description": "NOTE: Thanks to the FR-reader who send me this. And thanks to EVERYONE who sends me Fujifilm relevant news and rumors that I can share on this blog. In an age of AI, the power of a real community is still unmatched when it comes to breaking rumors and news fi…",
+      "url": "https://www.fujirumors.com/fujifilm-turkiye-autofocus-firmware-update-for-5th-gen-cameras-coming-but-x-t6-hardware-still-has-the-edge/",
+      "urlToImage": "https://www.fujirumors.com/wp-content/uploads/2026/12/Fujifilm-X-T5-Firmware-Update.jpg",
+      "publishedAt": "2026-12-04T15:29:42Z",
+      "content": "Disclaimer: Fujirumors has no affiliation with any of the equipment manufacturers mentioned on this site. Please visit their official websites by typing the specific brand name and adding .com after … [+769 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "rijshrest",
+      "title": "Show HN: TabBench – benchmark for Linux runtimes in the browser",
+      "description": "Hello HN! I built a benchmark to compare runtimes that run Linux programs inside a browser tab. It runs the same commands natively and in each runtime on one machine, and reports each result as a ratio to native. Only the commands are timed, once everything i…",
+      "url": "https://github.com/leaningtech/tabbench",
+      "urlToImage": "https://opengraph.githubassets.com/0ec342a81e9710586d57a2d97455be2effa14f354c91087a9343ca3928ce9546/leaningtech/tabbench",
+      "publishedAt": "2026-12-04T14:48:39Z",
+      "content": "TabBench measures the performance of Linux-in-the-browser runtimes: systems that run Linux workloads inside a browser tab, on the user's device, with no server behind them. It runs the same commands … [+11594 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sonyalpharumors.com"
+      },
+      "author": "AndreaMobile",
+      "title": "Why 5.7K Open Gate on the Sony A7IV is a big deal",
+      "description": "Stan perfectly explain in this video it’s important to have 5.7k Open Gate on your Sony A7IV. The best thing Sony could do now is to add these features as an official firmware update! – Sony A7IV at BHphoto, Amazon, Adorama, BestBuy, FocusCamera and KEH\nThe p…",
+      "url": "https://www.sonyalpharumors.com/why-5-7k-open-gate-on-the-sony-a7iv-is-a-big-deal/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T14:03:09Z",
+      "content": "Disclaimer: SonyAlphaRumors has no affiliation with any of the equipment manufacturers mentioned on this site. Please visit their official websites by typing the specific brand name and adding .com a… [+804 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxgizmos.com"
+      },
+      "author": "Giorgio Mendoza",
+      "title": "ESP32-P4 debuts in M5Stack CoreP4X with Ethernet and audio interfaces",
+      "description": "Built around the ESP32-P4 RISC-V microcontroller, M5Stack’s new CoreP4X is a compact IoT development platform with a 2.64-inch touchscreen, wired Ethernet, and integrated audio hardware. The device targets smart home control panels, voice interaction terminal…",
+      "url": "https://linuxgizmos.com/esp32-p4-debuts-in-m5stack-corep4x-with-ethernet-and-audio-interfaces/",
+      "urlToImage": "https://linuxgizmos.com/files/M5Stack-CoreP4X_peripherals.jpg",
+      "publishedAt": "2026-12-04T13:34:43Z",
+      "content": "Twitter/XFacebook LinkedInRedditPinterestEmail\r\nBuilt around the ESP32-P4 RISC-V microcontroller, M5Stack’s new CoreP4X is a compact IoT development platform with a 2.64-inch touchscreen, wired Ether… [+5148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Robohub.org"
+      },
+      "author": "Robot Talk",
+      "title": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos",
+      "description": "Claire chatted to David Garzón Ramos from University College Dublin about optimising individual robot behaviour to make useful robot swarms. David Garzón Ramos is Assistant Professor and Ad Astra Fellow at University College Dublin. His research is at the int…",
+      "url": "https://robohub.org/robot-talk-episode-173-self-organising-robot-teams-with-david-garzon-ramos/",
+      "urlToImage": "https://robohub.org/wp-content/uploads/2026/12/173_David-Garzon-Ramos-1024x446.jpg",
+      "publishedAt": "2026-12-04T13:24:25Z",
+      "content": "Claire chatted to David Garzón Ramos from University College Dublin about optimising individual robot behaviour to make useful robot swarms.\r\nDavid Garzón Ramos is Assistant Professor and Ad Astra Fe… [+485 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "dondimon",
+      "title": "CoolReader: Fast & Furious / EasyConnect",
+      "description": "Heres CoolReader 1.0.12 for PocketBook. Its free, open source, and about 7 MB to download.\n\n*Whats in CoolReader 1.0.12*\n* *Fast book opening.* In an ARM Linux test, an illustrated FB2 opened in 1.04 seconds in CoolReader and 1.22 seconds in KOReader. Resu…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=bab131de32cd51740bf068f854999718&p=4626619#post4626619",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T12:45:34Z",
+      "content": "Heres CoolReader 1.0.12 for PocketBook. Its free, open source, and about 7 MB to download.Whats in CoolReader 1.0.12\r\n<ul><li>Fast book opening. In an ARM Linux test, an illustrated FB2 opened in … [+1623 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI World Desk",
+      "title": "Meet the Indian-origin high school student in Texas who started a robotics nonprofit in 2024; in just over two years, Aahana Basappa's initiative has reached more than 4,000 children across 11 countries",
+      "description": "Aahana Basappa established the Bridge the Gap Robotics Foundation to enhance STEM education accessibility for underprivileged children. The project now spans over 33 chapters across 11 countries, impacting over 4,000 young minds. It offers interactive worksho…",
+      "url": "https://timesofindia.indiatimes.com/world/us/meet-the-indian-origin-high-school-student-in-texas-who-started-a-robotics-nonprofit-in-2024-in-just-over-two-years-aahana-basappas-initiative-has-reached-more-than-4000-children-across-11-countries/articleshow/136448615.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136448983/136448983.jpg",
+      "publishedAt": "2026-12-04T11:08:40Z",
+      "content": "For Aahana Basappa, robotics is not just about building machines or programming them to perform tasks. It is also about ensuring that children who may never have had access to a robotics laboratory g… [+6030 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Designboom"
+      },
+      "author": "mariana rodrigues",
+      "title": "robotics, mobility, and spatial design find common ground at hongik university’s graduation exhibition",
+      "description": "the 2026 industrial design graduation exhibition at seoul’s hongik university puts coexistence in reach, featuring everyday objects, vehicles, and living environments built on shared understanding between humans, society, and nature.\nThe post robotics, mobili…",
+      "url": "https://www.designboom.com/design/hongik-university-design-graduation-exhibition/",
+      "urlToImage": "https://www.designboom.com/twitterimages/uploads/2026/11/hongik-university_designboom_facebook.jpg",
+      "publishedAt": "2026-12-04T11:00:20Z",
+      "content": "2026 GRADUATES DESIGNING FOR COEXISTENCE AT HONGIK UNIVERSITY\r\nThe Department of Industrial Design at Seoul-basedHongik University grounds its annual Graduation Exhibition under the theme COEXIST. Bu… [+9284 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aps.org"
+      },
+      "author": "Reggie C. Pantig, Ali Övgün",
+      "title": "Maxwell-Jüttner averaged nonaffine theory of relativistic shear viscosity",
+      "description": "We formulate a Maxwell-J\\\"uttner averaged extension of relativistic nonaffine shear-viscosity theory for a classical gas of massive particles. The starting point is the relativistic nonaffine response formula derived from generalized Langevin dynamics, where …",
+      "url": "https://link.aps.org/doi/10.1103/wr9x-qsdv",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T10:00:00Z",
+      "content": "We formulate a Maxwell-Jüttner averaged extension of relativistic nonaffine shear-viscosity theory for a classical gas of massive particles. The starting point is the relativistic nonaffine response … [+1556 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "openness-collector",
+      "description": "Collects local host evidence on Linux and Windows — OS, packages, kernel, services, ports, users and security settings — into a single integrity-hashed .openness file for offline vulnerability analysis.",
+      "url": "https://kitploit.com/en/tools/github/s4e-io/openness-collector",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/61764/207721b213c584b1a180569583ea0a2f88e5cd40b13779f74dbb44df130c7406-social-v1.webp",
+      "publishedAt": "2026-12-04T09:49:26Z",
+      "content": "openness-collector is the local endpoint evidence collector of OpenNess Vulnerability\r\nScanner. It reads the machine it runs on and writes one JSON evidence file (.openness)\r\nwith the operating syste… [+6803 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "description": "China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion.\nThe government has poured large re…",
+      "url": "https://biztoc.com/x/af639528995ce561",
+      "urlToImage": "https://cdn.biztoc.com/af639528995ce561_s.webp",
+      "publishedAt": "2026-12-04T09:21:42Z",
+      "content": "China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots emotional mode when … [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "PDKINEMATICS and Siralab tackle Europe’s defence technology integration gap",
+      "description": "Lithuanian precision guidance systems company PDKINEMATICS has unveiled the integration of its Gannet precision guidance system onto RADON-X, an unmanned aircraft platform for long-range surveillance, border monitoring and maritime patrol, built by Italian UA…",
+      "url": "https://biztoc.com/x/7e8691d804018033",
+      "urlToImage": "https://cdn.biztoc.com/7e8691d804018033_s.webp",
+      "publishedAt": "2026-12-04T09:06:52Z",
+      "content": "Lithuanian precision guidance systems company PDKINEMATICS has unveiled the integration of its Gannet precision guidance system onto RADON-X, an unmanned aircraft platform for long-range surveillance… [+135 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Open-electronics.org"
+      },
+      "author": "oeadmin",
+      "title": "Proton AI Core Vision+: vision, audio and motion on a 50 x 39 mm board",
+      "description": "The Proton AI Core Vision+ packs a 5 MP camera, a digital microphone and a six-axis IMU onto a single compact ESP32-S3 board, with open firmware and open hardware design files.\nThe post Proton AI Core Vision+: vision, audio and motion on a 50 x 39 mm board ap…",
+      "url": "https://www.open-electronics.org/proton-ai-core-vision-vision-audio-and-motion-on-a-50-x-39-mm-board/",
+      "urlToImage": "https://www.open-electronics.org/wp-content/uploads/2026/11/ei-106261.webp",
+      "publishedAt": "2026-12-04T09:00:00Z",
+      "content": "Proton AI Core Vision+ is a compact edge AI board measuring 50 x 39 mm that brings together a 5 MP camera, a digital microphone and a six-axis IMU on a single module. At its heart is the Espressif ES… [+3499 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Takashi Iwai",
+      "title": "Merge tag 'asoc-fix-v7.4-rc5' of https://git.kernel.org/pub/scm/linux/kernel/git/broonie/sound into for-linus",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4ce2a02a314739cafb6c44433324c13f92060a7d",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T08:16:45Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sonyalpharumors.com"
+      },
+      "author": "AndreaMobile",
+      "title": "It’s very good news that the Sony A7sIII firmware update “wild rumor” was wrong ;)",
+      "description": "Early this week, a new source sent me info about a major A7S III firmware update. Because it was an unverified source, I told you I wasn’t sure about it—and I’m happy to report he was wrong! That’s actually great news, because a massive A7S III firmware updat…",
+      "url": "https://www.sonyalpharumors.com/its-very-good-news-that-the-sony-a7siii-firmware-update-rumor-was-wrong/",
+      "urlToImage": "https://www.sonyalpharumors.com/wp-content/uploads/2022/12/A7sIII.png",
+      "publishedAt": "2026-12-04T07:51:24Z",
+      "content": "Disclaimer: SonyAlphaRumors has no affiliation with any of the equipment manufacturers mentioned on this site. Please visit their official websites by typing the specific brand name and adding .com a… [+804 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "From Handheld Imaging To Surgical Robots: The Future Of Medicine",
+      "description": "From AI-powered handheld imaging to smart surgical robotics, medical devices are shifting from static clinical hardware into ...",
+      "url": "https://biztoc.com/x/4037aee17ddf0ca4",
+      "urlToImage": "https://cdn.biztoc.com/4037aee17ddf0ca4_s.webp",
+      "publishedAt": "2026-12-04T07:25:28Z",
+      "content": "From AI-powered handheld imaging to smart surgical robotics, medical devices are shifting from static clinical hardware into ...\r\nThis story appeared on youtube.com, 2026-12-04 05:00:32."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Kevin Wang",
+      "title": "IPC vendors transition into full solution providers to target AI robot market",
+      "description": "Physical AI applications—including AMR/AGV and other robots for various settings—have rapidly advanced with developments in AI technology. In turn, they have driven increasing demand for AI computing and motion control. With the increasing diversification of …",
+      "url": "https://www.digitimes.com/news/a20261203PD225/ipc-physical-ai-robot-software-industrial.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261203PD225_files/2_b.jpg",
+      "publishedAt": "2026-12-04T06:51:39Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+      "description": "Key Points\n- Interested in MP Materials Corp.? Here are five stocks we like better.\n- China's export controls are accelerating customer interest in sourcing rare-earth magnets outside China, particularly for robotics supply chains. MP Materials says its U.S.-…",
+      "url": "https://biztoc.com/x/0f243b93e3e9a88c",
+      "urlToImage": "https://cdn.biztoc.com/0f243b93e3e9a88c_s.webp",
+      "publishedAt": "2026-12-04T06:20:23Z",
+      "content": "Key Points- Interested in MP Materials Corp.? Here are five stocks we like better.- China's export controls are accelerating customer interest in sourcing rare-earth magnets outside China, particular… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lifesciencesworld.com"
+      },
+      "author": "Ava Reynolds",
+      "title": "What kind of walnuts do squirrels like?",
+      "description": "What Kind of Walnuts Do Squirrels Like? Squirrels aren’t picky eaters when it comes to walnuts, but English walnuts are generally their favorite due to their thinner shells and higher kernel-to-shell ratio, making them an easier and more rewarding meal. Squir…",
+      "url": "https://www.lifesciencesworld.com/what-kind-of-walnuts-do-squirrels-like/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T05:03:29Z",
+      "content": "Squirrels aren’t picky eaters when it comes to walnuts, but English walnuts are generally their favorite due to their thinner shells and higher kernel-to-shell ratio, making them an easier and more r… [+8482 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": "DealzRGood4U",
+      "title": "SnS | Amazon Grocery, Canned Whole Kernel Corn, 15.25 Oz (Pack of 4) $2.24 w/ S&S",
+      "description": "Amazon [amazon.com] has *4-Pack 15.25oz. Amazon Grocery Whole Kernel Canned Corn* on sale for $2.36 - 5% ($0.12) Subscribe & Save = $2.24. Shipping is free w/ Prime or on $35+ orders. \n \n$2.24 w/",
+      "url": "https://slickdeals.net/f/20471649-sns-amazon-grocery-canned-whole-kernel-corn-15-25-oz-pack-of-4-2-24-w-s-s",
+      "urlToImage": "https://slickdeals.net/attachment/3/5/0/6/0/450x450/22771131.thumb",
+      "publishedAt": "2026-12-04T03:37:58Z",
+      "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor… [+26 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.geekdad.com/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.androidauthority.com/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.cultofmac.com/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.slashdot.org/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.androidguys.com/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://store.boingboing.net/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Livemint"
+      },
+      "author": "Arshdeep Kaur",
+      "title": "Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI",
+      "description": "If completed, the tie-up between SpaceX and Tesla would be the largest corporate merger in history.",
+      "url": "https://www.livemint.com/companies/tesla-spacex-merger-how-elon-musk-plans-to-combine-electric-cars-rockets-robotics-and-ai-11796350572138.html",
+      "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/Gemini_Generated_Image_ji8oruji8oruji8o_179635256_1796352602319_FUd0_1796352602443_HXac_0382e5ce-a451-4d98-b253-bc7f12ea58c5_FfPF.png",
+      "publishedAt": "2026-12-04T02:58:02Z",
+      "content": "Tesla Inc. and SpaceX are in “heated negotiations” to hammer out terms for a megamerger before Christmas, according to a CNBC report citing people close to the situation.If completed, the tie-up betw… [+4853 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": "Dr Johannes B. Ullrich",
+      "title": "Cowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)",
+      "description": "Trevor Renner documents attackers fingerprinting Cowrie SSH honeypots; Cisco Talos uses AI to reconstruct UAT-10147's attack chain from an exposed server; a forged ICMP path-MTU message can deny service on Linux routers; and unauthenticated remote code execut…",
+      "url": "https://isc.sans.edu/podcastdetail/10204",
+      "urlToImage": "https://isc.sans.edu/images/podcast1400.jpg",
+      "publishedAt": "2026-12-04T02:30:12Z",
+      "content": "Trevor Renner documents attackers fingerprinting Cowrie SSH honeypots; Cisco Talos uses AI to reconstruct UAT-10147's attack chain from an exposed server; a forged ICMP path-MTU message can deny serv… [+2465 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Charlene Chen",
+      "title": "Chinese AI firms step up embodied-intelligence hiring as model capabilities move toward robotics",
+      "description": "Chinese AI companies are beginning to recruit for embodied intelligence, but their early moves remain selective and focused on extending existing multimodal and agent systems rather than launching broad robotics operations. MiniMax, Moonshot AI, and DeepSeek …",
+      "url": "https://www.digitimes.com/news/a20261204VL210/deepseek-moonshot-robot-hardware-talent.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261204VL210_files/2_2b.jpg",
+      "publishedAt": "2026-12-04T02:22:13Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mitchellrepublic.com"
+      },
+      "author": "Marcus Traxler, The Daily Republic, Mitchell, S.D",
+      "title": "Kernel seniors headed to DWU recognized at MHS Signing Day event",
+      "description": "Dec. 3—MITCHELL — Two Mitchell High School athletes signed to play collegiate sports at Dakota Wesleyan University on Wednesday in a ceremony held at MHS. Senior Matteah Graves will play softball at DWU, while Londyn Schroeder will compete in cross country an…",
+      "url": "https://www.mitchellrepublic.com/sports/prep/kernel-seniors-headed-to-dwu-recognized-at-mhs-signing-day-event",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+      "publishedAt": "2026-12-04T00:53:00Z",
+      "content": "Dec. 3MITCHELL Two Mitchell High School athletes signed to play collegiate sports at Dakota Wesleyan University on Wednesday in a ceremony held at MHS.\r\nSenior Matteah Graves will play softball at DW… [+1281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Well-typed.com"
+      },
+      "author": "Zubin Duggal",
+      "title": "Well-Typed.Com: When an interruptible call isn't interruptible",
+      "description": "Asynchronous exceptions are fundamental to Haskell’s concurrency model, allowing\nus to cancel expensive operations and interrupt long-running computations by\nthrowing an exception at the thread running them. They form the basis for common\nand powerful abstrac…",
+      "url": "https://well-typed.com/blog/2026/12/interruptible-ffi/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "Asynchronous exceptions are fundamental to Haskells concurrency model, allowing\r\nus to cancel expensive operations and interrupt long-running computations by\r\nthrowing an exception at the thread runn… [+58510 chars]"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 4,
+  "articles": [
+    {
+      "id": "5be23690d19bb7d53c1fad5948956ca8",
+      "title": "Continental Controls signs $500,000 UGV deal with Micropolis Robotics",
+      "description": "Continental Controls Limited executed a Master Purchase Agreement with Micropolis Robotics on December 4, 2026. Total consideration for the deal stands at $500,000, covering two prototype UGVs and software licenses. The company secures exclusive manufacturing and commercialization rights for UGVs in India. Delivery of units is scheduled within three months from the effective date on a DDP Mumbai basis. The agreement includes five years of warranty and comprehensive technology transfer provisions.",
+      "content": "Continental Controls Limited has executed a Master Purchase Agreement with Micropolis Robotics FZ-LLC and related entities for the acquisition of Unmanned Ground Vehicle (UGV) technology and manufacturing rights. The transaction involves a total cons... [7964 chars]",
+      "url": "https://scanx.trade/stock-market-news/companies/continental-controls-signs-500-000-ugv-deal-micropolis-robotics/58031607",
+      "image": "https://news-images.dhan.co/continental-controls-signs-500-000-ugv-deal-micropolis-robotics.jpg",
+      "publishedAt": "2026-12-05T15:53:35Z",
+      "lang": "en",
+      "source": {
+        "id": "f746366686e467440a63dd26dbb72053",
+        "name": "scanx.trade",
+        "url": "https://scanx.trade",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4fec86216fbadf5b751a548da7107cd6",
+      "title": "Beijing’s robot dog crackdown should be a wake-up call for America",
+      "description": "China just restricted exports of its advanced robotics, which make up 70% of global sales. Now, the US must block Beijing from accessing top AI chips.",
+      "content": "China just limited sales of its lethal robot dogs to foreign competitors, following the United States’ lead on locking down our most sensitive technologies.\nBut Beijing continues to cheat its way into accessing our most advanced super-intelligence ch... [3825 chars]",
+      "url": "https://nypost.com/2026/12/05/opinion/beijings-robot-dog-crackdown-should-be-a-wake-up-call-for-america/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/06PS.OPED3_.C.TA_-1.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-05T15:06:04Z",
+      "lang": "en",
+      "source": {
+        "id": "95a96a1867c4dac6f720e9d08d4c1b96",
+        "name": "New York Post",
+        "url": "https://nypost.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4d56c19bd39de74d9cf923ab8179ecb2",
+      "title": "The Beats 360 Headphones Got a Firmware Update. But Did It Improve Their Sound?",
+      "description": "Commentary: After a Dec. 1 firmware update, some users reported deeper bass and a reduction in a faint background hiss. However, others did not.",
+      "content": "The Beats 360 earned some high marks from reviewers, including me, but received some criticism on Reddit for allegedly having a persistent hiss and delivering underwhelming bass performance compared to previous Beats headphones. While some Beats 360 ... [4420 chars]",
+      "url": "https://www.cnet.com/tech/mobile/beats-360-headphones-firmware-update-sound-improved/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Beats-360-cloud_1.jpg",
+      "publishedAt": "2026-12-05T10:50:06Z",
+      "lang": "en",
+      "source": {
+        "id": "6f4f13c21bb217801ab4b37c367f97aa",
+        "name": "CNET",
+        "url": "https://www.cnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ca03b5843b6e415ef4ae7f85a6bbbe87",
+      "title": "Dr Arjun Dang launches HUNO Health personal health operating system in Bengaluru",
+      "description": "Dr Arjun Dang launches HUNO Health personal health operating system in Bengaluru - Dr Arjun Dang, CEO and Partner of Dr Dangs Lab, has unveiled HUNO Health, a path-breaking Personal Health Operating ... Get Latest News on Business only on lokmattimes.com",
+      "content": "Dr Arjun Dang, CEO and Partner of Dr Dangs Lab, has unveiled HUNO Health, a path-breaking Personal Health Operating System, at IAFMCON 2026, the annual conclave of the Indian Association of Functional Medicine in Bengaluru.\nIndia is drowning in healt... [4216 chars]",
+      "url": "https://www.lokmattimes.com/business/dr-arjun-dang-launches-huno-health-personal-health-operating-system-in-bengaluru-a001-w01/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261205084008_202612.jpg",
+      "publishedAt": "2026-12-05T08:40:21Z",
+      "lang": "en",
+      "source": {
+        "id": "f2ddccedc9e60d844e7a1045928cad48",
+        "name": "Lokmat Times",
+        "url": "https://www.lokmattimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 9,
+  "articles": [
+    {
+      "id": "5ad90a30b4aa8ad4f7caae6a3c0a4e1f",
+      "title": "Transnet Port Terminals hit by cyberattack, declares force majeure",
+      "description": "Transnet Port Terminals declared force majeure following a cybersecurity incident that led to the isolation of one terminal operating system, affecting operations nationwide.",
+      "content": null,
+      "url": "https://www.newsbytesapp.com/news/business/transnet-port-terminals-hit-by-cyberattack-declares-force-majeure/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_12051796589555.jpg",
+      "publishedAt": "2026-12-06T20:40:18Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7e19c4ce4ab55da5fae938229c04169c",
+      "title": "$650 3D-printed robotic hand could change robotics",
+      "description": "NJIT researchers built a 3D-printed robotic hand, the PHD-Hand, for under $650 in parts. It can open containers, use tools and perform sign language gestures.",
+      "content": "The next time you twist open a jar or pick up a screwdriver, consider how much your fingers have to do to make that happen. Most of us don't give it a second thought. Yet even some of today's most advanced robots struggle with these everyday tasks.\nN... [7798 chars]",
+      "url": "https://www.foxnews.com/tech/650-3d-printed-robotic-hand-could-change-robotics",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/3d-printed-robot-hand.jpg",
+      "publishedAt": "2026-12-06T17:50:46Z",
+      "lang": "en",
+      "source": {
+        "id": "8da923084554b2821233d6c5c5f02c97",
+        "name": "Fox News",
+        "url": "https://www.foxnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2aab7534e397b2babc60cba54fadc5fe",
+      "title": "A Raspberry Pi Pico is a better first microcontroller than an ESP32, and the reasons have nothing to do with price",
+      "description": "Learn the hardware before a framework hides it",
+      "content": "Most beginner advice for picking a microcontroller points to ESP32. It has Wi-Fi and Bluetooth built in on the chip; ESPHome turns a YAML file into a working sensor, and there’s a large community to help if you get stuck or need ideas. For smart home... [5096 chars]",
+      "url": "https://www.xda-developers.com/raspberry-pi-pico-better-first-microcontroller-than-esp32-nothing-price/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/raspberry-pi-pico-with-esp32-boards.JPG?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-06T16:00:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2f1e1a7f59eac31efd307a6ea80af467",
+      "title": "South Africa's Transnet declares force majeure after malware disrupts port terminal operations",
+      "description": "South Africa's state-owned logistics operator has declared a force majeure after malicious software affected operations at five container terminals, prompting the precautionary isolation of a terminal operating system.",
+      "content": "South Africa's state-owned logistics operator, Transnet Port Terminals, declared a force majeure on Sunday after a cybersecurity incident led to the precautionary isolation of one of its terminal operating systems. The company detected malicious soft... [954 chars]",
+      "url": "https://www.firstpost.com/tech/south-africas-transnet-declares-force-majeure-after-malware-disrupts-port-terminal-operations-14064862.html",
+      "image": "https://images.firstpost.com/uploads/2026/12/Transnet-2026-12-31a92ed2c5b51efa78a7473224081823.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-06T14:26:26Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e27f9dcfc344a7593a5b5b754e7c6282",
+      "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
+      "description": "Joe Robinson, 26, died from cyanide poisoning after accidentally overdosing on health supplement containing kernel extract",
+      "content": "The father of a 26-year-old man who died after consuming too many apricot kernels in a health supplement has called for them to be banned from sale in the UK.\nJoe Robinson accidentally overdosed on capsules containing apricot kernel extract, leading ... [2775 chars]",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
+      "image": "https://i.guim.co.uk/img/media/11c71f0032f9b5c43fee2074c614ce877ef8756c/386_0_4320_3456/master/4320.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=805d2290dc475cad79c4fc45b92873f1",
+      "publishedAt": "2026-12-06T13:30:06Z",
+      "lang": "en",
+      "source": {
+        "id": "01558c024928d45cf320f6f75eede787",
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "3050795dc009199e7f3df3ef505d02f4",
+      "title": "Made-In-India Mizzo Orion Gets Regulatory Clearance, Could Bring Advanced Robotic Surgery Closer To Patients In Small Towns",
+      "description": "Meril Life Sciences has launched its Made-in-India surgical robotics system, Mizzo Orion, which could expand access to advanced surgery in smaller cities across the country. The company said the system has received CDSCO and DCGI approval. Wider adoption by regional hospitals could reduce patients",
+      "content": "Mumbai: Patients from smaller cities who currently have to travel to metropolitan centres for specialised surgical treatment could eventually have access to robotic-assisted surgery closer to home, following the launch of a new Made-in-India surgical... [3128 chars]",
+      "url": "https://www.freepressjournal.in/mumbai/made-in-india-mizzo-orion-surgical-robotics-system-launched-in-mumbai-to-expand-advanced-healthcare-beyond-metro-cities",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-06/fcmnif6a/IMG-20261205-WA00131.jpg",
+      "publishedAt": "2026-12-06T12:15:49Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6893f0c76e9aaa4c47e17cfb2f5ced8e",
+      "title": "IAF fulfilled ‘Sudarshan chakra’ role, prepared for any eventuality: Air Chief Marshal Ashutosh Dixit",
+      "description": "Outlining the forces technological priorities, ACM Dixit said the IAF was adapting to changes in warfare, with greater emphasis on autonomous systems, human-machine teaming, robotics and AI.",
+      "content": "Chief of Air Staff Air Chief Marshal Ashutosh Dixit on Sunday said the Indian Air Force (IAF) was fully prepared to deal with any eventuality, assuring the country of its air defence capabilities and operational readiness. He said the force had fulfi... [2448 chars]",
+      "url": "https://zeenews.india.com/india/article-iaf-fulfilled-sudarshan-chakra-role-prepared-for-any-eventuality-air-chief-marshal-ashutosh-dixit-3164057",
+      "image": "https://cdn-english.zeenews.com/sites/default/files/2026/12/06/8745-untitled-design-79.png",
+      "publishedAt": "2026-12-06T11:15:42Z",
+      "lang": "en",
+      "source": {
+        "id": "e743cde6ee986921721e83d3957862dc",
+        "name": "Zee News",
+        "url": "https://zeenews.india.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "713b1c4f4e1afab185a84ce8aa90ffe5",
+      "title": "‘IAF Fully Prepared’: Air Chief Marshal updates on strike capabilities, mission Sudarshan Chakra",
+      "description": "Air Chief Marshal Ashutosh Dixit speaks on India's air defence preparedness, Operation Sindoor and the IAF's ability to conduct long-range strikes. At IIT (ISM) Dhanbad's centenary carnival, he also outlines the Air Force's focus on AI, autonomous systems, drones, robotics and indigenous air defence technologies.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/news/defence/iaf-fully-prepared-air-chief-marshal-updates-on-strike-capabilities-mission-sudarshan-chakra/videoshow/136496739.cms",
+      "image": "https://img.etimg.com/thumb/msid-136496739,width-1200,height-900,overlay-etdefence/news/defence/iaf-fully-prepared-air-chief-marshal-updates-on-strike-capabilities-mission-sudarshan-chakra.jpg",
+      "publishedAt": "2026-12-06T09:08:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "dbb38085775766e7bd3ddd6b50c18eaa",
+      "title": "Osceola Science Charter School students represent at VEX World Championship",
+      "description": "The Osceola Science Charter School will be representing Osceola County at the VEX World Championships in robotics later this month. The school’s six teams that qualified for a place in the competition are the Combat Wombats, Techno Titans, Astrobots, Mouse Mafia, Cyber Tigers, and the Pink Skinks.",
+      "content": "The Osceola Science Charter School will be representing Osceola County at the VEX World Championships in robotics later this month. The school’s six teams that qualified for a place in the competition are the Combat Wombats, Techno Titans, Astrobots,... [3347 chars]",
+      "url": "https://www.aroundosceola.com/news/osceola-science-charter-school-students-represent-vex-world-championship-0",
+      "image": "https://www.aroundosceola.com/sites/aroundosceola.com/files/f82551c02d_Ar00103002.jpg",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "4ecbadd82aa9fe7a52c0a3b5454020ab",
+        "name": "Around Osceola",
+        "url": "https://www.aroundosceola.com",
+        "country": "us"
+      }
+    }
+  ]
+}

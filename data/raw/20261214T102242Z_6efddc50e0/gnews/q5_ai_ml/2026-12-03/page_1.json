@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 110,
+  "articles": [
+    {
+      "id": "3fe409611785c3fc60ddb183c1bfdd53",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "description": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
+      "content": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital.\nThis new raise comes just six months a... [1230 chars]",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+      "publishedAt": "2026-12-03T23:49:46Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f9d8423ed8a7fdad2fca28f109c8cc0a",
+      "title": "Omni-Reason-1 Passes 101 of 170 Computer Vision Tasks in Team Tests",
+      "description": "Toronto, Ontario, Canada / Storyteller / Dec 03, 2026 /",
+      "content": null,
+      "url": "https://www.apg-wi.com/online_features/press_releases/omni-reason-1-passes-101-of-170-computer-vision-tasks-in-team-tests/article_6ddc4b01-b536-5efb-a585-a6afd068380e.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/apg-wi.com/content/tncms/assets/v3/editorial/1/de/1de534e7-f40f-5702-a390-e6bf6c1d5238/6b127cd1bfbca.image.jpg?crop=1300%2C683%2C0%2C92&resize=1200%2C630&order=crop%2Cresize",
+      "publishedAt": "2026-12-03T23:23:43Z",
+      "lang": "en",
+      "source": {
+        "id": "1f12cbd96a5e81993e89c183ea1216a5",
+        "name": "APG-WI",
+        "url": "https://www.apg-wi.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3341dbbb9c70be69027baefd9918c1cb",
+      "title": "Omni-Reason-1 Passes 101 of 170 Computer Vision Tasks in Team Tests",
+      "description": "Canada & World Report: Hokin Deng's team at Carnegie Mellon introduced Omni-Reason-1, which passed 101 of 170 vision tasks in tests and responds to video and text prompts with video.",
+      "content": "Canada & World Report: Hokin Deng's team at Carnegie Mellon introduced Omni-Reason-1, which passed 101 of 170 vision tasks in tests and responds to video and text prompts with video.\nToronto, Ontario, Dec. 03, 2026 (GLOBE NEWSWIRE) -- Canada & World ... [6181 chars]",
+      "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/globenewswire/omni-reason-1-passes-101-of-170-computer-vision-tasks-in-team-tests/2483504",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/03/1336092.jpg",
+      "publishedAt": "2026-12-03T22:38:49Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "ac3bca7c7f585800778d3020e91665f7",
+      "title": "Why math proofs are becoming essential as AI attacks speed up",
+      "description": "Math proofs from AWS Greenlight can verify how AI agents behave as attacks unfold in seconds, Amazon's Steve Schmidt told theCUBE at AWS re:Invent.",
+      "content": "With AWS Greenlight, Amazon Web Services Inc. is betting that mathematical proof, not blind trust, will decide how much autonomy companies hand to their AI agents. The bet arrives as attacks that once took weeks to unfold now land in seconds.\nSecurit... [4078 chars]",
+      "url": "https://siliconangle.com/2026/12/03/math-proofs-essential-ai-attacks-speed-up-awsreinvent/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Steve-Schmidt-senior-vice-president-and-chief-security-officer-of-Amazon.com-Inc.-AWS-re-Invent-2026-1.jpg",
+      "publishedAt": "2026-12-03T21:41:52Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f54a947c662327acd4f589f788db207f",
+      "title": "Dash Social Introduces Vision Home, Bringing Brand-Intelligent AI Agents to Enterprise Marketing Teams",
+      "description": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to maintain consistency and control across brands, markets and channels.",
+      "content": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to maintain consistency and control across brands, markets and channels.\nNEW YORK, Dec. 03, 2026 (GLO... [4469 chars]",
+      "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/globenewswire/dash-social-introduces-vision-home-bringing-brand-intelligent-ai-agents-to-enterprise-marketing-teams/2483429",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/03/1335999.jpg",
+      "publishedAt": "2026-12-03T20:57:11Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "46effe5322db7a0e4fe3770e30321305",
+      "title": "Voice brings AI agent orchestration closer to customers",
+      "description": "AI agent orchestration gets a voice layer as ElevenLabs Inc. explains how interruptible agents cut handle times and lift customer satisfaction.",
+      "content": "Enterprises are spinning up AI agents faster than they can govern them, making AI agent orchestration one of the most pressing problems in enterprise technology. Voice is adding a new layer to that problem, as customers increasingly expect to talk to... [3856 chars]",
+      "url": "https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Bruno-Aziza-vice-president-of-data-AI-and-analytics-strategy-of-International-Business-Machines-Corp.-and-Ashley-Kramer-chief-revenue-officer-of-E.jpg",
+      "publishedAt": "2026-12-03T20:51:18Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "39fa4dbbec6e2ad91e0061126ee8a440",
+      "title": "Dash Social Introduces Vision Home, Bringing Brand-Intelligent AI Agents to Enterprise Marketing Teams",
+      "description": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to",
+      "content": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to maintain consistency and control across brands, markets and channels.\nNEW YORK, Dec. 03, 2026 (GLO... [4563 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/dash-social-introduces-vision-home-bringing-brand-intelligent-ai-agents-to-enterprise-marketing-teams/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTc1OSM3OTk5MTg2IzIyOTExNDA=",
+      "publishedAt": "2026-12-03T20:46:37Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "ef23eabf646543bcf0d58a475948b968",
+      "title": "Dash Social Introduces Vision Home, Bringing Brand-Intelligent AI Agents to Enterprise Marketing Teams",
+      "description": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to",
+      "content": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to maintain consistency and control across brands, markets and channels.\nNEW YORK, Dec. 03, 2026 (GLO... [4563 chars]",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/dash-social-introduces-vision-home-bringing-brand-intelligent-ai-agents-to-enterprise-marketing-teams/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTc1OSM3OTk5MTg2IzIyOTExNDA=",
+      "publishedAt": "2026-12-03T20:46:29Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "1750b9a73a200a9b8c5a4a7a543ebce2",
+      "title": "Dash Social Introduces Vision Home, Bringing Brand-Intelligent AI Agents to Enterprise Marketing Teams",
+      "description": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to",
+      "content": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to maintain consistency and control across brands, markets and channels.\nNEW YORK, Dec. 03, 2026 (GLO... [4563 chars]",
+      "url": "https://lfpress.com/press-releases/globe-newswire/dash-social-introduces-vision-home-bringing-brand-intelligent-ai-agents-to-enterprise-marketing-teams/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTc1OSM3OTk5MTg2IzIyOTExNDA=",
+      "publishedAt": "2026-12-03T20:46:22Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "1eeeb46700185fe4237de0d21c5b7ad1",
+      "title": "Dash Social Introduces Vision Home, Bringing Brand-Intelligent AI Agents to Enterprise Marketing Teams",
+      "description": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to",
+      "content": "Built on a decade of Vision AI and more than 700,000 unique brand models, Vision Home delegates day-to-day work to agents, enabling enterprise teams to maintain consistency and control across brands, markets and channels.\nNEW YORK, Dec. 03, 2026 (GLO... [4563 chars]",
+      "url": "https://www.thewhig.com/press-releases/globe-newswire/dash-social-introduces-vision-home-bringing-brand-intelligent-ai-agents-to-enterprise-marketing-teams/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg4OTc1OSM3OTk5MTg2IzIyOTExNDA=",
+      "publishedAt": "2026-12-03T20:46:18Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

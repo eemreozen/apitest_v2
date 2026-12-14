@@ -1,0 +1,604 @@
+{
+  "status": "ok",
+  "totalResults": 46,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Agum.com"
+      },
+      "author": "godot",
+      "title": "Show HN: Agum – A Good User Messenger",
+      "description": "Hi all, this is just a fun side project of something I wish existed this era.Sometimes I have files to send/receive to friends and family that is either too large (many GBs) or maybe is private (family videos, or documents) that I don't want to upload to a cl…",
+      "url": "https://agum.com/",
+      "urlToImage": "https://agum.com/screenshots/chat-icq.png",
+      "publishedAt": "2026-12-06T23:57:47Z",
+      "content": "What is Wormhole Instant Messenger (WHIM)?\r\nagum implements WHIM 1.0, an open protocol for buddy-list IM with wormhole-encrypted messages and files.\r\n<ul><li>Control plane - accounts, friends, and pr… [+1171 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Omgubuntu.co.uk"
+      },
+      "author": "Joey Sneddon",
+      "title": "DeaDBeef 1.10.4 adds easy layout undo, cover art editing",
+      "description": "A new version of DeaDBeef, the open source audio player, is out with support for playing network streams and HLS via ffmpeg. DeaDBeeF 1.10.4 bolsters handling, re-enabling its MusicBrainz cover art fetcher and adding an option to hide the inline album art in …",
+      "url": "https://www.omgubuntu.co.uk/2026/12/deadbeef-1104-update-album-artwork",
+      "urlToImage": "https://www.omgubuntu.co.uk/wp-content/uploads/2025/04/deadbeef-music-player-logo.jpg",
+      "publishedAt": "2026-12-06T22:57:23Z",
+      "content": "A new version of DeaDBeef, the open source audio player, is out with support for playing network streams and HLS via ffmpeg.\r\nDeaDBeeF 1.10.4 bolsters handling, re-enabling its MusicBrainz cover art … [+2137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Bitcoin Core Portable 32.1 (cryptocurrency) Released",
+      "description": "A new version of Bitcoin Core Portable has been released. It's the original peer-to-peer cryptocurrency. It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com Platform. And it's open source and completely free. Update a…",
+      "url": "https://portableapps.com/news/2026-12-06--bitcoin-portable-32.1-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T21:43:10Z",
+      "content": "A new version of Bitcoin Core Portable has been released. It's the original peer-to-peer cryptocurrency. It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com … [+1749 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "description": "The firmware for MediaTek MT7601U USB NICs. Contribute to matu6968/open-mt7601u-fw development by creating an account on GitHub.",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "urlToImage": "https://opengraph.githubassets.com/e5a8c89381253f79e513d60c8d2511ac9cdcb48d692d76295d6931b5d70b405d/matu6968/open-mt7601u-fw",
+      "publishedAt": "2026-12-06T21:33:36Z",
+      "content": "RAM firmware for MediaTek MT7601U USB 802.11n adapters. The target is station\r\noperation with Linux's in-tree mt7601u driver. Linux handles association, key\r\ninstallation, channel selection, and rate… [+4690 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Ionut Ilascu",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "description": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/06/ArtexPot_hacks_ARTEX_AI.png",
+      "publishedAt": "2026-12-06T21:27:55Z",
+      "content": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.\r\nAn open-s… [+6593 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "K1024.org"
+      },
+      "author": null,
+      "title": "Iustin Pop: Speeding up everything",
+      "description": "I will try to make this post a bit more logical than my previous\npost, even though I’m still\nmind-blown by how everything related to software has been sped up. And I don’t\nmean 2x - it’s likely 10x, if not more.\nLet’s just talk about writing some open-source …",
+      "url": "https://k1024.org/posts/2026/2026-12-06-speeding-up-everything/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T20:54:55Z",
+      "content": "I will try to make this post a bit more logical than my previous\r\npost, even though Im still\r\nmind-blown by how everything related to software has been sped up. And I dont\r\nmean 2x - its likely 10x, … [+7908 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plannotator.ai"
+      },
+      "author": "ramoz",
+      "title": "Show HN: A dedicated inbox for code review",
+      "description": "Plannotator Inbox for Code Review is out & stable. Built and integrated over the past couple of months: - Risk based signals\n - Bulk actions (merge, Claude Ship for any agent)\n - Guided Reviews / Pictures / Discussion Thread\n - Semantic Diffs visualized via c…",
+      "url": "https://plannotator.ai/inbox/review/",
+      "urlToImage": "https://plannotator.ai/assets/inbox/inbox-review-og.jpg",
+      "publishedAt": "2026-12-06T20:31:28Z",
+      "content": "<li>Your own risk rules\r\nWrite what is risky to you in plain words. An agent you pick ranks each pull request High, Medium or Low, and you can filter by it.\r\n</li><li>Stacked pull requests\r\nReview on… [+763 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blendernation.com"
+      },
+      "author": null,
+      "title": "Simpler: a free, open-source rendering app built on Blender and Cycles",
+      "description": "Simpler is a free, GPL-licensed Windows application that puts Blender 5.2 and Cycles behind a simpler interface focused on photorealistic stills for architecture, interiors and landscapes.\nSource",
+      "url": "https://www.blendernation.com/2026/12/06/simpler-a-free-open-source-rendering-app-built-on-blender-and-cycles/",
+      "urlToImage": "https://www.blendernation.com/wp-content/uploads/2026/12/simpler-blendernation-cattedrale-1456x672-1-800x450.jpg.webp",
+      "publishedAt": "2026-12-06T20:00:00Z",
+      "content": "Simpler is a free, GPL-licensed Windows application that puts Blender 5.2 and Cycles behind a simpler interface focused on photorealistic stills for architecture, interiors and landscapes. It doesn’t… [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "Beacon",
+      "description": "Open-source antivirus and security platform specification with real-time malware detection, AI-assisted threat analysis, ransomware protection, phishing defense, and forensic incident reporting.",
+      "url": "https://kitploit.com/en/tools/gitlab/roxanne_ardary/beacon",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/62077/0a482d41689cc7485b067f1c53c8cd540a06ca6bed69d5894607e1024851948d-social-v1.webp",
+      "publishedAt": "2026-12-06T19:40:36Z",
+      "content": "Shining Light on Hidden Malware\r\nOverview\r\nBeacon is an open-source innovation initiative focused on developing a comprehensive, community-driven antivirus and cybersecurity specification. It establi… [+7357 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Reproducible-builds.org"
+      },
+      "author": null,
+      "title": "Reproducible Builds: Reproducible Builds in November 2026",
+      "description": "Welcome to the November 2026 report from the Reproducible Builds project!\n\n\n\nIn our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap about what problem our project intends to solve, whilst anyo…",
+      "url": "https://reproducible-builds.org/reports/2026-11/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T19:23:47Z",
+      "content": "Welcome to the November 2026 report from the Reproducible Builds project!\r\nIn our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap ab… [+13448 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mako.cc"
+      },
+      "author": "Benjamin Mako Hill",
+      "title": "Benjamin Mako Hill: Peer Production: The Book!",
+      "description": "I published a book! The book, Peer Production, is written with Aaron Shaw and Christian Pentzold and published by MIT Press as part of their Essential Knowledge Series (EKS): a collection of short books (mostly by academics) that provide concise overviews of …",
+      "url": "https://mako.cc/copyrighteous/peer-production-the-book",
+      "urlToImage": "https://s0.wp.com/i/blank.jpg",
+      "publishedAt": "2026-12-06T18:57:42Z",
+      "content": "I published a book! The book, Peer Production, is written with Aaron Shaw and Christian Pentzold and published by MIT Press as part of their Essential Knowledge Series (EKS): a collection of short bo… [+3970 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Revereintel.com"
+      },
+      "author": "Dominic_P",
+      "title": "Show HN: Revere – early warnings from silent security fixes in NPM packages",
+      "description": "Hi everyone,I want to show you all a new project that I've been working on since this past October's security issues. It's called Revere (think \"the exploits are coming!\"). Its end goal is to provide an early warning system for people's tech stacks and find n…",
+      "url": "https://revereintel.com/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T18:43:27Z",
+      "content": "What ecosystems and sources does Revere monitor?\r\nnpm today, with PyPI and Cargo next. Sources: upstream git commits, OSV and CISA KEV. Public exploit chatter will come with socialdog in Revere Plati… [+1648 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Craphound.com"
+      },
+      "author": "Cory Doctorow",
+      "title": "Personal computing",
+      "description": "This week on my podcast, I read “Personal computing,” a recent essay from my Pluralistic blog about the role vibe coding plays in personal disenshittification, and what that means for free/open source software. In theory, “anyone” can modify, improve or custo…",
+      "url": "https://craphound.com/news/2026/12/06/personal-computing/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T18:13:11Z",
+      "content": "This week on my podcast, I read “Personal computing,” a recent essay from my Pluralistic blog about the role vibe coding plays in personal disenshittification, and what that means for free/open sourc… [+1403 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "sandy191020",
+      "title": "Show HN: Autotune – Genetic LLVM phase-ordering CLI that beats Clang -O3",
+      "description": "AI-guided LLVM compiler optimization system &amp; phase-ordering doctor for C/C++ workloads with empirical correctness verification &amp; zero fake metrics. - youknowme19/Autotune-The-Phase-Orderin...",
+      "url": "https://github.com/youknowme19/Autotune-The-Phase-Ordering-CLI-Doctor",
+      "urlToImage": "https://opengraph.githubassets.com/73d499526712f502f6851600430864c9c5c2b0688dac26539551ddfe0e5a7a62/youknowme19/Autotune-The-Phase-Ordering-CLI-Doctor",
+      "publishedAt": "2026-12-06T17:50:37Z",
+      "content": "Compilers like Clang and GCC use fixed, general-purpose pass pipelines (such as -O3 or -O2). While these standard pipelines perform acceptably across millions of disparate software projects, they are… [+14544 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "manili",
+      "title": "Show HN: ButterSim – RTL simulation accelerator built with Gemini",
+      "description": "Hi HN,Over the past year I've been building ButterSim, a HW/SW platform for accelerating RTL simulation inspired by the MICRO '23 ASH paper (custom dataflow compiler + synthesizable 256-worker multi-tile RTL + cycle-accurate virtual platform with DRAMSim3/Boo…",
+      "url": "https://github.com/manili/ButterSim",
+      "urlToImage": "https://opengraph.githubassets.com/971b068f51a217ea7eed2ce6f801bfe0701165c4291a45d325e50fd6dc4a2f9b/manili/ButterSim",
+      "publishedAt": "2026-12-06T17:38:53Z",
+      "content": "ButterSim (BSM / btrsim) is a vertically integrated hardware-software platform for accelerating RTL simulation, pairing the custom bsm_compiler dataflow compiler (sw/bsm_compiler) with a multi-tile A… [+27991 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Parth Shah",
+      "title": "I found a free open-source app that makes Windows File Explorer feel ancient",
+      "description": "The upgrade Windows never delivered",
+      "url": "https://www.xda-developers.com/found-free-open-source-app-that-makes-windows-file-explorer-feel-ancient/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/files-app-on-windows.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-06T17:30:23Z",
+      "content": "I never thought replacing Windows File Explorer would make a meaningful difference to my daily workflow. After all, how much room for innovation could there possibly be in an app designed to move, co… [+5566 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Will Mccurdy",
+      "title": "This Chinese Open-Source AI Tool Was Reportedly Used in Government Hacks",
+      "description": "The open-source tool has since been removed from GitHub, but it is still thought to be widely available.\nIn the past few months, we've seen numerous firms, including Microsoft and cybersecurity firm CrowdStrike, sound the alarm about how open-source AI tools,…",
+      "url": "https://uk.pcmag.com/business-1/168917/this-chinese-open-source-ai-tool-was-reportedly-used-in-government-hacks",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/t/this-chine/this-chinese-open-source-ai-tool-was-reportedly-used-in-gove_pms7.jpg",
+      "publishedAt": "2026-12-06T16:48:46Z",
+      "content": "In the past few months, we've seen numerous firms, including Microsoft and cybersecurity firm CrowdStrike, sound the alarm about how open-source AI tools, including tools made in China, are being act… [+1694 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Andreas Jakobi",
+      "title": "DLSS Unlocked mod boosts RTX 30 and RTX 20 by up to 20 percent",
+      "description": "The open-source DLSS Unlocked modification brings INT8 acceleration to older GeForce RTX 20 and RTX 30 graphics cards across Super Resolution, Ray Reconstruction, and Frame Generation. Early benchmarks show noticeable frame rate gains, though some titles exhi…",
+      "url": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/DLSS-Unlocked-Teaser-Github-ShyVortex.jpeg",
+      "publishedAt": "2026-12-06T15:55:00Z",
+      "content": "Older Nvidia GeForce RTX 20 and RTX 30 graphics cards receive a substantial performance boost through the community-built DLSS Unlocked modification. Building upon version 0.4.3 of the DLSSG for SM86… [+1875 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "anahiemrider",
+      "title": "Show HN: Kritado – my take on a to-do list and journal",
+      "description": "There are hundreds, if not thousands, of alternatives out there. Kritado brings together the features I want for myself. I’m sharing it in case it helps someone else.The Windows app is free, with no ads or tracking. The code is open source. You’re welcome to …",
+      "url": "https://ashwinraghavendra.github.io/kritado/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T15:24:53Z",
+      "content": "Explore a to-do list and journal with fictional entries and five years of task history. Changes disappear when you refresh or leave.\r\nOpen sample workspace<ul><li>Open Journal and turn a line from th… [+326 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Subtru.com"
+      },
+      "author": "calebrider",
+      "title": "Show HN: I built an open source RevenueCat alternative – SubTru",
+      "description": "When I was building my first mobile app for iOS and Android, I spent months trying to develop reliable subscription management for my users. After that painful experience, I decided to build an open source subscription event handler to make it easier for myse…",
+      "url": "https://subtru.com/",
+      "urlToImage": "https://subtru.com/docs/how-subtru-works.png",
+      "publishedAt": "2026-12-06T15:12:40Z",
+      "content": "You can call provider APIs, but they don't give you an access answer. They return provider-specific subscription data, and your app still has to interpret cancellations, grace periods, payment retrie… [+751 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "hkedia08",
+      "title": "Show HN: Ghostless – Open-source direct ATS job radar with zero ghost jobs",
+      "description": "Zero ghost jobs — direct ATS job radar across Greenhouse, Ashby, Lever, SmartRecruiters &amp; Workday with original first_published freshness filter, referral matcher, and safe autofill. - hkedia08...",
+      "url": "https://github.com/hkedia08/ghostless",
+      "urlToImage": "https://opengraph.githubassets.com/0b356af1ae79ad4ef867f4b174fbc367686e544effd97204d56914843f89317d/hkedia08/ghostless",
+      "publishedAt": "2026-12-06T14:37:06Z",
+      "content": "Ghostless scans 1,300+ company career APIs directly (Greenhouse, Ashby, Lever, SmartRecruiters, Workday, Workable) killing 30+ day ghost reposts using original first_published timestamps, matching yo… [+1532 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Hamed Paydarfar",
+      "title": "Someone built WSL for macOS, and it runs Xcode on Windows",
+      "description": "An open-source layer spins up an Intel macOS VM on Windows and surfaces Xcode windows alongside native apps.",
+      "url": "https://www.makeuseof.com/someone-built-wsl-for-macos-and-it-runs-xcode-on-windows/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/wsm-macos-on-windows-desktop.JPG?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-06T14:06:16Z",
+      "content": "Summary\r\n<ul><li>\r\n WSM runs macOS apps as standalone windows on Windows; Xcode GUI and iOS Simulator run (simulator experimental).\r\n </li><li>\r\n WSM runs an Intel macOS VM via QEMU on x64 PCs and tr… [+2598 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Chrome feels incomplete until you install these 4 open-source extensions - MakeUseOf",
+      "description": "Chrome feels incomplete until you install these 4 open-source extensions  MakeUseOf",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YQ0sxeTV6enp0OHV6V19QdnBpbVV6WFNQc0dDc2lROXJ2Ujh4QTI0SEg0ejhfeTk3UGRqNVJ2UTY3bWxOckRrWl9fOFNfMWNmRmprcEtrazU2TTBwSDFneXZJczRJVHM?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAaLmrjj4g0-XNjJrB5crDoP-HCz4QYgQBZqaPZ_945nkX1dltkAGoAkSbjoA7FnRgik9aM2zAXfKww2L-zXWO5VhvEc0np",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T14:00:17Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Chezmaurice.eu"
+      },
+      "author": "ckemmler",
+      "title": "Show HN: Maurice – open-source AI assistant that works from your own notes",
+      "description": "An AI assistant that adds to what you know, instead of thinking for you: notes, memory and domains built from what you read in Carnet and what the people you trust share with you. In a container on your own server or hosted in Europe; we don’t read your conve…",
+      "url": "https://www.chezmaurice.eu/",
+      "urlToImage": "https://www.chezmaurice.eu/ill/share-europe.jpg?v=20261107",
+      "publishedAt": "2026-12-06T13:41:46Z",
+      "content": "Maurice for iPhone, iPad and Mac\r\nCarnet for iPhone and iPad\r\nMaurice for Android\r\nCarnet for AndroidThe apps open onto your Maurice: create yours first.\r\nOn Android, the apps come through Obtainium,… [+636 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "wBlock v4.0.0",
+      "description": "Free, open-source Safari ad blocker for macOS, iOS, iPadOS and visionOS. Up to 750,000 rules, custom filter lists, userscripts and userstyles. No subscription.",
+      "url": "https://kitploit.com/en/posts/wblock-f3815124a183cd1b",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/9565/4c10c91d9e188bdeaa488c6a4596e3eb119057d460c4e1e8f4eda155149c19af.png",
+      "publishedAt": "2026-12-06T12:53:48Z",
+      "content": "Features\r\nBlocking\r\nUp to 750,000 Safari content-blocking rules across five content blockers plus 30,000 Declarative Net Request rules, powered by a custom Rust filter engine (wblock-engine) built ar… [+4430 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "thfeed",
+      "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "description": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186981763",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T12:12:35Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lostcarpark.com"
+      },
+      "author": null,
+      "title": "LostCarPark Drupal Blog: Advent Calendar day 6 – Once a Drupaler, Apparently Always a Drupaler",
+      "description": "Advent Calendar day 6 – Once a Drupaler, Apparently Always a Drupaler\njames\nSun, 12/06/2026 - 12:00\n\n\n \n\n\n\n \n There was a time when much of my open source identity revolved around Drupal. I spent a lot of time mentoring contributors and helping newcomers find…",
+      "url": "https://lostcarpark.com/advent/2026/6/once-drupaler",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T12:00:46Z",
+      "content": "There was a time when much of my open source identity revolved around Drupal. I spent a lot of time mentoring contributors and helping newcomers find their footing in the community.\r\nAmyJune at KubeC… [+2845 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "editors@tomshardware.com (Jhet Borja) , Jhet Borja",
+      "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "description": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/PMYKTpAHf85wzqJeRCoAPS-2560-80.jpg",
+      "publishedAt": "2026-12-06T12:00:00Z",
+      "content": "nvdriver, the open-source Nvidia GPU driver on Linux, is coming to Windows; the custom driver unlocks more VRAM bandwidth, removes NVENC restrictions, allows PCIe Peer-to-Peer communication, and much… [+2702 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": null,
+      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T11:01:42Z",
+      "content": "Hi all,Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries.\r\nThe main highlight in 0.6.0 is that clx now pass… [+160 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pockettools.in"
+      },
+      "author": "infasmuhammed",
+      "title": "Show HN: Pocket Tools – 63 PDF, image and dev tools that never upload your files",
+      "description": "63 free, open-source, installable browser tools across Pocket Everyday and Pocket Dev. PDFs, images, text, JSON, regex, colors, hashes and more. No uploads.",
+      "url": "https://pockettools.in/home/",
+      "urlToImage": "https://pockettools.in/og-image.png",
+      "publishedAt": "2026-12-06T10:00:01Z",
+      "content": "Pocket Everyday and Pocket Dev are live now. These planned apps will stay separate too, so each PWA remains focused, fast and offline-friendly.PlannedPocket SEO\r\nMeta preview, OpenGraph, slugs, sitem… [+402 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": null,
+      "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+      "description": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, e…",
+      "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2023/07/16184227/week-in-review.jpg",
+      "publishedAt": "2026-12-06T09:00:13Z",
+      "content": "Heres an overview of some of last weeks most interesting news, articles, interviews and videos:\r\nZurichs CISO on Microsoft 365, rogue AI projects and 3 a.m. incidentsIn this Help Net Security intervi… [+19663 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "mk",
+      "title": "Android 18 ออก Beta 1, กลับมาออก Major ปีละรุ่น, เน้นจัดการหน่วยความจำ",
+      "description": "Android 18 ออก Beta 1, กลับมาออก Major ปีละรุ่น, เน้นจัดการหน่วยความจำ\n\n \n Body\r\n\n กูเกิลออก Android 18 Beta 1 (โค้ดเนม Daifuku) ในเดือนธันวาคม 2026 ถือว่าออกเร็วกว่า Android 17 Beta 1 ในเดือนกุมภาพันธ์ อยู่มาก โดยกูเกิลอธิบายว่านโยบายใหม่คือการออกขนานกันไปกั…",
+      "url": "https://www.blognone.com/node/152326",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/android17-18.jpg",
+      "publishedAt": "2026-12-06T08:20:06Z",
+      "content": "Android 18 Beta 1 ( Daifuku) 2026 Android 17 Beta 1 Android 17 QPR3 Beta Beta \r\nAndroid 18 2/2027 (minor SDK) 1/2028 Android 16/17 major/minor \r\nAndroid 18 Beta 1 foreground background ( data sync, m… [+325 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blendernation.com"
+      },
+      "author": null,
+      "title": "lodsmith: local low-poly game props from JSON recipes",
+      "description": "lodsmith is a free, open-source (Apache-2.0) Blender add-on for making low-poly indie game props locally.\nSource",
+      "url": "https://www.blendernation.com/2026/12/06/lodsmith-local-low-poly-game-props-from-json-recipes/",
+      "urlToImage": "https://www.blendernation.com/wp-content/uploads/2026/09/blendernation-hero-800x450.png.webp",
+      "publishedAt": "2026-12-06T08:00:00Z",
+      "content": "lodsmith is a free, open-source (Apache-2.0) Blender add-on for making low-poly indie game props locally.\r\nInstall it, pick a recipe such as crate, hit Build, and you get named mesh parts with a know… [+323 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Huggingface.co"
+      },
+      "author": "pr1001",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "urlToImage": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "publishedAt": "2026-12-06T05:47:02Z",
+      "content": ":last-child]:mb-0\"&gt;Reinforcement Learning of Qwen 4 for cyber defense with TRL&lt;/strong&gt;\",\"children\":[{\"id\":\"the-pipeline\",\"label\":\"The pipeline\",\"children\":[],\"isValid\":true,\"title\":\"The pip… [+24359 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Scootch.dev"
+      },
+      "author": "unitof",
+      "title": "Scootch — Design QA inspector for agent-built React apps",
+      "description": "Scootch is a free, open source design inspector for React. Tweak spacing, type, colour and more in the browser against your tokens, and hand the notes to your AI agent for faster design feedback.",
+      "url": "https://scootch.dev/",
+      "urlToImage": "https://scootch.dev/opengraph-image.png?opengraph-image.1v3qby_mj2-5s.png",
+      "publishedAt": "2026-12-06T05:47:02Z",
+      "content": "( A )\r\nFine-tune values intuitively\r\n++++\r\nClick any element and change its spacing, layout, type, fill and more. Drag a value, type one, or pick a token; it all renders live on the page, and registe… [+112 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "groenewege",
+      "title": "GitHub - shadcn/laravel-starter-kits: Starter Kits for Laravel PHP, Laravel Rust and Laravel Go. Available for React, Vue and Svelte. Build using UI SDK. · GitHub",
+      "description": "Starter Kits for Laravel PHP, Laravel Rust and Laravel Go. Available for React, Vue and Svelte. Build using UI SDK. - shadcn/laravel-starter-kits",
+      "url": "https://github.com/shadcn/laravel-starter-kits",
+      "urlToImage": "https://opengraph.githubassets.com/94747fef0ae2fe7039467d4d11f442912c31ec24b0d23633ecd3b07ff9be6cdf/shadcn/laravel-starter-kits",
+      "publishedAt": "2026-12-06T05:47:02Z",
+      "content": "Laravel's starter kits, with their component layer built on UI SDK.\r\n<table><tr><th>Folder</th><th>Backend</th><th>Frontend</th></tr>\r\n<tr><td>php-react/</td><td>Laravel PHP</td><td>React</td></tr><t… [+1031 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "AirSync Brings Mac Continuity, Share-Menu Transfers, and Screen Mirroring to Android",
+      "description": "An open-source SwiftUI app requires macOS 14.5, taps optional Homebrew tools like scrcpy and adb for mirroring, and skips folder transfers for now.",
+      "url": "https://lockergnome.com/airsync-android-macos-continuity-share-mirroring/",
+      "urlToImage": "https://lockergnome.com/_astro/airsync-android-macos-continuity-share-mirroring.Pz0Lcaeo_Z1iQaP0.jpg",
+      "publishedAt": "2026-12-06T04:46:25Z",
+      "content": "TL;DR\r\nAirSync pairs an Android phone with a Mac over a local AES-encrypted network to restore shared clipboards, desktop notification controls, Quick Share transfers, media status, and wireless scre… [+5195 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Holofin",
+      "title": "Benchmark de détection des documents redessinés par un générateur d'images IA (bulletins de paie, relevés)",
+      "description": "Benchmark de détection des pages de documents financiers (bulletins de paie, relevés bancaires) **modifiées par un générateur d'images IA** : 200 pages, 100 modifiées par IA et 100 authentiques, toutes passées par le même pipeline de téléversement.\n\nDétecteur…",
+      "url": "https://www.data.gouv.fr/datasets/benchmark-de-detection-des-documents-redessines-par-un-generateur-dimages-ia-bulletins-de-paie-releves",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~QmVuY2htYXJrIGRlIGTDqXRlY3Rpb24gZGVzIGRvY3VtZW50cyByZWRlc3NpbsOpcyBwYXIgdW4gZ8OpbsOpcmF0ZXVyIGQnaW1hZ2VzIElBIChidWxsZXRpbnMgZGUgcGFpZSwgcmVsZXbDqXMp%2CorgName_Holofin%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzhjLzY4MmViZDZhODU0MzkwYmFkY2U2NTlmNzdmODVjOS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9iZW5jaG1hcmstZGUtZGV0ZWN0aW9uLWRlcy1kb2N1bWVudHMtcmVkZXNzaW5lcy1wYXItdW4tZ2VuZXJhdGV1ci1kaW1hZ2VzLWlhLWJ1bGxldGlucy1kZS1wYWllLXJlbGV2ZXMi%2Cs_F4VmuxgJ6NmYCrIA.png",
+      "publishedAt": "2026-12-06T03:40:33Z",
+      "content": "Benchmark de détection des pages de documents financiers (bulletins de paie, relevés bancaires) modifiées par un générateur d'images IA : 200 pages, 100 modifiées par IA et 100 authentiques, toutes p… [+1090 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Sanjay Sharma",
+      "title": "A Malayali engineer walked away from his dream job at Google to build an alternative to Google Photos, where even the company cannot access users' photographs",
+      "description": "Former Google engineer Vishnu Mohandas left the tech giant to build Ente, an end-to-end encrypted photo-storage platform that puts user privacy at its core. Founded on the belief that people should retain control over their personal memories, Ente uses client…",
+      "url": "https://timesofindia.indiatimes.com/education/news/a-malayali-engineer-walked-away-from-his-dream-job-at-google-to-build-an-alternative-to-google-photos-where-even-the-company-cannot-access-users-photographs/articleshow/136492433.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136492533/136492533.jpg",
+      "publishedAt": "2026-12-06T03:23:26Z",
+      "content": "There is something peculiar about the way people store their memories today. We take photographs of our families, save videos of our children, document our travels and preserve moments we know we wil… [+11125 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Aqua WebKit Gives 2013's Safari 7 a Modern Engine and Full uBlock Origin on OS X Mavericks",
+      "description": "The self-hosted backport stitches together upstream networking, media, and crypto libraries using language-model-generated polyfills, though compiling it requires a current macOS SDK and an overnight build.",
+      "url": "https://lockergnome.com/aqua-webkit-modern-safari-7-os-x-mavericks-ublock-origin/",
+      "urlToImage": "https://lockergnome.com/_astro/aqua-webkit-modern-safari-7-os-x-mavericks-ublock-origin.aGD2Mf7r_2vjGkk.jpg",
+      "publishedAt": "2026-12-06T01:51:51Z",
+      "content": "TL;DR\r\nDeveloper Wowfunhappy built Aqua WebKit, a drop-in engine replacement that lets Safari 7 on OS X 10.9 Mavericks render modern sites and run full uBlock Origin without touching a single line of… [+5090 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "Zero-Breach-Toolkit v3.0.4",
+      "description": "Offline, open-source scanner that checks Windows, macOS, Linux, Android devices and iPhone backups for traces of known mercenary spyware indicators.",
+      "url": "https://kitploit.com/en/posts/zero-breach-toolkit-23e0c89e363c8151",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/58574/1f4b7d779aa0e3ca3cad81a803b59e3c39001ef854c1bc78d44dab1a7400f564-social-v1.webp",
+      "publishedAt": "2026-12-06T00:52:55Z",
+      "content": "Kitploit is a directory of hacking, cybersecurity, and pentesting tools. Discover the latest project updates to find vulnerabilities, analyze systems, automate testing, and strengthen your security."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Labshelf.org"
+      },
+      "author": "lucanasser",
+      "title": "Show HN: LabShelf – Papers, executable notes, and manuscripts in VS Code",
+      "description": "I’m an undergrad in Brazil. I started building LabShelf an extension for VS Code when I began a research project at my university earlier this year. I was writing LaTeX in Overleaf, keeping papers in a reference manager, and doing calculations in Mathematica.…",
+      "url": "https://labshelf.org/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T00:51:15Z",
+      "content": "PDFs, notes and manuscript sources are ordinary files in a folder you choose. To use them on another computer, sync that folder with the tool you already use. Live collaboration is there when you wan… [+208 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "HyScribe Replaces WordPress's PHP Runtime With Rust Without Touching Your Database",
+      "description": "After October's PHP2Shell flaw exposed the risks of running PHP at all, a new open-source project swaps in a native binary and WebAssembly plugin sandboxes—though no popular WordPress plugins work yet.",
+      "url": "https://lockergnome.com/hyscribe-rust-wordpress-replacement-same-database/",
+      "urlToImage": "https://lockergnome.com/_astro/hyscribe-rust-wordpress-replacement-same-database.DIV55lNg_Z2tY8Ef.jpg",
+      "publishedAt": "2026-12-06T00:50:30Z",
+      "content": "TL;DR\r\nHyScribe is an early-stage Rust binary that serves an existing WordPress 7.0 or 7.1 database and wp-content folder with no schema changes, letting you roll back to standard PHP anytime. Defaul… [+5501 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "LibreWolf Portable 161.0.1-1 (web browser) Released",
+      "description": "A new version of LibreWolf Portable has been released. LibreWolf is a custom browser based on Firefox®, focused on privacy, security and freedom. It's packaged in PortableApps.com Format so it can easily integrate with the PortableApps.com Platform. And it's …",
+      "url": "https://portableapps.com/news/2026-12-05--librewolf-portable-161.0.1-1-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T00:34:24Z",
+      "content": "A new version of LibreWolf Portable has been released. LibreWolf is a custom browser based on Firefox®, focused on privacy, security and freedom. It's packaged in PortableApps.com Format so it can ea… [+1271 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Google Chrome Portable 161 Dev (web browser) Released",
+      "description": "A new version of Google Chrome Dev Portable has been released. Google Chrome Portable is a web browser that runs web pages and applications with lightning speed. It's designed to be simple and stylish. This release updates Google Chrome to the latest Dev vers…",
+      "url": "https://portableapps.com/news/2026-12-05--google-chrome-portable-161-dev-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T00:33:05Z",
+      "content": "A new version of Google Chrome Dev Portable has been released. Google Chrome Portable is a web browser that runs web pages and applications with lightning speed. It's designed to be simple and stylis… [+1929 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Burner, an Open-Source CLI, Gives Muse a Spare Android Phone in Your Drawer Over Tailscale",
+      "description": "Built by @tropoFarmer with a 10-minute setup and zero cloud servers, the workaround keeps one plugged-in display awake at home so local Bluetooth gear and mobile-only services stop flagging bot traffic.",
+      "url": "https://lockergnome.com/burner-open-source-cli-spare-android-phone-tailscale/",
+      "urlToImage": "https://lockergnome.com/_astro/burner-open-source-cli-spare-android-phone-tailscale.DQ_kL8ua_1OeFdI.jpg",
+      "publishedAt": "2026-12-06T00:15:50Z",
+      "content": "TL;DR\r\nBurner is a free, MIT-licensed command-line tool that links Muse to an unused Android handset over Android wireless debugging and Tailscale, letting the assistant tap, type, and run mobile app… [+5020 chars]"
+    }
+  ]
+}

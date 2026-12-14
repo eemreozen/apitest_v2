@@ -1,0 +1,26 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 1,
+  "articles": [
+    {
+      "id": "b1f62c59ec2a5c25554720f703e48024",
+      "title": "LogicMonitor acquires Openlayer to put trusted AI to work",
+      "description": "Openlayer brings AI observability, evaluations, AI Gateway, and governance guardrails to LogicMonitor’s agentic control plane for Autonomous Operations.",
+      "content": "COMPANY NEWS: Openlayer brings AI observability, evaluations, AI Gateway, and governance guardrails to LogicMonitor’s agentic control plane for Autonomous Operations.\nLogicMonitor®, the AI-first platform for Autonomous IT, has announced it has comple... [4455 chars]",
+      "url": "https://itwire.com/guest-articles/company-news/logicmonitor-acquires-openlayer-to-put-trusted-ai-to-work",
+      "image": "https://media.itwire.com/2026/12/09/logicmonitor-acquires-openlayer-to-put-trusted-ai-to-work-d3aaddde78c3.webp",
+      "publishedAt": "2026-12-09T22:53:53Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    }
+  ]
+}

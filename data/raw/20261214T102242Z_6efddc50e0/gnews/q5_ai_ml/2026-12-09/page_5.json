@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 157,
+  "articles": [
+    {
+      "id": "1c7cc9c5855803bd608d782daae1412d",
+      "title": "Xage Security raises $65M to control what AI agents and machines can access",
+      "description": "GI Partners led the $65M round in Xage Security, which guards energy networks and says its recurring revenue more than quadrupled in 2026.",
+      "content": "Xage Security has raised $65M led by GI Partners, taking its total funding to $155M. It says recurring revenue grew more than 300% in 2026 and that it is now profitable. The company, which secures critical infrastructure, is pitching its identity pla... [1417 chars]",
+      "url": "https://thenextweb.com/news/xage-security-65m-gi-partners-ai-agent-identity",
+      "image": "https://media.thenextweb.com/2026/10/ai-chip-brain-inside-light-bulb-purple-background.jpg",
+      "publishedAt": "2026-12-09T16:37:10Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7a4cba57f2c173e2915d44a9c01133af",
+      "title": "Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says",
+      "description": "Trump Media & Technology Group has been in discussions with retail trading brokerage firms, tech companies employing AI agents and news publishers about its fast-access service, Kevin McGurn, interim CEO of Trump Media, said in an interview with Reuters last week.",
+      "content": "Synopsis\nTrump Media & Technology Group has been in discussions with retail trading brokerage firms, tech companies employing AI agents and news publishers about its fast-access service, Kevin McGurn, interim CEO of Trump Media, said in an interview ... [8131 chars]",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-media-targets-news-outlets-retail-brokerages-ai-agents-in-growth-push-ceo-says/articleshow/136599259.cms",
+      "image": "https://img.etimg.com/thumb/msid-136599716,width-1200,height-900,imgsize-33954,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-09T16:36:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "837d09c4bba058aece43b77c60d40c76",
+      "title": "AI agents could soon work, earn money and operate without a boss. Society isn't ready.",
+      "description": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
+      "content": "Computer scientist Dawn Song helped coin the term \"self-sovereign agents\" — artificial intelligence that can operate independently and without human guidance.\nTo be sure, if you're an Uber Eats driver, personal shopper for Walmart customers or freela... [6299 chars]",
+      "url": "https://www.cbsnews.com/texas/news/dawn-song-self-sovereign-agents-earn-money/",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/5a307c32-baf1-4813-95da-c0666d8b0dc5/thumbnail/1200x630/d708f9b5de2053584ab63dfa8aac3d66/gettyimages-2193072141.jpg",
+      "publishedAt": "2026-12-09T16:33:00Z",
+      "lang": "en",
+      "source": {
+        "id": "3a3847d645a619320aa3b3484581e395",
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f7269a64ed89b4bf92a2e2474968daae",
+      "title": "AI agents could soon work, earn money and operate without a boss. Society isn't ready.",
+      "description": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
+      "content": "Computer scientist Dawn Song helped coin the term \"self-sovereign agents\" — artificial intelligence that can operate independently and without human guidance.\nTo be sure, if you're an Uber Eats driver, personal shopper for Walmart customers or freela... [6299 chars]",
+      "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/5a307c32-baf1-4813-95da-c0666d8b0dc5/thumbnail/1200x630/d708f9b5de2053584ab63dfa8aac3d66/gettyimages-2193072141.jpg",
+      "publishedAt": "2026-12-09T16:33:00Z",
+      "lang": "en",
+      "source": {
+        "id": "3a3847d645a619320aa3b3484581e395",
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e7045101a33f490c151381becfffb977",
+      "title": "Artificial intelligence swarms attack company defences",
+      "description": "Automated AI agents are continuously hunting for ways to access consumer data as major Australian firms face a...",
+      "content": "Australia has suffered a spike in cyberattacks in recent months as hackers harness the power of AI. Photo: Dan Himbrechts/AAP PHOTOS\nCybercriminals are deploying swarms of artificial intelligence agents to probe weaknesses in corporate systems and st... [6049 chars]",
+      "url": "https://www.canberratimes.com.au/story/9406405/artificial-intelligence-swarms-attack-company-defences/",
+      "image": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/d37bb46a-09bf-462f-a50d-309e99add758.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+      "publishedAt": "2026-12-09T16:30:26Z",
+      "lang": "en",
+      "source": {
+        "id": "92021aca7322dc2b29226023c35d9a4a",
+        "name": "The Canberra Times",
+        "url": "https://www.canberratimes.com.au",
+        "country": "au"
+      }
+    },
+    {
+      "id": "fac68741d97de3d3639833521f36011f",
+      "title": "Meta faces UK probe over access for rival AI agents on WhatsApp",
+      "description": "On Wednesday, Britain’s competition regulator initiated a probe into Meta over concerns the company may be engaging in self-preferencing for its own AI services on WhatsApp that disadvantages...",
+      "content": "On Wednesday, Britain’s competition regulator initiated a probe into Meta over concerns the company may be engaging in self-preferencing for its own AI services on WhatsApp that disadvantages competing virtual assistants.\nThe Competition and Markets ... [1176 chars]",
+      "url": "https://www.thenews.com.pk/latest/1427012-meta-faces-uk-probe-over-access-for-rival-ai-agents-on-whatsapp",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-09/1427012_091725_updates.jpg",
+      "publishedAt": "2026-12-09T16:15:49Z",
+      "lang": "en",
+      "source": {
+        "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+        "name": "The News International",
+        "url": "https://www.thenews.com.pk",
+        "country": "pk"
+      }
+    },
+    {
+      "id": "263439d00845c6f508bee7694b58f2c8",
+      "title": "Competition watchdog investigates Meta over rival AI access to WhatsApp",
+      "description": "It comes only two weeks after the high-profile launch of Meta’s own AI agent Muse in the UK.",
+      "content": "A UK regulator has said it is investigating WhatsApp and Facebook owner Meta on whether it is restricting consumers’ use of rival AI agents.\nThe Competition and Markets Authority (CMA) said it is looking into concerns the technology giant is abusing ... [1121 chars]",
+      "url": "https://www.lbc.co.uk/article/53d2f81c5ff34a74b422230445e9a2a5-5HjdpDh_2/",
+      "image": "https://images.globalplayer.com/images/861411?crop=16_9&width=1200&signature=dY06BfWO47o-Jx1iyehb7X04SGM=",
+      "publishedAt": "2026-12-09T16:14:05Z",
+      "lang": "en",
+      "source": {
+        "id": "027234d3c0a6aefa3d7ab81380e63d86",
+        "name": "LBC",
+        "url": "https://www.lbc.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "2fdd0ef481d698bbe26a907a63575619",
+      "title": "Competition watchdog investigates Meta over rival AI access to WhatsApp",
+      "description": "It comes only two weeks after the high-profile launch of Meta’s own AI agent Muse in the UK.",
+      "content": "A UK regulator has said it is investigating WhatsApp and Facebook owner Meta on whether it is restricting consumers’ use of rival AI agents.\nThe Competition and Markets Authority (CMA) said it is looking into concerns the technology giant is abusing ... [1121 chars]",
+      "url": "https://www.kentonline.co.uk/news/national/competition-watchdog-investigates-meta-over-rival-ai-access-to-whatsapp-175355/",
+      "image": "https://www.kentonline.co.uk/_media/img/K6TPO2IBUIOSQYL8MEBD.jpg",
+      "publishedAt": "2026-12-09T16:13:24Z",
+      "lang": "en",
+      "source": {
+        "id": "bd5334f11d6df8539ffad4ffc70e3f89",
+        "name": "Kent Online",
+        "url": "https://www.kentonline.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "f8e93d245be39b9592636f45efd3a82b",
+      "title": "Competition watchdog investigates Meta over rival AI access to WhatsApp",
+      "description": "It comes only two weeks after the high-profile launch of Meta’s own AI agent Muse in the UK.",
+      "content": null,
+      "url": "https://www.standard.co.uk/news/tech/meta-muse-facebook-mark-zuckerberg-press-association-b1308398.html",
+      "image": "https://static.standard.co.uk/2026/12/09/16/3f46e06e93543416b940308be3b3465dY29udGVudHNlYXJjaGFwaSwxNzk2OTE4MzAw-2.83405175.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+      "publishedAt": "2026-12-09T16:13:24Z",
+      "lang": "en",
+      "source": {
+        "id": "e98e9648a83f865332ab00d9eab8cf1f",
+        "name": "Evening Standard",
+        "url": "https://www.standard.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "06a0712149689092f6341ebf49b01fcf",
+      "title": "Google's new enterprise AI agent allows users to tap into Anthropic, OpenAI models",
+      "description": "Google expands its Gemini business agent globally, adding Workspace actions and Anthropic models now, with OpenAI models in preview next week.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4680832-googles-new-enterprise-ai-agent-allows-users-to-tap-into-anthropic-openai-models",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2276578156/image_2276578156.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-09T15:46:36Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    }
+  ]
+}

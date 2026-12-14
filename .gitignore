@@ -1,0 +1,34 @@
+# Yerel anahtarlar ve ortam ayarları
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+ENV/
+.tox/
+.nox/
+
+# Python önbellekleri ve derleme çıktıları
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Geçici dosyalar ve yerel çalışma ortamı
+*.tmp
+data/labels/.writer.lock
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

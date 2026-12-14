@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 59,
+  "articles": [
+    {
+      "id": "b9c7020acc0e5ec1a584e8c871b3f322",
+      "title": "You No Longer Need To Brace Yourself For A Reboot After A Windows 11 Update",
+      "description": "Why Windows 11 still requires a reboot after security patches and system updates, from Patch Tuesday bundling to locked system files and kernel updates.",
+      "content": "Even though Microsoft bundles monthly Windows 11 fixes together to cut down on interruptions, installing major security patches and system updates still forces a reboot. Bundling updates has addressed several lingering pain points that faced criticis... [1949 chars]",
+      "url": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+      "image": "https://www.engadget.com/img/gallery/you-no-longer-need-to-brace-yourself-for-a-reboot-after-a-windows-11-update/l-intro-1796325268.jpg",
+      "publishedAt": "2026-12-07T23:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "549a7a859b2345bbe231b00e7244ef99",
+        "name": "Engadget",
+        "url": "https://www.engadget.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1c3fa98971ebf7e13b2775858cd5c27d",
+      "title": "Charles O’Rear, Napa Valley photographer whose landscape became the backdrop for Windows XP, dies",
+      "description": "Charles O’Rear's photograph of a bright green Sonoma County hillside became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.",
+      "content": null,
+      "url": "https://www.pressdemocrat.com/2026/12/07/charles-o-rear-dead-microsoft-windows-xp-wallpaper/",
+      "image": "https://www.pressdemocrat.com/wp-content/uploads/migration/2022/04/a47d5250-6954-5f6b-8005-22734c4b2ed7.jpg?w=1200&h=785",
+      "publishedAt": "2026-12-07T19:49:13Z",
+      "lang": "en",
+      "source": {
+        "id": "6f68e6d7cd20b33baacb487a0e911008",
+        "name": "Santa Rosa Press Democrat",
+        "url": "https://www.pressdemocrat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c4f0f04f0be4e09f45986e5c0d87a295",
+      "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
+      "description": "Tesla and SpaceX have ended merger talks, raising questions about the EV maker's future as Elon Musk focuses more on robotics and autonomous vehicles.",
+      "content": "Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation.\nTesla's focus on robotics and autonomous vehicles has raised concerns it may be neglecting its core car business.\nDespite increased production, analysts no... [5376 chars]",
+      "url": "https://www.coloradoan.com/story/cars/news/2026/12/07/tesla-spacex-merger-talks-car-sales-future/93128982007/",
+      "image": "https://www.coloradoan.com/gcdn/authoring/authoring-images/2026/10/27/USAT/92463976007-getty-images-1239417462.jpg?crop=6719,3781,x0,y349&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-07T19:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "15cec7e129fcccd1802264b2c667db64",
+        "name": "Fort Collins Coloradoan",
+        "url": "https://www.coloradoan.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ac50aeb665028fae97323b3447048c45",
+      "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
+      "description": "Tesla and SpaceX have ended merger talks, raising questions about the EV maker's future as Elon Musk focuses more on robotics and autonomous vehicles.",
+      "content": "Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation.\nTesla's focus on robotics and autonomous vehicles has raised concerns it may be neglecting its core car business.\nDespite increased production, analysts no... [5376 chars]",
+      "url": "https://www.greenbaypressgazette.com/story/cars/news/2026/12/07/tesla-spacex-merger-talks-car-sales-future/93128982007/",
+      "image": "https://www.greenbaypressgazette.com/gcdn/authoring/authoring-images/2026/10/27/USAT/92463976007-getty-images-1239417462.jpg?crop=6719,3781,x0,y349&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-07T19:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "35372d3d4abe03d569103d13af4c47ad",
+        "name": "Green Bay Press-Gazette",
+        "url": "https://www.greenbaypressgazette.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "40f8f4337d1b82a33e77ee689900e4e8",
+      "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
+      "description": "Tesla and SpaceX have ended merger talks, raising questions about the EV maker's future as Elon Musk focuses more on robotics and autonomous vehicles.",
+      "content": "Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation.\nTesla's focus on robotics and autonomous vehicles has raised concerns it may be neglecting its core car business.\nDespite increased production, analysts no... [5376 chars]",
+      "url": "https://www.hollandsentinel.com/story/cars/news/2026/12/07/tesla-spacex-merger-talks-car-sales-future/93128982007/",
+      "image": "https://www.hollandsentinel.com/gcdn/authoring/authoring-images/2026/10/27/USAT/92463976007-getty-images-1239417462.jpg?crop=6719,3781,x0,y349&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-07T19:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "3c5cbbcf5570b81d1437ad1c22dc4d85",
+        "name": "The Holland Sentinel",
+        "url": "https://www.hollandsentinel.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "764dc189e71004aa6aa66034b1f96fdc",
+      "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
+      "description": "Tesla and SpaceX have ended merger talks, raising questions about the EV maker's future as Elon Musk focuses more on robotics and autonomous vehicles.",
+      "content": "Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation.\nTesla's focus on robotics and autonomous vehicles has raised concerns it may be neglecting its core car business.\nDespite increased production, analysts no... [5376 chars]",
+      "url": "https://www.augustachronicle.com/story/cars/news/2026/12/07/tesla-spacex-merger-talks-car-sales-future/93128982007/",
+      "image": "https://www.augustachronicle.com/gcdn/authoring/authoring-images/2026/10/27/USAT/92463976007-getty-images-1239417462.jpg?crop=6719,3781,x0,y349&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-07T19:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "2fb479494dce340d00c39522757d6f72",
+        "name": "Augusta Chronicle",
+        "url": "https://www.augustachronicle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6d98618c4b042b58b39e07e2dc54ef9b",
+      "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
+      "description": "Tesla and SpaceX have ended merger talks, raising questions about the EV maker's future as Elon Musk focuses more on robotics and autonomous vehicles.",
+      "content": "Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation.\nTesla's focus on robotics and autonomous vehicles has raised concerns it may be neglecting its core car business.\nDespite increased production, analysts no... [5376 chars]",
+      "url": "https://www.statesmanjournal.com/story/cars/news/2026/12/07/tesla-spacex-merger-talks-car-sales-future/93128982007/",
+      "image": "https://www.statesmanjournal.com/gcdn/authoring/authoring-images/2026/10/27/USAT/92463976007-getty-images-1239417462.jpg?crop=6719,3781,x0,y349&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-07T19:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "2f0b6016ff8e7c793cac4c49ed4ed7d4",
+        "name": "Salem Statesman Journal",
+        "url": "https://www.statesmanjournal.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2b897f92c0ca78e65aaa1ee1159f2b95",
+      "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
+      "description": "Tesla and SpaceX have ended merger talks, raising questions about the EV maker's future as Elon Musk focuses more on robotics and autonomous vehicles.",
+      "content": "Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation.\nTesla's focus on robotics and autonomous vehicles has raised concerns it may be neglecting its core car business.\nDespite increased production, analysts no... [5376 chars]",
+      "url": "https://www.patriotledger.com/story/cars/news/2026/12/07/tesla-spacex-merger-talks-car-sales-future/93128982007/",
+      "image": "https://www.patriotledger.com/gcdn/authoring/authoring-images/2026/10/27/USAT/92463976007-getty-images-1239417462.jpg?crop=6719,3781,x0,y349&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-07T19:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "dc87580175a0026c6750d89c02da33fa",
+        "name": "Quincy Patriot Ledger",
+        "url": "https://www.patriotledger.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "88b11a7658835b76f156efc6b646984c",
+      "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
+      "description": "Tesla and SpaceX have ended merger talks, raising questions about the EV maker's future as Elon Musk focuses more on robotics and autonomous vehicles.",
+      "content": "Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation.\nTesla's focus on robotics and autonomous vehicles has raised concerns it may be neglecting its core car business.\nDespite increased production, analysts no... [5376 chars]",
+      "url": "https://www.goerie.com/story/cars/news/2026/12/07/tesla-spacex-merger-talks-car-sales-future/93128982007/",
+      "image": "https://www.goerie.com/gcdn/authoring/authoring-images/2026/10/27/USAT/92463976007-getty-images-1239417462.jpg?crop=6719,3781,x0,y349&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-07T19:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "88edaca11f69edd554d0622b0c30ed29",
+        "name": "Erie Times-News",
+        "url": "https://www.goerie.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e52ee8c698f525e78d10fe007d6cd4fb",
+      "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
+      "description": "Tesla and SpaceX have ended merger talks, raising questions about the EV maker's future as Elon Musk focuses more on robotics and autonomous vehicles.",
+      "content": "Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation.\nTesla's focus on robotics and autonomous vehicles has raised concerns it may be neglecting its core car business.\nDespite increased production, analysts no... [5376 chars]",
+      "url": "https://www.news-leader.com/story/cars/news/2026/12/07/tesla-spacex-merger-talks-car-sales-future/93128982007/",
+      "image": "https://www.news-leader.com/gcdn/authoring/authoring-images/2026/10/27/USAT/92463976007-getty-images-1239417462.jpg?crop=6719,3781,x0,y349&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-07T19:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "2f434f5c3d175cea37cf4888421571e1",
+        "name": "Springfield News-Leader",
+        "url": "https://www.news-leader.com",
+        "country": "us"
+      }
+    }
+  ]
+}

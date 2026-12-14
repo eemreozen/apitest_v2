@@ -1,0 +1,34 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 2,
+    "total": 2
+  },
+  "data": [
+    {
+      "author": "Julie Bort",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-08T23:06:51+00:00"
+    },
+    {
+      "author": null,
+      "title": "Social media ban will be 'emergency brake' for online harms, government says",
+      "description": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Technology",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cf/live/673d9800-f327-11f1-9357-3d4f07238939.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T17:14:28+00:00"
+    }
+  ]
+}

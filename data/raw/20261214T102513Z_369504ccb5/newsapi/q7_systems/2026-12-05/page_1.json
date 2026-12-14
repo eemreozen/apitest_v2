@@ -1,0 +1,461 @@
+{
+  "status": "ok",
+  "totalResults": 35,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'block-7.4-20261205' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b95a6d4916b4ac6812a0d7b848b04d3bff185d83",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T21:09:50Z",
+      "content": "Pull block fixes from Jens Axboe:\n \"A bit bigger than I would've liked, and honestly some of the NVMe\n changes _could_ have waited for 7.5. But they are well tested and\n Keith already bundled them up… [+2392 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "Jensen Huang's Affair With Alice Continued After Nvidia Blacklisted Megaspeed",
+      "description": "The blog Political Wire spotted what may be the key moment in Jensen Huang's testimony Thursday:\nStephen Witt, author of one of the best books on Nvidia, writes in the New York Times: \"I learned that Mr. Huang is not easy to rattle. But there was a moment in …",
+      "url": "https://news.slashdot.org/story/26/12/05/1012252/jensen-huangs-affair-with-alice-continued-after-nvidia-blacklisted-megaspeed",
+      "urlToImage": "https://a.fsdn.com/sd/topics/usa_64.png",
+      "publishedAt": "2026-12-05T21:00:00Z",
+      "content": "The blog Political Wirespotted what may be the key moment in Jensen Huang's testimony Thursday:\r\nStephen Witt, author of one of the best books on Nvidia, writes in the New York Times: \"I learned that… [+6378 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'io_uring-7.4-20261205' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=29217cb8ce52b0999dde69071d2c4ed2452c4fdb",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T20:58:11Z",
+      "content": "Pull io_uring fixes from Jens Axboe:\n\n - Close a race between polling a disabled SINGLE_ISSUER ring and\n IORING_REGISTER_ENABLE_RINGS, which could leave an epoll waiter not\n getting notified of pendi… [+715 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'watchdog-for-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/groeck/linux-staging",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f53e8e163001a00dcefbba0811a91df5d033118d",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T20:41:48Z",
+      "content": "Pull watchdog fixes from Guenter Roeck:\n\n - set set .owner = THIS_MODULE in watchdog_ops to prevent unloading\n while /dev/watchdog is open (arm_smc_wdt, bd96801_wdt, ebc-c384_wdt,\n max77620, meson_gx… [+958 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "oleg_antonyan",
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "description": "This player packs some serious hardware, but plagued by poor software - a common theme in this niche unfortunately.discfw is new rootfs built in buildroot on top of stock kernel. Among improvements to performance and functionality is also about 20% more power…",
+      "url": "https://github.com/olegantonyan/discfw",
+      "urlToImage": "https://opengraph.githubassets.com/4e6a838961dbf3a7df61f8770c4524da2f10f2fc5baf4de8da7a0f06875ce888/olegantonyan/discfw",
+      "publishedAt": "2026-12-05T20:37:56Z",
+      "content": "Open firmware for the FiiO Snowsky Disc\r\nWarning\r\ndiscfw is in early development. You can always go back to FiiO's stock firmware over USB (see Back to stock). This project is not made, supported, en… [+17671 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'hwmon-for-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/groeck/linux-staging",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c612a7d4925cc4d005f011b4930e6543396f2ef1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T20:36:18Z",
+      "content": "Pull hwmon fixes from Guenter Roeck:\n\n - Runtime, locking, and resource fixes for coretemp (uneven core\n counts), tmp513 and emc2305 (divide-by-zero), it87 (missing device\n lock on sensor type read),… [+993 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "yasypol",
+      "title": "PRS-T1 PRS-T1: dual boot KOReader + Sony Reader from the microSD (Windows scripts, no solder",
+      "description": "Image: https://www.mobileread.com/forums/attachment.php?attachmentid=227984&d=1796501937 \n\nHi all. I've put together a project to boot the PRS-T1 from the microSD with a boot menu: KOReader (current version, patched for the T1's keys, power management and Wi-…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=93d28c02002dfec2ab58d3962048b644&p=4626946#post4626946",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T20:22:06Z",
+      "content": "Hi all. I've put together a project to boot the PRS-T1 from the microSD with a boot menu: KOReader (current version, patched for the T1's keys, power management and Wi-Fi) or the Sony Reader (jpa's 1… [+953 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "Steve Duda’s SHRUB Adds Drum Machine, 303 Bass Synth And SMK-37 Support",
+      "description": "Xfer Records' free SHRUB firmware for the M-VAVE FM-1 adds a 12-voice drum machine, 303-style bass synth, USB MIDI host and support for M-VAVE's SMK-37 Pro and Elite keyboards.… Read More Steve Duda’s SHRUB Adds Drum Machine, 303 Bass Synth And SMK-37 Support",
+      "url": "https://www.synthtopia.com/content/2026/12/05/steve-dudas-shrub-adds-drum-machine-303-bass-synth-and-smk-37-support/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/11/shrub-serum-synthesizer.jpg",
+      "publishedAt": "2026-12-05T20:06:25Z",
+      "content": "Xfer Records developer Steve Duda has expanded SHRUB, his free, Serum-derived firmware for the M-VAVE FM-1, with a synthesized drum machine, a dedicated 303-style bass voice, expanded polyphony and U… [+2172 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sn16c.com"
+      },
+      "author": "softwareNerd",
+      "title": "Show HN: SN-16C, an HP-16C emulator for macOS checked against HP's firmware",
+      "description": "Hey HN, I built SN-16C, an HP-16C emulator for macOS.Hewlett-Packard made the HP-16C \"Computer Scientist\" from 1982 to 1989. It came out the same year I started programming professionally, and I used one for years. I loved it. These days working ones go for $…",
+      "url": "https://sn16c.com/",
+      "urlToImage": "https://sn16c.com/og-image.png?v=3",
+      "publishedAt": "2026-12-05T19:53:37Z",
+      "content": "Computer Scientist calculator for macOS.Requires macOS 15 or later.The whole calculator\r\nHexadecimal, decimal, octal and binary. Word sizes from 1 to 64 bits. 1's complement, 2's complement\r\n and uns… [+1391 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Vagueposting Is Fueling Encryption Panic",
+      "description": "Welcome to Kernel Panic, a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security. To receive this newsletter in your inbox each week, sign up here.\nEven as chaotic vulnerability disclosures crop up mor…",
+      "url": "https://biztoc.com/x/52a8f77b32001175",
+      "urlToImage": "https://cdn.biztoc.com/52a8f77b32001175_s.webp",
+      "publishedAt": "2026-12-05T19:27:26Z",
+      "content": "Welcome to Kernel Panic, a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security. To receive this newsletter in your inbox each week, sign up… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Speakerdeck.com"
+      },
+      "author": "orumin",
+      "title": "なぞの開発マシンをどうにか活用して散財を正当化したい！ Kernel/VM勉強会@北陸 Part9",
+      "description": "正当化できませんでした",
+      "url": "https://speakerdeck.com/orumin/main-d4e82b7e-c045-4e46-8900-5ff86c412145",
+      "urlToImage": "https://files.speakerdeck.com/presentations/4028fd8b21ac4c48b3655b190bb30b95/slide_0.jpg?41647501",
+      "publishedAt": "2026-12-05T17:38:59Z",
+      "content": "Annual Pro sale · Save $30\r\nShare with private links, password protection, and more control over your work."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'fixes-2026-12-05' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8e5ca834ee396006ec90fb3b9e404bdb5e3357d7",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T17:30:01Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TheBlaze"
+      },
+      "author": "John Mac Ghlionn",
+      "title": "Inside the terrifying business of engineering the perfect baby",
+      "description": "Most readers remember a time when Silicon Valley sought to make digital devices faster, lighter, and more visually impressive. Those days are not completely gone, but times have certainly changed. After years spent convincing us which phones are worth buying,…",
+      "url": "https://www.theblaze.com/tech/inside-the-terrifying-business-of-engineering-the-perfect-baby",
+      "urlToImage": "https://www.theblaze.com/media-library/inside-the-terrifying-business-of-engineering-the-perfect-baby.jpg?id=68823596&width=1200&height=600&coordinates=0%2C164%2C0%2C165",
+      "publishedAt": "2026-12-05T17:30:00Z",
+      "content": "Most readers remember a time when Silicon Valley sought to make digital devices faster, lighter, and more visually impressive. Those days are not completely gone, but times have certainly changed. Af… [+7173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sarfraz Khan",
+      "title": "Intel Lists A Hyper-Threading Bug Hitting 12th, 13th, 14th Gen And Core Ultra 200U CPUs As “No Fix”, But BIOS Mitigation Remains Possible",
+      "description": "The newly documented processor erratum affects several Intel CPU generations, including Arrow Lake-U, which causes one logical thread to delay another on the same physical core. Intel's Latest CPU Erratum Reveals Concerning Hyper-Threading Bug With Multiple C…",
+      "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2025/01/Intel-Core-i9-13900K-Raptor-Lake-Desktop-CPU-Performance-Leak.jpg",
+      "publishedAt": "2026-12-05T15:59:05Z",
+      "content": "The newly documented processor erratum affects several Intel CPU generations, including Arrow Lake-U, which causes one logical thread to delay another on the same physical core.\r\nIntel has documented… [+2090 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "lemonmint",
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "description": "Hi HackerNews, I'm the author of gvx.I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor's Sentry application kernel in userspace.It supports standard OCI containers, dind, and local k3…",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "urlToImage": "https://opengraph.githubassets.com/c65809d0b995c8eb0e11135ccb491780d5730d046cfee1ca6472dbd78e4aa243/gfire-sigs/gvx",
+      "publishedAt": "2026-12-05T15:20:15Z",
+      "content": "Run unmodified Linux containers and ELF64 binaries inside one unprivileged process on macOS, Windows, Linux, and Android.\r\ngvx executes guest code directly on the host CPU while a memory-safe Go kern… [+12251 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Andreas Jakobi",
+      "title": "NVDRIVER-Windows aims to bring open-source Nvidia drivers",
+      "description": "Following attention around its experimental Linux kernel module, the team behind NVDRIVER has launched a dedicated Windows project. Written entirely in Rust, the driver targets fewer software restrictions, though installation remains a long way off.",
+      "url": "https://www.notebookcheck.net/NVDRIVER-Windows-aims-to-bring-open-source-Nvidia-drivers.1469297.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/nvdriver-windows.jpg",
+      "publishedAt": "2026-12-05T15:06:00Z",
+      "content": "Developers led by Eric Hartford (QuixiAI) have officially started building a Windows port of NVDRIVER, the AI-assisted open-source Nvidia driver written in Rust. Hosted on GitHub under the name NVDRI… [+1748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "AleksandarK",
+      "title": "Intel Confirms Hyper-Threading Flaw Across Multiple CPU Generations, No Fix Planned",
+      "description": "Intel's Hyper-Threading technology, which provides two virtual threads per CPU core, has been a topic of debate in recent years as Intel has reduced its reliance on this technology. In late November, Intel released a document highlighting a flaw in Hyper-Thre…",
+      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "urlToImage": "https://www.techpowerup.com/img/Sodzxmlgz2ea72tq.jpg",
+      "publishedAt": "2026-12-05T14:27:12Z",
+      "content": "Intel's Hyper-Threading technology, which provides two virtual threads per CPU core, has been a topic of debate in recent years as Intel has reduced its reliance on this technology. In late November,… [+2505 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager",
+      "description": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+      "url": "https://biztoc.com/x/946882306b2140ce",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-05T14:10:09Z",
+      "content": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.\r\nThis story appeared on marketwatch.com, 2026-12-05 13:31:00."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "Free App, RemoteFM1, Brings FM-1 Synths To iPad, iPhone & Mac",
+      "description": "RemoteFM1 brings community firmware for the M-Vave FM-1 to iPhone, iPad and Mac, with standalone and AUv3 operation, hardware control via USB or Bluetooth, and support for MIDI controllers.… Read More Free App, RemoteFM1, Brings FM-1 Synths To iPad, iPhone & …",
+      "url": "https://www.synthtopia.com/content/2026/12/05/free-app-remotefm1-brings-fm-1-synths-to-ipad-iphone-mac/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/12/remotefm1-featured-image.png",
+      "publishedAt": "2026-12-05T14:03:55Z",
+      "content": "Developer Michael Patrick Jones has introduced RemoteFM1, a free app that extends the open-source firmware for the M-Vave FM-1 synthesizer to iPhone, iPad and Mac.\r\nThe software essentially creates a… [+1955 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "MacRumors Staff",
+      "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+      "description": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this week.\n\n\n\n\n\nWe're also looking ahead to 2027, with abundant iPhone rumors giving us…",
+      "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
+      "urlToImage": "https://images.macrumors.com/t/w3uXUttT30735NERJ0rupTVVmC0=/1600x0/article-new/2026/12/top-stories-2026-12-05.jpg",
+      "publishedAt": "2026-12-05T14:00:12Z",
+      "content": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this week.\r\nWe're also look… [+5375 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ieee.org"
+      },
+      "author": "Naomi Fitter",
+      "title": "The Ups and Downs of Robot Sounds",
+      "description": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (me…",
+      "url": "https://spectrum.ieee.org/robot-sounds",
+      "urlToImage": "https://spectrum.ieee.org/media-library/image.jpg?id=68563173&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+      "publishedAt": "2026-12-05T14:00:01Z",
+      "content": "Some of the most beloved robots of science fiction dont use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (… [+5902 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "43rumors.com"
+      },
+      "author": "Andre Mobile",
+      "title": "This is cool: Guy saves his “dead” Olympus E-P1 thanks to a vibecoded firmware!",
+      "description": "Ilia writes on Reddit: My E-P1’s stabiliser died a while back (we all know how that goes!). Blinking red IS icon on every start-up and making noises (and now I also know that the camera was slow to switch because of it). Fixing the IBIS unit costs more than t…",
+      "url": "https://www.43rumors.com/this-is-cool-guy-saves-his-dead-olympus-e-p1-thanks-to-a-vibecoded-firmware/",
+      "urlToImage": "https://www.43rumors.com/wp-content/uploads/2026/12/E-P1.png",
+      "publishedAt": "2026-12-05T13:06:36Z",
+      "content": "My E-P1’s stabiliser died a while back (we all know how that goes!). Blinking red IS icon on every start-up and making noises (and now I also know that the camera was slow to switch because of it). F… [+1188 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Asianetnews.com"
+      },
+      "author": "Asianet News Central",
+      "title": "Dr. Dangs Lab CEO Launches HUNO Health Operating System at IAFMCON",
+      "description": "Dr. Arjun Dang, CEO of Dr. Dangs Lab, has launched HUNO Health, a revolutionary Personal Health Operating System. The platform unifies health data from wearables, labs, and medical history into a singular digital twin for actionable insights.",
+      "url": "https://newsable.asianetnews.com/business/dr-dangs-lab-ceo-launches-huno-health-operating-system-at-iafmcon-articleshow-g65eqi1",
+      "urlToImage": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-external,imgname-image-7017f2f5-e55f-45c6-9f33-2f83cef6def0.jpg",
+      "publishedAt": "2026-12-05T12:23:42Z",
+      "content": "Bengaluru (Karnataka) [India], December 5 (ANI): Dr. Arjun Dang, CEO & Partner of Dr. Dangs Lab, on Saturday unveiled HUNO Health, a path-breaking Personal Health Operating System, at IAFMCON 2026, t… [+4307 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Common Dreams"
+      },
+      "author": "Robert Reich",
+      "title": "Beware the Era of Egomaniacal AI Superheroes",
+      "description": "What the hell do they teach students in business schools?I naively assumed they taught students how to manage—people, physical assets, financial assets—you know, the skills that go into making and delivering something. For many years I taught public managemen…",
+      "url": "https://www.commondreams.org/opinion/jensen-huang-egomaniac",
+      "urlToImage": "https://www.commondreams.org/media-library/jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls.jpg?id=68829574&width=1200&height=600&coordinates=0%2C416%2C0%2C417",
+      "publishedAt": "2026-12-05T11:59:01Z",
+      "content": "What the hell do they teach students in business schools?\r\nI naively assumed they taught students how to managepeople, physical assets, financial assetsyou know, the skills that go into making and de… [+4856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Undeadly.org"
+      },
+      "author": null,
+      "title": "Support for NTFS is being removed",
+      "description": "Support [which is read-only] for NTFS is being removed\nfrom the kernel and base system.\nRenaud Allard (renaud@)\nstruck the initial blow:\n\n\nCVSROOT:/cvs\nModule name:src\nChanges by:renaud@cvs.openbsd.org2026/12/04 07:05:43\n\nModified files:\nsys/arch/i386/conf: G…",
+      "url": "http://undeadly.org/cgi?action=article;sid=20261205104954",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T10:49:54Z",
+      "content": "Copyright ©\r\n2004-2008Daniel Hartmeier.\r\nAll rights reserved.\r\nArticles and comments are copyright their respective authors,\r\nsubmission implies license to publish on this web site.\r\nContents of the … [+316 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Euhe.eu"
+      },
+      "author": null,
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "description": "I bought a Telstra 5G Modem 2 on Bazoš. It arrived logged in to a stranger's Tailscale network as an exit node with access to my LAN, renamed with my surname the day I first asked about it. And that wasn't the only thing wrong with its firmware.",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T10:43:18Z",
+      "content": "In late November 2026 I bought a used 5G router from a private seller on Bazo.cz, the Czech classifieds site. When it arrived, I logged in, looked around and found that it was already joined to someo… [+15126 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newsshooter"
+      },
+      "author": "Matthew Allard ACS",
+      "title": "RED Control App Version 4.0.2 now supports the Nikon ZR",
+      "description": "RED Digital Cinema has released the RED Control App Version 4.0.2 which adds BETA support for the Nikon ZR, as well as RED V-RAPTOR and KOMODO-X beta firmware support for EL ZONE. What’s New The biggest news for Nikon ZR owners is that you can now connect you…",
+      "url": "https://www.newsshooter.com/2026/12/05/red-control-app-version-4-0-2-now-supports-the-nikon-zr/",
+      "urlToImage": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_dc97eb73.jpg",
+      "publishedAt": "2026-12-05T09:46:19Z",
+      "content": "RED Digital Cinema has released the RED Control App Version 4.0.2 which adds BETA support for the Nikon ZR, as well as RED V-RAPTOR and KOMODO-X beta firmware support for EL ZONE.\r\n<ul><li>Latest RED… [+2805 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Designyoutrust.com"
+      },
+      "author": "Dmitry",
+      "title": "From Cute Little Robots To Giant Fighting Machines, These Futuristic Designs Are Seriously Impressive",
+      "description": "__gigawatt Not every robot needs to look intimidating. In the designs of Korean artist Seunghwan Ra, known online as Gigawatt, friendly white humanoids share space with powerful mechanical fighters, futuristic vehicles, and complex sci-fi machinery. Based in …",
+      "url": "https://designyoutrust.com/2026/12/from-cute-little-robots-to-giant-fighting-machines-these-futuristic-designs-are-seriously-impressive/",
+      "urlToImage": "https://designyoutrust.com/wp-content/uploads/2026/12/20261205-105815-ef803821-10-1.webp",
+      "publishedAt": "2026-12-05T09:44:57Z",
+      "content": "Not every robot needs to look intimidating. \r\nIn the designs of Korean artist Seunghwan Ra, known online as Gigawatt, friendly white humanoids share space with powerful mechanical fighters, futuristi… [+1360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'for-7.4-rc5-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=28a23309c8e40d651faf4cc3cc9b71458a11b987",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T02:34:39Z",
+      "content": "Pull btrfs fixes from David Sterba:\n\n - zoned mode fixes:\n - properly finish the relocated block group's zone\n - distinguish overreserved metadata space and free zones\n - don't release active zone re… [+1602 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'drm-fixes-2026-12-05-2' of https://gitlab.freedesktop.org/drm/kernel",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2076c0591c1f232f3c1e6ce047f189bcf59610b4",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T02:12:14Z",
+      "content": "Pull drm fixes from Dave Ailie:\n \"Usual weekly fixes, the usual suspects in xe/i915/amdgpu, but mediatek\n seems to have ran into the AI hammer for this week, but they are all\n small trivial fixes, ot… [+3980 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'pinctrl-v7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/linusw/linux-pinctrl",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3bd415afc7dfad9805961743430bbaf51c4cbcec",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T02:06:37Z",
+      "content": "Pull pin control fixes from Linus Walleij:\n\n - A big set of fixes for Qualcomm SoCs: the majority involves properly\n marking \"EGPIO\" (external GPIOs) as being, well GPIOs. Then bugs in\n pull directio… [+2144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Boox's 58-Gram Picco E-Reader Ditches Android, Bookstores, and Text Highlighting to Fit in Your Pocket",
+      "description": "Cheyenne MacDonald's hands-on look finds a 5.5 mm slab that still has 63 percent battery after two weeks, even if you must sideload DRM-free files and wait for firmware 1.2 to look up a word.",
+      "url": "https://lockergnome.com/boox-picco-58-gram-pocket-ereader-no-android/",
+      "urlToImage": "https://lockergnome.com/_astro/boox-picco-58-gram-pocket-ereader-no-android.zJDrZN7Q_rtjhn.jpg",
+      "publishedAt": "2026-12-05T02:00:45Z",
+      "content": "TL;DR\r\nThe Boox Picco is a 3.97-inch, 58-gram barebones e-reader built to ride in a front pocket or snap onto a smartphone via an optional $13 magnetic case. It skips the Play Store, library apps, an… [+5584 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mitchellrepublic.com"
+      },
+      "author": "The Daily Republic, Mitchell, S.D",
+      "title": "Kernel basketball intrasquad scrimmages set for Saturday",
+      "description": "Dec. 4—MITCHELL — The Mitchell boys and girls basketball teams will host their annual \"Meet the Kernels\" intrasquad scrimmage on Saturday, Dec. 5, at the MHS Gym. The event is free to the public, and activities will begin at 5 p.m. The first event will be a f…",
+      "url": "https://www.mitchellrepublic.com/sports/prep/kernel-basketball-intrasquad-scrimmages-set-for-saturday-1",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+      "publishedAt": "2026-12-05T00:47:00Z",
+      "content": "Dec. 4MITCHELL The Mitchell boys and girls basketball teams will host their annual \"Meet the Kernels\" intrasquad scrimmage on Saturday, Dec. 5, at the MHS Gym.\r\nThe event is free to the public, and a… [+435 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'mtd/fixes-for-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/mtd/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4c15ca1ae85c171a85383449a7b0ca38a598dcf3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:26:49Z",
+      "content": "Pull mtd fixes from Miquel Raynal:\n \"A few important patches. Among them, two spinand core fixes, one\n around the use of the is/mark bad functions, and the other on\n continuous reads.\n\n On CFI, a rec… [+700 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Highgo Software",
+      "title": "IvorySQL 6.0 Released - Based on PostgreSQL 19.0 with new Oracle Compatibility Features and Real-time Query Analytics",
+      "description": "Dear Community,\nWe are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosystem component support, and adds automated CLA …",
+      "url": "https://www.postgresql.org/about/news/ivorysql-60-released-based-on-postgresql-190-with-new-oracle-compatibility-features-and-real-time-query-analytics-3464/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "We are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosyste… [+5569 chars]"
+    }
+  ]
+}

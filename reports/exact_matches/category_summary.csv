@@ -1,0 +1,9 @@
+﻿scope,records,excluded,unique,repeated_texts,extra_copies
+mediastack/business,43,0,41,2,2
+mediastack/entertainment,28,0,22,6,6
+mediastack/general,1283,0,1199,46,84
+mediastack/health,18,0,16,2,2
+mediastack/politics,7,0,5,2,2
+mediastack/science,14,0,13,1,1
+mediastack/sports,73,0,69,4,4
+mediastack/technology,53,0,37,15,16

@@ -1,0 +1,122 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 7,
+  "articles": [
+    {
+      "id": "386528789137dc9cb344a7edd109aa2b",
+      "title": "New Relic Unveils Agent-to-Agent Integration with AWS DevOps Agent to Accelerate Incident Resolution and Reduce Costly Downtime",
+      "description": "New agent-to-agent A2A collaboration connects New Relic Autopilot with AWS DevOps Agent to help teams trim cognitive drag and resolve production failures faster New Relic...",
+      "content": "COMPANY NEWS: New agent-to-agent (A2A) collaboration connects New Relic Autopilot with AWS DevOps Agent to help teams trim cognitive drag and resolve production failures faster\nNew Relic Preflight integrates with Kiro, embedding real-time token spend... [6077 chars]",
+      "url": "https://itwire.com/guest-articles/company-news/new-relic-unveils-agent-to-agent-integration-with-aws-devops-agent-to-accelerate-incident-resolution-and-reduce-costly-downtime",
+      "image": "https://media.itwire.com/2026/12/02/new-relic-unveils-agent-to-agent-integration-with-aws-devops-agent-to-accelerate-incident-resolution-and-reduce-costly-downtime-83ad47fe273f.webp",
+      "publishedAt": "2026-12-02T22:45:50Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "8a1fb2738041a58dfb19c5431e28df27",
+      "title": "Business data for AI agents: Inside Dell's AI Data Platform",
+      "description": "Business data fuels agentic AI. See how Dell AI Data Platform uses data where it lives, and adds security and observability for agents.",
+      "content": "AI agents are changing how enterprises access, manage and secure their data, exposing limitations in storage infrastructure built for traditional applications. As organizations move beyond AI experimentation, the challenge is no longer simply making ... [3790 chars]",
+      "url": "https://siliconangle.com/2026/12/02/business-data-dell-ai-data-platform-thecube-aifactoriesdatacenters/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/George-Papadopoulos-SVP-of-product-and-engineering-at-Dell-Technologies-AI-Factories-2026.png",
+      "publishedAt": "2026-12-02T22:14:23Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "64a95c6b2ec92fd80d21640a712c6d13",
+      "title": "Dash0 Survey Finds AI Coding Gains Clash With Reliability Risks",
+      "description": "Dash0 survey finds AI coding tools boost productivity but strain reliability, security, and observability demands.",
+      "content": "It's 3 a.m., and the on-call engineer is alerted that an in-house-built AI vibe-coding tool deleted a live database from the company's files during a scheduled code freeze. Now your team is in firefighting mode, and the \"hours saved\" from AI coding's... [4891 chars]",
+      "url": "https://www.businessinsider.com/sc/dash0-survey-finds-ai-coding-gains-clash-with-reliability-risks",
+      "image": "https://i.insider.com/6b0f2871d6c5d341c9b4f092?width=1200&format=jpeg",
+      "publishedAt": "2026-12-02T22:12:08Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f07cc4972d6e40146fd1b8ea682f539d",
+      "title": "CloudAdopt Is a Unified Platform for Local and Cloud Infrastructure Management",
+      "description": "Guntur (Andhra Pradesh) [India], December 2: CloudAdopt is an infrastructure management platform designed to simplify system operations and streamline hybrid infrastructure management for businesses and engineering teams. Developed for developers, DevOps engineers, and IT administrators, the platform combines local machine administration, multi-step workflow automation, and cloud virtual machine provisioning within a unified interface.",
+      "content": "VMPL\nGuntur (Andhra Pradesh) [India], December 2: CloudAdopt is an infrastructure management platform designed to simplify system operations and streamline hybrid infrastructure management for businesses and engineering teams. Developed for developer... [3516 chars]",
+      "url": "https://www.tribuneindia.com/news/business/cloudadopt-is-a-unified-platform-for-local-and-cloud-infrastructure-management/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTE4YTA5OTQwLWVlMTgtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-12-02T06:17:41Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "677debe011279c1695d33dcf370c6af5",
+      "title": "CloudAdopt Is a Unified Platform for Local and Cloud Infrastructure Management",
+      "description": "Guntur (Andhra Pradesh) [India], December 2: CloudAdopt is an infrastructure management platform designed to simplify system operations and streamline hybrid infrastructure management for businesses and engineering teams. Developed for developers, DevOps engineers, and IT administrators, the platform combines local machine administration, multi-step workflow automation, and cloud virtual machine provisioning within a unified interface.",
+      "content": "VMPL\nGuntur (Andhra Pradesh) [India], December 2: CloudAdopt is an infrastructure management platform designed to simplify system operations and streamline hybrid infrastructure management for businesses and engineering teams. Developed for developer... [1456 chars]",
+      "url": "https://www.aninews.in/news/business/cloudadopt-is-a-unified-platform-for-local-and-cloud-infrastructure-management20261202114428/",
+      "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261202061414-thumbnail-320x180-70.jpg",
+      "publishedAt": "2026-12-02T06:14:28Z",
+      "lang": "en",
+      "source": {
+        "id": "f282f77e41f55d72f00fefcaccc92954",
+        "name": "ANI (Asian News International)",
+        "url": "https://www.aninews.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "aaeb5a270347fe5a7364488f69e9565b",
+      "title": "Fully autonomous operations with Datadog’s New Bits AI Capabilities and AI Control Plane",
+      "description": "Bits AI moves teams from AI assistance to autonomous operations, while new AI Observability solutions enable teams to understand agent behaviour, quality, risks and costs.",
+      "content": "COMPANY NEWS: Bits AI moves teams from AI assistance to autonomous operations, while new AI Observability solutions enable teams to understand agent behaviour, quality, risks and costs.\nDatadog, Inc. (NASDAQ: DDOG), the leading AI-powered observabili... [4082 chars]",
+      "url": "https://itwire.com/guest-articles/company-news/fully-autonomous-operations-with-datadog-s-new-bits-ai-capabilities-and-ai-control-plane",
+      "image": "https://media.itwire.com/2026/12/02/fully-autonomous-operations-with-datadog-s-new-bits-ai-capabilities-and-ai-control-plane-5a55f76dead4.webp",
+      "publishedAt": "2026-12-02T01:50:10Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "e4c618c2077555c3eec6e1f8ece17291",
+      "title": "Check Point Launches Cloud Firewall as a Service to Help Enterprises Scale Network Security Across Public Clouds",
+      "description": "Cloud Firewall as a Service delivers enterprise-grade security with cloud-native integrations and local availability across AWS, Microsoft Azure, and Google Cloud, simplifying...",
+      "content": "COMPANY NEWS: Cloud Firewall as a Service delivers enterprise-grade security with cloud-native integrations and local availability across AWS, Microsoft Azure, and Google Cloud, simplifying firewall operations and enabling protection at scale\nCheck P... [3381 chars]",
+      "url": "https://itwire.com/guest-articles/company-news/check-point-launches-cloud-firewall-as-a-service-to-help-enterprises-scale-network-security-across-public-clouds",
+      "image": "https://media.itwire.com/2026/12/02/check-point-launches-cloud-firewall-as-a-service-to-help-enterprises-scale-network-security-across-public-clouds-010e04049e78.webp",
+      "publishedAt": "2026-12-02T01:39:16Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    }
+  ]
+}

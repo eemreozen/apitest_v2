@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 57,
+  "articles": [
+    {
+      "id": "946942615095cc5df6fc6ef81fc1a6ec",
+      "title": "Serve Robotics leans on Seyond for real-world sensing challenges",
+      "description": "Serve Robotics partners with LiDAR provider Seyond, combining 3D sensing with its Shared Space Foundation Model to scale urban sidewalk deliveries.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4678603-serve-robotics-leans-on-seyond-for-real-world-sensing-challenges",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2223715503/image_2223715503.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-02T14:44:12Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "060a76e9ab47887b575e1a966d8a8b2b",
+      "title": "Billionaire Premji pumps $1.5 billion into venture firm to back AI, hardware",
+      "description": "Premji Invest channels $1.5B into its fifth fund to back AI, hardware, and robotics across stages with an evergreen, DPI-focused approach.",
+      "content": "India’s ninth-richest person, Azim Premji, has channeled $1.5 billion through his endowment into venture capital firm Premji Invest for its fifth fund, which will back artificial intelligence and hardware companies.\nThe new fund will back early-stage... [2507 chars]",
+      "url": "https://www.thehindubusinessline.com/companies/billionaire-premji-pumps-15-billion-intoventurefirm-to-backai-hardware/article71769690.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/t0rup0/article71769777.ece/alternates/LANDSCAPE_1200/2019-02-20T090445Z_303763788_RC17D8256C60_RTRMADP_3_ASIA-SAUDI-INDIA.JPG",
+      "publishedAt": "2026-12-02T14:15:16Z",
+      "lang": "en",
+      "source": {
+        "id": "680f00482cbf9f314921fefd917871d9",
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ad185ee930b67d5d0145be8ecd9e5543",
+      "title": "Startup Funding News Today, December 2, 2026: Augment, Eon, Captura, TerraFirma, Refeyn, Kernel & More",
+      "description": "Investors are pouring hundreds of millions of dollars into companies that make AI useful after it leaves the model. Austin-based TerraFirma raised $290 million to expand its robotic construction business, Eon secured $250 million to protect and deliver enterprise data, and supply chain startup Augment raised $100 million to automate the coordination work that keeps",
+      "content": "Investors are pouring hundreds of millions of dollars into companies that make AI useful after it leaves the model. Austin-based TerraFirma raised $290 million to expand its robotic construction business, Eon secured $250 million to protect and deliv... [29146 chars]",
+      "url": "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
+      "image": "https://techstartups.com/wp-content/uploads/2026/12/Eon.io-founders.jpg",
+      "publishedAt": "2026-12-02T13:55:58Z",
+      "lang": "en",
+      "source": {
+        "id": "a3b1ce1267ce02959f0b6a7bc018cec4",
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1d2e0a629a955a2288eb5e329ca42784",
+      "title": "Scientists build tool to watch solid",
+      "description": "The platform is also expected to support the development of a digital twin for solid-state sodium-sulfur batteries.",
+      "content": "Researchers in Germany have developed a new multimodal measurement tool to observe solid-state sodium-sulfur batteries expand, contract, crack, and degrade in real time during charging and discharging. These real-time observations offer new insights ... [3498 chars]",
+      "url": "https://interestingengineering.com/energy/hidden-damage-inside-solid-state-batteries",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Multimodal-cell-developed-by-German-researchers-to-watch-process-during-charging-and-discharging-cells-of-solid-state-sodium-sulfur-battery.jpg",
+      "publishedAt": "2026-12-02T13:55:33Z",
+      "lang": "en",
+      "source": {
+        "id": "1a6c3258d04827f52d40713ad8166b1b",
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4ed67bf1a947e9c047e4fba824104cb4",
+      "title": "“USB2SHELL”: Manipulated USB drive grants root access on Linux",
+      "description": "Attackers can exploit a Linux kernel vulnerability with manipulated USB hardware to gain root privileges.",
+      "content": "Attackers can exploit a vulnerability in the Linux kernel’s SCSI core to gain root privileges. All they need to do is plug manipulated USB hardware into a vulnerable system. Updated kernels are already being distributed.\nContinue after ad\nSecurity re... [2762 chars]",
+      "url": "https://www.heise.de/en/news/USB2SHELL-Manipulated-USB-drive-grants-root-access-on-Linux-11546200.html",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/6/1/2026-12-02-USB2SHELL-Aufmacher-786595d8630bc637.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+      "publishedAt": "2026-12-02T13:36:00Z",
+      "lang": "en",
+      "source": {
+        "id": "165f98c53fa93f5fbe7b94a6d1e55949",
+        "name": "Heise Online",
+        "url": "https://www.heise.de",
+        "country": "de"
+      }
+    },
+    {
+      "id": "03239cbd21d2da9861408b0b4c13f418",
+      "title": "Shridhar Vembu says Zoho schools to shift focus from software to robotics, chip design",
+      "description": "Sridhar Vembu said Zoho Schools has stopped new software training admissions while retaining stipends. The shift redirects training towards medical instruments, chip design and robotics amid weak job prospects.",
+      "content": "Zoho founder and chief scientist Sridhar Vembu has clarified that Zoho Schools has stopped accepting new students for software development training due to poor job prospects in the field. However, the company will continue to offer stipends to existi... [3273 chars]",
+      "url": "https://www.indiatoday.in/education-today/story/zoho-schools-halts-software-training-admissions-student-stipends-continue-3052207-2026-12-02",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/shridhar-vembu-025532511-16x9_0.jpeg?VersionId=.qsyuu.epD53rVURFtc3lIo.e7ghQ3m3",
+      "publishedAt": "2026-12-02T12:56:35Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "692aa3b6ae738bc27f293f8e132c418d",
+      "title": "Azim Premji commits $1.5 billion to new AI fund, bets on chips, hardware and robotics",
+      "description": "Premji Invest's fifth fund will deploy up to $600 million annually across early-stage, growth-stage and listed companies, targeting AI, semiconductors, hardware and robotics.",
+      "content": "Market Mastery\nWebinar by Vishal Malkan\nFind the weak links\nin your portfolio by Vishal Malkan\nIndia’s ninth-richest person, Azim Premji, has channeled $1.5 billion through his endowment into venture capital firm Premji Invest for its fifth fund, whi... [2518 chars]",
+      "url": "https://www.moneycontrol.com/news/business/azim-premji-commits-1-5-billion-to-new-ai-fund-bets-on-chips-hardware-and-robotics-14094299.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261202125143_477302981.jpg",
+      "publishedAt": "2026-12-02T12:52:14Z",
+      "lang": "en",
+      "source": {
+        "id": "fd3677545b80d5db7541de8e111d27ba",
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9b6d11da899dd30a5c2e384891dd922c",
+      "title": "Seyond and Serve Robotics Collaborate to Advance Scalable Autonomous Delivery",
+      "description": "SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- Seyond (HKSE: 2665), a global leader in high-performance LiDAR solutions, today highlighted its",
+      "content": "SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) — Seyond (HKSE: 2665), a global leader in high-performance LiDAR solutions, today highlighted its collaboration with Serve Robotics (Nasdaq:SERV), a leading physical AI company, as both companies cont... [4913 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/seyond-and-serve-robotics-collaborate-to-advance-scalable-autonomous-delivery/",
+      "image": "https://ml.globenewswire.com/Resource/Download/a068eb62-afe5-4feb-9f4c-8424724ae39f/seyond-inc-4630421.jpg",
+      "publishedAt": "2026-12-02T12:37:47Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "642443979ee31cb0dd09be860497c8d5",
+      "title": "Seyond and Serve Robotics Collaborate to Advance Scalable Autonomous Delivery",
+      "description": "SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- Seyond (HKSE: 2665), a global leader in high-performance LiDAR solutions, today highlighted its",
+      "content": "SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) — Seyond (HKSE: 2665), a global leader in high-performance LiDAR solutions, today highlighted its collaboration with Serve Robotics (Nasdaq:SERV), a leading physical AI company, as both companies cont... [4913 chars]",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/seyond-and-serve-robotics-collaborate-to-advance-scalable-autonomous-delivery/",
+      "image": "https://ml.globenewswire.com/Resource/Download/a068eb62-afe5-4feb-9f4c-8424724ae39f/seyond-inc-4630421.jpg",
+      "publishedAt": "2026-12-02T12:37:40Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "6cd31994df9923e15caedab8f271f915",
+      "title": "Seyond and Serve Robotics Collaborate to Advance Scalable Autonomous Delivery",
+      "description": "SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- Seyond (HKSE: 2665), a global leader in high-performance LiDAR solutions, today highlighted its",
+      "content": "SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) — Seyond (HKSE: 2665), a global leader in high-performance LiDAR solutions, today highlighted its collaboration with Serve Robotics (Nasdaq:SERV), a leading physical AI company, as both companies cont... [4913 chars]",
+      "url": "https://lfpress.com/press-releases/globe-newswire/seyond-and-serve-robotics-collaborate-to-advance-scalable-autonomous-delivery/",
+      "image": "https://ml.globenewswire.com/Resource/Download/a068eb62-afe5-4feb-9f4c-8424724ae39f/seyond-inc-4630421.jpg",
+      "publishedAt": "2026-12-02T12:37:33Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 41,
+  "articles": [
+    {
+      "id": "b150d19e1da5526dcb8d849c2f7d1fca",
+      "title": "BMC To Inaugurate Mumbai’s First AI And Robotics Lab At Juhu-Gandhigram Public School",
+      "description": "The BMC is set to inaugurate its first AI and Robotics Laboratory at the newly constructed Juhu-Gandhigram Mumbai Public School on Wednesday. The school will serve 820 students from Classes I to X and feature AI, robotics, computer and STEM labs, smart panels, purified drinking water and a multipurpose auditorium.",
+      "content": "Mumbai, November 30, 2026: The Brihanmumbai Municipal Corporation (BMC) is set to inaugurate its first-ever state-of-the-art Artificial Intelligence (AI) and Robotics Laboratory at the newly constructed Juhu-Gandhigram Mumbai Public School on Wednesd... [1919 chars]",
+      "url": "https://www.freepressjournal.in/mumbai/bmc-to-inaugurate-mumbais-first-ai-and-robotics-lab-at-juhu-gandhigram-public-school",
+      "image": "https://media.assettype.com/freepressjournal/2026-11-30/yhlcrv3u/Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Queen-Of-All-Mayhem-2026-11-30T191947.482.png",
+      "publishedAt": "2026-11-30T13:50:55Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6b9091d0f1b05081453e917c106b4898",
+      "title": "A 1.5-Meter Drop and a 100-Kilogram Passenger: LINXAI Robotics at the 2026 CHTF",
+      "description": "D30W jumps a 1.5-meter platform, D50WS carries a rider of about 100 kilograms, and the company arrives with one gold and two bronzes from a Mount Tai climbing race",
+      "content": "D30W jumps a 1.5-meter platform, D50WS carries a rider of about 100 kilograms, and the company arrives with one gold and two bronzes from a Mount Tai climbing race\nShenzhen, China, Nov. 30, 2026 (GLOBE NEWSWIRE) -- November 26-28, 2026, LINXAI Roboti... [6274 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/a-15-meter-drop-and-a-100-kilogram-passenger-linxai-robotics-at-the-2026-chtf/2480144",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329972.png",
+      "publishedAt": "2026-11-30T13:24:44Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "f4438022b215ee2998cda6e74ae41fe0",
+      "title": "How Tier 3 India Is Shaping the Future of Global Robotics",
+      "description": "How Tier 3 India Is Shaping the Future of Global Robotics",
+      "content": "PNN\nIndore (Madhya Pradesh) [India], November 30: The next big teacher in AI may not be a scientist. It may be a homemaker in a small town, rolling rotis in her kitchen.\nRobots are starting to work in factories and homes. But first, they must learn h... [8279 chars]",
+      "url": "https://www.news18.com/agency-feeds/how-tier-3-india-is-shaping-the-future-of-global-robotics-10447034.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/05/News18_India_Section_Default_Image_1600x900-2025-05-b4faf46d67a95708181b01e36cf20c4b.jpg",
+      "publishedAt": "2026-11-30T13:15:02Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "587376aab3d8fa08c7d3b3ea3724c866",
+      "title": "How Tier 3 India Is Shaping the Future of Global Robotics",
+      "description": "Indore (Madhya Pradesh) [India], November 30: The next big teacher in AI may not be a scientist. It may be a homemaker in a small town, rolling rotis in her kitchen.",
+      "content": "PNN\nIndore (Madhya Pradesh) [India], November 30: The next big teacher in AI may not be a scientist. It may be a homemaker in a small town, rolling rotis in her kitchen.\nRobots are starting to work in factories and homes. But first, they must learn h... [8453 chars]",
+      "url": "https://www.tribuneindia.com/news/business/how-tier-3-india-is-shaping-the-future-of-global-robotics/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWEyZjg5NDUwLWVjYmQtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-11-30T12:57:37Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a1ae4212baa739411f88cd036b4fc3f7",
+      "title": "Man dies of cyanide poisoning after apricot kernel overdose",
+      "description": "Coroner calls for warning labels on seeds 26-year-old was taking as a dietary supplement",
+      "content": "A man in his 20s died from cyanide poisoning after eating too many apricot kernels.\nJoseph Robinson was found unresponsive in his bedroom in January 2026 after accidentally overdosing on the seeds, which are sold online as a dietary supplement.\nThe 2... [2234 chars]",
+      "url": "https://www.telegraph.co.uk/news/2026/11/30/man-dies-cyanide-poisoning-apricot-kernel-overdose/",
+      "image": "https://www.telegraph.co.uk/content/dam/briefs/2026/11/30/TELEMMGLPICT000513509197_17960416158830_trans_NvBQzQNjv4BqpVlberWd9EgFPZtcLiMQf0Rf_Wk3V23H2268P_XkPxc.jpeg?impolicy=OG-Standard",
+      "publishedAt": "2026-11-30T12:54:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bff0cd3b8c64dceaada8841bea814f65",
+        "name": "The Telegraph",
+        "url": "https://www.telegraph.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "8c6dc78331b579aa906071d87e4028f0",
+      "title": "How Tier 3 India is Shaping the Future of Global Robotics",
+      "description": "How Tier 3 India is Shaping the Future of Global Robotics - Indore-based IT company Sourcebae is playing a pivotal role in shaping the future of global robotics by bringing human ... Get Latest News on Business only on lokmattimes.com",
+      "content": "Indore-based IT company Sourcebae is playing a pivotal role in shaping the future of global robotics by bringing human intelligence to artificial intelligence at scale. The next big teacher in AI may not be a scientist, but rather a homemaker in a sm... [4038 chars]",
+      "url": "https://www.lokmattimes.com/business/how-tier-3-india-is-shaping-the-future-of-global-robotics-a001-w01/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261130125305_202611.jpg",
+      "publishedAt": "2026-11-30T12:53:37Z",
+      "lang": "en",
+      "source": {
+        "id": "f2ddccedc9e60d844e7a1045928cad48",
+        "name": "Lokmat Times",
+        "url": "https://www.lokmattimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "debe1ff203f1a89b33e6f442f17a055e",
+      "title": "How Tier 3 India Is Shaping the Future of Global Robotics",
+      "description": "Indore (Madhya Pradesh) [India], November 30: The next big teacher in AI may not be a scientist. It may be a homemaker in a small town, rolling rotis in her kitchen.",
+      "content": "PNN\nIndore (Madhya Pradesh) [India], November 30: The next big teacher in AI may not be a scientist. It may be a homemaker in a small town, rolling rotis in her kitchen.\nRobots are starting to work in factories and homes. But first, they must learn h... [4677 chars]",
+      "url": "https://www.aninews.in/news/business/how-tier-3-india-is-shaping-the-future-of-global-robotics20261130182337/",
+      "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261130125305-thumbnail-320x180-70.jpg",
+      "publishedAt": "2026-11-30T12:53:37Z",
+      "lang": "en",
+      "source": {
+        "id": "f282f77e41f55d72f00fefcaccc92954",
+        "name": "ANI (Asian News International)",
+        "url": "https://www.aninews.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "fbc771dd2bee31135629ecda17f6c144",
+      "title": "WALL-API-1.0 Powers Hands-On Robotics Development as X Square Robot Wraps Up Shenzhen Hackathon",
+      "description": "SHENZHEN, China, Nov. 30, 2026 /PRNewswire/ -- X Square Robot concluded the Shenzhen edition of its second BRIGHT Global Embodied Agent Hackathon and Developer Ecosystem Conference on November 29, bringing together developers, researchers and industry representatives to explore how embodied AI foundation models can support real-world robotics applications.",
+      "content": "SHENZHEN, China, Nov. 30, 2026 /PRNewswire/ -- X Square Robot concluded the Shenzhen edition of its second BRIGHT Global Embodied Agent Hackathon and Developer Ecosystem Conference on November 29, bringing together developers, researchers and industr... [5095 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/wall-api-10-powers-hands-on-robotics-development-as-x-square-robot-wraps-up-shenzhen-hackathon/2480067",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329810.jpg",
+      "publishedAt": "2026-11-30T12:46:42Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "9b6209ac282bfeae93e340a87f430f5f",
+      "title": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
+      "description": "Chemistry has raised $500 million for its second fund, the firm exclusively confirmed to Fortune. That’s up from their $350 million first fund in 2024.",
+      "content": "The three were talking about teaming up to start a new VC firm and were planning to leave their respective, established firms in the process (Kurzweil was at Bessemer, Shen at Andreessen Horowitz, and Goldberg at Index). But Silicon Valley is very sm... [4364 chars]",
+      "url": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-55255-PM-1.png?resize=1200,600",
+      "publishedAt": "2026-11-30T11:53:10Z",
+      "lang": "en",
+      "source": {
+        "id": "02bfab6ed0cea51c8a0eb8e58d8caef7",
+        "name": "Fortune",
+        "url": "https://fortune.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "43e1cd877b0b8906f36cf090c919496e",
+      "title": "Samsung plans to unveil its first humanoid robot at CES in January",
+      "description": "Factory owners are ‘still going to laugh’ at 99% reliability, says Samsung robotics lab head Kris Hauser. Its humanoid robot is headed for CES.",
+      "content": "Samsung Electronics plans to unveil its first humanoid robot at CES in Las Vegas in January. It showed a prototype to its board last week, Reuters reported, citing a person familiar with the matter. Samsung declined to comment.\nCo-CEO TM Roh watched ... [1784 chars]",
+      "url": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
+      "image": "https://media.thenextweb.com/2026/10/samsung-illuminated-logo-store-facade.jpg",
+      "publishedAt": "2026-11-30T11:46:48Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    }
+  ]
+}

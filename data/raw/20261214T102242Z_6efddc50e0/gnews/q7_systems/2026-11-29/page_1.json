@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 16,
+  "articles": [
+    {
+      "id": "15501c34ff3fb2c13ed8d1a9f647fb54",
+      "title": "Leopold Aschenbrenner’s next big AI bet: billions of robots",
+      "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.",
+      "content": "Aschenbrenner's fund, Situational Awareness, has invested in robotics startup Physical Intelligence.\nHe envisions robots building factories, data centers, and mining asteroids for gold.\nSituational Awareness is scouting robotics investments across th... [4997 chars]",
+      "url": "https://www.newsbreak.com/business-insider-562169/5037059749043-leopold-aschenbrenner-s-next-big-ai-bet-billions-of-robots",
+      "image": "https://img.particlenews.com/img/id/0stBG8_1HZSCqsu00",
+      "publishedAt": "2026-11-29T20:12:01Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c41ec97e11340b9eccdfdd320f615340",
+      "title": "Leopold Aschenbrenner’s next big AI bet: billions of robots",
+      "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.",
+      "content": "Situational Awareness's Leopold Aschenbrenner thinks the next ChatGPT moment will not happen on a screen.\nThe Gen Z hedge-fund manager, whose AI-focused fund nearly collapsed this summer, is betting that intelligent robots could arrive as soon as nex... [4470 chars]",
+      "url": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11",
+      "image": "https://i.insider.com/6b0c821273f126f9eccbb79c?width=1200&format=jpeg",
+      "publishedAt": "2026-11-29T20:12:01Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a3ee94746736de11400dedee1f0862ea",
+      "title": "Cash doles to drug crusade - mawan, dhiyan take centre stage",
+      "description": "In the week after the Akali Dal-Bharatiya Janata Party (BJP) alliance was announced in Delhi, a drive on the 100-km highway between Chandigarh and Ludhiana reveals the kernel of the ruling Aam Aadmi Party’s (AAP) campaign in the coming elections — the woman voter.",
+      "content": "In the week after the Akali Dal-Bharatiya Janata Party (BJP) alliance was announced in Delhi, a drive on the 100-km highway between Chandigarh and Ludhiana reveals the kernel of the ruling Aam Aadmi Party’s (AAP) campaign in the coming elections — th... [4144 chars]",
+      "url": "https://www.tribuneindia.com/news/punjab/cash-doles-to-drug-crusade-mawan-dhiyan-take-centre-stage/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWE5NDNjZTQwLWVjMmUtMTFmMS05NjUxLWMxZDRhMDA2Y2M0Yi5qcGc=",
+      "publishedAt": "2026-11-29T19:54:16Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4fff17bbdd8583d85e8e0f280e3f8999",
+      "title": "\"One Person Goes Fast, a Group Goes Far\": EngineAI Wishes to Build a Global Ecosystem on Its Worldwide Developer Conference",
+      "description": "/PRNewswire/ -- EngineAI, an innovation practitioner in humanoid robotics, hosted its inaugural EngineAI Worldwide Developer Conference in Shenzhen, China,...",
+      "content": "SHENZHEN, China, Nov. 29, 2026 /PRNewswire/ -- EngineAI, an innovation practitioner in humanoid robotics, hosted its inaugural EngineAI Worldwide Developer Conference in Shenzhen, China, showcasing two robot foundational models alongside a smart insp... [5147 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952135.html",
+      "image": "https://mmx.prnewswire.com/media/MS2044115/众擎图片1.jpg?id=OA3104272&p=facebook",
+      "publishedAt": "2026-11-29T18:58:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "37b421497d62ef348d97a125acad83a1",
+      "title": "Samsung Will Reportedly Reveal Its First Humanoid Robot At CES",
+      "description": "The debut will follow up on the company’s recently-created robotics division.",
+      "content": "Samsung may be late to the humanoid robotics race, but it's hoping to separate itself from the competition with better \"hand manipulation,\" according to the latest reports. Samsung recently presented a prototype version of its first humanoid robot to... [439 chars]",
+      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+      "image": "https://www.engadget.com/img/gallery/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/l-intro-1795973327.jpg",
+      "publishedAt": "2026-11-29T17:43:03Z",
+      "lang": "en",
+      "source": {
+        "id": "549a7a859b2345bbe231b00e7244ef99",
+        "name": "Engadget",
+        "url": "https://www.engadget.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b363ee96f1f451425f38e87f4fd17f13",
+      "title": "Form 38A: Maharashtra minister acknowledges inter-state vehicle fitness certification lapses",
+      "description": "Stay updated with ThePrint: Preferred Source Google Discover Mumbai, Nov 29 (PTI) The Maharashtra Transport Department has acknowledged irregularities in the inter-state vehicle fitness certification process involving officials of Regional Transport Offices (RTOs) in the state as well as those in other states. During a news conference earlier this week, Transport Minister Pratap Sarnaik confirmed […]",
+      "content": "Narvekar said the department was examining replies submitted by 327 officials who had been served show-cause notices.\n“Yes, that is true. Misuse occurred in several places, and I asked the Transport Commissioner for a report,” Sarnaik said.\nHe was re... [4954 chars]",
+      "url": "https://theprint.in/india/form-38a-maharashtra-minister-acknowledges-inter-state-vehicle-fitness-certification-lapses/3112584/",
+      "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg",
+      "publishedAt": "2026-11-29T16:18:12Z",
+      "lang": "en",
+      "source": {
+        "id": "34cc62608b4607dc3a776802caadb7bd",
+        "name": "ThePrint",
+        "url": "https://theprint.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "729edd6f843782f6433f9a7df6832d9c",
+      "title": "Pentamaster bets on medtech, robotics",
+      "description": null,
+      "content": "Pentamaster Corp Bhd may be a household name to investors familiar with Malaysia’s successful semiconductor industry, but there is another reason why the automated test equipment (ATE) maker deserves credit.\nTo Dr Hyzan Mohd Yusof, an experienced ort... [7607 chars]",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/pentamaster-bets-on-medtech-robotics",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/11/28/4235430.jpg",
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1e30d944d63d9090db5a2c2e28a8772f",
+        "name": "The Star",
+        "url": "https://www.thestar.com.my",
+        "country": "my"
+      }
+    },
+    {
+      "id": "50d37ce9ce44551c29cea849ea3874a9",
+      "title": "Samsung might debut its first humanoid robot at CES.",
+      "description": "Robots were all the rage at IFA this year, but Samsung sat it out, having only launched its Robotics eXperience (RX) unit in July. But according to Reuters, the unit has already demoed its first humanoid prototype for its board and plans to unveil it to the public at CES in January. A person familiar with the matter said:\n> The demonstration on Thursday at Samsung’s robotics research hub in Seoul, attended by Roh [co-CEO], ​focused on full-body control and the robot’s ability to pick up and manipulate objects using its ​arms and hands.",
+      "content": "T\nQuote\nSamsung might debut its first humanoid robot at CES.\nRobots were all the rage at IFA this year, but Samsung sat it out, having only launched its Robotics eXperience (RX) unit in July. But according to Reuters, the unit has already demoed its ... [886 chars]",
+      "url": "https://www.theverge.com/tech/1045658/samsung-might-debut-its-first-humanoid-robot-at-ces",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-11-29T14:21:57Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "dcddf3af89b8eaf33bcd59c9ffce0d5c",
+      "title": "Samsung (SSNLF) Takes Aim at Tesla’s Optimus with First Humanoid Robot Debut at CES 2027",
+      "description": "Samsung Electronics (SSNLF) is getting ready to enter the humanoid robot market, setting up a new rivalry with Tesla (TSLA) and other robotics d...",
+      "content": "Samsung Electronics (SSNLF) is getting ready to enter the humanoid robot market, setting up a new rivalry with Tesla (TSLA) and other robotics developers. The South Korean tech giant presented its first humanoid robot prototype to its board last week... [2552 chars]",
+      "url": "https://markets.businessinsider.com/news/stocks/samsung-ssnlf-takes-aim-at-tesla-s-optimus-with-first-humanoid-robot-debut-at-ces-2027-1036807045",
+      "image": "https://blog.tipranks.com/wp-content/uploads/2026/11/image-2552.png?utm_source=markets.businessinsider.com&utm_medium=referral",
+      "publishedAt": "2026-11-29T13:02:51Z",
+      "lang": "en",
+      "source": {
+        "id": "bce8b9fcd331f3552e3dcf603b83b80e",
+        "name": "Markets Insider",
+        "url": "https://markets.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0d496004aecbfb6930439592ef9ab8f3",
+      "title": "\"One Person Goes Fast, a Group Goes Far\": EngineAI Wishes to Build a Global Ecosystem on Its Worldwide Developer Conference",
+      "description": "SHENZHEN, China, Nov. 29, 2026 /PRNewswire/ -- EngineAI, an innovation practitioner in humanoid robotics, hosted its inaugural EngineAI Worldwide Developer Conference in Shenzhen, China, showcasing two robot foundational models alongside a smart inspection solution and the 'Parallel Space' whole-body teleoperation platform. At the event, EngineAI announced that it will work with industrial chain fund, including Henan Investment Group and Chenkun Jingu, to provide $150 million industry-scale support to high-potential ecosystem partners to accelerate the transition of humanoid robots from technical validation to real-world deployment.",
+      "content": "SHENZHEN, China, Nov. 29, 2026 /PRNewswire/ -- EngineAI, an innovation practitioner in humanoid robotics, hosted its inaugural EngineAI Worldwide Developer Conference in Shenzhen, China, showcasing two robot foundational models alongside a smart insp... [5261 chars]",
+      "url": "https://www.manilatimes.net/2026/11/29/tmt-newswire/pr-newswire/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference/2479600",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/29/1328776.jpg",
+      "publishedAt": "2026-11-29T12:41:27Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

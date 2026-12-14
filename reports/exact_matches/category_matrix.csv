@@ -1,0 +1,9 @@
+﻿scope,mediastack/business,mediastack/entertainment,mediastack/general,mediastack/health,mediastack/politics,mediastack/science,mediastack/sports,mediastack/technology
+mediastack/business,41,0,1,0,0,0,0,0
+mediastack/entertainment,0,22,0,0,0,0,0,0
+mediastack/general,1,0,1199,0,1,0,6,0
+mediastack/health,0,0,0,16,0,0,0,0
+mediastack/politics,0,0,1,0,5,0,0,0
+mediastack/science,0,0,0,0,0,13,0,0
+mediastack/sports,0,0,6,0,0,0,69,0
+mediastack/technology,0,0,0,0,0,0,0,37

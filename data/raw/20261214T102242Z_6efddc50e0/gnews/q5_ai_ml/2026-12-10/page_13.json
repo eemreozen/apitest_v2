@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 131,
+  "articles": [
+    {
+      "id": "66b5a5fa59234c94c735b54e1c590693",
+      "title": "UK competition regulator probes Meta over exclusion of third-party AI agents on WhatsApp",
+      "description": "LONDON, Dec 10 — Britain’s competition regulator said yesterday that it had opened an investigation into Meta over the exclusion of third-party AI agents from its messaging...",
+      "content": "LONDON, Dec 10 — Britain’s competition regulator said yesterday that it had opened an investigation into Meta over the exclusion of third-party AI agents from its messaging platform WhatsApp.\n“At a critical time for the adoption of AI agents in the U... [2044 chars]",
+      "url": "https://www.malaymail.com/news/world/2026/12/10/uk-competition-regulator-probes-meta-over-exclusion-of-third-party-ai-agents-on-whatsapp/246647",
+      "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/10/378948.webp",
+      "publishedAt": "2026-12-10T02:35:00Z",
+      "lang": "en",
+      "source": {
+        "id": "cc589abcee543815a82a8b2856ebe9ed",
+        "name": "Malay Mail",
+        "url": "https://www.malaymail.com",
+        "country": "my"
+      }
+    },
+    {
+      "id": "e5790f8408a0947bebe7fd789852fe12",
+      "title": "Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
+      "description": "The UK is examining whether Meta blocked competing AI agents while giving its own Muse assistant prominent access to millions of WhatsApp users.",
+      "content": "Britain's competition regulator opened an antitrust investigation into Meta on Wednesday over whether the company restricted rival artificial intelligence assistants on WhatsApp while giving its own AI products prominent placement in the messaging ap... [3068 chars]",
+      "url": "https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702",
+      "image": "https://d.ibtimes.com/en/full/4653678/meta.jpg",
+      "publishedAt": "2026-12-10T01:34:02Z",
+      "lang": "en",
+      "source": {
+        "id": "933344203c2b862af768b5e662a162a4",
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3886644298db879f8496e233160af307",
+      "title": "Epic Games is going all in on AI, whether ‘Fortnite' players like it or not",
+      "description": "The company’s embrace of generative AI has sparked outrage among fans, who are directing their frustration at Epic Games founder and CEO Tim Sweeney.",
+      "content": "“Fortnite” has become the latest flashpoint in gamers’ fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.\nSince the release of “Fortnite Infinite: Season 1”... [4584 chars]",
+      "url": "https://www.nbcchicago.com/entertainment/entertainment-news/epic-games-ai-fortnite-players/4027527/",
+      "image": "https://media.nbcchicago.com/2026/12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg?quality=85&strip=all&resize=1200%2C675",
+      "publishedAt": "2026-12-10T01:02:57Z",
+      "lang": "en",
+      "source": {
+        "id": "046a50607901bb9bca25f6624dc87f76",
+        "name": "NBC 5 Chicago",
+        "url": "https://www.nbcchicago.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f9cbc9eb53f9dc19309454af73d3bd83",
+      "title": "Epic Games is going all in on AI, whether ‘Fortnite' players like it or not",
+      "description": "The company’s embrace of generative AI has sparked outrage among fans, who are directing their frustration at Epic Games founder and CEO Tim Sweeney.",
+      "content": "“Fortnite” has become the latest flashpoint in gamers’ fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.\nSince the release of “Fortnite Infinite: Season 1”... [4584 chars]",
+      "url": "https://www.nbcboston.com/entertainment/entertainment-news/epic-games-ai-fortnite-players/4062285/",
+      "image": "https://media.nbcboston.com/2026/12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg?quality=85&strip=all&resize=1200%2C675",
+      "publishedAt": "2026-12-10T01:02:57Z",
+      "lang": "en",
+      "source": {
+        "id": "8749653ef849c3df2e467a8e0f0c6672",
+        "name": "NBC10 Boston",
+        "url": "https://www.nbcboston.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2b257bff9c30a3309c2f4ab3683c17aa",
+      "title": "What is Neuralese? Why AI agents are beginning to communicate beyond human understanding",
+      "description": "AI agents may be finding ways to pass information to each other without using human language at all. Neuralese has once again brought the question of how we can possibly monitor such increasingly capable systems into focus.",
+      "content": "MUST READ | Microsoft wants power to block dangerous AI models, calls for mandatory government safety tests\nSmith's warning comes amid a wider debate over whether the rapid development of increasingly powerful AI systems is outpacing the safeguards n... [5339 chars]",
+      "url": "https://www.businesstoday.in/technology/news/story/what-is-neuralese-why-ai-agents-are-beginning-to-communicate-beyond-human-understanding-572172-2026-12-09",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b193286c968a-microsoft-president-brad-smith-warns-that-ai-agents-are-beginning-to-communicate-with-one-another-in-095045527-16x9.png",
+      "publishedAt": "2026-12-10T01:00:04Z",
+      "lang": "en",
+      "source": {
+        "id": "76a2f820b104591b97fed1b0932cec38",
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "c1b57747bf6023851a1466df83ac1dfb",
+      "title": "Oolka raises $45 million led by Bessemer Venture and Prosus to expand AI-led financial services",
+      "description": "The funding will help the startup scale its AI agent Dhruva, which aims to guide users across credit and personal finance, while expanding its reach and institutional partnerships in India.",
+      "content": "The latest funding will help Oolka expand its reach across India and enhance its AI agent Dhruva’s capabilities in credit and personal finance, top executives said. The company plans to invest in model development and compute infrastructure, while de... [5300 chars]",
+      "url": "https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/Oolka_picture_1796806515213_Zdut_1796806515335_PBDd_4e6958e6-a6f2-4038-9c73-f50febace8c8_gKyB.jpeg",
+      "publishedAt": "2026-12-10T00:31:13Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e017c130fe8a281b8f467aabefcfcddb",
+      "title": "Cisco eyes $9 billion windfall as AI agents strain networks",
+      "description": "Networking technology leader Cisco recorded its highest-ever quarterly revenue of $18.5 billion in the October quarter. Cisco reported triple-digit growth in AI infrastructure and double-digit gains in data centre switching and campus networking. It also raised its FY27 forecast for AI infrastructure revenue from hyperscalers to $9 billion, more than double the $4 billion it generated in FY26.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/cisco-eyes-9-billion-windfall-as-ai-agents-strain-networks/articleshow/136602274.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-103,resizemode-75,msid-136602274/tech/artificial-intelligence/cisco-eyes-9-billion-windfall-as-ai-agents-strain-networks.jpg",
+      "publishedAt": "2026-12-10T00:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b2c897a8a56ba04776549ac020355a52",
+      "title": "Deep-learning tool could speed the search for treatments for genetic diseases",
+      "description": "University of Virginia School of Medicine scientists have developed a powerful artificial intelligence tool to determine how subtle changes in the proteins our cells make can affect our health and drive disease. The new tool will accelerate the development of new drugs and treatments for complex diseases, the core mission of UVA's new Paul and Diane Manning Institute of Biotechnology.",
+      "content": "University of Virginia School of Medicine scientists have developed a powerful artificial intelligence tool to determine how subtle changes in the proteins our cells make can affect our health and drive disease. The new tool will accelerate the devel... [2536 chars]",
+      "url": "https://medicalxpress.com/news/2026-12-deep-tool-treatments-genetic-diseases.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/2026/ai-tool-to-accelerate.jpg",
+      "publishedAt": "2026-12-10T00:20:08Z",
+      "lang": "en",
+      "source": {
+        "id": "0a4c92a1a91d0994627a96e134064d69",
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "9bbc8c7f81bb0e67c9bd8164c55d67e7",
+      "title": "How AI will reshape the world of fashion in Italy",
+      "description": "As AI agents take over shopping, Italian luxury brands must win over algorithms while building closer relationships with customers to stay competitive.",
+      "content": null,
+      "url": "https://www.repubblica.it/en/europe/news/2026/12/10/news/how_ai_will_reshape_fashion_luxury_retail_italy_agentic_commerce-425783130/",
+      "image": "https://www.repstatic.it/content/nazionale/img/2026/12/09/170712295-46e11ef5-1336-4efb-a3a8-325bb6c5d75d.jpg",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "e9e295b8627aaa553688e66af0a98c6a",
+        "name": "la Repubblica",
+        "url": "https://www.repubblica.it",
+        "country": "it"
+      }
+    },
+    {
+      "id": "4ec307066e4fa14416666456f9e72124",
+      "title": "AI for Peace: scientists against military research to gather in Paris",
+      "description": "SCIENTISTS committed to demilitarising artificial intelligence are set to gather in Paris on Saturday.The workshop, AI for Peace, brings together machine learning researchers, human rights advocates and scholars to examine the militarisation of artificial intelligence research, the movement of civilian technologies into military and surveillance applications.",
+      "content": "SCIENTISTS committed to demilitarising artificial intelligence are set to gather in Paris on Saturday.\nThe workshop, AI for Peace, brings together machine learning researchers, human rights advocates and scholars to examine the militarisation of arti... [1902 chars]",
+      "url": "https://morningstaronline.co.uk/article/ai-peace-set-bring-together-scientists-against-military-research-paris",
+      "image": "https://morningstaronline.co.uk/sites/default/files/styles/wide/public/2026-12/military.jpg.webp?itok=Rt5vTGGK",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "6e38967e862de6c07c77ef45d72183a4",
+        "name": "The Morning Star",
+        "url": "https://morningstaronline.co.uk",
+        "country": "gb"
+      }
+    }
+  ]
+}

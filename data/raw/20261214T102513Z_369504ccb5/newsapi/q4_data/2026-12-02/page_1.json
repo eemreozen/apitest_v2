@@ -1,0 +1,968 @@
+{
+  "status": "ok",
+  "totalResults": 74,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+      "description": "stock is rallying in extended trading after the cloud database provider posted solid third quarter revenue and announced an expanded, multibillion-dollar partnership with Microsoft (MSFT).\nAfter Wednesday's closing bell, Snowflake said it generated $1.74 bill…",
+      "url": "https://biztoc.com/x/9bc2bbd93f44e1b8",
+      "urlToImage": "https://cdn.biztoc.com/9bc2bbd93f44e1b8_s.webp",
+      "publishedAt": "2026-12-02T22:58:53Z",
+      "content": "stock is rallying in extended trading after the cloud database provider posted solid third quarter revenue and announced an expanded, multibillion-dollar partnership with Microsoft (MSFT).After Wedne… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mark Albertson",
+      "title": "Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic",
+      "description": "Following a day in which it made a series of announcements supporting artificial intelligence agents as customers in the enterprise, Amazon Web Services Inc. today provided further detail on how it will address many of the thorny technical questions surroundi…",
+      "url": "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ws26-swami1.png",
+      "publishedAt": "2026-12-02T21:57:31Z",
+      "content": "Following a day in which it made a series of announcements supporting artificial intelligence agents as customers in the enterprise, Amazon Web Services Inc. today provided further detail on how it w… [+7075 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "Boredhanyou",
+      "title": "[GUI Plugin] Title Metadata Organizer",
+      "description": "*Title Metadata Organizer  1.0.0*\n\nTitle Metadata Organizer is a plugin that identifies and extracts titles, authors, and creator circles from existing book titles and populates the corresponding metadata fields in Calibre.\n\nI developed this plugin primarily…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=438351f7105b35c30861ad47006fc484&p=4626294#post4626294",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:51:54Z",
+      "content": "Title Metadata Organizer  1.0.0Title Metadata Organizer is a plugin that identifies and extracts titles, authors, and creator circles from existing book titles and populates the corresponding metada… [+5330 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "george square360",
+      "title": "Search API Solr Health",
+      "description": "Read-only Solr diagnostics for Search API sites. It shows what this environment's Solr core actually holds, per index, on the status report, in a drush command and on an admin page, so a deploy check can catch an empty or stale core before a search page comes…",
+      "url": "https://www.drupal.org/project/search_api_solr_health",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:22:12Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "alchaplinsky",
+      "title": "Show HN: Rowel – An on-device secrets manager with no account and no server",
+      "description": "I ditched 1Password back in 2019, moving to my own app that encrypts and stores your sensitive data on your device. This was an app that I was mostly developing for my own needs. But recently I thought I'd take it a bit further, as passwords are not the only …",
+      "url": "https://github.com/fwdai/rowel",
+      "urlToImage": "https://repository-images.githubusercontent.com/194523292/d9283829-222e-48d6-b9b4-4ed4ef4a0930",
+      "publishedAt": "2026-12-02T20:37:06Z",
+      "content": "Download it directly every link gives you the newest release:\r\nThese names have no version in them, so they always resolve to the newest\r\nrelease from the next release onwards. Until that one is out,… [+8949 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "MongoDB Stock Price Falls as More Developers Let AI Pick Their Database",
+      "description": "MongoDB (NASDAQ:MDB) beat analyst estimates for the fiscal third quarter that ended Oct. 31, and raised its outlook for the whole year. Still, its shares are down 17.5% as of 1:30 p.m. today. On the earnings call, management noted that fewer new developers ar…",
+      "url": "https://biztoc.com/x/6c540b8fc61842e6",
+      "urlToImage": "https://cdn.biztoc.com/6c540b8fc61842e6_s.webp",
+      "publishedAt": "2026-12-02T19:55:59Z",
+      "content": "MongoDB (NASDAQ:MDB) beat analyst estimates for the fiscal third quarter that ended Oct. 31, and raised its outlook for the whole year. Still, its shares are down 17.5% as of 1:30 p.m. today. On the … [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Jonathan Anthony",
+      "title": "AI is turning cloud recovery from a yearly drill into a routine",
+      "description": "Cloud application backup has long meant copying databases and files, but recent outages have shown that restored data doesn’t put a business back online. As artificial intelligence agents make cloud-native applications more sprawling, recovery is becoming a p…",
+      "url": "https://siliconangle.com/2026/12/02/cloud-application-backup-must-revive-apps-just-data-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_7758-scaled-e1796240347389.jpg",
+      "publishedAt": "2026-12-02T19:30:58Z",
+      "content": "Cloud application backup has long meant copying databases and files, but recent outages have shown that restored data doesn’t put a business back online. As artificial intelligence agents make cloud-… [+4099 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Raw Story"
+      },
+      "author": "Jordan Green",
+      "title": "Todd Blanche case rocked as on-air claim undercut by own DOJ prosecutors",
+      "description": "A little-noticed filing by federal prosecutors in Alabama reveals cracks in the government’s criminal prosecution of the nonprofit Southern Poverty Law Center for allegedly defrauding donors through a secret informant program.The FBI held a “liaison meeting” …",
+      "url": "https://www.rawstory.com/raw-investigates/splc/",
+      "urlToImage": "https://www.rawstory.com/media-library/acting-u-s-attorney-general-todd-blanche-testifies-before-a-senate-judiciary-committee-confirmation-hearing-on-his-nomination-t.jpg?id=67614414&width=1200&height=1200&coordinates=333%2C0%2C334%2C0",
+      "publishedAt": "2026-12-02T19:17:22Z",
+      "content": "A little-noticed filing by federal prosecutors in Alabama reveals cracks in the governments criminal prosecution of the nonprofit Southern Poverty Law Center for allegedly defrauding donors through a… [+8885 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Coffee Break: MLB Lockout, Private Equity, Modern Caesars, and Slumping Circuses",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/5d7e7540e231e0f8",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T19:07:36Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Jonathan Anthony",
+      "title": "ATD cuts workload costs up to 50% by consolidating on Oracle, clearing a path for AI agents",
+      "description": "Enterprise automation is only as strong as the data infrastructure beneath it, and in thin-margin businesses a sprawling technology stack drains both budget and talent. That pressure is pushing more chief information officers to simplify their platforms befor…",
+      "url": "https://siliconangle.com/2026/12/02/enterprise-automation-atd-oracle-consolidation-cuts-costs-oracleaiworld/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/IMG_0294.jpg",
+      "publishedAt": "2026-12-02T19:03:34Z",
+      "content": "Enterprise automation is only as strong as the data infrastructure beneath it, and in thin-margin businesses a sprawling technology stack drains both budget and talent. That pressure is pushing more … [+5227 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TNN",
+      "title": "INTACH moots digital database to preserve heritage sites",
+      "description": "INTACH proposes a digital database and district heritage committees for UP, Bihar and Uttarakhand to boost conservation via inter-agency coordination.",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/intach-moots-digital-database-to-preserve-heritage-sites/articleshow/136389084.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "publishedAt": "2026-12-02T19:02:51Z",
+      "content": "Lucknow: The Indian National Trust for Art and Cultural Heritage (INTACH) has proposed creating a comprehensive digital database of heritage sites and setting up district-level heritage committees ac… [+2153 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "ADP Has Raised Its Dividend 927% in 20 Years. Here’s What $1,000 Invested Then Would Be Worth Today",
+      "description": "The post ADP Has Raised Its Dividend 927% in 20 Years. Here’s What $1,000 Invested Then Would Be Worth Today appeared first on 24/7 Wall St..\nPayroll, Float and 52 Years of Dividend Raises\nAutomatic Data Processing (NASDAQ:ADP) handles payroll, tax filing, be…",
+      "url": "https://biztoc.com/x/45872ace2416d363",
+      "urlToImage": "https://cdn.biztoc.com/45872ace2416d363_s.webp",
+      "publishedAt": "2026-12-02T18:27:17Z",
+      "content": "The post ADP Has Raised Its Dividend 927% in 20 Years. Heres What $1,000 Invested Then Would Be Worth Today appeared first on 24/7 Wall St..Payroll, Float and 52 Years of Dividend RaisesAutomatic Dat… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "MongoDB: 3 Key Takeaways for Long-Term Investors",
+      "description": "On its third-quarter fiscal year 2027 earnings call, held on Dec. 1, 2026, MongoDB (NASDAQ:MDB) raised its full-year revenue outlook to $3.06 billion at the high end. Accelerating cloud adoption and expanding profitability show that enterprise database demand…",
+      "url": "https://biztoc.com/x/74316b231fdaeab9",
+      "urlToImage": "https://cdn.biztoc.com/74316b231fdaeab9_s.webp",
+      "publishedAt": "2026-12-02T18:25:14Z",
+      "content": "On its third-quarter fiscal year 2027 earnings call, held on Dec. 1, 2026, MongoDB (NASDAQ:MDB) raised its full-year revenue outlook to $3.06 billion at the high end. Accelerating cloud adoption and … [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Robert Krzaczyński",
+      "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+      "description": "AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills. According to AWS, creati…",
+      "url": "https://www.infoq.com/news/2026/12/aws-context-ga/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/aws-context-ga/en/headerimage/generatedHeaderImage-1796232010020.jpg",
+      "publishedAt": "2026-12-02T18:14:00Z",
+      "content": "AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map instead of relying only … [+2643 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "ID4me - Moderately critical - Improper authentication - SA-CONTRIB-2026-363",
+      "description": "Project: \r\nID4me\r\nProject machine name: \r\nid4me\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nModerately critical 13 ∕ 25 AC:Complex/A:User/CI:Some/II:Some/E:Theoretical/TD:All\r\nVulnerability: \r\nImproper authentication\r\nAffected versions: \r\nCVE IDs: \r\nCVE-2026-…",
+      "url": "https://www.drupal.org/sa-contrib-2026-363",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:48:02Z",
+      "content": "This module enables you to log into Drupal using an ID4me identity.\r\nThe module doesn't sufficiently distinguish external identity identifiers when the database uses case- or accent-insensitive compa… [+277 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "Database Export UI - Critical - Information disclosure - SA-CONTRIB-2026-359",
+      "description": "Project: \r\nDatabase Export UI\r\nProject machine name: \r\ndb_export_ui\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nCritical 15 ∕ 25 AC:Basic/A:None/CI:All/II:None/E:Theoretical/TD:All\r\nVulnerability: \r\nInformation disclosure\r\nAffected versions: \r\nCVE IDs: \r\nCVE-…",
+      "url": "https://www.drupal.org/sa-contrib-2026-359",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:41:18Z",
+      "content": "This module provides an administrative form for exporting the site database as a compressed SQL dump.\r\nThe module did not sufficiently restrict access to the generated database dump file, and its opt… [+290 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mcsweeneys.net"
+      },
+      "author": "Michael Smith",
+      "title": "Introducing: Talking Flock Cameras",
+      "description": "Panoptic Intrusitech Enterprises is proud to announce our latest innovation in surveillance and security technology. Through the tireless efforts of our technicians and engineers, and generous backing by a half-dozen shady venture capital firms named after To…",
+      "url": "https://www.mcsweeneys.net/articles/introducing-talking-flock-cameras",
+      "urlToImage": "https://tendency-prod.nyc3.cdn.digitaloceanspaces.com/bt85t5az78qoxoh6mvt1x8bh3epb",
+      "publishedAt": "2026-12-02T17:29:00Z",
+      "content": "Panoptic Intrusitech Enterprises is proud to announce our latest innovation in surveillance and security technology. Through the tireless efforts of our technicians and engineers, and generous backin… [+4131 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "SAML Authentication - Critical - Access bypass - SA-CONTRIB-2026-347",
+      "description": "Project: \r\nSAML Authentication\r\nProject machine name: \r\nsamlauth\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nCritical 15 ∕ 25 AC:Complex/A:None/CI:Some/II:All/E:Theoretical/TD:Uncommon\r\nVulnerability: \r\nAccess bypass\r\nAffected versions: \r\nCVE IDs: \r\nCVE-2026-…",
+      "url": "https://www.drupal.org/sa-contrib-2026-347",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:23:00Z",
+      "content": "This module allows users to authenticate against a SAML Identity Provider to log in to your Drupal site.\r\nThe module can link a remote identity to an existing Drupal account with the same email addre… [+435 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "OpenID Connect / OAuth client - Critical - Access bypass - SA-CONTRIB-2026-346",
+      "description": "Project: \r\nOpenID Connect / OAuth client\r\nProject machine name: \r\nopenid_connect\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nCritical 15 ∕ 25 AC:Complex/A:None/CI:Some/II:All/E:Theoretical/TD:Uncommon\r\nVulnerability: \r\nAccess bypass\r\nAffected versions: \r\nCVE …",
+      "url": "https://www.drupal.org/sa-contrib-2026-346",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:22:11Z",
+      "content": "This module lets users log in to Drupal through an external OpenID Connect provider.\r\nThe module can link a remote identity to an existing Drupal account with the same email address through a databas… [+457 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "Starburst targets AI agent query bottlenecks with vectorized execution engine",
+      "description": "Starburst Data Inc. today introduced a redesigned query engine that it says can run Apache Iceberg queries up to three times faster than open-source Trino, on which it is based, while using half the CPU time. Starburst said Starburst Nitro addresses the growi…",
+      "url": "https://siliconangle.com/2026/12/02/starburst-targets-ai-agent-query-bottlenecks-with-vectorized-execution-engine/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Starburst.jpg",
+      "publishedAt": "2026-12-02T17:18:07Z",
+      "content": "Starburst Data Inc. today introduced a redesigned query engine that it says can run Apache Iceberg queries up to three times faster than open-source Trino, on which it is based, while using half the … [+4818 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Joe Rossignol",
+      "title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents",
+      "description": "Apple subsidiary Claris has announced that FileMaker Pro users will be able to connect AI coding agents such as Anthropic's Claude Code and OpenAI's Codex to the app to speed up development, with early access available starting today.\n\n\n\n\n\nFileMaker Pro alrea…",
+      "url": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/",
+      "urlToImage": "https://images.macrumors.com/t/b7BDKr4z7o2XSFYNC0ezWFegDLk=/1600x0/article-new/2026/11/Claris-FileMaker-Pro-Agentic-Coding.jpg",
+      "publishedAt": "2026-12-02T17:00:05Z",
+      "content": "Apple subsidiary Claris has announced that FileMaker Pro users will be able to connect AI coding agents such as Anthropic's Claude Code and OpenAI's Codex to the app to speed up development, with ear… [+1088 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Packstub.dev"
+      },
+      "author": "Ion Caliman",
+      "title": "Multi-tenancy in Filament: one database, a database per tenant, or both",
+      "description": "Filament multi-tenancy compared, with examples: built-in single database tenancy, a database per tenant with stancl/tenancy, or both in one app.",
+      "url": "https://packstub.dev/guides/filament-multi-tenancy",
+      "urlToImage": "https://packstub.dev/images/guides/filament-multi-tenancy/og.png",
+      "publishedAt": "2026-12-02T17:00:00Z",
+      "content": "You are adding workspaces to a Filament panel: every customer gets a team, and nobody may ever see another team's projects. The first decision is where each team's rows live. They can all sit in one … [+14159 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "AWS adapts its Aurora database to the demands of AI agents",
+      "description": "Amazon Web Services Inc. is expanding its Aurora relational database management system with capabilities designed to meet the changing demands that AI agents are placing on database infrastructure, from accelerating software development to making operational …",
+      "url": "https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/01/dataspheres-geralt-pixabay.jpg",
+      "publishedAt": "2026-12-02T16:30:24Z",
+      "content": "Amazon Web Services Inc. is expanding its Aurora relational database management system with capabilities designed to meet the changing demands that AI agents are placing on database infrastructure, f… [+6652 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Haig Hovaness Has Died",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/fb7b7eabcae64c08",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T16:04:42Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "description": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request ca…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them.… [+1393 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Envkit.net"
+      },
+      "author": "Ziad Talaat",
+      "title": "Moving from Laragon to EnvKit: import your sites, PHP extensions and databases",
+      "description": "How EnvKit's Laragon importer works on Windows: which folders it reads, what becomes a site, and how MySQL 8/9 databases end up in MariaDB.",
+      "url": "https://envkit.net/blog/move-from-laragon-to-envkit",
+      "urlToImage": "https://envkit.net/blog/move-from-laragon-to-envkit/cover.png",
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "If you have a few years of projects in Laragon, rebuilding them by hand in a new tool is the part nobody wants to do. EnvKit has an importer for that. It registers your Laragon project folders as Env… [+8138 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stormatics.tech"
+      },
+      "author": "Semab Tariq",
+      "title": "semab tariq: A Routine OS Patch Quietly Broke Our Production Backups",
+      "description": "Most teams treat OS patching as simple housekeeping. You apply the updates, reboot if needed, and move on. But on a PostgreSQL server, OS patching can also update database tools that were installed from the PostgreSQL package repository. When one of those too…",
+      "url": "https://stormatics.tech/blogs/os-patch-pgbackrest-version-mismatch",
+      "urlToImage": "http://stormatics.tech/wp-content/uploads/2026/12/pgbackrest-version-mismatch-os-patch.png?wsr",
+      "publishedAt": "2026-12-02T15:53:43Z",
+      "content": "Most teams treat OS patching as simple housekeeping. You apply the updates, reboot if needed, and move on. But on a PostgreSQL server, OS patching can also update database tools that were installed f… [+7866 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "When Everything Is ‘Artisanal’ and Everyone Is ‘Iconic,’ We’re Sapping Words of Their Power",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/9ad98b9c71e811df",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T15:49:25Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.androidauthority.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://store.boingboing.net/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.cultofmac.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.geekdad.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.slashdot.org/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.androidguys.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": null,
+      "title": "Unknown ransomware ? .lJMfY extension ? ID Ransomware result",
+      "description": "Unknown ransomware  .lJMfY extension  ID Ransomware result - posted in Ransomware Help & Tech Support: Hello BleepingComputer ransomware experts,\nI am requesting help identifying the ransomware that encrypted files on our server.\nWe experienced a ransomware…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820251/unknown-ransomware-ljmfy-extension-id-ransomware-result/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-02T14:29:51Z",
+      "content": "Hello BleepingComputer ransomware experts,\r\nI am requesting help identifying the ransomware that encrypted files on our server.\r\nWe experienced a ransomware incident after connecting an external driv… [+1999 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Abdul_cyber02",
+      "title": "ransomware with .lJMfY extension (Chaos)",
+      "description": "ransomware with .lJMfY extension (Chaos) - posted in Ransomware Help & Tech Support: Hello BleepingComputer ransomware experts,\nI am requesting help identifying the ransomware that encrypted files on our server.\nWe experienced a ransomware incident after conn…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820251/ransomware-with-ljmfy-extension-chaos/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-02T14:29:51Z",
+      "content": "Hello BleepingComputer ransomware experts,\r\nI am requesting help identifying the ransomware that encrypted files on our server.\r\nWe experienced a ransomware incident after connecting an external driv… [+1999 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "qiradev",
+      "title": "Show HN: ShellMind-Guard – Multi-file security and concurrency verifier in Rust",
+      "description": "Deterministic polyglot security, business-logic, concurrency &amp; frontier verifier (17 Tree-sitter ASTs + Move + SQL, HW, Web3 revm, PQC CBOM, TEE) with cross-OS sandbox proofs &amp; stdio MCP. -...",
+      "url": "https://github.com/qira-dev/ShellMind-Guard",
+      "urlToImage": "https://opengraph.githubassets.com/86162f10d9496b1865a9f72d824deadf6a6a041ead4a2d2f17e89701ce3de472/qira-dev/ShellMind-Guard",
+      "publishedAt": "2026-12-02T14:29:00Z",
+      "content": "Deterministic Multi-File Security, Business-Logic, Concurrency &amp; Frontier Domain Verifier\r\nTraces cross-file taint and guard invariants via an $O(V + E)$ Guard-Set Lattice across 18 source langua… [+71647 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Maria Magdalena Bujnowska-Fedak Mateusz Sobieski Martyna Pałys Joanna Waligóra",
+      "title": "Can exercise games interventions improve cognitive abilities, mood and quality of life in older people with frailty and pre-frailty syndrome?",
+      "description": "Exergames represent an emerging area of research in the rehabilitation of individuals with frailty. This study aimed to investigate the effects of an exergame-based rehabilitation program on cognitive abilities, mood, and quality of life in adults aged 65 yea…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363146",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363146.g001&size=inline",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "Citation: Bujnowska-Fedak MM, Sobieski M, Pays M, Waligóra J (2026) Can exercise games interventions improve cognitive abilities, mood and quality of life in older people with frailty and pre-frailty… [+63375 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unum.cloud"
+      },
+      "author": "ashvardanian",
+      "title": "Friends don't let friends build search on object stores",
+      "description": "Friends don't let friends build search on object stores. So we rewrote the search engine inside your favorite databases for the whole memory hierarchy: GPUs to build, RAM to update, SSDs to serve. And one graph walk now runs search, sparse matrix multiplicati…",
+      "url": "https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds",
+      "urlToImage": "https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds/social.jpg",
+      "publishedAt": "2026-12-02T13:41:42Z",
+      "content": "USearch v2 ended up inside ClickHouse, DuckDB, YugabyteDB, TiDB and ScyllaDB, some AI labs, and government agencies around the globe.\r\nIt never leaned on BLAS, carried its own SIMD kernels for more h… [+42163 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "TheLostSwede",
+      "title": "(PR) Global Top Five NAND Flash Suppliers' Combined Revenue Rose by 25.2% QoQ in 3Q26",
+      "description": "According to TrendForce's latest research on the memory sector, combined revenue for the top five publicly listed NAND Flash suppliers worldwide exceeded US$86.25 billion in 3Q26. This represents a 25.2% QoQ increase. Growth was primarily driven by evolving A…",
+      "url": "https://www.techpowerup.com/355408/global-top-five-nand-flash-suppliers-combined-revenue-rose-by-25-2-qoq-in-3q26",
+      "urlToImage": "https://www.techpowerup.com/img/RtzkA38CHhaEbQEP.jpg",
+      "publishedAt": "2026-12-02T13:19:55Z",
+      "content": "According to TrendForce's latest research on the memory sector, combined revenue for the top five publicly listed NAND Flash suppliers worldwide exceeded US$86.25 billion in 3Q26. This represents a 2… [+2754 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kdnuggets.com"
+      },
+      "author": "Shittu Olumide",
+      "title": "10 GitHub Repositories to Master SQL for Data Science",
+      "description": "This article covers 10 GitHub repositories to master SQL for data science, arranged as a learning path. You start with SQL interview questions and realistic practice data, move into advanced SQL patterns like window functions, learn SQL performance tuning, an…",
+      "url": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
+      "urlToImage": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-github-repositories-to-master-sql-for-data-science-feature.webp",
+      "publishedAt": "2026-12-02T13:00:00Z",
+      "content": "Most people learn SQL in the same order. First SELECT and WHERE, then JOIN and GROUP BY. After that, progress tends to stall, because the next step is not another keyword. It is knowing how to rank r… [+13057 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangoproject.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Django security releases issued: 6.1.4, 6.0.11, and 5.2.20",
+      "description": "In accordance with our security release policy,\nthe Django team is issuing releases for\nDjango 6.1.4, Django\n6.0.11, and Django\n5.2.20.\nThese releases address the security issues detailed below. We encourage all\nusers of Django to upgrade as soon as possible.…",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+      "urlToImage": "https://static.djangoproject.com/img/logos/django-logo-negative.1d528e2cb5fb.png",
+      "publishedAt": "2026-12-02T13:00:00Z",
+      "content": "In accordance with our security release policy,\r\nthe Django team is issuing releases for\r\nDjango 6.1.4, Django\r\n6.0.11, and Django\r\n5.2.20.\r\nThese releases address the security issues detailed below.… [+5785 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "MrCatz",
+      "title": "Show HN: DevCatz – open-source local dev environment for Mac, Windows and Linux",
+      "description": "Free, open-source local development environment for macOS, Windows and Linux: every site on its own https://*.localhost with trusted certificates, plus runtimes, databases, storage, search, mail, t...",
+      "url": "https://github.com/catzoidhub/DevCatz",
+      "urlToImage": "https://opengraph.githubassets.com/a468f4dd08e18d811ac865e16c45e5d24d87e4ec663ad509bdb70e45d88bf7b4/catzoidhub/DevCatz",
+      "publishedAt": "2026-12-02T12:33:48Z",
+      "content": "Finally, someone herds the cats.\r\nWebsite ·\r\n Download ·\r\n Docs ·\r\n Community\r\nIf DevCatz helps you, a on GitHub helps others find it.\r\nA local development environment for macOS (Apple silicon and In… [+5377 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Medium"
+      },
+      "author": "Developer Awam",
+      "title": "4 New Tools and Packages Every Laravel Developer Should Try",
+      "description": "4 New Tools and Packages Every Laravel Developer Should Try From local setup to safer logins and calmer database work: Lerd, Pun, Laravel Suspicious Login, and pgjumbo, with simple examples. It’s …",
+      "url": "https://medium.com/@developerawam/4-new-tools-and-packages-every-laravel-developer-should-try-417df238d75f",
+      "urlToImage": "https://miro.medium.com/1*bSTEzYC58JghcM3G-dNQRQ.png",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "content": "From local setup to safer logins and calmer database work: Lerd, Pun, Laravel Suspicious Login, and pgjumbo, with simple examples.\r\nIts Friday, 4:45 p.m. You have one UPDATE statement left to run on … [+995 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [5a8963c9]: [5.2.x] Fixed CVE-2026-132092 -- Prevented SQL injection via Range and ...",
+      "description": "[5.2.x] Fixed CVE-2026-132092 -- Prevented SQL injection via Range and In lookups.\n\n\nThank you Cristian Panaro for the report and Simon Charette for the review.\n\n\nCo-authored-by: Jacob Walls \n\r\n\n\nBackport of 1eb6104c5805d55fca4cd6cf9c715521934d45fc from main.",
+      "url": "https://github.com/django/django/commit/5a8963c9fcb45dba9825e19c19c4190ca4772768",
+      "urlToImage": "https://opengraph.githubassets.com/635867985257baa0560e3fe735a67c42aac5c6bf78d96355cd20cdcae76652df/django/django/commit/5a8963c9fcb45dba9825e19c19c4190ca4772768",
+      "publishedAt": "2026-12-02T11:48:09Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [da230e17]: [6.0.x] Fixed CVE-2026-132092 -- Prevented SQL injection via Range and ...",
+      "description": "[6.0.x] Fixed CVE-2026-132092 -- Prevented SQL injection via Range and In lookups.\n\n\nThank you Cristian Panaro for the report and Simon Charette for the review.\n\n\nCo-authored-by: Jacob Walls \n\r\n\n\nBackport of 1eb6104c5805d55fca4cd6cf9c715521934d45fc from main.",
+      "url": "https://github.com/django/django/commit/da230e17c9d77a2801419b911772aefe2cbed4b3",
+      "urlToImage": "https://opengraph.githubassets.com/43cac69e3edfb48a0f2ab5256196b5fa15ebda5da77612e35af36635950e5d47/django/django/commit/da230e17c9d77a2801419b911772aefe2cbed4b3",
+      "publishedAt": "2026-12-02T11:39:25Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "SmartJSON – Runtime JSON Toolkit by Crazy Pixel Lab",
+      "description": "Standalone runtime JSON toolkit for Unity with JSONPath, typed models, mutation, async loading, Merge, Diff and JSON Patch.• Unity version: 2019.4 LTS or newer• Language level: C# 7.3 or newer• API compatibility: .NET Standard 2.0 / .NET 4.x• Full C# source c…",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/smartjson-runtime-json-toolkit-415816",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/093ede6a-8a65-4801-8681-396d4284345b.jpg",
+      "publishedAt": "2026-12-02T11:32:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [e0e7876]: [6.1.x] Fixed CVE-2026-132092 -- Prevented SQL injection via Range and ...",
+      "description": "[6.1.x] Fixed CVE-2026-132092 -- Prevented SQL injection via Range and In lookups.\n\n\nThank you Cristian Panaro for the report and Simon Charette for the review.\n\n\nCo-authored-by: Jacob Walls \n\r\n\n\nBackport of 1eb6104c5805d55fca4cd6cf9c715521934d45fc from main.",
+      "url": "https://github.com/django/django/commit/e0e7876984f1b0b63700e2743d6f2a3edf01e0c6",
+      "urlToImage": "https://opengraph.githubassets.com/59e4bbc83ba006901bc9dd3a3ae1683c9535927f53d4ae5d5175e1481f4cc5b9/django/django/commit/e0e7876984f1b0b63700e2743d6f2a3edf01e0c6",
+      "publishedAt": "2026-12-02T11:28:41Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [1eb6104c]: Fixed CVE-2026-132092 -- Prevented SQL injection via Range and In ...",
+      "description": "Fixed CVE-2026-132092 -- Prevented SQL injection via Range and In lookups.\n\n\nThank you Cristian Panaro for the report and Simon Charette for the review.\n\n\nCo-authored-by: Jacob Walls",
+      "url": "https://github.com/django/django/commit/1eb6104c5805d55fca4cd6cf9c715521934d45fc",
+      "urlToImage": "https://opengraph.githubassets.com/4dd059c310fd56cbd9801a71c37469316bc5fe5ee21112bfd0d63230a4999257/django/django/commit/1eb6104c5805d55fca4cd6cf9c715521934d45fc",
+      "publishedAt": "2026-12-02T11:09:38Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Commercial Appeal"
+      },
+      "author": "Jonah Dylan, Memphis Commercial Appeal",
+      "title": "Where Memphis football's Charles Huff ranks in American coach salaries",
+      "description": "Memphis football coach Charles Huff ranks at least third in the American Conference in pay, according to the USA TODAY Sports salary database.",
+      "url": "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/02/charles-huff-pay-memphis-football-coach-salary-2026-american-rank/93040698007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/fa681878fe1d9c6b53474a5b248b8eac5805bb30d7f870a9d48a73ab65aa0ab4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-commercial-appeal%2F3d649845769f5983b09a22fce66509ab.jpg",
+      "publishedAt": "2026-12-02T11:07:24Z",
+      "content": "Memphis football coach Charles Huff ranks at least third in the American Conference in pay, according to the USA TODAY Sports salary database.\r\nHuff will make $1.8 million before bonuses in 2026. Tha… [+1372 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Joshics.in"
+      },
+      "author": null,
+      "title": "joshics.in: Beyond the Keynote: Fixing Drupal's Update, Recipe, Product, and Funding Gaps",
+      "description": "Beyond the Keynote: Fixing Drupal's Update, Recipe, Product, and Funding Gaps\nbhavinhjoshi\n02/12/2026\n\n \n \n \n \n \n \n \n\nDrupal 12 is days away, and Drupal 10 reaches end of life on December 9, 2026. After nearly two decades of architecting and maintaining Drupa…",
+      "url": "https://joshics.in/blog-post/beyond-keynote-fixing-drupals-update-recipe-product-and-funding-gaps",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T11:05:46Z",
+      "content": "Drupal 12 is days away, and Drupal 10 reaches end of life on December 9, 2026. After nearly two decades of architecting and maintaining Drupal platforms since Drupal 5, I still believe Drupal remains… [+1621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Georgia County to Hold Landmark Vote on Overturning Data Center Mega-Project",
+      "description": "Why have I been blocked?\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word…",
+      "url": "https://biztoc.com/x/a3320ed0d2a29b1c",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T10:14:58Z",
+      "content": "Why have I been blocked?This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that c… [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ukrainebuilders.com"
+      },
+      "author": "qiaobax",
+      "title": "Show HN: Ukraine Builders – Ukraine reconstruction tenders in one database",
+      "description": "Programmatic access to Ukraine reconstruction procurement data: a free MCP server, daily JSON snapshots of open tenders and signed contracts, CSV exports, and data licensing for organisations.",
+      "url": "https://ukrainebuilders.com/developers",
+      "urlToImage": "https://ukrainebuilders.com/og.png",
+      "publishedAt": "2026-12-02T09:52:57Z",
+      "content": "1. MCP server (free)\r\nA read-only MCP server lets AI assistants answer questions about open tenders, signed contracts, contract sizes by sector and upcoming projects. Streamable HTTP, no sign-in, no … [+3049 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "mk",
+      "title": "AWS เปลี่ยนเอนจินวิเคราะห์ข้อมูลเป็น DuckDB เริ่มจาก Amazon Athena",
+      "description": "AWS เปลี่ยนเอนจินวิเคราะห์ข้อมูลเป็น DuckDB เริ่มจาก Amazon Athena\n\n \n Body\r\n\n AWS ประกาศเปลี่ยนเอนจินเบื้องหลังบริการวิเคราะห์ข้อมูล Amazon Athena จากเดิมใช้ Athena engine version 3 ของตัวเอง มาใช้ DuckDB ที่เพิ่งซื้อกิจการเมื่อเดือนสิงหาคม ส่งผลให้ความเร็วเ…",
+      "url": "https://www.blognone.com/node/152296",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/aws-duckdb-amazon-news-hero-1.jpeg",
+      "publishedAt": "2026-12-02T09:41:17Z",
+      "content": "AWS Amazon Athena Athena engine version 3 DuckDB 2 50% 100GB \r\nDuckDB 2019 column-oriented Amazon DuckLabs ( DuckDB DuckDB Foundation)\r\n Amazon DuckDB Amazon Athena Amazon EMR Amazon Redshift Amazon … [+65 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Infosecurity Magazine"
+      },
+      "author": "Bharat Bhushan",
+      "title": "ESEUtil vs Stellar Repair for Exchange: Which is Better in 2026?",
+      "description": "Facing a corrupted Exchange database or mounting failure? Learn the differences between ESEUtil and Stellar Repair for Exchange and choose the right recovery method",
+      "url": "https://www.infosecurity-magazine.com/blogs/eseutil-vs-stellar-repair-for/",
+      "urlToImage": "https://assets.infosecurity-magazine.com/webpage/og/5ea8ee87-0bef-4a24-ace2-9f5e5c7e95db.jpg",
+      "publishedAt": "2026-12-02T09:15:00Z",
+      "content": "Is your Exchange Server database corrupted or failing to mount? In such scenarios, administrators first need to determine the most appropriate approach to recover the mailbox data with the least poss… [+12055 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clus…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserv… [+1844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "description": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply sel…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Ta… [+1306 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "description": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and mor…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data gro… [+1440 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Sanchez Lost, European Social Democracy Perished and the Battle for France Begins",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/d277f19c9161d54d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T06:28:11Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Jobin Augustine",
+      "title": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 2 – walkthrough for DBAs",
+      "description": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\r\n\n<ul>\n<li>Part 1: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Understand the benefits</li>\n<li>Part 2: A walkthrough for DBAs (you are here)</li>\n<li>Part 3: WAIT FOR LSN under load: numbers, tuni…",
+      "url": "https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-2-walkthrough-for-dbas/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T06:03:33Z",
+      "content": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\r\nIn Part 1, I explained why I consider WAIT FOR LSN the most impactful feature of PostgreSQL 19, and how an application can use it instead of synchronou… [+22790 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Richyen.com"
+      },
+      "author": null,
+      "title": "Richard Yen: PostgreSQL 19 GIN VACUUM: When the Index Outgrows the Cache",
+      "description": "Also posted in Microsoft Blog for PostgreSQL\n\nTrying Out GIN VACUUM in PostgreSQL 19\n\nPostgreSQL 19 improves how VACUUM reads GIN indexes during cleanup, allowing that path to use streaming reads. I was curious how much of a difference that would make in prac…",
+      "url": "http://richyen.com/postgres/2026/12/02/postgresql_gin_vacuum.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T06:00:00Z",
+      "content": "Also posted in Microsoft Blog for PostgreSQL\r\nTrying Out GIN VACUUM in PostgreSQL 19\r\nPostgreSQL 19 improves how VACUUM reads GIN indexes during cleanup, allowing that path to use streaming reads. I … [+10575 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextbigwhat.com"
+      },
+      "author": "Editorial Team",
+      "title": "The Supabase story: How a four-word tagline pushed an incomplete product to the top of hacker news",
+      "description": "Co-founders Paul Copplestone and Ant Wilson discuss how Supabase scaled to manage millions of backend databases.\nThe post The Supabase story: How a four-word tagline pushed an incomplete product to the top of hacker news appeared first on NextBigWhat.",
+      "url": "https://nextbigwhat.com/how-to-build-the-future-supabase-big-ideas/",
+      "urlToImage": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/12/youtube-B73FE9Pypt0.jpg?fit=480%2C360&ssl=1",
+      "publishedAt": "2026-12-02T05:36:03Z",
+      "content": "Managing over 50 million databases requires strict architectural discipline and an eye for changing developer workflows. In this conversation with Y Combinator leaders Jared Friedman and Harj Taggar,… [+2706 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [18fbebc2]: [6.1.x] Fixed #37520 -- Preserved NULL when negating nullable boolean ...",
+      "description": "[6.1.x] Fixed #37520 -- Preserved NULL when negating nullable boolean expressions.\n\n\nNegatedExpression converted conditions to 1 or 0 with a CASE expression\nwhose ELSE branch mapped NULL to 0. This regressed in 6.1 on SQLite and\nalso affected MySQL and Oracle…",
+      "url": "https://github.com/django/django/commit/18fbebc2bf65822097842443fbb412bf6bbef03d",
+      "urlToImage": "https://opengraph.githubassets.com/21f51e882010917a153426da53fbe89500675490a2dd5e3eaa36c2ee87320e23/django/django/commit/18fbebc2bf65822097842443fbb412bf6bbef03d",
+      "publishedAt": "2026-12-02T05:03:08Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\n[6.1.x] Fixed #37520 -- Preserved NULL when negating nullable boolean expressions.\r\nNegatedExpression converted condition… [+788 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "Changeset [84bc44fe]: Fixed #37520 -- Preserved NULL when negating nullable boolean ...",
+      "description": "Fixed #37520 -- Preserved NULL when negating nullable boolean expressions.\n\n\nNegatedExpression converted conditions to 1 or 0 with a CASE expression\nwhose ELSE branch mapped NULL to 0. This regressed in 6.1 on SQLite and\nalso affected MySQL and Oracle.\n\n\nIt's…",
+      "url": "https://github.com/django/django/commit/84bc44fe170cc08106eda73f3a383a39c643d888",
+      "urlToImage": "https://opengraph.githubassets.com/2c86aaf1c01f8e1fe2d9d1d1bbc555d51b3cafe1ecac243100f3248a98b88f44/django/django/commit/84bc44fe170cc08106eda73f3a383a39c643d888",
+      "publishedAt": "2026-12-02T05:01:59Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Minethatdata.com"
+      },
+      "author": "Unknown",
+      "title": "You Just Experienced This Element of Diminishing Returns!",
+      "description": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "url": "https://blog.minethatdata.com/2026/12/you-just-experienced-this-element-of.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8-33AwuP_U-KlXDvGotzT6Who_variRnq1LgnJy5hhFyj2-qJvled2E2VhnObNeWWen3J3gFEymuK2jHRkVjlr5PMNFYkJmvoAHiyIIDqUh2oadeJvb1Ey_4kSV5fTOkThj2LI0JV80m9zemKU_x8xyExBbtjha3kslnoT7pfNvOFfM3fr_4E_g/w1200-h630-p-k-no-nu/image.png",
+      "publishedAt": "2026-12-02T03:10:00Z",
+      "content": "Cyber Monday. Yup. This is a classic example of Diminishing Returns paired with an Event.Events \"should\" be designed to override Diminishing Returns to some extent. In the table below, you spend $10,… [+1673 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "Ant’s OceanBase nears $600 million funding round, set to break China’s database funding record",
+      "description": "Ant Group’s database company OceanBase is nearing completion of its first funding round, expected to raise more than RMB 4 billion ($600 million) at a post-money valuation exceeding RMB 24 billion. The financing, structured in A1 and A2 stages, is led by Lege…",
+      "url": "https://technode.com/2026/12/02/ants-oceanbase-nears-600-million-funding-round-set-to-break-chinas-database-funding-record/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-02T03:04:35Z",
+      "content": "Ant Groups database company OceanBase is nearing completion of its first funding round, expected to raise more than RMB 4 billion ($600 million) at a post-money valuation exceeding RMB 24 billion. Th… [+948 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Tesla Stock Moves Higher: What's Going On?",
+      "description": "Why have I been blocked?\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word…",
+      "url": "https://biztoc.com/x/70a97a66617b4be9",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T02:30:34Z",
+      "content": "Why have I been blocked?This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that c… [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "MongoDB beats expectations but its stock tanks on slower growth rate",
+      "description": "On the face of it, Database company MongoDB Inc.’s latest earnings results crushed Wall Street’s expectations, with robust double-digit revenue growth and a profit-per-share that easily beat the analyst consensus estimate. However, investors dug deeper into t…",
+      "url": "https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Dev-Ittycheria-MongoDB-2023-scaled.jpg",
+      "publishedAt": "2026-12-02T02:06:28Z",
+      "content": "On the face of it, Database company MongoDB Inc.s latest earnings results crushed Wall Streets expectations, with robust double-digit revenue growth and a profit-per-share that easily beat the analys… [+5531 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Ross Gerber Sees No Windfall From Tesla-SpaceX Merger, Expects SPCX Shares to Decline: ‘Tesla 420 Is Coming’",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/e779e8d5f201c902",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-02T01:13:36Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sqlservercentral.com"
+      },
+      "author": "vgupta",
+      "title": "How to Store AI Output in SQL Server: A Practical Data Model",
+      "description": "Learn how to store AI output in SQL Server with a practical schema for model lineage, JSON, human review, citations, and SQL Server 2025 vectors.\nThe post How to Store AI Output in SQL Server: A Practical Data Model appeared first on SQLServerCentral.",
+      "url": "https://www.sqlservercentral.com/articles/how-to-store-ai-output-in-sql-server-a-practical-data-model",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:54Z",
+      "content": "An application can begin with a deceptively simple requirement: call an AI model and save the answer. A table with an ID, a timestamp, and an nvarchar(max) column is enough for a prototype. It stops … [+26471 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "Tarek Ziade",
+      "title": "Tarek Ziadé: HF: Year One",
+      "description": "I joined Hugging Face last January after two years of building AI in Firefox\nat Mozilla. Moving from a browser vendor to the company that fights for OSS for AI\nwas quite exciting. This is a recap post of (almost) year one at Hugging Face.\n\nAI coding as a tool…",
+      "url": "https://tarekziade.github.io/2026/12/02/hf-year-one/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "2026-12-02\r\nI joined Hugging Face last January after two years of building AI in Firefox\r\nat Mozilla. Moving from a browser vendor to the company that fights for OSS for AI\r\nwas quite exciting. This … [+11646 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Vivien Wang, Attinder Pal Singh, Arne Arnold",
+      "title": "Simplifying SQL Server deployment on Red Hat Enterprise Linux in Microsoft Azure",
+      "description": "Deploying Microsoft SQL Server on Red Hat Enterprise Linux (RHEL) in Microsoft Azure is becoming more flexible and efficient.Earlier this year, Red Hat and Microsoft announced support for the SQL Server IaaS Agent extension on RHEL-based Azure Virtual Machine…",
+      "url": "https://www.redhat.com/en/blog/simplifying-sql-server-deployment-red-hat-enterprise-linux-azure",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-pattern-3.png",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "Deploying Microsoft SQL Server on Red Hat Enterprise Linux (RHEL) in Microsoft Azure is becoming more flexible and efficient.\r\nEarlier this year, Red Hat and Microsoft announced support for the SQL S… [+9069 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Gurpreet Singh, Shujaur Mufti, Adel Zaalouk",
+      "title": "Securing the autonomous enterprise: Zero-trust for agentic AI with Red Hat AI, Red Hat OpenShift, and NVIDIA BlueField as part of Red Hat AI Factory with NVIDIA",
+      "description": "The architectural shift: Trusted mode versus zero-trust modeTo understand the security leap, we must look at how the infrastructure control plane is managed and where workloads reside. Modern environments co-locate infrastructure workloads (like networking an…",
+      "url": "https://www.redhat.com/en/blog/securing-autonomous-enterprise-zero-trust-agentic-ai-red-hat-ai-red-hat-openshift-and-nvidia-bluefield-part-red-hat-ai-factory-nvidia",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-AI-ML-illoA-blue.png",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "The architectural shift: Trusted mode versus zero-trust mode\r\nTo understand the security leap, we must look at how the infrastructure control plane is managed and where workloads reside. Modern envir… [+10546 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Seqora",
+      "title": "Seqora: a desktop client for PostgreSQL, with a free EXPLAIN visualizer",
+      "description": "Seqora is a new desktop client for PostgreSQL, for Windows, macOS 12 or later and Linux. It also connects to MySQL, MariaDB, SQLite and SQL Server, with fewer features on those.\nAlongside the client there is a free web page, https://seqora.dev/explain/, that …",
+      "url": "https://www.postgresql.org/about/news/seqora-a-desktop-client-for-postgresql-with-a-free-explain-visualizer-3458/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "Seqora is a new desktop client for PostgreSQL, for Windows, macOS 12 or later and Linux. It also connects to MySQL, MariaDB, SQLite and SQL Server, with fewer features on those.\r\nAlongside the client… [+1166 chars]"
+    }
+  ]
+}

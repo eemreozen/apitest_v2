@@ -1,0 +1,42 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 12,
+  "articles": [
+    {
+      "id": "12c04c3b1a86ee0bf9acfaceaeea0c0c",
+      "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up",
+      "description": "Epic Games founder and CEO Tim Sweeney shared that Google’s Gemini 4 Neon model advised him on complex nonwellfounded set theory and programming language type systems, admitting the AI has outpaced his own ability to keep up",
+      "content": "Newer and improved iterations of Google’s Gemini 4 are starting to get noticed by notable names in the gaming industry. Epic Games founder and CEO Tim Sweeney has praised Gemini Neon, calling the model “wildly intelligent” after testing its reasoning... [2189 chars]",
+      "url": "https://wccftech.com/tim-sweeney-calls-gemini-neon-wildly-intelligent-advanced-math/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Tim-Sweeney.jpg",
+      "publishedAt": "2026-12-05T11:50:13Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5536cd4edc98aa01154666652674df82",
+      "title": "China-linked hackers suspected of using AI tool to breach CIA, FBI and other US agency networks: Report",
+      "description": "The open-source framework, initially developed for cybersecurity defence, can automate reconnaissance and vulnerability exploitation, allowing attackers to scale up operations with limited human intervention.",
+      "content": "50+ Live Trades a month\nLive Trades 50+ calls/month\n1-6 Months ACTIVE\nPotential upside* 25.24%\nChinese-linked hackers are suspected of exploiting artificial intelligence tools to infiltrate computer systems across multiple US government agencies, inc... [6175 chars]",
+      "url": "https://www.moneycontrol.com/world/china-linked-hackers-suspected-of-using-ai-tool-to-breach-cia-fbi-and-other-us-agency-networks-report-article-14096543.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250803074043_1.png",
+      "publishedAt": "2026-12-05T03:21:38Z",
+      "lang": "en",
+      "source": {
+        "id": "fd3677545b80d5db7541de8e111d27ba",
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com",
+        "country": "in"
+      }
+    }
+  ]
+}

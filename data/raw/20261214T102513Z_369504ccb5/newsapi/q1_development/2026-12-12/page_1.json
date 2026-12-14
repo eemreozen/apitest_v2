@@ -1,0 +1,500 @@
+{
+  "status": "ok",
+  "totalResults": 38,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "chiharukiryu",
+      "title": "Show HN: LeseLang, an embeddable language for agents to use GUIs like CLIs",
+      "description": "In the past,i was wondering why GUI softwares must be automatic by OCR or like some new technologies like Cli& MCP drived by agents.\nIf you do like that, OCR costs more Computational consumption and need more powerful models to get quite precise and reliable …",
+      "url": "https://github.com/Team-silvortex/leselang",
+      "urlToImage": "https://repository-images.githubusercontent.com/1437125421/3c30be0a-ce14-4788-a37d-8b56b3987b2c",
+      "publishedAt": "2026-12-12T23:59:37Z",
+      "content": "LeseLang is a typed language you can embed in a GUI or CLI application.\r\nYour app declares the operations it supports. An agent reads that catalog,\r\nchooses what to do and generates a Lese program. T… [+5471 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Robertfrost4214",
+      "title": "Show HN: Owl my fork of Proton's Lumo Code",
+      "description": "This is my first post on Hacker News, so please excuse any mistakes I make with the form or content. I tried posting on Reddit, where \"Reddit's filters\" automatically removed it, so I decided to come over to the strange-looking, slightly foreign Hacker News s…",
+      "url": "https://github.com/NemesisHubris/owl",
+      "urlToImage": "https://opengraph.githubassets.com/f0b82255e8280748354b17cc0849690e5e1e480bfbad7745d6d7348fcde4eea4/NemesisHubris/owl",
+      "publishedAt": "2026-12-12T23:46:51Z",
+      "content": "Owl is an unofficial fork of Proton's Lumo Code. Proton did not make it, does not endorse it and does not support it: do not contact Proton about it. \"Proton\" and \"Lumo\" are Proton AG's trademarks.\r\n… [+7456 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "NextTang Gangs Up Nine Z80 CPUs on a Sipeed Tang FPGA to Give Classic ZX Spectrum Games 256 Colors",
+      "description": "An open-source port from JonOverDoesIt brings the ZX Spectrum Next, ten hardware breakpoints, and a 475 MB/s Raspberry Pi 5 PCIe test link to Gowin FPGAs.",
+      "url": "https://lockergnome.com/nexttang-nine-z80-sipeed-tang-fpga-zx-spectrum-256-colors/",
+      "urlToImage": "https://lockergnome.com/_astro/nexttang-nine-z80-sipeed-tang-fpga-zx-spectrum-256-colors.CIOOHNos_ZLqQUz.jpg",
+      "publishedAt": "2026-12-12T21:34:20Z",
+      "content": "TL;DR\r\nThe NextTang project squeezes a full ZX Spectrum Next core and Spec256 colorizer onto Sipeeds Tang Console 138K, running one main Z80 alongside eight shadow Z80s so classic 48K and 128K games … [+5722 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "A 1959 DEC PDP-1 Sings Boards of Canada Through Four Light Bulbs and 603 Bytes of Paper Tape",
+      "description": "Computer History Museum volunteer Joe Lynch used Peter Samson's 1962 Harmony Compiler and a 6% CPU slowdown to recreate the off-pitch 1998 ambient track on vintage hardware.",
+      "url": "https://lockergnome.com/dec-pdp-1-sings-boards-of-canada-light-bulbs-paper-tape/",
+      "urlToImage": "https://lockergnome.com/_astro/dec-pdp-1-sings-boards-of-canada-light-bulbs-paper-tape.DqXmdisn_1DdCGI.jpg",
+      "publishedAt": "2026-12-12T21:16:41Z",
+      "content": "TL;DR\r\nOn the worlds last running 1959 DEC PDP-1, Joe Lynch played Boards of Canadas Olson by toggling four control-panel status light bulbs at audio frequencies. Resistors, capacitors, and a vintage… [+5751 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Modders Stuffed 277 Open-Source Firmware Builds, Including Doom and a Fart Machine, Into the £50-60 M-Vave FM-1 Synth",
+      "description": "Instead of locking down its budget handheld instrument with legal threats, the manufacturer backed hobbyists who flash custom bootloaders over USB, though sloppy AI-written builds can still brick the wrong hardware revision.",
+      "url": "https://lockergnome.com/m-vave-fm-1-pocket-synth-open-source-firmware-doom/",
+      "urlToImage": "https://lockergnome.com/_astro/m-vave-fm-1-pocket-synth-open-source-firmware-doom.DK_-kkjx_Z1VmKcw.jpg",
+      "publishedAt": "2026-12-12T21:14:02Z",
+      "content": "TL;DR\r\nHardware tinkerers cracked open the M-Vave FM-1, a pocket Yamaha DX7-inspired synthesizer with 27 silicone keys and a few kilobytes of memory, and turned it into a browser-flashable playground… [+4876 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "SNET Wires a Raspberry Pi Pico 2 W Into Super Nintendo Port 2 for Wi-Fi RetroArch Cloud Saves",
+      "description": "Developer Danny Boland built an open-source hardware adapter and 65816 patcher that moves cartridge progress between original 1990s consoles and emulators automatically at boot or reset.",
+      "url": "https://lockergnome.com/snet-super-nintendo-port-2-wifi-retroarch-saves/",
+      "urlToImage": "https://lockergnome.com/_astro/snet-super-nintendo-port-2-wifi-retroarch-saves.I2J1ncG2_ZttCfW.jpg",
+      "publishedAt": "2026-12-12T21:14:02Z",
+      "content": "TL;DR\r\nSNET: Super Network Adapter wires a small Wi-Fi board and two 4.7k resistors to a halved extension cable plugged into a Super Nintendos second controller jack. Patched games push and pull batt… [+4911 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "He Turned Quake Into Stereo Audio So He Could Frag on a Hitachi Oscilloscope",
+      "description": "A developer piped raw triangle geometry from an open-source shooter through PortAudio and ASIO, proving a cheap USB interface can double as a vector graphics card.",
+      "url": "https://lockergnome.com/quake-stereo-audio-hitachi-oscilloscope/",
+      "urlToImage": "https://lockergnome.com/_astro/quake-stereo-audio-hitachi-oscilloscope.Bn2bdl3M_Z2ihEno.jpg",
+      "publishedAt": "2026-12-12T20:23:07Z",
+      "content": "TL;DR\r\nPekka Väänänen patched the Darkplaces Quake engine to stream visible 3D wireframe edges into a stereo audio synthesizer, turning a Hitachi V-422 oscilloscope into a playable Quake monitor. Sou… [+5500 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Listenjar.com"
+      },
+      "author": "meoyawn",
+      "title": "Show HN: Listenjar, an open-source podcast app that also plays YouTube",
+      "description": "Free podcast player for iPhone, Android, Mac, Windows and Linux. Follow shows and channels, watch or listen, jump by chapter, and set a sleep timer.",
+      "url": "https://listenjar.com/",
+      "urlToImage": "https://listenjar.com/assets/og-home-tNp5lf-c.png",
+      "publishedAt": "2026-12-12T20:09:09Z",
+      "content": "Everything you expect from a podcast app, with no account.<li>\r\nOPML import and export\r\nBring shows from Apple Podcasts or Pocket Casts, and take them out anytime.\r\n</li><li>\r\nOffline podcasts, free\r… [+485 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Viktor Krapivin Crammed a 28 KB Bootloader Into a Font So an iPod Nano 5G Boots Rockbox Solo",
+      "description": "Flipping one cached verification flag in the private NAND partition lets a fifth-generation iPod nano wake straight into open-source firmware with no computer or button combo.",
+      "url": "https://lockergnome.com/ipod-nano-5g-rockbox-bootloader-inside-font/",
+      "urlToImage": "https://lockergnome.com/_astro/ipod-nano-5g-rockbox-bootloader-inside-font.BqTdT4c3_Z1e2HHg.jpg",
+      "publishedAt": "2026-12-12T19:57:08Z",
+      "content": "TL;DR\r\nViktor Krapivin built an untethered Rockbox boot chain for the iPod nano 5G by forging a device-signed private record that makes Apples normal bootloader trust a rigged font carrying a sub-28 … [+5783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Meet RecognizeMe, the Open-Source Mac Face Unlock App That Ghost-Types Your Password",
+      "description": "Built by developer RyouDYFZ for Apple Silicon Macs on macOS 15 and newer, the local utility trades TrueDepth hardware for CoreML liveness checks and Keychain password escrow.",
+      "url": "https://lockergnome.com/recognizeme-open-source-mac-face-unlock-types-password/",
+      "urlToImage": "https://lockergnome.com/_astro/recognizeme-open-source-mac-face-unlock-types-password.7rfpPHER_Z1PbllT.jpg",
+      "publishedAt": "2026-12-12T19:57:08Z",
+      "content": "TL;DR\r\nRecognizeMe drops a compact scanning bar down from your laptop notch, verifies your mug through the standard webcam, and types your login credentials character by character into the lock scree… [+5622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Audiobookshelf Lets You Fire Your Cloud Podcast App and Self-Host Auto-Downloading Podcasts and Audiobooks",
+      "description": "The open-source Node.js server brings multi-user permissions, open RSS feeds, and ebook support to your homelab, though Apple's 10,000-tester cap currently blocks new iOS beta signups.",
+      "url": "https://lockergnome.com/audiobookshelf-self-hosted-podcast-audiobook-server/",
+      "urlToImage": "https://lockergnome.com/_astro/audiobookshelf-self-hosted-podcast-audiobook-server.RjxJzSUq_1H042y.jpg",
+      "publishedAt": "2026-12-12T19:29:23Z",
+      "content": "TL;DR\r\nAudiobookshelf puts podcasts and audiobooks on your own machine with automatic episode downloads, cross-device progress sync, and on-the-fly streaming for every audio format. You can test the … [+4771 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "This Open Source App iDroid Runs iOS 27 On Android Phones - BGR",
+      "description": "This Open Source App iDroid Runs iOS 27 On Android Phones  BGR",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMib0FVX3lxTE51VzVjcHAxaE5nNlQ3V2tvSjRuZEpHeTI2U2FWdTQ3TUcyT3BjTWowUnZqa3B5MldIQk9fY3ljMU10eDZVRDc2WW42RHpuUlQ4MWsxQlNnZ3lOM0FNcGl3OWNDSU9TQjA2cmtNeDk5Zw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDziQiXv3lByh7zDxWGC9b6X-MB2K9yreNgXaom8gbFoadw4YpRF6N2dvNGHAh5ngckVCG7XZ-3BjTWTN8BXa5uIi7rrADE",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T19:17:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BGR"
+      },
+      "author": "Ethan Stinson",
+      "title": "This Open Source App Runs iOS 27 On Android Phones",
+      "description": "An official collaboration between the rival iOS and Android mobile operating systems is unlikely to happen, but this open source app offers the next best thing.",
+      "url": "https://www.bgr.com/2344375/idroid-app-runs-ios-27-on-android/",
+      "urlToImage": "https://www.bgr.com/img/gallery/this-open-source-app-runs-ios-27-on-android-phones/l-intro-1797100696.jpg",
+      "publishedAt": "2026-12-12T19:17:00Z",
+      "content": "Any sort of cross-pollenation between Apple's iOS operating system and Android's smartphones would be like finding a real-life jackalope, traveling to the lost city of gold, El Dorado (though other l… [+1546 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Syndetis Turns an ESP32 and Three Buttons Into a Pocket Ethernet Tester That Snitches on Your Switch Port",
+      "description": "Built on a WT32-ETH01 board without a custom PCB, this open-source field rig pulls passive LLDP, CDP, and Layer 2 PROFINET station details straight from a live jack, though it tops out at 100 Mbps.",
+      "url": "https://lockergnome.com/syndetis-esp32-pocket-ethernet-tester-switch-ports/",
+      "urlToImage": "https://lockergnome.com/_astro/syndetis-esp32-pocket-ethernet-tester-switch-ports.CeVvyzll_Z1Ynxl7.jpg",
+      "publishedAt": "2026-12-12T19:01:54Z",
+      "content": "TL;DR\r\nSyndetis pairs a 128x64 SH1106 OLED, three resistors, and a USB power bank to check wired link speed, duplex, DHCP, ARP conflicts, and ping from your palm, plus a local Wi-Fi dashboard at 192.… [+5520 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "How-To Geek"
+      },
+      "author": "Patrick Campanale",
+      "title": "I ditched cloud sync because I don't trust it, and Syncthing does it faster",
+      "description": "Free, open source, works on my LAN, and no third-party server holding a copy of my files.",
+      "url": "https://www.howtogeek.com/i-ditched-cloud-sync-because-i-dont-trust-it-and-syncthing-does-it-faster/",
+      "urlToImage": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/syncthing-macbook-folder-details.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-12T18:33:00Z",
+      "content": "When you think about syncing files between computers, especially a Mac and PC, you probably think of iCloud or Google Drivethats the standard. But thats not what I wanted for keeping the development … [+4649 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "This open-source app lets me run a second, isolated space on my Android phone (no IT admin required) - How-To Geek",
+      "description": "This open-source app lets me run a second, isolated space on my Android phone (no IT admin required)  How-To Geek",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNTFQazBEOU44c3hvS1RDNmJQaGJWYUxsWGtvcVpBSXpBc3Z0SExNdnE5SFFnMllQTHFIV0xkR0s1aGphTkZkUTIzRVZUQk83Y2pWcW9YWnFDZV9MSmFOelBiT2U1SUt5cnN4alJHb2xJaTdJMk0yNWY3ZEtOS2VYZkFvYXJQQWJnbzdRMmdER240TmhKUDJjNndXMm9rM1NKamt2bC00R0NScEdjSFAtU25heDNpUUcwS1BXbjVKaXRVdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jB_63sbfUl-WQTTZIrXKuxS58Ng_hkECjYwTMhpIMiUFZo6YoM_FS__nfyiogUWpcQxZTN--VBGF41xZIPXQnfw1YcbhRkK",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T18:00:15Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "veeragoni",
+      "title": "Show HN: Hacker News Power Tools",
+      "description": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey)\n dark theme\n AI Summaries using in built-browser AI or ChatPanel\n thread insights (links shared, top commenters, top threads)\n split-view like i…",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T17:58:30Z",
+      "content": "Chat with the thread through ChatPanel\r\nAsk what a participant said across the discussion. Power Tools finds their comments and sends the evidence to your selected ChatPanel model or agent. Follow th… [+229 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Freelock.com"
+      },
+      "author": null,
+      "title": "Freelock Blog: Open Source All the Way Down, With a Dash of Custom",
+      "description": "Open Source All the Way Down, With a Dash of Custom\n\n \n \n \n \n Image\r\n\n \n\n\n\r\n\n \r\n\n\n \r\n\n\n Anonymous (not verified)\nSat, 12/12/2026 - 09:00\n\n\n Blueprint\n \n On door 1 we argued against renting everything. Here's what we run instead: open source all the way down, …",
+      "url": "https://www.freelock.com/advent/2026/12-open-source-all-way-down-dash-custom",
+      "urlToImage": "https://www.freelock.com/sites/default/files/2026-12/c1-cake-header.png",
+      "publishedAt": "2026-12-12T17:00:00Z",
+      "content": "On door 1, we pushed back on the advice to rent everything. Halfway through the calendar, it's fair to ask the obvious follow-up: so what do you run instead?\r\nHere's the answer, all in one picture. A… [+8397 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "egron",
+      "description": "An open source application firewall and network monitor for macOS.",
+      "url": "https://kitploit.com/en/tools/github/azzurriii/egron",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/66277/2e0c29b940ed6826c8d170afac13d6575da4accfc8ccecadcf842ff1a9c40e64-social-v1.webp",
+      "publishedAt": "2026-12-12T15:06:58Z",
+      "content": "An open source application firewall and network monitor for macOS.See every connection your Mac makes, and decide which ones go out.\r\nDownload ·\r\n Website ·\r\n Rules guide ·\r\n Architecture ·\r\n Report … [+5599 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5Mac"
+      },
+      "author": "Bradley C",
+      "title": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else",
+      "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect …",
+      "url": "https://9to5mac.com/2026/12/12/ai-is-coming-to-apple-device-management-the-same-way-it-came-to-everything-else/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&resize=1200,628",
+      "publishedAt": "2026-12-12T14:19:00Z",
+      "content": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary … [+4189 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "azzurriii",
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "description": "Article URL: https://github.com/Azzurriii/egron\nComments URL: https://news.ycombinator.com/item?id=50865651\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/Azzurriii/egron",
+      "urlToImage": "https://opengraph.githubassets.com/b65422a266ef117d3066d04898e100acb8ed2f7b628b0684376f17dae3e64161/Azzurriii/egron",
+      "publishedAt": "2026-12-12T14:06:24Z",
+      "content": "An open source application firewall and network monitor for macOS.See every connection your Mac makes, and decide which ones go out.\r\nDownload ·\r\n Website ·\r\n Rules guide ·\r\n Architecture ·\r\n Report … [+9944 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Rohail Saleem",
+      "title": "A Routine Baidu Bug Report Just Exposed Its Hidden Stash Of 6,144 NVIDIA B300 GPUs, Scrubbed Within 3 Minutes But Still Caught",
+      "description": "Sometimes the most mundane debugging tasks end up revealing a treasure trove of information. A recent Baidu bug report on GitHub did exactly that, inadvertently exposing clues to a hidden cluster of over 6,000 cutting-edge NVIDIA B300 GPUs. A Baidu engineer t…",
+      "url": "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-B300-servers-being-sold-in-China.jpg",
+      "publishedAt": "2026-12-12T14:02:36Z",
+      "content": "Sometimes the most mundane debugging tasks end up revealing a treasure trove of information. A recent Baidu bug report on GitHub did exactly that, inadvertently exposing clues to a hidden cluster of … [+4091 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Free AI Image Upscaler RePixel Runs A Powerful 4-Billion-Parameter AI Model On Just 8 GB Of VRAM, No Subscriptions Required",
+      "description": "Restoring old photographs, sharpening blurry images, and transforming low-resolution pictures into stunning high-resolution ones might no longer require expensive AI-powered software. An independent developer has created RePixel, a completely free and open-so…",
+      "url": "https://wccftech.com/free-ai-image-upscaler-repixel-runs-a-powerful-4-billion-parameter-ai-model-on-just-8-gb-of-vram-no-subscriptions-required/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-7.jpg",
+      "publishedAt": "2026-12-12T12:22:00Z",
+      "content": "Restoring old photographs, sharpening blurry images, and transforming low-resolution pictures into stunning high-resolution ones might no longer require expensive AI-powered software. An independent … [+3813 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lostcarpark.com"
+      },
+      "author": null,
+      "title": "LostCarPark Drupal Blog: Advent Calendar day 12 - Drupal Open University",
+      "description": "Advent Calendar day 12 - Drupal Open University\njames\nSat, 12/12/2026 - 12:00\n\n\n \n\n\n\n \n Welcome back to the twelfth door of the Drupal advent calendar. Yesterday we looked at the open source Drupal training books. Today’s door is about where they’ll be taught…",
+      "url": "https://lostcarpark.com/advent/2026/12/drupal-open-university",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T12:00:46Z",
+      "content": "Welcome back to the twelfth door of the Drupal advent calendar. Yesterday we looked at the open source Drupal training books. Todays door is about where theyll be taught, the Drupal Open University, … [+1720 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
+      "description": "Think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge has taken things to an entirely different level, unveiling an independently developed recreation of Valve's popular competiti…",
+      "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg",
+      "publishedAt": "2026-12-12T11:49:42Z",
+      "content": "Think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge has taken things to an entirely different level, unveiling an ind… [+3660 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "UddiCode",
+      "title": "Show HN: TermFold",
+      "description": "Run Linux desktop apps and shells on Android phones and tablets without root. Tiled terminals, a Linux app store and coding agents. Free and open source. - Bibarud/TermFold",
+      "url": "https://github.com/Bibarud/TermFold",
+      "urlToImage": "https://repository-images.githubusercontent.com/1375177762/e8349dc0-0c1b-4d6f-a887-76c678307fc6",
+      "publishedAt": "2026-12-12T11:40:01Z",
+      "content": "Run Linux desktop apps and shells on Android. No root required.\r\nLaunch graphical apps from your home screen, tile terminals side by side and work with coding agents on your phone or tablet.\r\nDownloa… [+16021 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Aurelian Nedelcu",
+      "title": "Free Microsoft Office rival gains AI tools and adds Microsoft Visio support",
+      "description": "The free and open-source office suite ibisOffice gains an integrated AI assistant. The latest update introduces Microsoft Visio support and expands the interface to 19 languages. Windows, macOS, Linux and browser versions are available without an account, reg…",
+      "url": "https://www.notebookcheck.net/Free-Microsoft-Office-rival-gains-AI-tools-and-adds-Microsoft-Visio-support.1475272.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/teaser77.png",
+      "publishedAt": "2026-12-12T09:26:00Z",
+      "content": "Finding a free alternative to Microsoft Office is not particularly difficult, but finding one that integrates AI without requiring an account or a subscription is another matter. Japanese software de… [+1670 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Steef-Jan Wiggers",
+      "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+      "description": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy configuration, extensions, and xDS control planes, while AW…",
+      "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/elb-envoy-generally-available/en/headerimage/generatedHeaderImage-1796126631654.jpg",
+      "publishedAt": "2026-12-12T07:54:00Z",
+      "content": "AWS recently announced the general availability of Elastic Load Balancing for Envoy, a new load balancer type that runs open-source Envoy proxies on dedicated, Nitro-isolated EC2 instances inside a c… [+7439 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
+      "description": "Posted by Mohammed al-Ramadany on Dec 11Hi,\n\nA note on topicality first: mt_wifi is MediaTek's proprietary Wi-Fi\naccess point driver, not open source software. I'm posting here\nbecause it ships in the stock firmware of many routers that people on\nthis list ru…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1132",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-12T06:50:16Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Mohammed al-Ramadany &lt;me () subjective work&gt;Date: Sat, 12 Dec 2026 09:22:04 +0300\r\nHi,\r\nA note on topicality first: mt_wifi is MediaTek's proprietary Wi-Fi… [+4468 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "hzqtc",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "description": "Prefer a ready-built native iPad app instead of self-hosting? If you’d rather skip the Vercel setup, GitHub forks, and config files, I also built a native iPadOS version — Solari: Always-On Display (iPadOS 15+) — that works out of the box:\nZero hosting or API…",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T06:23:05Z",
+      "content": "Prefer a ready-built native iPad app instead of self-hosting?\r\nIf you’d rather skip the Vercel setup, GitHub forks, and config files, I also built a native iPadOS version Solari: Always-On Display (i… [+9495 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "sh20raj",
+      "title": "Show HN: Tomato Player: open-source HTML5 video player, skins, plugins, HLS/DASH",
+      "description": "Tomato Player is an open-source, MIT-licensed HTML5 video player for the web: an under-6 KB core, 15 swappable skins, HLS and DASH streaming, captions, chapters, playlists, analytics and React, Vue and Svelte bindings.",
+      "url": "https://playlikeboy.github.io/tomato-player/",
+      "urlToImage": "https://playlikeboy.github.io/tomato-player/og.png",
+      "publishedAt": "2026-12-12T05:09:53Z",
+      "content": "Free and MIT licensed. Read the docs, star the repo, or start edition 16.\r\nBig Buck Bunny © Blender Foundation, CC BY 3.0, via Wikimedia Commons. HLS test stream by Mux, DASH by Akamai."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postjson.com"
+      },
+      "author": "zggsdy",
+      "title": "Show HN: PostJson – 65 free browser-based dev tools that run locally",
+      "description": "65 free developer tools: JSON, code generation, Base64, UUID, timestamps, QR codes, image compression and encryption. All run locally in your browser.",
+      "url": "https://postjson.com/en",
+      "urlToImage": "https://postjson.com/og-image.png",
+      "publishedAt": "2026-12-12T04:46:10Z",
+      "content": "PostJson brings together JSON formatting, text processing, encoding, image, PDF and network tools. No installation, no sign-up, and your data never leaves your device."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Ron Pessner",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "description": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). Thes…",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "urlToImage": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Vulnerabilities-exploitation.jpg",
+      "publishedAt": "2026-12-12T03:20:24Z",
+      "content": "In this article\r\nAttackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, b… [+9844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "stackurity",
+      "description": "Open-source, self-hosted continuous vulnerability and end-of-life management: a live inventory of every piece of software you run, re-checked every hour, so you fix what matters first.",
+      "url": "https://kitploit.com/en/tools/github/stackurity/stackurity",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/66090/035dd0b6db96782623b6cefae2e236350fd639f15aaee025bd093cafd373cd34-social-v1.webp",
+      "publishedAt": "2026-12-12T01:56:59Z",
+      "content": "Open-source, self-hosted software inventory and upgrade intelligence. Stackurity discovers software across hosts, repositories, containers and SBOMs, keeps one inventory with evidence for every compo… [+3910 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fstoppers"
+      },
+      "author": "Alex Cooke",
+      "title": "An Open-Source Hack Adds ProRes, 6K CinemaScope, and 100p Open Gate to the Lumix S9",
+      "description": "An open-source project posted to GitHub this week patches the Panasonic Lumix S9's firmware while the camera is running, adding Apple ProRes 422 and ProRes 422 HQ recording along with widescreen and open gate modes that aren't in the stock menu. The changes l…",
+      "url": "https://fstoppers.com/gear/open-source-hack-adds-prores-6k-cinemascope-and-100p-open-gate-lumix-s9-905913",
+      "urlToImage": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/lumix-s9-lead.jpg.webp?itok=b4I6mhMi",
+      "publishedAt": "2026-12-12T01:49:34Z",
+      "content": "An open-source project posted to GitHub this week patches the Panasonic Lumix S9's firmware while the camera is running, adding Apple ProRes 422 and ProRes 422 HQ recording along with widescreen and … [+5264 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pesto.pt"
+      },
+      "author": "marcogarces",
+      "title": "Pesto – free, open-source desktop client for Kubernetes",
+      "description": "Pesto is a free, open-source desktop app for Kubernetes on Apple Silicon Macs. It reads your kubeconfig, drives your own kubectl and Helm, and shows every command before it changes anything.",
+      "url": "https://pesto.pt/",
+      "urlToImage": "https://pesto.pt/shots/inspector-1280.webp",
+      "publishedAt": "2026-12-12T01:08:24Z",
+      "content": "Pick an AWS profile and pesto signs in, lists the clusters in every region of that account and adds the one you choose to your kubeconfig. It signs the AWS requests itself, so no separate AWS helper … [+346 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Modder Puts Working iOS 27 on GTA VI's In-Game Phone",
+      "description": "Jason and Lucia, the main characters in Grand Theft Auto VI, don't use an iPhone, but one player made a modification to force iOS 27 onto the in-game smartphone.\n\n\n\n\n\nX user BunnyRabbit said they were able to mod GTA VI using an existing open-source project f…",
+      "url": "https://www.macrumors.com/2026/12/11/ios-27-in-gta-vi/",
+      "urlToImage": "https://images.macrumors.com/t/8n0SQh2WD3QlMw1QhbUJqAV2lHA=/1600x0/article-new/2026/12/gta-vi-ios-27.jpg",
+      "publishedAt": "2026-12-12T00:17:58Z",
+      "content": "Jason and Lucia, the main characters in Grand Theft Auto VI, don't use an iPhone, but one player made a modification to force iOS 27 onto the in-game smartphone.\r\nX user BunnyRabbit said they were ab… [+1528 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-12-11",
+      "description": "The 10 highest-rated articles on\nHacker News\non December 11, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nGemini Transcribe 1\n(comments)\n</li>\n<li>\nEvangelion UI\n(comments)\n</li>\n<li>\nAttention really is all you need\n(comments…",
+      "url": "https://www.daemonology.net/hn-daily/2026-12-11.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non December 11, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    }
+  ]
+}

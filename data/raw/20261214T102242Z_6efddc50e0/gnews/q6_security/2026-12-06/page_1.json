@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 38,
+  "articles": [
+    {
+      "id": "3e2420b9767cbb8cc6ea469ea9393bbd",
+      "title": "Ethereum Foundation Warns BN254 Should Be Treated As Insecure",
+      "description": "The Ethereum Foundation has urged Tornado Cash users to withdraw funds over cryptography concerns, though there are questions about the practicality of an attack.",
+      "content": "The Ethereum Foundation has urged users of crypto mixer Tornado Cash to “calmly” withdraw their funds over the coming weeks, warning that BN254, an elliptic curve used to verify zero-knowledge proofs when a user withdraws funds, “should be treated as... [3108 chars]",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg",
+      "publishedAt": "2026-12-06T23:49:31Z",
+      "lang": "en",
+      "source": {
+        "id": "89726dd24a4d78041c65af3b4a364b31",
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0b9d7c986693b51ed99a3ac659ed902b",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "description": "Alphabet’s Google, OpenAI and Anthropic have already paused such research at the request of the U.S. agency.",
+      "content": "The U.S. National Security Agency (NSA) is weighing sweeping restrictions on artificial intelligence-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find... [559 chars]",
+      "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577791.JPG?v=3.1",
+      "publishedAt": "2026-12-06T23:16:47Z",
+      "lang": "en",
+      "source": {
+        "id": "4b9101ef61d45607a32072a7504f5fb0",
+        "name": "The Japan Times ",
+        "url": "https://www.japantimes.co.jp",
+        "country": "jp"
+      }
+    },
+    {
+      "id": "bfc05244772c8d2d062f702da8f7839a",
+      "title": "NSA is weighing restrictions on AI-powered cryptography work",
+      "description": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
+      "content": "Brooks Kraft | Corbis | Getty Images\nThe U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of ... [5431 chars]",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/104949306-GettyImages-525591674.jpg?v=1532563699&w=1920&h=1080",
+      "publishedAt": "2026-12-06T22:41:45Z",
+      "lang": "en",
+      "source": {
+        "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
+        "name": "CNBC",
+        "url": "https://www.cnbc.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9963fb3fc04722a37d39ad5943ff4333",
+      "title": "US NSA Weighing Restrictions On AI-Powered Cryptography Work",
+      "description": "The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar",
+      "content": "The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in the encryption... [5353 chars]",
+      "url": "https://www.ndtv.com/artificial-intelligence/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-12426704",
+      "image": "https://c.ndtvimg.com/2026-12/cvzvz3d59_us-nsa_625x300_05_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-06T20:03:54Z",
+      "lang": "en",
+      "source": {
+        "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6cd717f6b38d3f62cbe89a2037eece58",
+      "title": "Exclusive-U.S. NSA weighing restrictions on AI-powered cryptography work",
+      "description": "WASHINGTON – The U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in the encryption algorithms that underpin the digital economy.",
+      "content": "WASHINGTON – The U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in... [5463 chars]",
+      "url": "https://www.spokesman.com/stories/2026/dec/06/exclusive-us-nsa-weighing-restrictions-on-ai-power/",
+      "image": "https://thumb.spokesman.com/sbyv1ZPxb1jK0txWEQhiR9LDEJg=/2400x1260/smart/media.spokesman.com/photos/2026/12/06/6b15e68a9c851.image.jpg",
+      "publishedAt": "2026-12-06T20:02:00Z",
+      "lang": "en",
+      "source": {
+        "id": "c8c865ed042eb14694b8d596e22efe99",
+        "name": "Spokane Spokesman-Review",
+        "url": "https://www.spokesman.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "668b337c55f21c64e2922ae704bbb8e4",
+      "title": "Exclusive-US NSA Weighing Restrictions on AI-Powered Cryptography Work",
+      "description": "US News is a recognized leader in college, grad school, hospital, mutual fund, and car rankings. Track elected officials, research health conditions, and find news you can use in politics, business, health, and education.",
+      "content": "By Raphael Satter\nWASHINGTON, Dec 6 (Reuters) - The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by ⁠AI ⁠companies, according to two people familiar with the matter, amid mounting concern ⁠over the... [5422 chars]",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-06/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work",
+      "image": "https://www.usnews.com/dims4/USNEWS/ad8e647/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Fcc%2F0efe44d24f6773d57792ed1dfbca7b%2Ftag%3Areuters.com%2C2026%3Anewsml_LYNXMPEMB50HG%3A12026-12-06T201053Z_1_LYNXMPEMB50HG_RTROPTP_3_USA-NSA-AI-ENCRYPTION.JPG",
+      "publishedAt": "2026-12-06T20:02:00Z",
+      "lang": "en",
+      "source": {
+        "id": "37128a060981dbbe79321f096e7d1108",
+        "name": "U.S. News & World Report",
+        "url": "https://www.usnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "fc221ffbafaae304eaba26083b7f6639",
+      "title": "US NSA weighing restrictions on AI-powered cryptography work",
+      "description": "USA-NSA/AI-ENCRYPTION (EXCLUSIVE, PIX):EXCLUSIVE-US NSA weighing restrictions on AI-powered cryptography work",
+      "content": "* Google, Anthropic, OpenAI pause sensitive cryptography research\n* NSA would get first look at findings in AI-backed code-breaking\n* It would be toughest US cryptography restrictions since 1990s\nBy Raphael Satter\nWASHINGTON, - The US National Securi... [5581 chars]",
+      "url": "https://www.hindustantimes.com/world-news/us-news/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-101796586858329.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2025/12/30/1600x900/logo/US_News_1767090888271_1767090921295.png",
+      "publishedAt": "2026-12-06T19:54:17Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b227ea9b5aaf7f079c23bdf217ca1c04",
+      "title": "EXCLUSIVE-US NSA weighing restrictions on AI-powered cryptography work",
+      "description": "Read more about EXCLUSIVE-US NSA weighing restrictions on AI-powered cryptography work on Devdiscourse",
+      "content": "The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by ​AI companies, according to two people familiar with the matter, amid mounting concern over the ‌ability of ​AI to find weaknesses in the encrypt... [5474 chars]",
+      "url": "https://www.devdiscourse.com/article/international/4017391-exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_36_53_1759644.jpg&width=920&format=jpeg",
+      "publishedAt": "2026-12-06T19:53:24Z",
+      "lang": "en",
+      "source": {
+        "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+        "name": "Devdiscourse",
+        "url": "https://www.devdiscourse.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "efbab4e4f58c160e75327ae6a1fcc544",
+      "title": "Need phased adoption of post quantum cryptography: DSCI CEO Godse",
+      "description": "India needs a phased but faster transition to post-quantum cryptography as AI advances raise concerns over the security of existing encryption systems",
+      "content": "Vinayak Godse, the chief executive officer (CEO) of DSCI — a body set up by the National Association of Software and Service Companies (Nasscom) — said changing the existing cryptography system overnight would be extremely difficult and also involve ... [2202 chars]",
+      "url": "https://www.business-standard.com/technology/tech-news/need-phased-adoption-of-post-quantum-cryptography-dsci-ceo-godse-126120600890_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/06/thumb/fitandfill/1200X628/1796580681-2368.jpg",
+      "publishedAt": "2026-12-06T18:13:48Z",
+      "lang": "en",
+      "source": {
+        "id": "44d394a4e765f82b49b452e4302a72b0",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a48e1b69ce1630df0d0469a56e55a329",
+      "title": "Saylor says bitcoin's 'existing cryptography remains secure'",
+      "description": "Michael Saylor says Bitcoin's current cryptography remains secure and needs no protocol change today, while supporting work on quantum-resistant options.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4679794-saylor-says-bitcoins-existing-cryptography-remains-secure",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2167089588/image_2167089588.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-06T17:40:31Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    }
+  ]
+}

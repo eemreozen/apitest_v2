@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 32,
+  "articles": [
+    {
+      "id": "1011b23e351f8d569078cb18b62186ac",
+      "title": "WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era",
+      "description": "WEKA Named Among the Initial Storage Partners for the New NVIDIA Reference Architecture for Data Processing, Bringing AI-Ready Analytics to Existing Enterprise Data Environments",
+      "content": "WEKA Named Among the Initial Storage Partners for the New NVIDIA Reference Architecture for Data Processing, Bringing AI-Ready Analytics to Existing Enterprise Data Environments\nWASHINGTON and CAMPBELL, Calif., Dec. 2, 2026 /PRNewswire/ -- from NVIDI... [5417 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/weka-and-nvidia-expand-collaboration-to-accelerate-and-scale-enterprise-analytics-for-the-ai-era/2481653",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332584.jpg",
+      "publishedAt": "2026-12-01T22:35:06Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "6a5ed40a7009e93e8d493cd899789b3d",
+      "title": "Jedd Fisch drops to No. 12 in Big Ten coach salaries in 2026",
+      "description": "Jedd Fisch dropped a few spots among the Big Ten's highest-paid coaches in USA TODAY's annual head coach salary database.",
+      "content": "Even though Jedd Fisch got a slight raise in 2026, up to $7.8 million from $7,575,024 in 2025, the Washington Huskies' head coach saw his standing in the Big Ten and nationally drop when USA TODAY released its annual college football head coach salar... [1364 chars]",
+      "url": "https://www.vcstar.com/story/sports/college/huskies/football/2026/12/01/jedd-fisch-salary-uw-football-pat-chun-big-ten-washington-huskies/93036786007/",
+      "image": "https://www.vcstar.com/gcdn/authoring/authoring-images/2026/12/01/SHUS/93036811007-20261128-t-234329-z-1044205604-mt-1-usatoday-30471328-rtrmadp-3-ncaafootballwashingtonatoregon.JPG?crop=8255,4644,x0,y0&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-01T22:01:29Z",
+      "lang": "en",
+      "source": {
+        "id": "269ea9e0bf9ef1dfb1c11ac207999d23",
+        "name": "Ventura County Star",
+        "url": "https://www.vcstar.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a9696455d1741db854e4a51af8ea25fd",
+      "title": "Amanda Seyfried officially files to divorce husband Thomas Sadoski",
+      "description": "LOS ANGELES — Amanda Seyfried has made her separation from husband Thomas Sadoski court official. Seyfried, the Oscar-nominated star who recently appeared in the buzzworthy documentary \"You Can See Everything,\" on Monday filed to divorce actor Sadoski after nine years of marriage, according to the New York County Supreme Court database. Seyfried, 40, and Sadoski, 50, married in 2017 and share ...",
+      "content": "LOS ANGELES – Amanda Seyfried has made her separation from husband Thomas Sadoski court official.\nSeyfried, the Oscar-nominated star who recently appeared in the buzzworthy documentary “You Can See Everything,” on Monday filed to divorce actor Sadosk... [1903 chars]",
+      "url": "https://www.spokesman.com/stories/2026/dec/01/amanda-seyfried-officially-files-to-divorce-husban/",
+      "image": "https://thumb.spokesman.com/zFljwEhgZZzpdy0Sod4DrzYDqcA=/2400x1260/smart/media.spokesman.com/photos/2026/12/01/6b0f5da6866dd.hires.jpg",
+      "publishedAt": "2026-12-01T21:50:00Z",
+      "lang": "en",
+      "source": {
+        "id": "c8c865ed042eb14694b8d596e22efe99",
+        "name": "Spokane Spokesman-Review",
+        "url": "https://www.spokesman.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c6c6c8c9eeb4252de654bd6cb3a18e8e",
+      "title": "MongoDB Earnings Beat Estimates But Stock Falls Late",
+      "description": "MongoDB stock slipped despite the database software company reporting fiscal second quarter results ahead of estimates.",
+      "content": "Information in Investor’s Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. The information has been obtained from sources we ... [1013 chars]",
+      "url": "https://www.investors.com/news/technology/mongodb-stock-earnings-december-2026-mdb/",
+      "image": "https://www.investors.com/wp-content/uploads/2019/03/stock-MongoDB-02-shutter.jpg",
+      "publishedAt": "2026-12-01T21:25:11Z",
+      "lang": "en",
+      "source": {
+        "id": "aa569bbaa7b7ef97f7cf8df3cf902947",
+        "name": "Investor's Business Daily",
+        "url": "https://www.investors.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "fefcbc1f7fb129696db704cb73d94d60",
+      "title": "ACC football head coach salary database: What does your coach make?",
+      "description": "Being a head coach at a Power 4 school takes a lot of patience, work and dedication. It also pays a lot of money, and even if you are fired,",
+      "content": null,
+      "url": "https://greensboro.com/sports/college/article_7e887aee-26bd-558e-9627-73409a4ef393.html",
+      "image": "https://bloximages.newyork1.vip.townnews.com/greensboro.com/content/tncms/custom/image/be6ce48e-f2f4-11e6-9c60-8f5f074fddfd.jpg?resize=600%2C315",
+      "publishedAt": "2026-12-01T20:39:19Z",
+      "lang": "en",
+      "source": {
+        "id": "df629db3114c958c28ad4d39b3d50ec1",
+        "name": "Greensboro News & Record",
+        "url": "https://greensboro.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2d432d15cd2a914f959398d32ee71f1c",
+      "title": "ACC football head coach salary database: What does your coach make?",
+      "description": "Being a head coach at a Power 4 school takes a lot of patience, work and dedication. It also pays a lot of money, and even if you are fired,",
+      "content": null,
+      "url": "https://journalnow.com/sports/college/article_66394855-5bd9-5c8d-9d3f-dd6b50cc0651.html",
+      "image": "https://bloximages.newyork1.vip.townnews.com/journalnow.com/content/tncms/custom/image/d0e8546e-79ea-11e6-b85b-bf46fb96285c.gif",
+      "publishedAt": "2026-12-01T20:39:19Z",
+      "lang": "en",
+      "source": {
+        "id": "bb2e0405412a26dc91226e0f4dc363df",
+        "name": "Winston-Salem Journal",
+        "url": "https://journalnow.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "09ecb7cf64d78eac38508e4c9e7ac4ae",
+      "title": "Nvidia Launches Space Computing Plan as Huang Testifies in D.C.",
+      "description": "Nvidia's plan for large-scale data processing in space subverts restrictions and risks associated with data centers on Earth.",
+      "content": "As Jensen Huang testifies before Congress behind closed doors Tuesday, Nvidia announced that it will launch a supercomputer for AI data centers in space.\nNvidia Space Computing is a full-stack computing platform that features Nvidia Kyber Galaxy AI i... [7663 chars]",
+      "url": "https://www.newsweek.com/nvidia-launches-major-space-computing-plan-as-huang-testifies-to-congress-12783993",
+      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2307195070.jpg?w=1200&crop=1",
+      "publishedAt": "2026-12-01T20:25:57Z",
+      "lang": "en",
+      "source": {
+        "id": "5b07f2eba74fc799fd5d1ee46c5bafc3",
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "17104afcf5b0aaef46dae210ed6d8213",
+      "title": "Coaching salaries don't translate to more wins in the Big 12",
+      "description": "USA Today has released its annual football coaching salary database. ASU's Kenny Dillingham is near the top.",
+      "content": "Two years ago, Arizona State football coach Kenny Dillingham capitalized on his team's Big 12 championship run. He got a salary bump. Then, when he received overtures from other programs, he leveraged those into more resources and more money for his ... [1829 chars]",
+      "url": "https://www.azcentral.com/story/sports/college/2026/12/01/highest-paid-coaches-big-12/93034219007/",
+      "image": "https://www.azcentral.com/gcdn/authoring/authoring-images/2026/11/08/PPHX/92671498007-arizona-state-v-colorado-01340.JPG?crop=3505,1972,x0,y280&width=3200&height=1801&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-01T19:34:24Z",
+      "lang": "en",
+      "source": {
+        "id": "1d8030dfae0e614f9c9b475b8c5d08e3",
+        "name": "The Arizona Republic",
+        "url": "https://www.azcentral.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8fbae355a44f52fb172f8af6a780dbb3",
+      "title": "Where Texas Tech football's Joey McGuire ranks among Big 12 coaches salaries",
+      "description": "The USA TODAY Sports annual coaches salary database has released. Where does Texas Tech football's Joey McGuire rank in the Big 12 and nationally?",
+      "content": "USA TODAY Sports has released its annual database for college football head coaches' salaries.\nTexas Tech football's leading man Joey McGuire earned a salary of $6.5 million this season before bonuses. The Red Raiders are 11-1 overall and heading bac... [1420 chars]",
+      "url": "https://www.lubbockonline.com/story/sports/college/red-raiders/2026/12/01/joey-mcguire-salary-texas-tech-football-big-12/93036366007/",
+      "image": "https://www.lubbockonline.com/gcdn/authoring/authoring-images/2026/11/09/NLAJ/92686479007-tech-fbwvu-extras-16.jpg?crop=2047,1152,x0,y0&width=2047&height=1152&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-01T19:30:43Z",
+      "lang": "en",
+      "source": {
+        "id": "875c76cd4e7723e023a9156087e736f0",
+        "name": "Lubbock Avalanche-Journal",
+        "url": "https://www.lubbockonline.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5690943a09e94fbb2bd54d4f931f77f8",
+      "title": "DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents",
+      "description": "With DDN’s AI data engine and Starburst’s data processing capabilities, the architecture connects a high-performance data layer directly to NVIDIA RTX PRO",
+      "content": "With DDN’s AI data engine and Starburst’s data processing capabilities, the architecture connects a high-performance data layer directly to NVIDIA RTX PRO GPUs and Spectrum-X networking to support data-intensive AI agents\nWASHINGTON — DDN, the global... [4860 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/business-wire/ddn-infinia-selected-to-help-validate-the-new-nvidia-reference-architecture-for-data-processing-to-support-enterprise-ai-agents/",
+      "image": "https://mms.businesswire.com/media/20261201922085/en/2986625/5/ddn-logo-primary-color_%282%29.jpg",
+      "publishedAt": "2026-12-01T17:35:19Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    }
+  ]
+}

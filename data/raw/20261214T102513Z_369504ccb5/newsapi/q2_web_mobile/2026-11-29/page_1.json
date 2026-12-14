@@ -1,0 +1,422 @@
+{
+  "status": "ok",
+  "totalResults": 32,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Imperva.com"
+      },
+      "author": "Shaked Vax",
+      "title": "The Management-Plane Blind Spot",
+      "description": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security On November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers didn’t bother trying to break the data plane. They went straig…",
+      "url": "https://www.imperva.com/blog/the-management-plane-blind-spot/",
+      "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2023/06/Shodan.jpg",
+      "publishedAt": "2026-11-29T23:43:22Z",
+      "content": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security\r\nOn November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers d… [+9250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Imperva.com"
+      },
+      "author": "Shaked Vax",
+      "title": "Two Breaches, One Day: How Secure Are the Keys in Your Management APIs?",
+      "description": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security On November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers didn’t bother trying to break the data plane. They went straig…",
+      "url": "https://www.imperva.com/blog/two-breaches-one-day-how-secure-are-the-keys-in-your-management-apis/",
+      "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2023/06/Shodan.jpg",
+      "publishedAt": "2026-11-29T23:43:22Z",
+      "content": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security\r\nOn November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers d… [+9250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "Dan Moffat BBC Wales",
+      "title": "Fijian rugby player who sexually assaulted three women deported",
+      "description": "Api Ratuniyarawa was deported earlier this year after being jailed for sexually assaulting three women in a bar.",
+      "url": "https://www.bbc.com/news/articles/cjn50ed1e6k3o",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/68e701b3832cab10fafc6f569f44edd30baf952c3b847ca6acfca702595561c3/lightyear_networkapi/resizefill_w976_h549%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1eb0052a84acb4bebd2f16bd40b09522.jpg_up.jpg",
+      "publishedAt": "2026-11-29T23:22:23Z",
+      "content": "A Fijian international rugby player who was jailed for sexually assaulting three women in a bar has been deported from the UK.\r\nApi Ratuniyarawa was sentenced to two years and 10 months in January 20… [+1515 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+      "description": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data depen…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T22:49:00Z",
+      "content": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on e… [+1124 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Useonclip.app"
+      },
+      "author": "shadowmodder",
+      "title": "Show HN: OnClip – a Mac clipboard manager that never keeps API keys readable",
+      "description": "Article URL: https://useonclip.app/\nComments URL: https://news.ycombinator.com/item?id=50693014\nPoints: 1\n# Comments: 0",
+      "url": "https://useonclip.app/",
+      "urlToImage": "https://useonclip.app/img/clips.jpg",
+      "publishedAt": "2026-11-29T22:28:50Z",
+      "content": "What counts as a secret?\r\nAPI keys and tokens (Stripe, AWS, GitHub, OpenAI, Anthropic, Slack, Google and more), private keys, JWTs, passwords and values in .env lines, card numbers (checked with Luhn… [+1695 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Google AI Pro 隱藏福利　4 步免費開通雲端 Linux 電腦",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1795990125045\"} -->\n近日不少人入手 Google AI Pro，多數人只拿它寫文、生成圖片、整理資料，未必知道 Gemini 遇到要跑程式碼的任務時，會自己叫出一台雲端電腦代為執行。開關一開，這台電腦就能上網裝軟件、下載數據。Google 支援文件確認功能正在逐步開放，暫時以美國地區優先，其他地區分批推出。\n<!-- /wp:paragraph -->\n\n<!-- w…",
+      "url": "https://www.newmobilelife.com/2026/11/30/gemini-free-linux-vm/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/11/hero-22.jpg",
+      "publishedAt": "2026-11-29T22:09:59Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1795990125045\"} -->\n近日不少人入手 Google AI Pro，多數人只拿它寫文、生成圖片、整理資料，未必知道 Gemini 遇到要跑程式碼的任務時，會自己叫出一台雲端電腦代為執行。開關一開，這台電腦就能上網裝軟件、下載數據。Google 支援文件確… [+1925 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+      "description": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T21:00:00Z",
+      "content": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental… [+1932 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iTnews"
+      },
+      "author": "Juha Saarinen",
+      "title": "Have I Been Pwned pwned by exploited Azure flaw? Probably not, founder says",
+      "description": "Troy Hunt calls Microsoft's notice on Azure API Management flaw \"infuriatingly vague\".",
+      "url": "https://www.itnews.com.au/news/have-i-been-pwned-pwned-by-exploited-azure-flaw-probably-not-founder-says-630687",
+      "urlToImage": "https://i.nextmedia.com.au/News/hibp_pwned_APIM.jpg",
+      "publishedAt": "2026-11-29T19:35:45Z",
+      "content": "Have I Been Pwned (HIBP) has told subscribers with active API keys that these may have been exposed through a flaw in Microsoft's Azure API Management (APIM) service, which attackers have exploited.\r… [+3287 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "U Sudhakar Reddy",
+      "title": "I-T probe on data brokers for misuse of tax & PF info",
+      "description": "Income Tax dept raids data brokers in multiple cities over alleged misuse of ITR, PF, Aadhaar and passport data via APIs/AI scraping; probes consent and fees.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/i-t-probe-on-data-brokers-for-misuse-of-tax-pf-info/articleshow/136275041.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "publishedAt": "2026-11-29T19:14:52Z",
+      "content": "Hyderabad: Income tax department’s investigation wing on Saturday searched premises of third-party verification firms (data brokers) in Delhi, Gurugram, Mumbai, Hyderabad and Bengaluru to trace howth… [+4002 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wideband.dev"
+      },
+      "author": "valliveeti",
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "description": "I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an 'intelligence from a tap'-solution.But for that to happen you can't be reselling Claude tokens as y…",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:35:17Z",
+      "content": "Keys work once your plan is active.\r\nCopy this key now. It is shown only once.\r\nCopy"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
+      "description": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you define. This gives agents the context that they need to effi…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:29:00Z",
+      "content": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you … [+2062 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Europa.eu"
+      },
+      "author": null,
+      "title": "Levers of influence: Africa - Competing for markets",
+      "description": "Levers of influence: Africa - Competing for markets\nchristian.diet…\nSun, 11/29/2026 - 18:38\n\n\n 8 minutes\n \n \r\n\n\r\n\n<ul>\n<li>The EU remains Africa’s largest trading partner, but its strength is concentrated in North Africa. China leads in sub-Saharan Africa.</l…",
+      "url": "https://www.iss.europa.eu/publications/analysis/levers-influence-africa-competing-markets",
+      "urlToImage": "https://www.iss.europa.eu/sites/default/files/2026-11/trade.jpg",
+      "publishedAt": "2026-11-29T17:38:32Z",
+      "content": "Trading partners\r\nThe EU remained Africas largest single trading partner, well ahead of China and marginally behind the group of Asian countries considered (China, India, Japan and South Korea), whic… [+6381 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "description": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run uploads and processing in parallel. This helps you accelerate…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "content": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run u… [+824 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
+      "description": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay, they send buyers to a separate checkou…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "content": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but w… [+1419 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+      "description": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and services can stream rows directly into Iceberg tables without ru…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "content": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and serv… [+1446 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+      "description": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant session history, not only the current messa…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "content": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the applications system prompt a… [+1117 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Bedrock AgentCore Runtime adds x86 support",
+      "description": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor binaries, or tools with no ARM64 build) ha…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "content": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled … [+1255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing Amazon EC2 M9i instances (Preview)",
+      "description": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 47% higher compute performance, and high…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "content": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These inst… [+755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+      "description": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "content": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use … [+1429 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Quicklisp.org"
+      },
+      "author": null,
+      "title": "November 2026 Quicklisp dist update now available",
+      "description": "New projects:<ul><li>0conf — Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. — MIT</li><li>adjuvant — Various utility functions and macros used in several packages. — MIT</li><li>affinity — A higher layer of abstraction over CFFI. — MIT…",
+      "url": "https://blog.quicklisp.org/2026/11/november-2026-quicklisp-dist-update-now.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T14:50:10Z",
+      "content": "New projects:\r\n<ul><li>0conf  Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. MIT</li><li>adjuvant  Various utility functions and macros used in several packages. MIT</li><li>a… [+16669 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "DecalPlace Studio - Decal Placement Tool & Library by Rip Vertices Studio",
+      "description": "Place and edit decals on models with visual line, grid, circle and spline tools. Includes 188 decals, editable text, custom imports and optional texture baking.Verified compatibility<ul><li>Windows / Direct3D 11: Unity 2022.3.62f3, 6000.3.11f1 and 6000.6.11f1…",
+      "url": "https://assetstore.unity.com/packages/tools/level-design/decalplace-studio-decal-placement-tool-library-436642",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/d48b50e1-a55b-46ec-9b2e-e0a982c8b222.jpg",
+      "publishedAt": "2026-11-29T14:30:13Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sponsored by Webz.io",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "description": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-…",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "urlToImage": "https://www.bleepstatic.com/content/posts/2026/11/26/webz-dark-web-monitoring-apis-v2.jpg",
+      "publishedAt": "2026-11-29T14:20:29Z",
+      "content": "An employee can have a strong password and multifactor authentication enabled and still lose control of an account. If malware steals a valid, reusable session cookie, an attacker may be able to acce… [+6773 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lukew.com"
+      },
+      "author": "Luke Wroblewski",
+      "title": "AI Product Evolution: Self-Driving Software",
+      "description": "Ironically the most stable part of building AI-powered software products over the past few years has been change. Software teams push AI models to their limits. Those limits get addressed by new model releases, which push software teams to do more. That expos…",
+      "url": "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software",
+      "urlToImage": "https://static.lukew.com/trace_diagram.png",
+      "publishedAt": "2026-11-29T14:00:00Z",
+      "content": "Ironically the most stable part of building AI-powered software products over the past few years has been change. Software teams push AI models to their limits. Those limits get addressed by new mode… [+2919 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leadchangegroup.com"
+      },
+      "author": "LeadChange Research Team",
+      "title": "Whispli Integrations and API",
+      "description": "Whispli integrations: none documented in our research yet. API and SSO details from Whispli’s own documentation. Updated Dec 2026.",
+      "url": "https://leadchangegroup.com/software/whispli/integrations/",
+      "urlToImage": "https://leadchangegroup.com/brand/og-default.png",
+      "publishedAt": "2026-11-29T13:00:44Z",
+      "content": "Answer a few quick questions, including the tools you use today, and get a shortlist with Whispli and the products that fit your company, ranked without regard to who pays us.\r\nLeadChange may earn a … [+351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leadchangegroup.com"
+      },
+      "author": "LeadChange Research Team",
+      "title": "TeamOhana Integrations: 12 Documented Apps and API Details",
+      "description": "12 TeamOhana integrations we document, each from the vendor’s own listing, plus the API, SSO, and SCIM details the vendor documents.",
+      "url": "https://leadchangegroup.com/software/teamohana/integrations/",
+      "urlToImage": "https://leadchangegroup.com/brand/og-default.png",
+      "publishedAt": "2026-11-29T13:00:44Z",
+      "content": "How many integrations does TeamOhana have?\r\nTeamOhana states 100+ integrations. We document 12 so far.\r\nWhat does TeamOhana integrate with?\r\nDocumented examples include Rippling, HiBob, BambooHR, Gre… [+702 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "mk",
+      "title": "เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยยุค Agent แบ่ง 3 ทีม Red, Blue, Green",
+      "description": "เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยยุค Agent แบ่ง 3 ทีม Red, Blue, Green\n\n \n Body\r\n\n ในงาน Microsoft Ignite 2026 ไมโครซอฟท์เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยไซเบอร์สำหรับยุค Agentic AI (ช่วงกลางปีเปิดตัวในชื่อ Project Perception ต…",
+      "url": "https://www.blognone.com/node/152274",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-11/image.png",
+      "publishedAt": "2026-11-29T12:55:09Z",
+      "content": "Microsoft Ignite 2026 Microsoft Perception Agentic AI ( Project Perception GA Perception)\r\nMicrosoft Perception Agent Microsoft Defender\r\n Agent 3 \r\n<ul><li>Red team </li><li>Blue team </li><li>Green… [+109 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "LogicBlock 2 | Visual Script by Fullscreen Studios",
+      "description": "Reusable Visual Script instruction and condition lists, run from anywhere with typed parameters.Key Features<ul><li>Three reusable Block assets: Instruction Block, Condition Block and LogicBlock</li><li>LogicBlock assets hold any number of named Instructions …",
+      "url": "https://assetstore.unity.com/packages/tools/visual-scripting/logicblock-2-visual-script-433692",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/d481639c-5e3c-4b61-b625-21f16600b4e1.jpg",
+      "publishedAt": "2026-11-29T08:23:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS announces the public preview of AWS IAM Credential Broker",
+      "description": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in ev…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP witho… [+1588 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Substack.com"
+      },
+      "author": "crephoto",
+      "title": "OpenAPI for Frontend Developers: Beyond Swagger",
+      "description": "Generating TypeScript types, building API clients, mocking endpoints, and dealing with imperfect backend contracts.",
+      "url": "https://jsdevspace.substack.com/p/openapi-for-frontend-developers-beyond",
+      "urlToImage": "https://substackcdn.com/image/fetch/$s_!0EDD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0be15216-5df7-4402-84e4-1ae1ee03793a_1400x933.jpeg",
+      "publishedAt": "2026-11-29T05:47:02Z",
+      "content": "Getting More Out of OpenAPI in Your Frontend Projects\r\nThere is a peculiar problem with TypeScript in frontend applications. We spend considerable time describing the shape of our data, even though t… [+29403 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Calyban.com"
+      },
+      "author": "nemesisLLC",
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "description": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the age…",
+      "url": "https://calyban.com/",
+      "urlToImage": "https://calyban.com/og.png",
+      "publishedAt": "2026-11-29T05:27:07Z",
+      "content": "Skills, MCP servers and plugins for Claude Code, Codex, Cursor, Copilot and Gemini. One click to install, with a built-in safety check.\r\n212downloads so farCatalog refreshed every 6 hours"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "mk",
+      "title": "Google Workspace ปิดไม่ให้ Agent เรียก REST API ให้ใช้ MCP หรือ CLI แทน",
+      "description": "Google Workspace ปิดไม่ให้ Agent เรียก REST API ให้ใช้ MCP หรือ CLI แทน\n\n \n Body\r\n\n Google Workspace ปรับนโยบายใหม่สำหรับการเรียกใช้งานผ่าน API โดย agent\r\n\n<ul>\n<li>ปิดไม่ให้ agent เข้าถึง REST API แบบดั้งเดิม ในวันที่ 1 กุมภาพันธ์ 2027</li>\n<li>ให้ agent ย้า…",
+      "url": "https://www.blognone.com/node/152271",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-11/google-workspace-mcp.jpg",
+      "publishedAt": "2026-11-29T01:51:16Z",
+      "content": "Google Workspace API agent\r\n<ul><li> agent REST API 1 2027</li><li> agent MCP Server command line (CLI) raw data REST API</li></ul> Google Workspace REST API agent \r\n Google Workspace 3 REST API, MCP… [+175 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Maketecheasier.com"
+      },
+      "author": "Make Tech Easier Editorial",
+      "title": "cool_fox credits CGBJ for its GTA 6 PC runtime, had 1,110 stars and 503 forks on 29 November, and says it contains no copyrighted game code",
+      "description": "A GitHub API read at 08:04 SGT on 29 November showed 1,110 stars and 503 forks for DoubleGhosty/cool_fox, which credits CGBJ and says the repository contains no copyrighted game code, keys, assets, or executables.",
+      "url": "https://maketecheasier.com/cool-fox-github-cgbj-gta-6-pc-runtime/",
+      "urlToImage": "https://maketecheasier.com/wp-content/uploads/2026/11/cool-fox-github-cgbj-gta-6-pc-runtime-featured.jpg",
+      "publishedAt": "2026-11-29T00:15:25Z",
+      "content": "The GitHub project DoubleGhosty/cool_fox showed 1,110 stars and 503 forks when GitHub’s API was read at 08:04 SGT on 29 November 2026. Its README credits CGBJ for its runtime, and says the repository… [+3654 chars]"
+    }
+  ]
+}

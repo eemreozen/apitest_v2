@@ -1,0 +1,227 @@
+{
+  "status": "ok",
+  "totalResults": 17,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Ryan Stevens",
+      "title": "Shrinking platform teams swap million-alert days for root causes delivered in minutes",
+      "description": "Cloud estates are growing faster than the teams that run them, and the old bridge-call model of incident command is starting to break. AI site reliability engineering agents now aim to take the first seat in that room. Platform teams have long wired together …",
+      "url": "https://siliconangle.com/2026/12/02/incident-command-shifts-ai-agents-alert-floods-grow-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_7571-scaled.jpg",
+      "publishedAt": "2026-12-02T22:35:57Z",
+      "content": "Cloud estates are growing faster than the teams that run them, and the old bridge-call model of incident command is starting to break. AI site reliability engineering agents now aim to take the first… [+4373 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Jonathan Anthony",
+      "title": "AI is turning cloud recovery from a yearly drill into a routine",
+      "description": "Cloud application backup has long meant copying databases and files, but recent outages have shown that restored data doesn’t put a business back online. As artificial intelligence agents make cloud-native applications more sprawling, recovery is becoming a p…",
+      "url": "https://siliconangle.com/2026/12/02/cloud-application-backup-must-revive-apps-just-data-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_7758-scaled-e1796240347389.jpg",
+      "publishedAt": "2026-12-02T19:30:58Z",
+      "content": "Cloud application backup has long meant copying databases and files, but recent outages have shown that restored data doesn’t put a business back online. As artificial intelligence agents make cloud-… [+4099 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Adeline Chan",
+      "title": "AWS Ops Agent: The Next Evolution of AWS DevOps Agent",
+      "description": "Move from reactive to proactive operations  We’re seeing a fundamental shift in how teams operate production environments. AI is accelerating software delivery, while applications are becoming more complex and distributed across AWS, multicloud, and on-premis…",
+      "url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png",
+      "publishedAt": "2026-12-02T17:21:31Z",
+      "content": "Move from reactive to proactive operations \r\nWere seeing a fundamental shift in how teams operate production environments. AI is accelerating software delivery, while applications are becoming more c… [+13271 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Ben Evans",
+      "title": "Datadog State of Java Report",
+      "description": "Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more accurate than self-reported data, and all…",
+      "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/",
+      "urlToImage": "http://assets.infoq.com/resources/en/infoQ-logo-big.jpg",
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem. In some ways, the report is similar to the New Relic reports that were previously publish… [+4954 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "description": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connect…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and appl… [+1760 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "description": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request ca…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "content": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them.… [+1393 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Emmanuel Paraskakis",
+      "title": "Podcast: APIs in the Age of AI: What Changes, What Remains, and What Comes Next?",
+      "description": "In this episode of InfoQ's Domain by Domain podcast, Shweta Vohra speaks with Emmanuel Paraskakis, an API product leader and contributor to Swagger, Apiary, Oracle's cloud-native API gateway, and the OpenAPI Initiative, about how AI agents are changing API de…",
+      "url": "https://www.infoq.com/podcasts/what-changes-remains-comes-next/",
+      "urlToImage": "https://res.infoq.com/podcasts/what-changes-remains-comes-next/en/card_header_image/twitterCard-1795788206367.jpg",
+      "publishedAt": "2026-12-02T09:00:00Z",
+      "content": "<ul><li>Established API design principles, including consistency, meaningful naming, standards compliance, and clear error handling, become increasingly important when APIs are consumed by AI agents.… [+39752 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clus…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserv… [+1844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Ops Agent integrates with Well-Architected optimization",
+      "description": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. \nIt prioritizes recommendations based on your business goals…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.\r… [+1035 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "description": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply sel…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Ta… [+1306 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+      "description": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. \nFinding the root cause is only part of incident response. You still need to act on i…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control.\r\nFinding the root cause i… [+564 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "description": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. \nFor networ…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, an… [+1567 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Ops Agent adds constellations for cross-team incident response",
+      "description": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and … [+839 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "VentureBeat"
+      },
+      "author": null,
+      "title": "Hybrid AI: Match Each Agent to the Right Cloud",
+      "description": "VB Intelligence 78% of enterprises running AI agents traced at least one confident but wrong answer to missing or inconsistent business context in the past six months. The fix isn't a better model — it's a better operational foundation. Carsten Thoma, Preside…",
+      "url": "https://venturebeat.com/video/hybrid-ai-match-each-agent-to-the-right-cloud",
+      "urlToImage": "https://images.ctfassets.net/jdtwqhzvc2n1/3JRaMef1CengkOGcpYISGK/022638d09014af2cb2ccc15746a2ad52/Carsten_laughing_01_48_2x.png?w=800&q=75",
+      "publishedAt": "2026-12-02T06:15:00Z",
+      "content": "The interview transcript below has been edited for length and clarity.\r\nRob Strechay: Our October VentureBeat Intelligence survey shows that there's a gap in what enterprises expect from what they're… [+23770 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tuicr.dev"
+      },
+      "author": "filipechagas",
+      "title": "tuicr — terminal UI for code review",
+      "description": "tuicr is a TUI for code review with vim keybindings. Scroll a GitHub-style diff, leave line-level comments, then push a real review to GitHub, GitLab, Bitbucket, or Azure DevOps — or copy structured markdown for your coding agent.",
+      "url": "https://tuicr.dev/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T05:47:02Z",
+      "content": "GitHub-style diff\r\nEvery changed file in one continuous scroll.\r\nVim, all the way down\r\nModal navigation, visual selection, gG jumps, search with /, jump to line N with {N}G. If your fingers know vim… [+776 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "末永 真理",
+      "title": "エンドポイント オブザーバビリティに関するシスコ IT の戦略：Splunk Observability Cloud におけるテレメトリサイズの適正化",
+      "description": "テレメトリは、収集すればするほど良いわけではありません。シスコITは、Splunk Observability Cloudを活用し、エンドポイントテレメトリのデータ容量を75%削減しつつ、トラブルシューティングの迅速化を実現しました。すべてのデータを収集するのではなく、真に実用的なシグナルを見極める『ライトサイジング（適正化）』戦略の全貌と、持続可能なデジタルレジリエンスを実現するための教訓を解説します。\nThe post エンドポイント オブザーバビリティに関するシスコ IT の戦略：Splunk Observ…",
+      "url": "https://gblogs.cisco.com/jp/2026/12/cisco-its-endpoint-observability-strategy-right-sized-telemetry-for-splunk-observability-cloud/",
+      "urlToImage": "https://storage.googleapis.com/gblogs-bucket/sites/2/IL20261028151935-Remote-GettyPA-Unlimited-968890648-600x400-bf06395-1-720x240-1-460x230.jpg",
+      "publishedAt": "2026-12-02T01:30:17Z",
+      "content": "Cisco Japan Blog / Cisco on Cisco / IT Splunk Observability Cloud \r\nAaron NelsonTechnical Systems Architect, Enterprise AI Platforms and Infrastructure Alec ChamberlainTechnical Marketing Engineer, L… [+646 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "Tarek Ziade",
+      "title": "Tarek Ziadé: HF: Year One",
+      "description": "I joined Hugging Face last January after two years of building AI in Firefox\nat Mozilla. Moving from a browser vendor to the company that fights for OSS for AI\nwas quite exciting. This is a recap post of (almost) year one at Hugging Face.\n\nAI coding as a tool…",
+      "url": "https://tarekziade.github.io/2026/12/02/hf-year-one/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "2026-12-02\r\nI joined Hugging Face last January after two years of building AI in Firefox\r\nat Mozilla. Moving from a browser vendor to the company that fights for OSS for AI\r\nwas quite exciting. This … [+11646 chars]"
+    }
+  ]
+}

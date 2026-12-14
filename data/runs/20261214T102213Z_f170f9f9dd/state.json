@@ -1,0 +1,1026 @@
+{
+  "38c3c0b05a936a6a08638852b341c8daf3989023a79f79b828c9ea22cab171cc": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "42de797a6ffa2f1f9b992fb673e433ff9a9a69b20460716e9c7b33ef270ca4ec",
+        "sha256": "a13a2925028682f2463f5ee62077a96e3e73137ce6e232ec961c9c784cd2c40c",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-11-29/page_1.json"
+      }
+    },
+    "total": 337,
+    "available": 337,
+    "page_count": 4,
+    "selected_page": 1,
+    "sampled": 100,
+    "reason": null
+  },
+  "122503fa6705e6f8ba98cc8ce8d07cda885a7a6623965095aff99b1205e20357": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "218285c142c7d68c3da72030e1680e3281a71d4d376ae4d39f3aab310d1c91a6",
+        "sha256": "76f1a1ae331147c08c37854dc70342285c63fd35c9dab0192d4bc768f92d0ad7",
+        "count": 3,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-11-29/page_1.json"
+      }
+    },
+    "total": 3,
+    "available": 3,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 3,
+    "reason": null
+  },
+  "b1704603ebb35490fff688f8531817a79e6a491639a8410815d2b2169795e7a8": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "6e089f4cc79edfc2e8dc212f15a15f2ac237b08e834d9ba14873db813a6e83fa",
+        "sha256": "13ddf62b06b968a8a6884ea1963a89840274b39f448b27e418226b06cbe266f5",
+        "count": 8,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-11-29/page_1.json"
+      }
+    },
+    "total": 8,
+    "available": 8,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 8,
+    "reason": null
+  },
+  "76cda8d0bcc90e0ff87d8c4a7065393e60aa15c727c09911b51b88ee3789174b": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "973011370294289d675abf90e6d5a64c45f40cc8b8109e4e2523f84e8b73d9bb",
+        "sha256": "f6d350249c6c2b46b7fac96e70d4fa2c16ee4d5bd357b64211dc9b2dbee72218",
+        "count": 1,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-11-29/page_1.json"
+      }
+    },
+    "total": 1,
+    "available": 1,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 1,
+    "reason": null
+  },
+  "9b7bf367b35947a9997c9a81efa30e7ad1430f2e43671b9b76871fb84e276158": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "8816a52652ceb12997812e271645d7d9b46c1eccc0cd415988ba2d800baef39e",
+        "sha256": "ac1a628c2b1506f2207f6ebbbd199bbb7c2264962d2de77d6d54ec5aa26c8fa5",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-11-30/page_1.json"
+      },
+      "3": {
+        "request_id": "705931462a754876a4729b5c1e47084ee97d780272ca38eff617bd4efc2c2488",
+        "sha256": "0f93cca356c553bed07eb9da002cc8d9c3cb6442034278527b85943a17f14bac",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-11-30/page_3.json"
+      }
+    },
+    "total": 562,
+    "available": 562,
+    "page_count": 6,
+    "selected_page": 3,
+    "sampled": 100,
+    "reason": null
+  },
+  "ef02062ab011d1dc8c14e59e5340052b3113401c92ca648df3ad7d7d69bb2460": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "980e87319bcb8d20f85894190f408edc3699d6c9a00e7b0e471aaf40e7b6540a",
+        "sha256": "3fb50598537a4228df0eb416fbb8e9e53e30be89247c285b40808f45ad9971bd",
+        "count": 6,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-11-30/page_1.json"
+      }
+    },
+    "total": 6,
+    "available": 6,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 6,
+    "reason": null
+  },
+  "9e594c57e7be725f5cb89655ef248af1a120f0745d3eb7bfe2b916516e72a663": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "7fb396f398eb118643b7d66155f3b071e037a49e2289a505e0acfbb26727bd5d",
+        "sha256": "2e99dde209cdcfea4bf9ca0d31ba806c3489aaccfa3e0a87cb2e2b51254f7dc0",
+        "count": 17,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-11-30/page_1.json"
+      }
+    },
+    "total": 17,
+    "available": 17,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 17,
+    "reason": null
+  },
+  "ce6fd78dfb758b0b390820926c9cf6148d6f856e109c98a74741b3db604c870f": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "628d6346b1dbabcc4385295f2b195214a4b7fb30bbe6a6fb33289d9ea3c0f1f6",
+        "sha256": "44a715d2fe3de34c3eb260f90a6af03942fabe5a4071278f966b37889e87015a",
+        "count": 1,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-11-30/page_1.json"
+      }
+    },
+    "total": 1,
+    "available": 1,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 1,
+    "reason": null
+  },
+  "2b9b2a77d938e632b31ab67c3692fe746686d1d7a7adb8b1e351cef939b12c51": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "31905d52e5e8c3b0ebc061a65354e02acd9bb2b8e96c166a9c19480f3d7b4fab",
+        "sha256": "2e8c65cc73ce53d4aac5fd7b06d05f9f8ac08fae5788ba17a188c9579d3a340b",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-01/page_1.json"
+      },
+      "2": {
+        "request_id": "c12cbd7c027024d8ae6cc153ceece10d4b54609966c301a0f440f36e40defb17",
+        "sha256": "db7a394e7f1b95fbcac8a3e3eed2aaad98bd08b28af12b6cbb5e6d3b8ad29f4e",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-01/page_2.json"
+      }
+    },
+    "total": 255,
+    "available": 255,
+    "page_count": 3,
+    "selected_page": 2,
+    "sampled": 100,
+    "reason": null
+  },
+  "cec328526141647307f6002b596befe8d03ec7197b4603bb3885283806db5e84": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "31a2eb6f9100d5147e318b69e413b6c4cba31abe36788f4d93ec654342ae7f04",
+        "sha256": "d2028661986cd59fb6cd7dcd2ba1063064dd13c31a890fc2eda91ecb65587279",
+        "count": 1,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-01/page_1.json"
+      }
+    },
+    "total": 1,
+    "available": 1,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 1,
+    "reason": null
+  },
+  "ff36bde5029a3ca7f28bbf3faae66ee19b9b0d7217e329871a6c1607b15b0948": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "8da7075430db27850a932ca1b41587df907e7d3ba305d03f19a0e64087f0d6de",
+        "sha256": "a39eb2c5fd434c785c4237544b1d21f0e2f407428ef0e3bc3073843735d7e3f2",
+        "count": 3,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-01/page_1.json"
+      }
+    },
+    "total": 3,
+    "available": 3,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 3,
+    "reason": null
+  },
+  "875b346867af4893e7e446a523d4509e870ce2d46d6c3f504420cea49c865d04": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "6deabdc28b5e6e3aed1739434a0c1045b58d8952fe5b00c9f004217c59c163ad",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-01/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "c4c430066231ddd582ac364ad98c1ebd3409650f055c1819985557818aa149a3": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "cb5f987b87ec0afbdddd74b56ae8ce62a5e32b0921df4ceb767211d75b2ce8b7",
+        "sha256": "0a3e75cd3e5bc37167ffe26726bd0f8e6d6eb290e5734ecc1c097d03f35f7290",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-02/page_1.json"
+      },
+      "4": {
+        "request_id": "12d0db69f2a345f84b41b2bb2c85385cc6cd9e0d3b00db61de784bac3b6eba5b",
+        "sha256": "bdf1ed580dfb5250daf4256b4268f73ff7b74fbabe14450cf269cfd5c36df229",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-02/page_4.json"
+      }
+    },
+    "total": 578,
+    "available": 578,
+    "page_count": 6,
+    "selected_page": 4,
+    "sampled": 100,
+    "reason": null
+  },
+  "233cf89a6f699d1704856765278ad70675903abaf462c3d41236a75f436df3ce": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "d592b35db16aa998662941840429e8f2f3341e42b737716d830fb9d25b44a342",
+        "sha256": "fb7d5d253dc6c7ea9efebf53c87ce5fb48383724e7b9c45b467fdb715aaa62f0",
+        "count": 6,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-02/page_1.json"
+      }
+    },
+    "total": 6,
+    "available": 6,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 6,
+    "reason": null
+  },
+  "0b38a0f3352a6727ad27ad3ea80b34e3bba8723eae2814e2cffe65aa1d030ee0": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "e62b2a21d6b06e82f9ea255e29ca64faff2cc92503bc7001f448317650178062",
+        "sha256": "5d8a0b51d3e21f7bb5f283e627c8f10e4cb58c589a45147db6cfe03523a5ffe4",
+        "count": 13,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-02/page_1.json"
+      }
+    },
+    "total": 13,
+    "available": 13,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 13,
+    "reason": null
+  },
+  "9401ef30c2935e2a97e8a0a9ac46f0556d33c95a5b8bed90781e53026b2c922d": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "dcb0ff953e1a1d6cc874eaa6db70a1052a7423ca4d2d5adb8c794536f15dbbd6",
+        "sha256": "b82c38709ef048a059c96ab7c5ebe6c4a3c532b861a619217b86978e08c7eca3",
+        "count": 1,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-02/page_1.json"
+      }
+    },
+    "total": 1,
+    "available": 1,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 1,
+    "reason": null
+  },
+  "aaef62e63b46e8c0851c8be8620b1124c24e92b4a772653d9fab67278e009160": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "6d96d9d771ed8d1007affe33f1517479e427a2b9a7949aec27b729710d326802",
+        "sha256": "1f7676ad52b5823ccb2cd7ce7ee5ed11345c94d8ebde8bbbb19acdc02e66eb9a",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-03/page_1.json"
+      },
+      "2": {
+        "request_id": "027ef3cc300f5c19a072c2e073b6fd6f4d64c875513a3879f4b0825b9d2b7005",
+        "sha256": "94b40eed36d98237bafc3128647ec9a3a487b32f7e4e3d17def145b299e0273a",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-03/page_2.json"
+      }
+    },
+    "total": 576,
+    "available": 576,
+    "page_count": 6,
+    "selected_page": 2,
+    "sampled": 100,
+    "reason": null
+  },
+  "a9d1ebab0370fc92b4f3a3e1a449d4aec5a8583c90fbd799c2bffabf105dc6a1": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "7d7dc1dfb7fc3759e6643b676b94886f6cb76be3827bbd53fbad98fdf0a9c31f",
+        "sha256": "9c0c81123843d6bc21c7839429994836ffe8bea2ca7653d7bb20714ddb5c4293",
+        "count": 1,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-03/page_1.json"
+      }
+    },
+    "total": 1,
+    "available": 1,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 1,
+    "reason": null
+  },
+  "68a63daabff590fc50160e52c99d50a6a4d5fbfc883a67d1bec0c864cf61a254": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "b85c6040c8a1e2e384fd66466bb1538e0377e7565c089a8f92462c318f8deb1c",
+        "sha256": "9e156fbbdbdd4310e110e0ff57cb9b21f042e5fb4ab88a18b9b42a2b6f4eab2a",
+        "count": 15,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-03/page_1.json"
+      }
+    },
+    "total": 15,
+    "available": 15,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 15,
+    "reason": null
+  },
+  "f67a6a4b7f05ce6fe443967850d159887a3c88be365070ed6455adb831af0325": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "3dd3e8db3e0d5bcadc26308d48f9c254fd0f6a661752dcf3fbb0f1f5dcc87233",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-03/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "cc741c249e515ba0c065851253c12ebfcbaca3957d4f85c8d0961e11e80a73a8": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "16a96815c08a6d589d349dc678cb93623181c2011d841be1982d291fe568184a",
+        "sha256": "9eb03b2f2f63d4f93a8718e42a707b5b886d9acb9d8d178013070dae8bc685d5",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-04/page_1.json"
+      },
+      "5": {
+        "request_id": "5ddfaaf760e0f7d8404af920ddc5360fc2675ac1407308b1f2a4b671cbbba3f1",
+        "sha256": "31d9b7a2c3797782224adacfdd351aea339827d2d274d0c222f68dc65dbda14c",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-04/page_5.json"
+      }
+    },
+    "total": 636,
+    "available": 636,
+    "page_count": 7,
+    "selected_page": 5,
+    "sampled": 100,
+    "reason": null
+  },
+  "b14e3616f8a5a9217721847686ce953693a90ae69b5a541f167348d6bb4f06e6": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "eb4740fc6eadf043d93dd0dd584199f7610cf4894fe0229fe4483f7939b9ac87",
+        "sha256": "fb0765574634313d9a701d916eaf5a14121487b388f1058c542836ff196be264",
+        "count": 4,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-04/page_1.json"
+      }
+    },
+    "total": 4,
+    "available": 4,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 4,
+    "reason": null
+  },
+  "0cbe9c1438a0059c055b09e32fe13202e4cd824c8103da5a1346809ba38ba096": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "ffa054d29b27595905f95076bf72c876a7e1cbab3465fed2a21181a0b01a58ba",
+        "sha256": "14fb3756b5fcc03c579bbe5e04624b1918abcbf5a157984896cc8f84ccbcf5a0",
+        "count": 12,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-04/page_1.json"
+      }
+    },
+    "total": 12,
+    "available": 12,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 12,
+    "reason": null
+  },
+  "e106b643a41c737dca15526ab4057ef8f29745353b4426a52df9d93bfbf5e7cc": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "b9a6fd888758972adb1943b6ad0812ece5b387bc0f834cda1e219962ccee0898",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-04/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "53345f89c468121c4b38424c49953661ad21232bc53f27ee123e80d8af196902": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "deaa6527f832eab0fc2938440d134872ce110c61c3ed5cd4a8d51eaaac935b76",
+        "sha256": "8d61dc5b902e099fb5ae3f275ea98f904c04f9903acd749e045dc2a8854d9be7",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-05/page_1.json"
+      }
+    },
+    "total": 434,
+    "available": 434,
+    "page_count": 5,
+    "selected_page": 1,
+    "sampled": 100,
+    "reason": null
+  },
+  "f2ad74d1f1c4109b015daf7f165a6ffcf36af0034dc6affd25ad4c77bc075d65": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "969ae1e1c211eea2ee9949f638289705453cb5ca35541435338851eee30f8da0",
+        "sha256": "825fd072a0317cfc9131e9f60ea9c680d43e8545668779245c80f45b4ac25585",
+        "count": 2,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-05/page_1.json"
+      }
+    },
+    "total": 2,
+    "available": 2,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 2,
+    "reason": null
+  },
+  "d9abd2eb2b59c138ff6634c3a43da6b31f1df67407766eef530efd9d90c4fb4c": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "d27203cd75484e6687a6594dfed2df27a45cdf2130c7e1d35604b697ffa371c2",
+        "sha256": "c6994e440a44d292ad6f67a847a6a7a1ce948fe444a9ebd65c16ddbf354cc03b",
+        "count": 11,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-05/page_1.json"
+      }
+    },
+    "total": 11,
+    "available": 11,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 11,
+    "reason": null
+  },
+  "e4aaf47a4947f1181280730afd1a3fddff5885b48b66647dacc207ac61066681": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "3e4351d55d92f8e857d470fc5c744cb58f4db9e62d34900a22aa17fb23860dc2",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-05/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "e200be5e5b329ce76b696e57141e2067ffc7cd4e1abb5dab910e917058cbed4f": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "0de46ec2d5e9b1b5dda3a7b7ed118903cddc9afe2de3ceb26831e7490963e0ff",
+        "sha256": "ff2b52a323c017046fa44d81d2b885c680aa491c91de4c49451381355ae488e6",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-06/page_1.json"
+      },
+      "3": {
+        "request_id": "cf79f005adab16e8080ce9a05339e545b2c735acc2ddd79fce44c1d50e1b6303",
+        "sha256": "d7f0340d0f23a5586788e77e2b76298bdb02ab94272a0f391650285a2205b870",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-06/page_3.json"
+      }
+    },
+    "total": 461,
+    "available": 461,
+    "page_count": 5,
+    "selected_page": 3,
+    "sampled": 100,
+    "reason": null
+  },
+  "547298b6d42e06afac523db6cc1324e3b8e8b9094c2e93efe8b679582a925bc6": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "9449809db429c7baa206d980966362845c989ad9917897e818cd62f7f84d343c",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-06/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "bc67dac7512b3cec28466bcc8dc390db134b3d1ff4011cc7b282199b63e4fa7b": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "7d3c25fdb478fb1d4ff36a3ac82af05b47f2176945de42f849a77f6bd028130e",
+        "sha256": "5b52a5cf763c1cc8eddbb305199f2f5428e7bcabeda5949f545323b6e2227600",
+        "count": 6,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-06/page_1.json"
+      }
+    },
+    "total": 6,
+    "available": 6,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 6,
+    "reason": null
+  },
+  "39e0f24981345c222e5ec3f1d1fffc5b2e7475840b9f9104cf7b202f8106f52c": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "26b4f457e2898624deb97697ef30ffe0b97261497f5261224ec9b93142218d58",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-06/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "ba28f1e5568425b686dc64ca04a41bb1922a7edb162066f1786936f4f55a8593": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "d94321dfdaf765ad4548122525bd6ec635330796f7b96f7067602dc854ab4bd7",
+        "sha256": "5ad4dfc3047adb69e0407a83e83bddd49965b3452e7591beaf5a8e21147c9914",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-07/page_1.json"
+      },
+      "2": {
+        "request_id": "d1f7071584bd57c65b8f4acf2ac84b719cdf158bc5d8bddf715114a48df35bcd",
+        "sha256": "681dbb4c6604931684e158e712149cc1d444280e1434d90caa9bd0dfec46ca6e",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-07/page_2.json"
+      }
+    },
+    "total": 648,
+    "available": 648,
+    "page_count": 7,
+    "selected_page": 2,
+    "sampled": 100,
+    "reason": null
+  },
+  "e75eb9bb617992ac4d8327d7775099a4134cee47a8ad0a983f5703b0e6cb0b59": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "ecf91e361ed1ca34f41dd5b03735f3a209530d5a41f03b445b32df371b2b0952",
+        "sha256": "c39d29d163c12aa7882d0bcd53e41c05027374e92e6d6e7c14a9f3b85f5a09b5",
+        "count": 2,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-07/page_1.json"
+      }
+    },
+    "total": 2,
+    "available": 2,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 2,
+    "reason": null
+  },
+  "1659436278732bac2135221b2393fc08a7fd0292073d11a1d464e9ef38c898e7": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "334adc5432cbb169d54f7bf001dca7a7f91661f06b1f79e3e6492a09e97eff57",
+        "sha256": "5b08de5e6f808a460f236d347555b78e8bbd8a67d0dcdf12e1f5856137898c1d",
+        "count": 14,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-07/page_1.json"
+      }
+    },
+    "total": 14,
+    "available": 14,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 14,
+    "reason": null
+  },
+  "8d44dd10a03a1675412fcef1be25bc9ae29dd1ff4bb9b1d8021101f18c42c573": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "faf7fb082b7afe759ac1bbe09a47eb73a5e0fb1251f8fa802c8ff399c40aaf41",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-07/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "18927305c49bf1748e9aa8b72357248f4ec531b1b1e835bad8e5e1e8c090f176": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "53039ce2bd694759500e8cac5d7fd3527378cafb68adeffa28d4c9e333a5b91a",
+        "sha256": "16a8cd387cdfa0332b972c64915d425937b600e1546b3cb43ff2bcd16a272f88",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-08/page_1.json"
+      },
+      "7": {
+        "request_id": "d4e55fe4a585b2ba6cc8c62b8f827d0b8cad298b81d1346b346b8e8f61e13777",
+        "sha256": "236eb020e03396c90132b057bd42845997ce2fa2d619f15a4eeeacd1f19a2232",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-08/page_7.json"
+      }
+    },
+    "total": 929,
+    "available": 929,
+    "page_count": 10,
+    "selected_page": 7,
+    "sampled": 100,
+    "reason": null
+  },
+  "f40e6a94b84f2097f9665f5da7b3dc73599c26408c47303006cae0ad2734fa79": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "a006c75d59b535abf1cef18c6c428937fb420d24d6e21aa3056ed6a6321886fa",
+        "sha256": "65ca82bc0b980d985e1a933532e764ee8160caf012de7631ec1eb7a525667edd",
+        "count": 2,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-08/page_1.json"
+      }
+    },
+    "total": 2,
+    "available": 2,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 2,
+    "reason": null
+  },
+  "ca59a469ef3b3eeba7442ec03eb3edc8cdebf9698940910b85474323206378ae": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "620c46c944408629b0bb69f27db8ec42c95e2bf37006835bf2c36be451182636",
+        "sha256": "c5acfd2bfbb267e70e5359683eee461bc7583779c662c6d04529bae728770fbf",
+        "count": 13,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-08/page_1.json"
+      }
+    },
+    "total": 13,
+    "available": 13,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 13,
+    "reason": null
+  },
+  "3b960ac82dfc0c4dd66028aab3113c17df83802e78a1dfefb8a9699c945558cc": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "a67c3dae2787201b10911f885e93ffb7987e7d2f5a0943433cf3be617dd455ac",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-08/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "42eb25c4ce090a4b22ef335cc53e1d0b423e1af22eff621842d612de0f325513": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "004f0798c0e1a010b3b051097eff2f36d8b7bcaa39098b48eae2bc5d84e835ae",
+        "sha256": "e1c67b04cc0760a8247838ad25b0e352aa005a7d347bbab59ccbeba251287a6e",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-09/page_1.json"
+      },
+      "6": {
+        "request_id": "a4126565c2d6ca1bf1283dce43b3dbba1e7d99e501e113d4db8f43b90d0fb5e4",
+        "sha256": "2077f7c5040c2e861c6ff34612033e8b98cc85c0a4742f3b09ddbf828c87c55c",
+        "count": 41,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-09/page_6.json"
+      }
+    },
+    "total": 541,
+    "available": 541,
+    "page_count": 6,
+    "selected_page": 6,
+    "sampled": 41,
+    "reason": null
+  },
+  "e3d3889f0d9fcaceb10262d3c39ebe781953ab682383b815f434d76108054292": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "f71d3c9f606453a842f04709765831e0554a6daeb79b0a90ca90b3fdee88adfd",
+        "sha256": "c7a0519e02ceabd3add55032f80a1e3fbb515241cf7bfb9ac20d32adb076b690",
+        "count": 5,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-09/page_1.json"
+      }
+    },
+    "total": 5,
+    "available": 5,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 5,
+    "reason": null
+  },
+  "c6fc09fdf91f3adcba3afca8d07c85de755e7686952967152fe5ace1ae4f480b": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "07f02bcaa8ec8656c64149f55e1b0423502ccc07265f942879fef9d4d86f7ad5",
+        "sha256": "934ae73def57166ed8929591216c6cdb97aba128ac31e0f586f5460f68396b4e",
+        "count": 17,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-09/page_1.json"
+      }
+    },
+    "total": 17,
+    "available": 17,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 17,
+    "reason": null
+  },
+  "b31af25c7b7a88b6e454f278ab932ecd7bed1936afdc58e94d7c13236e31d2c7": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "7debe63d187206820ce43b14ca45fc833b2a017bf859df0995729188fd4ef4cb",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-09/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "f4fb9ecb530ed590db5fb4f3d718c9bd0338a9c470bebe669ba175e1cf5f749c": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "733ca7e74c2848c25f79712e23f3b019342cb3eb8741b99163f6e5838741acf4",
+        "sha256": "1d87fb7b41e858c0528fe6939ad33306127ba704c3d262ea215f10ef9007b9ec",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-10/page_1.json"
+      },
+      "2": {
+        "request_id": "9a795e1eccfc4698878b27108960e9afd98a76caaba5801136a104e5487205e7",
+        "sha256": "ab62aedfebfb7025cb50a745df89d9c110aab0c2e17fa28c4e82a75c553a9e5b",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-10/page_2.json"
+      }
+    },
+    "total": 559,
+    "available": 559,
+    "page_count": 6,
+    "selected_page": 2,
+    "sampled": 100,
+    "reason": null
+  },
+  "415536740e5e02d85adf54e38bce3dcfe8f16a0df5694b31b1a7d61167650af1": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "732780e3a797ad8c365bb601dad53e68a87bd9d5c48f221b411253eb7a2e4b79",
+        "sha256": "ed8103b723b7bec1dfa327efb7638bf51874bfc2c117115645a2f70a52424b59",
+        "count": 1,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-10/page_1.json"
+      }
+    },
+    "total": 1,
+    "available": 1,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 1,
+    "reason": null
+  },
+  "704542309cd3ff046a89214fdede472cf378ade9b8da593be4b9a88d06a5e04a": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "2ee6959873ea76ad62d452df3b7a669925193f9a7b14f0b5f90f1c6a56c48cce",
+        "sha256": "d8469647225e6ed7d9099c14a302204ea86893cff261d232d2e441610755aebd",
+        "count": 19,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-10/page_1.json"
+      }
+    },
+    "total": 19,
+    "available": 19,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 19,
+    "reason": null
+  },
+  "d4e2c8df0892f7f9e561f5106dc55b37d258aedf93ab042f465c8b789deb5f89": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "de862b3ce94303ca543538a35b96f0f5190e30cee3ae402e55d72e1a7b6ffec6",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-10/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  },
+  "912612f8271d60984b53f834ca578c36966747874fc66f6527ec7e8251c1b3c9": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "a1cbcadf9e3a78d757c557416f2b9136e7deab4e69c3ba1ebcd84a4c8b4f010d",
+        "sha256": "f79036d0c3d676d6eca7e27348e4412904b6c88e1cef3cddd01af8baae45ee1b",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-11/page_1.json"
+      },
+      "4": {
+        "request_id": "405eab7bc42245b4b5a3baa8b02ab354ee75e6be356b739198a8c2752404ef6a",
+        "sha256": "c71a5a755a5b852fc7f28cdd0d53199a9f7fa5e75cfdc2b7c26fc287fc78ae54",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-11/page_4.json"
+      }
+    },
+    "total": 583,
+    "available": 583,
+    "page_count": 6,
+    "selected_page": 4,
+    "sampled": 100,
+    "reason": null
+  },
+  "79835a003f92537418cd7995d2fc0c0fd9c50592a25c2b9da35552bc3912fc18": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "9ee64642e7adad8ce53413030a166f349d2afed201b28c3dbb03c6aefb04352a",
+        "sha256": "16ff32a2cf211d67568721b89f5a19d5d36e66d1672a2f34e007477409856f32",
+        "count": 3,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-11/page_1.json"
+      }
+    },
+    "total": 3,
+    "available": 3,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 3,
+    "reason": null
+  },
+  "da9729e6226032fd937fd5eda84975d3c4eac021299ef489e6ddbe299e8e89bb": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "97756c6603dae5299b4afb3c9d4c9237f1d813c5500b2193c3ace273af49e04a",
+        "sha256": "787d1397577604df0e9e58f6b95cf148866c7bcd8e49e0daaca26c50025b0bef",
+        "count": 8,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-11/page_1.json"
+      }
+    },
+    "total": 8,
+    "available": 8,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 8,
+    "reason": null
+  },
+  "7439abb9e7b3d3d9f8e13d77e5d32fb6461970e6087fbccd3996d953fd81d6f4": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "8e049e15d4e64a2ad8268874d4dc0fc3007f8ef0f64d7ba9958da8e7c395cab7",
+        "sha256": "efd88e52ed4c316a5b9e7f2eb34835ecbe37baff4a69c637dc8c45aaac4c64fa",
+        "count": 1,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-11/page_1.json"
+      }
+    },
+    "total": 1,
+    "available": 1,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 1,
+    "reason": null
+  },
+  "638aba1910b1543069cc7ce63c4eaaa2284718c865107f608c93b9fadc513fac": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "edf2bc14e05fbcd26f5db89c1ca7f3149711c9f73408e564dc8249ea35723845",
+        "sha256": "4a4a08dcadf0520413f0c1a5c80b2b1ce10e3cb5fa9cb52d14c621debe70138e",
+        "count": 100,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-12/page_1.json"
+      },
+      "4": {
+        "request_id": "7d0174ab232a0f486a8cf41d43bb903cd9534055c1a303a3db6646749361a08f",
+        "sha256": "ea4f1c219273bd311860819540ed84a407ca717e32c99bce45181353544eed67",
+        "count": 75,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/All/2026-12-12/page_4.json"
+      }
+    },
+    "total": 375,
+    "available": 375,
+    "page_count": 4,
+    "selected_page": 4,
+    "sampled": 75,
+    "reason": null
+  },
+  "e00c29707431a4a01dfe54734530a3d2163cf0c610d6aea3eb6040726abcef17": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "7e60d36c8b69e2dce37908cb242ad5b0a1a342d75477133e6cce27c50e9fced2",
+        "sha256": "4338a221db1af5b084135dd835c319058f76965b173432b5adce64ee5a7a0871",
+        "count": 1,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Technology/2026-12-12/page_1.json"
+      }
+    },
+    "total": 1,
+    "available": 1,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 1,
+    "reason": null
+  },
+  "9d04c0fcbbf75f316db86176a9985c5fa19772116adadb680adec182374fe22f": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "6570664b1bcf89263b3ca3d268a5113fec7f131f9f32517a422ee24d8eb4f081",
+        "sha256": "81263c2258d35bcd89bad68e1d73813008f0b9592b17ee9e28020e4c4bbf088d",
+        "count": 6,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 1/2026-12-12/page_1.json"
+      }
+    },
+    "total": 6,
+    "available": 6,
+    "page_count": 1,
+    "selected_page": 1,
+    "sampled": 6,
+    "reason": null
+  },
+  "d95d4d0332a631046465a900e5e78847249ec60fd53a31f47e2570a34898cab6": {
+    "status": "done",
+    "pages": {
+      "1": {
+        "request_id": "12f7986d01e24e9e29e15ee1a1c4b8f12923b807169f81f16866535f8c8ae02c",
+        "sha256": "db1f1cf9dc2df5b7049861ffae25eb81efadd3025f01f52519ed20abe805a679",
+        "count": 0,
+        "raw_file": "raw/20261214T102213Z_f170f9f9dd/mediastack/Sources+News 2/2026-12-12/page_1.json"
+      }
+    },
+    "total": 0,
+    "available": 0,
+    "page_count": 0,
+    "selected_page": null,
+    "sampled": 0,
+    "reason": null
+  }
+}

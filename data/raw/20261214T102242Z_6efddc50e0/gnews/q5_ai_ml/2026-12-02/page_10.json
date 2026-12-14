@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 120,
+  "articles": [
+    {
+      "id": "2e912de144937440a87339394823afdc",
+      "title": "Sber Presents New Family of AI Robots at AI Journey: Green 2.0, Yuni and Courier Robot",
+      "description": "Moscow [Russia], December 2: At the international AI Journey conference, Sber unveiled a new lineup of robots: the anthropomorphic robot Green 2.0, Yuni the athletic robot, and a delivery robot. All three platforms are based off Sber’s proprietary neural network model, GreenVLA 2.0, and showcase different facets of physical artificial intelligence: performing complex object manipulation, controlling body movement, and executing practical tasks in urban environments.",
+      "content": "BusinessWire India\nMoscow [Russia], December 2: At the international AI Journey conference, Sber unveiled a new lineup of robots: the anthropomorphic robot Green 2.0, Yuni the athletic robot, and a delivery robot. All three platforms are based off Sb... [1857 chars]",
+      "url": "https://www.aninews.in/news/business/sber-presents-new-family-of-ai-robots-at-ai-journey-green-20-yuni-and-courier-robot20261202140523/",
+      "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261202083502-thumbnail-320x180-70.jpg",
+      "publishedAt": "2026-12-02T08:35:23Z",
+      "lang": "en",
+      "source": {
+        "id": "f282f77e41f55d72f00fefcaccc92954",
+        "name": "ANI (Asian News International)",
+        "url": "https://www.aninews.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9a9c822725299d624aad6f4348c30c28",
+      "title": "Who Was Philipp Weidmann? German AI Researcher Found Dead In Bhopal Home",
+      "description": "German AI researcher Philipp Emanuel Weidmann, 41, and creator of open-source LLM tool Heretic, was found dead inside his Bhopal home as police investigate a suspected suicide.",
+      "content": "Philipp Emanuel Weidmann, a 41-year-old German software developer and independent AI researcher, was found dead inside a locked room at his residence in Bhopal's Kolar area on Sunday night. Police suspect suicide and are investigating the circumstanc... [2899 chars]",
+      "url": "https://in.mashable.com/tech/116808/who-was-philipp-weidmann-german-ai-researcher-found-dead-in-bhopal-home",
+      "image": "https://sm.mashable.com/mashable_in/seo/default/z3wq-2026-12-02t133039740_s4vc.jpg",
+      "publishedAt": "2026-12-02T08:23:50Z",
+      "lang": "en",
+      "source": {
+        "id": "e894895ef041ab9c6cb7fe7223531f53",
+        "name": "Mashable India",
+        "url": "https://in.mashable.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "aa829633f6f112f35c02156aaae3af17",
+      "title": "Lightchain AI Targets Early 2027 for Mainnet Launch of AI Agents With Onchain .lcai Names",
+      "description": "Lightchain AI Targets Early 2027 for Mainnet Launch of AI Agents With Onchain .lcai Names",
+      "content": "The decentralized AI network sets out what it plans for 2027: its agent contracts on mainnet, the first .lcai names, a published outside review and stronger checks on AI answers, with every step rehearsed on its test network first.\nCHEYENNE, Wyo., De... [4724 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/lightchain-ai-targets-early-2027-for-mainnet-launch-of-ai-agents-with-onchain-lcai-names/2481810",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332902.jpg",
+      "publishedAt": "2026-12-02T08:02:39Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "6af3920dba784fb2569b0a04d73a870a",
+      "title": "Amazon launches Ergo, its first open-weight AI model built for coding and AI agents",
+      "description": "Amazon steps into the open-weight AI model space, introducing Ergo. The company promises to generate up to 2,200 tokens per second, putting speed at the centre of its pitch to businesses. With 1.1 trillion parameters and the ability to run on a company's own hardware, Amazon is taking a bigger swing at the AI model market.",
+      "content": "Amazon is making a bigger bet on AI by entering into the open-weight AI race. Called Ergo, the company's first internally developed open-weight AI model comes with 1.1 trillion parameters and is built to handle coding and complex tasks. The company s... [2345 chars]",
+      "url": "https://www.indiatoday.in/technology/news/story/amazon-launches-ergo-its-first-open-weight-ai-model-built-for-coding-and-ai-agents-3051939-2026-12-02",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/amazon-asks-engineers-to-assess-ais-value-as-companies-face-rising-token-costs-and-spending-280253961-16x9.png?VersionId=UXVNJnCvI0Bmz6JzMl6L10Bz1TFtfp6g",
+      "publishedAt": "2026-12-02T07:55:34Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "58bfd1d3b29e7993bff1d543cd06e2a4",
+      "title": "Sandisk: Long-Term Supply Deals Cushion The 2027 NAND Glut, HBF Adds Upside",
+      "description": "Sandisk Corporation is a Buy with a $225 price target, supported by AI inference demand and a differentiated HBF opportunity.",
+      "content": "Analyst’s Disclosure: I/we have a beneficial long position in the shares of DELL, CRWV, META, GOOG either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compen... [697 chars]",
+      "url": "https://seekingalpha.com/article/4973847-sandisk-long-term-supply-deals-cushion-the-2027-nand-glut-hbf-adds-upside",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2279951514/image_2279951514.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-02T07:55:06Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f243ad128c159f2dbf13cc679a6f09b6",
+      "title": "Could America’s AI backlash redirect capital flows towards India",
+      "description": "India is unlikely to replace the US in frontier-model training, but it can attract inference workloads, sovereign-cloud capacity, regional data storage and enterprise AI applications.",
+      "content": null,
+      "url": "https://www.cnbctv18.com/technology/the-us-ai-backlash-redirect-capital-flows-towards-india-views-20046037.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/10/cable-management-systems-2026-10-59844e6aef15ebf19ed682de9216ff64.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-02T07:46:29Z",
+      "lang": "en",
+      "source": {
+        "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "02ee8d09bceba152b24bd91b2995fcf1",
+      "title": "Amazon launches Ergo, an AI model claimed to best OpenAI and Anthropic: Know all about it",
+      "description": "Amazon recently unveiled Ergo, an innovative open-weight AI model designed to excel in coding and professional tasks. At their annual conference, the impressiveness of Ergo was showcased through various performance benchmarks, demonstrating its ability to independently handle lengthy tasks. Alongside this, Amazon introduced the Trainium3SR AI chip to boost AI inference. However, amidst these advancements, the company also announced layoffs impacting approximately 1,000 employees across multiple sectors.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/amazon-launches-ergo-an-ai-model-claimed-to-best-openai-and-anthropic-know-all-about-it/articleshow/136363810.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-45566,resizemode-75,msid-136363810/tech/artificial-intelligence/amazon-launches-ergo-an-ai-model-claimed-to-best-openai-and-anthropic-know-all-about-it.jpg",
+      "publishedAt": "2026-12-02T07:11:14Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2ef44a3d29c1bf52437e527322733b2c",
+      "title": "Matters.AI raises $12 million as it expands its data security business in North America",
+      "description": "Tanglin Venture Partners led the pre-Series A, bringing total funding to $18.25 million. Matters.AI helps enterprises protect sensitive data used by employees and AI agents",
+      "content": "Tanglin Venture Partners led the pre-Series A, bringing total funding to $18.25 million. Matters.AI helps enterprises protect sensitive data used by employees and AI agents\nSAN FRANCISCO, Dec. 02, 2026 (GLOBE NEWSWIRE) --\nMatters.AI, an enterprise da... [6037 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/mattersai-raises-12-million-as-it-expands-its-data-security-business-in-north-america/2481770",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332830.jpg",
+      "publishedAt": "2026-12-02T07:01:55Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "e098aafb5de26f271983797d2e336db4",
+      "title": "Building GenAI Apps and AI Agents? Intel Can Tell How to Do It On Your Laptop",
+      "description": "Intel will showcase how its platforms enable enterprise AI developers to build and run GenAI applications and AI agents locally.",
+      "content": "Intel is bringing GenAI development closer to the enterprise developer's desk, with AI PCs now capable of running large language models (LLMs), AI agents, and vision models locally.\nRunning AI workloads locally can help enterprises keep sensitive dat... [2060 chars]",
+      "url": "https://analyticsindiamag.com/ai-highlights/building-genai-apps-and-ai-agents-intel-can-tell-how-to-do-it-on-your-laptop",
+      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1796194488348-srid58.webp&v=2",
+      "publishedAt": "2026-12-02T06:58:45Z",
+      "lang": "en",
+      "source": {
+        "id": "628299239469ffa8b7dbb809aabbcc2e",
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ecd961838476955d8f6b10155d2b2d85",
+      "title": "From firewalls to AI agents, the basics still count",
+      "description": "The more work we give AI, the more important cybersecurity becomes. Think of what happens when you ask an AI assistant to help with your email.",
+      "content": "AI-generated image for representation\nThe more work we give AI, the more important cybersecurity becomes. Think of what happens when you ask an AI assistant to help with your email. To tell you which messages need your attention, it needs permission ... [5116 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/times-techies/from-firewalls-to-ai-agents-the-basics-still-count/articleshow/136362698.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136362849,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-02T06:45:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

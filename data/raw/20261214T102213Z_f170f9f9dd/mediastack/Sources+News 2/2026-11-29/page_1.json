@@ -1,0 +1,22 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 1,
+    "total": 1
+  },
+  "data": [
+    {
+      "author": "Simon Hill",
+      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+      "description": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
+      "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/",
+      "source": "Wired",
+      "image": "https://media.wired.com/photos/6b0787cf9b9296e3443e5e49/master/pass/The-Best-Black-Friday-Toy-Deals.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-11-29T13:10:28+00:00"
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "status": "ok",
+  "totalResults": 53,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "資金都去AI　陞醫生技延後IPO衝刺新品技術",
+      "description": "[NOWNEWS今日新聞]陞醫生技今（4）日舉辦「AI醫藥平台暨婦科醫材產品發佈會」，透過AI助攻，可讓確認藥物活性成分（API）時程縮短，並發布新產品、拓展東南亞市場。另，公開發行規劃，陞醫生技董事...",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7b45d8a0-7610-4cd4-be28-dd44137af8c1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T23:55:01Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Lucas Tamagna-Darr",
+      "title": "Assess your post-quantum readiness with Tenable One",
+      "description": "To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environ…",
+      "url": "https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/Assess%20your%20post-quantum%20readiness%20with%20Tenable%20One.png",
+      "publishedAt": "2026-12-03T23:27:00Z",
+      "content": "To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory … [+10258 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "catch",
+      "title": "drupal 11.5.0-rc1",
+      "description": "This is a release candidate for the next minor version (feature release) of Drupal 11. Release candidates are not supported for production sites, but they are intended for widespread testing in preparation for the upcoming stable release. More information on …",
+      "url": "https://www.drupal.org/project/drupal/releases/11.5.0-rc1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T21:00:40Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Balabolka Portable 2.15.0.924 (text-to-speech on demand) Released",
+      "description": "A new version of Balabolka Portable has been released. Balabolka is a Text-To-Speech (TTS) program that uses the Microsoft Speech API (SAPI) voices installed on the system to read text aloud or save it to an audio file. It's packaged in PortableApps.com Forma…",
+      "url": "https://portableapps.com/news/2026-12-03--balabolka-portable-2.15.0.924-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T20:02:38Z",
+      "content": "A new version of Balabolka Portable has been released. Balabolka is a Text-To-Speech (TTS) program that uses the Microsoft Speech API (SAPI) voices installed on the system to read text aloud or save … [+2030 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kelly Knight",
+      "title": "Supabase rebuilds its backend for agent-native governance",
+      "description": "AI agents and nontechnical employees are now building software, and the backends behind that software are struggling to keep up. At Supabase Inc., creating a database now happens at machine speed, which makes agent-native governance a security priority. Emplo…",
+      "url": "https://siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Kris-Talajic-head-of-sales-AMER-of-Supabase-Inc.-and-Harold-Gimenez-vice-president-of-product-and-technology-of-Supabase-AWS-re-Invent-2026.jpg",
+      "publishedAt": "2026-12-03T18:41:31Z",
+      "content": "AI agents and nontechnical employees are now building software, and the backends behind that software are struggling to keep up. At Supabase Inc., creating a database now happens at machine speed, wh… [+4365 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "slpdev",
+      "title": "Show HN: Running a 27B LLM with 176K context on a single RTX 4090",
+      "description": "Native CUDA 13.4 LLM inference for RTX 4090 (SM89): Inkling 2, Qwen, Bonsai, DFlash2, DSpark, MTP, quantized models, OpenAI-compatible API and portable Windows binaries. - spk-c/ninfer-all-rtx4090",
+      "url": "https://github.com/spk-c/ninfer-all-rtx4090",
+      "urlToImage": "https://repository-images.githubusercontent.com/1427411982/4bff30ad-9ccb-4056-bc20-5745ececf7f7",
+      "publishedAt": "2026-12-03T18:37:34Z",
+      "content": "Run local large language models on NVIDIA GeForce RTX 4090 (24 GB) with native Ada Lovelace SM89 CUDA kernels, a portable Windows build, and OpenAI-compatible serving. An independently maintained C++… [+72579 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blog.google"
+      },
+      "author": "Trey NguyenProduct ManagerGemini API, Daniel KymeProduct ManagerGoogle Cloud",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+      "urlToImage": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+      "publishedAt": "2026-12-03T18:00:00Z",
+      "content": "Tool updates stay in effect until a later system_input changes them. When a single step includes both fields, the API processes removed_tools before added_tools, letting you replace a tool definition… [+1885 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blog.google"
+      },
+      "author": "Trey NguyenProduct ManagerGemini API, Daniel KymeProduct ManagerGoogle Cloud",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "urlToImage": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+      "publishedAt": "2026-12-03T18:00:00Z",
+      "content": "Tool updates stay in effect until a later system_input changes them. When a single step includes both fields, the API processes removed_tools before added_tools, letting you replace a tool definition… [+1885 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "dj1999",
+      "title": "Damopen Short Api",
+      "description": "DAMopen Short API lets a portal or application use the short videos stored on a separate Drupal DAM server. Editors can browse the DAM from the portal, add a video by URL, and update its title or cover. The portal can later refresh the\nvideo's details from th…",
+      "url": "https://www.drupal.org/project/damopen_short_api",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:42:41Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "paraeliminar",
+      "title": "KeyError: 'supportedGenerationMethods' when generating cover with Google AI",
+      "description": "Hi,\n\nI am getting the following error in Calibre 9.19.0 when trying to generate a book cover using Google AI:\n\n\nCode:\n---------\ncalibre, version 9.19.0\nERROR: Generación de portadas fallida: Fallo al generar la portada: supportedGenerationMethods\n\nTraceback (…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=b0b25882810ad2125ed2491ac805c3b5&p=4626444#post4626444",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:35:42Z",
+      "content": "Hi,I am getting the following error in Calibre 9.19.0 when trying to generate a book cover using Google AI:\r\ncalibre, version 9.19.0\r\nERROR: Generación de portadas fallida: Fallo al generar la portad… [+755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sulat.com"
+      },
+      "author": "JP Caparas",
+      "title": "A hands-on guide to Laravel Rust",
+      "description": "Laravel Rust is in beta. I built an app from its skeleton, had Codex add a notes API, and benchmarked it against Laravel PHP on the same machine.",
+      "url": "https://news.sulat.com/2026/12/02/laravel-rust-guide/",
+      "urlToImage": "https://news.sulat.com/sulat-og/14365.png/?v=1796199923",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Laravel Rust, the first beta of Laravel for Rust, is out, and Taylor Otwell calls it Laravel reimagined in Rust. I built an app from its skeleton, had Codex add a notes API to it, and ran it against … [+17825 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Casey Meyer",
+      "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+      "description": "* OpenAlex, the free and open catalog of the world's research, moved its entire data pipeline from Postgres and Python scripts to Databricks.\r\n* Improving a big slice of the catalog used to take five to seven days on the old pipeline, and fixes took weeks to …",
+      "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+      "urlToImage": "https://www.databricks.com/sites/default/files/blog_images/how-openalex-went-from-week-long-batches-blog-img-og.png",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "OpenAlex is a non-profit that develops a free and open catalog of the world's research. It describes 445 million research works: articles, books, datasets and other scholarly outputs. These link to 9… [+11362 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Statico.io"
+      },
+      "author": "statico",
+      "title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
+      "description": "Hi folks,I got tired of keeping ~15 little mac utilities and dealing with idiosyncrasies, constant updates, bugs that devs wouldn't fix, and things that just didn't look good.I used to use Hammerspoon, xBar/SwiftBar, Rectangle, Stay.app, Raycast, a fan contro…",
+      "url": "https://macotron.statico.io/",
+      "urlToImage": "https://macotron.statico.io/og.png",
+      "publishedAt": "2026-12-03T16:54:58Z",
+      "content": "Tile windows, bind hotkeys, drive the menu bar, read sensors, capture\r\n the screen, talk to models. From small JavaScript files that you,\r\n or your coding agent, can read and change.\r\nbrew install st… [+70 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "santhan_kumar",
+      "title": "Show HN: kllm – Free Kaggle GPUs as a local server for Claude Code and opencode",
+      "description": "Free GPU backend for Claude Code, opencode and any OpenAI client: runs Qwen or any GGUF on Kaggle&#39;s free T4s behind a local OpenAI + Anthropic API. Starts, rotates and stops the notebooks for y...",
+      "url": "https://github.com/SANTHAN-KUMAR/kllm",
+      "urlToImage": "https://repository-images.githubusercontent.com/1462579451/81c6953b-6da9-4a7c-b4ee-782e9c77a312",
+      "publishedAt": "2026-12-03T15:28:16Z",
+      "content": "Run Qwen and any GGUF model on Kaggle's free GPUs, as a local API your coding agent can depend on.\r\nA real Claude Code session through kllm, replayed from its log at 9× speed: 95 s, 8 turns, tests pa… [+15227 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "poims",
+      "title": "Show HN: imp – a workflow engine for coding agents",
+      "description": "This project (imp) is my attempt at bringing some order to the chaos that is LLM coding, with the idea of making it more like a structured development process rather than ad-hoc chat sessions.Its main design goals: - generate maintainable code by using prompt…",
+      "url": "https://github.com/jpoimboe/imp",
+      "urlToImage": "https://opengraph.githubassets.com/6f5d1e6b3ba8ad45e39360aec1db9e81d5260ece530381e9f3ea2c34bd3c8e1f/jpoimboe/imp",
+      "publishedAt": "2026-12-03T15:11:09Z",
+      "content": "imp is a workflow engine for coding agents.\r\nThis project is my attempt at bringing some order to the chaos that is LLM\r\ncoding, with the idea of making it more like a structured development process\r… [+14106 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "elecash",
+      "title": "Show HN: SkillUnit – build your agent skill from your tests",
+      "description": "Hi HN,I've been working on this idea of \"testing skills\", I'm working on a big open source library and we had issues in the past because our skill was not up to date against our code, or the new descriptions were vague and agents can't follow the instructions…",
+      "url": "https://github.com/Elecash/skillunit",
+      "urlToImage": "https://opengraph.githubassets.com/bdf40e6b4d24af58479d2730f0e035cb3381368d8d92f28e288d86b98651c7df/Elecash/skillunit",
+      "publishedAt": "2026-12-03T15:05:35Z",
+      "content": "SkillUnit is for skills that describe code, such as a library, an API, a CLI or an SDK. You write unit tests with your favorite runner and SkillUnit generates a skill from them. This way your skill i… [+12192 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Animation Event Batch by ShiftNex",
+      "description": "Apply Animation Events across .anim and FBX clips. Adjust timing per clip, preview changes, and restore clips from operation history.<ul><li>Tested Editors and hosts. Unity 6.3 LTS (6000.3.24f1) and Unity 6.6 (6000.6.0f1) on Windows 11 x64 and macOS (Apple si…",
+      "url": "https://assetstore.unity.com/packages/tools/animation/animation-event-batch-428196",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/ec1fa912-62e3-4cb1-bf10-3806ca3fd458.jpg",
+      "publishedAt": "2026-12-03T15:00:14Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Eclipse.org"
+      },
+      "author": "Angelo Banse",
+      "title": "Eclipse SUMO 1.29.0 is now available!",
+      "description": "Eclipse SUMO 1.29.0 is now available!\n\nAngelo Banse\n\nThu, 2026-12-03 09:57\n\n\n Dear friends and users,we are happy to announce the release of SUMO version 1.29.0.The download links are at https://sumo.dlr.de/Download.If you cite the new release in your publica…",
+      "url": "https://newsroom.eclipse.org/news/community-news/eclipse-sumo-1290-now-available",
+      "urlToImage": "https://www.eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-foundation-400x400.png",
+      "publishedAt": "2026-12-03T14:57:19Z",
+      "content": "Dear friends and users,we are happy to announce the release of SUMO version 1.29.0.The download links are at https://sumo.dlr.de/Download.If you cite the new release in your publications, please use … [+6349 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sisoco.co.uk"
+      },
+      "author": "SisocoPartners",
+      "title": "Show HN: Sisoco One – UK company checks for AI agents, no API key to try",
+      "description": "Counterparty early warning for apps and AI agents — watch UK and EU companies and get webhooks the moment official records show risk. One key, one schema, source on every event, self-serve by card",
+      "url": "https://api.sisoco.co.uk/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T14:54:05Z",
+      "content": "<li>Connect ChatGPT or Claude\r\nSign in with your email and press Allow. No key to copy. Your agent can then check companies and watch them for you, within your plan.\r\nConnect to ClaudeConnect to Chat… [+2216 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "retailgators",
+      "title": "Web Scraping API Services for eCommerce and Retail",
+      "description": "Web Scraping API offers web scraping API with data integration, automation API, structured data API. Gain accurate data to improve pricing, strategy, and insights.",
+      "url": "https://slashdot.org/submission/17352739/web-scraping-api-services-for-ecommerce-and-retail",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T14:30:49Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Power Restoration Kit by VRWUnityEngineering",
+      "description": "A detailed, fully working fuse box for horror, survival and building games: blown fuses, tripped breakers and RCDs, overloads and blackouts. Players find the fault, fix it, and the lights come back.• Model: FBX, ~33k triangles, 4 material slots (texture atlas…",
+      "url": "https://assetstore.unity.com/packages/3d/props/electronics/power-restoration-kit-429728",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/e38426c8-dbb2-45e0-affa-0d7498a32bc5.jpg",
+      "publishedAt": "2026-12-03T13:16:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Apple Newsroom"
+      },
+      "author": "dawedev",
+      "title": "Show HN: Dispatchmail – Native iOS client and dashboard for Resend",
+      "description": "Dispatchmail is a native iPhone and iPad dashboard for Resend. Monitor deliverability, verify DNS records, schedule broadcasts, and inspect API logs without opening a desktop browser.\n\nThe app talks directly to api.resend.com over HTTPS. No middleman servers,…",
+      "url": "https://apps.apple.com/us/app/dispatchmail-email-dashboard/id6839307909",
+      "urlToImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/e7/c8/53e7c8de-d8cf-e798-8649-0e40c46f4a9a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1200x630wa.png",
+      "publishedAt": "2026-12-03T13:08:42Z",
+      "content": "The developer, David Tereba, indicated that the apps privacy practices may include handling of data as described below. This information has not been verified by Apple. For more information, see the … [+26 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Extension Tools for ProBuilder by T-Squared Assets",
+      "description": "Let's you use boolean style cuts to make doors, windows, rooms, walkways, and more! You can also easily add trim, crown molding, and window frames. Extends the excellent Pro Builder package.How it worksCuts use a double precision BSP boolean. The result is st…",
+      "url": "https://assetstore.unity.com/packages/tools/level-design/extension-tools-for-probuilder-424136",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/a72e80a7-42e7-4158-8a76-9c162bd89d4d.jpg",
+      "publishedAt": "2026-12-03T12:51:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thibaultsaunier.com"
+      },
+      "author": null,
+      "title": "Thibault Saunier: GStreamer 2.0 at the GStreamer Conference 2026",
+      "description": "At the GStreamer Conference in Prague in October, a whole block of the\nsecond day was a session about GStreamer 2.0: an overview, three talks and a\npanel discussion. This post is my summary of that session and of my own talk in\nit. The next one will be about …",
+      "url": "https://blog.thibaultsaunier.com/2026/12/gstreamer-2-0-at-the-gstreamer-conference-2026/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T12:30:00Z",
+      "content": "At the GStreamer Conference in Prague in October, a whole block of the\r\nsecond day was a session about GStreamer 2.0: an overview, three talks and a\r\npanel discussion. This post is my summary of that… [+10844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "maxkxd1",
+      "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+      "description": "EXTREMELY autonomous AI agents: a free, open-source AI agency that runs on your own computer, on the AI you already have: ChatGPT, Claude or Copilot plans, API keys, or local models via Ollama. - m...",
+      "url": "https://github.com/maxkxd/extremely-autonomous-agents",
+      "urlToImage": "https://repository-images.githubusercontent.com/1436360182/fecb50ab-9334-4a1a-befd-a28d71e37def",
+      "publishedAt": "2026-12-03T12:29:03Z",
+      "content": "Build your paperclip maximizer. A free, open-source AI agency that runs on\r\nyour own computer: a fleet of agents, each with a job, its own tools and a\r\nschedule, that do real work for a business - an… [+4535 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Roundcube webmail: multiple vulnerabilities prior to 1.6.22 / 1.7.7",
+      "description": "Posted by Valtteri Vuorikoski on Dec 03Roundcube, a webmail frontend, released versions 1.6.22 (LTS) and 1.7.7\nwith fixes to numerous XSS, injection and other vulnerabilities\non Nov 23.\n\n * Fix (again) HTTP request injection via the spellcheck ATD backend, re…",
+      "url": "https://seclists.org/oss-sec/2026/q4/988",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-03T12:11:04Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Valtteri Vuorikoski &lt;vuori () notcom org&gt;Date: Thu, 3 Dec 2026 12:13:07 +0200\r\nRoundcube, a webmail frontend, released versions 1.6.22 (LTS) and 1.7.7\r\nwit… [+1833 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "mk",
+      "title": "เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate ทำงานเร็วขึ้นกว่าเดิม",
+      "description": "เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate ทำงานเร็วขึ้นกว่าเดิม\n\n \n Body\r\n\n กูเกิลเปิดตัวโมเดลสนทนาสด Gemini 4 Live และ Gemini 4 Live Translate ที่ทำงานได้เร็วกว่าโมเดลรุ่นก่อนหน้านี้ Gemini 3.8 Live และ Gemini 3.5 Live Translate\r\n\nกรณีของ Gemini 4 Li…",
+      "url": "https://www.blognone.com/node/152304",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/gemini-audio-a2a-benchmark-ligh.height-1210.format-webp.webp",
+      "publishedAt": "2026-12-03T12:01:57Z",
+      "content": "Gemini 4 Live Gemini 4 Live Translate Gemini 3.8 Live Gemini 3.5 Live Translate\r\n Gemini 4 Live Gemini 3.8 Live 3 latency () 0.39 1 \r\n Gemini 4 Live Translate 3 2 \r\n 2,000 Google AI Studio Gemini Liv… [+112 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Polynest UI Kit Lite by Polynest",
+      "description": "Keep a uGUI interface clear of notches and islands, switch layouts by screen size without code, and preview your scene on 8 devices at once in the Editor.- Unity 2022.3.62f3 or newer, Unity 6 included. Separate packages for 2022.3 and 6000.3. Render pipelines…",
+      "url": "https://assetstore.unity.com/packages/tools/gui/polynest-ui-kit-lite-421804",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/a8578e45-5163-48cb-b9a8-478d241adeb6.jpg",
+      "publishedAt": "2026-12-03T11:52:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Polynest UI Kit by Polynest",
+      "description": "Make a uGUI game interface fit every phone, tablet, handheld and monitor: safe areas, device preview, a 9-rule UI audit, settings, themes and ready game UI templates.- Unity 2022.3.62f3 or newer, Unity 6 included. Separate packages for 2022.3 and 6000.3. Rend…",
+      "url": "https://assetstore.unity.com/packages/tools/gui/polynest-ui-kit-421792",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/9516fc8c-d9d5-409b-b695-b3df8531d794.jpg",
+      "publishedAt": "2026-12-03T11:08:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "FramePilot - Design UI Importer for Unity by TierStudio",
+      "description": "Paste a design file URL in Unity, select layers, and drag them into your project as sprites or into your scene as UI.Requirements<ul><li>Unity 2022.3 LTS or newer (Unity 6 supported)</li><li>Unity UI (uGUI) + TextMeshPro</li><li>Access to a Figma file that al…",
+      "url": "https://assetstore.unity.com/packages/tools/gui/framepilot-design-ui-importer-for-unity-417138",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/d8d09840-dc5a-4cc9-84e5-b05c87520cf8.jpg",
+      "publishedAt": "2026-12-03T11:02:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Sinisa Markovic",
+      "title": "AI agent that failed to breach Perplexity compromised two other companies",
+      "description": "An autonomous AI agent spent two weeks trying to pull cloud credentials out of Perplexity’s infrastructure to reach Amazon Bedrock models, and got much further at two other companies it went after. The attacker wanted access to Amazon Bedrock, the AWS service…",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/03/19120036/ai-hand-1500.webp",
+      "publishedAt": "2026-12-03T10:42:54Z",
+      "content": "An autonomous AI agent spent two weeks trying to pull cloud credentials out of Perplexity’s infrastructure to reach Amazon Bedrock models, and got much further at two other companies it went after.\r\n… [+4516 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Thomas COMES",
+      "title": "Ronds-points et carrefours à sens giratoire de France",
+      "description": "Le présent jeu de données recense les ronds-points et carrefours à sens giratoire du territoire français, à raison d'une ligne par ouvrage. Il compte 60 821 ouvrages, dont 831 à priorité à l'entrant.\n\nChaque ouvrage est décrit par sa position, son diamètre, s…",
+      "url": "https://www.data.gouv.fr/datasets/ronds-points-et-carrefours-a-sens-giratoire-de-france",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Um9uZHMtcG9pbnRzIGV0IGNhcnJlZm91cnMgw6Agc2VucyBnaXJhdG9pcmUgZGUgRnJhbmNl%2CownerName_Thomas%2BCOMES%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9yb25kcy1wb2ludHMtZXQtY2FycmVmb3Vycy1hLXNlbnMtZ2lyYXRvaXJlLWRlLWZyYW5jZSI%2Cs_1IbPwI65r35qcE4g.png",
+      "publishedAt": "2026-12-03T10:31:21Z",
+      "content": "Le présent jeu de données recense les ronds-points et carrefours à sens giratoire du territoire français, à raison d'une ligne par ouvrage. Il compte 60 821 ouvrages, dont 831 à priorité à l'entrant.… [+6679 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Tutorial Flow - Onboarding, Tooltips & Hints by Ivan Zaytsev",
+      "description": "Tutorial and onboarding system for Unity: highlight UI or 3D objects with a spotlight, tooltips and a hand pointer that wait for the player. Visual editor, Record mode, saved progress, demo scene.Requirements• Unity 2022.3 LTS or newer• uGUI (Unity UI) and Te…",
+      "url": "https://assetstore.unity.com/packages/tools/gui/tutorial-flow-onboarding-tooltips-hints-415580",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/3f5a0bf4-5274-4d64-9b4c-6bca0d79dfcf.jpg",
+      "publishedAt": "2026-12-03T09:53:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Garage Hero - Idle Arcade Car Service Game Template by Esti",
+      "description": "Complete Unity 6 URP idle-arcade car garage game: job tickets, 10 animated service bays, junkyard restorations, showroom sales, staff and 5 garages. Mobile ready.Features:<ul><li>Complete portrait idle-arcade game, ready to reskin and publish</li><li>Job tick…",
+      "url": "https://assetstore.unity.com/packages/templates/packs/garage-hero-idle-arcade-car-service-game-template-427354",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/86e7e30d-5a1c-4df4-9d12-ee9541190598.jpg",
+      "publishedAt": "2026-12-03T09:52:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leadchangegroup.com"
+      },
+      "author": "LeadChange Research Team",
+      "title": "Mitti Integrations: 5 Documented Apps and API Details",
+      "description": "5 Mitti integrations we document, each from the vendor’s own listing, plus the API, SSO, and SCIM details the vendor documents.",
+      "url": "https://leadchangegroup.com/software/mitti/integrations/",
+      "urlToImage": "https://leadchangegroup.com/brand/og-default.png",
+      "publishedAt": "2026-12-03T09:37:34Z",
+      "content": "Answer a few quick questions, including the tools you use today, and get a shortlist with Mitti and the products that fit your company, ranked without regard to who pays us.\r\nLeadChange may earn a fe… [+349 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plainenglish.io"
+      },
+      "author": "Developer Awam",
+      "title": "Idempotency Keys, Rate Limiting, and Graceful Degradation: Three Layers of Backend Defense",
+      "description": "Idempotency Keys, Rate Limiting, and Graceful Degradation: Three Layers of Backend Defense How to stop a ticket from being paid for twice, tame runaway traffic, and keep one slow service from …",
+      "url": "https://javascript.plainenglish.io/idempotency-keys-rate-limiting-and-graceful-degradation-three-layers-of-backend-defense-8bd4c147a4e1",
+      "urlToImage": "https://miro.medium.com/1*vK106B6mVewgDSi3wmK0Fg.png",
+      "publishedAt": "2026-12-03T09:00:00Z",
+      "content": "How to stop a ticket from being paid for twice, tame runaway traffic, and keep one slow service from dragging everything down with it.\r\nIts 12:00 sharp. The concert tickets youve been waiting weeks f… [+946 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreonit.com"
+      },
+      "author": "Fahri Cap",
+      "title": "fahri cap: How to investigate a slow PostgreSQL database: six checks, tested on PostgreSQL 18",
+      "description": "“The database is slow” is a symptom with about six common causes, and they need different fixes. Adding memory does nothing for a missing index. An index does nothing for a query stuck behind a lock. This article gives an order of checks for a slow PostgreSQL…",
+      "url": "https://www.oreonit.com/how-to-investigate-slow-postgresql-database/",
+      "urlToImage": "https://www.oreonit.com/wp-content/uploads/2026/12/cover-how-to-investigate-slow-postgresql-database-art.png",
+      "publishedAt": "2026-12-03T09:00:00Z",
+      "content": "“The database is slow” is a symptom with about six common causes, and they need different fixes. Adding memory does nothing for a missing index. An index does nothing for a query stuck behind a lock.… [+20781 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Quotelinks.com"
+      },
+      "author": "chartwidgets",
+      "title": "Show HN: Free Short Interest API",
+      "description": "Short positions reported by FINRA member firms under FINRA Rule 4560, published by FINRA twice a month for exchange-listed and OTC equity securities, per ticker since the June 15, 2022 settlement date, with days to cover and short interest as a percentage of …",
+      "url": "https://www.quotelinks.com/api/short-interest/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T07:57:58Z",
+      "content": "Quick start\r\nOne request per ticker. Get Microsoft's short interest:\r\ncurl --compressed \"https://api.quotelinks.com/v1/short/MSFT\"\r\nResponse (shortened){\"symbol\":\"MSFT\",\"finra_symbol\":\"MSFT\",\"name\":\"… [+14248 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Cycode pairs AI pentesting with automated fixes for app and API flaws",
+      "description": "Cycode has announced its Offensive Security module, headlined by Cycode Red, its new agentic pentesting capability. Built within the Cycode Complete Platform that provides enterprises a path towards a zero-defect model through find, prioritize, prove, and fix…",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-03T07:29:53Z",
+      "content": "Cycode has announced its Offensive Security module, headlined by Cycode Red, its new agentic pentesting capability. Built within the Cycode Complete Platform that provides enterprises a path towards … [+4973 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Gemini 4 Live 語音模型發布　Google 稱回應快三倍可主動開口",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796281455456\"} -->\nGoogle 官方網誌公佈，Google 於 2026 年 12 月 2 日推出最新一代語音 AI 模型 Gemini 4 Live，聲稱回應速度較上一代快三倍。同次更新亦向開發者推出主動視訊選項，可分析即時鏡頭畫面或屏幕，並在畫面出現變化時主動提醒用戶。更新時間緊接 Google 智能眼鏡 12 月 10 日開賣之前。\n<!-- /wp:para…",
+      "url": "https://www.newmobilelife.com/2026/12/03/google-gemini-4-live-voice/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/gemini4live-blog-02.jpg",
+      "publishedAt": "2026-12-03T07:04:36Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796281455456\"} -->\nGoogle 官方網誌公佈，Google 於 2026 年 12 月 2 日推出最新一代語音 AI 模型 Gemini 4 Live，聲稱回應速度較上一代快三倍。同次更新亦向開發者推出主動視訊選項，可分析即時鏡頭畫面或屏幕，並在畫… [+1655 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leadchangegroup.com"
+      },
+      "author": "LeadChange Research Team",
+      "title": "YAROOMS Integrations: 8 Documented Apps and API Details",
+      "description": "8 YAROOMS integrations we document, each from the vendor’s own listing, plus the API, webhook, and SSO details the vendor documents.",
+      "url": "https://leadchangegroup.com/software/yarooms/integrations/",
+      "urlToImage": "https://leadchangegroup.com/brand/og-default.png",
+      "publishedAt": "2026-12-03T06:46:55Z",
+      "content": "Answer a few quick questions, including the tools you use today, and get a shortlist with YAROOMS and the products that fit your company, ranked without regard to who pays us.\r\nLeadChange may earn a … [+351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leadchangegroup.com"
+      },
+      "author": "LeadChange Research Team",
+      "title": "Xactly Integrations: 7 Documented Apps and API Details",
+      "description": "7 Xactly integrations we document, each from the vendor’s own listing, plus the API and SSO details the vendor documents. Updated Dec 2026.",
+      "url": "https://leadchangegroup.com/software/xactly/integrations/",
+      "urlToImage": "https://leadchangegroup.com/brand/og-default.png",
+      "publishedAt": "2026-12-03T06:46:55Z",
+      "content": "Answer a few quick questions, including the tools you use today, and get a shortlist with Xactly and the products that fit your company, ranked without regard to who pays us.\r\nLeadChange may earn a f… [+350 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Shadergraph AutoNode Layout by MalberS Animations",
+      "description": "Arrange Shader Graph nodes, reuse values through named portals, and export selected nodes as PNGs. Organize a whole graph or tidy up a single branch.<ul><li>Tested with Unity Editor 6000.3.11f1, Shader Graph 17.3.0, and URP 17.3.0 on Windows 11. The example m…",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/shadergraph-autonode-layout-439062",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/9a082c46-36a0-4789-9bea-3b495a0674b1.jpg",
+      "publishedAt": "2026-12-03T06:15:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Substack.com"
+      },
+      "author": "crephoto",
+      "title": "Hidden Form Fields Can Still End Up in Your API Requests",
+      "description": "Why switching between conditional React form fields doesn't necessarily clear their values, and how to prevent stale data from reaching your backend.",
+      "url": "https://reactdevelopment.substack.com/p/hidden-form-fields-can-still-end",
+      "urlToImage": "https://substackcdn.com/image/fetch/$s_!9kSm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0c6cf03-e264-4470-b4e3-eef519572e9f_1672x941.png",
+      "publishedAt": "2026-12-03T05:47:01Z",
+      "content": "The React Field Disappeared, but Its Value Didnt\r\nImagine a customer booking a consultation. They select a 60-minute session, then change their mind and switch to a subscription plan.\r\nThe duration f… [+11063 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Deepak Korgaonkar",
+      "title": "Piramal Pharma hits 52-week high, zooms 94% from March low; here's why",
+      "description": "Piramal Pharma Share Price: Piramal Pharma has approved a multiphase, multi-year investment of $50 million to add 243 KL of API manufacturing capacity at its Digwal facility.",
+      "url": "https://www.business-standard.com/markets/news/piramal-pharma-hits-52-week-high-zooms-94-from-march-low-here-s-why-126120300192_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-01/28/full/1738080690-8692.jpg",
+      "publishedAt": "2026-12-03T04:38:05Z",
+      "content": "Piramal Pharma has approved a multiphase, multi-year investment of $50 million to add 243 KL of API manufacturing capacity at its Digwal facility.\r\nShare price of Piramal Pharma hit a 52-week high of… [+3879 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "00后对谈：怎么样去黑客松拿奖 | 36氪 2026WISE商业之王大会",
+      "description": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。\n 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。\n 接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的…",
+      "url": "https://36kr.com/p/4095959994155777?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T04:32:39Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Andy",
+      "title": "Apple 等八家科技巨頭支持美國加密新規　推動遷移至後量子標準",
+      "description": "<!-- wp:paragraph -->\nAnthropic 網站刊登的一份聯合聲明指出，包括 Apple 在內的八家主要科技公司支持美國政府呼籲加快過渡至後量子密碼學的立場，此舉背景是近期人工智能領域的進展引發對現有加密系統的關注。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\nAnthropic 發現影響理論基礎\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n過去幾天，關於近期人工智能突破可能對支撐互聯網及更廣泛數字基礎設施…",
+      "url": "https://www.newmobilelife.com/2026/12/03/apple-tech-giants-us-encryption-post-quantum/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/How-Get-Imessage-Quantum-Security-1.jpg",
+      "publishedAt": "2026-12-03T04:25:08Z",
+      "content": "<!-- wp:paragraph -->\nAnthropic 網站刊登的一份聯合聲明指出，包括 Apple 在內的八家主要科技公司支持美國政府呼籲加快過渡至後量子密碼學的立場，此舉背景是近期人工智能領域的進展引發對現有加密系統的關注。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\nAnthropic 發現影響理論基礎\n<!-- /wp:heading … [+1635 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "Hancl",
+      "title": "[Metadata Source Plugin] Bangumi",
+      "description": "[Metadata Source Plugin] Bangumi\n\nAuthor: Hancl\nVersion: 1.0\nMinimum calibre version: 6.0.0\nSupported platforms: Windows, macOS, Linux\nLicense: GNU Affero General Public License v3 (AGPL-3.0)\n\nBangumi is a metadata source plugin for calibre. It retrieves book…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=da79869322a2ba3ff2f9e528c447223a&p=4626337#post4626337",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T01:41:45Z",
+      "content": "[Metadata Source Plugin] BangumiAuthor: HanclVersion: 1.0Minimum calibre version: 6.0.0Supported platforms: Windows, macOS, LinuxLicense: GNU Affero General Public License v3 (AGPL-3.0)\r\nBangumi is a… [+1258 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Winandmac.com"
+      },
+      "author": "鬼 阿",
+      "title": "OpenAI將會重臨SpaceX下Grok Build　　Elon Musk又同人好番？",
+      "description": "OpenAI今日宣布與Elon Musk旗下的SpaceX達成新協議，繼續在寫程式工具Grok Build提供旗下模型，並把Astra模型開放給更多開發者及企業使用，推翻了8月時終止合作的決定。Grok Build確認，GPT-6系列模型會繼續留在平台上，包括能力較強的Astra及Sol 6.2，並表示會繼續支援不同的第三方模型，讓用家自己揀用邊個，但兩間公司都沒有公布協議的財務條款。 不過，用家想在Grok Build用GPT，每次都要另外俾錢，即係話今次續約對大部分訂閱用家幫助不大。Grok Build前身是…",
+      "url": "https://www.winandmac.com/2026/12/openai-space-x-grok-build/",
+      "urlToImage": "https://www.winandmac.com/wp-content/uploads/2026/12/grok-build-ai-coding-agents-homepage.webp",
+      "publishedAt": "2026-12-03T01:40:27Z",
+      "content": "OpenAIElon MuskSpaceXGrok BuildAstra8Grok BuildGPT-6AstraSol 6.2\r\nGrok BuildGPTGrok BuildCursor1130Grok 4.7Composer 2.5OpenAIAnthropicGoogleFreePlus30PremiumAPI\r\nPremiumSuperUltraGrokGrok BuildAPItok… [+188 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dailymail.com"
+      },
+      "author": "Jade Watkins",
+      "title": "Toni Collette and Celeste Barber strip down to swimsuits while filming new Apple TV series in Sydney as things look up for comedian after her 'hot husband' moves on with another woman",
+      "description": "She is nursing a broken heart following her split from her husband Api Robin, who recently moved on with another woman.",
+      "url": "https://www.dailymail.com/tvshowbiz/article-16340865/toni-collette-celeste-barber-swimsuit-tv-series-sydney-filming-hot-husband.html",
+      "urlToImage": "https://i.dailymail.com/1s/2026/12/03/01/112870085-0-image-m-38_1796260067971.jpg",
+      "publishedAt": "2026-12-03T01:17:14Z",
+      "content": "She is nursing a broken heart following her split from her husband Api Robin, who recently moved on with another woman.\r\nBut things are looking up for Celeste Barber, who has a new TV show in the wor… [+8311 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "C9h.org"
+      },
+      "author": "C.J. Collier",
+      "title": "C.J. Collier: Bringing Non-Blocking I/O to Perl’s DBI: Looking for Community Feedback",
+      "description": "Disclaimer: The opinions stated here are my own, not those of my employer.\n\n\n\nOver my past two posts on bringing native gRPC, Protocol Buffers, and Cloud/GenAI SDKs and modern columnar I/O, vector search, and ML engines to Perl (now tracked across 35 distribu…",
+      "url": "https://wp.c9h.org/cj/2026/12/bringing-non-blocking-io-to-perls-dbi-looking-for-community-feedback/",
+      "urlToImage": "https://wp.c9h.org/cj/wp-content/uploads/2026/12/non-blocking-dbi-stack.png",
+      "publishedAt": "2026-12-03T00:50:58Z",
+      "content": "Disclaimer: The opinions stated here are my own, not those of my employer.\r\nOver my past two posts on bringing native gRPC, Protocol Buffers, and Cloud/GenAI SDKs and modern columnar I/O, vector sear… [+11022 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mozilla.org"
+      },
+      "author": "dkl1",
+      "title": "Firefox Tooling Announcements: Happy BMO Push Day! (20261202.1)",
+      "description": "Github Link\nThe following changes have been pushed to bugzilla.mozilla.org:\nOne security fix and the following improvements and bug fixes.\nWhat’s new:\nAdded a new user preference to bring back the old subject lines for bug changes that included flag requests,…",
+      "url": "https://discourse.mozilla.org/t/happy-bmo-push-day-20261202-1/150594",
+      "urlToImage": "https://us1.discourse-cdn.com/flex001/uploads/mozilla/original/3X/1/8/180ccfafb4284e125acb62e88c091db07e8a77bb.png",
+      "publishedAt": "2026-12-03T00:05:26Z",
+      "content": "= 40rem)\" rel=\"stylesheet\" data-target=\"chat_desktop\" /&gt;\r\n= 40rem)\" rel=\"stylesheet\" data-target=\"discourse-ai_desktop\" /&gt;\r\n= 40rem)\" rel=\"stylesheet\" data-target=\"discourse-events_desktop\" /&g… [+138 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stripe.com"
+      },
+      "author": "Matthew Kemelhar",
+      "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+      "description": "To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks. Stripe expects to support post-quantum key exchange algorithms for compatible clients across our customer-fa…",
+      "url": "https://stripe.com/blog/pqc",
+      "urlToImage": "https://images.stripeassets.com/fzn2n1nzq965/1OVfiFK8GkFkRA0iopuPa9/4a85c31ac3e0a1b02b60e03f0c0c9542/social-card-pqc.png",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "content": "Experts have long expected quantum computers to eventually weaken some widely used cryptography, including the algorithms that protect most internet traffic. Yesterday, the National Security Agency (… [+2380 chars]"
+    }
+  ]
+}

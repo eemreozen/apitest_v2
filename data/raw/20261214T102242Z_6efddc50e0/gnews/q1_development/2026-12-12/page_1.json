@@ -1,0 +1,74 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 4,
+  "articles": [
+    {
+      "id": "c7126d8b9f3d60bd0671578951485185",
+      "title": "This Open Source App iDroid Runs iOS 27 On Android Phones",
+      "description": "An official collaboration between the rival iOS and Android mobile operating systems is unlikely to happen, but this open source app offers the next best thing.",
+      "content": "Any sort of cross-pollenation between Apple's iOS operating system and Android's smartphones would be like finding a real-life jackalope, traveling to the lost city of gold, El Dorado (though other lost cities of the Amazon have been uncovered), or d... [2681 chars]",
+      "url": "https://www.bgr.com/2344375/idroid-app-runs-ios-27-on-android/",
+      "image": "https://www.bgr.com/img/gallery/this-open-source-app-runs-ios-27-on-android-phones/l-intro-1797100696.jpg",
+      "publishedAt": "2026-12-12T19:17:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b98becfda029f124cf65538c8af36d20",
+        "name": "BGR",
+        "url": "https://www.bgr.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "72356959c4f45adc4026fba70b89a2cc",
+      "title": "Samsung Galaxy Watch Now Works With iPhone Thanks to Galaxios",
+      "description": "A free open-source app called Galaxios lets Samsung Galaxy Watch users receive iPhone notifications, handle calls and sync activity data.",
+      "content": "For years, using a Samsung Galaxy Watch with an iPhone was simply not an option. Samsung dropped iOS support when it switched from Tizen to Wear OS, leaving anyone with an iPhone out of the picture. Now, an independent project called Galaxios is tryi... [3605 chars]",
+      "url": "https://www.gizchina.com/smartwatch/samsung-galaxy-watch-now-works-with-iphone-thanks-to-this-app",
+      "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgizchina.com%2Fimages%2F2025-07%2Fsamsung-galaxy-watch-6-686cfe81a2765.jpg",
+      "publishedAt": "2026-12-12T17:41:00Z",
+      "lang": "en",
+      "source": {
+        "id": "d088100e5ce28ba4858f168de9f3d38c",
+        "name": "Gizchina.com",
+        "url": "https://www.gizchina.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "427101949fd68598a21e4310f634d0d6",
+      "title": "A Routine Baidu Bug Report Just Exposed Its Hidden Stash Of 6,144 NVIDIA B300 GPUs, Scrubbed Within 3 Minutes But Still Caught",
+      "description": "Sometimes the most mundane debugging tasks end up revealing a treasure trove of information. A recent Baidu bug report on GitHub did exactly that, inadvertently exposing clues to a hidden cluster of over 6,000 cutting-edge NVIDIA B300 GPUs. A Baidu engineer tried to fix a routine crash — and accidentally left public GitHub edit logs pointing to 6,144 restricted NVIDIA Blackwell Ultra chips. It began innocuously enough: inside public GitHub repositories tied to Baidu’s open-source PaddlePaddle deep learning framework. While troubleshooting recurring crashes across a 64-GPU batch during training runs for ERNIE-5.5-Omni-Flash, a contributor casually referenced a much larger underlying […]",
+      "content": "Sometimes the most mundane debugging tasks end up revealing a treasure trove of information. A recent Baidu bug report on GitHub did exactly that, inadvertently exposing clues to a hidden cluster of over 6,000 cutting-edge NVIDIA B300 GPUs.\nA Baidu e... [4193 chars]",
+      "url": "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-B300-servers-being-sold-in-China.jpg",
+      "publishedAt": "2026-12-12T14:02:36Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "544595edf96adef21af136e439520776",
+      "title": "Free AI Image Upscaler RePixel Runs A Powerful 4-Billion-Parameter AI Model On Just 8 GB Of VRAM, No Subscriptions Required",
+      "description": "RePixel is a free, open-source AI image upscaler capable of running a powerful 4-billion-parameter AI model on GPUs with just 8 GB of VRAM.",
+      "content": "Restoring old photographs, sharpening blurry images, and transforming low-resolution pictures into stunning high-resolution ones might no longer require expensive AI-powered software. An independent developer has created RePixel, a completely free an... [2907 chars]",
+      "url": "https://wccftech.com/free-ai-image-upscaler-repixel-runs-a-powerful-4-billion-parameter-ai-model-on-just-8-gb-of-vram-no-subscriptions-required/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-7-1920x1106.jpg",
+      "publishedAt": "2026-12-12T12:22:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    }
+  ]
+}

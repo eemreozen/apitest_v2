@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 77,
+  "articles": [
+    {
+      "id": "0cb8ff11dfc06167d3eb8c3996124152",
+      "title": "Clavicular might stop smashing his face with a hammer to appear at Bitcoin 2027",
+      "description": "So-called \"looksmaxxer\" Clavicular has apparently secured a spot at Bitcoin Conference 2027 after posting his hot cryptography takes.",
+      "content": "So-called “looksmaxxer” Clavicular, real name Braden Peters, has apparently managed to secure a spot at Bitcoin Conference 2027 after sharing his takes on Bitcoin and cryptography over the past week.\nBitcoin Conference approached Peters via X to ask ... [2066 chars]",
+      "url": "https://protos.com/clavicular-might-stop-smashing-his-face-with-a-hammer-to-appear-at-bitcoin-2027/",
+      "image": "https://protos-media.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/12/07183834/Protos-Artwork-ClavicularBTCC27-SIMG.jpg",
+      "publishedAt": "2026-12-07T20:55:11Z",
+      "lang": "en",
+      "source": {
+        "id": "97254a2a4b44610988acb20e7ad0b7b3",
+        "name": "Protos",
+        "url": "https://protos.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "fef689895dd29693bd983e10c3ef6d10",
+      "title": "Arctic Wolf Launches Quantum Computing Preparedness to Help Organizations Build a Practical Path to Post-Quantum Cryptography",
+      "description": "New offering provides expert guidance and a readiness strategy as the NSA urges organizations to accelerate adoption of quantum-resistant encryption",
+      "content": "New offering provides expert guidance and a readiness strategy as the NSA urges organizations to accelerate adoption of quantum-resistant encryption\nEDEN PRAIRIE, Minn., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Arctic Wolf®, the cybersecurity and AI company... [6417 chars]",
+      "url": "https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/arctic-wolf-launches-quantum-computing-preparedness-to-help-organizations-build-a-practical-path-to-post-quantum-cryptography/2485313",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/07/1339897.jpg",
+      "publishedAt": "2026-12-07T20:31:26Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "226d04bf9d9d92579ad3f7fbf287f159",
+      "title": "Tornado Cash users withdraw $39M of ETH since BN256 cryptography warning",
+      "description": "Tornado Cash users have withdrawn almost 27,000 ETH worth $39M since yesterday’s Ethereum Foundation warning, according to Galaxy Research.",
+      "content": "With a storm brewing on the horizon, the users of immutable privacy protocol Tornado Cash have withdrawn over $28 million since yesterday’s Ethereum Foundation (EF) warning, according to Chainalysis.\nRapid AI-powered advances in cryptography, which h... [2339 chars]",
+      "url": "https://protos.com/tornado-cash-users-withdraw-39m-of-eth-since-bn256-cryptography-warning/",
+      "image": "https://protos-media.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/12/07173211/Protos-Artwork-TornadoETH.jpg",
+      "publishedAt": "2026-12-07T19:25:44Z",
+      "lang": "en",
+      "source": {
+        "id": "97254a2a4b44610988acb20e7ad0b7b3",
+        "name": "Protos",
+        "url": "https://protos.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f89d40f6136d88ec98cdbfc6ee729858",
+      "title": "Tornado Cash users withdraw $28M of ETH since BN256 cryptography warning",
+      "description": "Tornado Cash users have withdrawn ETH worth over $28M since yesterday’s Ethereum Foundation warning, according to Chainalysis.",
+      "content": "With a storm brewing on the horizon, the users of immutable privacy protocol Tornado Cash have withdrawn over $28 million since yesterday’s Ethereum Foundation (EF) warning, according to Chainalysis.\nRapid AI-powered advances in cryptography, which h... [2339 chars]",
+      "url": "https://protos.com/tornado-cash-users-withdraw-39m-of-eth-since-bn256-cryptography-warning-1/",
+      "image": "https://protos-media.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/12/07173211/Protos-Artwork-TornadoETH.jpg",
+      "publishedAt": "2026-12-07T19:25:44Z",
+      "lang": "en",
+      "source": {
+        "id": "97254a2a4b44610988acb20e7ad0b7b3",
+        "name": "Protos",
+        "url": "https://protos.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2c0989a30aa978e7e13670b763283322",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "description": "A week of secrecy, speculation, and contradictory claims about AI’s ability to break encryption made it nearly impossible to know how worried we should be.",
+      "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.\nCryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult mat... [3418 chars]",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+      "publishedAt": "2026-12-07T18:28:21Z",
+      "lang": "en",
+      "source": {
+        "id": "63fb9bccf05610a30851df4c2d33289f",
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e4d973e9529ae10fbfa4f5f366768c44",
+      "title": "Powered Cryptography Research – NaturalNews.com",
+      "description": "The National Security Agency (NSA) is weighing sweeping restrictions on artificial intelligence (AI)-powered cryptography research conducted by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in the encryption algorithms that underpin the digital economy. The potential rules would represent the most stringent […]",
+      "content": "The National Security Agency (NSA) is weighing sweeping restrictions on artificial intelligence (AI)-powered cryptography research conducted by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of ... [8807 chars]",
+      "url": "https://www.naturalnews.com/2026-12-07-nsa-weighs-restrictions-ai-powered-cryptography-research.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/nsa-restrictions-ai-powered-cryptography-cryptography-research-pause-7817-61a1f10f-original.jpg",
+      "publishedAt": "2026-12-07T17:35:23Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "60c627643aa60a18176de207c21231de",
+      "title": "NATO fears AI advances could put its encryption systems at risk sooner than expected: Report",
+      "description": "NATO officials are reportedly concerned that rapid advances in AI could undermine the encryption systems protecting the alliance sooner than expected. The warning follows a US advisory urging organisations to accelerate their shift to post-quantum cryptography",
+      "content": "Rapid advances in artificial intelligence have prompted NATO officials to raise concerns about how soon AI systems could compromise the cryptographic systems that protect the alliance's communications and sensitive information. A report by the Financ... [1873 chars]",
+      "url": "https://www.firstpost.com/tech/nato-fears-ai-advances-could-put-its-encryption-systems-at-risk-sooner-than-expected-report-14065121.html",
+      "image": "https://images.firstpost.com/uploads/2026/12/NATO-Mark-Rut-2026-12-e96ecb69efe3f06662f0c946671ef8e8.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-07T17:13:37Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "913a5883a19181a683e84a8918e37daa",
+      "title": "MeitY mandates 15% IT spend on cybersecurity: Secretary",
+      "description": "MeitY mandates Union departments spend at least 15% of IT budgets on cybersecurity, highlighting post-quantum cryptography and AI’s role in governance and healthcare.",
+      "content": "S Krishnan, secretary, Union ministry of electronics and information technology (MeitY)\nChennai: Union ministry of electronics and information technology (MeitY) secretary S Krishnan has said every Union govt department has been mandated to earmark a... [1684 chars]",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/meity-mandates-15-it-spend-on-cybersecurity-secretary/articleshow/136536613.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136537417,width-1280,height-720,imgsize-228911,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-07T17:05:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "1f31153bf2a871ce844cbf6d3db34179",
+      "title": "NSA Works To Slow Down AI Development As Potential Encryption Crisis Looms: Report",
+      "description": "Anthropic and OpenAI said unreleased AI models identified weaknesses in some internet cryptography, prompting an NSA warning and calls to accelerate migration to post-quantum security standards.",
+      "content": "The National Security Agency has been trying to slow down AI as it marches toward possibly unlocking highly sensitive encryption.\nAxios reported that companies like Anthropic and OpenAI have not yet gotten there, but the companies believe it would be... [2342 chars]",
+      "url": "https://www.ibtimes.com/nsa-ai-encryption-post-quantum-cryptography-warning-3810589",
+      "image": "https://d.ibtimes.com/en/full/4654552/nsa.jpg",
+      "publishedAt": "2026-12-07T17:02:49Z",
+      "lang": "en",
+      "source": {
+        "id": "933344203c2b862af768b5e662a162a4",
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6d36eaf8c8d569300b569299aa42fd66",
+      "title": "IBM bucks tech sell-off as quantum security bets pick up on Wall Street",
+      "description": "IBM stock is outperforming a weak market Monday as investors see Big Blue as a winner in a post-quantum cryptography world.",
+      "content": "IBM is emerging as a bright spot in the battered technology sector as Wall Street grows more bullish on Big Blue capitalizing on cybersecurity risks. IBM briefly rose as much as 1.6% early Monday before retreating after Bank of America repeated a buy... [2324 chars]",
+      "url": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108331490-1783436324686-IBM-OB-Photo-20260706-KK-PRESS-005.jpg?v=1783436433&w=1920&h=1080",
+      "publishedAt": "2026-12-07T16:24:27Z",
+      "lang": "en",
+      "source": {
+        "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
+        "name": "CNBC",
+        "url": "https://www.cnbc.com",
+        "country": "us"
+      }
+    }
+  ]
+}

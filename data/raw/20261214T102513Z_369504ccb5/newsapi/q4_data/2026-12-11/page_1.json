@@ -1,0 +1,617 @@
+{
+  "status": "ok",
+  "totalResults": 47,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "Craig Buchan South East",
+      "title": "World's oldest person Ethel Caterham dies at 117, months after her birthday",
+      "description": "World's oldest woman Ethel Caterham has died [Press Association]\r\n\nThe British woman who held the title of world's oldest person has died aged 117.Ethel Caterham, from Surrey, died on Thursday, with her death first announced by LongeviQuest, a database of the…",
+      "url": "https://www.bbc.com/news/articles/cj1dv1576x6qo",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/fba1/live/ae76fd20-f592-11f1-9a25-eb54c6bfc352.jpg",
+      "publishedAt": "2026-12-11T21:02:20Z",
+      "content": "Ethel Caterham, from Surrey, died on Thursday, with her death first announced by LongeviQuest, a database of the world's oldest people."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Kunal Kotwani",
+      "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
+      "description": "Amazon OpenSearch Service now stores and searches trillion-scale vectors in a single domain, with p90 latency under 25 ms and recall above 90%. This post covers why large-scale vector data is costly, how cost-optimized vector storage keeps searches fast and a…",
+      "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/10/BDB-6407-featured-image-1121x630.png",
+      "publishedAt": "2026-12-11T20:51:21Z",
+      "content": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90 percent for OpenSearch 3.9 and above. … [+21278 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Researchbuzz.me"
+      },
+      "author": "Tara Calishain",
+      "title": "Food System Worldwide, Baby Vocalizations, YouTube, More: Friday Afternoon ResearchBuzz, December 11, 2026",
+      "description": "NEW RESOURCES Food Tank: How Can Countries Improve Their Food Systems? A New Database Provides Insights. \"The new tool features country profiles for all 193 United Nations member states, which is housed on the Food Systems Dashboard website. Each profile list…",
+      "url": "https://researchbuzz.me/2026/12/11/food-system-worldwide-baby-vocalizations-youtube-more-friday-afternoon-researchbuzz-december-11-2026/",
+      "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+      "publishedAt": "2026-12-11T20:17:30Z",
+      "content": "NEW RESOURCES \r\nFood Tank: How Can Countries Improve Their Food Systems? A New Database Provides Insights. “The new tool features country profiles for all 193 United Nations member states, which is h… [+5473 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MobileSyrup"
+      },
+      "author": "Matthew Mountjoy",
+      "title": "Hacker group claims responsibility for Bell data breach",
+      "description": "A hacker group claims it was behind last month’s Bell data breach — the same group allegedly behind the recent DoorDash breach. The group, known as The Cabal, reportedly claimed responsibility for the attack, saying it stole about 47.6 million database rows a…",
+      "url": "https://mobilesyrup.com/2026/12/11/hacker-group-claims-responsibility-bell-data-breach/",
+      "urlToImage": "https://images2026.mobilesyrup.com/uploads/2024/02/bell-header-1-resized.jpg",
+      "publishedAt": "2026-12-11T20:08:42Z",
+      "content": "A hacker group claims it was behind last month’s Bell data breach — the same group allegedly behind the recent DoorDash breach.\r\nThe group, known as The Cabal, reportedly claimed responsibility for t… [+2748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Laradebug.com"
+      },
+      "author": "Robert ten Wolde",
+      "title": "Artisan Tinker On Steroids",
+      "description": "A macOS app for Laravel developers: run Tinker code, see its SQL queries, HTTP requests and logs in one window, and let an AI agent run code for you.",
+      "url": "https://laradebug.com/",
+      "urlToImage": "https://laradebug.com/og.png",
+      "publishedAt": "2026-12-11T20:00:00Z",
+      "content": "SQL queries, live logs, a database explorer and an AI agent that can run code for you no switching required. \r\n For Apple silicon Macs. On Intel? Download for Intel\r\nFree and open source."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jonathan MacGregor",
+      "title": "Multi-tenancy for Laravel Rust, with a database per tenant",
+      "description": "An unofficial multi-tenancy package for Laravel Rust: a database per tenant on PostgreSQL, MySQL or SQLite, checked on every query, failing closed. - jonobuilds/laravel-rust-tenancy",
+      "url": "https://github.com/jonobuilds/laravel-rust-tenancy",
+      "urlToImage": "https://repository-images.githubusercontent.com/1480065182/07a81e6a-e59b-438b-af32-980fd3502fd8",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "content": "Multi-tenancy for Laravel Rust. Each tenant gets its own database, on PostgreSQL, MySQL or SQLite, and everything a request, job or command does for a tenant runs against that database.\r\nThe package … [+2082 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jonathandesrosiers.com"
+      },
+      "author": null,
+      "title": "Jonathan Desrosiers: Some Thoughts On WordPress Market Share",
+      "description": "Like many who build and maintain the web, whether on WordPress or any other platform, I’ve been thinking a lot about what to make of WordPress’s declining market share numbers. The data has been indicating that the software has plateaued off and on for a few …",
+      "url": "https://jonathandesrosiers.com/2026/12/some-thoughts-on-wordpress-market-share/",
+      "urlToImage": "https://jonathandesrosiers.com/wp-content/uploads/2026/12/74762544776a3f0a6.67423177-1024x768.jpg",
+      "publishedAt": "2026-12-11T17:41:56Z",
+      "content": "Like manywho buildand maintain the web, whether on WordPress or any other platform, I’ve been thinking a lot about what to make of WordPress’s declining market share numbers. The data has been indica… [+11621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "AP",
+      "title": "Nigeria confirms large-scale breach of world leaders' travel documents",
+      "description": "Nigeria has confirmed a 2025 cyberattack on its immigration database that reportedly exposed passport details of world leaders and other high-profile individuals across six countries.",
+      "url": "https://www.business-standard.com/world-news/nigeria-confirms-large-scale-breach-of-world-leaders-travel-documents-126121101400_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-05/07/full/1715073234-9842.jpg",
+      "publishedAt": "2026-12-11T17:29:17Z",
+      "content": "The Nigerian government late Thursday confirmed a large-scale data breach of its migration database after a report reportedly exposed high-profile passports across six countries. The West African nat… [+1233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Abcnews.com"
+      },
+      "author": "KELVIN CHAN",
+      "title": "Hacker exposes VIPs' passports by probing weaknesses in immigration database",
+      "description": "A cybersecurity researcher has exposed vulnerabilities in migration databases, accessing VIP passports, including those of Prince Harry and Meghan",
+      "url": "https://abcnews.com/Technology/wireStory/hacker-exposed-vips-passports-probing-weaknesses-immigration-database-138850629",
+      "urlToImage": "https://i.abcnewsfe.com/a/103f5919-f52f-4b46-9ad6-0c2b5761d159/wirestory_f158b74763f4699786ab4efef66207ef_16x9.jpg?w=1600",
+      "publishedAt": "2026-12-11T17:16:34Z",
+      "content": "A researcher's report on how he was able to access the passports of luminaries such as Prince Harry and his wife Meghan through vulnerabilities in a migration database is the latest example of cybers… [+4777 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Omar Sohail",
+      "title": "Core Ultra 9 4970K BFC Leaks On Geekbench, Obtains Up To 58% Higher Multi-Core Performance Against Top-End Intel & AMD x86 Counterparts, Losing Only To The M5 Max",
+      "description": "Intel’s upcoming Nova Lake-S CPU lineup could be slowly creeping towards an official launch because the company’s 28-core Core Ultra 9 4970K BFC has been spotted on Geekbench 7, shortly after the Core Ultra 9 4950K was spotted on an older version of the datab…",
+      "url": "https://wccftech.com/core-ultra-9-4970k-bfc-leaks-geekbench-58-percent-faster-multi-core/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Intel-Core-Ultra-9-4970K-BFC.jpg",
+      "publishedAt": "2026-12-11T17:08:13Z",
+      "content": "Intels upcoming Nova Lake-S CPU lineup could be slowly creeping towards an official launch because the companys 28-core Core Ultra 9 4970K BFC has been spotted on Geekbench 7, shortly after the Core … [+2623 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+      "description": "Amazon RDS for SQL Server\r\n and Amazon RDS for Oracle\r\n now support cross-Region automated backups for DB instances that use additional storage volumes\r\n. Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS datab…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T15:58:00Z",
+      "content": "Amazon RDS for SQL Server\r\n and Amazon RDS for Oracle\r\n now support cross-Region automated backups for DB instances that use additional storage volumes\r\n. Cross-Region automated backups provide an ad… [+1141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": null,
+      "title": "LockBit 3.0 variant (.vgic1uBAB) ? how I recovered our SMACC/SQL Server accounti",
+      "description": "LockBit 3.0 variant (.vgic1uBAB)  how I recovered our SMACC/SQL Server accounti - posted in Ransomware Help & Tech Support: Hi all,\nIm an accountant at a small trading company in Riyadh, not an IT person. On 6 Dec 2026 our server was hit by a LockBit 3.0 (bu…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820443/lockbit-30-variant-vgic1ubab-how-i-recovered-our-smaccsql-server-accounti/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-11T14:55:04Z",
+      "content": "Hi all,\r\nI'm an accountant at a small trading company in Riyadh, not an IT person. On 6 Dec 2026 our server was hit by a LockBit 3.0 (builder) variant:\r\n<ul><li>extension .vgic1uBAB</li><li>note vgic… [+2949 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Philipotoole.com"
+      },
+      "author": null,
+      "title": "Loading the Dice in SQLite",
+      "description": "rqlite is a lightweight, open-source, fault-tolerant relational database built on SQLite and the Raft consensus protocol. v10.10.0 is out now, and every node in a cluster now gets the same value from RANDOM() for a given write request, wherever or whenever SQ…",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+      "urlToImage": "https://philipotoole.com/wp-content/uploads/2026/12/rqlite-dice-150x150.png?crop=1",
+      "publishedAt": "2026-12-11T14:27:57Z",
+      "content": "rqlite is a lightweight, open-source, fault-tolerant relational database built on SQLite and the Raft consensus protocol.\r\nv10.10.0 is out now, and every node in a cluster now gets the same value fro… [+6160 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "daroc",
+      "title": "Security updates for Friday",
+      "description": "Security updates have been issued by AlmaLinux (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis), Debian (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server), Fedora (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, ho…",
+      "url": "https://lwn.net/Articles/1113163/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T14:06:15Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Emmenual Reddy, Dinesh Kumar, Dharmendra Sharma, Ravneil Nand",
+      "title": "Empathetic dialogue systems: A systematic review of methods, datasets and evaluation framework",
+      "description": "Empathetic dialogue systems are designed to recognize emotional cues in conversation and produce responses that are socially and emotionally appropriate. Interest in these systems has grown because of their potential use in mental health support, education, c…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364441",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364441.g002&size=inline",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "Abstract\r\nEmpathetic dialogue systems are designed to recognize emotional cues in conversation and produce responses that are socially and emotionally appropriate. Interest in these systems has grown… [+80205 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Yile Jin, Na Li",
+      "title": "Protocol: Investigating the role of metabolic reprogramming-mediated ALDH1A1 lactylation in FOXP4-AS1 expression and ferroptosis in endometrial cancer",
+      "description": "Background Metabolic reprogramming is a hallmark of endometrial cancer (EC), and aerobic glycolysis-induced lactylation may modulate protein function during tumor progression. ALDH1A1 was selected as a literature- and database-informed candidate, but its rela…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364186",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364186.g002&size=inline",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "Citation: Jin Y, Li N (2026) Protocol: Investigating the role of metabolic reprogramming-mediated ALDH1A1 lactylation in FOXP4-AS1 expression and ferroptosis in endometrial cancer. PLoS One 21(12):\r\n… [+40978 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "description": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, acces…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including … [+1183 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Yutai Zhao, Peiyao Zhang, Lin Tang, ChangLi Han, Lizhen Xu, Wanjun Zhang, Yang Zhou",
+      "title": "Network toxicology combined with single-cell transcriptomics and immune profiling unravels mechanisms of bisphenol a-driven recurrent pregnancy loss",
+      "description": "Background Recurrent pregnancy loss (RPL) constitutes a prevalent obstetric complication worldwide, with nearly half of affected cases remaining idiopathic due to undefined etiology; effective early diagnostic biomarkers and targeted therapeutic regimens are …",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364337",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364337.g007&size=inline",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "Abstract\r\nBackground\r\nRecurrent pregnancy loss (RPL) constitutes a prevalent obstetric complication worldwide, with nearly half of affected cases remaining idiopathic due to undefined etiology; effec… [+45516 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Aynollah Naderi, Fatemeh Shaabani, Farhad Gholami, Hans Degens",
+      "title": "Injury-specific associations between body mass index and running-related injuries: A systematic review and meta-analysis",
+      "description": "Background Body mass index (BMI) is frequently examined as a potential risk factor for running-related injuries (RRIs); however, the nature and direction of this relationship remain inconsistent across runner populations and specific anatomical conditions. Th…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363353",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363353.g008&size=inline",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "Introduction\r\nRunning, a widely embraced exercise for its health benefits [1], confronts participants with the challenge of sports injuries, as indicated by a recent meta-analysis reporting an averag… [+62384 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Prince Harry, Bill Gates, Angelina Jolie: Celebrities, politicians and tech leaders caught up in massive passport hack - CTV News",
+      "description": "<ol><li>Prince Harry, Bill Gates, Angelina Jolie: Celebrities, politicians and tech leaders caught up in massive passport hack  CTV News\r\n</li><li>A hacker exposed VIPs’ passports by probing weaknesses in an immigration database  Toronto Star\r\n</li><li>Border…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMmM4bUJ4MlB0b3U1RGJpSVJSOU90NDlvaldoZ1R0dHdfTzljNnBSRTBqZmxFQzAtY3ViNHlMNGRLbkNWczRPbS1nZGYtRElPMDRSQmZORjMydVN1QzZYcFByTndzSDJ5UlhPdzJTVHlCcGN4TU13MENGa0pFYnBUTG9FT1NOSElha3RPWTMwQk1yU2ZwalExRHJOdnl3cnZzN1Mya0xOeGNVb084T0ExaDE3aHZPa2hlU2tqZUk4MGVQRXlMNzlFaGowNDFhV2IwODlCTHpURjhjakE1QkJYa2M5djJDUFBQNWRB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAqoY2Fs-hw--G2heVXTd43hb4s71DbD6KlFwBgonmMstbw5S-03bq4lHurq_29nK5ThB2g-7Tq2lU_wBLHSMTL5l-aVwGq",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T13:36:56Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "sohaibthiab",
+      "title": "Show HN: Sideledger – Per-turn receipt of what Claude Code changed outside Git",
+      "description": "Per-turn receipt of what your coding agent changed outside the repo: deploys, pushes, database writes, cloud changes. Rates what can't be undone. Local CLI for Claude Code. - sohaibt/sideledger",
+      "url": "https://github.com/sohaibt/sideledger",
+      "urlToImage": "https://opengraph.githubassets.com/0a4663804fe4a84d470fd1fb3c925981b2172e8c04b404d178f0b1bbd72d225c/sohaibt/sideledger",
+      "publishedAt": "2026-12-11T13:28:08Z",
+      "content": "A local CLI that gives you a per-turn receipt of what your coding agent changed outside the repo: deploys, pushes, database writes and cloud changes.\r\nA clean Git diff can hide a dropped table. File … [+5363 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Sarah Boyce",
+      "title": "Changeset [9ddf41bb]: [6.1.x] Fixed #37519, Refs #31317 -- Preserved unrelated deferred SQL ...",
+      "description": "[6.1.x] Fixed #37519, Refs #31317 -- Preserved unrelated deferred SQL when removing unique_together.\n\n\nRegression in cd385e6b8c16b51f68c1f220ff09a4cfd679af0c.\n\n\nBackport of f608b2407eb85b6874ba1b80c7fd4967bfef8164 from main.",
+      "url": "https://github.com/django/django/commit/9ddf41bbe7026e0f2b5c32f9c838042571e6a987",
+      "urlToImage": "https://opengraph.githubassets.com/3495c571871c94ada62d6cec29c42aae840d35e0b3fda75430c5294847d06f07/django/django/commit/9ddf41bbe7026e0f2b5c32f9c838042571e6a987",
+      "publishedAt": "2026-12-11T13:05:05Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Sarah Boyce",
+      "title": "Changeset [f608b240]: Fixed #37519, Refs #31317 -- Preserved unrelated deferred SQL when ...",
+      "description": "Fixed #37519, Refs #31317 -- Preserved unrelated deferred SQL when removing unique_together.\n\n\nRegression in cd385e6b8c16b51f68c1f220ff09a4cfd679af0c.",
+      "url": "https://github.com/django/django/commit/f608b2407eb85b6874ba1b80c7fd4967bfef8164",
+      "urlToImage": "https://opengraph.githubassets.com/9d18799f798998ebdc70246e42ebfbbfc85cb98aee5215c860b8c553d15443f2/django/django/commit/f608b2407eb85b6874ba1b80c7fd4967bfef8164",
+      "publishedAt": "2026-12-11T13:04:02Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Enzom.dev"
+      },
+      "author": "emadda",
+      "title": "Show HN: Binos – A SQL GUI for remote SQLite databases",
+      "description": "Hello HN,This is a SQL GUI I created.I often use SQLite for my own software, but there did not seem to be a good GUI for SQLite that works for remote SQLite databases.Binos focuses on using your native browser tabs for window management. It provides URL addre…",
+      "url": "https://binos.enzom.dev",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T12:28:36Z",
+      "content": "https://dev-tools.lab-fox.ts.net\r\nhttps://billing-prod.lab-fox.ts.net\r\nhttps://orders-staging.lab-fox.ts.net\r\nRead and write SQLite database files wherever they are in the world.\r\nBinos (short for bi… [+769 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Red-gate.com"
+      },
+      "author": "Koen Verbeeck",
+      "title": "How to build snapshot fact tables with dbt (periodic and accumulating)",
+      "description": "Learn how to build periodic and accumulating snapshot fact tables in dbt with incremental models, using delete+insert and merge strategies, with SQL examples.…\nThe post How to build snapshot fact tables with dbt (periodic and accumulating) appeared first on S…",
+      "url": "https://www.red-gate.com/simple-talk/data-analytics/snapshot-fact-tables-dbt/",
+      "urlToImage": "https://www.red-gate.com/simple-talk/wp-content/uploads/2025/06/DBT-Simple-Talk-scaled.jpg",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "content": "A snapshot fact table captures the state of your data at a point in time, rather than recording individual events. In dbt (data build tool), you can build both snapshot types as incremental models.\r\n… [+16577 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mostafasudo",
+      "title": "Show HN: Worktree-compose – give each Git worktree its own Docker Compose stack",
+      "description": "Zero-config Docker Compose isolation for git worktrees: run parallel AI coding agents, each with its own ports, database and containers. #1 DevHunt Product of the Week. - mostafasudo/worktree-compose",
+      "url": "https://github.com/mostafasudo/worktree-compose",
+      "urlToImage": "https://repository-images.githubusercontent.com/1164759659/bc020150-dbbe-43c6-a512-4ab947081f71",
+      "publishedAt": "2026-12-11T11:47:22Z",
+      "content": "Put several AI agents or developers on one repo, each in its own git worktree, and they fight over one Docker Compose setup: the same ports, the same database, the same container names. wtc reads the… [+6600 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Save Comments Share Aa + Text Size Small Medium Large Print",
+      "title": "PM Modi, Prince Harry caught in massive passport data breach confirmed by Nigeria",
+      "description": "Nigeria has confirmed that its immigration database was hit by a cyberattack in 2025. The British government, meanwhile, is investigating whether passport details belonging to its nationals were exposed through the international databases. The Associated Pres…",
+      "url": "https://timesofindia.indiatimes.com/india/pm-modi-prince-harry-caught-in-massive-passport-data-breach-confirmed-by-nigeria/articleshow/136652048.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/msid-136652905,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-11T11:13:45Z",
+      "content": "Share your thoughts in the comments\r\nInsightfulAgreeDisagreeSkepticalConcerningPromisingWorth ReadingBig Development\r\nBe respectful · TOI community guidelines"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": "Eike Stepper",
+      "title": "Eike Stepper: CDO 4.37 — To Boldly Go Where We Have Never Gone Before",
+      "description": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was just the beginning.With Eclipse CDO 4.37, we're setting our …",
+      "url": "http://thegordian.blogspot.com/2026/12/cdo-437-to-boldly-go-where-we-have.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyey9HuJqLLiocGNQKM3UNB1aT3dwqafjoOiPs3Ekg1vGANO6Kn277PXBI_eVngL_zsBfPFn02gVZFvZkTUE-tohF28ODyLtP15zG1mLBfYmn2H4Dl5ZLyAiP1A4yhXf3DdhaTPWhuXdEs2p80khePueEVX60vdCV4JlpxhRcOVzYurNEsLd5bDLkQeHw/w1200-h630-p-k-no-nu/Eclipse%20CDO%202026%20im%20Galaxienflug.png",
+      "publishedAt": "2026-12-11T11:09:48Z",
+      "content": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was … [+12040 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Esc-net.de"
+      },
+      "author": "Eike Stepper",
+      "title": "Eike Stepper: CDO 4.37 — To Boldly Go Where We Have Never Gone Before",
+      "description": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was just the beginning.With Eclipse CDO 4.37, we're setting our …",
+      "url": "https://blog.esc-net.de/2026/12/cdo-437-to-boldly-go-where-we-have.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyey9HuJqLLiocGNQKM3UNB1aT3dwqafjoOiPs3Ekg1vGANO6Kn277PXBI_eVngL_zsBfPFn02gVZFvZkTUE-tohF28ODyLtP15zG1mLBfYmn2H4Dl5ZLyAiP1A4yhXf3DdhaTPWhuXdEs2p80khePueEVX60vdCV4JlpxhRcOVzYurNEsLd5bDLkQeHw/w1200-h630-p-k-no-nu/Eclipse%20CDO%202026%20im%20Galaxienflug.png",
+      "publishedAt": "2026-12-11T11:09:48Z",
+      "content": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was … [+12040 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Esc-net.de"
+      },
+      "author": "Eike Stepper",
+      "title": "Eike Stepper: CDO 4.37 — To Boldly Go Where We Have Never Gone Before",
+      "description": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was just the beginning.With Eclipse CDO 4.37, we're setting our …",
+      "url": "http://blog.esc-net.de/2026/12/cdo-437-to-boldly-go-where-we-have.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyey9HuJqLLiocGNQKM3UNB1aT3dwqafjoOiPs3Ekg1vGANO6Kn277PXBI_eVngL_zsBfPFn02gVZFvZkTUE-tohF28ODyLtP15zG1mLBfYmn2H4Dl5ZLyAiP1A4yhXf3DdhaTPWhuXdEs2p80khePueEVX60vdCV4JlpxhRcOVzYurNEsLd5bDLkQeHw/w1200-h630-p-k-no-nu/Eclipse%20CDO%202026%20im%20Galaxienflug.png",
+      "publishedAt": "2026-12-11T11:09:48Z",
+      "content": "Just over a month ago, we celebrated a successful touchdown on Maven Central. Eclipse CDO and Net4j had arrived in a new world, opening up exciting opportunities for Java developers.But the Moon was … [+12040 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Shanmughasundaram J",
+      "title": "Tamil Nadu plans real-time digital tracking of mineral mining, transport and revenue collection to strengthen monitoring and enforcement",
+      "description": "Tamil Nadu has approved a Rs 3-crore allocation in its 2026–27 revised budget to prepare a detailed project report for a digital mineral governance platform. The proposed system aims to create a real-time database of the state's mineral resources and track th…",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-plans-real-time-digital-tracking-of-mineral-mining-transport-and-revenue-collection-to-strengthen-monitoring-and-enforcement/articleshow/136652362.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136652538/136652538.jpg",
+      "publishedAt": "2026-12-11T11:01:28Z",
+      "content": "<ul><li>News</li>\r\n<li>City News</li>\r\n<li>chennai News</li>\r\n<li>Tamil Nadu plans real-time digital tracking of mineral mining, transport and revenue collection to strengthen monitoring and enforcem… [+1961 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Orson Peters",
+      "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
+      "description": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-dr…",
+      "url": "https://www.infoq.com/presentations/async-rust-polars/",
+      "urlToImage": "https://res.infoq.com/presentations/async-rust-polars/en/mediumimage/OrsonPeters-medium-1794402687707.jpg",
+      "publishedAt": "2026-12-11T11:00:00Z",
+      "content": "Transcript\r\nOrson Peters: I work at Polars. I've worked on several sorting algorithms, hashing algorithms. If you are a user of Rust, you may have heard of slotmap, which I made. I do a lot of open-s… [+38613 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Motorsport.com"
+      },
+      "author": "Rahaan Mazumder",
+      "title": "Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren",
+      "description": "Gianpiero Lambiase reveals the Max Verstappen tricks stored in his \"database\" ahead of his move to McLaren",
+      "url": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/44366a0d9965b4a84933bf748ccd1bbbefd3a18da64065ba2f08ba506e63d57c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F9232e1b35b014706e529bf1e423f2292.jpg_up.jpg",
+      "publishedAt": "2026-12-11T10:40:16Z",
+      "content": "McLaren is not just recruiting a championship-winning strategist when Gianpiero Lambiase arrives in Woking; it is bringing in a decade of frontline intelligence on how Max Verstappen breaks down a gr… [+2969 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Joyfulcraftsmen.com"
+      },
+      "author": "Joyful Craftsmen",
+      "title": "Data Warehouse vs Data Lake vs Data Lakehouse: Executive Guide",
+      "description": "Data warehouse vs data lake vs data lakehouse: what each one does for the business, where it goes wrong, where a feature store fits, and five questions to ask...\nThe post Data Warehouse vs Data Lake vs Data Lakehouse: Executive Guide appeared first on SQLServ…",
+      "url": "https://joyfulcraftsmen.com/data-warehouse-vs-data-lake-vs-data-lakehouse/",
+      "urlToImage": "https://joyfulcraftsmen.com/wp-content/uploads/2026/12/data-warehouse-architecture.webp",
+      "publishedAt": "2026-12-11T10:39:41Z",
+      "content": "A data warehouse is where your reporting lives. Data is pulled from operational systems such as your ERP, CRM and app databases, cleaned, and organised into well-defined tables before anyone queries … [+1738 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Jasmine Andersson",
+      "title": "U.K. government reportedly investigating passport image leak involving royal couple",
+      "description": "Sensitive travel and passport details belonging to Sam Altman, Prince Harry, Meghan Markle, Angelina Jolie and Bill Gates appear to have been posted online by a U.S. cybersecurity researcher. Eaton Zveare published partially redacted images on his blog that a…",
+      "url": "https://www.yahoo.com/news/us/article/passports-of-prince-harry-and-meghan-sam-altman-bill-gates-and-more-apparently-posted-online-urgent-investigation-launched-102215644.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7a09c15d64706f4321ebb95296789ca85aa4a6214573cf3c6566b54c2cb47932/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F157ee5e4-4856-47c1-9849-65ef59b277f3",
+      "publishedAt": "2026-12-11T10:22:15Z",
+      "content": "Sensitive travel and passport details belonging to Sam Altman, Prince Harry, Meghan Markle, Angelina Jolie and Bill Gates appear to have been posted online by a U.S. cybersecurity researcher. \r\nEaton… [+2598 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "btarunr",
+      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
+      "description": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99) and ins…",
+      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
+      "urlToImage": "https://www.techpowerup.com/img/afRenXMffw6Fc720.jpg",
+      "publishedAt": "2026-12-11T09:47:27Z",
+      "content": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lif… [+1912 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Abcnews.com"
+      },
+      "author": "The Associated Press",
+      "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
+      "description": "The Nigerian government has confirmed a large-scale data breach of its migration database",
+      "url": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
+      "urlToImage": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
+      "publishedAt": "2026-12-11T09:10:53Z",
+      "content": "LAGOS, Nigeria -- The Nigerian government late Thursday confirmed a large-scale data breach of its migration database after a report reportedly exposed high-profile passports across six countries.\r\nT… [+1251 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stackoverflow.blog"
+      },
+      "author": "Phoebe Sajor",
+      "title": "Turning watts into tokens without melting the rack",
+      "description": "Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bottlenecks and reindustrialization are shaping AI infrastructure, and why real-time industrial te…",
+      "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+      "urlToImage": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format",
+      "publishedAt": "2026-12-11T08:20:34Z",
+      "content": "December 11, 2026Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bottlenecks and reind… [+131 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Royals and world leaders' passport details apparently leaked as Burnham warns of UK security implications - BBC",
+      "description": "<ol><li>Royals and world leaders' passport details apparently leaked as Burnham warns of UK security implications  BBC\r\n</li><li>India Reaches Out To Nigerian Government To Trace PM Modi's Visa Data Breach  NDTV\r\n</li><li>Passport details of Harry and Meghan,…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiVkFVX3lxTE94RWdoLUhfZ3ZGbzR6ZkNHaW1jZFkzTGFORzUwRFJiU2NKR0prZkVoYjV5VVNpZFUzVkpmR0otQ3NKaWZ5cXdVM3dqemdkOEdmbVNWWjJ3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDMVF0cX1qhFADpbgbZzMT692qZxXfO0usQx91qfAY7UaYc8DAGfM0vr03iuyzKlrDri2INZV6IWv-ONiG3HHr0ziPMVenM",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T07:56:36Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Sugges",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/99df8d27aa53e89c",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-11T06:08:34Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": "abc-news-au",
+        "name": "ABC News (AU)"
+      },
+      "author": "Paige Cockburn",
+      "title": "Attorney-general's department apologises for family law cyber attack",
+      "description": "Family law practitioners have been advised to consider their safety as a register containing their personal information becomes the latest database to fall victim to a cyber attack.",
+      "url": "https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054",
+      "urlToImage": "https://live-production.wcms.abc-cdn.net.au/c21712ae390f1a272bdbe4c26e3c74a5?impolicy=wcms_crop_resize&cropH=576&cropW=1024&xPos=0&yPos=53&width=862&height=485",
+      "publishedAt": "2026-12-11T04:57:13Z",
+      "content": "The Australian attorney-general's department is the latest to be hit by a wave of cyber attacks and legal practitioners are being warned about potential risks to their personal safety.\r\nMillions of A… [+5030 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Modernanalyst.com"
+      },
+      "author": "adrian",
+      "title": "The Requirements Traceability Matrix Is Not a Sign-Off Artifact. It's a Release Gate.",
+      "description": "A practitioner's analysis of requirement-to-test traceability in regulated delivery\n\nAbstract\n\nRegulated delivery environments eligibility systems, commercial lending, investment operations share a common failure mode: a requirement is approved, implemented, …",
+      "url": "https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/8253/The-Requirements-Traceability-Matrix-Is-Not-a-Sign-Off-Artifact-Its-a-Release-Gate.aspx",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T04:52:00Z",
+      "content": "A practitioner's analysis of requirement-to-test traceability in regulated delivery\r\nAbstract\r\nRegulated delivery environments eligibility systems, commercial lending, investment operations share a c… [+9907 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "amirapanel",
+      "title": "Show HN: Amira Solo – an open-source hosting panel with a built-in MCP server",
+      "description": "Amira Solo Community — open-source (AGPLv3) hosting control panel for one server: websites, email, databases and Docker on your own server, with MCP tools for AI. - AmiraPanel/amirapanelsolo",
+      "url": "https://github.com/AmiraPanel/amirapanelsolo",
+      "urlToImage": "https://opengraph.githubassets.com/67771fc7690af972f30c23ff91c43e71474a24ea662ebcc918f7e38a4ba836a3/AmiraPanel/amirapanelsolo",
+      "publishedAt": "2026-12-11T04:28:03Z",
+      "content": "Host websites and email on your own server, even one with no public IP.\r\nAmira Solo is a hosting control panel for one server and one owner: your VPS, a\r\nmachine at home, or a box in the office. It i… [+12782 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Vijaya Srivastava",
+      "title": "Passport details of royals, global leaders leaked in major security breach: Report",
+      "description": "A major security breach has unveiled sensitive travel data and passport information of high-profile individuals, affecting immigration systems in several nations, including Nigeria and Ethiopia. Cybersecurity expert Eaton Zveare identified critical vulnerabil…",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/passport-details-of-royals-global-leaders-leaked-in-major-security-breach-report/articleshow/136641362.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136641442/136641442.jpg",
+      "publishedAt": "2026-12-11T03:17:20Z",
+      "content": "Passports and sensitive travel information belonging to Prime Minister Narendra Modi, several world leaders, members of royal families and prominent business figures were exposed in a major security … [+5876 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Minethatdata.com"
+      },
+      "author": "Unknown",
+      "title": "Great Moments in Diminishing Returns History",
+      "description": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "url": "https://blog.minethatdata.com/2026/12/great-moments-in-diminishing-returns.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglaZlXJkZtHjGE3IvuLhBpulk6JXW2fALDPoeUncwCmHJ_G2flX6lZGarxvngz-whtBhEglzoLBGnrL-766qGo0Pw-bifPQkG9u6snvv0aZXWkkX9SYbxKeiW2g3Wr2tkdQ6DEFFNUOgKYGWEXWk595XoCJk6n7vnqt784PP59X0EXsxUYJNHiWQ/w1200-h630-p-k-no-nu/image.png",
+      "publishedAt": "2026-12-11T03:10:00Z",
+      "content": "I've told you this story before, only because what Eddie Bauer put my employees through was the very definition of \"red tape\".When we built a sales/marketing plan for a season (Spring/Summer was one … [+3862 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says - PBS",
+      "description": "<ol><li>FBI portal hack compromised personal data of at least 100,000 people, lawmaker says  PBS\r\n</li><li>ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says  Reuters\r\n</li><li>Patel told FBI employees not …",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW1kWUo2em5IbW9kMG5SRW5uSTNnblVXS0RYMHZmdXVhSHlvU0hFTHFSNjZnWEZMM2s5eGxXVmRyN0E0Vll3MDUwZWxxemNRaGdfUFJpX1l0Vy1kRXF4eFNNakJtN09MVFBmb2d4Z2ZIdVBEVXQ2VG9mSDliSVpSQnZFdk5SbmZKVUhBZFZOTEUxODFxMW9Xb0dNQU9SZWF4WjZyRTRIdXJaZVpMZFBUX2Q3UUlVS3htUFVN?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDOzikA2n0-EeRF5aKomHlq9dwHeGvUdUa9Indt210_FL8rCmzj2MD3Yppqd6Gj3uWnxMSJtHfgoj4HyPPleIn-bhY8RZUk",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T00:47:37Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sqlservercentral.com"
+      },
+      "author": "Oleg Naryzhnykh",
+      "title": "A Job Queue Table in SQL Server: Six Ways to Claim a Job, Measured",
+      "description": "This article is about how to claim a job from a queue table in SQL Server. The queue table is easy to write. It is the claim that is hard.\nThe post A Job Queue Table in SQL Server: Six Ways to Claim a Job, Measured appeared first on SQLServerCentral.",
+      "url": "https://www.sqlservercentral.com/articles/a-job-queue-table-in-sql-server-six-ways-to-claim-a-job-measured",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T00:00:17Z",
+      "content": "This article is about how to claim a job from a queue table in SQL Server. The queue table is easy to write. It is the claim that is hard.\r\nTwo workers must not get the same job at once. One worker m… [+22564 chars]"
+    }
+  ]
+}

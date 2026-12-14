@@ -1,0 +1,851 @@
+{
+  "status": "ok",
+  "totalResults": 65,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Lucas Tamagna-Darr",
+      "title": "Assess your post-quantum readiness with Tenable One",
+      "description": "To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environ…",
+      "url": "https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/Assess%20your%20post-quantum%20readiness%20with%20Tenable%20One.png",
+      "publishedAt": "2026-12-03T23:27:00Z",
+      "content": "To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory … [+10258 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Critical 21-Year-Old Linux Flaw Lets Hackers Bypass IPv6 Firewall Rules",
+      "description": "A critical Linux kernel vulnerability (CVE-2026-139281) dating back to January 2006 allows unauthenticated remote attackers to bypass IPv6 firewall rules and potentially access restricted network services. The flaw affects the kernel's Netfilter connection tr…",
+      "url": "https://it.slashdot.org/story/26/12/03/2213233/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules",
+      "urlToImage": "https://a.fsdn.com/sd/topics/security_64.png",
+      "publishedAt": "2026-12-03T23:00:00Z",
+      "content": "In an example provided by Linux kernel developers, a specially crafted IPv6 packet could be recorded by conntrack as traffic destined for UDP port 53, commonly used for DNS, while its payload is actu… [+951 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Joachim-breitner.de"
+      },
+      "author": "Joachim Breitner",
+      "title": "Joachim Breitner: Riemann con leche",
+      "description": "Earlier this November, an AI-written proof of the Riemann Hypothesis was published by Alpöge, written in the language of the Lean theorem prover and when the community rushed to check its validity, it reached for con-leche, a formally verified checker for Lea…",
+      "url": "https://www.joachim-breitner.de/blog/820-Riemann_con_leche",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T22:43:53Z",
+      "content": "Earlier this November, an AI-written proof of the Riemann Hypothesis was published by Alpöge, written in the language of the Lean theorem prover and when the community rushed to check its validity, i… [+28743 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Agility Robotics Stock Spikes on Humanoid Air Force Contract",
+      "description": "Agility Robotics Inc (NASDAQ:AGLT) shares are jumping in extended trading Thursday after the company was awarded a U.S. Air Force contract.",
+      "url": "https://biztoc.com/x/14a7be0aff38e814",
+      "urlToImage": "https://cdn.biztoc.com/14a7be0aff38e814_s.webp",
+      "publishedAt": "2026-12-03T22:17:10Z",
+      "content": "Agility Robotics Inc (NASDAQ:AGLT) shares are jumping in extended trading Thursday after the company was awarded a U.S. Air Force contract.\r\nThis story appeared on benzinga.com, 2026-12-03 21:46:27."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Foundation cofounder sues Eric Trump-backed robotics startup, alleging he was fired after questioning CEO's $4.6 million loan",
+      "description": "CEO Sankaet Pathak\nFoundation\nFoundation founder Mike LeBlanc alleges he was fired after questioning a $4.6 million loan to CEO Sankaet Pathak.\nIn a lawsuit against the startup, LeBlanc claims he urged the board to stop employees from working without pay.\nFou…",
+      "url": "https://biztoc.com/x/622e416f3693c6f9",
+      "urlToImage": "https://cdn.biztoc.com/622e416f3693c6f9_s.webp",
+      "publishedAt": "2026-12-03T22:14:49Z",
+      "content": "CEO Sankaet PathakFoundationFoundation founder Mike LeBlanc alleges he was fired after questioning a $4.6 million loan to CEO Sankaet Pathak.In a lawsuit against the startup, LeBlanc claims he urged … [+147 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Rya Jetha",
+      "title": "Foundation cofounder sues Eric Trump-backed robotics startup, alleging he was fired after questioning CEO's $4.6 million loan",
+      "description": "Foundation cofounder Mike LeBlanc says he was fired after questioning a $4.6 million loan to CEO Sankaet Pathak.",
+      "url": "https://www.businessinsider.com/cofounder-sues-eric-trump-backed-robotics-startup-over-firing-2026-12",
+      "urlToImage": "https://i.insider.com/6b11e49f7d34d45ff040b2ad?width=1200&format=jpeg",
+      "publishedAt": "2026-12-03T21:57:22Z",
+      "content": "CEO Sankaet PathakFoundation\r\n<ul><li>Foundation founder Mike LeBlanc alleges he was fired after questioning a $4.6 million loan to CEO Sankaet Pathak.</li><li>In a lawsuit against the startup, LeBla… [+4051 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Jenny List",
+      "title": "A Robot Dog For The Rest Of Us",
+      "description": "We’ve all seen those robot dogs from the well-known robotics company, the mildly creepy ones that exude surveillance state vibes. But how many of us have built one for ourselves? [Blacksheep9…",
+      "url": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/robodog-featured.jpg",
+      "publishedAt": "2026-12-03T21:07:18Z",
+      "content": "We’ve all seen those robot dogs from the well-known robotics company, the mildly creepy ones that exude surveillance state vibes. But how many of us have built one for ourselves? [Blacksheep909] has,… [+829 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "catch",
+      "title": "drupal 11.5.0-rc1",
+      "description": "This is a release candidate for the next minor version (feature release) of Drupal 11. Release candidates are not supported for production sites, but they are intended for widespread testing in preparation for the upcoming stable release. More information on …",
+      "url": "https://www.drupal.org/project/drupal/releases/11.5.0-rc1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T21:00:40Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "China Proposes Rules to Limit Human-Robot Romance",
+      "description": "You’ve probably encountered a story, whether in a book or a film, about a human falling in love with a humanoid robot. It’s a trope that’s centuries—yes, centuries—old. But recent advances in humanoid robotics suggest that the trope could be edging closer to …",
+      "url": "https://biztoc.com/x/1127c4e7b99fe4f0",
+      "urlToImage": "https://cdn.biztoc.com/1127c4e7b99fe4f0_s.webp",
+      "publishedAt": "2026-12-03T20:46:38Z",
+      "content": "Youve probably encountered a story, whether in a book or a film, about a human falling in love with a humanoid robot. Its a trope thats centuriesyes, centuriesold. But recent advances in humanoid rob… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "LotAGuard",
+      "description": "Runtime security monitor bridging MCP JSON-RPC 2.0 and OS kernel telemetry (Linux eBPF & Windows Sysmon) to detect hijacked autonomous coding agents.",
+      "url": "https://kitploit.com/en/tools/github/jeremy1392/lotaguard",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/61782/ea72fc089532cebca443d7f63673b1a687aa846910ae241194759489ede9da7b-social-v1.webp",
+      "publishedAt": "2026-12-03T19:55:35Z",
+      "content": "LotAGuard is a cross-layer runtime monitor and synchronous kernel enforcer for autonomous AI coding agents powered by large language models (LLMs) over the Model Context Protocol (MCP).\r\nBecause auto… [+5962 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fujirumors.com"
+      },
+      "author": "Patrick",
+      "title": "Fujifilm Manager Talks X-T6 Autofocus Development, Future Firmware, the Future of White Pixels and New AF Motors",
+      "description": "Fujifilm X-T6  USA: BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera Japanese Fujifilm Manager Jun Watanabe gave an interview to Petapixel talking about the Fujifilm X-T6 development. I will give you a quick summary down bel…",
+      "url": "https://www.fujirumors.com/fujifilm-manager-talks-x-t6-autofocus-development-future-firmware-the-future-of-white-pixels-and-new-af-motors/",
+      "urlToImage": "https://www.fujirumors.com/wp-content/uploads/2026/12/Fujifilm-Manager-X-T6.png",
+      "publishedAt": "2026-12-03T19:51:48Z",
+      "content": "Disclaimer: Fujirumors has no affiliation with any of the equipment manufacturers mentioned on this site. Please visit their official websites by typing the specific brand name and adding .com after … [+769 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Some M5 Macs Have a Studio Display XDR Problem",
+      "description": "M5 Pro, M5 Max, and M5 Ultra Mac owners have found that there's an ongoing bug with Apple's Studio Display XDR and other 120Hz+ displays. When scrolling in apps, there is a slight stutter or choppiness when the display is set to 120Hz or above (on supported d…",
+      "url": "https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/",
+      "urlToImage": "https://images.macrumors.com/t/2KCK7C55uUJVBlksKBUWWle6Prc=/1600x0/article-new/2026/03/studio-display-xdr.jpg",
+      "publishedAt": "2026-12-03T19:30:38Z",
+      "content": "M5 Pro, M5 Max, and M5 Ultra Mac owners have found that there's an ongoing bug with Apple's Studio Display XDR and other 120Hz+ displays. When scrolling in apps, there is a slight stutter or choppine… [+2080 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Lawrence Abrams",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "description": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux.jpg",
+      "publishedAt": "2026-12-03T19:21:39Z",
+      "content": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.\r\nThe vulnerability, tracked as CVE-2026-139281… [+2955 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ComicBook.com"
+      },
+      "author": "Darrus Jr Myles",
+      "title": "Sony Releases Final PS4 Update of 2026",
+      "description": "Sony has released another system software update for PlayStation 4, giving the aging console a fresh firmware patch as 2026 approaches its end. PS4 update 14.04 is available now, arriving on December 3 with a small set of changes focused entirely on system se…",
+      "url": "https://comicbook.com/gaming/news/sony-releases-final-ps4-update-of-2026/",
+      "urlToImage": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Sony-PlayStation-Main-Logo.jpg",
+      "publishedAt": "2026-12-03T18:04:26Z",
+      "content": "Sony has released another system software update for PlayStation 4, giving the aging console a fresh firmware patch as 2026 approaches its end. PS4 update 14.04 is available now, arriving on December… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Levi Li",
+      "title": "Huawei's HarmonyOS bet pays off for 71,000 staff",
+      "description": "Huawei has rewarded almost 71,000 people for building HarmonyOS. Twelve years in, it is the only operating system of real scale outside the Android–iOS duopoly. More than 103 million phones, tablets and PCs run HarmonyOS 5, 6 or 7, and its ecosystem spans ove…",
+      "url": "https://www.digitimes.com/news/a20261203VL211/huawei-harmonyos-staff-android-apps.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261203VL211_files/2_s.jpg",
+      "publishedAt": "2026-12-03T17:52:00Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "This Tiny, Free Windows 11 Repair Tool Can Fix Dozens of Annoying OS Issues With a Single Click",
+      "description": "Despite Microsoft's ongoing efforts to improve Windows 11, the operating system remains susceptible to a plethora of bugs and technical issues. From broken Windows Update installations and connectivity problems to malfunctioning system applications, troublesh…",
+      "url": "https://wccftech.com/this-tiny-free-windows-11-repair-tool-can-fix-dozens-of-annoying-os-issues-with-a-single-click/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-9.jpg",
+      "publishedAt": "2026-12-03T17:40:02Z",
+      "content": "Despite Microsoft's ongoing efforts to improve Windows 11, the operating system remains susceptible to a plethora of bugs and technical issues. From broken Windows Update installations and connectivi… [+3830 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S",
+      "description": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
+      "url": "https://biztoc.com/x/f6bbd2a0fca63e63",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-03T17:26:37Z",
+      "content": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.\r\nThis story appeared on cnbc.com, 2026-12-03 17:15:25."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Hayley Cuccinello",
+      "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
+      "description": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
+      "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108562510-1796224305957-gettyimages-2306005567-20261014-a7401226.jpeg?v=1796224313&w=1200&h=675",
+      "publishedAt": "2026-12-03T17:15:25Z",
+      "content": "A version of this article appeared in CNBC's Inside Wealth newsletter, a weekly guide to the high-net-worth investor and consumer. Sign up to receive future editions straight to your inbox.\r\nAs Wall … [+2616 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'net-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=007722b8211f7b34fdf21b1e6a9c32497633ea29",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:04:50Z",
+      "content": "Pull networking fixes from Paolo Abeni:\n \"Including fixes from netfilter, Bluetooth, CAN and LoWPAN\n\n Previous releases - regressions:\n\n - core:\n - limit pagecache folio refcount\n - don't leave napi-… [+2883 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Alpine Linux 3.25 Modernizes Its Lightweight Foundation With Kernel 7.3 and PostgreSQL 19",
+      "description": "by George Whittaker\r\n\n \n Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Released on December 3, 2026, the first v…",
+      "url": "https://www.linuxjournal.com/content/alpine-linux-325-modernizes-its-lightweight-foundation-kernel-73-and-postgresql-19",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Releas… [+50645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'gpio-fixes-for-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/brgl/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ac59c6b3d27768be22c54422502bae5d156b56a1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T16:48:31Z",
+      "content": "Pull gpio fixes from Bartosz Golaszewski:\n \"GPIO core fixes:\n - fix a memory leak in GPIO sysfs unexport path\n - avoid undersized array bitmap in GPIO get value fastpath\n\n GPIO driver fixes:\n - fix G… [+1299 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'slab-for-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/mm/slab",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b51cf74eaf619ad60b5334d112c12e40eb6eb664",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T16:38:56Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nofilmschool.com"
+      },
+      "author": "Jourdan Aldredge",
+      "title": "The New Nikon Z70 is a Powerful Hybrid APS-C Camera With RAW 8K and 32-Bit Float Audio",
+      "description": "We told you that once we got past the holiday, the floodgates were likely to open. A day after Fujifilm unveiled its new X-T6\r\n, we have another new camera announcement to check out. The Nikon Z70 is another APS-C option that might be designed more for photog…",
+      "url": "https://nofilmschool.com/nikon-z70-announcement",
+      "urlToImage": "https://nofilmschool.com/media-library/image.png?id=68822740&width=1200&height=600&coordinates=0%2C56%2C0%2C57",
+      "publishedAt": "2026-12-03T16:11:11Z",
+      "content": "We told you that once we got past the holiday, the floodgates were likely to open. A day after Fujifilm unveiled its new X-T6\r\n, we have another new camera announcement to check out. The Nikon Z70 is… [+2835 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "crediblejhj",
+      "title": "Show HN: I made a vector database that runs on an ESP32",
+      "description": "Livero is a small database engine which can store and search vector data in constrained environments like microcontroller and mobile devices. - beginner-jhj/livero",
+      "url": "https://github.com/beginner-jhj/livero",
+      "urlToImage": "https://opengraph.githubassets.com/08507493c0f9cdc63a95d1cc752ff225eb04b27395277ed75ee78dcdaf3ddfc7/beginner-jhj/livero",
+      "publishedAt": "2026-12-03T15:25:39Z",
+      "content": "English | \r\n<ul><li>Livero is a small database engine which can store and search vector data in constrained environments like microcontroller and mobile devices.\r\n</li><li>Runs on an ESP32-S3 board (… [+8319 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "poims",
+      "title": "Show HN: imp – a workflow engine for coding agents",
+      "description": "This project (imp) is my attempt at bringing some order to the chaos that is LLM coding, with the idea of making it more like a structured development process rather than ad-hoc chat sessions.Its main design goals: - generate maintainable code by using prompt…",
+      "url": "https://github.com/jpoimboe/imp",
+      "urlToImage": "https://opengraph.githubassets.com/6f5d1e6b3ba8ad45e39360aec1db9e81d5260ece530381e9f3ea2c34bd3c8e1f/jpoimboe/imp",
+      "publishedAt": "2026-12-03T15:11:09Z",
+      "content": "imp is a workflow engine for coding agents.\r\nThis project is my attempt at bringing some order to the chaos that is LLM\r\ncoding, with the idea of making it more like a structured development process\r… [+14106 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
+      "description": "A public exploit targets a critical vBulletin flaw, allowing unauthenticated attackers to execute commands and access sensitive forum data. A public proof-of-concept exploit is now available for a critical vBulletin flaw. It allows anyone, even without an acc…",
+      "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2020/05/vBulletin-Logo.jpg",
+      "publishedAt": "2026-12-03T14:46:13Z",
+      "content": "Critical vBulletin Flaw Allows Remote Code Execution Without Login\r\nA public proof-of-concept exploit is now available for a critical vBulletin flaw. It allows anyone, even without an account, to run… [+5633 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Andy",
+      "title": "Apple Music 原生登陸 BMW 及 MINI　約 200 萬輛車適用",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796308902132\"} -->\nBMW 宣佈，Apple Music 現可作為專用原生應用，在約 200 萬輛兼容的 BMW 及 MINI 車輛中下載使用。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"canvasClassName\":\"cnvs-block-core-heading-1796308902134\"} -->\n原生應用免 Ca…",
+      "url": "https://www.newmobilelife.com/2026/12/03/apple-music-bmw-mini-native-app/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/Apple-Music-Bmw-Vehicles.jpg",
+      "publishedAt": "2026-12-03T14:45:33Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796308902132\"} -->\nBMW 宣佈，Apple Music 現可作為專用原生應用，在約 200 萬輛兼容的 BMW 及 MINI 車輛中下載使用。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"canvasClas… [+1175 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Attackmagazine.com"
+      },
+      "author": "Adam Douglas",
+      "title": "Ten of the Best Drum Machine Firmware Mods",
+      "description": "<!-- wp:paragraph -->\nExtend the life of your rhythm box with these third-party drum machine firmware mods. Just be careful not to brick it!\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\nIt’s a veritable hack-a-thon out there, with drum machine firmware mods …",
+      "url": "https://www.attackmagazine.com/reviews/the-best/ten-of-the-best-drum-machine-firmware-mods/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T14:16:06Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Microsoft Finally Explains Why Windows 11’s File Explorer Was So Slow, Says It Has Eliminated 80% Of Hang-Causing Issues",
+      "description": "Microsoft's ongoing efforts to make Windows 11 a faster, leaner, and more reliable operating system appear to be bearing fruit. During its recent Ignite 2026 conference, the Redmond giant revealed that it had eliminated approximately 80% of the underlying iss…",
+      "url": "https://wccftech.com/microsoft-finally-explains-why-windows-11s-file-explorer-was-so-slow-says-it-has-eliminated-80-of-hang-causing-issues/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-7.jpg",
+      "publishedAt": "2026-12-03T14:00:53Z",
+      "content": "Microsoft's ongoing efforts to make Windows 11 a faster, leaner, and more reliable operating system appear to be bearing fruit. During its recent Ignite 2026 conference, the Redmond giant revealed th… [+3965 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Karoline Barstein Rabea Rogge André Olaisen Ahmed Abdelgayed Muriel Dunn Ralph Stevenson-Jones Emlyn Davies Leif Grimsmo Martin Ludvigsen",
+      "title": "A remote operations center framework for heterogeneous robotic zooplankton sampling: System design and field case study",
+      "description": "Autonomous and heterogeneous marine robotic networks offer new possibilities for observing dynamic ocean phenomena beyond the limits of ship-centered and single-platform operations. Their scientific and operational value depends on coordinated system use: rem…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364002",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364002.g005&size=inline",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "content": "Abstract\r\nAutonomous and heterogeneous marine robotic networks offer new possibilities for observing dynamic ocean phenomena beyond the limits of ship-centered and single-platform operations. Their s… [+80171 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "daroc",
+      "title": "Security updates for Thursday",
+      "description": "Security updates have been issued by AlmaLinux (awscli2, edk2, emacs, freerdp, frr, frr10, gimp, git-lfs, kernel, kernel-rt, libfontenc, mstflint, nodejs:26, oci-seccomp-bpf-hook, postgresql, postgresql-odbc, postgresql:12, postgresql:15, postgresql:16, pytho…",
+      "url": "https://lwn.net/Articles/1111407/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T13:52:30Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Tim Hardwick",
+      "title": "Apple Music Launches as a Native App in BMW and Mini Vehicles",
+      "description": "Apple Music can now be downloaded as a dedicated native app in around two million compatible BMW and Mini vehicles, the carmaker announced today.\n\n\n\n\n\nBMW says the app is available to download from the company's in-car ConnectedDrive or MINI Connected stores.…",
+      "url": "https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles/",
+      "urlToImage": "https://images.macrumors.com/t/5Cr4W5J2tFUm34T5pzsW1YbrZH8=/1600x0/article-new/2026/12/apple-music-bmw-vehicles.jpg",
+      "publishedAt": "2026-12-03T13:29:02Z",
+      "content": "Apple Music can now be downloaded as a dedicated native app in around two million compatible BMW and Mini vehicles, the carmaker announced today.\r\nBMW says the app is available to download from the c… [+856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "HackRead"
+      },
+      "author": "Owais Sultan",
+      "title": "Firmware Security Selection Guide: 7 Best Platforms for Enterprise Servers",
+      "description": "Compare seven firmware security platforms for enterprise servers by hardware coverage, verification method, monitoring, deployment and audit evidence.…",
+      "url": "https://hackread.com/firmware-security-selection-guide-platforms-enterprise-servers/",
+      "urlToImage": "https://hackread.com/wp-content/uploads/2026/12/firmware-security-selection-guide-platforms-enterprise-servers.jpg",
+      "publishedAt": "2026-12-03T13:15:05Z",
+      "content": "Compare seven firmware security platforms for enterprise servers by hardware coverage, verification method, monitoring, deployment and audit evidence.\r\nReinstall the operating system on a compromised… [+13765 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iPhone in Canada"
+      },
+      "author": "Steve Vegvari",
+      "title": "I Saw Disney’s AI-Powered Star Wars Animatronics in Action at AWS re:Invent",
+      "description": "After my time with Disney's Star Wars robotics at AWS re:Invent, I'm particularly excited by the prospect of these characters feeling true-to-life.",
+      "url": "https://www.iphoneincanada.ca/2026/12/03/disneys-ai-star-wars-animatronics-in-action-aws-reinvent/",
+      "urlToImage": "https://cdn.iphoneincanada.ca/wp-content/uploads/2026/12/AWS-ReInvent-Star-Wars.jpg",
+      "publishedAt": "2026-12-03T13:08:17Z",
+      "content": "Of all the things I expected at AWS re:Invent 2026 in Las Vegas, having a Star Wars droid acknowledge my presence and jump on command wasn’t high on my list. Yet that’s exactly what happened while I … [+5864 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Tero Pelkonen",
+      "title": "Security advisory: CVE-2026-111497 memory corruption vulnerability in Brotli decompression impacts Qt Network",
+      "description": "CVE-2026-111497, a memory corruption vulnerability in the third-party Google Brotli library, has been found to affect Qt Network. Qt Network uses the Brotli library to decompress Brotli-encoded network content. On most platforms, Qt Network uses the Brotli li…",
+      "url": "https://www.qt.io/blog/security-advisory-cve-2026-111497-qt",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T13:01:50Z",
+      "content": "CVE-2026-111497, a memory corruption vulnerability in the third-party Google Brotli library, has been found to affect Qt Network. Qt Network uses the Brotli library to decompress Brotli-encoded netwo… [+1250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thibaultsaunier.com"
+      },
+      "author": null,
+      "title": "Thibault Saunier: GStreamer 2.0 at the GStreamer Conference 2026",
+      "description": "At the GStreamer Conference in Prague in October, a whole block of the\nsecond day was a session about GStreamer 2.0: an overview, three talks and a\npanel discussion. This post is my summary of that session and of my own talk in\nit. The next one will be about …",
+      "url": "https://blog.thibaultsaunier.com/2026/12/gstreamer-2-0-at-the-gstreamer-conference-2026/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T12:30:00Z",
+      "content": "At the GStreamer Conference in Prague in October, a whole block of the\r\nsecond day was a session about GStreamer 2.0: an overview, three talks and a\r\npanel discussion. This post is my summary of that… [+10844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Linux kernel >= 4.16 IPv4 forwarding: forged ICMP PMTU below min_pmtu is honoured by routers (remote DoS of forwarded DF traffic); GRE silently drops IPv6 below 1280",
+      "description": "Posted by James Sawyer on Dec 03Hello,\n\nTwo related Linux kernel networking issues. Fixes were posted to netdev\non 2026-12-03:\n https://lore.kernel.org/netdev/?q=s%3A%22ipv4%3A+do+not+trust+ICMP-locked+PMTU+while+forwarding%22\n \nhttps://lore.kernel.org/netdev…",
+      "url": "https://seclists.org/oss-sec/2026/q4/989",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-03T12:13:15Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: James Sawyer &lt;jamessawyer () outlook com&gt;Date: Thu, 3 Dec 2026 12:03:18 +0000\r\nHello,\r\nTwo related Linux kernel networking issues. Fixes were posted to net… [+3986 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Is STMicroelectronics (ENXTPA:STMPA) Undervalued As Its New FlightSense Sensor Launches?",
+      "description": "Product launch puts STMicroelectronics in focus\nSTMicroelectronics (ENXTPA:STMPA) has introduced its FlightSense VL53LB direct Time-of-Flight sensor, a compact distance-measurement chip aimed at smartphones, consumer devices, robotics, and industrial systems …",
+      "url": "https://biztoc.com/x/3de85a91e355e923",
+      "urlToImage": "https://cdn.biztoc.com/3de85a91e355e923_s.webp",
+      "publishedAt": "2026-12-03T11:55:55Z",
+      "content": "Product launch puts STMicroelectronics in focusSTMicroelectronics (ENXTPA:STMPA) has introduced its FlightSense VL53LB direct Time-of-Flight sensor, a compact distance-measurement chip aimed at smart… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Eurogamer.net"
+      },
+      "author": "Dom Peppiatt",
+      "title": "Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks",
+      "description": "Sony has rolled out yet another system software update for the PS5. This new update, which comes just a few weeks after the last one, is once again dedicated to security and stability, assumedly trying to secure the console against jailbreaks. The newest firm…",
+      "url": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
+      "urlToImage": "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=1200&height=1200&fit=crop&quality=100&format=png&enable=upscale&auto=webp",
+      "publishedAt": "2026-12-03T11:14:10Z",
+      "content": "Sony has rolled out yet another system software update for the PS5. This new update, which comes just a few weeks after the last one, is once again dedicated to security and stability, assumedly tryi… [+1896 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Greenbone.net"
+      },
+      "author": "Greenbone AG",
+      "title": "GreenboneOS: NFS2ROOT (CVE-2026-99362): Pre-Auth Heap Overflow in the Linux NFS Server",
+      "description": "NFS2ROOT (CVE-2026-99362) is a heap overflow in nfsd, the NFS server built into the Linux kernel. NCSC-NL states that an attacker can run arbitrary code on a vulnerable system without authentication. The CVE record lists kernels from version 3.16 up to the fi…",
+      "url": "https://www.greenbone.net/en/blog/nfs2root-linux-nfs-vulnerability-cve-2026-99362/",
+      "urlToImage": "https://www.greenbone.net/wp-content/uploads/EN_nfs2root-pre-auth-root-flaw.jpeg",
+      "publishedAt": "2026-12-03T10:44:16Z",
+      "content": "NFS2ROOT (CVE-2026-99362) is a heap overflow in nfsd, the NFS server built into the Linux kernel. NCSC-NL states that an attacker can run arbitrary code on a vulnerable system without authentication.… [+7683 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SoyaCincau.com"
+      },
+      "author": "Alexander Wong",
+      "title": "Huawei’s HarmonyOS 5, 6 and 7 now run on over 103 million devices",
+      "description": "Huawei has reached a major milestone for its homegrown operating system, HarmonyOS, with over 103 million devices now running HarmonyOS 5, 6 and 7. The Chinese tech giant also has over 12 million registered developers, with more than 460,000 apps and services…",
+      "url": "https://soyacincau.com/2026/12/03/huawei-harmonyos-over-103-million-devices-12-million-developers/",
+      "urlToImage": "https://soyacincau.com/wp-content/uploads/2026/12/261203-huawei-pura-x-max-scaled.jpg",
+      "publishedAt": "2026-12-03T10:37:14Z",
+      "content": "Huawei has reached a major milestone for its homegrown operating system, HarmonyOS, with over 103 million devices now running HarmonyOS 5, 6 and 7. \r\nThe Chinese tech giant also has over 12 million r… [+2953 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Omar Sohail",
+      "title": "One Modder Stripped Windows 11 Down To A 900MB ISO That Installs In Seconds And Idles At Just 463MB Of RAM",
+      "description": "One enthusiast spent just a week tearing down and rebuilding an official Windows 11 Pro 22H2 64-bit installation image to see how small and lightweight a functional desktop build could become. Starting from Microsoft’s baseline system requirements of 4GB of R…",
+      "url": "https://wccftech.com/stripped-down-windows-11-900mb-iso-3-6gb-installed-463mb-ram/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Windows-11.jpg",
+      "publishedAt": "2026-12-03T10:24:41Z",
+      "content": "One enthusiast spent just a week tearing down and rebuilding an official Windows 11 Pro 22H2 64-bit installation image to see how small and lightweight a functional desktop build could become. Starti… [+2797 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "XNU Linux: macOS running under Arm64 Linux",
+      "description": "Xnulinux runs Apple's XNU kernel inside Linux on Arm64, bringing the macOS desktop along for the ride. It's a clever LLM-assisted hack, although its practical uses remain to be seen.\nIt takes the existing FOSS source code for XNU, and builds it to run as a Li…",
+      "url": "https://biztoc.com/x/f85017ba86f495f3",
+      "urlToImage": "https://cdn.biztoc.com/f85017ba86f495f3_s.webp",
+      "publishedAt": "2026-12-03T10:06:11Z",
+      "content": "Xnulinux runs Apple's XNU kernel inside Linux on Arm64, bringing the macOS desktop along for the ride. It's a clever LLM-assisted hack, although its practical uses remain to be seen.It takes the exis… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aps.org"
+      },
+      "author": "Giorgia Biselli, Marco Marinucci, Guido D’Amico, and Massimo Pietroni",
+      "title": "Probing nonlinear structure formation beyond $\\mathrm{Λ}\\mathrm{CDM}$ with the LSS bootstrap: A joint power spectrum and bispectrum analysis",
+      "description": "We present the first Markov-Chain-Monte-Carlo-derived constraints on the parameters of the Large Scale Structure (LSS) bootstrap, a model-independent framework that captures deviations from $\\mathrm{\\ensuremath{\\Lambda}}\\mathrm{CDM}$ using symmetry arguments …",
+      "url": "https://link.aps.org/doi/10.1103/mfrz-qcxx",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T10:00:00Z",
+      "content": "We present the first Markov-Chain-Monte-Carlo-derived constraints on the parameters of the Large Scale Structure (LSS) bootstrap, a model-independent framework that captures deviations from \r\nCDM\r\nus… [+1280 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+      "description": "Through the same fund, the firm sold 10,605 NVDA shares worth $1.6 million, 7,437 CRWD shares worth $1.8 million and another 15,461 PLTR shares worth $2.8 million.\n- Via ARK Autonomous Technology & Robotics ETF, the firm sold 100 shares of BYD Company.\n- ARK …",
+      "url": "https://biztoc.com/x/2e59507ae595918e",
+      "urlToImage": "https://cdn.biztoc.com/2e59507ae595918e_s.webp",
+      "publishedAt": "2026-12-03T09:50:45Z",
+      "content": "Through the same fund, the firm sold 10,605 NVDA shares worth $1.6 million, 7,437 CRWD shares worth $1.8 million and another 15,461 PLTR shares worth $2.8 million.- Via ARK Autonomous Technology &amp… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": "Oliver Nickel",
+      "title": "Fortnite spielbar: Epic Games bringt Easy Anti Cheat auf Linux zum Laufen",
+      "description": "Eine spezielle Linux-Variante des Tools läuft zusammen mit Fortnite und ohne direkten Kernel-Level-Treiber. (Steam, Betriebssysteme)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Ffortnite-spielbar-epic-games-bringt-easy-anti-cheat-auf-linux-zum-laufen-2612-215957.html&referer=https%3A%2F%2Ft.co%2Fe830d46fea",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T09:45:01Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PlayStation LifeStyle"
+      },
+      "author": "Zarmena Khan",
+      "title": "PS4 System Update 14.04 Isn’t Great News for Some",
+      "description": "Sony Interactive Entertainment surprise-dropped PS4 system software update 14.04 alongside a new PS5 firmware update to kick off December 2026. The firmware revision brings some unwelcome changes for the modding/jailbreaking community. PS4 system software upd…",
+      "url": "https://www.playstationlifestyle.net/2026/12/03/ps4-system-update-14-04-december-3-patch-notes",
+      "urlToImage": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2023/09/ps4-system-software-firmware-update.jpg?resize=1200,630",
+      "publishedAt": "2026-12-03T09:38:18Z",
+      "content": "Sony Interactive Entertainment surprise-dropped PS4 system software update 14.04 alongside a new PS5 firmware update to kick off December 2026. The firmware revision brings some unwelcome changes for… [+1024 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Xiaomi-Robotics-U1 開源　機械人未見環境成功率升至 82.2%",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796290132170\"} -->\n小米於 2026 年 12 月 2 日公開 34B 具身模型 Xiaomi-Robotics-U1，是 U0 的後繼模型，以 Apache-2.0 授權。技術報告、權重及推論、訓練和服務程式碼同步釋出；GitHub 專案權重亦上架 Hugging Face 與 ModelScope。真機測試中，使用編輯後示範訓練的模型，未見環境平均成功率由 11.…",
+      "url": "https://www.newmobilelife.com/2026/12/03/xiaomi-robotics-u1-release/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/Xiaomi-Robotics-U1-1.webp",
+      "publishedAt": "2026-12-03T09:31:20Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796290132170\"} -->\n小米於 2026 年 12 月 2 日公開 34B 具身模型 Xiaomi-Robotics-U1，是 U0 的後繼模型，以 Apache-2.0 授權。技術報告、權重及推論、訓練和服務程式碼同步釋出；GitHub 專案權重亦上架… [+2168 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Luminous-landscape.com"
+      },
+      "author": "Team Lula",
+      "title": "Nikon ZR Firmware 2.00 Brings RED Color Science to Small H.265 Files",
+      "description": "A free update gives Nikon's compact cinema camera RED's full color pipeline at a fraction of the RAW file size.\nThe post Nikon ZR Firmware 2.00 Brings RED Color Science to Small H.265 Files appeared first on Luminous Landscape.",
+      "url": "https://luminous-landscape.com/nikon-zr-firmware-2-00-brings-red-color-science-to-small-h-265-files/",
+      "urlToImage": "https://luminous-landscape.com/wp-content/uploads/2026/12/image-2.jpeg",
+      "publishedAt": "2026-12-03T09:02:49Z",
+      "content": "Nikon released firmware 2.00 for the ZR on November 24. It’s the first major update since the camera shipped in October 2025, and it’s a good one. \r\nTo noteits all about the video.\r\nThe headline feat… [+2278 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Levi Li",
+      "title": "Qualcomm bets on Japan's robot makers to shape its next physical AI chips",
+      "description": "Qualcomm has launched the Qualcomm Japan Robotics Center (QJRC), holding an opening event in Japan on December 1. The centre will bring together Qualcomm's low-power chips, edge AI and robotics software, and will work with Japanese companies and research inst…",
+      "url": "https://www.digitimes.com/news/a20261203PD234/qualcomm-chips-robot-software-industrial.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261203PD234_files/2_b.jpg",
+      "publishedAt": "2026-12-03T08:57:00Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Germany puts €464,160 into fixing FreeBSD’s Secure Boot and supply-chain gaps",
+      "description": "Germany’s Sovereign Tech Agency will pay €464,160 for nine packages of FreeBSD work. The work targets the gaps that keep the operating system out of large enterprise deployments. The FreeBSD Foundation manages the contract, which covers work from October 2026…",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/03094946/freebsd-foundation-1500.webp",
+      "publishedAt": "2026-12-03T08:55:43Z",
+      "content": "Germany’s Sovereign Tech Agency will pay 464,160 for nine packages of FreeBSD work. The work targets the gaps that keep the operating system out of large enterprise deployments. The FreeBSD Foundatio… [+2189 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PlayStation LifeStyle"
+      },
+      "author": "Zarmena Khan",
+      "title": "First PS5 System Update for December 2026 Rolling Out Now",
+      "description": "Sony Interactive Entertainment is rolling out PS5 system software update 26.08-14.40.00 for December 2026, and yes, you’ll need to update your firmware to continue playing Grand Theft Auto VI. However, today’s update does a little more than plug system vulner…",
+      "url": "https://www.playstationlifestyle.net/2026/12/03/ps5-system-update-december-3-2026-patch-notes",
+      "urlToImage": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/03/ps5-and-ps5-pro-system-software-update.jpg?resize=1200,630",
+      "publishedAt": "2026-12-03T08:52:09Z",
+      "content": "Sony Interactive Entertainment is rolling out PS5 system software update 26.08-14.40.00 for December 2026, and yes, youll need to update your firmware to continue playing Grand Theft Auto VI. However… [+1009 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TNN",
+      "title": "Vigyan Mela brings science and school memories together",
+      "description": "At Vigyan Mela 2026 hosted by City Montessori School, Group Captain Shubhanshu Shukla and Air Chief Marshal Ashutosh Dixit reflected on their educational journeys. Shubhanshu recounted his initial academic challenges, drawing parallels with his exploration of…",
+      "url": "https://timesofindia.indiatimes.com/entertainment/events/lucknow/vigyan-mela-brings-science-and-school-memories-together/articleshow/136409634.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136409665/136409665.jpg",
+      "publishedAt": "2026-12-03T08:30:25Z",
+      "content": "For Air Chief Marshal Ashutosh Dixit and Group Captain Shubhanshu Shukla, India’s first astronaut to visit the International Space Station as part of the Axiom-4 mission, it was a journey back to the… [+2460 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Munich’s Olivaw raises b2venture-led seed round to unify robot fleets",
+      "description": "Munich-based robotics startup\nOlivaw has raised a seed funding round led by b2venture, with participation\nfrom xdeck and DnA Ventures. The company is developing a vendor-neutral\norchestration platform that coordinates robots from different manufacturers and\nc…",
+      "url": "https://biztoc.com/x/da7e3cd6c69c9c9c",
+      "urlToImage": "https://cdn.biztoc.com/da7e3cd6c69c9c9c_s.webp",
+      "publishedAt": "2026-12-03T08:04:36Z",
+      "content": "Munich-based robotics startupOlivaw has raised a seed funding round led by b2venture, with participationfrom xdeck and DnA Ventures. The company is developing a vendor-neutralorchestration platform t… [+135 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "Xiaomi opens robotics model that edits training scenes across multiple cameras",
+      "description": "Xiaomi has released Xiaomi-Robotics-U1, an open-source model that generates and edits scenes viewed through a robot’s head and wrist cameras. The company published model weights, training and inference code, and a technical report on December 2. The 34-billio…",
+      "url": "https://technode.com/2026/12/03/xiaomi-opens-robotics-model-that-edits-training-scenes-across-multiple-cameras/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-03T07:12:24Z",
+      "content": "Xiaomi has released Xiaomi-Robotics-U1, an open-source model that generates and edits scenes viewed through a robots head and wrist cameras. The company published model weights, training and inferenc… [+848 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "description": "A 64-bit OS built from scratch in C and x86-64 assembly: custom BIOS/UEFI boot, kernel, GUI, userland, networking, browser/JS, and DOOM. - adriantips/boltossource",
+      "url": "https://github.com/adriantips/boltossource",
+      "urlToImage": "https://opengraph.githubassets.com/4748b1dff9f6c24cb31ac89301593b1c2af9879b884af3becb50bdbdb7325728/adriantips/boltossource",
+      "publishedAt": "2026-12-03T06:51:12Z",
+      "content": "BoltOS is a hobby operating system written from scratch in C and assembly.\r\nIt has its own bootloaders, kernel, drivers, filesystem, network stack,\r\ndesktop, web browser engine and compilers. There's… [+16116 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Bloomberg",
+      "title": "Hyundai opens first South Korean factory in 30 years with $2 bn EV plant",
+      "description": "The Ulsan facility can produce up to 200,000 electric vehicles annually and will make models including the Genesis GV90, while serving as a blueprint for AI and robotics-led manufacturing",
+      "url": "https://www.business-standard.com/world-news/hyundai-opens-first-south-korean-factory-in-30-years-with-2-bn-ev-plant-126120300385_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/03/full/1796280028-6191.jpg",
+      "publishedAt": "2026-12-03T06:42:24Z",
+      "content": "The Ulsan facility can produce up to 200,000 electric vehicles annually and will make models including the Genesis GV90, while serving as a blueprint for AI and robotics-led manufacturing\r\nHyundai Mo… [+3114 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": null,
+      "title": "8.8\" Legion Tab Gen 5 Tablet: 3K 165Hz IPS, Snapdragon 8 Elite, 12GB RAM, 256GB $582 + Free S&H",
+      "description": "*SPECS:* \n* Processor: Qualcomm® Snapdragon™ 8 Elite Gen 5 Mobile Platform Processor (4.60 GHz ) \n* Operating System: Android 16 or Later \n* Graphic Card: Integrated Qualcomm® Adreno™ A840 \n* Memory:...",
+      "url": "https://slickdeals.net/f/20461875-8-8-legion-tab-gen-5-tablet-3k-165hz-ips-snapdragon-8-elite-12gb-ram-256gb-581-99",
+      "urlToImage": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/22746534.thumb",
+      "publishedAt": "2026-12-03T04:49:21Z",
+      "content": "Samsung has better support but you're paying for it. Their tablets with similar hardware is generally 2x the price.iPad Minis are 700 dollars or thereabouts and it doesn't even have a 90 or 120hz scr… [+677 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Betalist.com"
+      },
+      "author": "BetaList",
+      "title": "Artificial Mind Engine – Stateful memory and affect kernel for stateless LLMs via OpenAPI 3.1",
+      "description": "Stateful memory and affect kernel for stateless LLMs via OpenAPI 3.1",
+      "url": "https://betalist.com/startups/artificial-mind-engine",
+      "urlToImage": "https://resize.imagekit.co/IdPT1kv_0Lz4RTSMr4o3smVDFJXyXowz8eMCLrOfJs8/plain/s3://betalist-production/pmiuw9hjklbpb4aexq761af9v6h3",
+      "publishedAt": "2026-12-03T03:15:00Z",
+      "content": "Artificial Mind Engine keeps long-horizon memory, emotional homeostasis, and safety gates outside LLM weights using OpenAPI 3.1. In Mode B (/prepare -> your LLM -> /settle), your app calls GPT, Claud… [+453 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": "Dr Johannes B. Ullrich",
+      "title": "AI Agent SSH Bruteforcing; NSA Post-Quantum Advice; HPE COP Backdoor; USB2Shell (Dec 3rd 2026)",
+      "description": "Lenny Zeltser tracks SSH password guessing against AI agent accounts, the NSA urges an immediate move to post-quantum cryptography, HPE patches hard-coded credentials in Networking Central On-Premises, and researchers publish a working USB2Shell Linux exploit…",
+      "url": "https://isc.sans.edu/podcastdetail/10202",
+      "urlToImage": "https://isc.sans.edu/images/podcast1400.jpg",
+      "publishedAt": "2026-12-03T02:00:02Z",
+      "content": "Lenny Zeltser tracks SSH password guessing against AI agent accounts, the NSA urges an immediate move to post-quantum cryptography, HPE patches hard-coded credentials in Networking Central On-Premise… [+2283 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newsshooter"
+      },
+      "author": "Matthew Allard ACS",
+      "title": "Sound Devices 8-Series v12.00 Firmware Update",
+      "description": "Sound Devices has released firmware v12.00 for it 8-Series mixer/recorders. The latest firmware introduces Mix Automation with Wave Agent X v1.01 and support for Viviana Cloud VC2, now available, plus new file handling and routing options for the 833, 888, an…",
+      "url": "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update/",
+      "urlToImage": "https://media.newsshooter.com/wp-content/uploads/2026/12/Sound-DEvices.jpg",
+      "publishedAt": "2026-12-03T01:48:51Z",
+      "content": "Sound Devices has released firmware v12.00\r\nfor it 8-Series mixer/recorders. The latest firmware introduces Mix Automation with Wave Agent X v1.01 and support for Viviana Cloud VC2, now available, pl… [+1527 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newsshooter"
+      },
+      "author": "Matthew Allard ACS",
+      "title": "PortKeys LH7C Firmware Update",
+      "description": "PortKeys has released a firmware upgrade for their LH7C monitor that adds USB Type-C control for the Sony a7R VI & Fujifilm X-H2S. The PortKeys LH7C is a 7″ on-camera touchscreen monitor that features a 1920 x 1080 resolution, 1000 cd/m² brightness, and a 178…",
+      "url": "https://www.newsshooter.com/2026/12/02/portkeys-lh7c-firmware-update/",
+      "urlToImage": "https://media.newsshooter.com/wp-content/uploads/2026/12/PortKeys.jpg",
+      "publishedAt": "2026-12-03T01:40:23Z",
+      "content": "PortKeys has released a firmware upgrade for their LH7C monitor\r\n that adds USB Type-C control for the Sony a7R VI &amp; Fujifilm X-H2S.\r\n<ul><li>Added Type-C camera control for the Sony a7R VI</li><… [+740 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d06ce6f1eb5eeffd4ebcfde345dc34a98131d106",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T01:16:28Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "PowerColor Rolls Out Security Firmware for Radeon RX 7000 Cards",
+      "description": "PowerColor is the latest brand to issue a security firmware update for AMD Radeon RX 7000 series graphics cards. Sapphire was the first to offer it, with GIGABYTE and ASRock following later. PowerColor posted its update notice on December 1, listing 32 cards …",
+      "url": "https://www.techpowerup.com/355433/powercolor-rolls-out-security-firmware-for-radeon-rx-7000-cards",
+      "urlToImage": "https://www.techpowerup.com/img/sNfLBzqZa14YHXn9.jpg",
+      "publishedAt": "2026-12-03T01:16:22Z",
+      "content": "PowerColor is the latest brand to issue a security firmware update for AMD Radeon RX 7000 series graphics cards. Sapphire was the first to offer it, with GIGABYTE and ASRock following later. PowerCol… [+1373 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New Atlas"
+      },
+      "author": "David Szondy",
+      "title": "AI battlefield robots make British Army's targeting cycle 10x faster",
+      "description": "During Exercise Haraka Storm in Kenya, two ARX Robotics Gereon uncrewed ground vehicles (UGVs) linked directly into the British Army’s digital targeting network for the first time, acting as forward reconnaissance scouts rather than standalone battlefield too…",
+      "url": "https://newatlas.com/military/ground-robots-accelerate-british-army-targeting/",
+      "urlToImage": "https://assets.newatlas.com/dims4/default/d8d2684/2147483647/strip/true/crop/6240x3276+0+442/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe3%2Ff8%2F3297a1d4489096a81a07f166c5f0%2Farx-robotics-haraka-storm-2026-01.jpeg&na.image_optimisation=0",
+      "publishedAt": "2026-12-03T01:05:22Z",
+      "content": "During Exercise Haraka Storm in Kenya, two ARX Robotics Gereon uncrewed ground vehicles (UGVs) linked directly into the British Armys digital targeting network for the first time, acting as forward r… [+2356 chars]"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 5,
+  "articles": [
+    {
+      "id": "54ace1427dfb1d5e4afcd1b6787cb71c",
+      "title": "Anthropic Lattice ‘Breakthrough’ Report, But Many Rumors ‘Wrong’: Hodler’s Digest",
+      "description": "A new report suggests Anthropic made a cryptanalysis breakthrough, but a Cryptography Incident Review Group member dismissed many such rumors as “flat out wrong.” Hodler’s Digest",
+      "content": "Has Claude made a Lattice breakthrough?\nA leading researcher in the newly formed Cryptography Incident Review Group has dismissed many of the rumors about AI breaking cryptography as “flat out wrong,” even as new reports emerge of a major advance in ... [9496 chars]",
+      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg",
+      "publishedAt": "2026-11-29T23:10:47Z",
+      "lang": "en",
+      "source": {
+        "id": "89726dd24a4d78041c65af3b4a364b31",
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d05080c65f4e7a007a421e70a722bd5c",
+      "title": "Anthropic engineer sparks AI cybersecurity panic with vague cryptography post",
+      "description": "A top engineer at AI giant Anthropic sparked panic over the weekend with a vague post about cryptography amid fears AI could trigger global chaos through accessing banking encryption.",
+      "content": "A top engineer at AI giant Anthropic sparked panic on Sunday after he made a vague post about cryptography — amid rumors AI could be on the verge of cracking protocols that have secured the internet for decades.\nSteve Weis, a security engineer at Ant... [2290 chars]",
+      "url": "https://nypost.com/2026/11/29/tech/anthropic-engineer-sparks-ai-cybersecurity-panic-with-vague-cryptography-post/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150394402.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-11-29T21:55:43Z",
+      "lang": "en",
+      "source": {
+        "id": "95a96a1867c4dac6f720e9d08d4c1b96",
+        "name": "New York Post",
+        "url": "https://nypost.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "272433ebd6fe9a2385d3f7f9cd305edd",
+      "title": "'AI Is Not Magic': Satoshi Ally Adam Back Dismisses AI Threat to Bitcoin (BTC)",
+      "description": "After AI math advances fueled rumors of a cryptography break, Bitcoin pioneer Adam Back says \"the cryptography sky is not falling\".",
+      "content": "Blockstream CEO Adam Back said on Sunday that recent AI breakthroughs in mathematics are unlikely to affect the cryptography behind Bitcoin. It was the second time in three days that Back pushed back on the AI threat to Bitcoin.\nBack shared his view ... [2317 chars]",
+      "url": "https://u.today/ai-is-not-magic-satoshi-ally-adam-back-dismisses-ai-threat-to-bitcoin-btc",
+      "image": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2026-11/flying-bitcoin-engulfed-in-flames-Depositphotos_186748230_S%20%281%29.jpg",
+      "publishedAt": "2026-11-29T13:45:03Z",
+      "lang": "en",
+      "source": {
+        "id": "6330fe7e7b8cfc9b8540c05881fcc289",
+        "name": "U.Today",
+        "url": "https://u.today",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "e903a07d43776d75121ce0d45dfee7e1",
+      "title": "Did AI Crack Bitcoin? Researcher Reveals How Rumor Went Viral",
+      "description": "Galaxy Digital’s head of research Alex Thorn traced rumours of an AI breakthrough in cryptography back to a Nov. 15 post that blamed falling crypto prices on a supposed crack in Bitcoin’s signature scheme.",
+      "content": "By the time computer scientist Scott Aaronson commented on rumours about an AI lab breaking encryption, an earlier X post spreading the speculation had already attracted 2.6 million views.\nAlex Thorn, head of research at Galaxy Digital, scanned days ... [2644 chars]",
+      "url": "https://u.today/did-ai-crack-bitcoin-researcher-reveals-how-rumor-went-viral",
+      "image": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2026-11/Depositphotos_184185290_S.jpg",
+      "publishedAt": "2026-11-29T06:04:05Z",
+      "lang": "en",
+      "source": {
+        "id": "6330fe7e7b8cfc9b8540c05881fcc289",
+        "name": "U.Today",
+        "url": "https://u.today",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "f6d32ed95bb22e04bb41f1aeef786a4e",
+      "title": "Countdown to Q-Day: The day hackers could unlock the world's secrets is coming. Is India ready?",
+      "description": "India has begun preparing for a future in which powerful quantum computers could break todays encryption, but enterprise adoption of post-quantum cryptography remains slow and largely dependent on regulatory mandates. With the RBI, MeitY, DST and other agencies examining quantum-safe standards, companies are starting to map their cryptographic systems ahead of what experts say could become a Y2K-style migration rush later this decade.",
+      "content": "Synopsis\nIndia has begun preparing for a future in which powerful quantum computers could break today’s encryption, but enterprise adoption of post-quantum cryptography remains slow and largely dependent on regulatory mandates. With the RBI, MeitY, D... [10580 chars]",
+      "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/countdown-to-q-day-the-day-hackers-could-unlock-the-worlds-secrets-is-coming-is-india-ready/articleshow/136257868.cms",
+      "image": "https://img.etimg.com/thumb/msid-136257879,width-1200,height-900,imgsize-324872,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-11-29T00:38:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

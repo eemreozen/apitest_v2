@@ -1,0 +1,90 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 45,
+  "articles": [
+    {
+      "id": "47e08ce09cad85138d6a8f336464b369",
+      "title": "Google, Mozilla Drop Widely Used Encryption Standard After US Warning",
+      "description": "The standard is based on elliptic-curve cryptography, which harnesses the mathematical properties of elliptic curves to protect data from eavesdropping or impersonation.",
+      "content": "Web browser makers Google and Mozilla announced on Friday they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a \"si... [3163 chars]",
+      "url": "https://www.ndtv.com/world-news/google-mozilla-drop-widely-used-encryption-standard-after-us-warning-12420475",
+      "image": "https://c.ndtvimg.com/2026-12/xifp6b8tx_us-nsa_625x300_05_December_26.jpeg",
+      "publishedAt": "2026-12-05T04:52:06Z",
+      "lang": "en",
+      "source": {
+        "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "dd07d13b8dcb92fe0d66dbcae498a8a7",
+      "title": "Bitcoin slides below $45,000 after intelligence agencies urge post-quantum cryptography",
+      "description": "Bitcoin plunged below $45,000 amid fears that AI advancements could threaten its cryptographic security, despite assurances from experts that no immediate threat exists.",
+      "content": "Bitcoin just took a major dip, sliding below $45,000 for the first time in two years and touching about $41,700 before bouncing back a bit.\nA roughly 16.5% drop in 24 hours comes after intelligence agencies and technology companies called for an upgr... [614 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/bitcoin-slides-below-45000-after-intelligence-agencies-urge-post-quantum-cryptography/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_6081796445026.jpg",
+      "publishedAt": "2026-12-05T04:31:28Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "132c60aecd521f816225a965bda8a7e4",
+      "title": "Bitcoin falls below $45,000: Can AI really break Bitcoin's encryption? What you need to know about cryptography scare",
+      "description": "Bitcoin fell below $50,000 for the first time in two years, reaching about $41,700, as concerns about future cryptographic threats fueled panic selling.",
+      "content": "Sanchari Ghosh\nSanchari Ghosh is an Assistant Editor at Mint with over 12 years of experience in journalism, specialising in personal finance, DLT & DeFi, geopolitics and foreign policy, with a particular emphasis on how these areas intersect. She wr... [2029 chars]",
+      "url": "https://www.livemint.com/ai/artificial-intelligence/bitcoin-falls-below-50-000-can-ai-really-break-bitcoins-encryption-what-you-need-to-know-about-cryptography-scare-11796437956135.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/bitcoin_1796443803880_dKEq_1796443804080_OsBl_8d845fe2-2d57-434e-b1fc-a87719733158_NlWW.jpg",
+      "publishedAt": "2026-12-05T04:14:54Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d359b75a7aa2366c16808e117b78b961",
+      "title": "Post Quantum Cryptography",
+      "description": null,
+      "content": "The threat is now AI and new quantum and other algorithms.\nGrover’s algorithm takes the square root of brute-force search time. AES-128 drops to about 2^64 operations, which starts to get uncomfortable. The fix is simple: AES-256 drops to 2^128, whic... [1306 chars]",
+      "url": "https://www.nextbigfuture.com/2026/12/post-quantum-cryptography.html",
+      "image": "https://nextbigfuture.s3.amazonaws.com/uploads/2017/04/ed85e288e0f5fe89658de9e9a0c1630c-150x150.png",
+      "publishedAt": "2026-12-05T00:55:28Z",
+      "lang": "en",
+      "source": {
+        "id": "21cef40ac6c3ef9110c7f509a6f6e7f6",
+        "name": "NextBigFuture.com",
+        "url": "https://www.nextbigfuture.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3d05623f4fc3ba54500004dfef507a71",
+      "title": "quantum security shift could trigger mini",
+      "description": "The rapid evolution of artificial intelligence raises alarms regarding the security of RSA encryption, prompting necessary updates within India's information technology landscape. Prominent companies such as Tata Consultancy Services and Infosys stand to gain from adopting post-quantum cryptography. This shift will require significant financial commitment in talent acquisition and infrastructure advancement.",
+      "content": "Synopsis\nThe rapid evolution of artificial intelligence raises alarms regarding the security of RSA encryption, prompting necessary updates within India's information technology landscape. Prominent companies such as Tata Consultancy Services and Inf... [5387 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/information-tech/post-quantum-security-shift-could-trigger-mini-y2k-moment-for-indias-it-industry/articleshow/136464193.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-144718,resizemode-75,msid-136464193/tech/information-tech/post-quantum-security-shift-could-trigger-mini-y2k-moment-for-indias-it-industry.jpg",
+      "publishedAt": "2026-12-05T00:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 58,
+  "articles": [
+    {
+      "id": "250739c62b93dc345f27d9d4e5036cdb",
+      "title": "TestMu AI Builds Venus, an In-House Voice LLM That Gives Voice Agents Realistic Callers to Test Against",
+      "description": "Trained from scratch, Venus (a 300M-parameter model) controls voice, accent, emotion, and in-speech sounds such as a laugh or a breath from a single",
+      "content": "Trained from scratch, Venus (a 300M-parameter model) controls voice, accent, emotion, and in-speech sounds such as a laugh or a breath from a single request\nSAN FRANCISCO & NOIDA, India — TestMu AI (formerly LambdaTest), an Agentic AI Quality Enginee... [3367 chars]",
+      "url": "https://nationalpost.com/press-releases/business-wire/testmu-ai-builds-venus-an-in-house-voice-llm-that-gives-voice-agents-realistic-callers-to-test-against/",
+      "image": "https://mms.businesswire.com/media/20261211073786/en/2997545/5/TestMu_AI_Logo.jpg",
+      "publishedAt": "2026-12-11T10:20:59Z",
+      "lang": "en",
+      "source": {
+        "id": "21429acfcc768f50c40264e7c8cbe16c",
+        "name": "National Post",
+        "url": "https://nationalpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "33cc0b2886b2fdf173f87b904a32d28d",
+      "title": "51% of Indian Business Leaders Expect AI Returns Within 12 Months: Accenture",
+      "description": "Indian companies are increasing AI spending, while keeping a closer watch on inference costs and the skills needed to deploy the technology.",
+      "content": "Only 19% of Indian organisations have realised widespread, sustained value from artificial intelligence, even as 51% of C-suite leaders expect returns within the next 12 months, according to Accenture's latest Pulse of Change survey.\nWhile 78% of Ind... [1866 chars]",
+      "url": "https://analyticsindiamag.com/ai-news/51-of-indian-business-leaders-expect-ai-returns-within-12-months-accenture",
+      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1781278724619-mjuf7.webp&v=2",
+      "publishedAt": "2026-12-11T10:09:03Z",
+      "lang": "en",
+      "source": {
+        "id": "628299239469ffa8b7dbb809aabbcc2e",
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "cd6b66e73db3dfec5669f790d23c47a2",
+      "title": "If you’re not automating routine work, you’re not a very good businessman: Sorin's Subeer Monga",
+      "description": "AI agents are taking over the checkbox jobs inside Indian companies, says the Sorin Investments partner, as founders swap costly frontier models for open-source ones and India's doubling economy sets up a market that will pay for AI.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/if-youre-not-automating-routine-work-youre-not-a-very-good-businessman-sorins-subeer-monga/articleshow/136650779.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-243164,resizemode-75,msid-136650779/ai/ai-insights/if-youre-not-automating-routine-work-youre-not-a-very-good-businessman-sorins-subeer-monga.jpg",
+      "publishedAt": "2026-12-11T10:04:18Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "0c8d2427d743566100757979ebe7d707",
+      "title": "How people inside the live music industry want to see it change in 2027",
+      "description": "For much of 2026, the rise of generative AI, the dominance of algorithms and the streaming economy have increasingly changed the way people make and listen",
+      "content": "The biggest music stories of 2026\nNPR Music has shared its lists of the best songs and albums of 2026, but those recommendations only tell part of the musical story of this year. So for this episode, NPR Music editors Daoud Tyler-Ameen and Sheldon Pe... [6226 chars]",
+      "url": "https://www.newsbreak.com/news/5062383462193-how-people-inside-the-live-music-industry-want-to-see-it-change-in-2027",
+      "image": "https://img.particlenews.com/img/id/3CrwmV_1Hyylf4h00",
+      "publishedAt": "2026-12-11T10:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "f77d0a630d78d1a99bfc3ace8ef2b941",
+      "title": "'Put your phone away, diva!': What the live music industry wants in 2027",
+      "description": "For much of 2026, the rise of generative AI, the dominance of algorithms and the streaming economy have increasingly changed the way people make and listen",
+      "content": "‘Frasier’ Star Kelsey Grammer Says Americans Who Are Struggling Financially Should ‘Get a Second Job’ or ‘Move’\nCan’t pay your bills? Multimillionaire actor Kelsey Grammer proffered some advice to Americans who are having a hard time financially: “mo... [4806 chars]",
+      "url": "https://www.newsbreak.com/news/5062383462193-put-your-phone-away-diva-what-the-live-music-industry-wants-in-2027",
+      "image": "https://img.particlenews.com/img/id/3CrwmV_1Hyylf4h00",
+      "publishedAt": "2026-12-11T10:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ed585bcaca952ea29c04d9b2edee02d0",
+      "title": "Can Generative AI Help Scientists Decide Which Experiment Is Worth Running Next?",
+      "description": "Scientists argue that generative AI could make more reliable predictions under unfamiliar conditions when researchers guide its learning with scientific knowledge. Examples from lake monitoring and protein modelling show how researchers can use established relationships to select evidence and evaluate predictions.",
+      "content": "A scientist trying to predict water quality in a lake with few measurements faces a deceptively simple question. Which other lakes can tell us something about this one? In research described in npj Artificial Intelligence, scientists used characteris... [6621 chars]",
+      "url": "https://www.devdiscourse.com/article/technology/4019374-can-generative-ai-help-scientists-decide-which-experiment-is-worth-running-next",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/10_12_2026_17_08_32_7540551.png&width=920&format=jpeg",
+      "publishedAt": "2026-12-11T09:49:15Z",
+      "lang": "en",
+      "source": {
+        "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+        "name": "Devdiscourse",
+        "url": "https://www.devdiscourse.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9f3a3b16f472739ba3d4cbca135da5b2",
+      "title": "Journalism is wilting, and so is Danny Boyle's Ink",
+      "description": "Ink is largely on the money where it presents the struggles in news media. But framing it around a 1970s print newspaper is not a wellspring for originality, especially because the movie merely glances at the more pertinent angle of how generative AI plays into Ink's wider \"death of truth\" theme.",
+      "content": "Sound is up. Cameras are rolling. On screen, two men from radically different backgrounds meet in the unlikeliest of places to change the world.\nNow in normal circumstances, here is the place where the review would pull a fast one. You'd think you we... [6654 chars]",
+      "url": "https://www.cbc.ca/news/entertainment/danny-boyle-ink-review-9.7456922",
+      "image": "https://i.cbc.ca/ais/29bade86-28c8-4995-b399-75bc8838f364,1796950793747/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C376%2C7200%2C4050%29%3BResize%3D620",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "8e6a3c91c14a7267c52e13a72ed4cdd6",
+        "name": "CBC.ca",
+        "url": "https://www.cbc.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "442d06a4578d2537970036f288ff5b52",
+      "title": "Claude Duet launches in 153 countries, but Europe must wait",
+      "description": "Anthropic’s personal AI agent Claude Duet exits testing and launches generally in 153 countries. Europe is next.",
+      "content": "After just under two months of testing, Anthropic is making Claude Duet generally available. The personal AI agent is now available in 153 countries without a waitlist. The European Economic Area, the U.K. and Switzerland are still excluded for now. ... [1696 chars]",
+      "url": "https://www.heise.de/en/news/Claude-Duet-launches-in-153-countries-but-Europe-must-wait-11557199.html",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/8/4/5/shutterstock_2745004941-99e33e0b1c78b8e1.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+      "publishedAt": "2026-12-11T08:41:00Z",
+      "lang": "en",
+      "source": {
+        "id": "165f98c53fa93f5fbe7b94a6d1e55949",
+        "name": "Heise Online",
+        "url": "https://www.heise.de",
+        "country": "de"
+      }
+    },
+    {
+      "id": "d92767bd8d171af47240cb91759610e9",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "description": "GitLab embeds hidden instructions in work items that direct AI coding agents to external content, creating a potential prompt injection channel.",
+      "content": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\nThe hidden block ships in the product itself, and one of its instructions sends agents to ... [5061 chars]",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1700-nu-rw-lo-l85-e365/gitlab-ai-prompts.jpg",
+      "publishedAt": "2026-12-11T08:13:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2df19670cd029b7b9a766da3ffd4aa23",
+      "title": "Ericsson AI RAN: live and delivering tangible benefits in multiple regions",
+      "description": "CSPs in North America, Asia, Europe, and the Middle East are benefitting from faster download speeds, automation, and increased spectrum efficiency in their live commercial 5G networksThe gains result from Ericsson software activated on existing infrastructure. Ericsson AI in RAN is live at more than 60,000 sites in commercial customer networksBuilt on Ericsson Silicon with extended AI inference capabilities, the improvements come with close to zero additional energy consumptionSTOCKHOLM, Dec. 11, 2026 /PRNewswire/ -- Attendees at South Korea's December 8-11 6G Vision Fest 2026 next-generation mobile connectivity forum in Incheon were the latest to hear first-hand how Ericsson is transforming customer networks around the world with Ericsson Silicon-enabled AI RAN capabilities - delivering improvements in spectral efficiency, network autonomy and download speeds with negligible additional energy use.",
+      "content": "CSPs in North America, Asia, Europe, and the Middle East are benefitting from faster download speeds, automation, and increased spectrum efficiency in their live commercial 5G networks\nThe gains result from Ericsson software activated on existing inf... [8267 chars]",
+      "url": "https://www.manilatimes.net/2026/12/11/tmt-newswire/pr-newswire/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions/2488367",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-11T08:06:37Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

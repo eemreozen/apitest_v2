@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 11,
+  "articles": [
+    {
+      "id": "6e721b516810c0bd95e7010d29b38521",
+      "title": "Open-source AI software for automated processing of marine invertebrate cardiac data",
+      "description": "Changes in the heart rates of marine invertebrates can reflect their physiological responses to environmental factors such as water temperature and pollutants, serving as an important indicator for assessing ecological health. The Division of Science at Lingnan University has co-developed an automated cardiac data processing tool named \"CardiacDP,\" incorporating artificial intelligence (AI) technology. Through a novel algorithm, it identifies highly complex and variable cardiac data, increasing the average data utilization from about 76% to 91%. CardiacDP has now been released as an open-source tool, available for free download by researchers worldwide, helping them process prolonged data records more efficiently. The team hopes to provide a more efficient and practical cardiac analysis tool for marine monitoring, using technology to drive marine ecological conservation.",
+      "content": "Changes in the heart rates of marine invertebrates can reflect their physiological responses to environmental factors such as water temperature and pollutants, serving as an important indicator for assessing ecological health. The Division of Science... [5498 chars]",
+      "url": "https://phys.org/news/2026-12-source-ai-software-automated-marine.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/2026/lingnan-university-co-1.jpg",
+      "publishedAt": "2026-12-07T19:40:06Z",
+      "lang": "en",
+      "source": {
+        "id": "263578fdccd92a76494cd34055806fcc",
+        "name": "Phys.org",
+        "url": "https://phys.org",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "d5eee2902f2a6d9b24e838052e20e945",
+      "title": "AI hacking tool blamed for cyberattack on the DWP",
+      "description": "Security services warned about the open-source platform Artex just days before hackers forced benefit systems offline for five days",
+      "content": null,
+      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-hacking-tool-artex-cyberattack-dwp-2vz553nrr",
+      "image": "https://www.thetimes.com/imageserver/image/670e0aee-b825-4e24-b577-d3d605c9b614.jpg?strip=all&format=webp&crop=5000px%2C2812px%2C0px%2C261px&resize=1200",
+      "publishedAt": "2026-12-07T19:04:46Z",
+      "lang": "en",
+      "source": {
+        "id": "b419a989918b3665a34559f5047546b6",
+        "name": "The Sunday Times",
+        "url": "https://www.thetimes.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "1dbb4bcc9a7605a04772acdde026ce16",
+      "title": "OpenZeppelin and Bitmine to build Ethereum tools for bank deposits and money market funds",
+      "description": "The open-source project will let institutions run tokenization tools alongside their existing banking and fund accounting systems.",
+      "content": "OpenZeppelin, part of S&P Global, has partnered with Bitmine Immersion Technologies to develop open-source Ethereum software for financial institutions. The first tools will focus on tokenized bank deposits and money market fund shares, the companies... [1083 chars]",
+      "url": "https://www.cryptobreaking.com/openzeppelin-bitmine-ethereum-tokenized-deposits/",
+      "image": "https://www.cryptobreaking.com/wp-content/uploads/2026/12/openzeppelin-bitmine-ethereum-editorial-cover.webp",
+      "publishedAt": "2026-12-07T14:58:17Z",
+      "lang": "en",
+      "source": {
+        "id": "03f4f74aaa0a44ccbb846a1630123293",
+        "name": "Crypto Breaking News",
+        "url": "https://www.cryptobreaking.com",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "91441433d57f3d7e32011dab42ad4774",
+      "title": "Chinese AI Firm MiniMax Releases Open-Source MFlashKV Engine To Store KV Caches Directly On NVMe SSDs While Delivering HBM-Level Inference Speeds",
+      "description": "MiniMax has open-sourced MFlashKV, an accelerator-driven NVMe I/O engine that stores AI inference KV caches on $1.25 per GB SSDs while matching all-HBM speeds",
+      "content": "A multitude of methods are being employed to scale the AI inference bottleneck, with Amazon’s Trainium3SR leveraging SRAM instead of HBM to deliver record levels of memory bandwidth. As for Chinese artificial intelligence firm MiniMax, it has open-so... [2641 chars]",
+      "url": "https://wccftech.com/minimax-open-sources-mflashkv-nvme-ssd-kv-cache-engine-ai-inference/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/MFlashKV-engine-for-NVMe-SSDs.jpg",
+      "publishedAt": "2026-12-07T14:44:22Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3c1bff5b61901503c3df86a22830f64b",
+      "title": "Spirit AI open-sources Spirit v1.8 to make robot training data go further",
+      "description": "Spirit v1.8 is an open-source embodied foundation model designed to help robots gain more capability from each additional hour of training data.",
+      "content": "Spirit AI launched Spirit v1.8 on December 7, 2026. This open-source foundation model helps robots learn more efficiently from training data.\nFounded in 2024, Spirit AI develops embodied foundation models designed to help robots learn and operate acr... [4327 chars]",
+      "url": "https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Spirit-AI-new-model.jpg",
+      "publishedAt": "2026-12-07T14:02:08Z",
+      "lang": "en",
+      "source": {
+        "id": "1a6c3258d04827f52d40713ad8166b1b",
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3260117fa13fea468b37b76c45c90147",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "content": "On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version. It also launched a new Nano version of the model with 450 million parameters, which ca... [1253 chars]",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "732b46cdef66b68ee2fbc940e79f81de",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "614a31398c9749239510c3c1c5b4618a",
+      "title": "Investigators seach for who is behind recent cybertattacks on US agencies",
+      "description": "ARTEX itself has been flagged by the FBI as a growing threat. In a recent alert, the bureau said the open-source, AI-driven framework has been used in malicious cyber activity to automate stages of intrusions, from reconnaissance to data exfiltration.",
+      "content": null,
+      "url": "https://www.baltimoresun.com/2026/12/07/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions/",
+      "image": "https://www.baltimoresun.com/wp-content/uploads/2026/11/Biden_Laptop_FBI_Officials_Charged_2_56_69c806.jpg?w=2000&h=1125",
+      "publishedAt": "2026-12-07T13:46:17Z",
+      "lang": "en",
+      "source": {
+        "id": "3271eb2093cfa66b030a37cf84a8df5e",
+        "name": "Baltimore Sun",
+        "url": "https://www.baltimoresun.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "26e165de3fde2fde6b121846cfb0b945",
+      "title": "Who is Vishnu Mohandas? Malayali engineer leaves Google to build privacy-focused alternative to Google Photos",
+      "description": "Vishnu Mohandas left his job at Google to build Ente, an open-source photo-storage platform that uses end-to-end encryption. The service aims to give users greater control over their photographs and prevent the company itself from accessing their stored images.",
+      "content": "A job at Google is considered a major career milestone for many technology professionals. But for Malayali engineer Vishnu Mohandas, working at the technology giant eventually raised questions about data privacy and who controls personal information ... [3246 chars]",
+      "url": "https://www.livemint.com/companies/people/who-is-vishnu-mohandas-malayali-engineer-leaves-google-to-build-privacy-focused-alternative-to-google-photos-11796633932729.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/vishnu_1796634125800_oIV3_1796634137400_4NoB_cdd785af-94c5-40ca-9eeb-65d374e3a607_iVTO.jpg",
+      "publishedAt": "2026-12-07T09:14:50Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b46997574d51221ad3d64546715c7470",
+      "title": "After flagging CBSE's OSM blunder, Sarthak digitises voters' list data, analysis next",
+      "description": "Teenager Sarthak Sidhant and his team digitised India's scanned electoral rolls into open-source data using minor AI models. Backed by Malpani",
+      "content": "Remember Sarthak Sidhant, the Ranchi student who shot into the national spotlight with his findings about the CBSE's digital On-Screen Marking system? The 18-year-old teen is in the news again after he and his team digitised India's electoral rolls a... [3341 chars]",
+      "url": "https://www.onmanorama.com/news/india/2026/12/07/ranchi-student-digitises-electoral-rolls.html",
+      "image": "https://img.onmanorama.com/content/dam/mm/en/archive/news/india/images/2026/12/7/sarthak-sidhant.jpg",
+      "publishedAt": "2026-12-07T08:56:54Z",
+      "lang": "en",
+      "source": {
+        "id": "60c457b35b486691319f105c3a760060",
+        "name": "Malayala Manorama",
+        "url": "https://www.onmanorama.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d1df1c12350531470865aad3a7c5863b",
+      "title": "All the polls for the 2027 presidential election, aggregated in our compiler, show a first crossing of curves",
+      "description": "SERGE TENANI / Hans Lucas via AFP",
+      "content": "SERGE TENANI / Hans Lucas via AFP\nDavid Lisnard and Edouard Philippe, here in June 2026, are experiencing very different dynamics in the polls at the end of autumn.\nTime to shake things up? While the campaign of the presidential election enters a new... [4359 chars]",
+      "url": "https://www.europesays.com/3426668/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796627612.jpeg",
+      "publishedAt": "2026-12-07T07:13:30Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    }
+  ]
+}

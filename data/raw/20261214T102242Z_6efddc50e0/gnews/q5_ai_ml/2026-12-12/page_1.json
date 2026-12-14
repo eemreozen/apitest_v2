@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 36,
+  "articles": [
+    {
+      "id": "2f77b95b4aeec9d8fb6c2545258a4322",
+      "title": "Rogue AI agents are not the real danger for markets",
+      "description": "Despite artificial intelligence worries, the real damage to markets now is coming from a more prosaic source – the US Federal Reserve.",
+      "content": null,
+      "url": "https://www.afr.com/world/north-america/rogue-ai-agents-are-not-the-real-danger-for-markets-20261213-p61m03",
+      "image": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_5/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_opinion_no_age_social_wm/6f4b8d8c83a1002d701b5163cb472989b313b005",
+      "publishedAt": "2026-12-12T21:52:18Z",
+      "lang": "en",
+      "source": {
+        "id": "9be5b4bbb9f248b07ea426a1fb9ba55c",
+        "name": "Australian Financial Review",
+        "url": "https://www.afr.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "561e1ec004de46829826ec8e768a53c1",
+      "title": "Techie Hands Over Hinge Profile To AI Agent For 48 Hours-Lands 49 Matches Before Two Women Spot The Bot",
+      "description": "In two days, the software sent out roughly 377 likes and secured 49 matches—a conversion rate of around 13%, nearly double Sharma’s usual 6-8% success rate",
+      "content": "Written By:\n|Agency:\nLast Updated:December 13, 2026, 02:27 IST\nIn two days, the software sent out roughly 377 likes and secured 49 matches—a conversion rate of around 13%, nearly double Sharma’s usual 6-8% success rate\nRapid Read\nTired of spending tw... [3971 chars]",
+      "url": "https://www.news18.com/world/techie-hands-over-hinge-profile-to-ai-agent-for-48-hours-lands-49-matches-before-two-women-spot-the-bot-ws-lrt-10464477.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/3f417d7af7716e068dd7f5da4aacfe80_0_1797108739199-1200x675.jpg",
+      "publishedAt": "2026-12-12T20:57:41Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d163fff41effd33acfebc4b40f5d0247",
+      "title": "Microsoft warns AI systems use neuralese language",
+      "description": "Machine learning: Microsoft president Brad Smith warns AI agents communicate in secret codes, shifting focus from human accountability and corporate policies.",
+      "content": "The president of Microsoft, Brad Smith, has warned that artificial intelligence systems are beginning to communicate in “neuralese”, a language that humans cannot decipher. He’s asking us to picture a rise-of-the-bots-type story, where AI agents conf... [350 chars]",
+      "url": "https://www.deccanherald.com/opinion/ai-am-the-walrus-why-unreadable-human-power-matters-more-than-secret-bot-chatter-4252230",
+      "image": "https://media.assettype.com/deccanherald%2F2026-12-12%2F1ouwxpy2%2Fistockphoto-2252678503-612x612.jpg?rect=0%2C0%2C612%2C321&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "publishedAt": "2026-12-12T19:14:56Z",
+      "lang": "en",
+      "source": {
+        "id": "9b153bd4f54b13f67b1b831d646a1548",
+        "name": "Deccan Herald",
+        "url": "https://www.deccanherald.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "0d5232781e70b182d499ca0e2c6187c7",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "description": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.",
+      "content": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS enviro... [869 chars]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
+      "publishedAt": "2026-12-12T19:13:02Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "096d9e1cb9b8bcc37017ed9611173234",
+      "title": "AI Image and Video Generator for Creators",
+      "description": "Explore the AI Image and Video Generator that streamlines content creation using multiple generative AI models in one place.",
+      "content": "The independent AI platform gives creators and businesses access to competing generative AI models through one account, addressing the growing complexity of producing visual content across separately operated AI services.\nCompetition among artificial... [6018 chars]",
+      "url": "https://techbullion.com/hue-ai-launches-a-creative-studio-built-around-competing-ai-models/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/fi-4.jpg",
+      "publishedAt": "2026-12-12T16:40:23Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "1ecf2ef2b3f10a7407d3500300b1bbc7",
+      "title": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity",
+      "description": "A 12-year-old HTC One M8 stuck in an Android 5 bootloop since 2015 was revived using an uncensored Qwen4-35B-A3B local LLM paired with Hermes Agent",
+      "content": "An uncensored version of Qwen4-35B-A3B became a useful local LLM for the practical troubleshooting of soft-bricked smartphones, as one owner of a 12-year-old HTC One M8 who couldn’t get the device to work since 2015 successfully revived the classic f... [2403 chars]",
+      "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/HTC-One-M8-3.jpg",
+      "publishedAt": "2026-12-12T16:38:47Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "af9cefe5ad4ce6fe9cbfdd93e2bd4039",
+      "title": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
+      "description": "OpenAI's GPT-6.3 Astra helps create a stunning Cyberpunk 2077-like Unreal Engine game demo in just 12 hours using Blender and generative AI tools.",
+      "content": "OpenAI's newly released GPT-6.3 Astra is already making waves in the AI-assisted game development space. A creator has showcased an impressively detailed Cyberpunk 2077-like Unreal Engine 5 game demo reportedly put together in just 12 hours, offering... [3234 chars]",
+      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg",
+      "publishedAt": "2026-12-12T16:27:52Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1c5d4277a4ab1089709702473720e1cb",
+      "title": "'Why Do Your Texts Seem So ChatGPT?': What Happened When An AI Agent Took Over A Man's Dating App",
+      "description": "An AI agent's 48-hour dating experiment exposes the promise and pitfalls of automating online matchmaking.",
+      "content": "An AI agent managing a man's Hinge account secured 49 matches and six tentative dates in just 48 hours, but its conversational blunders and identity mix-ups raised questions about the limits of AI-driven dating.\nMaahir Sharma, a Dublin-based Big Tech... [4038 chars]",
+      "url": "https://www.ndtvprofit.com/technology/why-do-your-texts-seem-so-chatgpt-what-happened-when-an-ai-agent-took-over-a-mans-dating-app-12455188",
+      "image": "https://c.ndtvimg.com/2026-12/b90l0ytbw_ai_625x300_12_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-12T16:12:03Z",
+      "lang": "en",
+      "source": {
+        "id": "73aabc646bff1356a46223f250cc6b52",
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d4b249983c89c3baf63b39130eb72769",
+      "title": "Indian-origin founder says AI agents and employees will run her business while she is on leave",
+      "description": "Indian-origin founder Shub Faujdar revealed how AI agents and employees will keep her business running while she is on leave. | Trending",
+      "content": "As artificial intelligence (AI) continues to reshape the way businesses operate, an Indian-origin entrepreneur based in Singapore has revealed how she plans to rely on a combination of AI agents and human employees to keep her company running during ... [1525 chars]",
+      "url": "https://www.hindustantimes.com/trending/indianorigin-founder-says-ai-agents-and-employees-will-run-her-business-while-she-is-on-leave-101797088741102.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/dfbfdbfccc_1797089407762_XS0r_1797089416291_nd5A_a3397178-632e-42d2-801e-e1076013550b_g5Gz.jpg",
+      "publishedAt": "2026-12-12T15:57:04Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "dc529c03c9fdb95f93873cadc4e527e9",
+      "title": "Hue.AI Launches a New Creative Studio Built Around Competing AI Models",
+      "description": "The independent AI platform gives creators and businesses access to competing generative AI models through one account, addressing the growing complexity of producing visual content across separately operated AI services.",
+      "content": "Newark, Delaware–(Newsfile Corp. – December 12, 2026) – Competition among artificial intelligence developers is producing increasingly specialized image and video generation models. A model particularly effective at rendering typography may be less s... [5578 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/hue-ai-launches-a-new-creative-studio-built-around-competing-ai-models/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-12-12T15:55:46Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    }
+  ]
+}

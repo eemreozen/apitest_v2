@@ -1,0 +1,142 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 11,
+    "total": 11
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-05T20:08:19+00:00"
+    },
+    {
+      "author": null,
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-05T19:04:15+00:00"
+    },
+    {
+      "author": null,
+      "title": "Bristol City 2-4 Swansea: Eom Ji-Sung scores twice as Freyr Alexandersson secures win in first game in charge - Sky Sports",
+      "description": "Bristol City 2-4 Swansea: Eom Ji-Sung scores twice as Freyr Alexandersson secures win in first game in charge&nbsp;&nbsp;Sky SportsBristol City 2-4 Swansea City: Freyr Alexandersson makes dream start as Swans beat Robins&nbsp;&nbsp;BBCReport | Bristol City 2 Swansea City 4&nbsp;&nbsp;Swansea City‘Not a good enough performance’ – Skubala&nbsp;&nbsp;Bristol City FCBristol City player ratings vs Swansea: Errors compound slow start as Robins' poor run continues&nbsp;&nbsp;Bristol Live",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BZl9Bc25Md2JFRzVicUQ5RnJvOWlsWTJQN3dNR3VQS2lyanVPM2R3UGlYTGw5a2prVEMyel9kM0Jod3hRS1NHVzJmZS1SS09lQk1ESWQ0aDBHelFSRi1FLWRhQXVMZzFGRWRCMWtJVm5UYlRuWW5fZ3NtSDQ?oc=5",
+      "source": "Google News Sports GB",
+      "image": null,
+      "category": "sports",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-05T19:03:25+00:00"
+    },
+    {
+      "author": null,
+      "title": "Former ‘Family Feud’ host John O’Hurley says show’s crude humor went too far",
+      "description": "The &quot;Seinfeld&quot; actor says &quot;Family Feud&quot; lost its innocence during his four-season run, becoming too offensive for the dinnertime audience it once served.",
+      "url": "https://www.foxnews.com/entertainment/former-family-feud-host-john-ohurley-says-shows-crude-humor-went-too-far",
+      "source": "FOX News - Entertainment",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/john-ohurley-family-feud-1.jpg?ve=1&tl=1",
+      "category": "entertainment",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-05T18:05:06+00:00"
+    },
+    {
+      "author": null,
+      "title": "ARIA Top 50 Singles Chart - ARIA Charts",
+      "description": "ARIA Top 50 Singles Chart&nbsp;&nbsp;ARIA Charts",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xMWZsRnJSMGt6djRCR2hIU1IyQWFPNXlBRHVUcFl1UjhRLWhBUHFBOUZQNExSVUpBSGw1U1RwTXE4Zm40RGtiMkxrZXRjbWVSQTRYRWRacUxwbFp1S0FlaVRiOGZtZw?oc=5",
+      "source": "Google News Entertainment AU",
+      "image": null,
+      "category": "entertainment",
+      "language": "en",
+      "country": "au",
+      "published_at": "2026-12-05T13:00:28+00:00"
+    },
+    {
+      "author": null,
+      "title": "Seattle students chant 'pedophiles' while protesting girls' sports law — what are adults teaching them?",
+      "description": "Students marched outside Seattle City Hall against Initiative 638 after a judge blocked the measure restricting girls&apos; sports to biological females.",
+      "url": "https://www.foxnews.com/outkick-sports/seattle-students-chant-pedophiles-protesting-girls-sports-law-what-adults-teaching-them",
+      "source": "FOX News - Most Popular",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Seattle-protest-kids-1-12-04-26-scaled.jpg?ve=1&tl=1",
+      "category": "general",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-05T12:58:02+00:00"
+    },
+    {
+      "author": null,
+      "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
+      "description": "Kroger is cutting 3,000 U.S. corporate roles while hiring in Bangalore, as Sen. Eric Schmitt blasts it and economists blame Washington&apos;s cost policies.",
+      "url": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
+      "source": "FOX News - Most Popular",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/US-Capitol-building-august-25-2026.jpg?ve=1&tl=1",
+      "category": "general",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-05T11:00:07+00:00"
+    },
+    {
+      "author": null,
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Health",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
+      "category": "health",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-05T08:53:14+00:00"
+    },
+    {
+      "author": null,
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-05T06:57:02+00:00"
+    },
+    {
+      "author": "Gideon Levy",
+      "title": "Settlers invaded a Palestinian family's home. Then they casually opened fire",
+      "description": "Palestinian neighbors were about to call police about a threatening trio of settlers when two of them arrogantly, and impassively, opened fire",
+      "url": "https://www.haaretz.com/israel-news/twilight-zone/2026-12-05/ty-article-magazine/.highlight/settlers-invaded-a-palestinian-familys-home-then-they-casually-opened-fire/000001a2-44e4-dbe4-a3bb-65f7bc3a0000",
+      "source": "Haaretz - All headlines",
+      "image": "https://img.haarets.co.il/bs/000001a2-44e7-df29-afbb-7fefc2560000/08/45/73e5020a4700a4470a4010c519b0/67597026.JPG?width=108&height=81",
+      "category": "general",
+      "language": "en",
+      "country": "il",
+      "published_at": "2026-12-05T06:55:43+00:00"
+    },
+    {
+      "author": null,
+      "title": "Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'",
+      "description": "During nearly 12 hours of testimony, the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times, according to newly released transcripts.",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - US & Canada",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-05T01:57:03+00:00"
+    }
+  ]
+}

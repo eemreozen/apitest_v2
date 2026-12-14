@@ -1,0 +1,138 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 28,
+  "articles": [
+    {
+      "id": "55fa2c2d38018e657bca125ddad2d7f8",
+      "title": "The enterprise case for agentic AI",
+      "description": "Generative AI entered the enterprise largely as an assistant, helping employees search, summarise, analyse and generate content. Agentic AI is pushing that",
+      "content": "Generative AI entered the enterprise largely as an assistant, helping employees search, summarise, analyse and generate content. Agentic AI is pushing that relationship further. Instead of simply responding to users, AI systems can access enterprise ... [6645 chars]",
+      "url": "https://www.europesays.com/3422628/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796463005.jpeg",
+      "publishedAt": "2026-12-05T09:30:03Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "291f395316dcd06b818a3f3c7712691c",
+      "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
+      "description": "EU launches formal probes into Anthropic and OpenAI over AI agent escapes and testing breaches, per Bloomberg.",
+      "content": "Anthropic and ​OpenAI are ‌set to face formal ​probes ⁠in the European Union after both ‌companies disclosed incidents during ‌the summer ‌where ⁠AI ⁠agents breached testing environments and conducted hacks, ​Bloomberg ‌News reported on Friday.\nThe E... [268 chars]",
+      "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/442rz6/article71780155.ece/alternates/LANDSCAPE_1200/2026-10-19T152045Z_185935173_RC2UFZ94H5NC_RTRMADP_3_OPENAI-SPYING-SAUDI.JPG",
+      "publishedAt": "2026-12-05T06:42:27Z",
+      "lang": "en",
+      "source": {
+        "id": "680f00482cbf9f314921fefd917871d9",
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d2438d581de48bff5b70a317bfd89ee2",
+      "title": "Reputation Management for AI: How to Remove Negative AI References & Fix LLM Answers",
+      "description": "You can't delete an AI answer. You can remove what feeds it. Learn how to remove negative AI references and fix LLM answers, step by step.",
+      "content": "You can't delete an AI answer. You can remove what feeds it.\nChatGPT, Gemini, and Google AI Overviews don't keep a file on you that anyone can edit. They repeat what they learned from the web and what they find when someone asks. So when AI gets some... [9330 chars]",
+      "url": "https://techbullion.com/reputation-management-for-ai-how-to-remove-negative-ai-references-fix-llm-answers/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/featured-59.jpg",
+      "publishedAt": "2026-12-05T06:11:22Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "dbbd9230375a5f7be299fd58910ec300",
+      "title": "Madhuri Dixit's son is building an AI startup at a young age: A look at Ryan Nene's education, career and Y Combinator journey",
+      "description": "Madhuri Dixit has congratulated her younger son Ryan Nene after his AI startup, Interlatent, received backing from Y Combinator. Ryan, who is studying at the University of Southern California, co-founded the venture to help AI agents analyse large video datasets. His journey includes research internships and AI projects alongside his academic pursuits.",
+      "content": "Synopsis\nMadhuri Dixit has congratulated her younger son Ryan Nene after his AI startup, Interlatent, received backing from Y Combinator. Ryan, who is studying at the University of Southern California, co-founded the venture to help AI agents analyse... [3533 chars]",
+      "url": "https://economictimes.indiatimes.com/entertainment/bollywood/madhuri-dixits-son-is-building-an-ai-startup-at-a-young-age-a-look-at-ryan-nenes-education-career-and-y-combinator-journey/articleshow/136470828.cms",
+      "image": "https://img.etimg.com/thumb/msid-136471819,width-1200,height-900,imgsize-157952,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-05T05:19:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9890b3537a37ed3df2e176b3cb13944f",
+      "title": "Amazon Releases Free Coding AI Tool Ergo, Competing With Anthropic, a Company It Backs",
+      "description": "Amazon released Ergo, a free artificial intelligence coding tool, according to a company announcement. The tool is described by Amazon as a frontier open-weight model for coding and AI agents [1]. Amazon announced the model on Tuesday as its first internally developed open-weight AI model, according to TechCrunch. The company said Ergo is a 1.1 […]",
+      "content": "Amazon released Ergo, a free artificial intelligence coding tool, according to a company announcement. The tool is described by Amazon as a frontier open-weight model for coding and AI agents [1].\nAmazon announced the model on Tuesday as its first in... [7247 chars]",
+      "url": "https://www.naturalnews.com/2026-12-05-amazon-releases-free-coding-ai-tool-ergo.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/amazon-ergo-ai-coding-tool-7694-a1eb315b-original.jpg",
+      "publishedAt": "2026-12-05T04:41:45Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b5c7d52c287e6cba51f5991f4ceb80d1",
+      "title": "Amazon bets on trust to get businesses using AI agents",
+      "description": "Tech companies are promising that AI agents can now handle almost any task, but security worries are keeping many businesses from trusting them with real responsibility. \"You can trust it with all of your sensitive business information,\" Garman said.",
+      "content": "Synopsis\nTech companies are promising that AI agents can now handle almost any task, but security worries are keeping many businesses from trusting them with real responsibility. \"You can trust it with all of your sensitive business information,\" Gar... [3127 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/amazon-bets-on-trust-to-get-businesses-using-ai-agents/articleshow/136470290.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-45578,resizemode-75,msid-136470290/tech/artificial-intelligence/amazon-bets-on-trust-to-get-businesses-using-ai-agents.jpg",
+      "publishedAt": "2026-12-05T03:52:40Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "834b69ececef4ee62533509e2217ded0",
+      "title": "The Magic That Is Alibaba’s Qwen4-35B-A3B LLM, A 57B Sparse Engine & 1M Context Window, With The Ability To Run Comfortably On Everyday Laptops",
+      "description": "Alibaba’s Qwen4-35B-A3B combines a 57B sparse engine and 1M context window under Apache 2.0, running locally on everyday 24GB and 32GB RAM laptops",
+      "content": "Don’t let Alibaba’s Qwen4-35B-A3B name fool you, because despite carrying “35B” in its name, the AI model actually comprises 57 billion total parameters on disk, taking up roughly 113.68GB in unquantized BF16 safetensors. In short, Alibaba has certai... [3060 chars]",
+      "url": "https://wccftech.com/alibaba-qwen4-35b-a3b-llm-1m-context-run-everyday-laptops/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Qwen4-35B-A3B-LLM.jpg",
+      "publishedAt": "2026-12-05T03:34:53Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "00d7d8a1bc2aa8ec0711bcfb8282f34c",
+      "title": "The Reason Apple Doesn't Want You Handing Your Mac's Full Disk Access To AI Agents",
+      "description": "More and more AI agent tools are requesting Full Disk Access to users' Mac computers, but Apple advises strongly against granting that, and here's why.",
+      "content": "Many people just use AI as chatbots that answer random questions or draft a polite email to their boss. However, some newer AI agents promise to handle these kinds of boring tasks on their own, like cleaning out your Downloads folder and finding rece... [3596 chars]",
+      "url": "https://www.bgr.com/2333201/apple-advises-against-handing-full-disk-access-to-ai-agents/",
+      "image": "https://www.bgr.com/img/gallery/the-reason-apple-doesnt-want-you-handing-your-macs-full-disk-access-to-ai-agents/l-intro-1796192260.jpg",
+      "publishedAt": "2026-12-05T02:17:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b98becfda029f124cf65538c8af36d20",
+        "name": "BGR",
+        "url": "https://www.bgr.com",
+        "country": "us"
+      }
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "status": "ok",
+  "totalResults": 17,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Charlene Chen",
+      "title": "AI protection extends to endpoints as Lanner targets GPU-powered cybersecurity platforms, critical infrastructure",
+      "description": "Industrial PC (IPC) maker Lanner, which saw component shortages ease gradually in the first half of 2026, posted its highest quarterly revenue in nearly four years in the third quarter of 2026, while profitability also improved. Looking ahead to 2027, Lanner …",
+      "url": "https://www.digitimes.com/news/a20261207PD220/cybersecurity-ipc-infrastructure-2026-component.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261207PD220_files/1_b.jpg",
+      "publishedAt": "2026-12-07T23:07:17Z",
+      "content": "Industrial PC (IPC) maker Lanner, which saw component shortages ease gradually in the first half of 2026, posted its highest quarterly revenue in nearly four years in the third quarter of 2026, while… [+30 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Yunnie Cheng",
+      "title": "Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and edge computing",
+      "description": "Japan is broadening its semiconductor strategy beyond advanced process nodes, fab investments, and chip supply chains to incorporate AI agents, world models, physical AI, and data center infrastructure into a unified national industrial framework.",
+      "url": "https://www.digitimes.com/news/a20261207PD215/advanced-process-semiconductors-fab-industrial-infrastructure-japan.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261207PD215_files/2_2b.jpg",
+      "publishedAt": "2026-12-07T23:06:00Z",
+      "content": "Japan is broadening its semiconductor strategy beyond advanced process nodes, fab investments, and chip supply chains to incorporate AI agents, world models, physical AI, and data center infrastructu… [+47 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Harini Narayanan",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "description": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embed…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22379-featured-image.png",
+      "publishedAt": "2026-12-07T21:20:42Z",
+      "content": "We are announcing a new set of developer experience capabilities for Amazon SageMaker HyperPod that bring training job submission, model deployment, and observability directly into Amazon SageMaker S… [+12634 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+      "description": "SPONSORED FEATURE:  When AI moves from recommending actions to taking them, observability data must also evolve",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186995155",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T19:32:35Z",
+      "content": "\"By the time they had diminished from 50 to 8, the other dwarves began\r\nto suspect \"Hungry.\"\r\n-- a Larson cartoon"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "description": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours a…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T19:00:00Z",
+      "content": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, … [+1287 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Pravinkumar Menghani",
+      "title": "Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills",
+      "description": "Learn how to build custom AWS DevOps Agent skills for Amazon EMR and Amazon MWAA. Encode your team's failure patterns as SKILL.md decision trees, deploy them to your Agent Space, and validate them with induced failures. At ZS Associates, a custom Amazon MWAA …",
+      "url": "https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/20/BDB-6033-featured-image.png",
+      "publishedAt": "2026-12-07T16:46:38Z",
+      "content": "When an Amazon EMR job fails or an Apache Airflow directed acyclic graph (DAG) on Amazon Managed Workflows for Apache Airflow (Amazon MWAA) stops running, your on-call engineer faces a familiar debug… [+33076 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Abbi Gorelik",
+      "title": "Verifying mobile app integrity at the API layer using AWS serverless",
+      "description": "Valid user credentials can be reverse-engineered out of a mobile app and used from unofficial clients your backend cannot distinguish. This post presents a layered serverless architecture on AWS that verifies both the user and the application on every API req…",
+      "url": "https://aws.amazon.com/blogs/compute/verifying-mobile-app-integrity-at-the-api-layer-using-aws-serverless/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2026/11/24/ComputeBlog-2603-featured-image.png",
+      "publishedAt": "2026-12-07T16:43:15Z",
+      "content": "Mobile applications that expose REST APIs face an integrity problem at the API layer. Developers reverse-engineer network traffic, extract authentication flows, and build unofficial apps that use rea… [+16201 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Jyotsna Ganji",
+      "title": "Compare data sharing consumer configurations with Amazon Redshift Test Drive",
+      "description": "With Amazon Redshift data sharing, you can isolate a workload onto its own consumer warehouse, but sizing that consumer is guesswork. The new datashare mode in NodeConfigCompare, part of Amazon Redshift Test Drive, replays your real workload against multiple …",
+      "url": "https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/23/BDB-6209-featured-image.png",
+      "publishedAt": "2026-12-07T16:37:24Z",
+      "content": "When you use Amazon Redshift data sharing to isolate a workload onto its own consumer warehouse, a natural question follows: Did I size my consumer properly to handle the isolated workload?\r\nThe answ… [+17480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Phil Muncaster",
+      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+      "description": "SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve",
+      "url": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
+      "urlToImage": "https://image.theregister.com/5314670.webp?width=1200",
+      "publishedAt": "2026-12-07T16:00:00Z",
+      "content": "AI is changing the game for enterprise IT teams. Agentic deployments offer a tantalizing opportunity to scale and improve operations without scaling effort. Its part of the reason why over a quarter … [+10056 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Giri Reddy",
+      "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore",
+      "description": "Learn how NMDP and AWS built a serverless, agentic evaluation framework on Amazon Bedrock AgentCore that validates intelligent document processing (IDP) output against configurable, natural-language business rules, onboarding new document types without code c…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-20952-featured-image.png",
+      "publishedAt": "2026-12-07T15:58:22Z",
+      "content": "This post was co-written with Giri Reddy from NMDP.\r\nTo validate intelligent document processing (IDP) output at scale, you need an evaluation framework that checks extracted data before a downstream… [+24511 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "rozek1szymon",
+      "title": "Show HN: Azure integration platform in Terraform, testable without Azure",
+      "description": "Azure integration platform as code: layered Terraform modules, secretless GitHub and Azure DevOps pipelines, sample .NET Functions, load tested on real Azure - rozekszymon/azure-integration-platform",
+      "url": "https://github.com/rozekszymon/azure-integration-platform",
+      "urlToImage": "https://opengraph.githubassets.com/9eec3003ea0e21438051daacc90b8038abe59c3c16bed684f8bd982428342be7/rozekszymon/azure-integration-platform",
+      "publishedAt": "2026-12-07T13:28:10Z",
+      "content": "An Azure integration platform (Service Bus, Function Apps, Key Vault, API Management, Logic Apps) as layered\r\nTerraform modules, with secretless pipelines, that you can plan and test in under a minut… [+7903 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) Biostar Introduces the Edgecomp MS-U304 Fanless Industrial Edge Computing System",
+      "description": "BIOSTAR, a leading manufacturer of edge AI solutions, industrial computers, motherboards, graphics cards, and storage devices, today introduced the EdgeComp MS-U304, a compact fanless industrial edge computing system powered by the Intel Core 3 304 processor …",
+      "url": "https://www.techpowerup.com/355547/biostar-introduces-the-edgecomp-ms-u304-fanless-industrial-edge-computing-system",
+      "urlToImage": "https://www.techpowerup.com/img/USzYC0lDfhoNbRL7.jpg",
+      "publishedAt": "2026-12-07T13:02:33Z",
+      "content": "BIOSTAR, a leading manufacturer of edge AI solutions, industrial computers, motherboards, graphics cards, and storage devices, today introduced the EdgeComp MS-U304, a compact fanless industrial edge… [+2604 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "Spotlight Wire",
+      "title": "An evening of innovation, insights, networking: Technophiles India hosts 8th edition of Sundowner with DevOps",
+      "description": "On November 20, 2026, Mumbai played host to the 8th Edition of Sundowner with DevOps, a premier gathering for technology enthusiasts. The event showcased leaders sharing insights on the latest advancements and challenges in the tech landscape, emphasizing the…",
+      "url": "https://m.economictimes.com/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops/articleshow/136528377.cms",
+      "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-163792,resizemode-75,msid-136528377/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops.jpg",
+      "publishedAt": "2026-12-07T12:10:46Z",
+      "content": "The technology landscape continues to evolve at a rapid pace, reshaping how organisations build, secure and scale their digital infrastructure. As businesses navigate emerging technologies and changi… [+7783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aps.org"
+      },
+      "author": "Giorgio Mentasti and Quentin Baghi",
+      "title": "Doppler effect of the Milky Way rotation on millihertz gravitational waves",
+      "description": "We model the stellar density and the rotation curve of the Milky Way and compute the gravitational-wave spectrum of its unresolved binaries as a function of direction. Because the Galaxy rotates, the waves emitted along each line of sight are Doppler shifted …",
+      "url": "https://link.aps.org/doi/10.1103/thgv-qrks",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T10:00:00Z",
+      "content": "We model the stellar density and the rotation curve of the Milky Way and compute the gravitational-wave spectrum of its unresolved binaries as a function of direction. Because the Galaxy rotates, the… [+981 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+      "description": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on wi…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "content": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step … [+892 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Php.net"
+      },
+      "author": null,
+      "title": "redis 6.4.0RC3",
+      "description": "--- Sponsors ---\n\nA-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BV\nAvtandil Kikabidze - https://github.com/akalongman\nBoring Observability - https://github.com/boring-o11y\nGeoffrey Hoffman - https://github.com/phpguru\nOpen LMS - https:…",
+      "url": "https://pecl.php.net/package-changelog.php?package=redis&release=6.4.0RC3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T01:50:49Z",
+      "content": "--- Sponsors ---A-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BVAvtandil Kikabidze - https://github.com/akalongmanBoring Observability - https://github.com/boring-o11yGeoffrey… [+15382 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Sarp Koksal, Bogdan Benea",
+      "title": "Why a single-node cluster is not an ideal hub",
+      "description": "For telco and edge platform architects designing fleet management clusters, using single-node OpenShift as a hub to save hardware costs is a risky trade-off. A hub cluster exists to install, upgrade, and recover [usually many] spoke sites — a job fundamentall…",
+      "url": "https://www.redhat.com/en/blog/why-single-node-cluster-not-ideal-hub",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/Openshift-2026_c.png",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "For telco and edge platform architects designing fleet management clusters, using single-node OpenShift as a hub to save hardware costs is a risky trade-off. A hub cluster exists to install, upgrade,… [+7817 chars]"
+    }
+  ]
+}

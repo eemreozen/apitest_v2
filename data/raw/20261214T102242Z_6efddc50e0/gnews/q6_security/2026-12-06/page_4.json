@@ -1,0 +1,138 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 38,
+  "articles": [
+    {
+      "id": "102917f406665bb0f0e0a1aec7d7c2a6",
+      "title": "OpenAI, Anthropic uncover encryption weaknesses in cryptography using unreleased AI. What they found",
+      "description": "Leading by example, both companies are aggressively pulling forward the migration of their own systems to post-quantum cryptography — moving the deadline up from several years out to the first half of 2027, with critical systems scheduled to finish migrating even earlier.",
+      "content": "Researchers at rival artificial intelligence labs OpenAI and Anthropic have independently uncovered mathematical weaknesses in some of the cryptography protecting the internet while testing unreleased models over the past several months.\nIn a rare jo... [2511 chars]",
+      "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/openai-anthropic-uncover-encryption-weaknesses-in-cryptography-using-unreleased-ai-what-they-found-571470-2026-12-06",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b14d20784346-researchers-at-rival-artificial-intelligence-labs-openai-and-anthropic-have-independently-uncovered-060958552-16x9.jpeg",
+      "publishedAt": "2026-12-06T03:10:05Z",
+      "lang": "en",
+      "source": {
+        "id": "76a2f820b104591b97fed1b0932cec38",
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "aceb6e1157cba37e2a33618084b1ad66",
+      "title": "Anthropic, OpenAI vow to speed up encryption shift on cyber risk",
+      "description": "The companies, in a joint statement, said their researchers in recent months discovered “weaknesses” in the cryptography that protects the internet",
+      "content": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards.\nT... [1566 chars]",
+      "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-openai-vow-to-speed-up-encryption-shift-on-cyber-risk-article-14096934.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261124170724_OpenAI-Anthropic.jpg",
+      "publishedAt": "2026-12-06T02:46:44Z",
+      "lang": "en",
+      "source": {
+        "id": "fd3677545b80d5db7541de8e111d27ba",
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f9da255f10996ca76f67e15d0c561184",
+      "title": "OpenAI, Anthropic flag weaknesses in internet cryptography, accelerate security upgrades",
+      "description": "OpenAI and Anthropic have independently identified weaknesses in some of the cryptographic systems that underpin internet security while testing their unreleased artificial intelligence models, prompting the companies to accelerate their transition to next-generation encryption standards.",
+      "content": "New Delhi [India], December 6 (ANI): OpenAI and Anthropic have independently identified weaknesses in some of the cryptographic systems that underpin internet security while testing their unreleased artificial intelligence models, prompting the compa... [2604 chars]",
+      "url": "https://www.tribuneindia.com/news/business/openai-anthropic-flag-weaknesses-in-internet-cryptography-accelerate-security-upgrades/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWU4NTNjMGQwLWYxMWItMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-12-06T02:22:33Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "412aa2e0d4b10e6ab9f8f73ab8ce5a74",
+      "title": "OpenAI, Anthropic flag weaknesses in internet cryptography, accelerate security upgrades",
+      "description": "OpenAI and Anthropic have independently identified weaknesses in some of the cryptographic systems that underpin internet security while testing their unreleased artificial intelligence models, prompting the companies to accelerate their transition to next-generation encryption standards.",
+      "content": "New Delhi [India], December 6 (ANI): OpenAI and Anthropic have independently identified weaknesses in some of the cryptographic systems that underpin internet security while testing their unreleased artificial intelligence models, prompting the compa... [1431 chars]",
+      "url": "https://www.aninews.in/news/business/openai-anthropic-flag-weaknesses-in-internet-cryptography-accelerate-security-upgrades20261206074513/",
+      "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261206020431-thumbnail-320x180-70.jpg",
+      "publishedAt": "2026-12-06T02:15:13Z",
+      "lang": "en",
+      "source": {
+        "id": "f282f77e41f55d72f00fefcaccc92954",
+        "name": "ANI (Asian News International)",
+        "url": "https://www.aninews.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "39c89e0ba00e7e712c5fdb463a993084",
+      "title": "OpenAI and Anthropic flag internet cryptography weaknesses, accelerate security upgrades",
+      "description": "OpenAI and Anthropic flag internet cryptography weaknesses, accelerate security upgrades - New Delhi [India], December 6: Artificial intelligence firms OpenAI and Anthropic have independently identified weaknesses in some of the ... Get Latest News on Business only on lokmattimes.com",
+      "content": "New Delhi [India], December 6: Artificial intelligence firms OpenAI and Anthropic have independently identified weaknesses in some of the cryptographic systems that underpin internet security while testing their unreleased artificial intelligence mod... [2741 chars]",
+      "url": "https://www.lokmattimes.com/business/openai-and-anthropic-flag-internet-cryptography-weaknesses-accelerate-security-upgrades-a001-w01/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261206020431_202612.jpg",
+      "publishedAt": "2026-12-06T02:15:13Z",
+      "lang": "en",
+      "source": {
+        "id": "f2ddccedc9e60d844e7a1045928cad48",
+        "name": "Lokmat Times",
+        "url": "https://www.lokmattimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "eccc576de308c7ad61781df1a664fdf6",
+      "title": "Anthropic, OpenAI Vow To Speed Up Encryption Shift On Cyber Risk",
+      "description": "The companies, in a joint statement, said their researchers in recent months discovered \"weaknesses\" in the cryptography that protects the internet.",
+      "content": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems' migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards.\nT... [1753 chars]",
+      "url": "https://www.ndtvprofit.com/technology/anthropic-openai-vow-to-speed-up-encryption-shift-on-cyber-risk-12423721",
+      "image": "https://c.ndtvimg.com/2026-12/ku9ggge26_d_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-06T02:10:36Z",
+      "lang": "en",
+      "source": {
+        "id": "73aabc646bff1356a46223f250cc6b52",
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9ee4ab4511898a1d70e939078888a10d",
+      "title": "quantum cryptography as AI cyber risks mount",
+      "description": null,
+      "content": "Governments and financial regulators accelerated preparations for post-quantum cryptography as AI research raised questions about the resilience of existing encryption. This week’s edition examines the implications for banks alongside new disclosures... [10489 chars]",
+      "url": "https://www.europesays.com/3424151/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796521956.jpeg",
+      "publishedAt": "2026-12-06T01:52:33Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c4c5de95b25c9c24c232fd318f6af211",
+      "title": "Anthropic, OpenAI announce security overhaul after AI models uncover internet encryption flaws",
+      "description": "Anthropic and OpenAI have announced plans to enhance their AI system security due to cryptographic vulnerabilities. They will transition to post-quantum cryptography by the first half of 2027, with critical systems upgraded sooner. Their research revealed weaknesses but did not present immediate public threats, according to official statements. The companies are collaborating with the US government on these findings and their urgency.",
+      "content": "Synopsis\nAnthropic and OpenAI have announced plans to enhance their AI system security due to cryptographic vulnerabilities. They will transition to post-quantum cryptography by the first half of 2027, with critical systems upgraded sooner. Their res... [283 chars]",
+      "url": "https://economictimes.indiatimes.com/news/international/business/anthropic-openai-announce-security-overhaul-after-ai-models-uncover-internet-encryption-flaws/articleshow/136491704.cms",
+      "image": "https://img.etimg.com/thumb/msid-136491713,width-1200,height-900,imgsize-104224,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-06T01:10:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "status": "ok",
+  "totalResults": 18,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Malware-traffic-analysis.net"
+      },
+      "author": null,
+      "title": "2026-12-04: Seven days of scans and probes and traffic hitting my web server",
+      "description": null,
+      "url": "https://www.malware-traffic-analysis.net/2026/12/04/index.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T23:46:00Z",
+      "content": "NOTES:\r\n<ul><li>Zip files are password-protected.  Of note, this site has a new password scheme.  For the password, see the \"about\" page of this website.</li></ul>ASSOCIATED FILE:\r\nClick here to retu… [+19 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Google Antigravity 週活躍用戶突破 500 萬　全體用戶 Gemini 額度重置",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796599869867\"} -->\nGoogle Antigravity 的每週活躍用戶已達 500 萬。Google DeepMind 的 Varun Mohan 於 12 月 5 日在 X 發文公佈數字，並表示正為所有人重置 Gemini 額度。他在 X 帖文 中感謝用戶支持，並預告未來仍有更多內容。行政總裁 Sundar Pichai 亦 回覆帖文，表示自己也會享用重置後的額度…",
+      "url": "https://www.newmobilelife.com/2026/12/07/google-antigravity-5m-users/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/01/antigravity.webp",
+      "publishedAt": "2026-12-06T23:31:57Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796599869867\"} -->\nGoogle Antigravity 的每週活躍用戶已達 500 萬。Google DeepMind 的 Varun Mohan 於 12 月 5 日在 X 發文公佈數字，並表示正為所有人重置 Gemini 額度。他在 X 帖文 … [+1722 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "No contributors listed",
+      "title": "Sendery Transactional Email for Django",
+      "description": "Django Packages stores information on fetched packages and provides easy comparison tools for them. Public APIs include PyPI, GitHub, and Bitbucket.",
+      "url": "https://www.djangopackages.org/packages/p/sendery-django/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fsendery-django%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-12-06T22:10:26Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+76 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "velocityzen",
+      "title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
+      "description": "Hi HN, Plays is a video player for macOS and Linux focused on accurate HDR: Dolby Vision profile 5 without the purple-and-green tint, and screenshots that keep correct colors.- Maps HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 20) correctly; EDR on mac…",
+      "url": "https://github.com/velocityzen/Plays",
+      "urlToImage": "https://opengraph.githubassets.com/1ebd62016da4552426e8f1d8992c97e7bbf599cef258912782fa06b12e42844a/velocityzen/Plays",
+      "publishedAt": "2026-12-06T21:46:30Z",
+      "content": "A video and audio player for macOS and Linux that plays many files at once,\r\nside by side, each in a block of its own. Built with\r\ngpui, Zed's\r\nGPU-accelerated UI framework.\r\n<ul><li>It plays files a… [+8731 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Broodagent.com"
+      },
+      "author": "dimgl",
+      "title": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+      "description": "Hey all, I just open sourced a TUI harness I've been using as a daily driver for the last few months named Brood Agent. It's a code-mode RLM harness built on Elixir, in which agents use a single tool (`elixir_repl`) to do all of their work.The code is MIT lic…",
+      "url": "https://broodagent.com/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T20:11:18Z",
+      "content": "Why Brood Agent?\r\nThe idea of RLM has fascinated me since its proposal, but I didnt really have a harness to put those ideas into practice. So I built Brood Agent.\r\nIt:\r\n<ol><li>Gives LLM agents an E… [+9624 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "Windows Games Can Now Run Natively on Apple Silicon Through DAISY 1.2",
+      "description": "Previously, running a Windows game on a Mac required Wine or Apple's Rosetta 2 translation layer. However, NullMoth Systems is now taking a different route with DAISY, which is a free tool that rewrites a game's Windows executable into a regular macOS app. Th…",
+      "url": "https://www.techpowerup.com/355531/windows-games-can-now-run-natively-on-apple-silicon-through-daisy-1-2",
+      "urlToImage": "https://www.techpowerup.com/img/J7IZXJ9gzKOekTai.jpg",
+      "publishedAt": "2026-12-06T19:37:50Z",
+      "content": "Previously, running a Windows game on a Mac required Wine or Apple's Rosetta 2 translation layer. However, NullMoth Systems is now taking a different route with DAISY, which is a free tool that rewri… [+1250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "AAA Battlefield Ambience - Seamless War Loops, Stems & Drop-In Battle System by Matei Ioan Alexandru",
+      "description": "A living battlefield in one click: 72 seamless war loops with stems, 80 battle events and a drop-in system that crossfades intensity, moves the front line and takes the battle indoors.<ul><li>Audio - 368 WAV files, 48 kHz / 24-bit stereo, peaks at or below -1…",
+      "url": "https://assetstore.unity.com/packages/audio/ambient/aaa-battlefield-ambience-seamless-war-loops-stems-drop-in-battle-440742",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/017857e0-312f-453f-8cf4-4173d0125ce6.jpg",
+      "publishedAt": "2026-12-06T17:22:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "TA1EEI",
+      "title": "Show HN: Near-Field VHF Morse from Class-D Audio via Web Audio API",
+      "description": "Zero-install browser TEMPEST PoC transmitting VHF OOK/Morse via commodity  Class-D audio amplifier PWM harmonics (Web Audio API) - TA1EEI/ClassD-VHF-Transmitter-Web",
+      "url": "https://github.com/TA1EEI/ClassD-VHF-Transmitter-Web",
+      "urlToImage": "https://opengraph.githubassets.com/b808f90b7abaefa6afb3d876b65b234984144d827142592127a316597e42bed9/TA1EEI/ClassD-VHF-Transmitter-Web",
+      "publishedAt": "2026-12-06T16:41:58Z",
+      "content": "A zero-install, browser-sandboxed Proof-of-Concept (PoC) demonstrating near-field electromagnetic side-channel emission (TEMPEST) in the VHF band via commodity Class-D audio amplifiers across smartph… [+9644 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "陞醫生技AI醫藥平台與婦科醫材亮相　攜Esco Aster拓東南亞市場",
+      "description": "佳世達旗下陞醫生技正式啟動可大幅縮短8成確認藥物活性成分(API)時程的，「 AI驅動生化脈衝技術平台」，首款由 此平台成功研發的婦科醫材MesoVita媄泌病患用凝膠，，並與新加坡Esco Aster簽署合約，拓展東南亞市場，搶攻全球高達275.5億美元婦科大健康商機。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d7026905-fd54-467c-816a-7541ff058d78",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T15:53:10Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Subtru.com"
+      },
+      "author": "calebrider",
+      "title": "Show HN: I built an open source RevenueCat alternative – SubTru",
+      "description": "When I was building my first mobile app for iOS and Android, I spent months trying to develop reliable subscription management for my users. After that painful experience, I decided to build an open source subscription event handler to make it easier for myse…",
+      "url": "https://subtru.com/",
+      "urlToImage": "https://subtru.com/docs/how-subtru-works.png",
+      "publishedAt": "2026-12-06T15:12:40Z",
+      "content": "You can call provider APIs, but they don't give you an access answer. They return provider-specific subscription data, and your app still has to interpret cancellations, grace periods, payment retrie… [+751 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Apdu.fr"
+      },
+      "author": "Ludovic Rousseau",
+      "title": "Ludovic Rousseau: New version of pcsc-lite: 2.5.5",
+      "description": "I have just released a new version of pcsc-lite 2.5.5.\npcsc-lite is a Free Software\nimplementation of the PC/SC\n(also known as WinSCard) API for Unix systems. It provides an API for\nusing smart cards and\nsmart card readers.\nThe problem was in the way destruct…",
+      "url": "https://blog.apdu.fr/posts/2026/12/new-version-of-pcsc-lite-255/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T13:25:40Z",
+      "content": "I have just released a new version of pcsc-lite 2.5.5.\r\npcsc-lite is a Free Software\r\nimplementation of the PC/SC\r\n(also known as WinSCard) API for Unix systems. It provides an API for\r\nusing smart c… [+687 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "The Last Human Release of SQLite",
+      "description": "\"SQLite version 3.54.1, which is the last public release, was 100% human written,\" D. Richard Hipp tells HackerNoon. But \"That will be the last release like that.\"\nThe bug reports come in all day now. They come in constantly, he says, and they keep coming whi…",
+      "url": "https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite",
+      "urlToImage": "https://a.fsdn.com/sd/topics/database_64.png",
+      "publishedAt": "2026-12-06T11:34:00Z",
+      "content": "\"SQLite version 3.54.1, which is the last public release, was 100% human written,\" D. Richard Hipp tells HackerNoon. But \"That will be the last release like that.\"\r\nThe bug reports come in all day no… [+3439 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "KartikGuptaJi",
+      "title": "Show HN: Claude Code's /stats double-counts tokens, so I built a local Wrapped",
+      "description": "Spotify Wrapped for Claude Code, Codex, Gemini CLI and Antigravity. Real token counts, API cost, streaks, an aura score and a brutal roast. npx aurafarm. 100% local. - KartikGupta2007/aurafarm",
+      "url": "https://github.com/KartikGupta2007/aurafarm",
+      "urlToImage": "https://opengraph.githubassets.com/40b7cbb78a78f40d4bea17594d709a79448493d51138844fc9a3a806e28bca06/KartikGupta2007/aurafarm",
+      "publishedAt": "2026-12-06T09:57:39Z",
+      "content": "How much aura did you farm with AI this year? Spotify Wrapped for Claude Code, Codex, Gemini CLI and Antigravity.\r\nSee the live demo (sample data, nothing to install).\r\naurafarm reads the history you… [+6158 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "lamda v10.15",
+      "description": "Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device clusters and engineered deployments.",
+      "url": "https://kitploit.com/en/posts/lamda-1fa7979754b724b8",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/7312/75917ce25b1633e21ddbd6c56de557586171dedb0863597c014589892eb31d97.png",
+      "publishedAt": "2026-12-06T08:52:53Z",
+      "content": "An all-in-one Android automation framework that combines on-device services, AI-ready agents, and extensible tool invocation.\r\nDocumentation | | SKILLS | llms-full.txt | \r\nFIRERPA is an all-in-one An… [+6405 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "5year.art"
+      },
+      "author": "indest",
+      "title": "Show HN: I have $200 Claude API credits",
+      "description": "Article URL: https://www.5year.art/wall/\nComments URL: https://news.ycombinator.com/item?id=50782041\nPoints: 1\n# Comments: 0",
+      "url": "https://www.5year.art/wall/",
+      "urlToImage": "https://www.5year.art/wall/og.jpg",
+      "publishedAt": "2026-12-06T08:28:11Z",
+      "content": "I have no idea what I should use it for, so let's try to make some art instead."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cascade.family"
+      },
+      "author": "tsx",
+      "title": "Kyle Cascade - Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "description": "The other day I was scraping the National Weather Service API so that I could have emergency weather alerts on the e-ink dashboard on my wall, you know, as you …",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "urlToImage": "https://kyle.cascade.family/uploads/2026-11-28-solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/grafana-one-billion-connections.thumb.png",
+      "publishedAt": "2026-12-06T05:47:02Z",
+      "content": "Intro\r\nThe other day I was scraping the National Weather Service API so that I could have emergency weather alerts on the e-ink dashboard on my wall, you know, as you do.\r\nBut I got to thinking, how … [+13169 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Baidu's Unlimited-SVG Squeezes 2048×2048 Images Into 1,024 Tokens to Redraw Editable Vectors Locally",
+      "description": "The MIT-licensed model activates half a billion parameters per token on a single Linux NVIDIA GPU, turning diagrams and photos into clean XML without paying frontier API bills.",
+      "url": "https://lockergnome.com/baidu-unlimited-svg-local-editable-vectors/",
+      "urlToImage": "https://lockergnome.com/_astro/baidu-unlimited-svg-local-editable-vectors.FzogEhn4_Z2hW6AI.jpg",
+      "publishedAt": "2026-12-06T03:26:20Z",
+      "content": "TL;DR\r\nBaidus ERNIE multimodal team released Unlimited-SVG on December 1, 2026, a local open-source model that converts 2048×2048 raster graphics into structured, editable SVG code past 10,000 tokens… [+5450 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bebox.run"
+      },
+      "author": null,
+      "title": "Show HN: Bebox – back end in a box, inside a single process",
+      "description": "Single-binary backend runtime with config-first security, embedded dimedb & rodedb, polyglot handlers, deterministic simulation, Raft HA, and native ACME HTTPS/HTTP3.",
+      "url": "https://bebox.run/",
+      "urlToImage": "https://bebox.run/bebox-dark-512.png",
+      "publishedAt": "2026-12-06T02:25:51Z",
+      "content": "Config-First Security &amp; Routing\r\nDeclare API keys, Clerk/Auth0/Supabase JWKS JWT auth, parameter bounds, JSON schemas,\r\n CORS, IP rules, and durable rate limits in TOML. Invalid requests fail bef… [+1190 chars]"
+    }
+  ]
+}

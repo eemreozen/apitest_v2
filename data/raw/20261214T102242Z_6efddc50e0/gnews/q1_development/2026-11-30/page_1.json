@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 12,
+  "articles": [
+    {
+      "id": "4d3694486cb023ab071d5f172a369f34",
+      "title": "I found an open-source alternative to Google Drive that I can host on my own NAS and it's not NextCloud",
+      "description": "FileX is the self-hosted Google Drive alternative I actually want on my NAS",
+      "content": "I've got terabytes of data on my NAS, but accessing it isn't always as convenient as opening Google Drive. I'm not a fan of Synology's first-party apps as they're beginning to feel a bit dated. Meanwhile, I've tried out the likes of Nextcloud, which ... [5045 chars]",
+      "url": "https://www.xda-developers.com/open-source-alternative-to-google-drive-that-host-own-nas-not-nextcloud/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/filex-in-web-browser.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-30T21:00:22Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "49a8160be8d1d067aaae2f3e2b73449d",
+      "title": "Cardano Foundation Releases Free MiCA Whitepaper Editor",
+      "description": "Cardano Foundation has released a free, open-source MiCA Whitepaper Editor to cut compliance costs for crypto projects.",
+      "content": "The Cardano Foundation has released a free, open-source MiCA Whitepaper Editor for crypto projects. The web-based tool is set to help teams draft whitepapers that meet the European Union’s Markets in Crypto-Assets regulation. It will also cut complia... [3497 chars]",
+      "url": "https://coingape.com/cardano-foundation-releases-free-mica-whitepaper-editor-for-crypto-projects/",
+      "image": "https://coingape.com/wp-content/uploads/2026/12/Cardano-Foundation-Releases-Free-MiCA-Whitepaper-Editor-for-Crypto-Projects-.png",
+      "publishedAt": "2026-11-30T19:39:55Z",
+      "lang": "en",
+      "source": {
+        "id": "4ed63e86c0ccd22ea875486a3ec6aad4",
+        "name": "CoinGape",
+        "url": "https://coingape.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "0d1d68753e3b24a09947c48a81b76af5",
+      "title": "College Board hit by suspected AI cyberattack as financial aid deadlines loom",
+      "description": "Hackers appear to have used sophisticated AI tools in a cyberattack on the College Board. The breach targeted financial aid and new account systems during application season. No evidence suggests test scores or exam content were compromised. Attackers likely exploited an open-source AI hacking platform the FBI warned about. This flips the narrative from AI […]",
+      "content": "Hackers appear to have used sophisticated AI tools in a cyberattack on the College Board.\nThe breach targeted financial aid and new account systems during application season.\nNo evidence suggests test scores or exam content were compromised.\nAttacker... [4612 chars]",
+      "url": "https://www.naturalnews.com/2026-11-30-college-board-ai-cyberattack-financial-aid.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/Students-School-Learning-Classroom.jpg",
+      "publishedAt": "2026-11-30T18:20:24Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "eabda45dcc0d0481067bba9cc61b8776",
+      "title": "IBM releases free AI models that turn PDFs into clean, structured data",
+      "description": "IBM's Granite Docling V2 models convert document pages into structured text with tables and formulas intact. They are open-source and run on one GPU.",
+      "content": "IBM has released Granite Docling V2, two open-source AI models that read page images and turn them into structured documents, keeping tables, formulas, code and reading order. IBM says the larger model tops ten benchmarks, though it rescored those te... [1310 chars]",
+      "url": "https://thenextweb.com/news/ibm-granite-docling-v2-open-document-conversion-models",
+      "image": "https://media.thenextweb.com/2026/11/ibm-granite-docling-v2-announcement-graphic.jpg",
+      "publishedAt": "2026-11-30T16:41:06Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "99cddeb0b6f4a4db2920b86a3b92b64b",
+      "title": "S games are starting to run on PC, and a Microsoft leak could accelerate things",
+      "description": "A growing open-source effort is bringing Xbox Series software closer to running on Windows, with GTA 6 and reported Microsoft leaks adding fuel to development.",
+      "content": "I never really thought an emulator for the Xbox Series was necessary. Xbox Play Anywhere exists, and almost every Xbox game that releases eventually makes its way to PC. But here we are.\nI can only assume that Grand Theft Auto 6 is driving people to ... [2335 chars]",
+      "url": "https://www.windowscentral.com/gaming/xbox/xbox-series-x-s-games-are-starting-to-run-on-pc-and-a-microsoft-leak-could-accelerate-things",
+      "image": "https://cdn.mos.cms.futurecdn.net/BUicedAUKjj9Ate4zhYZT5-1280-80.jpg",
+      "publishedAt": "2026-11-30T15:31:28Z",
+      "lang": "en",
+      "source": {
+        "id": "15e838c11ec107f2fad197ea48c6cc48",
+        "name": "Windows Central",
+        "url": "https://www.windowscentral.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "acbee017f8d490510a9570a470b3f905",
+      "title": "I installed this free open-source app and found gigabytes of wasted storage on my Windows PC and MacBook",
+      "description": "My storage had secrets to reveal",
+      "content": "Between downloading software, local LLMs, testing new apps, working with hundreds of screenshots, and juggling multiple projects, storage space on my Windows PC and Mac disappears faster than I expect. While both operating systems have built-in stora... [5367 chars]",
+      "url": "https://www.xda-developers.com/installed-free-open-source-app-found-gigabytes-wasted-storage-on-pc-mac/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/open-source-tool-to-free-up-space-on-windows-mac.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-30T15:01:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "aa24205722c207f2736d1583f0681ecf",
+      "title": "Microsoft put AI in Notepad, so I switched to an open-source editor that lets me choose my own model",
+      "description": "The AI in my text editor is my call now",
+      "content": "Notepad has always been the one Windows app where nothing happens, which was exactly most of its appeal. Now it handles Markdown, rich text formatting, tables, images, and more recently also a sizable menu of AI writing tools. On most PCs, cloud-base... [5500 chars]",
+      "url": "https://www.xda-developers.com/microsoft-put-ai-in-notepad-i-switched-to-open-source-editor-that-lets-me-choose-model/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/using-claude-in-notes-in-openknowledge-on-desktop-pc.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-30T12:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "48ccadbdcdbf5834fca89d1f7248243d",
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "description": "ThreatBook has discontinued CyberStrikeAI after attackers abused the AI penetration testing tool, though independent forks remain accessible.",
+      "content": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by thr... [10621 chars]",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1700-nu-rw-lo-l85-e365/CyberStrikeAI.jpg",
+      "publishedAt": "2026-11-30T12:04:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d6a43ec4638d6d37c3502ace25f34f3b",
+      "title": "This open source Android Auto app gives me Google Maps traffic without the creepy tracking",
+      "description": "It’s the best Google Maps alternative",
+      "content": "I've loved using Google Maps for daily navigation and have used it ever since it launched in the 2000s.\nBut over time, the navigation app has become quite bloated and tracks my every move, which I wasn't really comfortable with.\nThen I found Vela Map... [5114 chars]",
+      "url": "https://www.androidpolice.com/vela-google-open-street-maps-tracking/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/vela-maps-android-auto.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-30T11:29:10Z",
+      "lang": "en",
+      "source": {
+        "id": "3855a489b685d9599a636250ed950d3c",
+        "name": "Android Police",
+        "url": "https://www.androidpolice.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d69ca8e3dbaa02d791c01e809c229d55",
+      "title": "Cisco and OpenAI launch Shirudo, A new project to safeguard agentic AI",
+      "description": "Cisco and OpenAI recently launched an open source effort to make infrastructure secure by default and able to defend itself against today’s sophisticated",
+      "content": "Cisco and OpenAI recently launched an open source effort to make infrastructure secure by default and able to defend itself against today’s sophisticated cyber attacks.\nFor too long security has been a coat of paint. Cisco builds protection into the ... [2942 chars]",
+      "url": "https://www.europesays.com/3410864/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/11/1796029029.jpeg",
+      "publishedAt": "2026-11-30T08:57:07Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    }
+  ]
+}

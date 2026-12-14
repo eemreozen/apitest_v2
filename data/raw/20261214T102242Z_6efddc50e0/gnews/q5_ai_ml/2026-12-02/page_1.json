@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 120,
+  "articles": [
+    {
+      "id": "28fc5f95c0ad29f4cc86c1fdaa104f27",
+      "title": "AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027",
+      "description": "AMD and Nvidia will compete in 72-GPU scale-up systems & standalone CPU racks; AMD claims Helios can deliver up to 30% more inference tokens per dollar.",
+      "content": "Summary\nAdvanced Micro Devices, Inc. claims that Helios can deliver “up to 30% more inference tokens per dollar than the competition.”.\nNvidia Corporation is focusing on maximizing how many tokens can be generated in a fixed power envelope, or tokens... [4537 chars]",
+      "url": "https://seekingalpha.com/article/4974223-amd-vs-nvidia-stock-a-look-at-who-has-the-edge-heading-into-2027",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1956949830/image_1956949830.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-02T22:54:06Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c8fcc1420b238f88012d974d8451df86",
+      "title": "AI agents take over incident command as alerts grow",
+      "description": "AI site reliability engineering agents are reshaping incident command, helping smaller platform teams find root causes and speed up patching.",
+      "content": "Cloud estates are growing faster than the teams that run them, and the old bridge-call model of incident command is starting to break. AI site reliability engineering agents now aim to take the first seat in that room.\nPlatform teams have long wired ... [3062 chars]",
+      "url": "https://siliconangle.com/2026/12/02/incident-command-shifts-ai-agents-alert-floods-grow-awsreinvent/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_7571-scaled.jpg",
+      "publishedAt": "2026-12-02T22:35:57Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1e0c3143b71c29a318f6eaae8e0465bc",
+      "title": "Framework scores how accurately generative AI reproduces cultural symbols, style and context in traditional crafts",
+      "description": "Writing in the International Journal of Computational Intelligence Studies, researchers describe a framework to measure how accurately generative artificial intelligence (GenAI) reproduces the cultural characteristics of traditional crafts and practices. The work could help address concerns regarding the use of increasingly sophisticated GenAI systems that can produce visually convincing but culturally misleading representations.",
+      "content": "Writing in the International Journal of Computational Intelligence Studies, researchers describe a framework to measure how accurately generative artificial intelligence (GenAI) reproduces the cultural characteristics of traditional crafts and practi... [1706 chars]",
+      "url": "https://phys.org/news/2026-12-framework-scores-accurately-generative-ai.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/woodblock-print.jpg",
+      "publishedAt": "2026-12-02T22:20:01Z",
+      "lang": "en",
+      "source": {
+        "id": "263578fdccd92a76494cd34055806fcc",
+        "name": "Phys.org",
+        "url": "https://phys.org",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "8a1fb2738041a58dfb19c5431e28df27",
+      "title": "Business data for AI agents: Inside Dell's AI Data Platform",
+      "description": "Business data fuels agentic AI. See how Dell AI Data Platform uses data where it lives, and adds security and observability for agents.",
+      "content": "AI agents are changing how enterprises access, manage and secure their data, exposing limitations in storage infrastructure built for traditional applications. As organizations move beyond AI experimentation, the challenge is no longer simply making ... [3790 chars]",
+      "url": "https://siliconangle.com/2026/12/02/business-data-dell-ai-data-platform-thecube-aifactoriesdatacenters/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/George-Papadopoulos-SVP-of-product-and-engineering-at-Dell-Technologies-AI-Factories-2026.png",
+      "publishedAt": "2026-12-02T22:14:23Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5a2ed683a0f61534d4ccb8482f0516ea",
+      "title": "Cerebras Systems: End Of The Unbelievable Shakeout",
+      "description": "Cerebras Systems stock remains a \"Strong Buy\" as it signed a collaboration with Nvidia to boost fast inference token processing.",
+      "content": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, but may initiate a beneficial Long position through a purchase of the stock, or the purchase of call options or similar derivatives in ... [1158 chars]",
+      "url": "https://seekingalpha.com/article/4974205-cerebras-systems-end-of-the-unbelievable-shakeout",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2300066101/image_2300066101.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-02T21:56:31Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "52d23fd42ab1a3bebf60b62ed19d518c",
+      "title": "Scientists studied 174 beers to work out what alcohol-free drinks are missing",
+      "description": "Researchers used machine learning to analyze the chemical composition and sensory profiles of 174 beers, identifying natural compounds that mimic the flavor, mouthfeel and warming properties of ethanol. Experimental formulations made alcohol-free beer and gin-and-tonic taste more like their alcoholic counterparts, but consumer preferences varied and long-term safety remains unverified.",
+      "content": "What makes an alcoholic drink taste alcoholic? By examining the chemistry behind 174 beers, researchers investigate whether natural compounds can recreate the familiar sensory experience lost when ethanol is removed.\nStudy: Machine learning models id... [9457 chars]",
+      "url": "https://www.news-medical.net/news/20261202/Scientists-studied-174-beers-to-work-out-what-alcohol-free-drinks-are-missing.aspx",
+      "image": "https://www.news-medical.net/images/news/ImageForNews_853328_17962506336361422.jpg",
+      "publishedAt": "2026-12-02T21:42:00Z",
+      "lang": "en",
+      "source": {
+        "id": "6fea3ee012f060c6309366516e8d00be",
+        "name": "News-Medical.net",
+        "url": "https://www.news-medical.net",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "e81a0e22a6eaf8aab3ed7413b69e462e",
+      "title": "Generative AI can predict how millions of cells are arranged within tissue",
+      "description": "Our bodies contain tens of trillions of cells, and understanding where these cells are located, as well as what they do, is essential to understanding how our bodies function and how diseases develop.",
+      "content": "Our bodies contain tens of trillions of cells, and understanding where these cells are located, as well as what they do, is essential to understanding how our bodies function and how diseases develop.\nToday, single-cell RNA sequencing allows scientis... [4891 chars]",
+      "url": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/2026/can-ai-unlock-the-secr.jpg",
+      "publishedAt": "2026-12-02T21:30:04Z",
+      "lang": "en",
+      "source": {
+        "id": "263578fdccd92a76494cd34055806fcc",
+        "name": "Phys.org",
+        "url": "https://phys.org",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "153aa3ea6bf817e7a88721116c451038",
+      "title": "iSpecimen Launches AI Agent to Identify Disease-Linked Proteins in Its Marketplace",
+      "description": "Conversational AI agent is designed to help researchers identify and rank disease-associated proteins, visualize 3D protein structures and predict the potential effects of genetic mutations",
+      "content": "Woburn, Massachusetts–(Newsfile Corp. – December 2, 2026) – iSpecimen Inc. (NASDAQ: ISPC) (“iSpecimen” or the “Company”), an online global marketplace connecting scientists who need biospecimens for medical research with a network of healthcare speci... [5749 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/ispecimen-launches-ai-agent-to-identify-disease-linked-proteins-in-its-marketplace/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/326899.jpg?resize=1200,900",
+      "publishedAt": "2026-12-02T21:12:47Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "294b2e318cfb9798a1564af7b2343826",
+      "title": "iSpecimen Launches AI Agent to Identify Disease-Linked Proteins in Its Marketplace",
+      "description": "Conversational AI agent is designed to help researchers identify and rank disease-associated proteins, visualize 3D protein structures and predict the potential effects of genetic mutations",
+      "content": "Woburn, Massachusetts–(Newsfile Corp. – December 2, 2026) – iSpecimen Inc. (NASDAQ: ISPC) (“iSpecimen” or the “Company”), an online global marketplace connecting scientists who need biospecimens for medical research with a network of healthcare speci... [5749 chars]",
+      "url": "https://www.nugget.ca/press-releases/newsfile/ispecimen-launches-ai-agent-to-identify-disease-linked-proteins-in-its-marketplace/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/12/326899.jpg?resize=1200,900",
+      "publishedAt": "2026-12-02T21:12:25Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "413074110e2577b2e6d1474841888ac4",
+      "title": "iSpecimen Launches AI Agent to Identify Disease-Linked Proteins in Its Marketplace",
+      "description": "Conversational AI agent is designed to help researchers identify and rank disease-associated proteins, visualize 3D protein structures and predict the potential effects of genetic mutations",
+      "content": "Woburn, Massachusetts–(Newsfile Corp. – December 2, 2026) – iSpecimen Inc. (NASDAQ: ISPC) (“iSpecimen” or the “Company”), an online global marketplace connecting scientists who need biospecimens for medical research with a network of healthcare speci... [5749 chars]",
+      "url": "https://lfpress.com/press-releases/newsfile/ispecimen-launches-ai-agent-to-identify-disease-linked-proteins-in-its-marketplace/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/326899.jpg?resize=1200,900",
+      "publishedAt": "2026-12-02T21:12:09Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    }
+  ]
+}

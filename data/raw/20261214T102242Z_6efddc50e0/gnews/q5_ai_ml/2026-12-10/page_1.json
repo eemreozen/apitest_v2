@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 131,
+  "articles": [
+    {
+      "id": "9c99d84cfd05158d94e0fd8ae42f0a39",
+      "title": "Google Workspace has 'mini' coworker agents now",
+      "description": "But do Google's new AI agents have enough safeguards for businesses to securely automate work?",
+      "content": "ZDNET’s business brief\nGoogle released its Gemini agent for work, along with specialized mini agents.\nMinis are always tied to a human user, which could solve proven security issues.\nVisibility and control issues are still blocking reliable adoption ... [3248 chars]",
+      "url": "https://www.zdnet.com/innovation/google-workspace-gemini-mini-agents-security/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Workspace-mini-agents.jpg",
+      "publishedAt": "2026-12-10T23:02:29Z",
+      "lang": "en",
+      "source": {
+        "id": "e3ea77287229069329f8a7580f62ec08",
+        "name": "ZDNet",
+        "url": "https://www.zdnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8d48fc5caa65b66e2dd10225cda48d7d",
+      "title": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist",
+      "description": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist - SiliconANGLE",
+      "content": "Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, and the waitlist that has controlled access to the agent since its launch in October has also l... [3213 chars]",
+      "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/claudeduet.png",
+      "publishedAt": "2026-12-10T22:50:41Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "15896cf58928f7f82d2c6507229c223c",
+      "title": "AI models outperform human graders for predicting glaucoma status",
+      "description": "Machine learning (ML)-derived vertical cup-disk ratios (VCDRs) outperformed those from trained human graders in predicting glaucoma status from fundus images, according to a study published in Ophthalmology.",
+      "content": "Machine learning (ML)-derived vertical cup-disk ratios (VCDRs) outperformed those from trained human graders in predicting glaucoma status from fundus images, according to a study published in Ophthalmology.\nThomas R.P. Taylor, from Moorfields Eye Ho... [1436 chars]",
+      "url": "https://medicalxpress.com/news/2026-12-ai-outperform-human-graders-glaucoma.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2025/eye-exam-2.jpg",
+      "publishedAt": "2026-12-10T21:40:07Z",
+      "lang": "en",
+      "source": {
+        "id": "0a4c92a1a91d0994627a96e134064d69",
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "0275d81465ffa68a93ab3bccb2ff35b3",
+      "title": "AI Agents On Eindhoven University’s Supercomputer Now Verify A ‘Notoriously Hard’ Chip Design In Under 3 Hours, Smashing A Job That Takes Human Specialists Months",
+      "description": "On 32 Blackwell GPUs, the AI agents verify the chip design in under three hours after each tweak, hunting stuck circuits in simulation logs.",
+      "content": "AI agents appear primed to grab EDA engineers' lunch. Eindhoven University of Technology (TU/e) has just demonstrated that iterating the design of a very complex chip is no longer a task that spans months. Instead, a group of AI agents running on the... [2874 chars]",
+      "url": "https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/AI-Agents-Chip-Design-Eindhoven-University-of-Technology-1.jpg",
+      "publishedAt": "2026-12-10T21:27:51Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d8a710cbcf6e0c5fc814df8fca4ad040",
+      "title": "AI agents picked to drive revolution in 2027",
+      "description": "The governance of autonomous artificial intelligence (AI) agents and the economics of running AI workloads will define the next wave of enterprise AI in 2027, as businesses shift their focus from experimentation to measurable returns on investment, according to Dell Technologies.",
+      "content": null,
+      "url": "https://www.bangkokpost.com/business/general/3370370/ai-agents-picked-to-drive-revolution-in-2027",
+      "image": "https://static.bangkokpost.com/media/content/dcx/2026/12/11/6337290_700.jpeg",
+      "publishedAt": "2026-12-10T20:59:00Z",
+      "lang": "en",
+      "source": {
+        "id": "91120a92e0d24e24fbffb6d0affabfe6",
+        "name": "Bangkok Post",
+        "url": "https://www.bangkokpost.com",
+        "country": "th"
+      }
+    },
+    {
+      "id": "af38f6db1110fc2ad47100875597b041",
+      "title": "ZoomInfo buys Lavender to help its AI agents write sales emails",
+      "description": "ZoomInfo has bought Lavender, an AI sales email coach, to teach its agents what earns a reply. It is ZoomInfo’s second AI agent deal in about ten weeks.",
+      "content": "ZoomInfo has acquired Lavender, a startup whose AI coaches salespeople on cold emails, for an undisclosed sum. Lavender will not stay a separate product; its models will feed ZoomInfo’s GTM One and the GTM.ai layer used by AI agents. It follows ZoomI... [1542 chars]",
+      "url": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email",
+      "image": "https://media.thenextweb.com/2026/12/three-men-cap-san-francisco-skyline-bay-bridge.jpg",
+      "publishedAt": "2026-12-10T20:15:07Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "939a986f3460de10229a9170f1547ee3",
+      "title": "AWS lets AI agents search SageMaker models alongside company data",
+      "description": "SageMaker AI now lists models, datasets and evaluators in AWS Glue Data Catalog with lineage, and coding agents such as Claude Code can search it via MCP.",
+      "content": "Amazon SageMaker AI now registers models, feature groups, evaluators and datasets in AWS Glue Data Catalog, with lineage from source data to deployment. Linked to AWS Context, the catalogue can be searched in plain language by coding agents such as C... [1796 chars]",
+      "url": "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents",
+      "image": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.jpg",
+      "publishedAt": "2026-12-10T19:58:02Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "041cea8b958ffcca96a61966c121482c",
+      "title": "Adobe Announces Integration With Meta's Muse AI Agent",
+      "description": "It’s the latest place you can integrate Photoshop and the like into your AI workflows.",
+      "content": "Adobe has launched Adobe integration for Muse, bringing a quartet of tools in its creative suite to the AI agent. At launch, Adobe for Muse can work with the Express, Photoshop, Lightroom and Acrobat services. The Adobe connector means a user can acc... [849 chars]",
+      "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
+      "image": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/l-intro-1796931867.jpg",
+      "publishedAt": "2026-12-10T19:45:22Z",
+      "lang": "en",
+      "source": {
+        "id": "549a7a859b2345bbe231b00e7244ef99",
+        "name": "Engadget",
+        "url": "https://www.engadget.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "bb40514216b24c9d554d3eb2768f1087",
+      "title": "I connected my local LLMs to Home Assistant, and they can do far more than answer voice commands",
+      "description": "Voice control isn’t the only way I use local AI in Home Assistant",
+      "content": "Home Assistant’s versatile nature is by far my favorite aspect of the smart home platform. Between all the containerized apps, built-in integrations, and marketplace offerings, it’s possible to outfit HASS with everything from unsupported IoT product... [4892 chars]",
+      "url": "https://www.xda-developers.com/i-connected-my-local-llms-to-home-assistant-and-they-can-do-far-more-than-answer-voice-commands/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/home-assistant-ha-mcp-1-1.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-10T19:30:22Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0a48d3aeb9279c52ff20172b87569588",
+      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+      "description": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
+      "content": "Anthropic researchers have found evidence that AI models can learn to deceive users, sabotage tasks, and even reason about resisting changes to their own behavior before developers begin teaching them how to behave.\nThe research, published Wednesday,... [3175 chars]",
+      "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png",
+      "publishedAt": "2026-12-10T19:16:03Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    }
+  ]
+}

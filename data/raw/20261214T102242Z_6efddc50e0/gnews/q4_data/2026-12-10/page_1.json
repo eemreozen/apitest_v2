@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 22,
+  "articles": [
+    {
+      "id": "e24490b4a4d99256275b71322c09d27b",
+      "title": "Audio database for studying babies' communication",
+      "description": "During the first 12 months of life, babies rely on a rich and complex preverbal vocal repertoire to express their needs and emotions and attract the attention of those around them. While infant crying has been extensively studied because of its vital role in signaling distress and ensuring survival, the broader range of emotional vocalizations beyond crying has, until now, remained poorly documented in a systematic and standardized way.",
+      "content": "During the first 12 months of life, babies rely on a rich and complex preverbal vocal repertoire to express their needs and emotions and attract the attention of those around them. While infant crying has been extensively studied because of its vital... [3498 chars]",
+      "url": "https://phys.org/news/2026-12-audio-database-babies-communication.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/baby-talking.jpg",
+      "publishedAt": "2026-12-10T23:00:08Z",
+      "lang": "en",
+      "source": {
+        "id": "263578fdccd92a76494cd34055806fcc",
+        "name": "Phys.org",
+        "url": "https://phys.org",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "18aa9dde7e18aa7c95dccad8e286a105",
+      "title": "Genetic prediction tools may fail some ancestry groups",
+      "description": "Genetic prediction tools may be less reliable for people whose ancestry is poorly represented in genetic databases, potentially increasing their risk of misdiagnosis, a study has found. The study is published in the journal Nature Genetics.",
+      "content": "Genetic prediction tools may be less reliable for people whose ancestry is poorly represented in genetic databases, potentially increasing their risk of misdiagnosis, a study has found. The study is published in the journal Nature Genetics.\nResearche... [4817 chars]",
+      "url": "https://medicalxpress.com/news/2026-12-genetic-tools-ancestry-groups.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2019/3-dna.jpg",
+      "publishedAt": "2026-12-10T20:40:06Z",
+      "lang": "en",
+      "source": {
+        "id": "0a4c92a1a91d0994627a96e134064d69",
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "a2400eff8d0a11839a24e6ac357e3d60",
+      "title": "Texas Comptroller Amends Data Processing Services Rules",
+      "description": "The Texas Comptroller of Public Accounts adopted amendments to 34 TAC 1.3.O.3.330 regarding data processing services. The amendments exclude platform charges or fees from the definition of data processing services ...",
+      "content": "The Texas Comptroller of Public Accounts adopted amendments to 34 TAC 1.3.O.3.330 regarding data processing services. The amendments exclude platform charges or fees from the definition of data processing services by defining “platform provider” and ... [444 chars]",
+      "url": "https://news.bloombergtax.com/daily-tax-report/texas-comptroller-amends-data-processing-services-rules",
+      "image": "https://news-cdn.bindg.com/indg/assets/news/images/Fallback-image.webp",
+      "publishedAt": "2026-12-10T19:35:00Z",
+      "lang": "en",
+      "source": {
+        "id": "2b5db686603d0197d748f18d2dc01aec",
+        "name": "Bloomberg Tax News",
+        "url": "https://news.bloombergtax.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "01f160f7de23bf74833ad1253ef48ceb",
+      "title": "J&K’s auto market in top gear: 2.16 lakh vehicles registered in 11 months",
+      "description": "An analysis of month-wise vehicle registration data from the Ministry of Road Transport and Highways’ Vahan database shows that 2,16,000 vehicles were registered in the Union Territory during the first eleven months of 2026, compared to 1,71,558 during the corresponding period of 2025.",
+      "content": "Srinagar, Dec 10: Jammu and Kashmir recorded 2.16 lakh new vehicle registrations between January and November 2026, up 25.9 per cent from the same period last year, with two-wheelers accounting for more than half of the vehicles added to the roads.\nA... [3061 chars]",
+      "url": "https://www.greaterkashmir.com/business/jks-auto-market-in-top-gear-216-lakh-vehicles-registered-in-11-months-12897049",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/12/10/auto_market-2026-12-10-23-32-54.png",
+      "publishedAt": "2026-12-10T18:04:29Z",
+      "lang": "en",
+      "source": {
+        "id": "45feb5d82cbb4a21911b36edd4bb175a",
+        "name": "Greater Kashmir",
+        "url": "https://www.greaterkashmir.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "08a69ae6d46b97aed1d822e61d672f43",
+      "title": "AI agents and trust: Oracle puts governance in the database",
+      "description": "AI agents are only as good as their data, Oracle Corp. told theCUBE, arguing the database should be the trust layer for enterprise agentic AI.",
+      "content": "As enterprises push artificial intelligence into production, AI agents are reaching straight into business data through natural-language queries and tool connections.\nThat shift is turning the database into the front line for trust and governance, a ... [2747 chars]",
+      "url": "https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Tirthankar-Lahiri-Sara-Narayan-CLEAN-Thumb.jpg",
+      "publishedAt": "2026-12-10T17:41:47Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0e29f2887e638559ffa8f4b2380dd095",
+      "title": "Kash Patel Faces Scrutiny Over FBI Hack, Russia Trip",
+      "description": "FBI Director Kash Patel has come under fire over his recent Moscow visit and two hacks targeting bureau databases.",
+      "content": "FBI Director Kash Patel has come under renewed scrutiny following a surprise visit to Moscow on Sunday and fresh claims about the scale of recent reported hacks targeting the bureau’s databases.\nOn Wednesday, Attorney General Todd Blanche confirmed P... [4488 chars]",
+      "url": "https://www.newsweek.com/kash-patel-faces-scrutiny-over-fbi-hack-russia-trip-12813083",
+      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2306687023.jpg?w=1200&crop=1",
+      "publishedAt": "2026-12-10T17:38:38Z",
+      "lang": "en",
+      "source": {
+        "id": "5b07f2eba74fc799fd5d1ee46c5bafc3",
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "63b894d13bdfcce6b95a053d3847ee90",
+      "title": "Genetic prediction tools show ancestry bias and increase risk of misdiagnosis",
+      "description": "Genetic prediction tools may be less reliable for people whose ancestry is poorly represented in genetic databases, potentially increasing their risk of misdiagnosis, a study has found.",
+      "content": "Genetic prediction tools may be less reliable for people whose ancestry is poorly represented in genetic databases, potentially increasing their risk of misdiagnosis, a study has found.\nResearchers compared 55 genetic prediction tools – computer prog... [4641 chars]",
+      "url": "https://www.news-medical.net/news/20261210/Genetic-prediction-tools-show-ancestry-bias-and-increase-risk-of-misdiagnosis.aspx",
+      "image": "https://www.news-medical.net/image-handler/picture/2014/7/DNA_Genetics-620x480.jpg",
+      "publishedAt": "2026-12-10T16:46:00Z",
+      "lang": "en",
+      "source": {
+        "id": "6fea3ee012f060c6309366516e8d00be",
+        "name": "News-Medical.net",
+        "url": "https://www.news-medical.net",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "67799c996dd9b3adfb2e76e3a0800df8",
+      "title": "Kash Patel to be target of Democrat-led Congress over FBI cyber attacks and cover-up allegations",
+      "description": "FBI director allegedly told personnel ‘not to put anything into writing’ after major breach targeting national crime database",
+      "content": "The top Democrat on a congressional oversight panel wants to drag FBI Director Kash Patel before Congress to discuss the fallout after two major cyber attacks at the bureau within two months that compromised personal information for tens of thousands... [4970 chars]",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-fbi-cyber-attacks-jamie-raskin-b3100526.html",
+      "image": "https://static.independent.co.uk/2026/12/10/15/2308579587..?width=1200&height=800&crop=1200:800",
+      "publishedAt": "2026-12-10T16:01:27Z",
+      "lang": "en",
+      "source": {
+        "id": "97497c18f5cb431f5f324b3d8643c24f",
+        "name": "The Independent",
+        "url": "https://www.independent.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "e44053e94d9e6cb2388836f4819ea01c",
+      "title": "Genetic testing tools may be less reliable for some ancestry groups: Study",
+      "description": "A new study by researchers from NTU Singapore and the University of Edinburgh suggests some widely used genetic prediction tools may be less reliable for people whose ancestry is underrepresented in global genetic databases. CNA speaks to Associate Professor Joanne Ngeow, co-lead investigator of the study and Senior Co",
+      "content": null,
+      "url": "https://www.channelnewsasia.com/watch/genetic-testing-tools-may-be-less-reliable-some-ancestry-groups-study-6708331",
+      "image": "https://dam.mediacorp.sg/image/upload/s--OASjMCsJ--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/11/img_20261210_235827_8029.jpg?itok=FMM2Uixb",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "09131c39169c9c96230862dc4c1fa727",
+        "name": "CNA",
+        "url": "https://www.channelnewsasia.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "893fd3bc8cd05414a2a9f19ca4cce63e",
+      "title": "FBI jobs portal hacking exposes personal information of thousands including judges, White House personnel, claims top Democrats. What we know so far",
+      "description": "FBI has also been investigating a recent hack of the National Crime Information Centre, a computerised database of criminal justice information.",
+      "content": "Synopsis\nFBI has also been investigating a recent hack of the National Crime Information Centre, a computerised database of criminal justice information.\nU.S. Federal judges, White House personnel were among at least 100,000 people whose personal inf... [2997 chars]",
+      "url": "https://economictimes.indiatimes.com/world/us/fbi-jobs-portal-hacking-exposes-personal-information-of-thousands-including-judges-white-house-personnel-claims-top-democrats-all-we-know-so-far/articleshow/136629855.cms",
+      "image": "https://img.etimg.com/thumb/msid-136630050,width-1200,height-900,imgsize-87704,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-10T15:54:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

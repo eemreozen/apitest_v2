@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 35,
+  "articles": [
+    {
+      "id": "cb40206ff4469fff53d56b45111d9448",
+      "title": "Science exhibition showcases 52 innovative models, working projects",
+      "description": "Holy Mary School, Banur, organised a science exhibition showcasing 52 innovative models and working projects. Chief guest Ramandeep Kaur, Assistant Commissioner (General), Ropar, appreciated the students' creativity and scientific temperament. Students from Class III onwards presented projects on robotics, renewable energy, healthcare, smart agriculture and environmental conservation. The highlight of the exhibition was a Multilevel Lift Model presented by Class IX students, which secured first position under the mentorship of Monika Adhikari. Principal Dr Shiny Devassy and Director CC Devassy congratulated the participants and teachers. The exhibition received an enthusiastic response from parents, celebrating innovation, teamwork and experiential learning.",
+      "content": null,
+      "url": "https://www.tribuneindia.com/news/schools/science-exhibition-showcases-52-innovative-models-working-projects/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWEwMWM1ZTgwLWVmNzItMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-12-03T23:38:20Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4aeda315ca2243a90746ece5c42fc254",
+      "title": "Agility Robotics’ humanoid selected for Air Force aircraft inspections",
+      "description": "Agility Robotics (AGLT) and Asylon Robotics, a U.S.-based leader in autonomous robotic platforms for physical operations, announced that Asylon ...",
+      "content": "Agility Robotics (AGLT) and Asylon Robotics, a U.S.-based leader in autonomous robotic platforms for physical operations, announced that Asylon has been awarded a multi-million-dollar Small Business Innovation Research Direct-to-Phase II contract wit... [816 chars]",
+      "url": "https://markets.businessinsider.com/news/stocks/agility-robotics-humanoid-selected-for-air-force-aircraft-inspections-1036823635",
+      "image": "https://markets.businessinsider.com/favicon-32x32.png",
+      "publishedAt": "2026-12-03T22:50:54Z",
+      "lang": "en",
+      "source": {
+        "id": "bce8b9fcd331f3552e3dcf603b83b80e",
+        "name": "Markets Insider",
+        "url": "https://markets.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e164e300e8f5a5bca1fb28b68d811bb1",
+      "title": "Robotics startup backed by Eric Trump plunged into ugly legal fight with fired cofounder",
+      "description": "Foundation cofounder Mike LeBlanc says he was fired after questioning a $4.6 million loan to CEO Sankaet Pathak.",
+      "content": "Foundation founder Mike LeBlanc alleges he was fired after questioning a $4.6 million loan to CEO Sankaet Pathak.\nIn a lawsuit against the startup, LeBlanc claims he urged the board to stop employees from working without pay.\nFoundation missed its Oc... [3949 chars]",
+      "url": "https://www.newsbreak.com/business-insider-562169/5046450700246-robotics-startup-backed-by-eric-trump-plunged-into-ugly-legal-fight-with-fired-cofounder",
+      "image": "https://img.particlenews.com/img/id/4Nknoe_1HivLalP00",
+      "publishedAt": "2026-12-03T21:57:22Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6769f135aac8f71f87104668f16c74e4",
+      "title": "Cofounder Sues Eric Trump-Backed Robotics Startup Over Firing",
+      "description": "Foundation cofounder Mike LeBlanc says he was fired after questioning a $4.6 million loan to CEO Sankaet Pathak.",
+      "content": "Last month, a San Francisco robotics startup backed by Eric Trump missed payroll and terminated employees' health coverage. Now, its cofounders are embroiled in a bitter public breakup.\nMike LeBlanc, a cofounder and former president of Foundation Fut... [3394 chars]",
+      "url": "https://www.businessinsider.com/cofounder-sues-eric-trump-backed-robotics-startup-over-firing-2026-12",
+      "image": "https://i.insider.com/6b11e4a57d34d45ff040b2ae?width=1200&format=jpeg",
+      "publishedAt": "2026-12-03T21:57:22Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "99cc34823b72ae162cfd43d00c6cbb70",
+      "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections",
+      "description": "Agility's Digit Humanoid Robot to Join Aerial and Ground Robotic Systems for Advanced Aircraft Inspections at Robins Air Force Base",
+      "content": "Agility's Digit Humanoid Robot to Join Aerial and Ground Robotic Systems for Advanced Aircraft Inspections at Robins Air Force Base\nNORRISTOWN, Pa., Dec. 03, 2026 (GLOBE NEWSWIRE) -- Asylon Robotics, a U.S.-based leader in autonomous robotic platform... [6044 chars]",
+      "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/globenewswire/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections/2483457",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/03/1336031.jpg",
+      "publishedAt": "2026-12-03T21:17:43Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "b81c7e5b81e4e60c7b2a20d0745a6d4d",
+      "title": "backed Emergent moves beyond coding to target small biz",
+      "description": "Emergent, a SoftBank-backed AI startup, is broadening its capabilities to offer automation for small businesses. The company aims to function as an operating system by developing AI agents for marketing and customer support. Recently, it released a Google Ads AI agent to enhance digital advertising efforts. Additional agents focusing on answer engine optimisation are anticipated in the coming weeks.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/softbank-backed-emergent-moves-beyond-coding-to-target-small-biz/articleshow/136433511.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-131338,resizemode-75,msid-136433511/ai/ai-insights/softbank-backed-emergent-moves-beyond-coding-to-target-small-biz.jpg",
+      "publishedAt": "2026-12-03T19:42:51Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "872bd62de0ed467f2d1d234614ae0bd1",
+      "title": "Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.",
+      "description": "The potential stock deal would unite Elon Musk's electric-vehicle, space, satellite-internet, robotics and artificial-intelligence businesses under one corporate structure.",
+      "content": "Tesla and SpaceX are reportedly racing to finalize terms for a historic merger before Christmas, a deal that could unite Elon Musk's two most valuable companies and reshape the technology industry.\nThe companies are engaged in intense negotiations as... [3192 chars]",
+      "url": "https://www.ibtimes.com/tesla-spacex-historic-merger-negotiations-3810493",
+      "image": "https://d.ibtimes.com/en/full/4650164/spacex.jpg",
+      "publishedAt": "2026-12-03T19:25:15Z",
+      "lang": "en",
+      "source": {
+        "id": "933344203c2b862af768b5e662a162a4",
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "624c9acf03671e4f81c9f69199bb1196",
+      "title": "China Proposes Rules To Stop People From Becoming Emotionally Attached To Humanoid Robots",
+      "description": "China's Ministry of Industry and Information Technology has introduced draft regulations to mitigate excessive emotional attachment to humanoid robots as the robotics industry rapidly grows. , World News, Times Now",
+      "content": "Under the proposed regulations, humanoid robots would be required to include a “one-click” function allowing users to deactivate their emotional modes. REUTERS/Brendan McDermid/File Photo\nPhoto : REUTERS\nChina has proposed new regulations aimed at pr... [2664 chars]",
+      "url": "https://www.timesnownews.com/world/china-proposes-rules-to-stop-people-from-becoming-emotionally-attached-to-humanoid-robots-article-156607607",
+      "image": "https://images.timesnownews.com/thumb/msid-156607681,thumbsize-238832,width-1280,height-720,resizemode-75/156607681.jpg",
+      "publishedAt": "2026-12-03T19:20:30Z",
+      "lang": "en",
+      "source": {
+        "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+        "name": "Times Now",
+        "url": "https://www.timesnownews.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f987718e7092a98425077cdb789e22d1",
+      "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+      "description": "The UBS “Billionaire Ambitions Report” reveals that nearly three-fourths of the world’s richest people want to invest in transformative projects in areas like AI, robotics, and climate.",
+      "content": "GENEVA — Elon Musk, Jeff Bezos and Jensen Huang have more company: The number of billionaires topped 3,000 people for the first time this year, with their collective wealth reaching nearly $20 trillion, a Swiss bank reported Thursday.\nThe “Billionair... [1920 chars]",
+      "url": "https://www.adn.com/nation-world/2026/12/03/the-number-of-billionaires-surges-past-3000-as-their-wealth-hits-nearly-20-trillion/",
+      "image": "https://www.adn.com/resizer/v2/NILDXZOCLGMYNIQITXQUQ4W2YQ.jpg?smart=true&auth=8686dbff26bebbf99de18205e077aafa8b2a59d21d8669d1ef6cdd21d8de84b5&width=1200&height=630",
+      "publishedAt": "2026-12-03T18:56:01Z",
+      "lang": "en",
+      "source": {
+        "id": "3ae5ebb8ffc400c9f5ec57c1814b41fa",
+        "name": "Anchorage Daily News",
+        "url": "https://www.adn.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3244b5bb7f5d6c7f216feae301ff1463",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "description": "A critical Linux Netfilter flaw (CVE-2026-139281) allows remote attackers to bypass stateful firewall rules using crafted IPv6 fragments.",
+      "content": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of ... [3126 chars]",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1700-nu-rw-lo-l85-e365/linux-hack.jpg",
+      "publishedAt": "2026-12-03T18:23:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    }
+  ]
+}

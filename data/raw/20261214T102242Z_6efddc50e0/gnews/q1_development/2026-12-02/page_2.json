@@ -1,0 +1,122 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 17,
+  "articles": [
+    {
+      "id": "8af561f0ec8196fe7db3e1ae6c9a889a",
+      "title": "Creeps Are Using Open-Source Intelligence Tools to Stalk and Harass Their Dates",
+      "description": "Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.",
+      "content": "It was mid-August, and I’d just finished speaking on a panel at a work event when a man approached me and asked for my number.\nIn any other setting, I would have had no trouble offering a courteous no. But for some reason, I defaulted to the “Why don... [10287 chars]",
+      "url": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
+      "image": "https://media.wired.com/photos/6ada06ce178013c77a343a43/191:100/w_1280,c_limit/Dating%20surveillance.jpg",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b683218c3952d77a76b7bda7512f2f6e",
+        "name": "WIRED",
+        "url": "https://www.wired.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a15d51c30245cdfd46098a554ad278a0",
+      "title": "Coding tools maker JetBrains, with 2,800+ employees, offers staff a voluntary exit as AI changes coding; CEO Kirill Skrygan says: We'll have a smaller team overall and...",
+      "description": "JetBrains, the Prague-headquartered company behind IntelliJ IDEA, PyCharm and the Kotlin programming language, is offering eligible employees a paid way",
+      "content": "JetBrains offers staff a voluntary exit as AI changes coding\nJetBrains, the Prague-headquartered company behind IntelliJ IDEA, PyCharm and the Kotlin programming language, is offering eligible employees a paid way out. CEO Kirill Skrygan announced a ... [3631 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/coding-tools-maker-jetbrains-with-2800-employees-offers-staff-a-voluntary-exit-as-ai-changes-coding-ceo-kirill-skrygan-says-well-have-a-smaller-team-overall-and-/articleshow/136368791.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136368868,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-02T10:01:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9a9c822725299d624aad6f4348c30c28",
+      "title": "Who Was Philipp Weidmann? German AI Researcher Found Dead In Bhopal Home",
+      "description": "German AI researcher Philipp Emanuel Weidmann, 41, and creator of open-source LLM tool Heretic, was found dead inside his Bhopal home as police investigate a suspected suicide.",
+      "content": "Philipp Emanuel Weidmann, a 41-year-old German software developer and independent AI researcher, was found dead inside a locked room at his residence in Bhopal's Kolar area on Sunday night. Police suspect suicide and are investigating the circumstanc... [2899 chars]",
+      "url": "https://in.mashable.com/tech/116808/who-was-philipp-weidmann-german-ai-researcher-found-dead-in-bhopal-home",
+      "image": "https://sm.mashable.com/mashable_in/seo/default/z3wq-2026-12-02t133039740_s4vc.jpg",
+      "publishedAt": "2026-12-02T08:23:50Z",
+      "lang": "en",
+      "source": {
+        "id": "e894895ef041ab9c6cb7fe7223531f53",
+        "name": "Mashable India",
+        "url": "https://in.mashable.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "bf385f9d67cccede0ea5f8abe0398446",
+      "title": "Open Source Will Win",
+      "description": "Open Source Will Win I have run Anthropic’s models for years, and I have previously paid the company thousands of dollars per month for coding help. I no longer need to. DeepSeek now does almost everything I need, locally and for free, and I am not going back to Anthropic or OpenAI. The AI race […]",
+      "content": "Open Source Will Win\nI have run Anthropic's models for years, and I have previously paid the company thousands of dollars per month for coding help. I no longer need to. DeepSeek now does almost everything I need, locally and for free, and I am not g... [12648 chars]",
+      "url": "https://www.naturalnews.com/2026-12-02-anthropic-will-lose-open-source-will-win.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/open-source-ai-anthropic-deepseek-7644-5b1e50d7-original.jpg",
+      "publishedAt": "2026-12-02T05:56:27Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "80b7eca66d94cbb88edd6890d3cf1f60",
+      "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies",
+      "description": "Built on Google’s Gemma 4 E4B architecture, CellGemma was trained on more than 564 million cell states to screen drug combinations and identify genetic targets.",
+      "content": "Google DeepMind has introduced CellGemma, an open-source AI model that predicts how human cells respond to drugs and genetic changes, helping researchers identify potential cancer treatments.\nThe AI lab has released CellGemma under the Apache 2.0 lic... [3204 chars]",
+      "url": "https://analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates",
+      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1769114750468-655c0d30-3515-4494-904f-e436cc11c49c-95tkma.webp&v=2",
+      "publishedAt": "2026-12-02T05:03:07Z",
+      "lang": "en",
+      "source": {
+        "id": "628299239469ffa8b7dbb809aabbcc2e",
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "138d7a077f5d243912b6e80077cf8f60",
+      "title": "Philipp Emanuel Weidmann Dies At His Bhopal Home; Police Find Tile Cutter Machine In Room, Neck Injury Raises Questions - How Did He Die?",
+      "description": "German AI researcher Philipp Emanuel Weidmann, creator of the open-source tool Heretic, was found dead inside his Bhopal home. Police suspect suicide and are investigating possible marital strain.",
+      "content": "59\nPhilipp Emanuel Weidmann, a 41-year-old German artificial intelligence expert and the maker of the widely popular open-source software Heretic, was discovered dead inside a locked room at his residence in Bhopal, India on Sunday night, November 29... [2815 chars]",
+      "url": "https://www.newsx.com/india/philipp-emanuel-weidmann-dies-at-his-bhopal-home-police-find-tile-cutter-machine-in-room-neck-injury-raises-questions-how-did-he-die-296436/",
+      "image": "https://www.newsx.com/wp-content/uploads/2026/12/philipp-emanuel-weidmann.jpg",
+      "publishedAt": "2026-12-02T03:17:40Z",
+      "lang": "en",
+      "source": {
+        "id": "90a6e6fbc82cfa821ac49fdb5c404789",
+        "name": "NewsX",
+        "url": "https://www.newsx.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b59388ce6cf23a7ee96f45210a6a1e12",
+      "title": "Context Labs to Provide Open-Source Data Infrastructure for Carbon Measures' First In-Country Pilot",
+      "description": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.",
+      "content": "Carbon Measures will test product-level carbon accounting for marine fuels, starting with bio-LNG for marine shipping.\nCAMBRIDGE, Mass., Dec. 2, 2026 /PRNewswire/ -- Context Labs B.V. (\"Context Labs\"), the AI Data Infrastructure company, today announ... [5568 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/context-labs-to-provide-open-source-data-infrastructure-for-carbon-measures-first-in-country-pilot/2481720",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332729.jpg",
+      "publishedAt": "2026-12-02T02:56:13Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

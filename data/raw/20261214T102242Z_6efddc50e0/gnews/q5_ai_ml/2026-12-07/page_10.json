@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 101,
+  "articles": [
+    {
+      "id": "c9d1d1955307ecf24d923da4605d1375",
+      "title": "Apple explores dedicated App Store for AI agents: Report",
+      "description": "Apple is reportedly discussing an App Store for AI agents to help Siri connect with third-party services and protect its key revenue streams.",
+      "content": "Apple is exploring new ways to expand its artificial intelligence capabilities, including the possibility of developing an App Store dedicated to AI agents. The move could allow Siri to connect with AI agents built into third-party apps, expanding it... [2902 chars]",
+      "url": "https://www.cnbctv18.com/technology/apple-explores-dedicated-app-store-for-ai-agents-report-20049339.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/apple-ai-agent-app-store-2026-12-18590d3e7edaaae3fc7d17d025b31237.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-07T04:18:45Z",
+      "lang": "en",
+      "source": {
+        "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "35dafc36be23da61a81ced7d8e889ea3",
+      "title": "Apple plans a dedicated App Store for AI agents",
+      "description": "Apple is reportedly considering a new App Store model that bundles AI agents with apps, aiming to enhance its AI capabilities as competition intensifies in the tech industry.",
+      "content": "The concept of an AI agent marketplace would let users download and install these virtual assistants along with regular apps.\nIn one scenario, Gurman said, downloading an app could automatically download its related AI agent as well.\nThis way, Apple ... [558 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/apple-plans-a-dedicated-app-store-for-ai-agents/story",
+      "image": "https://i.cdn.newsbytesapp.com/images/l68120261207093719.jpg",
+      "publishedAt": "2026-12-07T04:08:00Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "263bfde0252926707c8f38288e89ac34",
+      "title": "Who is Ryan Nene? Meet Madhuri Dixit's 21-year-old son who secured Y Combinator funding; what is his AI startup Interlatent about and how does its Ivy platform work",
+      "description": "Ryan Nene, the son of Bollywood actor Madhuri Dixit and Dr Shriram Nene, focuses on technology and AI. His startup, Interlatent, has gained recognition from the well-known Y Combinator accelerator. Interlatent is developing a product to help AI agents process and analyze large volumes of video data. Madhuri Dixit expressed her pride in Ryan's recent achievements and milestones in the startup world.",
+      "content": "Synopsis\nRyan Nene, the son of Bollywood actor Madhuri Dixit and Dr Shriram Nene, focuses on technology and AI. His startup, Interlatent, has gained recognition from the well-known Y Combinator accelerator. Interlatent is developing a product to help... [3291 chars]",
+      "url": "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms",
+      "image": "https://img.etimg.com/thumb/msid-136514218,width-1200,height-900,imgsize-1210328,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-07T03:56:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ef452785f4ff86fbb005f296ff9ae55c",
+      "title": "Wijntjes’ General Inference raises US$5m for technology that promises a cheaper, more private way to use AI",
+      "description": "A Hibiscus Coast-raised AUT dropout might be about to change the way businesses use artificial intelligence. General Inference broke out of stealth mode...",
+      "content": "The small print can be hard to keep up with if you don’t want your data used for training.\nThe other major AI trend this year has been bill shock as the likes of Anthropic (Claude), Microsoft (Copilot) and OpenAI (ChatGPT) have shifted many customers... [5435 chars]",
+      "url": "https://www.nzherald.co.nz/business/daniel-winter-wijntjes-general-inference-raises-us5m-for-technology-that-promises-a-cheaper-more-private-way-to-use-ai/premium/X3M2MPZNJBE67GAUEWTLYAGIDY/",
+      "image": "https://www.nzherald.co.nz/resizer/v2/IYKERNPYNRFU5BB2D4V3APR4HY.jpg?auth=72721232a2da3312b88377511dbb5bad44b1d365ae7d282f5ee5fd7f2174e53c&width=1200&height=675&quality=70&smart=true",
+      "publishedAt": "2026-12-07T03:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "321f3fa90dde0946a7b4a17731c0314d",
+        "name": "The New Zealand Herald",
+        "url": "https://www.nzherald.co.nz",
+        "country": "nz"
+      }
+    },
+    {
+      "id": "371c3ddc453c626860218dd180399987",
+      "title": "Sam Altman says OpenAI's Dot AI agent could save you more money than your ChatGPT plan",
+      "description": "Sam Altman urged ChatGPT Plus users to ask OpenAI's Dot assistant to find savings. The pitch highlights its ability to cancel subscriptions, seek refunds and negotiate lower rates.",
+      "content": "Paying for multiple digital subscriptions every month can quickly burn a hole in your pocket. However, OpenAI CEO Sam Altman believes the company’s new AI assistant, Dot, can actually help you recover the cost of your ChatGPT plan, and maybe even sav... [3203 chars]",
+      "url": "https://www.indiatoday.in/technology/news/story/sam-altman-says-openais-dot-ai-agent-could-save-you-more-money-than-your-chatgpt-plan-3055563-2026-12-07",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/sam-altman-chatgpt-163921838-16x9.jpeg?VersionId=KNMCk3lICUCmyx0OIpemLYH_cKbfA7Gu",
+      "publishedAt": "2026-12-07T02:58:18Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "8fc64cd0c533569bdb383130c0327d68",
+      "title": "AI Agents Expose Growing Gaps in Enterprise Identity Security, Says SailPoint",
+      "description": "Machine speed is leaving organisations struggling to keep pace with security and governance requirements as traditional identity security practices are proving inadequate.",
+      "content": "Machine speed is leaving organisations struggling to keep pace with security and governance requirements as traditional identity security practices are proving inadequate.\nThis is the view of Nam Lam, the Group Vice President for ANZ of SailPoint, a ... [5558 chars]",
+      "url": "https://itwire.com/business-it-news/security/ai-agents-expose-growing-gaps-in-enterprise-identity-security-says-sailpoint",
+      "image": "https://media.itwire.com/2026/12/07/ai-agents-expose-growing-gaps-in-enterprise-identity-security-says-sailpoint-3719b6b16c79.webp",
+      "publishedAt": "2026-12-07T01:27:36Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "22e0859cd8794d0d5d12f6db7f179c69",
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "description": "Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to Bloomberg's Mark Gurman.",
+      "content": "Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to Bloomberg's Mark Gurman. In his Power On newsletter today, however, Gurman said Apple's software engineering chief Craig Federighi has \"pushed back ... [294 chars]",
+      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+      "image": "https://images.macrumors.com/t/NKapPzLazlRVpuIXqZIFGIWphAY=/1600x/article-new/2026/12/iOS-27-on-iPhones.jpg",
+      "publishedAt": "2026-12-07T01:20:07Z",
+      "lang": "en",
+      "source": {
+        "id": "10216cb8fabd0accd5eb967c97fc37ab",
+        "name": "MacRumors",
+        "url": "https://www.macrumors.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "57b90ed879ab3b2ead6c08cab4fee60f",
+      "title": "OpenAI launches Dot to help ChatGPT Plus users save money",
+      "description": "OpenAI CEO Sam Altman claims that the proactive AI agent, Dot, can help ChatGPT Plus subscribers save more money than the service costs by identifying ways to reduce expenses.",
+      "content": "OpenAI just rolled out Dot, an AI agent designed to help ChatGPT Plus users cut costs.\nCEO Sam Altman says Dot can spot and cancel unused subscriptions, find refunds, and even negotiate lower service prices, potentially saving you more than your $20 ... [337 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/openai-launches-dot-to-help-chatgpt-plus-users-save-money/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_8261796603698.jpg",
+      "publishedAt": "2026-12-07T00:36:01Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "5de34c5ed3e22c116fb1bfa1bef0ff7b",
+      "title": "Sam Altman says OpenAI's Dot AI agent could help users save ‘more money than the cost of ChatGPT’",
+      "description": "OpenAI's Dots are proactive AI assistants that learn user preferences and work independently on assigned tasks through their own cloud-based computers.",
+      "content": "OpenAI CEO Sam Altman pointed to the potential of the company's always-on, proactive AI agent, Dot, to help lower subscription costs and make the service more cost-effective.\nAltman took to X on Sunday to explain how ChatGPT Plus subscribers could us... [2156 chars]",
+      "url": "https://www.hindustantimes.com/world-news/us-news/sam-altman-says-openais-dot-ai-agent-could-help-users-save-more-money-than-the-cost-of-chatgpt-101796592705222.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/YEAR-END-2026-PHOTOS-AI-20_1796593324502_Euvk_1796593352206_vJ85_918adc16-1b85-4cc9-9892-47830861ce9f_bWxi.JPG",
+      "publishedAt": "2026-12-07T00:16:57Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a80056ba7081d792ceaeeaa11e577c0f",
+      "title": "I gave my local LLMs live internet access with a self-hosted app, and their answers finally stopped going stale",
+      "description": "This app fixed the biggest problem with my local LLMs",
+      "content": "Thanks to their privacy-respecting nature and ability to run on my own hardware without wasting any paid credits, locally-hosted LLMs are a godsend for everyday productivity tasks. With the Mixture-of-Experts architecture letting me run 26B+ models o... [4662 chars]",
+      "url": "https://www.xda-developers.com/i-gave-my-local-llm-live-internet-access-with-a-self-hosted-app/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/vane-7.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-07T00:01:20Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 139,
+  "articles": [
+    {
+      "id": "a117d4b2ee744619ffc7fd43b6d22447",
+      "title": "Why businesses must adapt to post-quantum cryptography",
+      "description": "K7 CyberSecurity CEO emphasises proactive post-quantum cryptography adoption, highlighting strategic planning, procurement shifts, and competitive advantage for Indian firms.",
+      "content": "The National Security Agency of the United States’ advisory asking the organisations to move to post-quantum cryptography could mean better prospects for Indian organisations that prepare well, said Ashok Harris, co-founder and CEO of K7 CyberSecurit... [2929 chars]",
+      "url": "https://www.thehindubusinessline.com/info-tech/why-businesses-must-adapt-to-post-quantum-cryptography/article71773612.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/tg2pb0/article71774189.ece/alternates/LANDSCAPE_1200/2026-11-30T174031Z_1286926158_RC2WAS9MLLKP_RTRMADP_3_USA-ANTHROPIC-CRYPTOGRAPHY.JPG",
+      "publishedAt": "2026-12-03T15:56:32Z",
+      "lang": "en",
+      "source": {
+        "id": "680f00482cbf9f314921fefd917871d9",
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "94c4a6c1fdedf77df7044bb4875f82cf",
+      "title": "Get Off RSA and Elliptic Curve Cryptography in a Hair on Fire Fashion",
+      "description": null,
+      "content": "Brian Wang is a Futurist Thought Leader and a popular Science blogger with 1 million readers per month. His blog Nextbigfuture.com is ranked #1 Science News Blog. It covers many disruptive technology and trends including Space, Robotics, Artificial I... [540 chars]",
+      "url": "https://www.nextbigfuture.com/2026/12/get-off-rsa-and-elliptic-curve-cyrptography-in-a-hair-on-fire-fashion.html",
+      "image": "https://nextbigfuture.s3.amazonaws.com/uploads/2017/04/ed85e288e0f5fe89658de9e9a0c1630c-150x150.png",
+      "publishedAt": "2026-12-03T15:49:29Z",
+      "lang": "en",
+      "source": {
+        "id": "21cef40ac6c3ef9110c7f509a6f6e7f6",
+        "name": "NextBigFuture.com",
+        "url": "https://www.nextbigfuture.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9f7d8127cee22c0aca927e440725366c",
+      "title": "Global encryption alarm could spur demand for India’s quantum security firms",
+      "description": "India’s quantum-security firms brace for rising demand as AI threatens cryptography, prompting widespread upgrades and global opportunities.",
+      "content": "Encryption is the most basic element of the internet. Every time you log into your banking app or send a WhatsApp message, it is encryption that keeps that information secure. But what happens when the very foundation of this control is threatened?\nA... [2737 chars]",
+      "url": "https://www.thehindubusinessline.com/news/global-encryption-alarm-could-spur-demand-for-indias-quantum-security-firms/article71774019.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/nrf6kl/article71774159.ece/alternates/LANDSCAPE_1200/2026-12-03T125655Z_1481927573_RC2B0PAGC0AC_RTRMADP_3_AI-ENCRYPTION.JPG",
+      "publishedAt": "2026-12-03T15:45:12Z",
+      "lang": "en",
+      "source": {
+        "id": "680f00482cbf9f314921fefd917871d9",
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b5819b64e50adedccadaa02cdf3ec110",
+      "title": "AI threat to post-quantum cryptography grows",
+      "description": "Tech companies urge post-quantum cryptography amid AI fears Read more at straitstimes.com.",
+      "content": "Dec 3 - US tech companies have made an unusual call for organizations to urgently adopt an advanced form of encryption over a perceived threat from AI to sensitive-information protection systems as the world grapples with a recent string of hacks and... [3966 chars]",
+      "url": "https://www.straitstimes.com/world/governments-central-banks-push-for-encryption-upgrade-plans-as-ai-risks-mount",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/df1c8d9ae55ff31e31958cff334dc0a6acaea5ccee2b85b70fa4699ad226aef7?t=og",
+      "publishedAt": "2026-12-03T15:38:24Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "689ef08845e4a1a2b2ff7d21d72485eb",
+      "title": "Binance sees no evidence Bitcoin cryptography has been broken",
+      "description": "Binance says it sees no public evidence Bitcoin cryptography has been broken and is reviewing its wallet systems as Coinbase and BitGo prepare upgrades.",
+      "content": "Binance has said it sees no public evidence that the cryptography securing Bitcoin or other major blockchains has been broken, as the exchange steps up work to prepare for post-quantum security.\nAccording to Binance’s Dec. 3 security statement, custo... [4368 chars]",
+      "url": "https://crypto.news/binance-bitcoin-post-quantum-security/",
+      "image": "https://media.crypto.news/2025/02/crypto-news-Binance-option35.webp",
+      "publishedAt": "2026-12-03T15:38:22Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "638352538404dfb69c91e6cac69c165c",
+      "title": "Bitcoin drops to $50,855 after record ETF outflows",
+      "description": "Bitcoin fell 10.4% on Dec. 3 after dipping to $50,855 as a U.S. cryptography warning followed record November outflows from spot Bitcoin ETFs.",
+      "content": "Bitcoin has fallen 10.4% to about $52,816 on Dec. 3, dipping to $50,855 as a U.S. cryptography warning rattled markets following a month of record withdrawals from spot Bitcoin ETFs.\nBinance BTC/USDT data on TradingView showed Bitcoin trading at $52,... [4599 chars]",
+      "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3/",
+      "image": "https://media.crypto.news/2026/07/Bitcoin2.webp",
+      "publishedAt": "2026-12-03T15:27:22Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "3fac8731d47a4f2bc175784ded1c0ba9",
+      "title": "The average Bitcoin buyer is now underwater: BTC USD price today has crashed below its realized price of $52,884, roughly the average cost of every coin in circulation",
+      "description": "Bitcoin cryptography AI: Bitcoin has dropped below its realized price of $52,884, leading to massive liquidations and concerns over quantum computing threats. Explore the market's reactions and implications for investors.",
+      "content": "Synopsis\nBitcoin cryptography AI: Bitcoin has fallen below its realized price of $52,884, putting its market value beneath the average price at which coins last moved on-chain. The selloff has also triggered billions of dollars in leveraged liquidati... [4874 chars]",
+      "url": "https://economictimes.indiatimes.com/world/business/the-average-bitcoin-buyer-is-now-underwater-btc-usd-price-today-has-crashed-below-its-realized-price-of-52884-roughly-the-average-cost-of-every-coin-in-circulation/articleshow/136422933.cms",
+      "image": "https://img.etimg.com/thumb/msid-136425110,width-1200,height-900,imgsize-165972,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-03T15:26:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f27d49b2455e24e838a3f88db80a1bb8",
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "description": "The price of Bitcoin fell to a two-year low after tech giants announced their support of government guidance to transition to post-quantum cryptography systems.",
+      "content": null,
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-12-03T15:16:24Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "729134d5c44fb207882de4dec7e609b9",
+      "title": "Elon Musk weighs in on bitcoin security concerns as quantum fears grow",
+      "description": "Bitcoin fell to a two-year low of $50.8K as Elon Musk said it is safe for now, while Grok warned quantum computers could threaten its cryptography.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4679163-elon-musk-weighs-in-on-bitcoin-security-concerns-as-quantum-fears-grow",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2297759294/image_2297759294.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-03T14:55:57Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "59e3af97fe5aefab9b6980aa9a0ca375",
+      "title": "Michael Saylor says Bitcoin can withstand AI and quantum computing threats",
+      "description": "Michael Saylor says Bitcoin can upgrade its cryptography to address emerging AI and quantum computing threats as developers prepare for future security risks.",
+      "content": "Strategy executive chairman Michael Saylor has dismissed concerns that recent advances in artificial intelligence and quantum computing pose an immediate threat to Bitcoin, saying developers are already preparing the network for future cryptographic ... [4858 chars]",
+      "url": "https://crypto.news/michael-saylor-says-bitcoin-can-withstand-ai-and-quantum-computing-threats/",
+      "image": "https://media.crypto.news/2025/01/crypto-news-Michael-Saylor-MicroStrategy-option05.webp",
+      "publishedAt": "2026-12-03T14:50:28Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    }
+  ]
+}

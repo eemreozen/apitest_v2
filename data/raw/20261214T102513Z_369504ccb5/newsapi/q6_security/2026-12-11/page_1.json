@@ -1,0 +1,240 @@
+{
+  "status": "ok",
+  "totalResults": 18,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "description": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptog…",
+      "url": "https://biztoc.com/x/ec833cb7a75de3c8",
+      "urlToImage": "https://cdn.biztoc.com/ec833cb7a75de3c8_s.webp",
+      "publishedAt": "2026-12-11T22:56:43Z",
+      "content": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropics new restrictions on the use of their AI models hinder the researchers work and asking … [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Scientific American"
+      },
+      "author": "Peter Hall",
+      "title": "How encryption works, and why AI has cryptographers worried",
+      "description": "AI is getting better at solving the kinds of math problems we count on to keep our digital secrets safe. What does that mean for the future of cryptography?",
+      "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/",
+      "urlToImage": "https://static.scientificamerican.com/dam/asset/84f5a2a0-5f29-4931-bbfe-1a292dee1562/cryptography-cracking.jpg?m=1797019677.259&w=1200",
+      "publishedAt": "2026-12-11T20:43:00Z",
+      "content": "Over the past few weeks, cryptography has been all over the news, fueled by rumors, vague announcements and lots of social media posts. The National Security Agency urged a rapid switch to quantum-re… [+7075 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stratechery.com"
+      },
+      "author": "Ben Thompson",
+      "title": "2026.50: Apple, Apps, and AI",
+      "description": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+      "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+      "urlToImage": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/GettyImages-115287511-scaled.jpg?fit=1200%2C832&ssl=1",
+      "publishedAt": "2026-12-11T18:00:00Z",
+      "content": "As a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone. Additionally, you have complete control over wha… [+1295 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Scientific American"
+      },
+      "author": "Adam Kovac",
+      "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+      "description": "A group of cryptography experts say preventing researchers from using models such as Claude to crack codes makes it harder to find new vulnerabilities",
+      "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+      "urlToImage": "https://static.scientificamerican.com/dam/asset/7a61d9fc-eb43-4bda-b162-77e7cc75d050/Anthropic.jpg?m=1793039091.625&w=1200",
+      "publishedAt": "2026-12-11T17:30:00Z",
+      "content": "Dozens of cybersecurity experts have criticized leading artificial intelligence companies for adding antihacking measures to their models and said this could stall research into how to make the Inter… [+2291 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Activistpost.com"
+      },
+      "author": null,
+      "title": "Bitcoin’s quantum security challenge extends to bridges, custodians and millions of coins",
+      "description": "Quantum computers can’t break Bitcoin network’s security yet, but Leo Fan warns that upgrading it and moving funds could take longer than expected. Bitcoin faces a problem that stronger cryptography alone cannot solve: moving millions of coins to quantum-resi…",
+      "url": "https://activistpost.com/bitcoins-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins/",
+      "urlToImage": "https://activistpost.com/wp-content/uploads/2026/12/Block-Says-Most-Bitcoin-Payments-on-Square-Are-for-Coffee-and-Food-1024x576-1.jpg",
+      "publishedAt": "2026-12-11T17:00:00Z",
+      "content": "Quantum computers cant break Bitcoin networks security yet, but Leo Fan warns that upgrading it and moving funds could take longer than expected.\r\nBitcoin faces a problem that stronger cryptography a… [+4106 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rubyflow.com"
+      },
+      "author": "Andrew Mason",
+      "title": "️ Remote Ruby – GTA VI Heists to Quantum Cryptography Insights",
+      "description": "https://www.remoteruby.com/2260490/episodes/20245109",
+      "url": "https://rubyflow.com/p/k0r54g--remote-ruby-gta-vi-heists-to-quantum-cryptography-insights",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T16:31:39Z",
+      "content": "https://www.remoteruby.com/2260490/episodes/20245109\r\nChris, Andrew, and David discuss Ruby and Rails performance improvements, Laravels expansion into Rust and Go, AI token consumption, post-quantum… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cloudflare.com"
+      },
+      "author": "Sharon Goldberg, Alex Krivit",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "description": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for b…",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "urlToImage": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GV4W3KJNKQ0B4SMF3PZE28.01M9GV4WVGMWMB9601PFSGEPB1.png",
+      "publishedAt": "2026-12-11T15:59:41Z",
+      "content": "Youve probably heard the news about the Internets urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, were working to accelerate the Internets PQ migration, so we wanted to share… [+20562 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Mike Kershaw",
+      "title": "This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers",
+      "description": "Last week we ended with the NSA telling National Security Systems to move to post-quantum cryptography immediately, citing discoveries disclosed by unnamed “frontier SI companies,” and [Filippo Valsorda] reading between …read more",
+      "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg",
+      "publishedAt": "2026-12-11T15:00:06Z",
+      "content": "Last week we ended with the NSA telling National Security Systems to move to post-quantum cryptography immediately, citing discoveries disclosed by unnamed “frontier SI companies,” and [Filippo Valso… [+35945 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Jamie Brown",
+      "title": "How critical infrastructure organizations can withstand, contain, and recover from AI-based threats",
+      "description": "CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed. A key to protect themselves, according to a new OTCC report, is to move beyond prevention and rely on a proactive exposure m…",
+      "url": "https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/How%20critical%20infrastructure%20organizations%20can%20withstand%2C%20contain%2C%20and%20recover%20from%20AI-based%20threats.png",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "content": "CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed. A key to protect themselves, according to a new OTCC report, is … [+10748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cryptography-letter.ai"
+      },
+      "author": null,
+      "title": "A Statement from Cryptography Researchers",
+      "description": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse.",
+      "url": "https://cryptography-letter.ai/",
+      "urlToImage": "https://cryptography-letter.ai/social-card.png",
+      "publishedAt": "2026-12-11T13:13:34Z",
+      "content": "December 11, 2026\r\nAdvances in artificial intelligence have recently revealed weaknesses in some of the cryptography that protects our digital infrastructure, according to Anthropic and OpenAI. In re… [+5103 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Chinese AI lab that Anthropic and OpenAI complained to the US government about puts brakes on model over ‘unexpected’ cryptography gains days after America's encryption warnings",
+      "description": "Chinese AI company MiniMax has restricted public access to certain frontier capabilities of its M4 model due to its unexpected strength in cryptographic research, aiming to curb AI-powered hacking risks. Following recent encryption vulnerability warnings from…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/chinese-ai-lab-that-anthropic-and-openai-complained-to-the-us-government-about-puts-brakes-on-model-over-unexpected-cryptography-gains-days-after-americas-encryption-warnings/articleshow/136655745.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136655814/136655814.jpg",
+      "publishedAt": "2026-12-11T12:41:32Z",
+      "content": "Chinese artificial intelligence (AI) company MiniMax has restricted public access to certain frontier capabilities of its latest AI model, M4, after the system demonstrated unexpected strength in cry… [+2335 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cryptography for normies",
+      "description": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.\nCryptography for normies\nA brief primer on keys, tactics, and threats.\nCryptography for normies\nA b…",
+      "url": "https://biztoc.com/x/5c3fced41a18502a",
+      "urlToImage": "https://cdn.biztoc.com/5c3fced41a18502a_s.webp",
+      "publishedAt": "2026-12-11T12:39:33Z",
+      "content": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.Cryptography for normiesA brief primer o… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Sembi ASPM scans code and config files for exposed credentials",
+      "description": "Sembi has announced Sembi ASPM, powered by Kiuwan, a new application security posture management platform. Adding to findings from Kiuwan’s existing static application security testing (SAST) and software composition analysis (SCA) solutions with a new Secret…",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-11T12:22:50Z",
+      "content": "Sembi has announced Sembi ASPM, powered by Kiuwan, a new application security posture management platform. Adding to findings from Kiuwan’s existing static application security testing (SAST) and sof… [+2320 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears",
+      "description": "‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears\n- Mizuho raised its price targets on several cybersecurity stocks, citing the potential for an accelerated transition to post-qua…",
+      "url": "https://biztoc.com/x/823ff9bcf288b6fa",
+      "urlToImage": "https://cdn.biztoc.com/823ff9bcf288b6fa_s.webp",
+      "publishedAt": "2026-12-11T09:10:25Z",
+      "content": "Never Seen A Threat Environment Like This Before: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears- Mizuho raised its price targets on several cybersecurity stocks, citin… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Edison Reed",
+      "title": "Anthropic Bars Claude Models From Cryptography-Breaking Research",
+      "description": "Anthropic announced Tuesday, Dec. 8, that it has updated its Usage Policy to prohibit the use of its Claude artificial intelligence (AI) models to develop novel or improved methods to break widely used cryptography, according to a company changelog post. The …",
+      "url": "https://www.naturalnews.com/2026-12-11-anthropic-bars-claude-models-cryptography-breaking-research.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/cryptography-breaking-research-anthropic-claude-models-7348-1796786942163-629d3c8b-original.jpg",
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "content": "Anthropic announced Tuesday, Dec. 8, that it has updated its Usage Policy to prohibit the use of its Claude artificial intelligence (AI) models to develop novel or improved methods to break widely us… [+7512 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Zero Trust Module For IoT - Open Source For You",
+      "description": "Zero Trust Module For IoT  Open Source For You",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMic0FVX3lxTE5KUmg4eFhlcnFlY2gycGdYQjNtdThkcVhLSUp3Wm9fU09hV2VQMHR6SnlYWW03UVlna3d3TktsNXBSMnduejVDSVk1Rmhxdi1TUC1DbnI2VkRXSXI5NWsyclpjOFhKM25EVjc1eXNOelRncFk?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDxG6KV4hjgv5p6cxQ0FFa1fxRRD2tSPOjzeONas3_2uZAFdaZfxDfsdE_JFQpvLlJMrg8olbLq87ymg61FgBrGgUb15bse",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T04:30:26Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Felix Ng",
+      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+      "description": "Tezos co-founder Arthur Breitman has proposed emergency rescue keys to help users retain access to their funds if their existing cryptography is broken.",
+      "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos-1280x853.webp",
+      "publishedAt": "2026-12-11T02:43:27Z",
+      "content": "Tezos co-founder Arthur Breitman has proposed giving users an emergency rescue key to recover their funds if the cryptography securing their accounts is broken, as part of Tezos post-quantum migratio… [+2311 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Lily Hess",
+      "title": "Aspeed, Nuvoton face NXP challenge in Taiwan's BMC stronghold",
+      "description": "As AI data centers expand rapidly, Aspeed Technology and Nuvoton have built a formidable Taiwan-based stronghold in the global baseboard management controller (BMC) market. The companies now face NXP Semiconductors and Taiwanese and US firmware companies, whi…",
+      "url": "https://www.digitimes.com/news/a20261211PD220/bmc-nuvoton-nxp-aspeed-taiwan.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261211PD220_files/2_s.jpg",
+      "publishedAt": "2026-12-11T02:35:59Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    }
+  ]
+}

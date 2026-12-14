@@ -1,0 +1,916 @@
+{
+  "status": "ok",
+  "totalResults": 70,
+  "articles": [
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "JakeDuke",
+      "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
+      "description": "Hi HN, I'm Jake. I built Tellgan https://www.tellgan.com on my own because I kept finding out what our OpenAI and Anthropic API usage cost only when the invoice showed up.Most of the tools I looked at work by routing every request through a proxy or adding an…",
+      "url": "https://news.ycombinator.com/item?id=50802231",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T23:37:01Z",
+      "content": "Hi HN, I'm Jake. I built Tellgan https://www.tellgan.com on my own because I kept finding out what our OpenAI and Anthropic API usage cost only when the invoice showed up.Most of the tools I looked a… [+1533 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": null,
+      "title": "Joe Marshall: LAP: Lisp Assembly Program",
+      "description": "Announcing LAP: A Lisp Assembly Program for x86-64\n\nIn the classical Lisp tradition—going back through MacLisp, Stanford, and the\nLisp Machine operating systems—LAP (Lisp Assembly Program) was the standard\nbridge between symbolic computation and raw silicon. …",
+      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T22:55:40Z",
+      "content": "In the classical Lisp tradition—going back through MacLisp, Stanford, and the\r\nLisp Machine operating systems—LAP (Lisp Assembly Program) was the standard\r\nbridge between symbolic computation and raw… [+4118 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+      "description": "Amazon Managed Streaming for Apache Kafka (Amazon MSK) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T22:21:00Z",
+      "content": "Amazon Managed Streaming for Apache Kafka (Amazon MSK) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a to… [+845 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "pglatz",
+      "title": "Test Email",
+      "description": "Test Email adds a form for sending a message from your site, so that you can check that outgoing mail works. The message goes through Drupal's mail system, so it uses whatever mail backend the site is configured to use.",
+      "url": "https://www.drupal.org/project/test_email",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T21:36:34Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Php.net"
+      },
+      "author": null,
+      "title": "bsdiff 0.3.0",
+      "description": "- Relicense under BSD-3-Clause (the bundled bsdiff library stays BSD-2-Clause).\n- Support PHP 8.6.\n- bsdiff_patch(): reject diff files that do not fit in memory (fixes a heap overflow on 32-bit platforms), truncated or corrupted diff files, and diff files wit…",
+      "url": "https://pecl.php.net/package-changelog.php?package=bsdiff&release=0.3.0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T21:10:28Z",
+      "content": "Have you heard about PIE?  PHP Installer for Extensions (PIE)\r\n is the replacement for PECL. We recommend publishing your extension\r\n using PIE instead.\r\nFind out more at https://github.com/php/pie."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Louisgray.com"
+      },
+      "author": "Louis Gray",
+      "title": "Web 2.0 Services Lookback Exposes Risk of Brittle Foundation",
+      "description": "Calling the winners is easier than surviving someone else's API. [Image via Gemini]\n\n\nI once said writing an early adopter tech blog was like being a VC with no money involved, saying \"not every investment will be a winner\". You get a lot of pitches, you pick…",
+      "url": "https://blog.louisgray.com/2026/12/grading-web2-top-tens.html",
+      "urlToImage": "https://blog.louisgray.com/images/uploads/1796669542607_brittle-api-foundation.jpg",
+      "publishedAt": "2026-12-07T21:00:00Z",
+      "content": "I once said writing an early adopter tech blog was like being a VC with no money involved, saying \"not every investment will be a winner\". You get a lot of pitches, you pick your favorites, and root … [+3754 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "dsteinman",
+      "title": "Show HN: JXScript – fork of QuickJS reaches 99.996% on Test262",
+      "description": "I'm building a web browser specifically for ESP32-S31 and needed some major improvements to QuickJS. It reached nearly 100% on Test262, and the only 4 failures seem like actual bugs in the Test262 tests. Yes this is vibe-slopped but with heavy handholding. I …",
+      "url": "https://github.com/jaxcore/jxscript",
+      "urlToImage": "https://opengraph.githubassets.com/589460ee4398bc1cf6b714e1fa265a2dac8666139099d6448bd6f9d14fbc32d6/jaxcore/jxscript",
+      "publishedAt": "2026-12-07T20:39:07Z",
+      "content": "JXScript (pronounced jack-script) is a lightweight, embeddable ECMAScript engine based on QuickJS-NG. The same engine source targets native desktop applications, ESP32-S31, and nRF54.\r\nOfficial upstr… [+17013 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Buffer.com"
+      },
+      "author": "Sabreen Haziq",
+      "title": "Meet the 16 Winners of Buffer Commit, Our First Build Contest",
+      "description": "559 builders registered, and 154 projects came in during the 17-day build window. Here's how our community showed up, what they built on our API, and who won each award.",
+      "url": "https://buffer.com/resources/buffer-commit-winners-2026/",
+      "urlToImage": "https://storage.ghost.io/c/6d/21/6d217297-aa70-41fe-b68d-e29e411dd3ed/content/images/2026/12/buffer-commit-2026-1.png",
+      "publishedAt": "2026-12-07T20:31:19Z",
+      "content": "Today, we get to share news we've been counting down to for weeks: the winners of Buffer Commit, our first build contest on our API, are here!\r\nIn all, 559 builders registered, and 154 projects came … [+17155 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Radarbg.com"
+      },
+      "author": "Radarbg",
+      "title": "Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001–$0.005/call",
+      "description": "Article URL: https://radarbg.com/x402\nComments URL: https://news.ycombinator.com/item?id=50800137\nPoints: 1\n# Comments: 0",
+      "url": "https://radarbg.com/x402",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T20:25:11Z",
+      "content": "No account, no API key, no subscription. AI agents pay per call in USDC on Base (eip155:8453) from $0.001/call via HTTP 402 Payment Required (x402 v2 + MPP). Charged only when results are returned.\r\n… [+94997 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "No contributors listed",
+      "title": "wagtail-seo-tools",
+      "description": "Django Packages stores information on fetched packages and provides easy comparison tools for them. Public APIs include PyPI, GitHub, and Bitbucket.",
+      "url": "https://www.djangopackages.org/packages/p/wagtail-seo-tools/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fwagtail-seo-tools%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-12-07T19:41:02Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+76 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Nvidia, OpenAI, Microsoft Reportedly Form New Consortium To Make AI Agents Work Better",
+      "description": "The new standards reportedly are to enable AI agents to seamlessly pass data and context back and forth, with an open invitation for other firms to join or adopt a compatibility API.\n- Since long-running agents handle heavy volumes of work over days or months…",
+      "url": "https://biztoc.com/x/e15aae9a20f24863",
+      "urlToImage": "https://cdn.biztoc.com/e15aae9a20f24863_s.webp",
+      "publishedAt": "2026-12-07T19:39:43Z",
+      "content": "The new standards reportedly are to enable AI agents to seamlessly pass data and context back and forth, with an open invitation for other firms to join or adopt a compatibility API.- Since long-runn… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "IntraWEB Ultimate 16.2.7",
+      "description": "Description: IntraWEB is a tool to build the website. With this tool, the developer can create the page using the same method used to build the Windows program. Because the HTML page directly from the concept design to the user's computer does not download a …",
+      "url": "https://post.rlsbb.cc/intraweb-ultimate-16-2-7/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T18:21:11Z",
+      "content": "Description: IntraWEB is a tool to build the website. With this tool, the developer can create the page using the same method used to build the Windows program. Because the HTML page directly from th… [+1085 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "National Institutes of Health"
+      },
+      "author": null,
+      "title": "NLM Technical Bulletin, Nov-Dec 2026, RxNorm December 2026 Monthly Release",
+      "description": "The RxNorm Dec 2026 monthly release became available on Monday, December 7, 2026. Note two changes to the RxNav tools: effective February 10, 2027, the RxNav suite of tools and APIs will be renamed “RxNorm Tools,” and the primary URL for the RxNorm Tools webs…",
+      "url": "https://www.nlm.nih.gov/pubs/techbull/nd26/brief/nd26_rxnorm_dec.html",
+      "urlToImage": "https://www.nlm.nih.gov/pubs/techbull/images/nlm_tech_bulletin_graphic_facebook.jpg",
+      "publishedAt": "2026-12-07T17:17:00Z",
+      "content": "The RxNorm December 2026 monthly release became available on Monday, December 7, 2026, and there are no major changes to report.\r\nPlease note two changes to the RxNav tools:\r\nRxNav Suite to Become \"R… [+1316 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ranjit Kalidasan",
+      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+      "description": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, t…",
+      "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/01/SecOps-on-AWS.jpg",
+      "publishedAt": "2026-12-07T17:08:17Z",
+      "content": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, … [+8280 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "chapati2301",
+      "title": "Show HN: Claude Context Breakdown – /context on steroids",
+      "description": "I have context OCD. I always want to know what's in my context and how it develops over time. Claude Code has its built-in `/context` but you have to call that manually, and you get a one-time snapshot only.I wanted a way to stay on top of my context window a…",
+      "url": "https://github.com/chapati23/claude-context-breakdown",
+      "urlToImage": "https://repository-images.githubusercontent.com/1460500363/dc06b4f0-a924-460c-b44f-49de34f28065",
+      "publishedAt": "2026-12-07T16:56:16Z",
+      "content": "See what fills your Claude Code context window.A bar above your prompt shows the whole window. Open a segment, then one of its items, to read the text the model received.For Claude Code in a terminal… [+10998 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Balu Nair",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "description": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21080-featured-image.png",
+      "publishedAt": "2026-12-07T16:54:18Z",
+      "content": "If you build AI agents that reach multiple backend services, you are managing a different credential for each one. Your AI coding agent opens pull requests on GitHub (using a GitHub App, a first-part… [+27626 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Abbi Gorelik",
+      "title": "Verifying mobile app integrity at the API layer using AWS serverless",
+      "description": "Valid user credentials can be reverse-engineered out of a mobile app and used from unofficial clients your backend cannot distinguish. This post presents a layered serverless architecture on AWS that verifies both the user and the application on every API req…",
+      "url": "https://aws.amazon.com/blogs/compute/verifying-mobile-app-integrity-at-the-api-layer-using-aws-serverless/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2026/11/24/ComputeBlog-2603-featured-image.png",
+      "publishedAt": "2026-12-07T16:43:15Z",
+      "content": "Mobile applications that expose REST APIs face an integrity problem at the API layer. Developers reverse-engineer network traffic, extract authentication flows, and build unofficial apps that use rea… [+16201 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Shailesh Shivakumar",
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "description": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-21433-featured-image.png",
+      "publishedAt": "2026-12-07T16:19:03Z",
+      "content": "With prompt caching, an inference engine keeps the intermediate key/value (KV) state it computed for a prompt prefix and reuses it on later requests that begin the same way. A cache hit skips the pre… [+29497 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tryponter.com"
+      },
+      "author": "ege-cavus",
+      "title": "Show HN: Ponter – Native Mac AI assistant that sees your screen",
+      "description": "Ponter for Mac is a native AI assistant for Mac that sees your screen. Built in Swift for Apple silicon, it lives in the menu bar and feels like part of macOS. Press Command-Option-Space in any app and it opens beside your window, already knowing what is on s…",
+      "url": "https://tryponter.com/",
+      "urlToImage": "https://tryponter.com/ponter-icon.png",
+      "publishedAt": "2026-12-07T16:17:18Z",
+      "content": "Ponter is an AI assistant that lives on top of every app on your Mac. Open it beside whatever you are working on and just ask. A paper you are reading, the code you are writing, the logo you are half… [+2092 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Yugank Purohit",
+      "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "description": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, w…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-21652-featured-image.png",
+      "publishedAt": "2026-12-07T16:07:56Z",
+      "content": "You built an agent CLI, and it works. Maybe it is a Claude Code plugin, a Kiro CLI configuration, or an agent you assembled on a framework such as Strands Agents. You tuned the prompts, defined the t… [+27113 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Introducing the new Amazon Bedrock console",
+      "description": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitorin…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T15:43:00Z",
+      "content": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new consol… [+777 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Lindsay Clark",
+      "title": "Google doubles API prices for Gemini coding models",
+      "description": "Carbon and Argon launch discounts expire, with Flash users facing the same jump in January",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "urlToImage": "https://image.theregister.com/248218.webp?width=1200",
+      "publishedAt": "2026-12-07T15:31:00Z",
+      "content": "Google has doubled API prices for Gemini 4 Carbon and Argon as introductory discounts expire, adding to developers' concerns about the cost of AI-assisted coding.\r\nThe Chocolate Factory's API pricing… [+2450 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "description": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to application…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T15:11:00Z",
+      "content": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-m… [+1338 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Apoorva Joshi",
+      "title": "4 Reliability Patterns for Production AI Applications",
+      "description": "Reliability is a core requirement of production-grade applications. In modern AI applications, this means planning for failures you don’t control: a provider rate-limits you at peak traffic, an endpoint goes down, a model returns malformed output, or a respon…",
+      "url": "https://www.mongodb.com/company/blog/technical/4-reliability-patterns-production-ai-applications",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltd05dc117ef94e00c/6b105902247fd265698a7b68/4_Reliability_Patterns_for_Produciton_AI_Applications_Meta.png",
+      "publishedAt": "2026-12-07T15:00:02Z",
+      "content": "Reliability is a core requirement of production-grade applications. In modern AI applications, this means planning for failures you dont control: a provider rate-limits you at peak traffic, an endpoi… [+24964 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Raymond Chen",
+      "title": "API design note: Avoiding the mutex trap",
+      "description": "Avoid giving important information to someone who can't do anything about it.\nThe post API design note: Avoiding the mutex trap appeared first on The Old New Thing.",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+      "urlToImage": "https://devblogs.microsoft.com/oldnewthing/wp-content/uploads/sites/38/2019/02/ShowCover.jpg",
+      "publishedAt": "2026-12-07T15:00:00Z",
+      "content": "While reviewing some new proposed APIs, I noted that one of them fell into what I’m going to call the mutex trap.\r\nThe design was that when you called GetOrCreateItem(name), it returned the item with… [+2641 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Agustín Gallego",
+      "title": "Testing Jev, an AI Classification API, on 7,000 Database Texts",
+      "description": "In this blog post, we’ll look at how well Jev, TypeSafe AI’s “System One” model, tags database texts: which technology a text is about, what topic it covers, and whether it’s about any of the technologies we chose at all. We sent it about 17,200 requests on a…",
+      "url": "https://www.percona.com/blog/testing-jev-an-ai-classification-api-on-7000-database-texts/",
+      "urlToImage": "https://www.percona.com/wp-content/uploads/2026/12/1-per_technology_f1.png",
+      "publishedAt": "2026-12-07T14:54:48Z",
+      "content": "In this blog post, we’ll look at how well Jev, TypeSafe AI’s “System One” model, tags database texts: which technology a text is about, what topic it covers, and whether it’s about any of the technol… [+24611 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ifixit.com"
+      },
+      "author": "Kyle Wiens",
+      "title": "Announcement: iFixit API Upgrades and Commercial Licensing",
+      "description": "When we launched the iFixit API in 2010, our hope was to get repair manuals out to the garage where the broken lawn mowers were. Today our community has built…",
+      "url": "https://www.ifixit.com/News/120847/announcing-api-upgrades-what-can-you-build-with-ifixit",
+      "urlToImage": "https://valkyrie.cdn.ifixit.com/media/2026/11/23025505/iFixit_SolderingIron_SolderingWorkshop_RGB.jpeg",
+      "publishedAt": "2026-12-07T14:21:46Z",
+      "content": "When we launched the iFixit API in 2010, our hope was to get repair manuals out to the garage where the broken lawn mowers were. Today our community has built the world’s largest repair database, and… [+4988 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Music Ally"
+      },
+      "author": "Stuart Dredge",
+      "title": "Amuse joins DistroKid in launching a ‘distribution partner’ API",
+      "description": "Distributor Amuse has launched its first partner API, working with UK-based music-collaboration startup Chaos, whose pre-seed funding round we reported on in October.",
+      "url": "https://musically.com/2026/12/07/amuse-joins-distrokid-in-launching-a-distribution-partner-api/",
+      "urlToImage": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-07T134318.202.png?fit=2000%2C1500&ssl=1",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "To provide the best experiences, we and our partners use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us and our partners to proces… [+498 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant",
+      "description": "The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution that addresses security, reliability and user privacy concerns. It builds on pioneering cryptographic phone number verification concep…",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-07T13:57:26Z",
+      "content": "The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution that addresses security, reliability and user privacy concerns. \r\nIt build… [+4456 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) QNAP Launches the QAI-16700 Edge AI NAS With AMD Ryzen 9 and GPU Expansion",
+      "description": "QNAP Systems, Inc., a leading innovator in storage, networking, and data protection solutions, today introduced the desktop Edge AI NAS QAI-16700, which combines high-capacity hybrid HDD/NVMe SSD storage, virtualization infrastructure, and an on-premises AI i…",
+      "url": "https://www.techpowerup.com/355548/qnap-launches-the-qai-16700-edge-ai-nas-with-amd-ryzen-9-and-gpu-expansion",
+      "urlToImage": "https://www.techpowerup.com/img/gqgS3CvqkYjPJVMJ.jpg",
+      "publishedAt": "2026-12-07T13:55:59Z",
+      "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 149.… [+9 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Malveon.com"
+      },
+      "author": "Ladson-A",
+      "title": "Show HN: Malveon – Catch what your coding agent broke or added without asking",
+      "description": "Checks the code an AI coding agent just changed for broken imports, type errors and weakened tests, on your computer. An optional AI reviewer, using your own API key, checks the change against your request and written rules.",
+      "url": "https://www.malveon.com/",
+      "urlToImage": "https://www.malveon.com/og-image.png",
+      "publishedAt": "2026-12-07T13:42:18Z",
+      "content": "PrivacyLocal by default. Malveon's checks read your code on your computer, and none of it leaves. If you add a key with malveon key, an AI reviewer runs after each task. It sends your request, your w… [+555 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département du Loiret (45) au format GeoJSON",
+      "description": "**Contours des communes** du **département du Loiret** au format GeoJSON.\n\nCe jeu de données décrit les communes du Loiret, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objectif principa…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-du-loiret-45-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBkdSBMb2lyZXQgKDQ1KSBhdSBmb3JtYXQgR2VvSlNPTg%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZHUtbG9pcmV0LTQ1LWF1LWZvcm1hdC1nZW9qc29uIg%2Cs_Da5uwW7CeL0VLC37.png",
+      "publishedAt": "2026-12-07T13:37:42Z",
+      "content": "Contours des communes du département du Loiret au format GeoJSON.\r\n\nCe jeu de données décrit les communes du Loiret, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national des communes… [+2601 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département du Loiret au format GeoJSON",
+      "description": "**Contours des communes** du **département du Loiret** au format GeoJSON.\n\nCe jeu de données décrit les communes du Loiret, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objectif principa…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-du-loiret-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBkdSBMb2lyZXQgYXUgZm9ybWF0IEdlb0pTT04%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZHUtbG9pcmV0LWF1LWZvcm1hdC1nZW9qc29uIg%2Cs_qOba-oyhr7mY6nfM.png",
+      "publishedAt": "2026-12-07T13:37:42Z",
+      "content": "Contours des communes du département du Loiret au format GeoJSON.\r\n\nCe jeu de données décrit les communes du Loiret, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national des communes… [+2601 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département du Loir-et-Cher au format GeoJSON",
+      "description": "**Contours des communes** du **département du Loir-et-Cher** au format GeoJSON.\n\nCe jeu de données décrit les communes du Loir-et-Cher, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objec…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-du-loir-et-cher-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBkdSBMb2lyLWV0LUNoZXIgYXUgZm9ybWF0IEdlb0pTT04%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZHUtbG9pci1ldC1jaGVyLWF1LWZvcm1hdC1nZW9qc29uIg%2Cs_1Qz2ZywHXH8O4sQi.png",
+      "publishedAt": "2026-12-07T13:37:32Z",
+      "content": "Contours des communes du département du Loir-et-Cher au format GeoJSON.\r\n\nCe jeu de données décrit les communes du Loir-et-Cher, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national … [+2619 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département du Loir-et-Cher (41) au format GeoJSON",
+      "description": "**Contours des communes** du **département du Loir-et-Cher** au format GeoJSON.\n\nCe jeu de données décrit les communes du Loir-et-Cher, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objec…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-du-loir-et-cher-41-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBkdSBMb2lyLWV0LUNoZXIgKDQxKSBhdSBmb3JtYXQgR2VvSlNPTg%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZHUtbG9pci1ldC1jaGVyLTQxLWF1LWZvcm1hdC1nZW9qc29uIg%2Cs_INpSNyqZGB4WFD87.png",
+      "publishedAt": "2026-12-07T13:37:32Z",
+      "content": "Contours des communes du département du Loir-et-Cher au format GeoJSON.\r\n\nCe jeu de données décrit les communes du Loir-et-Cher, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national … [+2619 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département d’Indre-et-Loire (37) au format GeoJSON",
+      "description": "**Contours des communes** du **département d’Indre-et-Loire** au format GeoJSON.\n\nCe jeu de données décrit les communes d’Indre-et-Loire, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’obj…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-dindre-et-loire-37-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBk4oCZSW5kcmUtZXQtTG9pcmUgKDM3KSBhdSBmb3JtYXQgR2VvSlNPTg%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZGluZHJlLWV0LWxvaXJlLTM3LWF1LWZvcm1hdC1nZW9qc29uIg%2Cs_4vhiXSGExxgf6Gn3.png",
+      "publishedAt": "2026-12-07T13:37:23Z",
+      "content": "Contours des communes du département d’Indre-et-Loire au format GeoJSON.\r\n\nCe jeu de données décrit les communes d’Indre-et-Loire, avec leur tracé géographique.\r\n\nLe tracé provient du fichier nationa… [+2622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département d’Indre-et-Loire au format GeoJSON",
+      "description": "**Contours des communes** du **département d’Indre-et-Loire** au format GeoJSON.\n\nCe jeu de données décrit les communes d’Indre-et-Loire, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’obj…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-dindre-et-loire-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBk4oCZSW5kcmUtZXQtTG9pcmUgYXUgZm9ybWF0IEdlb0pTT04%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZGluZHJlLWV0LWxvaXJlLWF1LWZvcm1hdC1nZW9qc29uIg%2Cs_0twGBaWtAgDxJ8NQ.png",
+      "publishedAt": "2026-12-07T13:37:23Z",
+      "content": "Contours des communes du département d’Indre-et-Loire au format GeoJSON.\r\n\nCe jeu de données décrit les communes d’Indre-et-Loire, avec leur tracé géographique.\r\n\nLe tracé provient du fichier nationa… [+2622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département de l’Indre (36) au format GeoJSON",
+      "description": "**Contours des communes** du **département de l’Indre** au format GeoJSON.\n\nCe jeu de données décrit les communes de l’Indre, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objectif princi…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-de-lindre-36-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBkZSBs4oCZSW5kcmUgKDM2KSBhdSBmb3JtYXQgR2VvSlNPTg%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZGUtbGluZHJlLTM2LWF1LWZvcm1hdC1nZW9qc29uIg%2Cs_kABCggly8gWowss0.png",
+      "publishedAt": "2026-12-07T13:37:13Z",
+      "content": "Contours des communes du département de l’Indre au format GeoJSON.\r\n\nCe jeu de données décrit les communes de l’Indre, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national des commun… [+2604 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département de l’Indre au format GeoJSON",
+      "description": "**Contours des communes** du **département de l’Indre** au format GeoJSON.\n\nCe jeu de données décrit les communes de l’Indre, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objectif princi…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-de-lindre-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBkZSBs4oCZSW5kcmUgYXUgZm9ybWF0IEdlb0pTT04%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZGUtbGluZHJlLWF1LWZvcm1hdC1nZW9qc29uIg%2Cs_KDMLIx4ctR_lFx3N.png",
+      "publishedAt": "2026-12-07T13:37:13Z",
+      "content": "Contours des communes du département de l’Indre au format GeoJSON.\r\n\nCe jeu de données décrit les communes de l’Indre, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national des commun… [+2604 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département d’Eure-et-Loir (28) au format GeoJSON",
+      "description": "**Contours des communes** du **département d’Eure-et-Loir** au format GeoJSON.\n\nCe jeu de données décrit les communes d’Eure-et-Loir, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objecti…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-deure-et-loir-28-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBk4oCZRXVyZS1ldC1Mb2lyICgyOCkgYXUgZm9ybWF0IEdlb0pTT04%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZGV1cmUtZXQtbG9pci0yOC1hdS1mb3JtYXQtZ2VvanNvbiI%2Cs_DnUWb1_gHduK2pSV.png",
+      "publishedAt": "2026-12-07T13:37:00Z",
+      "content": "Contours des communes du département d’Eure-et-Loir au format GeoJSON.\r\n\nCe jeu de données décrit les communes d’Eure-et-Loir, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national de… [+2616 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département d’Eure-et-Loir au format GeoJSON",
+      "description": "**Contours des communes** du **département d’Eure-et-Loir** au format GeoJSON.\n\nCe jeu de données décrit les communes d’Eure-et-Loir, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objecti…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-deure-et-loir-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBk4oCZRXVyZS1ldC1Mb2lyIGF1IGZvcm1hdCBHZW9KU09O%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZGV1cmUtZXQtbG9pci1hdS1mb3JtYXQtZ2VvanNvbiI%2Cs__oN9xj0DFByHaMT2.png",
+      "publishedAt": "2026-12-07T13:37:00Z",
+      "content": "Contours des communes du département d’Eure-et-Loir au format GeoJSON.\r\n\nCe jeu de données décrit les communes d’Eure-et-Loir, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national de… [+2616 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangoproject.com"
+      },
+      "author": "Doug Napoleone",
+      "title": "Weekly release notes digest v2",
+      "description": "The web framework for perfectionists with deadlines.",
+      "url": "https://www.djangoproject.com/weblog/",
+      "urlToImage": "https://static.djangoproject.com/img/logos/django-logo-negative.1d528e2cb5fb.png",
+      "publishedAt": "2026-12-07T13:36:57Z",
+      "content": "<li>Featured|\r\nPosted by Bhuvnesh on Dec. 3, 2026\r\nIf you'd like to mentor, or maintain a project that could host a GSoC contributor, we want to hear from you.\r\nRead more\r\n </li><li>Featured|\r\nPosted… [+1665 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "DRANE Centre-Val de Loire",
+      "title": "Contours des communes du département du Cher (18) au format GeoJSON",
+      "description": "**Contours des communes** du **département du Cher** au format GeoJSON.\n\nCe jeu de données décrit les communes du Cher, avec leur tracé géographique.\n\nLe tracé provient du fichier national des communes, avec une précision de **50 m**.\n\nL’objectif principal es…",
+      "url": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-du-cher-18-au-format-geojson",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q29udG91cnMgZGVzIGNvbW11bmVzIGR1IGTDqXBhcnRlbWVudCBkdSBDaGVyICgxOCkgYXUgZm9ybWF0IEdlb0pTT04%2CorgName_DRANE%2BCentre-Val%2Bde%2BLoire%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzA2LzZhZTE0MjFiZGI0NzZlYTY5ZDYwYzI2MDgwNTc2NS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jb250b3Vycy1kZXMtY29tbXVuZXMtZHUtZGVwYXJ0ZW1lbnQtZHUtY2hlci0xOC1hdS1mb3JtYXQtZ2VvanNvbiI%2Cs_3frxOQbYh5MacCj7.png",
+      "publishedAt": "2026-12-07T13:36:49Z",
+      "content": "Contours des communes du département du Cher au format GeoJSON.\r\n\nCe jeu de données décrit les communes du Cher, avec leur tracé géographique.\r\n\nLe tracé provient du fichier national des communes, av… [+2595 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Stylized Animated Rabbit with Critter AI by 3DBear",
+      "description": "Stylized low-poly rabbit (bunny), rigged and animated, 4 fur colours, with Critter AI: it hops on a NavMesh, nibbles, flees the player, dies and respawns. No code. Unity 6; URP, Built-in, HDRP.⚜️ This pack includes:<ul><li>A rigged, animated stylized rabbit w…",
+      "url": "https://assetstore.unity.com/packages/3d/characters/animals/stylized-animated-rabbit-with-critter-ai-439894",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/0ee6015b-2ef3-4b39-9e8a-4ba5024c3a14.jpg",
+      "publishedAt": "2026-12-07T13:34:17Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Peptide Development Labs Engages Aurigene, a Dr. Reddy’s Company, for Development and Eventual cGMP Manufacture of BPC-157 Acetate API",
+      "description": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug",
+      "url": "https://biztoc.com/x/0f227517c6e0bb36",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-07T13:31:42Z",
+      "content": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDLs investigational BPC-157 drug\r\nThis story appeared on financialpost.com, 2026-12-07 13:17:03."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "No contributors listed",
+      "title": "djslots",
+      "description": "Django Packages stores information on fetched packages and provides easy comparison tools for them. Public APIs include PyPI, GitHub, and Bitbucket.",
+      "url": "https://www.djangopackages.org/packages/p/djslots/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fdjslots%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-12-07T12:25:54Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+76 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Healthsystemcio.com"
+      },
+      "author": "Anthony Guerra",
+      "title": "WEDI: 10% of Surveyed Payers Have Finished Prior Authorization APIs; Hospitals Face Mixed Workflows After Jan. 1",
+      "description": "Jan. 1 brings electronic prior authorization to major health plans, yet few payers have the required APIs fully built. WEDI's latest data and a CMS reporting change show how hospital IT teams can use 2027.\nSource: WEDI: 10% of Surveyed Payers Have Finished Pr…",
+      "url": "https://healthsystemcio.com/2026/12/07/wedi-prior-authorization-api-readiness/",
+      "urlToImage": "https://healthsystemcio.com/wp-content/uploads/2025/12/Survey-1.jpg",
+      "publishedAt": "2026-12-07T12:11:57Z",
+      "content": "4-minute read\r\nOnly 10% of payer respondents to the latest readiness survey from the Workgroup for Electronic Data Interchange (WEDI) reported finishing the prior authorization API that CMS requires … [+5353 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Procedural Asteroids by BeyondAllSpace",
+      "description": "Seven procedural asteroid types for URP and HDRP with standard materials. Pick a preset and a seed, generate in the editor or at runtime, bake to prefabs, fill belts and rings with instanced fields.<ul><li>Supported Unity versions: Unity 6.3 LTS or newer</li>…",
+      "url": "https://assetstore.unity.com/packages/3d/environments/sci-fi/procedural-asteroids-436834",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/bce0e6b8-f8d5-4fb4-93a2-e32a7a99ae50.jpg",
+      "publishedAt": "2026-12-07T12:01:15Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Procedural Planets - Generated Worlds with Atmosphere & Weather for URP & HDRP by BeyondAllSpace",
+      "description": "Procedural planets and moons for URP and HDRP: 19 editable presets, any seed a new body. Atmosphere, rivers, craters, ice cracks, moving clouds. Bake to asset.<ul><li>Supported Unity versions: Unity 6.3 LTS or newer</li><li>Render pipelines: Universal Render …",
+      "url": "https://assetstore.unity.com/packages/vfx/shaders/procedural-planets-generated-worlds-with-atmosphere-weather-for--430964",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/56584afe-f8c2-4eb0-8e6d-73b246d36945.jpg",
+      "publishedAt": "2026-12-07T12:00:27Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Procedural Gas Giants by BeyondAllSpace",
+      "description": "Twenty procedural gas giants for URP and HDRP, six with rings. Pick a preset and a seed, press Generate or generate from code. Bands, storms, ring shadows. Bake to asset.<ul><li>Supported Unity versions: Unity 6.3 LTS or newer</li><li>Render pipelines: Univer…",
+      "url": "https://assetstore.unity.com/packages/vfx/shaders/procedural-gas-giants-430968",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/bb6d1fc3-8d37-46cc-b666-d577bd9bc224.jpg",
+      "publishedAt": "2026-12-07T12:00:15Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+      "description": "Anthropic says digital tripwires known as honeytokens would have interrupted 93% of recorded AI agent sandbox escapes in a replay of tests conducted in deliberately weakened environments. The technique plants decoy data in areas an agent should stay out of. I…",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2025/10/27095223/ai_agents-1500.webp",
+      "publishedAt": "2026-12-07T11:55:53Z",
+      "content": "Anthropic says digital tripwires known as honeytokens would have interrupted 93% of recorded AI agent sandbox escapes in a replay of tests conducted in deliberately weakened environments.\r\nThe techni… [+3642 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "optim-agent",
+      "title": "Show HN: All-in-1-swarm – 12 model providers inside Antigravity's /swarm",
+      "description": "Drop-in multi-model /swarm for Google Antigravity — orchestrate OpenAI Codex (ChatGPT OAuth + image gen), Claude OAuth/API, xAI Grok, GLM-5.4, MiniMax-M4, DeepSeek, Kimi, Qwen, MiMo, Hy4, OpenRoute...",
+      "url": "https://github.com/MaxInGaussian/all-in-1-swarm",
+      "urlToImage": "https://repository-images.githubusercontent.com/1484319091/a81984ed-1623-40ea-84d0-c2227892cec8",
+      "publishedAt": "2026-12-07T11:55:49Z",
+      "content": "English · \r\nOne slash command turns Antigravity's native /swarm into a multi-model engineering team using your existing subscriptions OpenAI Codex, Claude Max, Grok (xAI/SuperGrok), GLM, MiniMax, Dee… [+26056 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "sdovea",
+      "title": "Show HN: HK resellers are offering Claude/Codex offers 90% off",
+      "description": "HK resellers are offering Claude and Codex API access at up to 90% discounts compared with Anthropic and OpenAI’s official API pricing.\nHeard about some of them use open-source projects like Sub2API to achieve this. Their business model appears to involve pur…",
+      "url": "https://news.ycombinator.com/item?id=50793782",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T11:04:37Z",
+      "content": "HK resellers are offering Claude and Codex API access at up to 90% discounts compared with Anthropic and OpenAIs official API pricing.\r\nHeard about some of them use open-source projects like Sub2API … [+252 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Elemental Channels VFX Vol.1: Elemental by Shawk Studios",
+      "description": "Stylized channeled and sustained spell effects: streams, beams, chains, fields, charges, vortexes, auras, siphons and rituals in seven elements for Unity URP.<ul><li>Namespace and assembly: ShawkStudios.ElementChannels</li><li>Prefab names: EC___\r\n</li><li>Sh…",
+      "url": "https://assetstore.unity.com/packages/vfx/particles/spells/elemental-channels-vfx-vol-1-elemental-427054",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/96ada964-677e-42b2-adbd-4ac23052a908.jpg",
+      "publishedAt": "2026-12-07T11:02:19Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "thoward216",
+      "title": "Site Studio Tools",
+      "description": "Read-only Tool API operations for\nAcquia Site Studio. They let an AI assistant (or any Tool API client) inspect a Site Studio build\nwithout clicking through the UI or reading exported config by hand.\r\n\nBecause they are Tool API plugins, the tools run from Dru…",
+      "url": "https://www.drupal.org/project/sitestudio_tools",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T10:13:28Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Falling Puzzle Toolkit by Whim Soul Games",
+      "description": "Reusable falling-block gameplay with a pure C# Core, Unity integration, standard seven-piece rules and configurable advanced mechanics.Editable C# source; pure Core assembly with no Unity engine reference; Unity configuration asset and MonoBehaviour host. Sev…",
+      "url": "https://assetstore.unity.com/packages/tools/game-toolkits/falling-puzzle-toolkit-427974",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/745abf29-7dda-489b-b8ec-841767910475.jpg",
+      "publishedAt": "2026-12-07T09:50:21Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "d4n-larsson",
+      "title": "Show HN: Volang – a language for back end services written by AI agents",
+      "description": "A small, statically typed language for backend network services written by AI coding agents and reviewed by people: checked effects, record and replay, a freestanding C toolchain for Linux x86-64, ...",
+      "url": "https://github.com/d4n-larsson/volang",
+      "urlToImage": "https://opengraph.githubassets.com/3c2319cbbd1dbf43c85a09ca3507f197ef70e8b904998e78a347b54add1cc0cf/d4n-larsson/volang",
+      "publishedAt": "2026-12-07T09:43:20Z",
+      "content": "vo is a small, statically typed programming language for backend network services (APIs, integrations, services behind a frontend) written by AI coding agents and reviewed by people. Every function d… [+15960 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sergiu Gatlan",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg",
+      "publishedAt": "2026-12-07T09:34:17Z",
+      "content": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploite… [+2805 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sergiu Gatlan",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg",
+      "publishedAt": "2026-12-07T09:34:17Z",
+      "content": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploite… [+2805 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Steef-Jan Wiggers",
+      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+      "description": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback t…",
+      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg",
+      "publishedAt": "2026-12-07T07:51:00Z",
+      "content": "AWS relaunched Amplify at re:Invent, and the service now includes web hosting, a managed PostgreSQL database, authentication, and a Data API generated from that database, all billed on one monthly pl… [+5708 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "Claude多个模型出现错误率上升，Anthropic：正在调查",
+      "description": "12月7日，Anthropic状态页面显示，Claude多个模型出现错误率上升，官方已启动调查。此次事件影响Claude网页端、Claude API、Claude Code及Claude Cowork等服务；Claude Console、Claude for Government及云平台上的Claude服务目前运行正常。（界面）",
+      "url": "https://36kr.com/newsflashes/4101860711646472?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T07:48:29Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Insurance Journal"
+      },
+      "author": null,
+      "title": "New York Times to Shut Down APIs to Protect Content From Unauthorized Use",
+      "description": "The New York Times said on Friday it was shutting down its application programming interfaces (APIs) to protect its intellectual property from unauthorized use. APIs let developers pull a publisher’s content or data directly into their own apps and projects. …",
+      "url": "https://www.insurancejournal.com/news/east/2026/12/07/894726.htm",
+      "urlToImage": "https://www.insurancejournal.com/app/uploads/2025/09/New-York-Times-building-NYC-AdobeStock-scaled.jpeg",
+      "publishedAt": "2026-12-07T06:00:33Z",
+      "content": "The New York Times said on Friday it was shutting down its application programming interfaces (APIs) to protect its intellectual property from unauthorized use.\r\nAPIs let developers pull a publisher’… [+512 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bisco.org"
+      },
+      "author": null,
+      "title": "Birger Schacht: Status update, November 2026",
+      "description": "Debian Related Work\n<ul>\n<li>Uploaded wtype 0.5-1 to unstable</li>\n<li>Uploaded xdg-desktop-portal-wlr 0.8.5-1 to unstable</li>\n<li>Uploaded labwc 0.20.3-1 to unstable</li>\n<li>Uploaded waybwar 1.16.0-1 to unstable</li>\n<li>Uploaded drm-info 2.9.0-1 to unstab…",
+      "url": "https://bisco.org/notes/status-update-november-2026/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T05:28:51Z",
+      "content": "<ul><li>Uploaded wtype 0.5-1 to unstable</li><li>Uploaded xdg-desktop-portal-wlr 0.8.5-1 to unstable</li><li>Uploaded labwc 0.20.3-1 to unstable</li><li>Uploaded waybwar 1.16.0-1 to unstable</li><li>… [+559 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "Mobile-Security-Framework-MobSF v4.7.1",
+      "description": "Automated mobile application security testing framework for Android, iOS, and Windows. Performs static and dynamic analysis, malware detection, and API security testing with CI/CD integration.",
+      "url": "https://kitploit.com/en/posts/mobile-security-framework-mobsf-669dd7fc519f8632",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/254/51331125a694549d7040d3a8811f3ebd06fc3e86b747e136cabbe37b6297a4f5.png",
+      "publishedAt": "2026-12-07T04:58:27Z",
+      "content": "Mobile Security Framework (MobSF) is a security research platform for Android, iOS, and Windows apps, used for mobile application security, penetration testing, malware analysis, and privacy analysis… [+1494 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Perfplanet.com"
+      },
+      "author": "Den Odell",
+      "title": "Chrome DevTools Performance Tracks for Web Components",
+      "description": "When I'm staring at a slow page, I usually open the Performance panel in Chrome DevTools and record a profile, click around and use the page and then look over the results in the timeline view, where I study the different tracks for network requests and for t…",
+      "url": "https://calendar.perfplanet.com/2026/tuppence-devtools-web-components/",
+      "urlToImage": "https://calendar.perfplanet.com/wp-content/uploads/2026/12/den-scaled.png",
+      "publishedAt": "2026-12-07T03:19:06Z",
+      "content": "When I’m staring at a slow page, I usually open the Performance panel in Chrome DevTools and record a profile, click around and use the page and then look over the results in the timeline view, where… [+15086 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "New York Times Shuts Down APIs After Content Scraping Suits",
+      "description": "The New York Times is reportedly shutting down its application programming interfaces (APIs) to guard its content from unauthorized use. That’s according to a report Friday (Dec. 4) from Seeking Alpha, which cited a discussion thread shared on Hacker News. As…",
+      "url": "https://biztoc.com/x/c2c7d8d1e49b0769",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-07T02:41:20Z",
+      "content": "The New York Times is reportedly shutting down its application programming interfaces (APIs) to guard its content from unauthorized use. Thats according to a report Friday (Dec. 4) from Seeking Alpha… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "New York Times Shuts Down APIs After Content Scraping Suits",
+      "description": "The New York Times is reportedly shutting down its application programming interfaces (APIs) to guard its content from unauthorized use. That’s according to a report Friday (Dec. 4) from Seeking Alpha, which cited a discussion thread shared on Hacker News. As…",
+      "url": "https://www.pymnts.com/api/2026/new-york-times-shuts-down-apis-after-content-scraping-suits/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/New-York-Times-AI-1.jpeg",
+      "publishedAt": "2026-12-07T01:40:45Z",
+      "content": "The New York Times is reportedly shutting down its application programming interfaces (APIs) to guard its content from unauthorized use.Thats according to a report Friday (Dec. 4) from Seeking Alpha,… [+2478 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Php.net"
+      },
+      "author": "chrisabner",
+      "title": "intl_duration_formatter - Singular unit names, wording fixes after review",
+      "description": "<table><tr><th>2026/12/06 23:34</th><th>current</th></tr><tr><td>Line 26:</td>\n<td>Line 26:</td>\n</tr>\n<tr><td> </td><td>Today PHP projects write this by hand, each with its own translations:</td><td> </td><td>Today PHP projects write this by hand, each with …",
+      "url": "https://wiki.php.net/rfc/intl_duration_formatter?rev=1796607507&do=diff",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T01:38:27Z",
+      "content": "Permission Denied\r\nSorry, you don't have enough rights to continue.\r\nLogin\r\nYou are currently not logged in! Enter your authentication credentials below to log in. You need to have cookies enabled to… [+7 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "FMT Reporters",
+      "title": "Guru maut di kuarters akibat tembakan",
+      "description": "Senjata api buatan sendiri ditemukan di lokasi mangsa meninggal dunia.",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/07/guru-maut-di-kuarters-akibat-tembakan",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T01:36:22Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Pgpool Global Development Group",
+      "title": "Pgpool-II 4.8 beta1 released",
+      "description": "Pgpool Global Development Group is pleased to announce the availability of Pgpool-II 4.8 beta1. \nThis is not intended to be used in production but it is close to the release version. So users are encouraged to test it out.\nPgpool-II is a tool to add useful fe…",
+      "url": "https://www.postgresql.org/about/news/pgpool-ii-48-beta1-released-3462/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "Pgpool Global Development Group is pleased to announce the availability of Pgpool-II 4.8 beta1. \r\nThis is not intended to be used in production but it is close to the release version. So users are en… [+753 chars]"
+    }
+  ]
+}

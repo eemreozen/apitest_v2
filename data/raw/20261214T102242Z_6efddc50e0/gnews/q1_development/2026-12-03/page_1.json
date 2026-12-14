@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 13,
+  "articles": [
+    {
+      "id": "9d793bc48a82b45919b55a409246c0ad",
+      "title": "UTXO Management Locks Bitcoin In First Post-Quantum Vault By An Asset Manager",
+      "description": "UTXO Management locked bitcoin in a post-quantum vault on mainnet using Fireblocks' open-source PQB tool, with MARA mining the transactions through Slipstream.",
+      "content": "UTXO Management has become the first asset manager to secure bitcoin in a post-quantum vault on Bitcoin mainnet. The firm locked a small amount of bitcoin in the vault and later withdrew it, the company shared with Bitcoin Magazine on Thursday.\nThe t... [3469 chars]",
+      "url": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg",
+      "publishedAt": "2026-12-03T20:05:42Z",
+      "lang": "en",
+      "source": {
+        "id": "c7b51016224e0beee4dede7dac97511e",
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "28540cce1e177c44d19049a7dc6b343b",
+      "title": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
+      "description": "ARMONK, N.Y., Dec. 4, 2026 /PRNewswire/ -- IBM (NYSE: IBM) strongly supports the NSA's directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the 'harvest now, decrypt later' attacks that are already underway. The work to replace cryptography must start now, and it requires a partner with the necessary technology and expertise. IBM has invested for years in solving this problem. We helped develop three of the four NIST post-quantum cryptography standards the world is now adopting, and our scientists have written and contributed to many of the libraries inside this work. Our researchers and engineers have deep expertise on this topic. We have already engineered post-quantum protections into IBM z17, LinuxONE 5, and Power11. And we deliver the software - including Red Hat OpenShift, IBM SDK Java Version 8, HashiCorp Vault, and IBM Quantum Safe - and services organizations need to discover vulnerable cryptography, assess exposure, and deploy quantum-safe defenses.",
+      "content": "ARMONK, N.Y., Dec. 4, 2026 /PRNewswire/ -- IBM (NYSE: IBM) strongly supports the NSA's directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, i... [1338 chars]",
+      "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/pr-newswire/ibm-ceo-urges-immediate-action-on-post-quantum-security-points-to-technology-and-expertise-available-today/2483408",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/03/1335958.jpg",
+      "publishedAt": "2026-12-03T19:46:42Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "b4839f1fc09d7c4a2608c7d5def1bd0f",
+      "title": "DeepSeek sets limits on open-source models as global AI safety fears intensify",
+      "description": "Chinese AI startup DeepSeek announced plans today to establish criteria for restricting public access to its flagship models as rapid AI advances heighten fears of broad societal harm.The company...",
+      "content": "Chinese AI startup DeepSeek announced plans today to establish criteria for restricting public access to its flagship models as rapid AI advances heighten fears of broad societal harm.\nThe company announced the policy as US technology companies inclu... [1301 chars]",
+      "url": "https://www.thenews.com.pk/latest/1426252-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-intensify",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-03/1426252_092005_updates.jpg",
+      "publishedAt": "2026-12-03T16:20:00Z",
+      "lang": "en",
+      "source": {
+        "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+        "name": "The News International",
+        "url": "https://www.thenews.com.pk",
+        "country": "pk"
+      }
+    },
+    {
+      "id": "03b0be51f329f6cb0c423f2fde1cdcb5",
+      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+      "description": "DeepSeek announced the policy as US technology companies including OpenAI, Anthropic and Google urged organisations to urgently adopt more advanced encryption standards following warnings from US security officials about AI-related discoveries that could threaten data security.",
+      "content": "50+ LiveTrades a month\nLive Trades\n50+ calls/month\n1-6 Months ACTIVE\nPotential upside* 25.24%\nChinese AI startup DeepSeek on Thursday set out conditions under which it would withhold its most advanced models from public download, as breakthroughs in ... [2058 chars]",
+      "url": "https://www.moneycontrol.com/world/china-s-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount-article-14095408.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/07/20260714105511_deepseek.jpg",
+      "publishedAt": "2026-12-03T15:39:18Z",
+      "lang": "en",
+      "source": {
+        "id": "fd3677545b80d5db7541de8e111d27ba",
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b8eb76737952e4f30291b9af2a7ddddb",
+      "title": "China's DeepSeek Sets Limits On Open-Source Models As Global AI Safety Fears Mount",
+      "description": "Chinese AI startup DeepSeek on Thursday set out conditions under which it would withhold its most advanced models from public download, as breakthroughs",
+      "content": "Chinese AI startup DeepSeek on Thursday set out conditions under which it would withhold its most advanced models from public download, as breakthroughs in AI fuel growing concerns over the technology's potential to cause widespread harm.\nDeepSeek an... [1964 chars]",
+      "url": "https://www.ndtv.com/artificial-intelligence/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount-12413808",
+      "image": "https://c.ndtvimg.com/2026-11/g9l4ss34_deepseek_625x300_19_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-03T15:23:11Z",
+      "lang": "en",
+      "source": {
+        "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7a65b24eb4cbf2b44eda80f7a4d141ed",
+      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+      "description": "Read more about China's DeepSeek sets limits on open-source models as global AI safety fears mount on Devdiscourse",
+      "content": "Chinese AI startup DeepSeek on Thursday set ​out conditions under which it would ​withhold its most advanced models from public ‌download, ​as breakthroughs in AI fuel growing concerns over the technology's potential to cause widespread harm.\nDeepSee... [2085 chars]",
+      "url": "https://www.devdiscourse.com/article/international/4016071-chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/25_06_2019_19_12_06_3802569.jpg&width=920&format=jpeg",
+      "publishedAt": "2026-12-03T15:19:50Z",
+      "lang": "en",
+      "source": {
+        "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+        "name": "Devdiscourse",
+        "url": "https://www.devdiscourse.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "aaef693c7789816129aa5b289fa3e998",
+      "title": "Microsoft is killing To-Do, so I switched to this open source Todoist rival",
+      "description": "Microsoft To-Do is dying, and this free open source app is the replacement I wanted",
+      "content": "I've tried plenty of to-do apps for work and to wrangle my never-ending task list. While many apps overcomplicate organization, years ago I settled on Microsoft To-Do because it sits in the middle with just enough features.\nBut with Microsoft's decis... [4121 chars]",
+      "url": "https://www.androidpolice.com/microsoft-is-killing-to-do-i-switched-to-open-source-todoist-rival/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/tasks-org-new-todo.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-03T14:30:10Z",
+      "lang": "en",
+      "source": {
+        "id": "3855a489b685d9599a636250ed950d3c",
+        "name": "Android Police",
+        "url": "https://www.androidpolice.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5ca90b387ff608205b93eec99d1fce44",
+      "title": "Open source essential to build sovereign capabilities in AI era: Mozillas Linda Griffin",
+      "description": "Open source serves as an inescapable ingredient to create sovereign capabilities everywhere in the age of artificial intelligence, according to Linda Griffin, Vice President of Global Public Policy at Mozilla.",
+      "content": "New Delhi [India], December 3 (ANI): Open source serves as an inescapable ingredient to create sovereign capabilities everywhere in the age of artificial intelligence, according to Linda Griffin, Vice President of Global Public Policy at Mozilla.\nSpe... [2484 chars]",
+      "url": "https://www.livemint.com/technology/open-source-essential-to-build-sovereign-capabilities-in-ai-era-mozillas-linda-griffin-11796286350017.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png",
+      "publishedAt": "2026-12-03T08:25:49Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7953c5279a94960e45d4c5feeeeb6324",
+      "title": "Open source essential to build sovereign capabilities in AI era: Mozilla's Linda Griffin",
+      "description": "Open source serves as an inescapable ingredient to create sovereign capabilities everywhere in the age of artificial intelligence, according to Linda Griffin, Vice President of Global Public Policy at Mozilla.",
+      "content": "Open source serves as an inescapable ingredient to create sovereign capabilities everywhere in the age of artificial intelligence, according to Linda Griffin, Vice President of Global Public Policy at Mozilla. Speaking to ANI on the sidelines of the ... [2548 chars]",
+      "url": "https://www.devdiscourse.com/article/business/4015786-open-source-essential-to-build-sovereign-capabilities-in-ai-era-mozillas-linda-griffin",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/03_12_2026_13_54_33_8787886.jpg&width=920&format=jpeg",
+      "publishedAt": "2026-12-03T08:24:36Z",
+      "lang": "en",
+      "source": {
+        "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+        "name": "Devdiscourse",
+        "url": "https://www.devdiscourse.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "1885c5d1dba5915e07f47d98aff987dc",
+      "title": "Open source essential to build sovereign capabilities in AI era: Mozilla's Linda Griffin",
+      "description": "Open source serves as an inescapable ingredient to create sovereign capabilities everywhere in the age of artificial intelligence, according to Linda Griffin, Vice President of Global Public Policy at Mozilla.",
+      "content": "New Delhi [India], December 3 (ANI): Open source serves as an inescapable ingredient to create sovereign capabilities everywhere in the age of artificial intelligence, according to Linda Griffin, Vice President of Global Public Policy at Mozilla.\nSpe... [632 chars]",
+      "url": "https://www.aninews.in/news/business/open-source-essential-to-build-sovereign-capabilities-in-ai-era-mozillas-linda-griffin20261203135016/",
+      "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261203081959-thumbnail-320x180-70.jpg",
+      "publishedAt": "2026-12-03T08:20:16Z",
+      "lang": "en",
+      "source": {
+        "id": "f282f77e41f55d72f00fefcaccc92954",
+        "name": "ANI (Asian News International)",
+        "url": "https://www.aninews.in",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "status": "ok",
+  "totalResults": 61,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Apple Releases Safari Technology Preview 258 With Bug Fixes and Performance Improvements",
+      "description": "Apple today released a new update for Safari Technology Preview, the experimental browser that was first introduced in March 2016. Apple designed ‌Safari Technology Preview‌ to allow users to test features that are planned for future release versions of the S…",
+      "url": "https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258/",
+      "urlToImage": "https://images.macrumors.com/t/Oe_zO3Tsqjm2xW50IM1_M0nlJxo=/1600x0/article-new/2024/07/Safari-Technology-Preview-Updated-Feature-1.jpg",
+      "publishedAt": "2026-12-10T23:41:05Z",
+      "content": "Apple today released a new update for Safari Technology Preview, the experimental browser that was first introduced in March 2016. Apple designed ‌Safari Technology Preview‌ to allow users to test fe… [+1105 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mozilla.org"
+      },
+      "author": "sheehan",
+      "title": "Firefox Tooling Announcements: MozPhab 2.28.0 Released",
+      "description": "Bugs resolved in Moz-Phab 2.28.0:\n<ul>\n<li>bug 2101225 moz-phab submit starts a git process for every changed file to build the local diffs</li>\n<li>bug 2101226 moz-phab starts a git rev-parse for every commit and several jj log to load a Jujutsu stack</li>\n<…",
+      "url": "https://discourse.mozilla.org/t/mozphab-2-28-0-released/150733",
+      "urlToImage": "https://us1.discourse-cdn.com/flex001/uploads/mozilla/original/3X/1/8/180ccfafb4284e125acb62e88c091db07e8a77bb.png",
+      "publishedAt": "2026-12-10T22:58:24Z",
+      "content": "= 40rem)\" rel=\"stylesheet\" data-target=\"chat_desktop\" /&gt;\r\n= 40rem)\" rel=\"stylesheet\" data-target=\"discourse-ai_desktop\" /&gt;\r\n= 40rem)\" rel=\"stylesheet\" data-target=\"discourse-events_desktop\" /&g… [+138 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5Mac"
+      },
+      "author": "Zac Hall",
+      "title": "Bitrig gives you another reason to team up with a Mac mini",
+      "description": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac, giving the Mac mini more work to do.\n\n\n\n more…",
+      "url": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bTA5dy56ybcJeQNWn9C9MBmZ4Q.jpg.avif?resize=1200,628",
+      "publishedAt": "2026-12-10T21:37:35Z",
+      "content": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac, giving the Mac mini more work to do.\r\nThe new feature lets you work from a laptop while another … [+1070 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "exolymph",
+      "title": "Show HN: Using Jev to make Christmas cards",
+      "description": "I have a tradition of procrastinating on family Christmas cards. This year, my procrastination took the form of making an app that \"bakes\" a Christmas card from a short quiz. The card imagery is all public domain or permissively licensed art + photos, supplem…",
+      "url": "https://news.ycombinator.com/item?id=50844795",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T21:28:09Z",
+      "content": "I have a tradition of procrastinating on family Christmas cards. This year, my procrastination took the form of making an app that \"bakes\" a Christmas card from a short quiz. The card imagery is all … [+1873 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+      "description": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T21:22:00Z",
+      "content": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain wi… [+1577 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": null,
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "description": "<p>Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. We ar…",
+      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "urlToImage": "https://bookface-images.s3.amazonaws.com/logos/f73883564c36cfedebd2d2a4dd645e59dcb12450.png?1758313721",
+      "publishedAt": "2026-12-10T21:16:05Z",
+      "content": "Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account throug… [+4281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wolvix.tv"
+      },
+      "author": "lobito25",
+      "title": "Show HN: I built an IPTV player for Linux, Mac and windows",
+      "description": "I've been developing an IPTV Player for over a year, and Wolvix Player is now ready to be tested. It currently has linux (snap and AppImage), mac (downloadable notarized, and waiting review for app store version) and Windows versions (windows store and websit…",
+      "url": "https://wolvix.tv/",
+      "urlToImage": "https://wolvix.tv/assets/og-wolvix.jpg",
+      "publishedAt": "2026-12-10T20:36:00Z",
+      "content": "M3U and Xtream API\r\nLoad a playlist by URL or file, or connect an Xtream API account with Live TV, Movies and Series. Your provider, your choice.\r\nTV guide that works\r\nPer-channel EPG, plus a Global … [+913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Kart VFX Pack – Mobile-Optimized Racing Effects (URP & Built-in) by Vantrex Studios",
+      "description": "Mobile-first racing VFX: all 32 prefabs hold 60 FPS with 4 karts on screen on 4 real Android phones, including a 2019 budget phone. URP & Built-in.• 9 effects, 32 prefabs, all mobile-ready: 27 effect versions + 5 extra-light versions of the heaviest effects f…",
+      "url": "https://assetstore.unity.com/packages/vfx/particles/fire-explosions/kart-vfx-pack-mobile-optimized-racing-effects-urp-built-in-433118",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/9bdd280f-f154-4060-8e80-37dfd11bf551.jpg",
+      "publishedAt": "2026-12-10T20:25:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangoproject.com"
+      },
+      "author": "Priya Pahwa, Ryan Cheley",
+      "title": "2027 DSF Board Candidates",
+      "description": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations, are published on this page. We thank everyone who put their name forward.\n\nWe also thank the board members whose…",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates/",
+      "urlToImage": "https://media.djangoproject.com/blog/images/2026/09/generic-django-70.webp",
+      "publishedAt": "2026-12-10T20:06:00Z",
+      "content": "I am a software engineer, technology community builder and concluding Master's student at Carnegie Mellon University with professional experience building and scaling backend systems using Python and… [+3834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Culturedcode.com"
+      },
+      "author": "Werner",
+      "title": "App Store Award 2026",
+      "description": "The annual App Store Awards have taken place in Los Angeles and Things has won Mac App of the Year! We’re thrilled and deeply honored.\n\n\n\n\n\nWe consider an award from Apple to be the highest honor in app development. Having worked on Things for nearly two deca…",
+      "url": "https://culturedcode.com/things/blog/2026/12/app-store-award-2026/",
+      "urlToImage": "https://culturedcode.com/frozen/2026/12/appstore-awards-hero-io80.jpg",
+      "publishedAt": "2026-12-10T19:00:00Z",
+      "content": "The annual App Store Awards have taken place in Los Angeles and Things has won Mac App of the Year! Were thrilled and deeply honored.\r\nWe consider an award from Apple to be the highest honor in app d… [+630 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Itsumarfarooq.com"
+      },
+      "author": "U, Umar Farooq System Architect, Full-Stack Engineer",
+      "title": "ZATCA Fatoora API Error Handling: A Field Guide to Clearance Failures",
+      "description": "ZATCA Fatoora API error handling in Laravel: classify failures, retry transients with backoff, dead-letter rejections, and reconcile nightly.",
+      "url": "https://itsumarfarooq.com/blogs/zatca-fatoora-api-error-handling",
+      "urlToImage": "https://res.cloudinary.com/dpwobw4um/image/upload/v1791013541/blogs/ZATCA_API_error_handling_guide_20261003104517.jpg",
+      "publishedAt": "2026-12-10T19:00:00Z",
+      "content": "The invoice was signed, the XML validated, the queue job dispatched, and ZATCA said no. Zatca fatoora api error handling is the part of Phase 2 integration that separates a demo from a production sys… [+7684 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "description": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T19:00:00Z",
+      "content": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database drive… [+1124 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Merrai.co"
+      },
+      "author": "majmal",
+      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+      "description": "Hi HN,We are Muneeb and Daniyaal, founders of Merrai.Merrai is intelligence that lives on your desktop and on the web. It is a voice-first system, where you can build personalised software, control all your agents from one interface, with an assistant that wo…",
+      "url": "https://merrai.co/",
+      "urlToImage": "https://merrai.co/og.jpg",
+      "publishedAt": "2026-12-10T18:57:55Z",
+      "content": "Hold two keys and ask. Merrai looks at your screen, does the clicking and typing for you, and still asks before it pays, sends, submits or deletes."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Michael Kan",
+      "title": "NemesIIS Flaw in Windows Server Software Now Widely Exploited",
+      "description": "Researchers have seen a surge in exploitation attempts, including efforts to deploy malware and ransomware on affected web servers, thanks to the easy-to-abuse NemesIIS flaw.\nAs experts feared, the newly disclosed critical flaw in Microsoft’s web server softw…",
+      "url": "https://uk.pcmag.com/security/168993/nemesiis-flaw-in-windows-server-software-now-widely-exploited",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/n/nemesiis-f/nemesiis-flaw-in-windows-server-software-now-widely-exploite_vcy2.jpg",
+      "publishedAt": "2026-12-10T18:50:17Z",
+      "content": "As experts feared, the newly disclosed critical flaw in Microsofts web server software has been widely exploited by hackers, who are using it to remotely hijack systems, steal digital keys to maintai… [+3265 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Google 推出 Gemini Transcribe 1　8 小時錄音轉錄提速 30%",
+      "description": "<!-- wp:paragraph -->Google 官方網誌於 2026 年 12 月 10 日公佈兩款語音轉文字模型 Gemini Transcribe Live 1 及 Gemini Transcribe 1，分別針對實時串流與預錄長音訊的批次轉錄。兩者是首批採用新命名方式的 Gemini Audio 模型，開發者可經 Gemini API 和 Google AI Studio 使用。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->實時與批次分工<!-- /wp:he…",
+      "url": "https://www.newmobilelife.com/2026/12/11/google-gemini-transcribe-1/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/google-gemini-transcribe-1-02.jpg",
+      "publishedAt": "2026-12-10T17:38:54Z",
+      "content": "<!-- wp:paragraph -->Google 官方網誌於 2026 年 12 月 10 日公佈兩款語音轉文字模型 Gemini Transcribe Live 1 及 Gemini Transcribe 1，分別針對實時串流與預錄長音訊的批次轉錄。兩者是首批採用新命名方式的 Gemini Audio 模型，開發者可經 Gemini API 和 Google AI Studio 使用。<… [+1144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "SynthID Detector 加入 C2PA 驗證　一頁查看 AI 內容線索",
+      "description": "<!-- wp:paragraph -->Google 官方網誌於 12 月 10 日公佈 SynthID Detector 更新，檢查圖片、影片及音訊的 C2PA 內容憑證及 SynthID 水印。來源包括 Google、OpenAI、NVIDIA、Kakao、Apple，及新夥伴 HeyGen。Google Cloud 同日稱 Verify AI API 圖片版全面開放，整合憑證與 AI 圖片偵測。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->一個介面檢查兩種信號<!-…",
+      "url": "https://www.newmobilelife.com/2026/12/11/google-synthid-detector-update/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/synthid-01.jpg",
+      "publishedAt": "2026-12-10T17:38:06Z",
+      "content": "<!-- wp:paragraph -->Google 官方網誌於 12 月 10 日公佈 SynthID Detector 更新，檢查圖片、影片及音訊的 C2PA 內容憑證及 SynthID 水印。來源包括 Google、OpenAI、NVIDIA、Kakao、Apple，及新夥伴 HeyGen。Google Cloud 同日稱 Verify AI API 圖片版全面開放，整合憑證與 AI 圖… [+1133 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slrlounge.com"
+      },
+      "author": "Matthew Saville",
+      "title": "Zenfolio NextZen Review | One Platform to Book, Sort, Share & Sell Photos",
+      "description": "Let’s be honest: running a photography business can feel like running five different businesses at once. You’re a photographer who works in marketing & sales, customer support, web development, printing… Yet the only thing you originally signed up for was to …",
+      "url": "https://www.slrlounge.com/zenfolio-nextzen-review-one-platform-to-book-sort-share-sell-photos/",
+      "urlToImage": "https://www.slrlounge.com/wp-content/uploads/2026/12/image4-1.png",
+      "publishedAt": "2026-12-10T17:36:18Z",
+      "content": "Let’s be honest: running a photography business can feel like running five different businesses at once. Youre a photographer who works in marketing &amp; sales, customer support, web development, pr… [+14496 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Xen Security Advisory 544 v2 (CVE-2026-145923,CVE-2026-145927) - Linux: frontends and backends can trigger UAF in each other",
+      "description": "Posted by Xen . org security team on Dec 10 Xen Security Advisory CVE-2026-145923,CVE-2026-145927 / XSA-544\n version 2\n\n Linux: frontends and backends can trigger UAF in each other\n\nUPDATES IN VERSION 2\n====================\n\nCVEs assigned.\n\nISSUE DESCRIPTION\n…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1084",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-10T17:19:17Z",
+      "content": "From: Xen.org security team &lt;security () xen org&gt;Date: Thu, 10 Dec 2026 16:39:24 +0000\r\n-----BEGIN PGP SIGNED MESSAGE-----\r\nHash: SHA256\r\nXen Security Advisory CVE-2026-145923,CVE-2026-145927 /… [+2907 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blog.google"
+      },
+      "author": null,
+      "title": "New updates to SynthID Detector",
+      "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "urlToImage": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "content": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, … [+235 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": "ThatSum",
+      "title": "Show HN: ThatSum – Chrome extension to summarize videos in many supported sites",
+      "description": "Hi HN,I built ThatSum, a browser extension that summarizes videos into PDF. Optionally, you can add PDF/PPTX files like presentations for better results.What's particularly special about ThatSum, is that it works on authenticated websites without the backend …",
+      "url": "https://chromewebstore.google.com/detail/thats-summarized/ndlhomomkpconffcilgmgpjehibmcnol",
+      "urlToImage": "https://lh3.googleusercontent.com/WygNySlAogK3LnNAgBk3cma0z4EDo2F6GNy9EvrmWibkaYvn6ZE9-gdHqOtrE0NQps2YICxXATRAgHj8PkgFMGROhw=s128-rj-sc0x00ffffff",
+      "publishedAt": "2026-12-10T16:54:43Z",
+      "content": "Summarize the current page and attached study materials.\r\nThatSum summarizes webpages, lectures, videos, and uploaded PDF or PPTX files into downloadable PDF summaries. Fast, cheap, and very easy."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "TradeZero Canada Launches API Trading, Bringing Advanced Programmatic Execution to Canadian Active Traders",
+      "description": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows",
+      "url": "https://biztoc.com/x/0badae7ae3267ff1",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-10T16:39:04Z",
+      "content": "TradeZero Developer enables Canadian traders to execute U.S. equity and options trades, access deep short liquidity and build customized trading workflows\r\nThis story appeared on financialpost.com, 2… [+18 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Garry’s Mod Successor s&box Ditches Valve’s Source 2 Renderer, Delivers Over 3x Higher FPS Without Sacrificing Visual Quality",
+      "description": "\"We finally fixed our shitty performance.\" That's how Facepunch Studios, the developers behind the immensely popular Garry's Mod and Rust, announced the arrival of an entirely new rendering backend for s&box, dubbed Borealis. The open-source, GPU-driven Vulka…",
+      "url": "https://wccftech.com/garrys-mod-successor-sbox-ditches-valves-source-2-renderer-delivers-over-3x-higher-fps-without-sacrificing-visual-quality/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-29.jpg",
+      "publishedAt": "2026-12-10T16:37:23Z",
+      "content": "\"We finally fixed our shitty performance.\" That's how Facepunch Studios, the developers behind the immensely popular Garry's Mod and Rust, announced the arrival of an entirely new rendering backend f… [+4585 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "macOS 27.3 Golden Gate: Graph API und AirPlay-Neuerung - MacGadget",
+      "description": "<ol><li>macOS 27.3 Golden Gate: Graph API und AirPlay-Neuerung  MacGadget\r\n</li><li>iOS 27.3: Was das Update für iPhone-Besitzer bringt  T-Online\r\n</li><li>Tipps zu 27.2  heise online\r\n</li><li>iOS -27.3-Termin steht: Apple bringt in Kürze viele neue Funktion…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHI1T0Y1ZFVzUFFYUExWamdVbTdPUEJidjNmQlNyUERMVk1XUDNPSnF3U05NSXpTU2FPbG1CM09zenJvMGpNa0Y5WWtrOEJRckNoZWUzcGRxek1WUGZ1WVY1NlphOGhSY3IwTnVHeGdVa0lyTjZaTzNTNVl2RnBzU1RiZ0g0ZkhjMy1objAxMVE0TGwyYlFQRFdsOEFObjd4TTItRW5n?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jACrDoSVeXpasBfEHNOJyU0sJt7jzeI2ob2k1244jjdpq8rivlTIgleAJrH8s0aWHH2RAKEThXr2tKArrKPxptr9pEyyTlK",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The-digital-reader.com"
+      },
+      "author": "Johannes Gottwald",
+      "title": "Scraping Google Maps for Local Business Data: What an API Handles for You",
+      "description": "Google Maps is the most complete directory of local businesses that exists, which is why so many teams eventually want to pull data out of it: names, addresses, hours, ratings, reviews. The first instinct is to scrape google maps directly with a headless brow…",
+      "url": "https://the-digital-reader.com/scraping-google-maps-for-local-business-data-what-an-api-handles-for-you/",
+      "urlToImage": "https://the-digital-reader.com/wp-content/uploads/2026/12/Scraping-Google-Maps-for-Local-Business-Data-What-an-API-Handles-for-You.webp",
+      "publishedAt": "2026-12-10T15:10:01Z",
+      "content": "10.12.2026Johannes Gottwald\r\n(Senior Editor)\r\nGoogle Maps is the most complete directory of local businesses that exists, which is why so many teams eventually want to pull data out of it: names, add… [+6800 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+      "description": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases. \nAmazon Location Ser…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T15:07:00Z",
+      "content": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which custom… [+1496 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webrail.dev"
+      },
+      "author": "JeongwonAhn",
+      "title": "Show HN: Webrail – AI agents browsing without a browser (direct HTTP)",
+      "description": "Hi, I’m Jaden Ahn. I built this tool called webrail, which makes you/your AI agent browse a lot faster and a lot cheaper by skipping the browser when possible, getting things done using HTTP. I attached the link here: https://webrail.dev (MIT open-core repo: …",
+      "url": "https://webrail.dev/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T14:33:36Z",
+      "content": "How it works\r\n1,070 sites work out of the box in about 0.2 seconds. On sites webrail has not seen yet, it checks public JSON, Shopify, WordPress, Next.js, RSS, and SSR pages over direct HTTP first wi… [+187 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Jigsaw Puzzle: Complete Game Template by Corn4Bit",
+      "description": "Turn any sprite into a jigsaw level and ship a complete casual puzzle game: level map, boosters, shop, daily rewards, leaderboard and friends.• Unity 6 (6000.0) or newer• Render pipelines: Built-in, URP, HDRP• Platforms: Windows, macOS, Linux, Android, iOS, W…",
+      "url": "https://assetstore.unity.com/packages/templates/systems/jigsaw-puzzle-complete-game-template-432904",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/a74caa1b-a99b-441d-a56d-80bd67dd46f5.jpg",
+      "publishedAt": "2026-12-10T14:07:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Realpython.com"
+      },
+      "author": null,
+      "title": "NiceGUI: A Browser Frontend for Your Python Code",
+      "description": "Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts.",
+      "url": "https://realpython.com/nicegui/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "NiceGUI is a Python framework for building web and desktop UIs, so you can give a script a frontend without picking up a web stack. Say you’ve written a script that does useful work. A colleague want… [+5310 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cloudflare.com"
+      },
+      "author": "Neil Brown, Vernon Jefferson, Noelle Kagan",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "description": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "urlToImage": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BK9JTV4EEA7AHJKCXR2K7X.png",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Most cloud security tools detect misconfigurations after deployment. Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already… [+10717 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Addicted2success.com"
+      },
+      "author": "Addicted2Success Publishing",
+      "title": "Best Private AI APIs for Sensitive Data in 2027: How to Check Zero Data Retention Instead of Trusting It",
+      "description": "Compare private AI APIs for sensitive data and learn how to verify zero data retention, attestation and confidential compute instead of trusting a privacy policy.\nThe post Best Private AI APIs for Sensitive Data in 2027: How to Check Zero Data Retention Inste…",
+      "url": "https://addicted2success.com/ai/private-ai-apis-sensitive-data/",
+      "urlToImage": "https://addicted2success.com/wp-content/uploads/2026/12/private-ai-apis-sensitive-data-1000x600.jpg",
+      "publishedAt": "2026-12-10T13:59:42Z",
+      "content": "The most secure AI API is not always the one with the best privacy policy. It is the one that allows you to confirm how each of your requests is handled (i.e. where it goes, what type of software pro… [+14621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Contextwaise.com"
+      },
+      "author": "lemaalem",
+      "title": "Show HN: The Cheapest LLM APIs",
+      "description": "The 15 cheapest LLM APIs in December 2026, from first-party prices: per token, per same text and per task, with caching, batch, off-peak and free tiers.",
+      "url": "https://contextwaise.com/cheapest-llm-api",
+      "urlToImage": "https://contextwaise.com/opengraph-image",
+      "publishedAt": "2026-12-10T13:32:51Z",
+      "content": "Contextwaise\r\nFirst-party prices · Checked December 9, 2026 · 44 models\r\nThe cheapest LLM API per token is GPT-5 Nano, at $0.05 per million input tokens and $0.40 output. The cheapest current-generat… [+16542 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "ShipIt License Toolkit by ShipIt",
+      "description": "Review license evidence in Unity projects, organize findings, and export credits, notices and SBOMs for your release workflow.- Requires Unity 2022.3 LTS or newer.- Scans supported UPM dependencies, embedded packages, project assets, license and notice files,…",
+      "url": "https://assetstore.unity.com/packages/tools/network/shipit-license-toolkit-410122",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/0babec6b-76ea-4524-adda-a5356a40ce0c.jpg",
+      "publishedAt": "2026-12-10T13:10:16Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Realpython.com"
+      },
+      "author": null,
+      "title": "Quiz: NiceGUI: A Browser Frontend for Your Python Code",
+      "description": "Test your NiceGUI knowledge by running apps in a browser or window, wiring buttons to Python functions, and building layouts and charts.",
+      "url": "https://realpython.com/quizzes/nicegui/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "In this quiz, you’ll test your understanding of\nNiceGUI: A Browser Frontend for Your Python Code.\nBy working through this quiz, you’ll revisit how to run a NiceGUI app in a browser tab\nor a native wi… [+313 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Trailofbits.com"
+      },
+      "author": "Alexis Challande, William Tan, Predrag Gruevski",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "description": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI indepe…",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "urlToImage": "https://blog.trailofbits.com/unpatched-critical-vulnerabilities-in-orjson-image-1.png",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads … [+11180 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Functional Firearms System: Modular Weapons, Ballistics & Procedural Reloads by DPTGames",
+      "description": "Modular firearm system: hitscan, physical projectiles, procedural reloads, ammo profiles, damage, SFX & events. SMLE Mk III bolt action rifle, double barrel shotgun, handgun, revolver & machine gun.Package contents<ul><li>6 playable firearms in Stylized, Flat…",
+      "url": "https://assetstore.unity.com/packages/3d/props/tools/functional-firearms-system-modular-weapons-ballistics-procedural-430768",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/5dab7a9a-bca9-4cf4-a296-cb811096de89.jpg",
+      "publishedAt": "2026-12-10T11:41:08Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Alina Dolgikh",
+      "title": "Messaging in Microservices: A Beginner’s Guide to Apache Kafka",
+      "description": "This tutorial was written by an external contributor. Microservices are useful only when they can communicate. The usual starting point is synchronous HTTP: one service calls another, waits for a response, and continues with the result. This is easy to follow…",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/KT-social-BlogSocialShare-1280x720-1-2.png",
+      "publishedAt": "2026-12-10T11:25:05Z",
+      "content": "KotlinThis tutorial was written by an external contributor.\r\nMicroservices are useful only when they can communicate. The usual starting point is synchronous HTTP: one service calls another, waits fo… [+24758 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mrbald",
+      "title": "Show HN: Migr8 – Flyway-inspired database migrations in Python",
+      "description": "Hi All,I've always liked Flyway's design: a small API, clean semantics, very Pythonic, just written in the wrong language. So I fixed that. This is how migr8 was born.I also took the opportunity to simplify Flyway's model even further:- Three commands: migrat…",
+      "url": "https://github.com/mrbald/migr8",
+      "urlToImage": "https://opengraph.githubassets.com/872e579098eef9d3fbd6155c9b74e431fff988df66da5ac9b1df7a169151e2bc/mrbald/migr8",
+      "publishedAt": "2026-12-10T11:03:02Z",
+      "content": "migr8 is a database migration tool written in Python. I liked how Flyway let me put migrations in order, run them, and see what the database had applied. I wanted that workflow in Python, with plain … [+3233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Impressivewebs.com"
+      },
+      "author": "Louis Lazaris",
+      "title": "Free APIs for Developers: Add Geolocation, Weather, and Stock Data With One API Key",
+      "description": "[Sponsored] Developers who build front-end apps or JavaScript UIs know the challenges present when dealing with external data. There might be overhead with OAuth tokens or maybe the data returned isn't what you want (e.g. XML instead of JSON). Maybe you've ev…",
+      "url": "https://www.impressivewebs.com/free-apis-for-developers/",
+      "urlToImage": "https://impressivewebs.s3.amazonaws.com/social/og-image.webp",
+      "publishedAt": "2026-12-10T11:00:00Z",
+      "content": "The following is a sponsored article for APILayer, a platform that provides production-ready free APIs for developers under a single account. Code examples were tested against the live APIs.\r\nDevelop… [+16382 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Wordpress: Seven-Two ist da: neues Standard-Theme \"Ipsum\", umfangreiche Neuerungen für Redaktion & Design - neue Blöcke u. Admin-Redesign - ComputerBase",
+      "description": "<ol><li>Wordpress: Seven-Two ist da: neues Standard-Theme \"Ipsum\", umfangreiche Neuerungen für Redaktion & Design - neue Blöcke u. Admin-Redesign  ComputerBase\r\n</li><li>Was WordPress 7.2 für Nutzer und Entwickler Neues bietet  heise online\r\n</li><li>WordPres…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMijAJBVV95cUxNNWdaZEtzdTRveFdmRlZCVVljNTk4ZDBIQmNBRjR0QzNRVkRfQXZaWUVHbmxaSjEtS1c2TzdrSnpjSG5kdXJfYXRCdFZJVjJlb1VPWThwWjhQVTA3YXNneWdCcW9TeFpvcFFIcVgwN2E3ZVVQaHhsVTZBMGlhRmJva2RubUR3cXJwc1ZIMGJoQjZQM1ZGQ010aHhyQjgtUVJld3ZvZHJ1eEJJV3lHZkpyTlpLcEdxTXNHaGdEdVpETVlxdnhoc3lmeXFyX04ydEJaOV9Xd2MwcmVCSzBCN0hJZkFtVldPNEdLTVhRMTZoWnJrbjhjYjl2NTN1S3Fkc3pndmhreURCNldOM1pv?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCP7sNAKPZvG74YrGhVn966FjhBaHfNiYg4WIE19yS489VoTi2t-Hzi1zKTOPHLQLlMoTvZyfo3N7zTJuV5_uVpn8HRmZf2",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T10:23:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "AISI 新測試　Kimi K3.1 Pro 攻防能力追平 Claude Mythos 5",
+      "description": "<!-- wp:paragraph -->英國人工智能安全研究院（AISI）12 月 8 日在網誌公佈新一輪測試結果。Moonshot AI 的 Kimi K3.1 Pro 在三個新模擬網絡上的表現與 Anthropic 的 Claude Mythos 5 相若，是首個達到此水平的開放權重模型。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->三個新測試場加入防毒與流量簽章<!-- /wp:heading -->\n\n<!-- wp:paragraph -->Doing Life…",
+      "url": "https://www.newmobilelife.com/2026/12/10/kimi-k3-1-cyber-test/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/kimi-k3-1-cyber-test-02.jpg",
+      "publishedAt": "2026-12-10T08:48:35Z",
+      "content": "<!-- wp:paragraph -->英國人工智能安全研究院（AISI）12 月 8 日在網誌公佈新一輪測試結果。Moonshot AI 的 Kimi K3.1 Pro 在三個新模擬網絡上的表現與 Anthropic 的 Claude Mythos 5 相若，是首個達到此水平的開放權重模型。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->三個新測試場加入… [+1360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Sarah Boyce",
+      "title": "Changeset [5315530]: Fixed #37521, Refs #36496 -- Prevented the SQLite backend from ...",
+      "description": "Fixed #37521, Refs #36496 -- Prevented the SQLite backend from creating directories for URI database names.\n\n\nRegression in 2f7f30c320b6517d31fb8852db1875ad3a6a774f.",
+      "url": "https://github.com/django/django/commit/53155300b4967a7adff142b73b32add8ade44563",
+      "urlToImage": "https://opengraph.githubassets.com/7f84742404f918acb1e046f37b860456e35d20f76104c4f0d2532e742f0c7463/django/django/commit/53155300b4967a7adff142b73b32add8ade44563",
+      "publishedAt": "2026-12-10T08:13:25Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+      "description": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "content": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered… [+1489 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "火山引擎否认要求客户“二选一”传闻：Seedance 3.0无首发权和折扣计划",
+      "description": "36氪获悉，近日有报道称，“火山引擎告知客户，若参与首发HappyWan，将有可能失去后续Seedance新版本的首发权和优惠折扣”。对此，火山引擎相关负责人表示，公司没有向客户发布此通知。Seedance 3.0模型面向客户的API服务将在统一时间上线开放，没有首发权，Seedance 3.0版本也没有优惠折扣计划。",
+      "url": "https://36kr.com/newsflashes/4106091927619331?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T07:32:42Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Apple Newsroom"
+      },
+      "author": "T31K",
+      "title": "Show HN: Use open source LLMs on your phone offline",
+      "description": "Run LLMs locally on your phone.\n\nOffGrid downloads open AI models and runs them on your own device. \nNo account, no API key, and your chats stay on your phone. Once a model is downloaded, it works without internet.\n\n71 OPEN MODELS\nBrowse a curated catalog tha…",
+      "url": "https://apps.apple.com/sg/app/offgrid-local-ai-chat/id6839043851",
+      "urlToImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/45/dc/b545dc46-0edd-2127-fc23-03dd13ff8559/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1200x630wa.png",
+      "publishedAt": "2026-12-10T07:15:03Z",
+      "content": "The developer, Teik Mun Wong, indicated that the apps privacy practices may include handling of data as described below. This information has not been verified by Apple. For more information, see the… [+27 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Store Screenshot Studio by ARGameDev",
+      "description": "Google Play and App Store screenshots made in Unity: your screens in 3D phones you place with the mouse, one phone across two shots, a headline in every language, all sizes in one click. Sizes: App Store iPhone 6.9″ 1320×2868, 6.5″ 1284×2778, 6.3″ 1206×2622…",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/store-screenshot-studio-431340",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/ba276827-c1d4-4451-8c02-e0c83e907343.jpg",
+      "publishedAt": "2026-12-10T06:57:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iTnews"
+      },
+      "author": "Ry Crozier",
+      "title": "Australia Post reveals threat actor hit two test environments",
+      "description": "Used for API development and payroll remediation.",
+      "url": "https://www.itnews.com.au/news/australia-post-reveals-threat-actor-hit-two-test-environments-631031",
+      "urlToImage": "https://i.nextmedia.com.au/News/0_420_748_0_70__News_auspost_sign.jpg",
+      "publishedAt": "2026-12-10T06:22:21Z",
+      "content": "The recent data breach at Australia Post occurred in test environments for application programming interfaces (APIs) and payroll remediation, but attackers were unable to break out of that area to ac… [+2043 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "TensorFlow 2.22: What’s new and what breaks",
+      "description": "TensorFlow is Google’s open source machine learning framework, the library developers use to build, train and deploy neural networks. Google released TensorFlow 2.22, and code that writes training logs can fail on import. Version 2.22 no longer installs Tenso…",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/10064827/tensorflow_2.22-1500.webp",
+      "publishedAt": "2026-12-10T05:50:25Z",
+      "content": "TensorFlow is Google’s open source machine learning framework, the library developers use to build, train and deploy neural networks. Google released TensorFlow 2.22, and code that writes training lo… [+2085 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+      "description": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. Th…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T05:30:00Z",
+      "content": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect … [+1014 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Loading Screen Builder Pro by Eragan Studio",
+      "description": "Create beautiful, fully customizable loading screens in Unity with a visual drag-and-drop editor, animated indicators, ready-made templates, scene transitions and complete loading flow control.<ul><li>UI System: Unity uGUI (Canvas-based UI)</li><li>Text Rende…",
+      "url": "https://assetstore.unity.com/packages/tools/gui/loading-screen-builder-pro-419318",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/32a8a3c0-4a80-4a3c-a166-b0743f7b0847.jpg",
+      "publishedAt": "2026-12-10T05:04:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Flexalon 2: 3D & UI Layouts by Virtual Maker",
+      "description": "Build adaptive 3D and UI layouts with Flexalon 2. Arrange, scroll, animate, and drag objects with tables, grids, masonry, card hands, and more, set up in the Inspector at edit time or runtime.All C# source code is included.Supported Unity Versions: 2022.3 or …",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/flexalon-2-3d-ui-layouts-428060",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/83da1a3e-c868-4d01-b96b-d548c3c0776c.jpg",
+      "publishedAt": "2026-12-10T04:31:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iTnews"
+      },
+      "author": "Juha Saarinen",
+      "title": "\"NemesIIS\" Microsoft web server flaw found by Melbourne researcher under rapid attack",
+      "description": "One security vendor sees more than 1500 servers hit within day of Microsoft patch release.",
+      "url": "https://www.itnews.com.au/news/nemesiis-microsoft-web-server-flaw-found-by-melbourne-researcher-under-rapid-attack-631027",
+      "urlToImage": "https://i.nextmedia.com.au/News/server-zen.jpg",
+      "publishedAt": "2026-12-10T04:09:28Z",
+      "content": "Attackers have moved fast to exploit a critical Microsoft web server flaw that Melbourne-based security researcher Adam Kues found with the help of an AI model.\r\nThe critical vulnerability is tracked… [+3654 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sachachua.com"
+      },
+      "author": "Sacha Chua",
+      "title": "Plugging Cohere Transcribe 2 Nano into my sachac/whisper.el speech recognition setup for Emacs",
+      "description": "I tried out Cohere Transcribe 2 Nano, a new multilingual local speech recognition model.\nFrom my initial tests, it does seem to be slightly faster than Orukeet. It can give me word timestamps, and I can specify a transcript mode that gives me clean transcript…",
+      "url": "https://sachachua.com/blog/2026/12/plugging-cohere-transcribe-2-nano-into-my-sachac-whisper-el-speech-recognition-setup-for-emacs/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T02:15:16Z",
+      "content": "I tried out Cohere Transcribe 2 Nano, a new multilingual local speech recognition model.\r\nFrom my initial tests, it does seem to be slightly faster than Orukeet. It can give me word timestamps, and I… [+5167 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "natsuku",
+      "title": "Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA",
+      "description": "Batched collision-aware IK and trajectory optimization on any GPU (wgpu: Vulkan/Metal/DX12), with a matching CPU backend - natsuku-lab/batchplan",
+      "url": "https://github.com/natsuku-lab/batchplan",
+      "urlToImage": "https://opengraph.githubassets.com/3dea476f4a9f02c5896b8481683e07d0eb20db6f7ec3dcc9b23e0793edab70d7/natsuku-lab/batchplan",
+      "publishedAt": "2026-12-10T01:44:11Z",
+      "content": "Batched motion planning for robotics.\r\nQuick start ·\r\n Docs ·\r\n API ·\r\n Benchmarks ·\r\n Examples ·\r\n Demos ·\r\n How it works\r\nbatchplan is a Rust library for batched, collision-aware robot motion plann… [+14742 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ozbargain.com.au"
+      },
+      "author": "kig",
+      "title": "Penrite Enviro+ GF-S 5W-30 Engine Oil 5L $52.19 + Delivery ($0 C&C/ in-Store) @ Supercheap Auto",
+      "description": "Fully synthetic, suits the following specifications, and more. API SM API SN API SN Plus API SP API SP Resource Conserving API SQ Resource Conserving ILSAC GF-3 ILSAC GF-4 ILSAC GF-5 ILSAC …",
+      "url": "https://www.ozbargain.com.au/node/988274",
+      "urlToImage": "https://files.ozbargain.com.au/n/74/988274l.jpg?h=1b7da001",
+      "publishedAt": "2026-12-10T01:39:16Z",
+      "content": "Fully synthetic, suits the following specifications, and more.Penrite Enviro+ GF-S 5W-30 Engine Oil 5L - EPLUSGF5005\r\nPenrite Enviro+ GF-S is a premium full synthetic, API Licensed, SAE 5W-30 engine … [+773 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Portable, Private or Permissioned? How CFOs Should Sort Corporate Data for AI",
+      "description": "Artificial intelligence is creating a new class of commercial decisions around an old corporate asset. Information. The New York Times’ decision to shut down its application programming interfaces (APIs) to guard its content from unauthorized use illustrates …",
+      "url": "https://biztoc.com/x/8a3ed0d80e562868",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-10T01:34:13Z",
+      "content": "Artificial intelligence is creating a new class of commercial decisions around an old corporate asset. Information. The New York Times decision to shut down its application programming interfaces (AP… [+135 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nixieterminal.com"
+      },
+      "author": "JeppyG",
+      "title": "Show HN: I built a trading terminal style FIRE simulation suite",
+      "description": "Hey HN! This one is for all of you FIRE folks out there (and financial independence enthusiasts in general). If you're like me and obsessed with FIRE calculators and running Monte Carlo simulations, you probably realized that the offerings out there are subpa…",
+      "url": "https://nixieterminal.com/",
+      "urlToImage": "https://nixieterminal.com/og-image.png",
+      "publishedAt": "2026-12-10T01:18:21Z",
+      "content": "This browser is too old for Nixie Terminal.\r\nIt works in Safari 16.4 or later, or Chrome, Edge or Firefox 111 or later (March 2023 or since); on an iPhone or iPad, that is iOS 16.4 or later. Update t… [+47 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Andy",
+      "title": "iOS 27.3 下週發佈　新增 Safari 垂直分頁與全新健康應用",
+      "description": "<!-- wp:paragraph -->\nApple 預計於下週正式推出 iOS 27.3，這是迄今為止對 iOS 27 系列最大的一次更新。該版本引入了數項早前在九月宣佈的新功能，旨在從多方面提升 iPhone 用戶的使用體驗。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\nSafari 新增垂直分頁與自適應深色模式\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\niOS 27.3 為 Safari 瀏覽器帶來了垂直分頁佈局選項…",
+      "url": "https://www.newmobilelife.com/2026/12/10/ios-27-3-new-features-release/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/11/iOS27-Safari-main01-1024x576.jpg",
+      "publishedAt": "2026-12-10T00:32:39Z",
+      "content": "<!-- wp:paragraph -->\nApple 預計於下週正式推出 iOS 27.3，這是迄今為止對 iOS 27 系列最大的一次更新。該版本引入了數項早前在九月宣佈的新功能，旨在從多方面提升 iPhone 用戶的使用體驗。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\nSafari 新增垂直分頁與自適應深色模式\n<!-- /wp:heading… [+2232 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Portable, Private or Permissioned? How CFOs Should Sort Corporate Data for AI",
+      "description": "Artificial intelligence is creating a new class of commercial decisions around an old corporate asset. Information. The New York Times’ decision to shut down its application programming interfaces (APIs) to guard its content from unauthorized use illustrates …",
+      "url": "https://www.pymnts.com/back-office/cfo/2026/portable-private-or-permissioned-how-cfos-should-sort-corporate-data-for-ai/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/CFO-AI-data-training-1.jpeg",
+      "publishedAt": "2026-12-10T00:21:54Z",
+      "content": "Artificial intelligence is creating a new class of commercial decisions around an old corporate asset. Information.The New York Times decision to shut down its application programming interfaces (API… [+5509 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "iOS 27.3 Launches Next Week: Here's What's New",
+      "description": "Your iPhone is about to get better in several ways, with Apple set to release iOS 27.3 in just about a week. iOS 27.3 is the biggest update to iOS 27 we've had to date, adding several new features initially announced in September.\n\n\n\n\n\nVertical Tabs for Safar…",
+      "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/",
+      "urlToImage": "https://images.macrumors.com/t/O0tABsSiV9O9Gqa94vDpQLADnCU=/1600x0/article-new/2026/10/iOS-27.3-Feature.jpg",
+      "publishedAt": "2026-12-10T00:21:41Z",
+      "content": "Your iPhone is about to get better in several ways, with Apple set to release iOS 27.3 in just about a week. iOS 27.3 is the biggest update to iOS 27 we've had to date, adding several new features in… [+4767 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "pgAdmin Development Team",
+      "title": "pgAdmin 4 v9.20 Released",
+      "description": "The pgAdmin Development Team is pleased to announce the release of pgAdmin 4 version 9.20. This release of pgAdmin 4 includes 129 bug fixes and new features, including fixes for 14 security vulnerabilities (CVE-2026-145782 through CVE-2026-145795). For more d…",
+      "url": "https://www.postgresql.org/about/news/pgadmin-4-v920-released-3481/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "The pgAdmin Development Team is pleased to announce the release of pgAdmin 4 version 9.20. This release of pgAdmin 4 includes 129 bug fixes and new features, including fixes for 14 security vulnerabi… [+4856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Freexian.com"
+      },
+      "author": "Stefano Rivera",
+      "title": "Freexian Collaborators: Debian Contributions: security-tracker and distro-tracker improvements, rebootstrap progress and more! (by Stefano Rivera)",
+      "description": "Debian Contributions: 2026-11\nContributing to Debian is part of\nFreexian’s mission.\nThis article covers the latest achievements of Freexian and their collaborators.\nAll of this is made possible by organizations subscribing to our\nLong Term Support contracts a…",
+      "url": "https://www.freexian.com/blog/debian-contributions-11-2026/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "Contributing to Debian is part of\r\nFreexians mission.\r\nThis article covers the latest achievements of Freexian and their collaborators.\r\nAll of this is made possible by organizations subscribing to o… [+7230 chars]"
+    }
+  ]
+}

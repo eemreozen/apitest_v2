@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 20,
+  "articles": [
+    {
+      "id": "676c2977b67d89c2f0198e5a1c105e05",
+      "title": "Mercado Bitcoin Reopens More Trading Services After $49M Hack",
+      "description": "Brazilian crypto exchange Mercado Bitcoin has restarted API trading after a security incident last month, gradually bringing more assets back to customers",
+      "content": "Brazilian crypto exchange Mercado Bitcoin has restarted API trading after a security incident last month, gradually bringing more assets back to customers as it works through post-hack recovery steps. In an update issued Monday, the company said it h... [5247 chars]",
+      "url": "https://www.cryptobreaking.com/mercado-bitcoin-reopens-more-trading/",
+      "image": "https://www.cryptobreaking.com/wp-content/uploads/2026/12/Mercado-Bitcoin-Reopens-More-Trading-Services-After-49M-Hack.jpg",
+      "publishedAt": "2026-11-30T23:55:04Z",
+      "lang": "en",
+      "source": {
+        "id": "03f4f74aaa0a44ccbb846a1630123293",
+        "name": "Crypto Breaking News",
+        "url": "https://www.cryptobreaking.com",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "da0152d571390b919bc55e5e8f32064d",
+      "title": "Bloom Agency Sets New Digital Growth Benchmarks with Advanced SEO, Web Development and Shopify Solutions",
+      "description": "Mumbai, Maharashtra: With the adoption of digital transformation by organizations increasing day by day, the importance of having a strong online presence has grown immensely. To cater to the evolving nature of the business scenario, Bloom Agency aims to strengthen their offerings in the field of digital services by providing comprehensive solutions in search engine […]",
+      "content": "Mumbai, Maharashtra: With the adoption of digital transformation by organizations increasing day by day, the importance of having a strong online presence has grown immensely. To cater to the evolving nature of the business scenario, Bloom Agency aim... [5312 chars]",
+      "url": "https://techbullion.com/bloom-agency-sets-new-digital-growth-benchmarks-with-advanced-seo-web-development-and-shopify-solutions/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/11/images-33.webp",
+      "publishedAt": "2026-11-30T20:35:26Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "8ed3496ea20cf26042a4b07dbc2ac3ac",
+      "title": "Firmable launches data API for developers and AI agents",
+      "description": "One free API key unlocks Firmable's company and people data, Tech Intelligence, AI adoption rating, and decision engine for code and agents. No seats, no sales call, and the evidence behind every answer.",
+      "content": "One free API key unlocks Firmable's company and people data, Tech Intelligence, AI adoption rating, and decision engine for code and agents. No seats, no sales call, and the evidence behind every answer.\nSAN FRANCISCO and MELBOURNE, Australia, Dec. 1... [6328 chars]",
+      "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/pr-newswire/firmable-launches-data-api-for-developers-and-ai-agents/2480449",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/01/1330443.jpg",
+      "publishedAt": "2026-11-30T18:28:04Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "15833212f30232e498a1b8d18c6680ac",
+      "title": "Scrape.ly Launches a Web Scraping Platform With 779 Ready-Made Scrapers, Pay-per-Result Pricing and an MCP Server for AI Agents",
+      "description": "Teams collect public business, product, review and social media data without code, or run the same scrapers from the API, workflow tools or AI assistants.",
+      "content": "Ermatingen, Switzerland–(Newsfile Corp. – November 30, 2026) – Scrape.ly, a web scraping and data extraction platform, today launched its platform for businesses that need public web data in minutes instead of weeks. Its Store lists 779 ready-made sc... [4649 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/scrape-ly-launches-a-web-scraping-platform-with-779-ready-made-scrapers-pay-per-result-pricing-and-an-mcp-server-for-ai-agents/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-11-30T17:29:15Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "828f29e97c951bc2fc7ecf190dda40b8",
+      "title": "Scrape.ly Launches a Web Scraping Platform With 779 Ready-Made Scrapers, Pay-per-Result Pricing and an MCP Server for AI Agents",
+      "description": "Teams collect public business, product, review and social media data without code, or run the same scrapers from the API, workflow tools or AI assistants.",
+      "content": "Ermatingen, Switzerland–(Newsfile Corp. – November 30, 2026) – Scrape.ly, a web scraping and data extraction platform, today launched its platform for businesses that need public web data in minutes instead of weeks. Its Store lists 779 ready-made sc... [4649 chars]",
+      "url": "https://www.nugget.ca/press-releases/newsfile/scrape-ly-launches-a-web-scraping-platform-with-779-ready-made-scrapers-pay-per-result-pricing-and-an-mcp-server-for-ai-agents/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-11-30T17:28:57Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "27112a163614206f128e81abaa5c8bf3",
+      "title": "Scrape.ly Launches a Web Scraping Platform With 779 Ready-Made Scrapers, Pay-per-Result Pricing and an MCP Server for AI Agents",
+      "description": "Teams collect public business, product, review and social media data without code, or run the same scrapers from the API, workflow tools or AI assistants.",
+      "content": "Ermatingen, Switzerland–(Newsfile Corp. – November 30, 2026) – Scrape.ly, a web scraping and data extraction platform, today launched its platform for businesses that need public web data in minutes instead of weeks. Its Store lists 779 ready-made sc... [4649 chars]",
+      "url": "https://lfpress.com/press-releases/newsfile/scrape-ly-launches-a-web-scraping-platform-with-779-ready-made-scrapers-pay-per-result-pricing-and-an-mcp-server-for-ai-agents/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-11-30T17:28:44Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "3e184805bb7c96c42c16c5d5ad0d52e6",
+      "title": "Scrape.ly Launches a Web Scraping Platform With 779 Ready-Made Scrapers, Pay-per-Result Pricing and an MCP Server for AI Agents",
+      "description": "Teams collect public business, product, review and social media data without code, or run the same scrapers from the API, workflow tools or AI assistants.",
+      "content": "Ermatingen, Switzerland–(Newsfile Corp. – November 30, 2026) – Scrape.ly, a web scraping and data extraction platform, today launched its platform for businesses that need public web data in minutes instead of weeks. Its Store lists 779 ready-made sc... [4649 chars]",
+      "url": "https://www.thewhig.com/press-releases/newsfile/scrape-ly-launches-a-web-scraping-platform-with-779-ready-made-scrapers-pay-per-result-pricing-and-an-mcp-server-for-ai-agents/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-11-30T17:28:35Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "47872e722824eb25a2425c5772d3a6ad",
+      "title": "Aries, Taurus, Gemini Horoscope Today, December 1, 2026: Career, Money, Love and Health Predictions",
+      "description": "Tuesday's astrological configuration spotlights creative leadership, domestic stability, and brisk communication as the Moon transits through Leo alongside Jupiter. Harmonizing with direct Mercury and Venus alongside. Aries commands a 5th house spotlight on turning creative sparks into bold projects; Taurus focuses on a 4th house push toward home security, property matters, and backend stability; and Gemini enjoys a 3rd house boost in persuasive writing, short travels, and lively negotiations.",
+      "content": "Synopsis\nTuesday's astrological configuration spotlights creative leadership, domestic stability, and brisk communication as the Moon transits through Leo alongside Jupiter. Harmonizing with direct Mercury and Venus alongside. Aries commands a 5th ho... [3599 chars]",
+      "url": "https://economictimes.indiatimes.com/astrology/horoscope/aries-taurus-gemini-horoscope-today-december-1-2026-career-money-love-and-health-predictions/articleshow/136291113.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-103,resizemode-75,msid-136291113/astrology/horoscope/aries-taurus-gemini-horoscope-today-december-1-2026-career-money-love-and-health-predictions.jpg",
+      "publishedAt": "2026-11-30T14:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "af35574c3e25bb398882040ee67f1955",
+      "title": "In the works: Bulk drug scheme with ‘higher’ incentives",
+      "description": "The government plans to launch a new, flexible scheme to boost domestic manufacturing of bulk drugs and APIs, aiming to reduce import dependence on China, encourage investments, and expand production capacity.",
+      "content": "The move follows the existing production-linked incentive (PLI) scheme for the API sector witnessing low incentive payouts and facing implementation hurdles, a senior official told FE.\nThe official said that the new scheme will be made more flexible ... [2984 chars]",
+      "url": "https://www.financialexpress.com/business/healthcare-new-bulk-drug-incentive-scheme-with-higher-payouts-in-the-works-4397538/",
+      "image": "https://images.financialexpressdigital.com/2026/11/drug.jpg",
+      "publishedAt": "2026-11-30T13:09:21Z",
+      "lang": "en",
+      "source": {
+        "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+        "name": "The Financial Express",
+        "url": "https://www.financialexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "fbc771dd2bee31135629ecda17f6c144",
+      "title": "WALL-API-1.0 Powers Hands-On Robotics Development as X Square Robot Wraps Up Shenzhen Hackathon",
+      "description": "SHENZHEN, China, Nov. 30, 2026 /PRNewswire/ -- X Square Robot concluded the Shenzhen edition of its second BRIGHT Global Embodied Agent Hackathon and Developer Ecosystem Conference on November 29, bringing together developers, researchers and industry representatives to explore how embodied AI foundation models can support real-world robotics applications.",
+      "content": "SHENZHEN, China, Nov. 30, 2026 /PRNewswire/ -- X Square Robot concluded the Shenzhen edition of its second BRIGHT Global Embodied Agent Hackathon and Developer Ecosystem Conference on November 29, bringing together developers, researchers and industr... [5095 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/wall-api-10-powers-hands-on-robotics-development-as-x-square-robot-wraps-up-shenzhen-hackathon/2480067",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329810.jpg",
+      "publishedAt": "2026-11-30T12:46:42Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

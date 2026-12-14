@@ -1,0 +1,90 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 5,
+  "articles": [
+    {
+      "id": "7f234f192efa3e277249bcc48cb06ef7",
+      "title": "Syschem enters sterile API segment with nine-product portfolio via loan licence",
+      "description": "Syschem India entered the Sterile API segment via a loan licence arrangement at Derabassi, Punjab, with M/s. Virat Lifescience. Nine-product portfolio includes Amoxicillin Sodium, Meropenem, Piperacillin and Tazobactam (8:1), and six other sterile APIs. Production expected to commence within 30 days; products scheduled for launch on December 11, 2026. Launch is projected to contribute an estimated 9% to 10% increase in the company's bottom line. Press release published on December 12, 2026, in English, Hindi, and Punjabi newspapers.",
+      "content": "Syschem (India) Limited has entered the Sterile Active Pharmaceutical Ingredients (API) segment through a loan licence arrangement at Derabassi, Punjab, with production of its nine-product portfolio expected to commence within the next 30 days.\nThe c... [8643 chars]",
+      "url": "https://scanx.trade/stock-market-news/companies/syschem-approves-launch-nine-sterile-products-virat-lifescience/58180692",
+      "image": "https://news-images.dhan.co/syschem-approves-launch-nine-sterile-products-virat-lifescience.jpg",
+      "publishedAt": "2026-12-12T09:54:10Z",
+      "lang": "en",
+      "source": {
+        "id": "f746366686e467440a63dd26dbb72053",
+        "name": "scanx.trade",
+        "url": "https://scanx.trade",
+        "country": "in"
+      }
+    },
+    {
+      "id": "38a97e41b7b381a38351825b6f03adbe",
+      "title": "AI agents will consume 1,000x more tokens than humans: Musk",
+      "description": "Elon Musk highlighted a report predicting AI agents will soon consume significantly more tokens than humans, with agentic API keys already using 8.3 times more than human keys.",
+      "content": "The report revealed that API keys classified as agentic consumed a staggering 203 trillion tokens in the week of November 23.\nThis is 10 times higher than the 24.4 trillion tokens consumed by human keys and 23.1 trillion for mixed use.\nThe data also ... [942 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/ai-agents-could-consume-1-000x-more-tokens-than-humans-elon-musk/story",
+      "image": "https://i.cdn.newsbytesapp.com/images/l271_42321797051159.jpg",
+      "publishedAt": "2026-12-12T06:25:19Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "3651d8f6e2643626c7257a613de57079",
+      "title": "5 workers dead after gas leak at Maharashtra chemical manufacturing unit",
+      "description": "The accident occurred at Harman Finochem Limited, a company that manufactures active pharmaceutical ingredients (APIs) and other chemical products used in the pharmaceutical industry",
+      "content": "Five workers were killed and some others injured after a suspected nitric acid gas leak at a chemical manufacturing unit in Maharashtra's Chhatrapati Sambhajinagar on Saturday, police said.\nThe accident occurred at Harman Finochem Limited, a company ... [802 chars]",
+      "url": "https://www.business-standard.com/india-news/5-workers-dead-after-gas-leak-at-maharashtra-chemical-manufacturing-unit-126121200234_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-03/12/thumb/fitandfill/1200X628/1773337254-1942.jpg",
+      "publishedAt": "2026-12-12T05:57:27Z",
+      "lang": "en",
+      "source": {
+        "id": "44d394a4e765f82b49b452e4302a72b0",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7988208d824820b975ab4e60fc1ac567",
+      "title": "Gas leak kills five workers in Chhatrapati Sambhajinagar chemical plant",
+      "description": "The accident occurred at Harman Finochem Limited, a company that manufactures active pharmaceutical ingredients (APIs) and other chemical products used in the p",
+      "content": "MUMBAI: Five workers were killed and several others seriously injured after a suspected nitric acid gas leak at a chemical manufacturing unit in Chikalthana MIDC, Chhatrapati Sambhajinagar.\nThe accident occurred at Harman Finochem Limited, a company ... [1783 chars]",
+      "url": "https://www.newindianexpress.com/states/maharashtra/2026/Dec/12/gas-leak-kills-five-workers-in-chhatrapati-sambhajinagar-chemical-plant",
+      "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-12%2Fudkdydwd%2FGas-pipeline-Freepik.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-12T05:01:18Z",
+      "lang": "en",
+      "source": {
+        "id": "448094ed3f9461bb87a99a218cdaecfe",
+        "name": "The New Indian Express",
+        "url": "https://www.newindianexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "52bffc7d94fc678d8c1cdd8f9a8e91bb",
+      "title": "AI agents to use 1,000 times more tokens than humans soon: Elon Musk",
+      "description": "Musk was reacting to a post with figures from OpenRouter, the model routing platform, drawn from its State of AI 2026 report published on December 8. In the week of November 23, API keys classified as agentic consumed 203 trillion tokens, against 24.4 trillion for human keys and 23.1 trillion for mixed use, or 8.3 times human usage.",
+      "content": "Synopsis\nMusk was reacting to a post with figures from OpenRouter, the model routing platform, drawn from its State of AI 2026 report published on December 8. In the week of November 23, API keys classified as agentic consumed 203 trillion tokens, ag... [1636 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/technology/ai-agents-to-use-1000-times-more-tokens-than-humans-soon-elon-musk/articleshow/136671420.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-50108,resizemode-75,msid-136671420/tech/technology/ai-agents-to-use-1000-times-more-tokens-than-humans-soon-elon-musk.jpg",
+      "publishedAt": "2026-12-12T03:17:44Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

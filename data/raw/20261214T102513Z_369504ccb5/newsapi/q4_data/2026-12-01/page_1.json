@@ -1,0 +1,1293 @@
+{
+  "status": "ok",
+  "totalResults": 112,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [0754d5c]: [6.1.x] Fixed #37411 -- Added compatibility for oracledb 26.0.0+. ...",
+      "description": "[6.1.x] Fixed #37411 -- Added compatibility for oracledb 26.0.0+.\n\n\nInstead of calling setinputsizes() and passing a large string, which no longer works\non oracledb 26, create a temporary LOB just for spatial parameters that call the\nPL/SQL function SDO_GEOME…",
+      "url": "https://github.com/django/django/commit/0754d5cfd4f2c11e0ba3db315494e46374068930",
+      "urlToImage": "https://opengraph.githubassets.com/805c9498543a1bc6b5fb9399f501746f48e112a7b90a5d906e9cf15b456d5a1b/django/django/commit/0754d5cfd4f2c11e0ba3db315494e46374068930",
+      "publishedAt": "2026-12-01T23:42:30Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\n[6.1.x] Fixed #37411 -- Added compatibility for oracledb 26.0.0+.\r\nInstead of calling setinputsizes() and passing a large… [+484 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [ff838be9]: Fixed #37411 -- Added compatibility for oracledb 26.0.0+. Instead of ...",
+      "description": "Fixed #37411 -- Added compatibility for oracledb 26.0.0+.\n\n\nInstead of calling setinputsizes() and passing a large string, which no longer works\non oracledb 26, create a temporary LOB just for spatial parameters that call the\nPL/SQL function SDO_GEOMETRY.\n\n\nU…",
+      "url": "https://github.com/django/django/commit/ff838be9c38ca57a776b91c236084fac180c56d3",
+      "urlToImage": "https://opengraph.githubassets.com/584da16b4f294ee9c8145c81cd3abf7b5af01040483f153e02982cc69c6ffd72/django/django/commit/ff838be9c38ca57a776b91c236084fac180c56d3",
+      "publishedAt": "2026-12-01T23:41:44Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\nFixed #37411 -- Added compatibility for oracledb 26.0.0+.\r\nInstead of calling setinputsizes() and passing a large string,… [+444 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era",
+      "description": "WEKA Named Among the Initial Storage Partners for the New NVIDIA Reference Architecture for Data Processing, Bringing AI-Ready Analytics to Existing Enterprise Data Environments\nWASHINGTON and CAMPBELL, Calif., Dec. 2, 2026 /PRNewswire/ -- from NVIDIA GTC DC …",
+      "url": "https://biztoc.com/x/9b17cccc7328c2e7",
+      "urlToImage": "https://cdn.biztoc.com/9b17cccc7328c2e7_s.webp",
+      "publishedAt": "2026-12-01T22:41:50Z",
+      "content": "WEKA Named Among the Initial Storage Partners for the New NVIDIA Reference Architecture for Data Processing, Bringing AI-Ready Analytics to Existing Enterprise Data EnvironmentsWASHINGTON and CAMPBEL… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "Jedd Fisch drops to bottom portion of highest-paid Big Ten coaches",
+      "description": "Jedd Fisch dropped a few spots among the Big Ten's highest-paid coaches in USA TODAY's annual head coach salary database.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a9a6fb68-b3b7-4f47-8909-79563ef38608",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T22:01:29Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "MongoDB Earnings Beat Estimates But Stock Falls Late",
+      "description": "MongoDB stock slipped despite the database software company reporting fiscal second quarter results ahead of estimates. \nThe post MongoDB Earnings Beat Estimates But Stock Falls Late appeared first on Investor's Business Daily.",
+      "url": "https://biztoc.com/x/cc5ac0042755ca5d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T21:36:48Z",
+      "content": "MongoDB stock slipped despite the database software company reporting fiscal second quarter results ahead of estimates. The post MongoDB Earnings Beat Estimates But Stock Falls Late appeared first on… [+86 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Heroku.com"
+      },
+      "author": "Justin Downing",
+      "title": "Introducing Managed Logical Replication Support for Heroku Postgres Advanced",
+      "description": "Logical replication is now available for all Heroku Postgres Advanced databases. You can use it to send ongoing row changes from a publisher database to a subscriber database, or to receive changes from an external Postgres database. This is one of the most r…",
+      "url": "https://www.heroku.com/blog/managed-logical-replication-support-for-postgres-advanced/",
+      "urlToImage": "https://www.heroku.com/wp-content/uploads/2026/11/BLOG_Managed-Logical-Replication-Support.png",
+      "publishedAt": "2026-12-01T21:27:00Z",
+      "content": "Logical replication is now available for all Heroku Postgres Advanced databases. You can use it to send ongoing row changes from a publisher database to a subscriber database, or to receive changes f… [+4739 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Avazbek22",
+      "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
+      "description": "Hi HN, I'm the author. DevProjex is a local MCP server (plus a desktop app, a terminal UI and a CLI on the same engine) that gives coding agents such as Claude Code, Codex and Cursor a cheaper way to read a codebase.The idea: packing a whole repository into o…",
+      "url": "https://github.com/Avazbek22/DevProjex",
+      "urlToImage": "https://repository-images.githubusercontent.com/1011344357/8f880d69-4a86-47e4-bbbb-152d86fe6767",
+      "publishedAt": "2026-12-01T21:06:09Z",
+      "content": "Smart codebase context for Claude Code, Codex, and Cursor over MCP.\r\nA Repomix alternative with up to 40% fewer context tokens for AI agents.\r\n<table><tr><th></th><th>DevProjex</th><th>Repomix</th><t… [+24591 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "miniBB 3.7.2 `movedMsgs` SQL Injection Vulnerability",
+      "description": "Posted by Khashayar Fereidani on Dec 01# miniBB 3.7.2 `movedMsgs` SQL Injection Vulnerability\n\n**Author:** Khashayar Fereidani\n**Disclosure Date:** 2026-11-20\n**Advisory:** https://fereidani.com/minibb-372-movedmsgs-sql-injection-vulnerability\n**Contact:** ht…",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/10",
+      "urlToImage": "https://seclists.org/images/fulldisclosure-img.png",
+      "publishedAt": "2026-12-01T21:02:31Z",
+      "content": "From: Khashayar Fereidani &lt;info () fereidani com&gt;Date: Fri, 20 Nov 2026 13:23:40 +0000\r\n# miniBB 3.7.2 `movedMsgs` SQL Injection Vulnerability\r\n**Author:** Khashayar Fereidani\r\n**Disclosure Dat… [+2702 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "miniBB 3.7.2 `X-Forwarded-For` SQL InjectionVulnerability(CRITICAL)",
+      "description": "Posted by Khashayar Fereidani on Dec 01# miniBB 3.7.2 `X-Forwarded-For` SQL Injection Vulnerability(CRITICAL)\n\n**Author:** Khashayar Fereidani\n**Disclosure Date:** 2026-11-20\n**Advisory:** https://fereidani.com/minibb-372-x-forwarded-for-sql-injection-vulnera…",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/8",
+      "urlToImage": "https://seclists.org/images/fulldisclosure-img.png",
+      "publishedAt": "2026-12-01T21:02:28Z",
+      "content": "From: Khashayar Fereidani &lt;info () fereidani com&gt;Date: Fri, 20 Nov 2026 13:22:20 +0000\r\n# miniBB 3.7.2 `X-Forwarded-For` SQL Injection Vulnerability(CRITICAL)\r\n**Author:** Khashayar Fereidani\r\n… [+3333 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "miniBB 3.7.2 `banip[]` SQL Injection Vulnerability",
+      "description": "Posted by Khashayar Fereidani on Dec 01# miniBB 3.7.2 `banip[]` SQL Injection Vulnerability\n\n**Author:** Khashayar Fereidani\n**Disclosure Date:** 2026-11-20\n**Advisory:** https://fereidani.com/minibb-372-banip-sql-injection-vulnerability\n**Contact:** https://…",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/5",
+      "urlToImage": "https://seclists.org/images/fulldisclosure-img.png",
+      "publishedAt": "2026-12-01T21:02:23Z",
+      "content": "From: Khashayar Fereidani &lt;info () fereidani com&gt;Date: Fri, 20 Nov 2026 13:19:58 +0000\r\n# miniBB 3.7.2 `banip[]` SQL Injection Vulnerability\r\n**Author:** Khashayar Fereidani\r\n**Disclosure Date:… [+2707 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "miniBB 3.7.2 `poster_ip` Stored Cross-Site ScriptingVulnerability",
+      "description": "Posted by Khashayar Fereidani on Dec 01# miniBB 3.7.2 `poster_ip` Stored Cross-Site Scripting Vulnerability\n\n**Author:** Khashayar Fereidani\n**Disclosure Date:** 2026-11-20\n**Advisory:** https://fereidani.com/minibb-372-posterip-stored-cross-site-scripting-vu…",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/4",
+      "urlToImage": "https://seclists.org/images/fulldisclosure-img.png",
+      "publishedAt": "2026-12-01T21:02:22Z",
+      "content": "From: Khashayar Fereidani &lt;info () fereidani com&gt;Date: Fri, 20 Nov 2026 13:19:28 +0000\r\n# miniBB 3.7.2 `poster_ip` Stored Cross-Site Scripting Vulnerability\r\n**Author:** Khashayar Fereidani\r\n**… [+3308 chars]"
+    },
+    {
+      "source": {
+        "id": "usa-today",
+        "name": "USA Today"
+      },
+      "author": "Brian Stultz, Duke Wire",
+      "title": "ACC football head coach salary database: What does your coach make?",
+      "description": "A look at the highest and lowest paid ACC head football coaches for the 2026 season.",
+      "url": "https://dukewire.usatoday.com/story/sports/college/duke/football/2026/12/01/acc-football-head-coach-salary-database-2026/93037816007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/37496293d7112701edbaec2399ac1974f88e640be4cf0a8143aac144037bac31/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fduke_wire_articles_169%2F87ca7f7789001658e850512c65c2c86d.jpg",
+      "publishedAt": "2026-12-01T20:39:12Z",
+      "content": "Being a head coach at a Power 4 school takes a lot of patience, work and dedication. It also pays a lot of money, and even if you are fired, the payout can sometimes set you up financially for life.\r… [+2283 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Faced with AI agent quack-up, AWS embraces Duck",
+      "description": "Cloud biz picks DuckDB as its universal analytics SQL engine",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186928427",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T20:32:06Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Laravel.com"
+      },
+      "author": "Andrew Culver",
+      "title": "A tale of two communities: Ruby on Rails on Laravel Cloud",
+      "description": "Laravel Cloud now hosts Ruby on Rails apps, with automatic setup, autoscaling, scale to zero, managed databases, and deploys from your agent.",
+      "url": "https://laravel.com/blog/ruby-on-rails-on-laravel-cloud",
+      "urlToImage": "https://fls-9f826fcc-b2ad-40d8-813f-9cf7dac049fa.laravel.cloud/cms/posts/og-images/laravel-blog-ruby-on-rails-on-laravel-cloud.jpg",
+      "publishedAt": "2026-12-01T20:00:19Z",
+      "content": "You may have heard the story of how Ruby on Rails inspired the creation of the Laravel framework. Well, as a long-time Rails developer, please allow me to say that Laravel has also, in turn, inspired… [+7844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": null,
+      "title": "CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw",
+      "description": "Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST \nDescription: \npostgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. \nWe id…",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-205-aws/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T19:45:30Z",
+      "content": "Bulletin ID: 2026-205-AWSScope: AWSContent Type: Important (requires attention)Publication Date: 12/01/2026 11:30 AM PST\r\nDescription:\r\npostgresql-logfdw (log_fdw) is an open source PostgreSQL foreig… [+1219 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "High salaries don't mean success for Big 12 football coaches",
+      "description": "USA Today has released its annual football coaching salary database. ASU's Kenny Dillingham is near the top.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_bd99255d-a0fa-45df-bce1-53b2ea493794",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T19:34:24Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "Where Texas Tech football's Joey McGuire ranks among Big 12 coaches salaries",
+      "description": "The USA TODAY Sports annual coaches salary database has released. Where does Texas Tech football's Joey McGuire rank in the Big 12 and nationally?",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_35c6d279-6785-4072-b85a-3a8d4077d616",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T19:30:43Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bbpress.org"
+      },
+      "author": "John James Jacoby",
+      "title": "bbPress: bbPress 2.6.23 is out!",
+      "description": "bbPress 2.6.23 was released on December 1, 2026. It is a security and maintenance release. Everyone running bbPress should update. \n\n\n\nThis release strengthens forum visibility and inherited password checks across public listings, feeds, redirects, widgets, a…",
+      "url": "https://bbpress.org/blog/2026/12/bbpress-2-6-23-is-out/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T19:22:50Z",
+      "content": "bbPress 2.6.23 was released on December 1, 2026. It is a security and maintenance release. Everyone running bbPress should update. \r\nThis release strengthens forum visibility and inherited password c… [+1106 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Coffee Break: Schumer Fends Off Van Hollen, Establishment Dems Maintain Control",
+      "description": "Why have I been blocked?\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word…",
+      "url": "https://biztoc.com/x/82105cf7378991db",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T19:19:43Z",
+      "content": "Why have I been blocked?This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that c… [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Central"
+      },
+      "author": "nickodiaz@sbcglobal.net (Nickolas Diaz) , Nickolas Diaz",
+      "title": "Galaxy Fit 4's rumored certification has us thinking battery life and launch",
+      "description": "Additional Galaxy Fit 4 rumors surface following its alleged appearance in a key overseas specifications database.",
+      "url": "https://www.androidcentral.com/wearables/galaxy-fit-4s-rumored-certification-has-us-thinking-battery-life-and-launch",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/qFvLnvc62YGcmZpw3uwAed-2048-80.jpg",
+      "publishedAt": "2026-12-01T18:28:05Z",
+      "content": ":first-child]:mt-0 [&amp;&gt;:last-child]:mb-0 [&amp;_p]:m-0 [&amp;_p]:text-sm [&amp;_p]:mb-6 [&amp;_ul]:m-0 [&amp;_ul]:mb-6 [&amp;_ul]:list-outside [&amp;_ul]:list-disc [&amp;_ul]:ps-4 [&amp;_ol]:m-… [+2832 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Clarion Ledger"
+      },
+      "author": "Sam Hutchens, Mississippi Clarion Ledger",
+      "title": "Where Mississippi State football's Jeff Lebby ranks in SEC coach salaries",
+      "description": "Mississippi State's Jeff Lebby ranks in the bottom half of the SEC coaches in annual salary. Here's the 2026 USA TODAY coach salary database.",
+      "url": "https://www.clarionledger.com/story/sports/college/mississippi-state/2026/12/01/jeff-lebby-contract-ranking-mississippi-state-football-coach-sec/93033357007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d43a8f5cab6244f403cef877eb7cdf5192e73c1eb280d0d122daa2acea737e9d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-clarion-ledger%2F34e33c5231ba656965740939657a8a1a.jpg",
+      "publishedAt": "2026-12-01T18:26:40Z",
+      "content": "Mississippi State football's Jeff Lebby ranks near the bottom of the SEC coaches in salary this season, according to the annual database produced by USA TODAY Dec. 1.\r\nUSA TODAY obtained head coachin… [+2415 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Michael Caine, RIP",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/a4cad43f876f960d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T18:18:57Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+154 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": "Hiral Jasani",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "description": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications, databases…",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "urlToImage": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/data-processing.webp",
+      "publishedAt": "2026-12-01T18:16:10Z",
+      "content": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications, databases, and data lakehouses powers both capab… [+9210 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daily Advertiser"
+      },
+      "author": "Cory Diaz, Lafayette Daily Advertiser",
+      "title": "Where LSU football's Lane Kiffin ranks in SEC coaching salary",
+      "description": "Here's where LSU football head coach Lane Kiffin ranks among SEC coaches in salary, according to the USA TODAY's database.",
+      "url": "https://www.theadvertiser.com/story/sports/college/lsu/2026/12/01/lane-kiffin-salary-lsu-football-pay-contract-2026-sec-rank/93033359007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/ab020205d4cda61166419a3e8a0323a8322ef7aff84114bc48ab3ce2df463150/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-daily-advertiser%2F583b28e3173528b661897574c722243e.jpg",
+      "publishedAt": "2026-12-01T18:06:54Z",
+      "content": "BATON ROUGE Lane Kiffin has officially been on the books for LSU right at a full year now as he was officially hired as LSU football's head coach last Nov. 30.\r\nThe school and Kiffin agreed to a seve… [+2428 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Alex Block, Henry Weller, Prakul Agarwal",
+      "title": "MongoDB Atlas Embedding and Reranking Is Now Available on AWS",
+      "description": "If your applications run on Amazon Web Services (AWS), your AI retrieval stack can now run there too. Voyage AI by MongoDB models are now available on AWS in public preview through the Embedding and Reranking API Service on MongoDB Atlas and Automated Embeddi…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-embedding-reranking-now-available-on-aws",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/blt9cd8cbdfb57889ec/6b0db3aada47c440d9be0743/Atlas_Embedding_and_Reranking_on_AWS_Blog_Meta.png",
+      "publishedAt": "2026-12-01T18:05:41Z",
+      "content": "If your applications run on Amazon Web Services (AWS), your AI retrieval stack can now run there too. \r\nVoyage AI by MongoDB models are now available on AWS in public preview through the Embedding an… [+2255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Thomas Claburn",
+      "title": "Faced with AI agent quack-up, AWS embraces Duck",
+      "description": "Cloud biz picks DuckDB as its universal analytics SQL engine",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+      "urlToImage": "https://image.theregister.com/5313749.webp?width=1200",
+      "publishedAt": "2026-12-01T18:03:35Z",
+      "content": "AWS is integrating DuckDB into Athena, its serverless, distributed SQL query service, as part of a broader initiative to refit its analytics services for AI agents, which can be more demanding than h… [+3555 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Clarion Ledger"
+      },
+      "author": "Sam Hutchens, Mississippi Clarion Ledger",
+      "title": "Where Ole Miss football's Pete Golding ranks in SEC coach salaries",
+      "description": "Ole Miss' Pete Golding ranks in the bottom half of the SEC coaches in annual salary. Here's the 2026 USA TODAY coach salary database.",
+      "url": "https://www.clarionledger.com/story/sports/college/ole-miss/2026/12/01/pete-golding-contract-ranking-ole-miss-football-coach-sec/93033319007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/f5f71b8a4cd449e1000bdd479c907496b65f188c0cc870d30d49c6dfdd39a8b6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-clarion-ledger%2F892407f80a9b564e4a7ddd2388ea005e.jpg",
+      "publishedAt": "2026-12-01T17:51:55Z",
+      "content": "OXFORD Ole Miss football coach Pete Golding is No. 11 out of 16 SEC coaches in salary this season, according to the annual database produced by USA TODAY Dec. 1.\r\nUSA TODAY obtained head coaching sal… [+2459 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents",
+      "description": "With DDN’s AI data engine and Starburst’s data processing capabilities, the architecture connects a high-performance data layer directly to NVIDIA RTX PRO",
+      "url": "https://biztoc.com/x/a20106cb8b85b322",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T17:48:13Z",
+      "content": "With DDNs AI data engine and Starbursts data processing capabilities, the architecture connects a high-performance data layer directly to NVIDIA RTX PRO\r\nThis story appeared on financialpost.com, 202… [+16 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) ASUS Unveils NVIDIA Vera RTX PRO Server with New XA P8N-E2X at NVIDIA GTC 2026",
+      "description": "ASUS today announced the XA P8N-E2X, a groundbreaking new 4U NVIDIA Vera RTX PRO Server, revealed at ASUS booth #527 during NVIDIA GTC Washington, D.C. 2026. Powered by dual NVIDIA Vera CPUs and up to eight NVIDIA RTX PRO 6000 Blackwell Server Edition GPUs, t…",
+      "url": "https://www.techpowerup.com/355382/asus-unveils-nvidia-vera-rtx-pro-server-with-new-xa-p8n-e2x-at-nvidia-gtc-2026",
+      "urlToImage": "https://www.techpowerup.com/img/3Dn6sCxTuoU6Flzv.jpg",
+      "publishedAt": "2026-12-01T17:38:27Z",
+      "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 144.… [+9 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Benthic Golden 8.4.0.849",
+      "description": "Description: Golden is a query tool for Oracle databases. It includes advanced query abilities, data editing, and powerful import and export abilities including support for Excel and Calc spreadsheets. It features close compatibility with SQLPlus scripting co…",
+      "url": "https://post.rlsbb.cc/benthic-golden-8-4-0-849/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:22:20Z",
+      "content": "Description: Golden is a query tool for Oracle databases. It includes advanced query abilities, data editing, and powerful import and export abilities including support for Excel and Calc spreadsheet… [+258 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "DBeaver Ultimate 26.2.0.3",
+      "description": "Description: DBeaver Ultimate a full-featured database management tool with an easy connection process to AWS, Microsoft Azure, and GCP databases via Cloud Explorer. This tool allows to work with different databases located in any region and quickly switch be…",
+      "url": "https://post.rlsbb.cc/dbeaver-ultimate-26-2-0-3/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:21:15Z",
+      "content": "Description: DBeaver Ultimate a full-featured database management tool with an easy connection process to AWS, Microsoft Azure, and GCP databases via Cloud Explorer. This tool allows to work with dif… [+1782 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GeekWire"
+      },
+      "author": "Todd Bishop",
+      "title": "Amazon’s DuckDB bet takes shape as AWS rebuilds Athena data service around the popular database",
+      "description": "AWS unveiled a preview of Amazon Athena powered by DuckDB, the popular open-source database whose creators joined AWS through the DuckLabs acquisition. A new add-on, DuckDB Scales, lets Athena split large queries across many computers. Read More",
+      "url": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/",
+      "urlToImage": "https://cdn.geekwire.com/wp-content/uploads/2026/12/hannes-muehleisen-duckdb.jpg",
+      "publishedAt": "2026-12-01T16:45:05Z",
+      "content": "DuckDB, a free database thats popular with data analysts and increasingly used by AI agents, made its name by doing all its work on a single machine, whether thats a laptop or a powerful server. Duck… [+6588 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gainesville Sun"
+      },
+      "author": "Kevin Brockway, Gainesville Sun",
+      "title": "Florida football coach Jon Sumrall 10th-highest paid in SEC | Exclusive",
+      "description": "Salary, buyout information for Florida football coach Jon Sumrall compared to other SEC coaches, per the USA Today coaches salary database.",
+      "url": "https://www.gainesville.com/story/sports/2026/12/01/why-jon-sumrall-was-a-relative-bargain-for-florda-football-in-first-season/92965803007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/a6afb05f659a88f5e39cfb641be5b9e4c0e345d7335cb12057d5eb5390ed2ff6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-gainesville-sun%2Fa4ae81abe20299444fa631fbfe8d16aa.jpg",
+      "publishedAt": "2026-12-01T16:40:36Z",
+      "content": "The Florida Gators took a chance on another Group of Six coach when they hired Jon Sumrall from Tulane a year ago as their football coach.\r\nIt turns out, Sumrall has paid off for Florida football in … [+3313 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "Where Auburn football's Alex Golesh ranks in SEC coach salary",
+      "description": "Here's where Auburn football's Alex Golesh ranks among SEC head-coaching salaries, according to USA TODAY's annual database.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_10e0baba-9809-49df-9023-778113d3f071",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:38:25Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "AWS doubles down on DuckDB for data analytics",
+      "description": "Amazon Web Services Inc. is making the open-source DuckDB analytical database engine the foundation of its analytics portfolio, beginning with a new version of Amazon Athena and extending to the Amazon EMR big-data platform and Amazon Redshift data warehouse …",
+      "url": "https://siliconangle.com/2026/12/01/aws-doubles-down-on-duckdb-for-data-analytics/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/06/Rubber-ducks.jpg",
+      "publishedAt": "2026-12-01T16:30:53Z",
+      "content": "Amazon Web Services Inc. is making the open-source DuckDB analytical database engine the foundation of its analytics portfolio, beginning with a new version of Amazon Athena and extending to the Amaz… [+4869 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Columbiatribune.com"
+      },
+      "author": "Calum McAndrew, Columbia Daily Tribune",
+      "title": "Where Missouri football’s Eli Drinkwitz ranks in SEC coach salaries",
+      "description": "USA TODAY has released its annual database of FBS head coach salaries. Here’s where Missouri football’s Eli Drinkwitz ranks in the SEC and nationally.",
+      "url": "https://www.columbiatribune.com/story/sports/college/tiger-extra/2026/12/01/missouri-football-eli-drinkwitz-ranking-sec-coach-salaries/93032616007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/63c08e26a95e51522fdebc39074b63f5b2729ca779eea5b9b548fe890a252461/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcolumbia-daily-tribune%2F69ef912210dff7edcb1fd07ab51b6d13.jpg",
+      "publishedAt": "2026-12-01T16:15:03Z",
+      "content": "(Jay Biggerstaff, IMAGN IMAGES via Reuters Connect)\r\nMissouri football head coach Eli Drinkwitz ranked seventh in salary among Southeastern Conference head coaches in 2026, according to USA TODAY's a… [+3342 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stormatics.tech"
+      },
+      "author": "Umair Shahid",
+      "title": "Umair Shahid: How a 40 TB PostgreSQL Cutover Took One Night",
+      "description": "A regulated payments company just moved more than 40 TB of production data onto a new EDB Postgres cluster. The cutover started at 2 AM local time. By morning, the application was back online, and the client’s team confirmed in writing that every post-cutover…",
+      "url": "https://stormatics.tech/blogs/40-tb-postgresql-cutover",
+      "urlToImage": "http://stormatics.tech/wp-content/uploads/2026/12/postgresql-40tb-cutover-timeline.png?wsr",
+      "publishedAt": "2026-12-01T16:06:10Z",
+      "content": "The biggest table sets the date\r\nHere’s an important lesson for the project plan. On a large migration, your cutover date is set by your biggest tables.\r\nThis database had two giants: one table at 8.… [+8366 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.androidauthority.com/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.androidguys.com/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.slashdot.org/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "description": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on… [+1909 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.cultofmac.com/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://store.boingboing.net/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $19",
+      "description": "Expires December 05, 2126 07:59 PST\n\n\n\n\n Buy now and get 83% off\n\n\n\n\n \n \n \n \n Mastering OpenClaw: Build Intelligent AI Agents\r\n\n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nGo From Chatbot User to Agent Builder\r\n\nGet a beginner-friendly course on running OpenClaw, an ope…",
+      "url": "https://deals.geekdad.com/sales/the-complete-2026-ai-agents-automation-masterclass?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/ca1e537b9ed67014809bae74a8a9c052a3cc8653/store/88f6c4bb062de8e9de2a3b8b7099dca1549701334a087a9dc4ed74aa5651/sale_330637_primary_image.jpg",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Eduonix Learning Solutions\r\n82,771 reviews from 1,177,456 students worldwide\r\nEduonix creates and distributes high-quality technology training content. Its team of industry professionals has been tra… [+267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Coloradoan"
+      },
+      "author": "Kevin Lytle, Fort Collins Coloradoan",
+      "title": "Here's where Jim Mora ranks in pay among Pac-12 coaches",
+      "description": "USA TODAY's database of college football coach pay has been released. Here's a look at where Pac-12 coaches rank.",
+      "url": "https://www.coloradoan.com/story/sports/csu/football/2026/12/01/jim-mora-salary-compared-to-pac-12-football-coaches/93031571007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/6260746b67b66c7aae84e904e4e703d60c95e142a1245079a84efbd5441e2360/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-coloradoan%2F9d1c203b8d2401e808869c54f3cc178f.jpg",
+      "publishedAt": "2026-12-01T15:26:02Z",
+      "content": "USA TODAY has released its annual database of salaries of college football coaches.\r\nColorado State football coach Jim Mora, who has been placed on administrative by the university, is the Pac-12's h… [+1120 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The Birth and Death of Currencies Since 1850",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/290a0cf4d6046c5d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T15:15:09Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Liz Nelson",
+      "title": "Introducing MongoDB Atlas Managed MCP for Vercel: Talk to Your Atlas Data Without Leaving Vercel",
+      "description": "Last September, we announced that MongoDB Atlas was available in the Vercel Marketplace as a native integration. Developers could create an Atlas cluster from the Vercel dashboard, with billing through Vercel and the connection string added to their project f…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/introducing-atlas-managed-mcp-vercel-talk-to-your-data-without-leaving-vercel",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltd65431b606658b1a/6b0dae85c5d779464cae241e/Blog_Meta_Image_Template_Brand_Refresh_(1).png",
+      "publishedAt": "2026-12-01T15:00:02Z",
+      "content": "Last September, we announced that \r\nMongoDB Atlas was available in the Vercel Marketplace as a native integration. Developers could create an Atlas cluster from the Vercel dashboard, with billing thr… [+6335 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.androidauthority.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "OpenClaw & Autonomous AI Agent Engineering E-Degree for $14",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Your Own Autonomous AI Employee, Step by Step\r\n\nGet lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and …",
+      "url": "https://deals.geekdad.com/sales/openclaw-autonomous-ai-agent-engineering-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp0.stackassets.com/72d7a080cd30828ba5e6fd4a811ea48d967e367d/store/6f00c17c1498697788214669b6318e444892b964977d53d919c8a72ae7da/sale_330642_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and deploy autonomous AI agents that complete tasks and automate workflows for you. You finish by building you… [+2464 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "The Ultimate ChatGPT Mastery Bundle for $14",
+      "description": "Expires December 16, 2126 07:59 PST\n\n\n\n\n Buy now and get 89% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nDraft Emails, Reports & Research Faster with AI\r\n\nThis $20 bundle gives you 4 lifetime-access courses that teach you to use ChatGPT for real work, …",
+      "url": "https://deals.geekdad.com/sales/the-ultimate-chatgpt-mastery-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/56ea7806917a0ad28b797ebb96f01c344c65985a/store/504ccd2c3c7c83758284fbcd54a9598d101977d35e8eb286a56250ebc06a/sale_330643_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "This $14.99 bundle gives you 4 lifetime-access courses that teach you to use ChatGPT for real work, from writing sharper prompts to building custom GPTs and AI assistants for your business. You also … [+2444 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "The Ultimate ChatGPT Mastery Bundle for $14",
+      "description": "Expires December 16, 2126 07:59 PST\n\n\n\n\n Buy now and get 89% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nDraft Emails, Reports & Research Faster with AI\r\n\nThis $20 bundle gives you 4 lifetime-access courses that teach you to use ChatGPT for real work, …",
+      "url": "https://store.boingboing.net/sales/the-ultimate-chatgpt-mastery-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/56ea7806917a0ad28b797ebb96f01c344c65985a/store/504ccd2c3c7c83758284fbcd54a9598d101977d35e8eb286a56250ebc06a/sale_330643_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "This $14.99 bundle gives you 4 lifetime-access courses that teach you to use ChatGPT for real work, from writing sharper prompts to building custom GPTs and AI assistants for your business. You also … [+2444 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.androidauthority.com/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://store.boingboing.net/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.geekdad.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "OpenClaw & Autonomous AI Agent Engineering E-Degree for $14",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Your Own Autonomous AI Employee, Step by Step\r\n\nGet lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and …",
+      "url": "https://deals.androidguys.com/sales/openclaw-autonomous-ai-agent-engineering-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp0.stackassets.com/72d7a080cd30828ba5e6fd4a811ea48d967e367d/store/6f00c17c1498697788214669b6318e444892b964977d53d919c8a72ae7da/sale_330642_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and deploy autonomous AI agents that complete tasks and automate workflows for you. You finish by building you… [+2464 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "OpenClaw & Autonomous AI Agent Engineering E-Degree for $14",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Your Own Autonomous AI Employee, Step by Step\r\n\nGet lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and …",
+      "url": "https://deals.androidauthority.com/sales/openclaw-autonomous-ai-agent-engineering-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp0.stackassets.com/72d7a080cd30828ba5e6fd4a811ea48d967e367d/store/6f00c17c1498697788214669b6318e444892b964977d53d919c8a72ae7da/sale_330642_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and deploy autonomous AI agents that complete tasks and automate workflows for you. You finish by building you… [+2464 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.androidguys.com/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.slashdot.org/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.geekdad.com/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "All-in-One Coding 6.0 – Ultimate Tech Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Real Web Apps While You Learn to Code\r\n\nGet lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics…",
+      "url": "https://deals.cultofmac.com/sales/all-in-one-coding-6-0-ultimate-tech-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/0108de18ac2a241f4a1f8694a8e039de8e6a6366/store/11b3c37c391a0ebdee2f0e9c68c6369a61bb2fee348e0f7a37625cf45b5d/sale_330640_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 106 coding and tech skills courses that take you from HTML, CSS and PHP basics to building AI agents, Power BI reports and full web applications. Every course is self-paced acr… [+3103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "The Ultimate ChatGPT Mastery Bundle for $14",
+      "description": "Expires December 16, 2126 07:59 PST\n\n\n\n\n Buy now and get 89% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nDraft Emails, Reports & Research Faster with AI\r\n\nThis $20 bundle gives you 4 lifetime-access courses that teach you to use ChatGPT for real work, …",
+      "url": "https://deals.androidguys.com/sales/the-ultimate-chatgpt-mastery-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/56ea7806917a0ad28b797ebb96f01c344c65985a/store/504ccd2c3c7c83758284fbcd54a9598d101977d35e8eb286a56250ebc06a/sale_330643_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "This $14.99 bundle gives you 4 lifetime-access courses that teach you to use ChatGPT for real work, from writing sharper prompts to building custom GPTs and AI assistants for your business. You also … [+2444 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "OpenClaw & Autonomous AI Agent Engineering E-Degree for $14",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Your Own Autonomous AI Employee, Step by Step\r\n\nGet lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and …",
+      "url": "https://deals.cultofmac.com/sales/openclaw-autonomous-ai-agent-engineering-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp0.stackassets.com/72d7a080cd30828ba5e6fd4a811ea48d967e367d/store/6f00c17c1498697788214669b6318e444892b964977d53d919c8a72ae7da/sale_330642_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and deploy autonomous AI agents that complete tasks and automate workflows for you. You finish by building you… [+2464 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MIT Technology Review"
+      },
+      "author": "MIT Technology Review Insights",
+      "title": "Building the next cognitive network",
+      "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workload…",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "urlToImage": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=1200,600",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computingincluding oscillator and thermodynamic systemsa… [+2808 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.androidguys.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.slashdot.org/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.cultofmac.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://store.boingboing.net/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "OpenClaw & Autonomous AI Agent Engineering E-Degree for $14",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Your Own Autonomous AI Employee, Step by Step\r\n\nGet lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and …",
+      "url": "https://store.boingboing.net/sales/openclaw-autonomous-ai-agent-engineering-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp0.stackassets.com/72d7a080cd30828ba5e6fd4a811ea48d967e367d/store/6f00c17c1498697788214669b6318e444892b964977d53d919c8a72ae7da/sale_330642_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and deploy autonomous AI agents that complete tasks and automate workflows for you. You finish by building you… [+2464 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "OpenClaw & Autonomous AI Agent Engineering E-Degree for $14",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild Your Own Autonomous AI Employee, Step by Step\r\n\nGet lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and …",
+      "url": "https://deals.slashdot.org/sales/openclaw-autonomous-ai-agent-engineering-e-degree?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp0.stackassets.com/72d7a080cd30828ba5e6fd4a811ea48d967e367d/store/6f00c17c1498697788214669b6318e444892b964977d53d919c8a72ae7da/sale_330642_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to a 4-module OpenClaw E-Degree that teaches you to build, customize and deploy autonomous AI agents that complete tasks and automate workflows for you. You finish by building you… [+2464 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Athena powered by DuckDB, now available in preview",
+      "description": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets com…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:59:00Z",
+      "content": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athenas serverless, fully managed query service. Queries now run up… [+1655 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Knoxville News Sentinel"
+      },
+      "author": "Adam Sparks",
+      "title": "Where Tennessee football's Josh Heupel ranks in SEC coach salaries",
+      "description": "Tennessee's Josh Heupel ranks far behind LSU's Lane Kiffin and Alabama's Kalen DeBoer in pay. Here's the 2026 USA TODAY coach salary database.",
+      "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/01/josh-heupel-pay-tennessee-football-coach-salary-2026-sec-rank/92959822007/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/da45de1416eb2918ab12d05437191b3dc3bfa00bab131a404f682bc342c6b1c9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_tennessean_natl_articles_921%2Fd6072ff61c43069546cefdcc55aecd15.jpg",
+      "publishedAt": "2026-12-01T14:58:51Z",
+      "content": "Tennessee football coach Josh Heupel ranked eighth in salary among SEC coaches in 2026, according to the annual database produced by USA TODAY.\r\nUSA TODAY obtained head coaching salaries for 127 NCAA… [+1979 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "Startup altspark launches an affordable AI context layer for businesses without data teams",
+      "description": "Pittsburgh-based startup altspark Inc. today launched a hosted data integration and context platform that lets small and midsized businesses ground artificial intelligence tools in their corporate data without hiring specialized engineers. The platform, in de…",
+      "url": "https://siliconangle.com/2026/12/01/startup-altspark-launches-an-affordable-ai-context-layer-for-businesses-without-data-teams/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Federated-AI-scaled.jpg",
+      "publishedAt": "2026-12-01T14:56:15Z",
+      "content": "Pittsburgh-based startup altspark Inc. today launched a hosted data integration and context platform that lets small and midsized businesses ground artificial intelligence tools in their corporate da… [+4842 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tapoueh.org"
+      },
+      "author": "Dimitri Fontaine PostgreSQL Major Contributor & author of The Art of PostgreSQL",
+      "title": "Dimitri Fontaine: What Changes for SQL in PostgreSQL 19",
+      "description": "Postgres 19.0 was released on November 19. Two articles covered the beta\nhere in September, Getting Ready for PostgreSQL\n19 and Plan Advice in\nPostgreSQL 19. Before updating\nThe Art of PostgreSQL for 19, we ran the queries it teaches on 19.0 and on\n18.6, and …",
+      "url": "https://tapoueh.org/blog/2026/12/what-changes-for-sql-in-postgresql-19/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:23:49Z",
+      "content": "Postgres 19.0 was released on November 19. Two articles covered the beta\r\nhere in September, Getting Ready for PostgreSQL\r\n19 and Plan Advice in\r\nPostgreSQL 19. Before updating\r\nThe Art of PostgreSQL… [+25699 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Prediction: Oracle Stock Could Have 40% Upside as AI Demand Accelerates",
+      "description": "The post Prediction: Oracle Stock Could Have 40% Upside as AI Demand Accelerates appeared first on 24/7 Wall St..\nOracle (NYSE:ORCL) built its fortune on the database software that runs much of corporate America. Now it is turning that position into an AI clo…",
+      "url": "https://biztoc.com/x/f1c5cb151195e559",
+      "urlToImage": "https://cdn.biztoc.com/f1c5cb151195e559_s.webp",
+      "publishedAt": "2026-12-01T14:14:35Z",
+      "content": "The post Prediction: Oracle Stock Could Have 40% Upside as AI Demand Accelerates appeared first on 24/7 Wall St..Oracle (NYSE:ORCL) built its fortune on the database software that runs much of corpor… [+142 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Raihana Premji, Aishvinigaa Sathananthan, Sarath Babu, Behdin Nowrouzi-Kia",
+      "title": "Examining the prevalence of musculoskeletal injury in the manufacturing sector: A systematic review protocol",
+      "description": "Background Musculoskeletal injuries occur due to excess physical strain on the body. Long-term repetitive tasks can increase the risk of injury, making workers in the manufacturing industry particularly vulnerable. The lack of recent, heterogeneous literature…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362985",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0362985.t001&size=inline",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "content": "Citation: Premji R, Sathananthan A, Babu S, Nowrouzi-Kia B (2026) Examining the prevalence of musculoskeletal injury in the manufacturing sector: A systematic review protocol. PLoS One 21(12):\r\n e036… [+22222 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Justine Pagenhardt, Christopher Kabrhel, Esther Choo, Jeffrey A. Kline",
+      "title": "Survival advantage in biological females with laboratory-confirmed COVID-19 infection: A retrospective cohort study using the Centers for Disease Control and Prevention Respiratory Virus Laboratory Emergency Department Network Surveillance database",
+      "description": "Limited literature exists describing biological sex differences in clinical outcomes of acute respiratory illness (ARI) patients in the emergency department (ED) setting. With a better understanding of how sex influences health outcomes, healthcare providers …",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363744",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363744.t004&size=inline",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "content": "Abstract\r\nLimited literature exists describing biological sex differences in clinical outcomes of acute respiratory illness (ARI) patients in the emergency department (ED) setting. With a better unde… [+23325 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+      "description": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can qu…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "content": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup requi… [+1223 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Jinyu Luo, Zaoqian Zheng, Rongliang Yu",
+      "title": "Moxibustion-induced burns in China: A clinical-legal analysis and risk prevention framework based on litigation data",
+      "description": "Objective To systematically analyze the clinical characteristics, legal adjudication patterns, and liability allocation in moxibustion-induced burn litigation in China, and to propose evidence-based risk prevention strategies.   Methods A total of 68 cases fr…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363549",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363549.g001&size=inline",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "content": "Introduction\r\nMoxibustion, historically known as ji ruò () in ancient China, is an external therapeutic technique in which moxa floss or other materials are burned or smoldered at acupoints or affect… [+67243 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Enveric Biosciences Shortens Planned EB-003 Phase 1 Timeline",
+      "description": "Revised study is expected to reach database lock in early 2028, approximately two to three quarters earlier than previously planned CAMBRIDGE, Mass. --",
+      "url": "https://biztoc.com/x/ded220c0111f3818",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T13:44:32Z",
+      "content": "Revised study is expected to reach database lock in early 2028, approximately two to three quarters earlier than previously planned CAMBRIDGE, Mass. --\r\nThis story appeared on financialpost.com, 2026… [+15 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Brentozar.com"
+      },
+      "author": "Brent Ozar",
+      "title": "Who’s Hiring Database People? December 2026 Edition",
+      "description": "Is your company hiring for a database position as of December 2026? Do you wanna work with the kinds of people who read this blog? Let’s make a love connection. If your company is hiring, leave a comment. The rules: Your comment must include the job title, an…",
+      "url": "https://www.brentozar.com/archive/2026/12/whos-hiring-database-people-december-2026-edition/",
+      "urlToImage": "https://www.brentozar.com/wp-content/uploads/2026/12/whos-hiring-database-people-december-2026-edition-1768475850.png?omgimg",
+      "publishedAt": "2026-12-01T13:15:34Z",
+      "content": "Is your company hiring for a database position as of December 2026? Do you wanna work with the kinds of people who read this blog? Let’s make a love connection.\r\nIf your company is hiring, leave a co… [+1101 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "College football head coach salary database: What does your coach make?",
+      "description": "The median FBS college football head coach makes $3.5 million per year. Where does your school's coach rank? Check out USA TODAY Sports' database.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_cd48e6ff-3f7a-499c-9b88-527d6c6a2847",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T13:01:32Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sealpaste.com"
+      },
+      "author": "fruitbasketlabs",
+      "title": "Show HN: Sealpaste – browser dev tools that flag API keys in what you paste",
+      "description": "Developer tools online: format and validate JSON, XML, SQL and YAML, compare text, decode JWTs and certificates. Free to use, no account needed.",
+      "url": "https://sealpaste.com/",
+      "urlToImage": "https://sealpaste.com/og-image.png",
+      "publishedAt": "2026-12-01T13:01:26Z",
+      "content": "80 tools for JSON, YAML, XML, SQL, web code, regex, diffs, text, encodings, numbers, HTTP, time and MongoDB. Paste anything above and the page names the tool that reads it. \r\nWhy Sealpaste\r\nExact num… [+2932 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+      "description": "Amazon Redshift now offers the Redshift extension for DuckDB, an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T13:00:00Z",
+      "content": "Amazon Redshift now offers the Redshift extension for DuckDB, an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, … [+1319 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "warpgate v0.31.0",
+      "description": "Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software",
+      "url": "https://kitploit.com/en/posts/warpgate-1eba2aaeb371c343",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/48433/73f2b2f1cf851724653236bc44f6c736fc81486bdca9f5792a1a52b2adcb202d.gif",
+      "publishedAt": "2026-12-01T12:32:12Z",
+      "content": "Warpgate is a smart &amp; fully transparent SSH, HTTPS, Kubernetes, MySQL, PostgreSQL, RDP and VNC bastion host that doesn't require a client app or an SSH wrapper.\r\n<ul><li>Set it up in your DMZ, ad… [+4502 chars]"
+    },
+    {
+      "source": {
+        "id": "fox-news",
+        "name": "Fox News"
+      },
+      "author": "Kurt Knutsson CyberGuy Report",
+      "title": "Nearly 2 billion login credentials exposed online",
+      "description": "Jeremiah Fowler discovered an unsecured database of nearly 2 billion login credential records, some holding passwords and browser session tokens.",
+      "url": "https://www.foxnews.com/tech/nearly-2-billion-login-credentials-exposed-online",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/women-office-laptop-work.jpg",
+      "publishedAt": "2026-12-01T12:28:08Z",
+      "content": "Think about how many accounts you access from your computer without ever typing a password. You open your email or check your bank balance. Your browser remembers you, making life a little easier. Un… [+14154 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) GIGAIPC Introduces New Industrial Computing Products Powered by Intel Core Ultra Series 3 Processors",
+      "description": "GIGAIPC Co., Ltd. (TPEx: 7939), a global provider of industrial and embedded computing solutions, has introduced a new range of products powered by Intel Core Ultra Series 3 processors. Built on Intel 18A process technology, these processors integrate CPU, GP…",
+      "url": "https://www.techpowerup.com/355361/gigaipc-introduces-new-industrial-computing-products-powered-by-intel-core-ultra-series-3-processors",
+      "urlToImage": "https://www.techpowerup.com/img/7rkGgamIADbFlAwm.jpg",
+      "publishedAt": "2026-12-01T12:21:55Z",
+      "content": "GIGAIPC Co., Ltd. (TPEx: 7939), a global provider of industrial and embedded computing solutions, has introduced a new range of products powered by Intel Core Ultra Series 3 processors. Built on Inte… [+2489 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Circle4.us"
+      },
+      "author": "searchrome",
+      "title": "Show HN: Lens, a photographer discovery app for people just starting photography",
+      "description": "I built lens.circle4.us for people starting photography like me. Every resource I check says the best way to learn is to practice and to get photography books. So I built this application that collects famous professional photographers' photos from the intern…",
+      "url": "https://lens.circle4.us/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T12:21:44Z",
+      "content": "All images belong to their respective owners and are linked from their original websites; they are not hosted or stored here. Use Report / remove on any image to request its removal.\r\nArrow keys to m… [+37 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Alexander Fagot",
+      "title": "Samsung Galaxy S27 colors surface in database leak",
+      "description": "Trade databases recently offered the first concrete clues about Samsung’s 2027 foldable lineup. Now they appear to confirm the final color options for at least the Galaxy S27 and Galaxy S27+ Samsung flagships due in a few weeks.",
+      "url": "https://www.notebookcheck.net/Samsung-Galaxy-S27-colors-surface-in-database-leak.1464366.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-Farben-in-Datenbank-Leak-enthuellt.jpg",
+      "publishedAt": "2026-12-01T12:21:00Z",
+      "content": "Keeping an eye on certain trade databases can pay off when youre looking for clues about upcoming smartphones and other tech gadgets. Just a few days ago, these databases yielded the first concrete c… [+793 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Massive AI Overbuild? What Happens When There Proves to Be Not Much There There for AI?",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/d622176c47b4a533",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T12:00:11Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Links 12/1/2026",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/29f7596b16346fc3",
+      "urlToImage": "https://cdn.biztoc.com/29f7596b16346fc3_s.webp",
+      "publishedAt": "2026-12-01T12:00:06Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The Mystery Surrounding Argentina’s Gold Is Finally Solved",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/4050d6f12e0ed2d4",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T12:00:01Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vejeta.com"
+      },
+      "author": null,
+      "title": "Juan Manuel Méndez Rey: FOSS activity in November 2026",
+      "description": "What I did in free software this month, mostly in Debian. Taken from the public records (uploads, bugs, merge requests, pull requests) and trimmed by hand.\nDebian uploads\nNew packages\n<ul>\n<li>Go: grype, syft, trivy, plus new Go libraries, mostly their depend…",
+      "url": "https://vejeta.com/en/blog/foss-activity-in-november-2026/",
+      "urlToImage": "https://vejeta.com/og/foss-activity-in-november-2026.png",
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "content": "What I did in free software this month, mostly in Debian. Taken from the public records (uploads, bugs, merge requests, pull requests) and trimmed by hand.\r\nDebian uploads\r\nNew packages\r\n<ul><li>Go:g… [+15245 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Harold Fritts",
+      "title": "Dell AI Data Platform Adds cuDF-Accelerated Spark and Trino, With Up to 5.84x Faster TPC-DS Runs in Dell Testing",
+      "description": "Dell is expanding GPU acceleration in two engines of the Dell AI Data Platform and has released a reference architecture that has its storage arrays check every data request an AI agent sends. The updates, announced at NVIDIA GTC DC, speed up the Spark jobs a…",
+      "url": "https://www.storagereview.com/news/dell-ai-data-platform-cudf-spark-trino-router-openshell-storage-authorization",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2025/04/Storagereview-Dell-ObjectScale-XF960.jpeg",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "content": "Dell is expanding GPU acceleration in two engines of the Dell AI Data Platform and has released a reference architecture that has its storage arrays check every data request an AI agent sends. The up… [+3202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "He Believed Amazon Would Honor Its $49 Video Health Consult Posted Price. Why Did It Cost So Much More?",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/10033519251c7549",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T09:36:33Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "btarunr",
+      "title": "Microsoft Office 2024 Professional Plus Drops to $39.97",
+      "description": "Need the full Office desktop suite on a Windows machine without signing up for Microsoft 365? Get Microsoft Office 2024 Professional Plus for Windows for $39.97 (reg. $249.99) while the early Black Friday price holds. This is the perpetual-license version of …",
+      "url": "https://www.techpowerup.com/355357/microsoft-office-2024-professional-plus-drops-to-usd-39-97",
+      "urlToImage": "https://www.techpowerup.com/img/vNlVnm0TgnrkXlhR.jpg",
+      "publishedAt": "2026-12-01T09:33:36Z",
+      "content": "Need the full Office desktop suite on a Windows machine without signing up for Microsoft 365? Get Microsoft Office 2024 Professional Plus for Windows for $39.97 (reg. $249.99) while the early Black F… [+1634 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GSMArena.com"
+      },
+      "author": "Vlad",
+      "title": "Google confirms the upcoming OnePlus Pad Go 2r and Pad Go 2r Lite Edition",
+      "description": "The OnePlus Pad Go 2 launched in December of last year, and just a couple of days ago we heard that the OnePlus Pad Go 2r is apparently launching in India on December 9. Today a tipster on X has spotted it in the Google Play supported devices list, and intere…",
+      "url": "https://www.gsmarena.com/google_confirms_the_upcoming_oneplus_pad_go_2r_and_pad_go_2r_lite_edition-news-75707.php",
+      "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/11/oneplus-pad-go-2r-google-play-console/-1220x526/gsmarena_000.jpg",
+      "publishedAt": "2026-12-01T09:11:02Z",
+      "content": "The OnePlus Pad Go 2 launched in December of last year, and just a couple of days ago we heard that the OnePlus Pad Go 2r is apparently launching in India on December 9. Today a tipster on X has spot… [+787 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Brickset.com"
+      },
+      "author": "Huw",
+      "title": "Four 2027 Marvel sets revealed",
+      "description": "The last of the sets that we anticipate being revealed today are four Marvel models, featuring a variety of superheroes and villains. The most interesting for AFOLs is likely to be 67022 Spider-Man 3 Logo.\n\nWe'll add images for all the sets revealed today to …",
+      "url": "https://brickset.com/article/136736/four-2027-marvel-sets-revealed",
+      "urlToImage": "https://brickset.com/utils/ogimage/article/136736?34094",
+      "publishedAt": "2026-12-01T08:45:56Z",
+      "content": "Posted by Huw, 01 Dec 2026 08:45\r\nThe next batch of sets to be revealed today are four Marvel models, featuring a variety of superheroes and villains. The most interesting for AFOLs is likely to be 6… [+408 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Daily Hodl"
+      },
+      "author": "Daily Hodl Agent",
+      "title": "USDA Cyberattack Disrupts Farmer Payment Systems for More Than Two Weeks: Report",
+      "description": "The U.S. Department of Agriculture has taken numerous applications offline after a cybersecurity incident, disrupting financial tools used to pay farmers. The department’s Cybersecurity and Privacy Operations Center uncovered the incident, which required its …",
+      "url": "https://dailyhodl.com/2026/12/01/usda-cyberattack-disrupts-farmer-payment-systems-for-more-than-two-weeks-report/",
+      "urlToImage": "https://dailyhodl.com/wp-content/uploads/2024/03/dollar-gov-payment.jpg?resize=1365,800",
+      "publishedAt": "2026-12-01T08:21:13Z",
+      "content": "The U.S. Department of Agriculture has taken numerous applications offline after a cybersecurity incident, disrupting financial tools used to pay farmers.\r\nThe department’s Cybersecurity and Privacy … [+2114 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+      "description": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:08:00Z",
+      "content": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available… [+1565 chars]"
+    }
+  ]
+}

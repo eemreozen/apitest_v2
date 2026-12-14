@@ -1,0 +1,46 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 3,
+    "total": 3
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "Chesterfield 1-0 Exeter City: Liam Mandeville scores winning goal for home side - BBC",
+      "description": "Chesterfield 1-0 Exeter City: Liam Mandeville scores winning goal for home side&nbsp;&nbsp;BBCSee more headlines and perspectives on Google News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHdkc1dWhXanpNSEgzcTJUS3pueERjVTk2bmRuMGswRnktTHBpSTl1ald6QTNXZzIyZjluTzBDcXY3cU1sUG1FX2ROcnpMOTRDUkVkdnhHYUM1ZHRGSW5RZ3RrSQ?oc=5",
+      "source": "Google News Sports GB",
+      "image": null,
+      "category": "sports",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-01T22:43:07+00:00"
+    },
+    {
+      "author": null,
+      "title": "Sir Michael Caine, star of Batman films and The Italian Job, dies aged 93 - follow live - BBC",
+      "description": "Sir Michael Caine, star of Batman films and The Italian Job, dies aged 93 - follow live&nbsp;&nbsp;BBCMichael Caine, icon of British cinema, dies aged 93&nbsp;&nbsp;The GuardianTributes paid to 'titan of British cinema' Sir Michael Caine&nbsp;&nbsp;BBCMichael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93&nbsp;&nbsp;DeadlineMichael Caine death: Movie legend dies aged 93&nbsp;&nbsp;The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fYWtLeGtqb21TS21jaUl3a2hrTERHTWxZVUJINTFONnhXVWt3NWdsMkoxRG5sbWE1X1hvaE1vZENTR0V4ZWd5Nk5ZTG5BTlVWZi00Y2tfS1Y?oc=5",
+      "source": "Google News Entertainment GB",
+      "image": null,
+      "category": "entertainment",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-01T19:42:29+00:00"
+    },
+    {
+      "author": null,
+      "title": "Community 'absolutely devastated' following deaths of two teenage boys in crash",
+      "description": "Tóla Ó Seanáin and Reuben Callan, both from Ballycastle, died after the crash on Monday evening.",
+      "url": "https://www.bbc.co.uk/news/articles/cre3dk3qlqv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - UK",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acfe/live/1cd0b0d0-ed88-11f1-a094-5fdc692f3e33.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-01T17:46:35+00:00"
+    }
+  ]
+}

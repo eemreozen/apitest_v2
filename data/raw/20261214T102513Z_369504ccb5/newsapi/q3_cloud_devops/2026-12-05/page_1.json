@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "totalResults": 1,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "XInTheDark",
+      "title": "Show HN: Packvcs – serverless Git remote on Google Drive/any rclone remote",
+      "description": "Hi HN,I made packvcs, which lets you use Google Drive (or any other rclone remote) as a git remote, without hosting anything yourself.If you try to use git directly with rclone, even just cloning a repo from GitHub doesn't work - Git creates a lot of small fi…",
+      "url": "https://github.com/XInTheDark/packvcs",
+      "urlToImage": "https://opengraph.githubassets.com/ecc240300b2032b77804cd0e8690811f98503a1fc4f948c4495467348f3b7eeb/XInTheDark/packvcs",
+      "publishedAt": "2026-12-05T15:41:04Z",
+      "content": "packvcs lets you keep git repositories on Google Drive, on any other rclone remote, or in a plain folder, without running a server. Once a remote is set up, you use git push, git fetch, and git clone… [+1625 chars]"
+    }
+  ]
+}

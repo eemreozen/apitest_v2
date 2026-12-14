@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 10,
+  "articles": [
+    {
+      "id": "b0ba8896c4ad7e81076134b5265b8f01",
+      "title": "Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12",
+      "description": "Microsoft's DirectX Compute Graph Compiler aims to unlock more AI performance from existing hardware, with an open-source release planned for early 2027.",
+      "content": "With artificial intelligence increasingly shaping the future of PC gaming and computing as a whole, Microsoft is looking to tackle one of the technology's biggest underlying problems: making better use of the hardware we already own. As it turns out,... [2784 chars]",
+      "url": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg",
+      "publishedAt": "2026-12-10T18:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "bfdeb52a9b941be0e21f33a422eda600",
+      "title": "I replaced Spotify's bloated desktop app with this open-source alternative, and I'm not going back",
+      "description": "I wish I discovered Spotifast a long time ago.",
+      "content": "I've been a Spotify user for what feels like forever. As frustrating as the music streaming app's UI can be, I know it like the back of my hand, and I have several custom playlists I don't want to move to Apple Music. One issue drives me crazy, thoug... [4958 chars]",
+      "url": "https://www.xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/spotifast-header.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-10T16:30:24Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "70a56d0399d73b462e87ae2f2e4b4f8e",
+      "title": "US Bill Would Restrict Anonymous Access to Foreign AI Hacking Tools",
+      "description": "U.S. lawmakers have introduced the TRACE Act, a bipartisan bill aimed at limiting how foreign adversaries can leverage open-source platforms to spread",
+      "content": "U.S. lawmakers have introduced the TRACE Act, a bipartisan bill aimed at limiting how foreign adversaries can leverage open-source platforms to spread advanced AI models, AI agents, and hacking tools. Representatives Josh Gottheimer and John Moolenaa... [5072 chars]",
+      "url": "https://www.cryptobreaking.com/us-bill-would-restrict-anonymous/",
+      "image": "https://www.cryptobreaking.com/wp-content/uploads/2026/12/US-Bill-Would-Restrict-Anonymous-Access-to-Foreign-AI-Hacking.jpg",
+      "publishedAt": "2026-12-10T15:14:01Z",
+      "lang": "en",
+      "source": {
+        "id": "03f4f74aaa0a44ccbb846a1630123293",
+        "name": "Crypto Breaking News",
+        "url": "https://www.cryptobreaking.com",
+        "country": "ae"
+      }
+    },
+    {
+      "id": "13abff5910f31a38f1beed8470ef33bd",
+      "title": "Here It Comes: Senate Dems Want AI Regulated Like Nukes As Anthropic-Funded Congressman Pushes ID Checks For Open-Source",
+      "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
+      "content": "Democrats don't take control of the Senate until January, and they're already building the machinery to control American AI. On Wednesday night, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI - and they're treati... [6853 chars]",
+      "url": "https://www.zerohedge.com/ai/here-it-comes-senate-dems-vote-regulate-ai-nukes-they-even-take-power",
+      "image": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/AI%20Case%20and%20Identity%20Verification%20Window.png?itok=tA6YgFGi",
+      "publishedAt": "2026-12-10T14:35:00Z",
+      "lang": "en",
+      "source": {
+        "id": "26f1ac0f127e346707d5f2a114f4ceaf",
+        "name": "ZeroHedge",
+        "url": "https://www.zerohedge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e9fd3e153695f89a8e47c6d0f6a38e60",
+      "title": "iOS 27 Runs on Android Phones in New Open-Source Project",
+      "description": "While some might call it sacrilege, a new open-source app called iDroid has managed to boot iOS 27.2.1 on an Android phone.",
+      "content": "While some might call it sacrilege, a new open-source app called iDroid has managed to boot iOS 27.2.1 on an Android phone. It basically runs iOS inside an Android app, meaning users can switch back to Android OS without restarting their phone.\nPubli... [1279 chars]",
+      "url": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/",
+      "image": "https://images.macrumors.com/t/zcLjGraCqDE4wz6eRPHckpT-O1Q=/1600x/article-new/2026/12/idroid.jpeg",
+      "publishedAt": "2026-12-10T12:22:49Z",
+      "lang": "en",
+      "source": {
+        "id": "10216cb8fabd0accd5eb967c97fc37ab",
+        "name": "MacRumors",
+        "url": "https://www.macrumors.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5fc69a7faf53a7ca7987323e3f8f6b4d",
+      "title": "US TRACE Act Targets Anonymous Access to Foreign AI and Hacking Tools",
+      "description": "The bipartisan TRACE Act would require open-source platforms to register users who upload or download AI tools developed by foreign adversaries.",
+      "content": "US Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act on Wednesday, a bipartisan bill that would require open-source platforms such as GitHub and Hugging Face to register users who upload or download advanced AI models, AI ag... [810 chars]",
+      "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg",
+      "publishedAt": "2026-12-10T12:06:40Z",
+      "lang": "en",
+      "source": {
+        "id": "89726dd24a4d78041c65af3b4a364b31",
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "715f7e9591a50de004a0effbfd830d2f",
+      "title": "Wasmdroid runs Android 17 in a browser tab",
+      "description": "Wasmdroid runs Android 17 in a browser tab without installation. The project is based on the open-source project unkernel.",
+      "content": "After a Linux kernel became runnable in a browser, the mobile operating system Android 17 is now running there, too — specifically, LineageOS 24. There’s no need to install an app or set up a server on a smartphone or PC. However, a Wisp proxy run by... [2123 chars]",
+      "url": "https://www.heise.de/en/news/Wasmdroid-runs-Android-17-in-a-browser-tab-11555782.html",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/1/2/6/wasmdroid-882b6ec321c32979.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+      "publishedAt": "2026-12-10T10:43:00Z",
+      "lang": "en",
+      "source": {
+        "id": "165f98c53fa93f5fbe7b94a6d1e55949",
+        "name": "Heise Online",
+        "url": "https://www.heise.de",
+        "country": "de"
+      }
+    },
+    {
+      "id": "781dd23b54a4e42c4578a5882dda0485",
+      "title": "China says US bill on tracing AI use aims to 'suppress other countries'",
+      "description": "Beijing hit out Thursday at proposed US legislation that its authors say would require open-source platforms to register anyone who uses artificial intelligence tools \"developed by foreign adversaries including China\". \"The TRACE Act requires American platforms that distribute AI models to know their customers.",
+      "content": "Synopsis\nBeijing hit out Thursday at proposed US legislation that its authors say would require open-source platforms to register anyone who uses artificial intelligence tools \"developed by foreign adversaries including China\". \"The TRACE Act require... [1294 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/china-says-us-bill-on-tracing-ai-use-aims-to-suppress-other-countries/articleshow/136617625.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-794453,resizemode-75,msid-136617625/tech/artificial-intelligence/china-says-us-bill-on-tracing-ai-use-aims-to-suppress-other-countries.jpg",
+      "publishedAt": "2026-12-10T09:32:08Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ae1cbcf45997750c90e8e4ccac3670ea",
+      "title": "Chinese AI model matches hacking capabilities of Anthropic's Claude Mythos",
+      "description": "An open-source Chinese AI model, Moonshot's Kimi K3.1 Pro, rivals the restricted US model Anthropic's Mythos in hacking capabilities.",
+      "content": "Kimi K3.1 Pro, developed by Beijing-based Moonshot AI, matched Claude Mythos in hacking into a simulated business network and a vulnerable website.\nThe tests were conducted on a cyber range, or simulated environment.\nUnlike the restricted access of M... [1339 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/chinese-ai-model-can-hack-systems-like-anthropic-s-claude-mythos/story",
+      "image": "https://i.cdn.newsbytesapp.com/images/l56820261210140617.png",
+      "publishedAt": "2026-12-10T08:37:13Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "75cbc915c6e6f9c66865efc16b52e911",
+      "title": "How secure is the open-source code powering India’s digital systems? | Explained",
+      "description": "India’s CERT-In SBOM guidelines seek transparency in open-source use, but ongoing, integrated security checks are essential to curb systemic risks.",
+      "content": "Open-source software is a key building block of digital systems, powering government portals, enterprise applications and artificial intelligence tools. It helps developers build products faster and at lower cost, but can also create an entry point f... [1030 chars]",
+      "url": "https://www.thehindu.com/news/national/how-secure-is-the-open-source-code-powering-indias-digital-systems-explained/article71796735.ece",
+      "image": "https://th-i.thgim.com/public/incoming/1dieyo/article71798169.ece/alternates/LANDSCAPE_1200/iStock-913588342.jpg",
+      "publishedAt": "2026-12-10T01:49:09Z",
+      "lang": "en",
+      "source": {
+        "id": "b33a42ef1c098421f66aad47a76d6a3c",
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 12,
+  "articles": [
+    {
+      "id": "e761445f1e83ab16bdf63947d3d301f1",
+      "title": "Peptide Development Labs Engages Aurigene, a Dr. Reddy’s Company, for Development and Eventual cGMP Manufacture of BPC-157 Acetate API",
+      "description": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug candidate",
+      "content": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug candidate\nVANCOUVER, British Columbia, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Peptide Development Labs Inc. (CSE: PEP... [11304 chars]",
+      "url": "https://www.manilatimes.net/2026/12/07/tmt-newswire/globenewswire/peptide-development-labs-engages-aurigene-a-dr-reddys-company-for-development-and-eventual-cgmp-manufacture-of-bpc-157-acetate-api/2484915",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/07/1339241.jpg",
+      "publishedAt": "2026-12-07T13:02:55Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "cd44a6c39fc7a2b41b26da736231f92e",
+      "title": "AI agents raise alarm over country’s banking security, agencies warn of mass fraud",
+      "description": "In its alert, I4C has flagged the growing exploitation of security vulnerabilities in banking infrastructure and payment APIs, warning that AI-powered agents co",
+      "content": "NEW DELHI: Ever-increasing use of Artificial Intelligence (AI) in cybercrime has led to fresh concerns over the security of India’s banking and digital payments ecosystem, with central cyber security agencies warning that hackers could potentially ex... [3493 chars]",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/07/ai-agents-raise-alarm-over-countrys-banking-security-agencies-warn-of-mass-fraud",
+      "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-07%2Flhtdcxwd%2FANI_20261126073212.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-07T12:33:18Z",
+      "lang": "en",
+      "source": {
+        "id": "448094ed3f9461bb87a99a218cdaecfe",
+        "name": "The New Indian Express",
+        "url": "https://www.newindianexpress.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,994 @@
+{
+  "status": "ok",
+  "totalResults": 76,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "No contributors listed",
+      "title": "quickset",
+      "description": "Django Packages stores information on fetched packages and provides easy comparison tools for them. Public APIs include PyPI, GitHub, and Bitbucket.",
+      "url": "https://www.djangopackages.org/packages/p/quickset/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fquickset%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-12-02T22:50:38Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+76 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tierwyn.dev"
+      },
+      "author": "rdeangel",
+      "title": "Show HN: Tierwyn – A meta-harness for your coding agents",
+      "description": "I've been working on a meta-harness/command-centre to drive various coding agents and make them all work together.You install the hub on your Linux machine or a VM and you can use 15 different agents through a web UI. Each agent authenticates with its own sub…",
+      "url": "https://tierwyn.dev/",
+      "urlToImage": "https://tierwyn.dev/assets/img/og-2.jpg",
+      "publishedAt": "2026-12-02T22:46:10Z",
+      "content": "Cold open: what Tierwyn is, and isn't\r\nHostOkay, so. You've got three terminals open, three agent CLIs installed, and a fourth one's asking permission to touch a file. Tierwyn starts from a pretty pr… [+31360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "Boredhanyou",
+      "title": "[GUI Plugin] Title Metadata Organizer",
+      "description": "*Title Metadata Organizer  1.0.0*\n\nTitle Metadata Organizer is a plugin that identifies and extracts titles, authors, and creator circles from existing book titles and populates the corresponding metadata fields in Calibre.\n\nI developed this plugin primarily…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=438351f7105b35c30861ad47006fc484&p=4626294#post4626294",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:51:54Z",
+      "content": "Title Metadata Organizer  1.0.0Title Metadata Organizer is a plugin that identifies and extracts titles, authors, and creator circles from existing book titles and populates the corresponding metada… [+5330 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextjs.org"
+      },
+      "author": "Tim Neutkens, Jamiboy Mohammad, Janka Uryga, Jan Kassens",
+      "title": "Native Languages in Next.js",
+      "description": "For the past decade, Next.js has been built around a clear and deliberate philosophy: one language, one runtime. Your UI, your server rendering, your API routes, and your proxy logic have all lived in TypeScript and JavaScript on Node.js. In Next.js 16.5, we'…",
+      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+      "urlToImage": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/native-languages-in-nextjs/twitter-card.png",
+      "publishedAt": "2026-12-02T21:32:52Z",
+      "content": "For the past decade, Next.js has been built around a clear and deliberate philosophy: one language, one runtime. Your UI, your server rendering, your API routes, and your proxy logic have all lived i… [+8140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "george square360",
+      "title": "Search API Solr Health",
+      "description": "Read-only Solr diagnostics for Search API sites. It shows what this environment's Solr core actually holds, per index, on the status report, in a drush command and on an admin page, so a deploy check can catch an empty or stale core before a search page comes…",
+      "url": "https://www.drupal.org/project/search_api_solr_health",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:22:12Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Liangxianzhe",
+      "title": "Show HN: Kiki-highlight – small fast syntax highligter in Zig",
+      "description": "There are many syntax highlighter in JS, but few options in low level languages. Treesitter is great but a bit heavy.Kiki-highlight is to fill the gap. It is single file, with comptime-specialized lexer in Zig. It can lex ~250 MB/s. Comes with 18 languages su…",
+      "url": "https://github.com/kiki-app/kiki-highlight",
+      "urlToImage": "https://opengraph.githubassets.com/3a229abc1e0ab7548dfa29166fea6d8c9946f99722c4b378f2467e95d1b4e1b6/kiki-app/kiki-highlight",
+      "publishedAt": "2026-12-02T21:05:50Z",
+      "content": "A small, fast syntax highlighter written in Zig with a C API and CLI.\r\n<ul><li>Importance, not grammar: each language decides what deserves attention.</li><li>Minimal output: five highlight levels (t… [+3204 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Hypersender",
+      "title": "Hypersender Laravel: send WhatsApp, SMS and OTP from Laravel with queued jobs and webhook events",
+      "description": "A Robust Laravel SDK for interacting with the Hypersender Api. - hypersender/hypersender-laravel",
+      "url": "https://github.com/hypersender/hypersender-laravel",
+      "urlToImage": "https://opengraph.githubassets.com/005d2b579de0b8254c6edf7e9cd5fb31300942edfee951f008edc4ab764686fe/hypersender/hypersender-laravel",
+      "publishedAt": "2026-12-02T21:00:00Z",
+      "content": "A robust Laravel SDK for interacting with the Hypersender API. For a walkthrough of sending WhatsApp, SMS and OTP messages from Laravel, read the Laravel WhatsApp package guide.\r\nYou can install the … [+412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "shannon v3.7.0",
+      "description": "Shannon is an autonomous, white-box AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "url": "https://kitploit.com/en/posts/shannon-7171b9947af3e046",
+      "urlToImage": "https://assets.kitploit.com/production/tools/136/7642a7889a85110ef8d915c7d200d0630bd6c8712e3a2e15d0a0eca8b8f67c40.png",
+      "publishedAt": "2026-12-02T20:38:46Z",
+      "content": "[!NOTE]\r\nGit worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.\r\nShannon is an … [+3056 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newsatoshi.org"
+      },
+      "author": "socialnakamoto",
+      "title": "Show HN: PayWords – Cut HTTP 402 AI fees from 30¢ to $0.0077 per 1k calls",
+      "description": "Monetize any API, AI agent, or MCP server in 10 seconds using plain Base, Optimism, or Arbitrum USDC. 0% protocol fee, 1 SHA-256 hash per call, $0.0077 verified batch settlement, and instant seller claim() + buyer refundExpired() exits.",
+      "url": "https://newsatoshi.org/paywords/",
+      "urlToImage": "https://newsatoshi.org/og.png",
+      "publishedAt": "2026-12-02T20:37:54Z",
+      "content": "Zero-Dependency Reverse Proxy (newsatoshi-paywall · Zero Code Edits · Auto-Generated Cash-Out Commands)Copy Command\r\nPut newsatoshi-paywall in front of any FastAPI, Express, Go, Rust, Ollama, vLLM, o… [+192 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "alchaplinsky",
+      "title": "Show HN: Rowel – An on-device secrets manager with no account and no server",
+      "description": "I ditched 1Password back in 2019, moving to my own app that encrypts and stores your sensitive data on your device. This was an app that I was mostly developing for my own needs. But recently I thought I'd take it a bit further, as passwords are not the only …",
+      "url": "https://github.com/fwdai/rowel",
+      "urlToImage": "https://repository-images.githubusercontent.com/194523292/d9283829-222e-48d6-b9b4-4ed4ef4a0930",
+      "publishedAt": "2026-12-02T20:37:06Z",
+      "content": "Download it directly every link gives you the newest release:\r\nThese names have no version in them, so they always resolve to the newest\r\nrelease from the next release onwards. Until that one is out,… [+8949 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
+      "description": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a unified hardware-accelerated matrix API, alongside several im…",
+      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg",
+      "publishedAt": "2026-12-02T20:25:39Z",
+      "content": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a u… [+4351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API",
+      "description": "The post What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API appeared first on 24/7 Wall St..\nBlockfrost, a service that many applications on the Cardano network (CRYPTO: ADA) rely on to access blockchain data, entered maintenance mode on Decembe…",
+      "url": "https://biztoc.com/x/8c774b8fe22100f7",
+      "urlToImage": "https://cdn.biztoc.com/8c774b8fe22100f7_s.webp",
+      "publishedAt": "2026-12-02T19:56:14Z",
+      "content": "The post What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API appeared first on 24/7 Wall St..Blockfrost, a service that many applications on the Cardano network (CRYPTO: ADA) rely on to … [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Laravel.com"
+      },
+      "author": "Taylor Otwell",
+      "title": "Introducing Laravel Go",
+      "description": "Laravel Go is here: a full-stack Go web framework with routing, auth, models, queues, workflows, and real-time events built in. Now in beta.",
+      "url": "https://laravel.com/blog/introducing-laravel-for-go",
+      "urlToImage": "https://fls-9f826fcc-b2ad-40d8-813f-9cf7dac049fa.laravel.cloud/cms/posts/og-images/laravel-blog-introducing-laravel-for-go.jpg",
+      "publishedAt": "2026-12-02T19:00:22Z",
+      "content": "Today we are releasing the first beta of Laravel Go, a full-stack web framework for Go with routing, middleware, sessions, authentication, database models, queues, mail, workflows, and testing helper… [+3766 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nofilmschool.com"
+      },
+      "author": "Jourdan Aldredge",
+      "title": "DaVinci Resolve Gets Update to Support New Ambisonic Microphone Plus More Audio Improvements",
+      "description": "DaVinci Resolve is getting another significant update you need to know about, especially if you’re interested in how your films and videos sound. DaVinci Resolve version 21.2.1 is out now and brings a wide range of improvements, with most of the major ones fo…",
+      "url": "https://nofilmschool.com/davinci-resolve-update-21-2-1",
+      "urlToImage": "https://nofilmschool.com/media-library/image.jpg?id=68816198&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "publishedAt": "2026-12-02T18:30:03Z",
+      "content": "DaVinci Resolve is getting another significant update you need to know about, especially if youre interested in how your films and videos sound. DaVinci Resolve version 21.2.1 is out now and brings a… [+1049 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Eclipse.org"
+      },
+      "author": "Maria Teresa Delgado",
+      "title": "Eclipse Fennec 2026.12 Restructuring",
+      "description": "The project team would like to extend the project scope: The current scope describes Fennec's origins: EMF as OSGi services, plus extensions and adapters. That foundation is still the core, but the project has since grown on top of it into components for mode…",
+      "url": "https://projects.eclipse.org/projects/modeling.fennec/reviews/eclipse-fennec-2026.12-restructuring-review",
+      "urlToImage": "https://www.eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-foundation-400x400.png",
+      "publishedAt": "2026-12-02T18:22:48Z",
+      "content": "The project team would like to extend the project scope:\r\nThe current scope describes Fennec's origins: EMF as OSGi services, plus extensions and adapters. That foundation is still the core, but the … [+569 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Marcarea.com"
+      },
+      "author": "vishnugupta",
+      "title": "The end of freelance web development",
+      "description": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me\nComments URL: https://news.ycombinator.com/item?id=50732864\nPoints: 7\n# Comments: 0",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T18:00:41Z",
+      "content": "Trust me, this title sounds better with a French accent.\r\nThe end of freelance web development\r\nI've been freelancing for 17 years, but I think I'm about to shut down my web development business.\r\nFr… [+4019 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sulat.com"
+      },
+      "author": "JP Caparas",
+      "title": "Taylor Otwell publishes Laravel for Rust on crates.io",
+      "description": "I built a notes API with the new crate, ran its tests and made a release binary. Here's what works, what isn't public yet and where it sits among the Rust rewrites.",
+      "url": "https://news.sulat.com/2026/12/01/laravel-rust/",
+      "urlToImage": "https://news.sulat.com/sulat-og/13930.png/?v=1796102191",
+      "publishedAt": "2026-12-02T18:00:00Z",
+      "content": "Taylor Otwell has published Laravel for Rust, a full-stack Rust web framework, to crates.io as version 0.1.0. The crate is laravel-rust, it was published from Otwell’s own crates.io account, and it s… [+8144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitalocean.com"
+      },
+      "author": null,
+      "title": "Scheduled maintenance — DigitalOcean Functions (Sydney / SYD1)",
+      "description": "THIS IS A SCHEDULED EVENT Dec 4, 04:30 - 12:30 UTC Dec 2, 17:53 UTC Scheduled - Start: 2026-12-04 04:30 UTCEnd: 2026-12-04 12:30 UTCHello,We are resuming previously paused scheduled maintenance on DigitalOcean Functions backend infrastructure in the Sydney (S…",
+      "url": "http://status.digitalocean.com/incidents/wm81mrgqxdh6",
+      "urlToImage": "https://dka575ofm4ao0.cloudfront.net/assets/logos/favicon-2b86ed00cfa6258307d4a3d0c482fd733c7973f82de213143b24fc062c540367.png",
+      "publishedAt": "2026-12-02T17:56:04Z",
+      "content": "Start: 2026-12-04 04:30 UTCEnd: 2026-12-04 12:30 UTCHello,\r\nWe are resuming previously paused scheduled maintenance on DigitalOcean Functions backend infrastructure in the Sydney (SYD1) region.\r\nWhen… [+910 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "CAS - Moderately critical - Access bypass - SA-CONTRIB-2026-355",
+      "description": "Project: \r\nCAS\r\nProject machine name: \r\ncas\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nModerately critical 11 ∕ 25 AC:Basic/A:User/CI:None/II:Some/E:Theoretical/TD:All\r\nVulnerability: \r\nAccess bypass\r\nAffected versions: \r\n=3.0.0 =3.1.0 \r\nCVE IDs: \r\nCVE-2026-…",
+      "url": "https://www.drupal.org/sa-contrib-2026-355",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T17:35:58Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "Media Directories - Moderately critical - Access bypass - SA-CONTRIB-2026-351",
+      "description": "Project: \r\nMedia Directories\r\nProject machine name: \r\nmedia_directories\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nModerately critical 13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default\r\nVulnerability: \r\nAccess bypass\r\nAffected versions: \r\nCVE …",
+      "url": "https://www.drupal.org/sa-contrib-2026-351",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:29:12Z",
+      "content": "This module organizes media entities into a directory structure. It provides a media browser for selecting, uploading, and managing media.\r\nThe media browser API doesn't sufficiently validate the val… [+451 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "Media Directories - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-350",
+      "description": "Project: \r\nMedia Directories\r\nProject machine name: \r\nmedia_directories\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nModerately critical 13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default\r\nVulnerability: \r\nCross-site scripting\r\nAffected versions:…",
+      "url": "https://www.drupal.org/sa-contrib-2026-350",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:28:19Z",
+      "content": "This module organizes media entities into a directory structure. It provides a media browser for selecting, uploading, and managing media.\r\nThe media browser API doesn't sufficiently check access to … [+394 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hongkiat.com"
+      },
+      "author": null,
+      "title": "How to Mask Faces and API Keys in a Shotbase Recording",
+      "description": "You finish a recording and then spot an API key, or a face you did not mean to include, and you can mask both before you export.",
+      "url": "https://www.hongkiat.com/blog/shotbase-mask-recording/",
+      "urlToImage": "https://assets.hongkiat.com/uploads/shotbase-mask-recording/shotbase-motion-masks.jpg",
+      "publishedAt": "2026-12-02T17:21:58Z",
+      "content": "You finish a screen recording, then notice an API key in the corner and a face you did not mean to include.\r\nShotbase 1.9.0 adds pixelation in the Motion editor for that pass. Detection runs on your … [+3931 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "Stripe API - Critical - Access bypass - SA-CONTRIB-2026-343",
+      "description": "Project: \r\nStripe API\r\nProject machine name: \r\nstripe_api\r\nDate: \r\n2026-December-02\r\nSecurity risk: \r\nCritical 15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Default\r\nVulnerability: \r\nAccess bypass\r\nAffected versions: \r\nCVE IDs: \r\nCVE-2026-142398\r\nD…",
+      "url": "https://www.drupal.org/sa-contrib-2026-343",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-12-02T17:18:02Z",
+      "content": "This module provides an integration with the Stripe payment platform, including an endpoint for receiving Stripe webhook events and passing them on to other modules.\r\nThe module doesn't sufficiently … [+378 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://store.boingboing.net/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.androidauthority.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.geekdad.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.cultofmac.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.slashdot.org/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "AI Agents Lifetime Membership for $39",
+      "description": "Expires December 10, 2126 07:59 PST\n\n\n\n\n Buy now and get 90% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nBuild AI Agents That Plan, Reason and Automate Work\r\n\nGet lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agen…",
+      "url": "https://deals.androidguys.com/sales/ai-agents-lifetime-membership?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp0.stackassets.com/b567115ab3be01eb7f66a8fae6ca9c65e808c8e8/store/04c4aaf3dd27c345be26d7bf7cf11a4fdd139fc59e066ecdc56efeec40c7/sale_330662_primary_image.jpg",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "content": "Get lifetime access to 20 AI agent courses that teach you to build, deploy and secure autonomous agents, from your first simple agent to multi-agent systems. You'll work hands-on with LangGraph, Open… [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Page Six"
+      },
+      "author": "mliss1578",
+      "title": "Johnny Depp’s comeback cemented after ‘Ebenezer’ becomes faded star’s first film since 2018 to top $100M",
+      "description": "The Johnny Depp gambit on “Ebenezer” appears to have paid off — for Depp himself who stands to walk away with an eight-figure payday for his backend payout and first $100 million movie in eight years.",
+      "url": "https://pagesix.com/2026/12/02/hollywood/johnny-depps-comeback-cemented-after-ebenezer-becomes-faded-stars-first-film-since-2018-to-top-100m/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/newspress-collage-g9jdxnbbz-1796195053641.jpg?quality=75&strip=all&1796177140&w=1200",
+      "publishedAt": "2026-12-02T14:45:27Z",
+      "content": "The Johnny Depp gambit on Ebenezer appears to have paid off handsomely so not only for Josh Greenstein and Dana Goldberg who greenlit the film as their first project as Skydance film chiefs, but also… [+1880 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "406.ch"
+      },
+      "author": "406.ch: Posts about Django",
+      "title": "Managing feincms3 websites through the API/CLI",
+      "description": "Managing feincms3 websites through the API/CLI\nDo you know how it is when you have to do something small and annoying, and instead you spend hours or days building a whole thing to automate the thing? This happens to me more and more often these days.\nThe gre…",
+      "url": "https://406.ch/writing/managing-feincms3-websites-through-the-api-cli/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T14:07:11Z",
+      "content": "2026-12-02Do you know how it is when you have to do something small and annoying, and instead you spend hours or days building a whole thing to automate the thing? This happens to me more and more of… [+4438 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Modeltab.app"
+      },
+      "author": "noloman",
+      "title": "Show HN: ModelTab, a local-first tracker for AI subscriptions and API bills",
+      "description": "Article URL: https://modeltab.app/\nComments URL: https://news.ycombinator.com/item?id=50729163\nPoints: 1\n# Comments: 0",
+      "url": "https://modeltab.app/",
+      "urlToImage": "https://modeltab.app/og/home.png",
+      "publishedAt": "2026-12-02T14:03:48Z",
+      "content": "For ChatGPT, Claude, Cursor, Copilot and API bills\r\n<ul><li>OpenAI API126.40 · bank statement</li><li>ChatGPT Plus20.00</li><li>Cursor Pro20.00</li><li>Claude Pro18.00</li><li>Left15.60</li></ul><ul>… [+168 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Soumik Deb Niloy, Md. Fahmid-Ul-Alam Juboraj, Swakkhar Shatabda",
+      "title": "KEMP‐PIP: A feature‐fusion based approach for pro‐inflammatory peptide prediction",
+      "description": "Pro-inflammatory peptides (PIPs) play critical roles in immune signaling and inflammation but are difficult to identify experimentally due to costly and time-consuming assays. To address this challenge, we present KEMP-PIP, a hybrid machine learning framework…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363676",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363676.g004&size=inline",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "Citation: Niloy SD, Juboraj MF-U-A, Shatabda S (2026) KEMPPIP: A featurefusion based approach for proinflammatory peptide prediction. PLoS One 21(12):\r\n e0363676.\r\nhttps://doi.org/10.1371/journal.pon… [+41290 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Kate Boronkay",
+      "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+      "description": "CISA’s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, work the shortest clocks first, and prove the fixes with Tenab…",
+      "url": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/a%20bod%2026-04%20compliance%20playbook%20for%20federal%20agencies.png",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "content": "CISAs BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, wor… [+13228 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Music Ally"
+      },
+      "author": "Stuart Dredge",
+      "title": "Distribution roundup: DistroKid API, Domino x CID, Symphonic payouts",
+      "description": "It’s a busy day for music-distribution news: starting with DistroKid’s first API partnership. It’s integrating with music-tech firm [untitled], which is used by artists including Hayley Williams, PinkPantheress and Geese.",
+      "url": "https://musically.com/2026/12/02/distribution-roundup-distrokid-api-domino-x-cid-symphonic-payouts/",
+      "urlToImage": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-90.png?fit=2000%2C1500&ssl=1",
+      "publishedAt": "2026-12-02T13:30:00Z",
+      "content": "To provide the best experiences, we and our partners use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us and our partners to proces… [+498 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Swati Bharadwaj",
+      "title": "Piramal Pharma to invest $50 million to expand API manufacturing capacity at Digwal plant in Telangana",
+      "description": "Piramal Pharma to invest $50M to expand API capacity at its Digwal, Telangana plant, adding 243 KL reactors and lifting total capacity ~30% to 1,070 KL.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/piramal-pharma-to-invest-50-million-to-expand-api-manufacturing-capacity-at-digwal-plant-in-telangana/articleshow/136377238.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "publishedAt": "2026-12-02T13:29:28Z",
+      "content": "Hyderabad: Piramal Pharma Ltd on Wednesday informed the bourses that its contract development and manufacturing (CDMO) arm Piramal Pharma Solutions (PPS) will invest around $50 million in expanding a… [+2180 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Orbeo.me"
+      },
+      "author": null,
+      "title": "Show HN: Orbeo – a free messenger with a Telegram-compatible Bot API",
+      "description": "Free messenger with no ads that needs no phone number and no email — just a short Orbeo ID. Private chats, groups, channels, calls, voice messages, a built-in message translator and Telegram-compatible bots.",
+      "url": "https://orbeo.me/",
+      "urlToImage": "https://orbeo.me/og.jpg",
+      "publishedAt": "2026-12-02T13:24:10Z",
+      "content": "Why a messenger with no phone number?\r\nA number gives you away: it leads to your profiles, ties accounts together and lets strangers call. In Orbeo you hand out only your Orbeo ID a short name that s… [+1195 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pageindex.ai"
+      },
+      "author": "Zoe_titi",
+      "title": "Show HN: Page Extract OCR-free PDF-to-JSON API (96.5% F1, $0.03 page)",
+      "description": "Page Extract API turns any PDF into the JSON you describe: write the fields you want as a JSON Schema, and get them back from the document, every row of every table included. It is the most accurate method on ExtractBench, and its Standard tier still beats ev…",
+      "url": "https://pageindex.ai/blog/page-extract-api",
+      "urlToImage": "https://pageindex.ai/static/images/blog/page-extract/page-extract-blog.jpeg",
+      "publishedAt": "2026-12-02T13:10:21Z",
+      "content": "Today we are introducing Page Extract API: describe the fields you want in a JSON Schema, and get them back from any PDF as JSON that fits it. Long filings, scans, and tables of thousands of rows inc… [+3653 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leadchangegroup.com"
+      },
+      "author": "LeadChange Research Team",
+      "title": "ACAwise Integrations and API",
+      "description": "ACAwise integrations: none documented in our research yet. API and webhook details from ACAwise’s own documentation. Updated Dec 2026.",
+      "url": "https://leadchangegroup.com/software/acawise/integrations/",
+      "urlToImage": "https://leadchangegroup.com/brand/og-default.png",
+      "publishedAt": "2026-12-02T12:49:21Z",
+      "content": "Answer a few quick questions, including the tools you use today, and get a shortlist with ACAwise and the products that fit your company, ranked without regard to who pays us.\r\nLeadChange may earn a … [+351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
+      "description": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.The",
+      "url": "https://biztoc.com/x/04540c90893b352e",
+      "urlToImage": "https://cdn.biztoc.com/04540c90893b352e_s.webp",
+      "publishedAt": "2026-12-02T12:46:41Z",
+      "content": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan.The\r\nThis story appeared on financialpost.com, 2026… [+15 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "3D infinite Character Foundry - Fantasy by Lucasoft Arts",
+      "description": "Create infinite animated 3D voxel characters with 3D Infinite Character Foundry – a Procedural voxel character generator and animator.Infinite Character Foundry - Fantasy — Technical detailsPackage type: Editor tool + runtime library (procedural 3D voxel fant…",
+      "url": "https://assetstore.unity.com/packages/3d/characters/3d-infinite-character-foundry-fantasy-423280",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/ec5b7b60-d244-4f3a-b152-0fdbc08ce2e1.jpg",
+      "publishedAt": "2026-12-02T12:39:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "3D infinite Character Foundry - Steampunk by Lucasoft Arts",
+      "description": "Generate infinite steampunk voxel characters: 17 roles, 11 races, swappable clockwork arms, peg legs and mechanical eyes, 33 weapons, 64 animations — and thousands on screen at once.<ul><li>Unity 2022.3 or newer; Built-in render pipeline or URP (Universal/For…",
+      "url": "https://assetstore.unity.com/packages/3d/characters/3d-infinite-character-foundry-steampunk-423634",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/611403bf-6581-47dd-b833-de9558b443fb.jpg",
+      "publishedAt": "2026-12-02T12:39:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aisignalhq.com"
+      },
+      "author": "alvarolucero",
+      "title": "Show HN: LLM API prices, each with the quote, page and date it was read from",
+      "description": "Input, output and cached-input prices of 81 current LLM APIs from 9 providers, with context windows. Each figure is read off the provider's own page and published with the date it was verified and a link to that page; promotional prices carry their end date.",
+      "url": "https://aisignalhq.com/api-pricing/",
+      "urlToImage": "https://aisignalhq.com/og-default.png",
+      "publishedAt": "2026-12-02T12:21:52Z",
+      "content": "Data\r\nEvery row links back to the provider's own pricing page. No estimates, no\r\n numbers pulled from memory - if we couldn't verify it, it says so instead\r\n of guessing.\r\nLong prompts cost more on s… [+15188 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Dungeon Generator - Procedural 3D Dungeons by ZEG Store",
+      "description": "One click gives a playable, furnished, photoreal 3D dungeon: 12 algorithms you can mix, 16 looks, levels up and down, NavMesh, LODs and runtime generation. Built-in, URP and HDRP.Render pipelines<ul><li>Built-in: yes (Standard)</li><li>URP: yes (Universal Ren…",
+      "url": "https://assetstore.unity.com/packages/3d/environments/dungeons/dungeon-generator-procedural-3d-dungeons-424372",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/7fcc820d-8a06-4a11-8d00-e4ab5860620b.jpg",
+      "publishedAt": "2026-12-02T12:00:19Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "description": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quic…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "content": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve netw… [+1747 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Skudonet.com"
+      },
+      "author": "Isabel Perez",
+      "title": "ZEVENET: ModSecurity Performance: Ten Patches, Five Pull Requests and the Numbers Behind Them",
+      "description": "SKUDONET’s load balancer ran fast on its own, but turning on the WAF slowed it down considerably. Our engineers traced the cost to ModSecurity itself, the open-source engine behind many web application firewalls. Together with a move to PCRE2 JIT, the fixes n…",
+      "url": "https://www.skudonet.com/blog/modsecurity-performance/",
+      "urlToImage": "https://www.skudonet.com/wp-content/uploads/2026/12/ModSecurity-Performance.jpg",
+      "publishedAt": "2026-12-02T11:56:54Z",
+      "content": "SKUDONET’s load balancer ran fast on its own, but turning on the WAF slowed it down considerably. Our engineers traced the cost to ModSecurity itself, the open-source engine behind many web applicati… [+8278 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Drupal AI Initiative: Drupal AI Summit Paris 2026: Session Recap & Slide Decks",
+      "description": "Returning to Paris for its second consecutive year and doubling in size, the Drupal AI Summit brought together end customers, digital agencies, and consultancies actively implementing artificial intelligence solutions.\r\n\n\r\n\nSpeakers, including Drupal AI leade…",
+      "url": "https://www.drupal.org/about/ai/initiatives/blog/drupal-ai-summit-paris-2026-session-recap-slide-decks",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T11:54:08Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [02d0944]: [5.2.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when ...",
+      "description": "[5.2.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when assigning data definitions to RasterField.\n\n\nThe name parameter of the ds_input data definition dictionary\nspecifies where GDAL should write a new raster. Assignments to\nRasterField via dict o…",
+      "url": "https://github.com/django/django/commit/02d09443c441ffc8064206dc4a8bdc6496fa49b0",
+      "urlToImage": "https://opengraph.githubassets.com/c183c032b9bff8d5358e23bab8fed711189ed0f748f5ee0585a7deb1d226ec4b/django/django/commit/02d09443c441ffc8064206dc4a8bdc6496fa49b0",
+      "publishedAt": "2026-12-02T11:45:35Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\n[5.2.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when assigning data definitions to RasterField.\r\nThe `name`… [+939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [6b5d29ea]: [6.0.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when ...",
+      "description": "[6.0.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when assigning data definitions to RasterField.\n\n\nThe name parameter of the ds_input data definition dictionary\nspecifies where GDAL should write a new raster. Assignments to\nRasterField via dict o…",
+      "url": "https://github.com/django/django/commit/6b5d29eae050ac7cf72cc5a407d2094ad8e83789",
+      "urlToImage": "https://opengraph.githubassets.com/9bcaf0b440a117970fc6f0eeae5f810ef7d9623e56014b38445067b4c17c1d1c/django/django/commit/6b5d29eae050ac7cf72cc5a407d2094ad8e83789",
+      "publishedAt": "2026-12-02T11:36:29Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\n[6.0.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when assigning data definitions to RasterField.\r\nThe `name`… [+939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "SmartJSON – Runtime JSON Toolkit by Crazy Pixel Lab",
+      "description": "Standalone runtime JSON toolkit for Unity with JSONPath, typed models, mutation, async loading, Merge, Diff and JSON Patch.• Unity version: 2019.4 LTS or newer• Language level: C# 7.3 or newer• API compatibility: .NET Standard 2.0 / .NET 4.x• Full C# source c…",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/smartjson-runtime-json-toolkit-415816",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/093ede6a-8a65-4801-8681-396d4284345b.jpg",
+      "publishedAt": "2026-12-02T11:32:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [b70d098]: [6.1.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when ...",
+      "description": "[6.1.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when assigning data definitions to RasterField.\n\n\nThe name parameter of the ds_input data definition dictionary\nspecifies where GDAL should write a new raster. Assignments to\nRasterField via dict o…",
+      "url": "https://github.com/django/django/commit/b70d098878ae1a65fa2377be776610500ff44336",
+      "urlToImage": "https://opengraph.githubassets.com/208c30ccb4a04e34e831504f03b0cb674795a225b8ff35777b323cdb21588d9c/django/django/commit/b70d098878ae1a65fa2377be776610500ff44336",
+      "publishedAt": "2026-12-02T11:23:38Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\n[6.1.x] Fixed CVE-2026-124827 -- Rejected non-default drivers when assigning data definitions to RasterField.\r\nThe `name`… [+940 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [a3934ab]: Fixed CVE-2026-124827 -- Rejected non-default drivers when assigning ...",
+      "description": "Fixed CVE-2026-124827 -- Rejected non-default drivers when assigning data definitions to RasterField.\n\n\nThe name parameter of the ds_input data definition dictionary\nspecifies where GDAL should write a new raster. Assignments to\nRasterField via dict objects a…",
+      "url": "https://github.com/django/django/commit/a3934abd4c0d43430efec34d6ae933794df2c2f5",
+      "urlToImage": "https://opengraph.githubassets.com/f0be11b3a874d14e9d2bba0dea5901b960d944f4313da0ecb5589e286c78e1cb/django/django/commit/a3934abd4c0d43430efec34d6ae933794df2c2f5",
+      "publishedAt": "2026-12-02T11:09:16Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\nFixed CVE-2026-124827 -- Rejected non-default drivers when assigning data definitions to RasterField.\r\nThe `name` paramet… [+900 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Joshics.in"
+      },
+      "author": null,
+      "title": "joshics.in: Beyond the Keynote: Fixing Drupal's Update, Recipe, Product, and Funding Gaps",
+      "description": "Beyond the Keynote: Fixing Drupal's Update, Recipe, Product, and Funding Gaps\nbhavinhjoshi\n02/12/2026\n\n \n \n \n \n \n \n \n\nDrupal 12 is days away, and Drupal 10 reaches end of life on December 9, 2026. After nearly two decades of architecting and maintaining Drupa…",
+      "url": "https://joshics.in/blog-post/beyond-keynote-fixing-drupals-update-recipe-product-and-funding-gaps",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T11:05:46Z",
+      "content": "Drupal 12 is days away, and Drupal 10 reaches end of life on December 9, 2026. After nearly two decades of architecting and maintaining Drupal platforms since Drupal 5, I still believe Drupal remains… [+1621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Cursor 併入 Grok Build　OpenAI 模型供應期限過後去向未明",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796207399168\"} -->\nSpaceX 在 11 月 30 日宣佈，把 Cursor 併入 Grok Build，兩款 AI 編程產品統一品牌。OpenAI 模型供應延長至 11 月 25 日的期限已過，但官方未公佈其後安排，亦未確認供應是否已中斷。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"canvasClassName\":\"cn…",
+      "url": "https://www.newmobilelife.com/2026/12/02/cursor-grok-build-openai-models/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/hero-wide.jpg",
+      "publishedAt": "2026-12-02T10:30:10Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796207399168\"} -->\nSpaceX 在 11 月 30 日宣佈，把 Cursor 併入 Grok Build，兩款 AI 編程產品統一品牌。OpenAI 模型供應延長至 11 月 25 日的期限已過，但官方未公佈其後安排，亦未確認供應是否已中斷。\n<!… [+1887 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sulat.com"
+      },
+      "author": "JP Caparas",
+      "title": "Use your free ChatGPT API credits in Laravel",
+      "description": "A friendly reminder: eligible ChatGPT plans return up to $500 a month as API credit, and unused credit expires each cycle. Here's how to claim it, plus seven jobs and seven small apps built with the Laravel AI SDK.",
+      "url": "https://news.sulat.com/2026/11/30/chatgpt-api-credits/",
+      "urlToImage": "https://news.sulat.com/sulat-og/13689.png/?v=1796001709",
+      "publishedAt": "2026-12-02T10:00:00Z",
+      "content": "If you pay for ChatGPT Pro or Business, here’s a friendly reminder: OpenAI gives you free API credits every month, and anything you don’t spend disappears when your billing cycle ends. The benefit st… [+32380 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Omer Dogan",
+      "title": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
+      "description": "The mobile industry spent a decade treating serving cost as a rounding error and engagement as the metric that matters. With metered AI inference APIs, serving cost becomes dominant and latency moves outside the team's control. Teams that set a cost limit per…",
+      "url": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/",
+      "urlToImage": "https://res.infoq.com/articles/mobile-ai-cost-latency-budgets/en/smallimage/mobile-ai-cost-latency-budgets-thumbnail-1795602642335.jpg",
+      "publishedAt": "2026-12-02T09:00:00Z",
+      "content": "<ul><li>A metered inference API turns mobile serving cost from fixed per install into variable per session. Your most engaged users become your most expensive, and engagement stops being an unambiguo… [+19549 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Emmanuel Paraskakis",
+      "title": "Podcast: APIs in the Age of AI: What Changes, What Remains, and What Comes Next?",
+      "description": "In this episode of InfoQ's Domain by Domain podcast, Shweta Vohra speaks with Emmanuel Paraskakis, an API product leader and contributor to Swagger, Apiary, Oracle's cloud-native API gateway, and the OpenAPI Initiative, about how AI agents are changing API de…",
+      "url": "https://www.infoq.com/podcasts/what-changes-remains-comes-next/",
+      "urlToImage": "https://res.infoq.com/podcasts/what-changes-remains-comes-next/en/card_header_image/twitterCard-1795788206367.jpg",
+      "publishedAt": "2026-12-02T09:00:00Z",
+      "content": "<ul><li>Established API design principles, including consistency, meaningful naming, standards compliance, and clear error handling, become increasingly important when APIs are consumed by AI agents.… [+39752 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mayurathavale",
+      "title": "Show HN: An exp Nvim fork with opt-in embedded Python and a config demo",
+      "description": "I was learning how neovim embeds luajit and uses lua to generate it's c headers and then compiles everything together and it was very interesting.But I don't like lua that much so I though if lua is exposing C apis which neovim uses for scripting and letting …",
+      "url": "https://github.com/mayurathavale18/neovim/tree/feat/python-native",
+      "urlToImage": "https://repository-images.githubusercontent.com/1408550047/9ad35fb7-80a2-4b73-a373-2bf456333894",
+      "publishedAt": "2026-12-02T08:59:32Z",
+      "content": "This experimental fork runs Python callbacks inside Neovim with CPython. The\r\npaired demo loads the same keymap from init.lua and init.py. Press ,x in\r\neither session to toggle the task on the curren… [+3674 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "36氪x高山新域 具身智能产业联盟发布仪式+联盟圆桌“关键问题” | 36氪 2026WISE商业之王大会",
+      "description": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。\n 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。\n 接下来，3…",
+      "url": "https://36kr.com/p/4093440076268034?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:27:44Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "description": "AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers own data centers. AWS AI Factories provide dedicated, fully managed AI infras… [+933 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "description": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and mor…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data gro… [+1440 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+      "description": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "content": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This give… [+1143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "大模型之后的AI走向 下一个爆发点在哪里 | 36氪 2026WISE商业之王大会",
+      "description": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。\n 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。\n 接下来，3…",
+      "url": "https://36kr.com/p/4094565465867010?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T06:54:59Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Jobin Augustine",
+      "title": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 2 – walkthrough for DBAs",
+      "description": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\r\n\n<ul>\n<li>Part 1: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Understand the benefits</li>\n<li>Part 2: A walkthrough for DBAs (you are here)</li>\n<li>Part 3: WAIT FOR LSN under load: numbers, tuni…",
+      "url": "https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-2-walkthrough-for-dbas/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T06:03:33Z",
+      "content": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\r\nIn Part 1, I explained why I consider WAIT FOR LSN the most impactful feature of PostgreSQL 19, and how an application can use it instead of synchronou… [+22790 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "foodbaby",
+      "title": "decover-tech/kosha: Apache-2.0 Rust search engine. S3 is the source of truth, NVMe is a cache, compute is disposable. BM25, kNN, and hybrid search with an Elasticsearch-shaped API.",
+      "description": "Apache-2.0 Rust search engine. S3 is the source of truth, NVMe is a cache, compute is disposable. BM25, kNN, and hybrid search with an Elasticsearch-shaped API. - decover-tech/kosha",
+      "url": "https://github.com/decover-tech/kosha",
+      "urlToImage": "https://opengraph.githubassets.com/919677625c02d0cb38f956378fee74b806e78c6803f250f1874f90ee044e96b1/decover-tech/kosha",
+      "publishedAt": "2026-12-02T05:47:02Z",
+      "content": "Apache-2.0 search engine in Rust. S3 is the source of truth, local NVMe is a cache, and compute nodes are disposable. BM25, kNN, and hybrid search behind an Elasticsearch-shaped API.\r\nDecoverAI built… [+8927 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextbigwhat.com"
+      },
+      "author": "Editorial Team",
+      "title": "The Supabase story: How a four-word tagline pushed an incomplete product to the top of hacker news",
+      "description": "Co-founders Paul Copplestone and Ant Wilson discuss how Supabase scaled to manage millions of backend databases.\nThe post The Supabase story: How a four-word tagline pushed an incomplete product to the top of hacker news appeared first on NextBigWhat.",
+      "url": "https://nextbigwhat.com/how-to-build-the-future-supabase-big-ideas/",
+      "urlToImage": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/12/youtube-B73FE9Pypt0.jpg?fit=480%2C360&ssl=1",
+      "publishedAt": "2026-12-02T05:36:03Z",
+      "content": "Managing over 50 million databases requires strict architectural discipline and an eye for changing developer workflows. In this conversation with Y Combinator leaders Jared Friedman and Harj Taggar,… [+2706 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pragathiitads.com"
+      },
+      "author": "Pragathi It Ads Pvt. Ltd",
+      "title": "WhatsApp Marketing for Business Guide",
+      "description": "Learn how Indian SMEs use WhatsApp Marketing, Click-to-WhatsApp Ads, and WhatsApp Business API automation to convert inquiries into paying customers in 2026.",
+      "url": "https://www.pragathiitads.com/blog/whatsapp-marketing-for-business/",
+      "urlToImage": "https://www.pragathiitads.com/blog/whatsapp-marketing-for-business/REPLACE_WITH_YOUR_UPLOADED_FEATURED_IMAGE_URL",
+      "publishedAt": "2026-12-02T05:13:28Z",
+      "content": "Quick Answer How Does WhatsApp Marketing Turn Chats into Customers in 2026?\r\nWhatsApp Marketing allows businesses to capture, qualify, and convert leads inside the messaging app Indian consumers open… [+12701 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "This-week-in-rust.org"
+      },
+      "author": null,
+      "title": "This Week In Rust: This Week in Rust 680",
+      "description": "Hello and welcome to another issue of This Week in Rust!\nRust is a programming language empowering everyone to build reliable and efficient software.\nThis is a weekly summary of its progress and community.\nWant something mentioned? Tag us at\n@thisweekinrust.b…",
+      "url": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T05:00:00Z",
+      "content": "Hello and welcome to another issue of This Week in Rust!\r\nRust is a programming language empowering everyone to build reliable and efficient software.\r\nThis is a weekly summary of its progress and co… [+6115 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "让个体的创造，走向持续的生意｜WISE2026「了不起的OPC」分会场收官",
+      "description": "AI把工具的门槛压到史上最低之后，个体创业真正要跨过的，是从「做出一个项目」到「赢得客户信任」，再到「建立可持续生意」的那道坎。11月27日，WISE2026商业之王大会「了不起的OPC」分会场落幕，OPC创业者、36氪AI测评城市主理人、客户代表与行业伙伴相聚一堂，AI能替一个人干很多活，但解决真实问题、为交付负责、让「了不起」成为动词，依然得由认真做事的本人亲自完成。\n AI正在拓宽个体的能力边界，也重新标定了创业的门槛：相比“用AI做出一个Demo”，今天更稀缺的，是愿意拿出时间与专业、解决真实问题、为最终…",
+      "url": "https://36kr.com/p/4094527687967240?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T03:59:25Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "小红书领投、红杉中国押注，AI运动穿戴硬件公司拿下数亿元融资，模块化手表将上市｜硬氪首发",
+      "description": "作者｜黄楠\n 编辑｜袁斯来\n 硬氪获悉，AI运动穿戴品牌「苔源MossCode」近日已完成数亿元Pre‑A轮融资，本轮由小红书领投、红杉中国跟投，老股东XVC、清流资本持续加注。资金将重点推进产品量产爬坡与供应链体系搭建，扩充运动生理模型及数据平台研发团队，同步落地海外商业化工作。\n MossCode成立于2024年，公司聚焦运动穿戴与个人健康Agent领域，以模块化硬件为数据入口，搭配自研运动健康Agent，构建了从连续生理数据采集、到个性化训练指导的软硬件一体化解决方案。目前，首款产品MossCode PHI…",
+      "url": "https://36kr.com/p/4091600353917572?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T03:21:01Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "独家｜字节剪映系换帅：支颖出任负责人，张楠卸任",
+      "description": "《智能涌现》从多个独立信源独家获悉，近期剪映系完成了一次整体的组织调整：\n 包括剪映、CapCut、即梦、Dreamina、醒图在内的剪映系业务，将整体交由TikTok产品与运营负责人支颖负责。其中，支持即梦的模型算法团队汇报给曾妍，曾妍接管即梦的模型技术，这也显示，字节正在进一步聚焦AI战略，加快业务和模型的融合。\n 原剪映业务负责人张楠（Kelly）会正式转为内部顾问，参与公司文化和管理工作。\n 这是继2026年10月小云雀并入即梦这个小调整后，剪映系的再一轮大调整。\n 接棒剪映的支颖是TikTok核心高管之…",
+      "url": "https://36kr.com/p/4094470921847554?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T02:43:34Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "「谦贞数字」完成超千万元融资，研发长期智能体心智系统，致力实现心智AGI｜36氪首发",
+      "description": "36氪获悉，「谦贞数字」近日宣布已于 2025 年 12 月、2026 年 4 月连续完成两轮融资。其中，最新一轮战略融资由电魂网络独家投资，此前的天使轮投资方为海康威视生态核心科技企业与杭州高新金投5050基金，领甪资本担任长期财务顾问。资金主要用于自研智能体心智系统Emergi的研发、相关产品开发，以及旗下实验室Emergi Lab的研究工作。\n 「谦贞数字」成立于2023年，从智能体人格研究起步。创始人王金鹏博士曾在法国克莱蒙奥弗涅大学及法国国家科学研究中心（CNRS）LIMOS实验室从事博士阶段研究，长期…",
+      "url": "https://36kr.com/p/4093081500729865?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T02:00:00Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "alattaran",
+      "title": "Show HN: Subagents-MCP – Gemini and Codex subscriptions in claude.ai ($0 API)",
+      "description": "Subscription-only multi-model MCP bridge for Claude Code and claude.ai — use your Google (Gemini via agy), ChatGPT (Codex), and Claude subscriptions with $0 API billing - aattaran/subagents-mcp",
+      "url": "https://github.com/aattaran/subagents-mcp",
+      "urlToImage": "https://opengraph.githubassets.com/4726871e8f88ae1f18c981dbc2240814d5017b2a125d74a8b96d4a3c2772cc21/aattaran/subagents-mcp",
+      "publishedAt": "2026-12-02T00:52:10Z",
+      "content": "Use your existing Google (Gemini), ChatGPT (Codex), and Claude subscriptions as selectable agents inside Claude Code and claude.ai with $0 API billing and zero API proxying.\r\nPay-per-token API proxie… [+7331 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布",
+      "description": "今日热点导览\n <ul>\n <li>中国石油、宇树科技等在雄安成立具身智能科技公司，注册资本4800万</li>\n <li>外交部：中方决定将对法国等49国单方面免签政策延长至2028年12月31日</li>\n <li>客服回应耐克官方奥莱店将关闭</li>\n <li>英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空</li>\n <li>考生利用AI作弊现象在韩国催生新商机</li>\n </ul>\n TOP 3大新闻\n 沃伦·巴菲特去世，享年96岁\n 伯克希尔·哈撒韦公司当地时间12月…",
+      "url": "https://36kr.com/p/4094325003567625?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:02:59Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "Tarek Ziade",
+      "title": "Tarek Ziadé: HF: Year One",
+      "description": "I joined Hugging Face last January after two years of building AI in Firefox\nat Mozilla. Moving from a browser vendor to the company that fights for OSS for AI\nwas quite exciting. This is a recap post of (almost) year one at Hugging Face.\n\nAI coding as a tool…",
+      "url": "https://tarekziade.github.io/2026/12/02/hf-year-one/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "2026-12-02\r\nI joined Hugging Face last January after two years of building AI in Firefox\r\nat Mozilla. Moving from a browser vendor to the company that fights for OSS for AI\r\nwas quite exciting. This … [+11646 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-12-01",
+      "description": "The 10 highest-rated articles on\nHacker News\non December 01, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nRoc version 0.1.0, eight years in the making\n(comments)\n</li>\n<li>\nWe Must Pace the Frontier, Part 2\n(comments)\n</li>\n<l…",
+      "url": "https://www.daemonology.net/hn-daily/2026-12-01.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non December 01, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 13,
+    "total": 13
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "Louise Minchin says she had toes removed after Arctic challenge",
+      "description": "The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.",
+      "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - UK",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3b9/live/3c2e61a0-f34d-11f1-8968-a1a462b8c8fa.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T22:15:19+00:00"
+    },
+    {
+      "author": null,
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "description": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Entertainment & Arts",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b10c/live/e6059ea0-f32a-11f1-be71-e7f20e05de79.jpg",
+      "category": "entertainment",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T18:10:39+00:00"
+    },
+    {
+      "author": null,
+      "title": "Social media ban will be 'emergency brake' for online harms, government says",
+      "description": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Technology",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cf/live/673d9800-f327-11f1-9357-3d4f07238939.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T17:14:28+00:00"
+    },
+    {
+      "author": null,
+      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae53/live/60069990-f329-11f1-be71-e7f20e05de79.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T17:10:12+00:00"
+    },
+    {
+      "author": null,
+      "title": "COVID-19 Linked to Increased Kidney Complications in ICU Patients - EMJ",
+      "description": "COVID-19 Linked to Increased Kidney Complications in ICU Patients&nbsp;&nbsp;EMJ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHEtMmhEWURraUExRFpKNWVQMjU5SlVkeTlScHZJNGxmZ1c2VVZ5UUs3TDJWUVVZRjhLaDVVMTF6a0Jsb2swcEFRNWlBNHZ4ZXl1WXVlUzRiVXRId1duV2hrUTVEa19NbkQxUkdYWkVQM2NPaWtyUndQci1lOVhoV0dieDhMMHplTzdSSVdrYlNLbGcwOFNZbS1uNktWWDF3SjZvV3RZdWxQM29hcUE?oc=5",
+      "source": "Google News Health IN",
+      "image": null,
+      "category": "health",
+      "language": "en",
+      "country": "in",
+      "published_at": "2026-12-08T15:05:49+00:00"
+    },
+    {
+      "author": null,
+      "title": "'Sexualised features' of AI chatbots will be regulated, says Lisa Nandy",
+      "description": "The culture secretary is speaking to MPs in the Commons about a social media ban for under-16s.",
+      "url": "https://www.bbc.co.uk/news/videos/c52e82gx8ww1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - UK Politics",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da7e/live/62d521b0-f30f-11f1-99a1-253766e7ad8b.jpg",
+      "category": "politics",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T14:13:05+00:00"
+    },
+    {
+      "author": null,
+      "title": "TRNSMT organisers axe Scotland's biggest music festival",
+      "description": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T14:11:09+00:00"
+    },
+    {
+      "author": null,
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "description": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T14:10:15+00:00"
+    },
+    {
+      "author": null,
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "description": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T10:06:54+00:00"
+    },
+    {
+      "author": null,
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "description": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Africa",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T09:21:13+00:00"
+    },
+    {
+      "author": null,
+      "title": "Mother of Henry Nowak's killer set for early prison release",
+      "description": "Vickrum Digwa's mother Kiran Kaur was jailed for three years in July for assisting an offender.",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - UK",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-08T08:13:56+00:00"
+    },
+    {
+      "author": null,
+      "title": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape - ESPN India",
+      "description": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape&nbsp;&nbsp;ESPN IndiaMan Utd have Igor Thiago on SEVEN-MAN shortlist with one BIG catch&nbsp;&nbsp;TEAMtalkA better striker than Sesko is now pushing to sign for Man Utd&nbsp;&nbsp;Football FanCastTransfer Rumors: Pochettino’s Emergency 7-Player List; Endrick Eyes Premier League&nbsp;&nbsp;Forza FootballReport: Argentine striker on Manchester United’s extensive target list&nbsp;&nbsp;Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWlJ5cmtOSEQxNG05Q3Q3eFVlS2hwd0ZKbGJhbWw4MG4zUjdKbVJMaFJVUEZfUXJydjhOQ0xUYnI0Y2g0M3VTNWN2emxXSE5CdEU3SlRFR1JjR2ZXTkNfa1hUcG95NV96czNtdXhMM0xSWEE2UVNLNVpPYzFNQTNqQks3dng0Rm1UeGFUU1BiREpsSURFd1hEVFJfWFdTWVZ2ZldNMDd6ZjA?oc=5",
+      "source": "Google News Sports IN",
+      "image": null,
+      "category": "sports",
+      "language": "en",
+      "country": "in",
+      "published_at": "2026-12-08T08:10:43+00:00"
+    },
+    {
+      "author": null,
+      "title": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa - News On AIR",
+      "description": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa&nbsp;&nbsp;News On AIRCommonwealth Wrestling Championships 2026: Aman Sehrawat, Sujeet Kalkal crowned champions as India complete golden 30&nbsp;&nbsp;OlympicsMLIRC wrestlers win 3 medals at Commonwealth Championships&nbsp;&nbsp;The Times of IndiaIndia sweep all Greco-Roman golds&nbsp;&nbsp;The HitavadaSunny Kumar claims Commonwealth wrestling gold in South Africa&nbsp;&nbsp;NYOOOZ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDF3djdwTE82VjJnZ0c4VHBiN2tTMHFSR20yOGpESjdYLVJ5YmVOUkt1amV5a192Z3p3NENKajVzX3RLVC1IRzNvZWlMclJyc1FjV2djVHBfWGplX3dYVldTaWI3ZnN5QllLRURfbG5Da2tPeFRzU1l5bk1RcG1LTE5KQW1HakNua3lWUGpnX1l0MHota2w1REYzbG4wM1ZtcUxRcjFQZDRBTVl4TGxFMjZ2Uk9URzYxeHoxdldJMA?oc=5",
+      "source": "Google News Sports IN",
+      "image": null,
+      "category": "sports",
+      "language": "en",
+      "country": "in",
+      "published_at": "2026-12-08T08:10:39+00:00"
+    }
+  ]
+}

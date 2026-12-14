@@ -1,0 +1,864 @@
+{
+  "status": "ok",
+  "totalResults": 66,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "CryptoSlate"
+      },
+      "author": "Liam Akiba Wright",
+      "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
+      "description": "Cloudflare logged three minor service incidents, while a parody profile claimed insider knowledge and Downdetector flagged user reports.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in yo…",
+      "url": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/",
+      "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/cloudflare-rumor-megaphone-960x720.webp",
+      "publishedAt": "2026-12-09T23:50:41Z",
+      "content": "Internet infrastructure company Cloudflare said it was operating normally as breach rumors spread among Bitcoin accounts on X on Dec. 8.\r\nBy early Dec. 9, outage tracker Downdetector had flagged user… [+5110 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Lee Peterson",
+      "title": "Understanding Quantum Risk and the Role of PQC in the WAN",
+      "description": "Secure your WAN against quantum threats via awareness, prioritization, and crypto-agility. Cisco provides the tools and hybrid cryptography needed to transition to PQC-safe algorithms without disrupting network availability.",
+      "url": "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/Rapid-response-PQC-Routing-blog-feature-Option-1.png",
+      "publishedAt": "2026-12-09T23:30:54Z",
+      "content": "If you are a network team managing branch locations, it is a good moment to ask: as cryptography evolves, how will my WAN connection protect sensitive data, authenticate devices at either end, and st… [+7466 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Conversation Africa"
+      },
+      "author": "Chetan Jaiswal",
+      "title": "AI helped find a weakness in internet security – what it means for your digital privacy",
+      "description": "AI models are beginning to undermine cryptography – in theory. But potential future AIs pose a threat to your privacy today. Here’s how.",
+      "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+      "urlToImage": "https://images.theconversation.com/files/777462/original/file-20261209-62-uv44qu.jpg?ixlib=rb-4.1.1&rect=0%2C351%2C4256%2C2128&q=45&auto=format&w=1356&h=668&fit=crop",
+      "publishedAt": "2026-12-09T23:16:13Z",
+      "content": "Is AI coming for your private information? KentWeakley/iStock via Getty Images\r\nAnthropic researchers using artificial intelligence found a weakness in the math that underlies widely used cryptograph… [+6586 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Substack.com"
+      },
+      "author": "xMKx",
+      "title": "Show HN: PureQoin – Post Quantum Cryptocurrency",
+      "description": "An idea that I've had for a long time, 3 pillar system:\n1) Cryptocurrency that evolves with cryptography.\n2) Mining has a purpose\n3) Transactions are up to par with bank speedsTestnet prototype, eager to make it a community.\n\nComments URL: https://news.ycombi…",
+      "url": "https://60devminutes.substack.com/p/can-ai-build-a-post-quantum-cryptocurrency",
+      "urlToImage": "https://substackcdn.com/image/fetch/$s_!EO9N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a353bba-c34a-43b3-9105-40474b548967_1600x900.png",
+      "publishedAt": "2026-12-09T22:28:30Z",
+      "content": "I must admit that for this episode, Id already done some groundwork on the idea, the pain points and the whitepapers. This episode is a bit different. In #001 and #002, I had a product idea and wante… [+15229 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+      "description": "Zero-trust security company Xage Security Inc., which offers an identity-based platform for protecting critical infrastructure and artificial intelligence agents, today announced that it has raised $65 million in new funding. Founded in 2017, Xage offers the …",
+      "url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2025/10/xage.png",
+      "publishedAt": "2026-12-09T22:24:42Z",
+      "content": "Zero-trust security company Xage Security Inc., which offers an identity-based platform for protecting critical infrastructure and artificial intelligence agents, today announced that it has raised $… [+4370 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Kodak brings back microfilm as a backup against digital data loss",
+      "description": "Kodak announced it’s making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography alg…",
+      "url": "https://biztoc.com/x/7af5a667d59fd26d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-09T22:05:22Z",
+      "content": "Kodak announced its making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, an… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mjtsai.com"
+      },
+      "author": "Michael Tsai",
+      "title": "NSA Restrictions on AI Cryptography Work",
+      "description": "Raphael Satter (Hacker News, Slashdot): The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to fi…",
+      "url": "https://mjtsai.com/blog/2026/12/09/nsa-restrictions-on-ai-cryptography-work/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T21:33:48Z",
+      "content": "Raphael Satter (Hacker News, Slashdot):\r\nThe US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with t… [+1892 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Google’s New Quantum Research Raises Concerns About Bitcoin and Ethereum. What About XRP?",
+      "description": "Google’s New Quantum Research Raises Concerns About Bitcoin and Ethereum. What About XRP?\nXRP (CRYPTO: XRP) isn’t mentioned in Google’s recent quantum research, but the findings relate to the same type of cryptography that secures it. According to Google Quan…",
+      "url": "https://biztoc.com/x/917c53a6238cd900",
+      "urlToImage": "https://cdn.biztoc.com/917c53a6238cd900_s.webp",
+      "publishedAt": "2026-12-09T20:50:59Z",
+      "content": "Googles New Quantum Research Raises Concerns About Bitcoin and Ethereum. What About XRP?XRP (CRYPTO: XRP) isnt mentioned in Googles recent quantum research, but the findings relate to the same type o… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cheezburger.com"
+      },
+      "author": "Etai Eshet Etai Eshet",
+      "title": "Your Weekly Millennial Meme Roundup Is Bracing for 2027 (December 9, 2026)",
+      "description": "Every generation gets its turn at being the confused one. Our parents never understood us because we were the ones bringing in the cultural shifts and using the new technology, so we were the experts, and they got a lecture about the internet. This time nobod…",
+      "url": "https://cheezburger.com/47626245/your-weekly-millennial-meme-roundup-is-bracing-for-2027-december-9-2026",
+      "urlToImage": "https://i.chzbgr.com/thumb/google/47626245/h4258D04B/your-weekly-millennial-meme-roundup-is-bracing-for-2027-december-9-2026",
+      "publishedAt": "2026-12-09T20:45:00Z",
+      "content": "Every generation gets its turn at being the confused one. Our parents never understood us because we were the ones bringing in the cultural shifts and using the new technology, so we were the experts… [+394 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development",
+      "description": "Anthropic said Tuesday it is restricting the use of its Claude models to prevent them from breaking cryptography. The announcement came on the same day Microsoft's president urged \"legal limits\" on the technology's most dangerous capabilities.",
+      "url": "https://biztoc.com/x/e46b6168b8629ff9",
+      "urlToImage": "https://cdn.biztoc.com/e46b6168b8629ff9_s.webp",
+      "publishedAt": "2026-12-09T20:17:34Z",
+      "content": "Anthropic said Tuesday it is restricting the use of its Claude models to prevent them from breaking cryptography. The announcement came on the same day Microsoft's president urged \"legal limits\" on t… [+97 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+      "description": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
+      "url": "https://biztoc.com/x/c2c10b446ae4f292",
+      "urlToImage": "https://cdn.biztoc.com/c2c10b446ae4f292_s.webp",
+      "publishedAt": "2026-12-09T19:47:29Z",
+      "content": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.\r\nThis story appeared on theblock.co, 2026-12-09 19:41:09."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Decrypt Staff",
+      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+      "description": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+      "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/solana-decrypt-style-04-gID_7.png",
+      "publishedAt": "2026-12-09T19:46:03Z",
+      "content": "In brief\r\n<ul><li>The Solana Foundation launched a 60-member Post-Quantum Working Group to coordinate the network's shift to quantum-resistant cryptography.</li><li>It's targeting post-quantum asset … [+2939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Samantha Subin",
+      "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+      "description": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
+      "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108137406-17458547422025-03-25t214442z_1404614266_rc2jkda1kvqf_rtrmadp_0_paloalto-stocks.jpeg?v=1753825094&w=1200&h=675",
+      "publishedAt": "2026-12-09T18:33:24Z",
+      "content": "Palo Alto Networks CEO Nikesh Arora called for a coordinated overhaul to meet post-quantum encryption standards as cybersecurity firms race to keep up with demand amid a surge in artificial intellige… [+2191 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "description": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin.\nMatthew Prince’s security warning has turned X into crypto vs. Cloudflare\nThe Cloudflare CEO’s vagueposti…",
+      "url": "https://biztoc.com/x/76db6e895967f32b",
+      "urlToImage": "https://cdn.biztoc.com/76db6e895967f32b_s.webp",
+      "publishedAt": "2026-12-09T18:32:10Z",
+      "content": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin.Matthew Princes security warning has turned X … [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Kodak brings back microfilm as a backup against digital data loss",
+      "description": "Kodak announced it’s making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography alg…",
+      "url": "https://biztoc.com/x/f74828ebd1b47ec0",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-09T18:32:02Z",
+      "content": "Kodak announced its making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, an… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+      "description": "Palo Alto Networks CEO Nikesh Arora called for a coordinated overhaul to meet post-quantum encryption standards as cybersecurity firms race to keep up with demand amid a surge in artificial intelligence-powered attacks.\n\"Updating cryptography is going to be l…",
+      "url": "https://biztoc.com/x/63e980dcd8e482e2",
+      "urlToImage": "https://cdn.biztoc.com/63e980dcd8e482e2_s.webp",
+      "publishedAt": "2026-12-09T18:31:55Z",
+      "content": "Palo Alto Networks CEO Nikesh Arora called for a coordinated overhaul to meet post-quantum encryption standards as cybersecurity firms race to keep up with demand amid a surge in artificial intellige… [+138 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Stevie Bonifield",
+      "title": "Kodak brings back microfilm as a backup against digital data loss",
+      "description": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography alg…",
+      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2302992816.jpg?quality=90&strip=all&crop=0,10.735903990993,100,78.528192018013",
+      "publishedAt": "2026-12-09T18:19:40Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nNow microfilms sales pitch is being a cyber attack-proof way to store data.\r\nNow microfilms sales pitch is being a cyber attack-proof way to store data.\r\nby\r\nSte… [+2173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban",
+      "description": "Sam McCandlish, a cofounder of Anthropic, announced the restrictions in an X post on Tuesday. McCandlish is second from the left.\nBrendan McDermid/Reuters\nAnthropic updated Claude to block math queries related to cryptography.\nMathematicians slammed the AI co…",
+      "url": "https://biztoc.com/x/7865bc4dc6181a6a",
+      "urlToImage": "https://cdn.biztoc.com/7865bc4dc6181a6a_s.webp",
+      "publishedAt": "2026-12-09T18:16:24Z",
+      "content": "Sam McCandlish, a cofounder of Anthropic, announced the restrictions in an X post on Tuesday. McCandlish is second from the left.Brendan McDermid/ReutersAnthropic updated Claude to block math queries… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Sudeep Singh Sr Manager",
+      "title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+      "description": "IntroductionIn November 2026, Zscaler ThreatLabz identified a campaign conducted by an unidentified Chinese-speaking threat actor. The threat actor utilized Cairn, an open source agentic offensive framework (AOF), along with the DeepSeek-Flash-Cyber AI model …",
+      "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/cairn_blog_cover.jpg",
+      "publishedAt": "2026-12-09T18:05:58Z",
+      "content": "ThreatLabz analyzed the prompts used by the threat actor to guide the AI-assisted attacks and identified several repeatable operational playbooks. Based on our analysis, the threat actor extensively … [+6597 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Truman Dickerson",
+      "title": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban",
+      "description": "Mathematicians slammed Anthropic, calling an update to Claude's user policy limiting cryptographic research an undemocratic move.",
+      "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
+      "urlToImage": "https://i.insider.com/6b19700d05ebedb9d388a3bf?width=1200&format=jpeg",
+      "publishedAt": "2026-12-09T17:58:07Z",
+      "content": "Sam McCandlish, a cofounder of Anthropic, announced the restrictions in an X post on Tuesday. McCandlish is second from the left.Brendan McDermid/Reuters\r\n<ul><li>Anthropic updated Claude to block ma… [+2847 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban - Business Insider",
+      "description": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban  Business Insider",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0w5c1dnd3J5MlUyX3BHQmZEdmZ6ZWxwRmZSSWxON3ZCMU50dDUzUjFuc0tPSU4tV1UzWWhMa2QxSnJwWlBNZTdTTjhtdXctWWx5V1VlSWdDY0FQVlJRTzVudlBaNXB3OGplcmZNZk5pa0VLSkxzQlAwdXFLMjJYRjRqTm50OGJWR1FLQzNFZko?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDv_Xv0jgHgZdM6ekrDWaPlEXChLXB4fe5NU9u3zyuOjqOl7NDxoVH_sON5OAj9zwPyX_jQV__INznqr8LesPPOapW-w6Pj",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:58:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "description": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to “immediately accelerate the transition to post-quantum cryptography” and the worl…",
+      "url": "https://biztoc.com/x/c6d8ad7119f82aad",
+      "urlToImage": "https://cdn.biztoc.com/c6d8ad7119f82aad_s.webp",
+      "publishedAt": "2026-12-09T17:46:19Z",
+      "content": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to immediately accelerat… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Robert Hart",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "description": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the worl…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0,9.9676601489831,100,80.064679702034",
+      "publishedAt": "2026-12-09T17:34:17Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nHow soon is soon?\r\nby\r\nRobert HartClose\r\nPosts from this author will be added to your daily email digest and your homepage feed.\r\nFollow\r\nFollowSee All by Robert… [+8922 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Darkside Deployer 1.0.1",
+      "description": "Darkside Deployer is a macOS developer utility by Koingo Software for building Windows Installer MSI packages and EXE setup programs directly from a compiled Windows application folder on your Mac. Key Features Reusable Installer Projects: Save configurations…",
+      "url": "https://post.rlsbb.cc/darkside-deployer-1-0-1/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:30:12Z",
+      "content": "Darkside Deployer is a macOS developer utility by Koingo Software for building Windows Installer MSI packages and EXE setup programs directly from a compiled Windows application folder on your Mac. \r… [+689 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Europa.eu"
+      },
+      "author": null,
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "urlToImage": "https://www.ecb.europa.eu/press/key/shared/img/socialmedia/social-default.jpg?0dbb2de262f4f1fcaeae410be132177a",
+      "publishedAt": "2026-12-09T17:30:00Z",
+      "content": "Opening remarks by Frank Elderson, Member of the Executive Board of the ECB and Vice-Chair of the Supervisory Board of the ECB, at the Grand Continent Summit \r\nAosta, 9 December 2026\r\nThank you for i… [+22170 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Data Guardian 8.0.1",
+      "description": "Data Guardian is a secure database application. Security and privacy are two of the most important issues in today's world; leaving passwords on sticky notes around your computer simply will not cut it anymore. Data Guardian is a secure database application w…",
+      "url": "https://post.rlsbb.cc/data-guardian-8-0-1/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:27:47Z",
+      "content": "Data Guardian is a secure database application. Security and privacy are two of the most important issues in today's world; leaving passwords on sticky notes around your computer simply will not cut … [+1163 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic's New Claude Safeguards Explained: What Will They Change",
+      "description": "A week after U.S. security agencies warned that artificial intelligence (AI) labs had uncovered weaknesses in some of the cryptography in use today, Anthropic has placed new limits on Claude that stop users from developing ways to break the internet's core en…",
+      "url": "https://biztoc.com/x/64fc0c7a4c11fbb8",
+      "urlToImage": "https://cdn.biztoc.com/64fc0c7a4c11fbb8_s.webp",
+      "publishedAt": "2026-12-09T17:17:23Z",
+      "content": "A week after U.S. security agencies warned that artificial intelligence (AI) labs had uncovered weaknesses in some of the cryptography in use today, Anthropic has placed new limits on Claude that sto… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "ET Online",
+      "title": "RBI panel proposes 21 measures to prepare financial sector for quantum computing risks",
+      "description": "A Reserve Bank of India-appointed expert committee has proposed 21 recommendations under the SETU framework. These recommendations aim to bolster the financial sector's readiness for risks associated with quantum computing. Financial institutions are encourag…",
+      "url": "https://m.economictimes.com/news/economy/finance/rbi-proposes-21-strategic-measures-for-financial-sector-to-combat-quantum-computing-risks/articleshow/136600486.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136600518,resizemode-4,width-1200,height-900,imgsize-165932,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-09T17:08:35Z",
+      "content": "A Reserve Bank of India-appointed expert committee has proposed 21 recommendations under the SETU framework to help the financial sector prepare for risks arising from advances in quantum computing, … [+3269 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "EFF"
+      },
+      "author": "Hudson Hongo",
+      "title": " New Year, New Age Gates | EFFector 38.22",
+      "description": "Come January 2027, everyday social media browsing in two of the country's largest states will look noticeably different. Under the guise of safety, age-gating mandates in California and New York will trade away everyday user privacy and free expression while …",
+      "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
+      "urlToImage": "https://www.eff.org/files/banner_library/effector-green-web.png",
+      "publishedAt": "2026-12-09T17:02:25Z",
+      "content": "Come January 2027, everyday social media browsing in two of the country's largest states will look noticeably different. Under the guise of safety, age-gating mandates in California and New York will… [+1063 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Offsec.com"
+      },
+      "author": "OffSec Team",
+      "title": "How Security Teams Should Respond When a Headline Says AI Broke Encryption",
+      "description": "OffSec uses Anthropic’s lattice cryptography research to illustrate three questions security teams can ask and a drill they can run this week.\nThe post How Security Teams Should Respond When a Headline Says AI Broke Encryption appeared first on OffSec.",
+      "url": "https://www.offsec.com/blog/how-security-teams-should-respond-when-a-headline-says-ai-broke-encryption/",
+      "urlToImage": "https://www.offsec.com/app/uploads/2026/12/How-Security-Teams-Should-Respond-When-a-Headline-Says-AI-Broke-Encryption-1200x628-1.png",
+      "publishedAt": "2026-12-09T16:38:58Z",
+      "content": "OffSec uses Anthropics lattice cryptography research to illustrate three questions security teams can ask and a drill they can run this week.\r\nWhen a headline says AI broke encryption, security teams… [+3239 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+      "description": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
+      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg",
+      "publishedAt": "2026-12-09T16:16:03Z",
+      "content": "In brief\r\n<ul><li>Google Quantum AI researchers estimate that 13 quantum-networked computers could recover a Bitcoin private key in approximately 21 seconds.</li><li>The theoretical probability of re… [+4534 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Anthropic Bans Use of Claude To Research Vulnerabilities In Widely Used Encryption",
+      "description": "Anthropic has banned all Claude users from using its latest models to discover vulnerabilities in widely used cryptographic algorithms, their post-quantum replacements and secure communication protocols. The restrictions extend even to verified cybersecurity …",
+      "url": "https://it.slashdot.org/story/26/12/08/2318231/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+      "urlToImage": "https://a.fsdn.com/sd/topics/encryption_64.png",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "content": "The company said Tuesday that the new guardrails are in effect in Mythos 5.2, Opus 5.5, and Fable 5.2, and will apply to all users. The block will even extend to users in Anthropic's Cyber Verificati… [+834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Computationalcomplexity.org"
+      },
+      "author": "Lance Fortnow",
+      "title": "Cryptography Primer",
+      "description": "On December 2, the US National Security Agency advised an immediate transition to post-quantum cryptography . On December 5, OpenAI and Anth...",
+      "url": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T15:04:05Z",
+      "content": "On December 2, the US National Security Agency advised an immediate transition to post-quantum cryptography. On December 5, OpenAI and Anthropic issued a joint statement:\r\nIn recent months, while tes… [+4240 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Varonis",
+      "title": "Cookie Monster: Kwiba no kongera kugaragaza icyizere muri Okta",
+      "description": "Menya uburyo Varonis yakoresheje uburyo bwa MCP bushukana kugira ngo yerekane ko Okta yibwe, ikoreshwa nabi rya token za OAuth, n'akamaro ko kurinda imyitozo.",
+      "url": "https://hackernoon.com/lang/rw/cookie-monster-stealing-and-replaying-trust-in-okta",
+      "urlToImage": "https://hackernoon.imgix.net/images/InxBRjRIs6M1kdhuWcyNHiiUrxm1-c983bku.jpeg",
+      "publishedAt": "2026-12-09T14:46:54Z",
+      "content": "Ibimenyetso byigitekerezo cya Varonis Threat Labs bigaragaza uburyo kwishyira hamwe kwa MCP mu buryo butari bwo bishobora gutuma habaho kwibwa kwabantu mu gihe cyimibonano mpuzabitsina.\r\n Ibintu by'i… [+18878 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Greenbone.net"
+      },
+      "author": "Greenbone AG",
+      "title": "GreenboneOS: Start Your Post-Quantum Migration With a Crypto Inventory",
+      "description": "The NSA urged operators of national security systems to speed up their move to post-quantum cryptography on 2 December. A day later, the BSI repeated its advice to companies, authorities and organisations to switch quickly. Both start with the same step: find…",
+      "url": "https://www.greenbone.net/en/blog/crypto-inventory-post-quantum-migration/",
+      "urlToImage": "https://www.greenbone.net/wp-content/uploads/EN_crypto-inventory-first-step-post-quantum.jpeg",
+      "publishedAt": "2026-12-09T14:46:05Z",
+      "content": "The NSA urged operators of national security systems to speed up their move to post-quantum cryptography on 2 December. A day later, the BSI repeated its advice to companies, authorities and organisa… [+2525 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure",
+      "description": "Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI’s runtime data loss prevention for AI agents, stops…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-09T14:46:05Z",
+      "content": "Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. \r\nAgent DL… [+5152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Zenity runs AI agent skills in a sandbox to catch malicious behavior",
+      "description": "Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of AI agent skills befor…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-09T14:38:06Z",
+      "content": "Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help en… [+3636 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Varonis",
+      "title": "คุกกี้มอนสเตอร์: การขโมยและการเล่นซ้ำความไว้วางใจใน Okta",
+      "description": "เรียนรู้วิธีที่ Varonis ใช้การผสานรวม MCP ที่หลอกลวงเพื่อสาธิตการโจรกรรมเซสชัน Okta การใช้โทเค็น OAuth ในทางที่ผิด และความสำคัญของการปกป้องเซสชัน",
+      "url": "https://hackernoon.com/lang/th/cookie-monster-stealing-and-replaying-trust-in-okta",
+      "urlToImage": "https://hackernoon.imgix.net/images/InxBRjRIs6M1kdhuWcyNHiiUrxm1-c983bku.jpeg",
+      "publishedAt": "2026-12-09T14:27:37Z",
+      "content": "Varonis Threat Labs MCP \r\n<ul><li> MCP Okta HttpOnly</li><li> Admin Console IP/ASN Okta OAuth API </li><li> Okta </li></ul>Cookie-Bite MFA Cookie Monster Okta Admin Console \r\n IP Okta Admin Console O… [+2808 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "simonpn",
+      "title": "Show HN: Opencbom – which of your dependencies use quantum-vulnerable crypto",
+      "description": "Look up the cryptography inside open-source packages: an open registry of CBOMs (CycloneDX) with quantum-vulnerable algorithms marked - opencbom/opencbom",
+      "url": "https://github.com/opencbom/opencbom",
+      "urlToImage": "https://opengraph.githubassets.com/ccc948786db68a7926eba4f70e46ebf402ec6e84111e137a94daa54aadc8a3f5/opencbom/opencbom",
+      "publishedAt": "2026-12-09T13:42:28Z",
+      "content": "Look up the cryptography inside open-source packages.An open registry of cryptographic bills of materials (CBOMs) for npm, PyPI, Maven, Go, crates.io and NuGet packages,with every algorithm, the file… [+8428 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mroops0111",
+      "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
+      "description": "I built openapi-mcp-gateway, which turns an OpenAPI spec into an MCP server. There are already many similar projects, but I added features that I found useful in practice and that are often overlooked, including multiple auth methods, dynamic tool exposure, a…",
+      "url": "https://github.com/mroops0111/openapi-mcp-gateway",
+      "urlToImage": "https://repository-images.githubusercontent.com/1214038989/20b06335-9b43-4833-8512-3dee2363be0c",
+      "publishedAt": "2026-12-09T13:40:32Z",
+      "content": "Mount any OpenAPI spec as a Model Context Protocol (MCP) server from one YAML file, with no code to write. Fine-grained access control decides who may call each operation and which values the model m… [+1421 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Subrata Panda",
+      "title": "Banks, financial institutions must get quantum-ready by 2029: RBI panel",
+      "description": "The expert committee has proposed 21 recommendations under the SETU framework, calling for board-approved quantum policies and phased adoption of post-quantum cryptography",
+      "url": "https://www.business-standard.com/finance/news/rbi-panel-calls-for-quantum-ready-banking-system-by-2029-board-oversight-126120901095_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/04/full/1793780659-2742.JPG",
+      "publishedAt": "2026-12-09T13:38:32Z",
+      "content": "An eight-member expert committee constituted by the Reserve Bank of India (RBI) has recommended a phased transition towards quantum-safe technology across the financial sector, calling on banks and o… [+4148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Sinisa Markovic",
+      "title": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
+      "description": "GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket reported. “In total we identified more than 3,500 malicious rep…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/09092051/fake-error-software-1500.webp",
+      "publishedAt": "2026-12-09T12:50:53Z",
+      "content": "GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket rep… [+3630 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Salesforce CEO Marc Benioff says he is surprised by what AI models from OpenAI and Anthropic found in classical encryption",
+      "description": "AI models from OpenAI and Anthropic uncovered flaws in established public-key cryptography like P-256. Following these discoveries, major web browsers decided to expedite their transition to advanced cryptographic standards. This initiative is scheduled to cu…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/salesforce-ceo-marc-benioff-says-he-is-surprised-by-what-ai-models-from-openai-and-anthropic-found-in-classical-encryption/articleshow/136593541.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136593694/136593694.jpg",
+      "publishedAt": "2026-12-09T12:47:25Z",
+      "content": "Days after AI models from OpenAI and Anthropic uncovered weaknesses in classical public-key cryptography, specifically the widely used P-256 elliptic curve, Salesforce CEO Marc Benioff has said that … [+3093 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "Anthropic Limits Claude’s Ability to Find New Weaknesses in Encryption",
+      "description": "Anthropic restricts Claude from developing new cryptographic attacks, citing growing AI capabilities that could threaten widely used encryption. Anthropic just told Claude to stop helping anyone get better at breaking cryptography. The company’s changelog say…",
+      "url": "https://securityaffairs.com/205087/hacking/anthropic-limits-claudes-ability-to-find-new-weaknesses-in-encryption.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2026/02/Anthropic-Claude-Code-Security.png",
+      "publishedAt": "2026-12-09T12:41:42Z",
+      "content": "Anthropic Limits Claude’s Ability to Find New Weaknesses in Encryption\r\nAnthropic just told Claude to stop helping anyone get better at breaking cryptography. The company’s changelog says it has expa… [+5296 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Schneier.com"
+      },
+      "author": "Bruce Schneier",
+      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+      "description": "This essay originally appeared in The Guardian.\nIt’s been a crazy week for cryptography and AI.\nFor those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transacti…",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T12:03:33Z",
+      "content": "This essay originally appeared in The Guardian.\r\nIt’s been a crazy week for cryptography and AI.\r\nFor those who aren’t following the details, cryptography is the complex mathematics of modern secret … [+7200 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic bans models from being used to break cryptography",
+      "description": "Anthropic banned the use of its models to research or develop methods to break cryptography, pointing to the threat AI poses to even the most advanced security systems. AI-powered hacking has in recent months become an industrial-scale threat, with government…",
+      "url": "https://biztoc.com/x/115ffeaec2fecb30",
+      "urlToImage": "https://cdn.biztoc.com/115ffeaec2fecb30_s.webp",
+      "publishedAt": "2026-12-09T11:59:55Z",
+      "content": "Anthropic banned the use of its models to research or develop methods to break cryptography, pointing to the threat AI poses to even the most advanced security systems. AI-powered hacking has in rece… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Anthropic tests giving Claude agents their own credentials",
+      "description": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source:…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/03/11120920/anthropic-1-1500.webp",
+      "publishedAt": "2026-12-09T11:05:17Z",
+      "content": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Cl… [+1849 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "description": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.\n\"Starting today, our Usage Policy will prohibit u…",
+      "url": "https://biztoc.com/x/26af51a05530a3ba",
+      "urlToImage": "https://cdn.biztoc.com/26af51a05530a3ba_s.webp",
+      "publishedAt": "2026-12-09T10:44:17Z",
+      "content": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cry… [+157 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "ET Online",
+      "title": "Why Bitcoin’s quantum upgrade is so hard? | TechPulse",
+      "description": "<p>Anthropic and OpenAI independently found weaknesses in some of the cryptography that protects the internet. Both companies moved up their own security upgrades to the first half of 2027. They say the findings leave existing post-quantum standards unaffecte…",
+      "url": "https://economictimes.indiatimes.com/news/short-videos/why-bitcoins-quantum-upgrade-is-so-hard-techpulse/videoshow/136589165.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136589165,width-1200,height-900,overlay-economictimes/news/short-videos/why-bitcoins-quantum-upgrade-is-so-hard-techpulse.jpg",
+      "publishedAt": "2026-12-09T10:34:01Z",
+      "content": "Anthropic and OpenAI independently found weaknesses in some of the cryptography that protects the internet. Both companies moved up their own security upgrades to the first half of 2027. They say the… [+358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption",
+      "description": "Anthropic has changed its rules for Claude after AI labs found weaknesses in the cryptography that protects the internet. The new policy covers attacks on current and future encryption standards.",
+      "url": "https://biztoc.com/x/a1ce8a6bb8da8a8e",
+      "urlToImage": "https://cdn.biztoc.com/a1ce8a6bb8da8a8e_s.webp",
+      "publishedAt": "2026-12-09T09:59:14Z",
+      "content": "Anthropic has changed its rules for Claude after AI labs found weaknesses in the cryptography that protects the internet. The new policy covers attacks on current and future encryption standards.\r\nTh… [+54 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development - Tech Xplore",
+      "description": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development  Tech Xplore",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMijwFBVV95cUxORlV6SlZ6N0RyRWxTbl9ObVlrUGN3TTBoQTA4OFUtUUZKenkwOGFwWkFLbXZhaHJBcnVDMzNYM05ERVc5OTV3ZVI5d2h2MkJmOUkxRUYtRS12Z3JhYkE2ZVRLRjVjUHVsSmxiaTFoTWgwZEFhYXpCZUR3U3RBWm5KR3lsdGdORFRqLU1Id2Zqdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCbM_n78SS2BCasODClPx9Td4PZbv0F2xPnhHS7lSa9LNCsr3LKva41lGrdxsosnUdcNtlno-G6jxKFv38yKd5m_ugYae50",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T09:14:49Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Dhawal Sharma Executive Vice President",
+      "title": "New Innovations For Securing AI Agents Everywhere",
+      "description": "IntroductionMost enterprises are no longer deciding whether to adopt AI. Employees use assistants every day, developers run coding agents on their laptops, and business teams connect agents to systems that hold sensitive data. Adoption has moved faster than t…",
+      "url": "https://www.zscaler.com/blogs/security-research/new-innovations-securing-ai-agents-everywhere",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/sec4ai-launch-blogheader-700x467.jpg",
+      "publishedAt": "2026-12-09T08:22:05Z",
+      "content": "Much of the newest AI activity happens on the endpoint. Desktop assistants, coding agents and IDE extensions run locally, call tools, read files and act on a user's behalf. A good deal of that activi… [+2274 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anthropic.com"
+      },
+      "author": null,
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "url": "https://www.anthropic.com/legal/aup",
+      "urlToImage": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "publishedAt": "2026-12-09T06:18:25Z",
+      "content": "Our Usage Policy (also referred to as our Acceptable Use Policy or AUP) applies to anyone who submits inputs to Anthropics products or services, all of whom we refer to as users. This includes indivi… [+32367 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+      "description": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
+      "url": "https://biztoc.com/x/9a13dc024b3b10de",
+      "urlToImage": "https://cdn.biztoc.com/9a13dc024b3b10de_s.webp",
+      "publishedAt": "2026-12-09T05:27:37Z",
+      "content": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.\r\nThis story appeared on theblock.co, 20… [+17 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Risky.biz"
+      },
+      "author": "James Wilson",
+      "title": "Risky Business #863 -- Live from the apocalypse",
+      "description": "On this week’s show Patrick Gray and James Wilson are joined by Dmitri Alperovitch to talk through the week’s cybersecurity news, including:\n\n<ul>\n <li>There might be something to the 2026 crypto panic after all</li>\n <li>Australian supermarket giant Woolwort…",
+      "url": "https://risky.biz/RB863/",
+      "urlToImage": "https://risky.biz/static/img/RB-OG-Social.jpg",
+      "publishedAt": "2026-12-09T04:06:35Z",
+      "content": "Presented by\r\nOn this weeks show Patrick Gray and James Wilson are joined by Dmitri Alperovitch to talk through the weeks cybersecurity news, including:\r\n<ul><li>There might be something to the 2026 … [+4489 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Days after issuing a rare joint statement with its biggest rival, OpenAI; Anthropic changes its Claude usage policy; says: Starting today, Claude cannot be used to ...",
+      "description": "In a notable policy update, Anthropic has prohibited Claude AI from devising methods to compromise cryptography. This decision follows a joint declaration with OpenAI that points out existing weaknesses in the realm of internet cryptography. The firm's object…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/days-after-issuing-a-rare-joint-statement-with-its-biggest-rival-openai-anthropic-changes-its-claude-usage-policy-says-starting-today-claude-cannot-be-used-to-/articleshow/136579376.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136579382/136579382.jpg",
+      "publishedAt": "2026-12-09T04:00:08Z",
+      "content": "Anthropic has changed its Usage policy for Claude. The company has announced that it has expanded cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to \"brea… [+4246 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CryptoSlate"
+      },
+      "author": "Liam Akiba Wright",
+      "title": "Bitcoin’s cryptography gets a new stress test without a quantum computer",
+      "description": "Yu Yu’s team says it solved the smaller challenge in about three and a half days using an academic CPU cluster.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/bitcoins-cryptography-gets-a-new-stress-test-without-a-quantum-computer/",
+      "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-curve-benchmark-scale-960x720.webp",
+      "publishedAt": "2026-12-09T03:40:24Z",
+      "content": "Cryptographer Yu Yu reported on Dec. 8 that his team recovered the hidden number in a cryptography challenge called secp112k1 in about three and a half days, and the smaller test curve shares an equa… [+4675 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Bloomberg",
+      "title": "Anthropic bans its Claude AI from developing methods to break cryptography",
+      "description": "The restrictions cover Claude Opus 5.5, Fable 5.2 and Mythos 5.2, following concerns that advances in AI could weaken encryption standards protecting banking, healthcare and national security data",
+      "url": "https://www.business-standard.com/technology/tech-news/anthropic-bans-its-claude-ai-from-developing-methods-to-break-cryptography-126120900120_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/09/full/1796786628-6796.jpg",
+      "publishedAt": "2026-12-09T03:26:50Z",
+      "content": "The restrictions cover Claude Opus 5.5, Fable 5.2 and Mythos 5.2, following concerns that advances in AI could weaken encryption standards protecting banking, healthcare and national security data\r\nA… [+2096 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic forbids Claude from being used to conjure hostile math",
+      "description": "Following last week's encryption hysteria, Anthropic on Tuesday disallowed the use of its Claude models for encryption-cracking math and analysis.\n\"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widel…",
+      "url": "https://biztoc.com/x/3b8f6cd7e877cd21",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-09T01:55:53Z",
+      "content": "Following last week's encryption hysteria, Anthropic on Tuesday disallowed the use of its Claude models for encryption-cracking math and analysis.\"Starting today, our Usage Policy will prohibit using… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow - BBC",
+      "description": "<ol><li>Anthropic restricts new AI models over hacking fears as cyber-security warnings grow  BBC\r\n</li><li>A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears  The New York Times\r\n</li><li>NSA Advises Immediate Transition to Post-Quantum Cryptogr…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD2TH5h-HNI4Nm7nggLE5DT_Ead526tEq4VHo2V2rV2F-UDkoekrOrH4U2xaoMEyob32BIJ5rvarkMtJ8e1rRZSCA3FR4eG",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T01:52:49Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Jingyue Hsiao",
+      "title": "Anthropic bars Claude from developing new ways to break widely used encryption",
+      "description": "Anthropic has banned every customer, including vetted security researchers, from using its Claude models to develop new or improved methods of breaking widely used cryptography, signaling how quickly AI's mathematical abilities have become a security concern …",
+      "url": "https://www.digitimes.com/news/a20261209VL203/anthropic-claude-security-openai.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261209VL203_files/1_2b.jpg",
+      "publishedAt": "2026-12-09T01:48:56Z",
+      "content": "Anthropic has banned every customer, including vetted security researchers, from using its Claude models to develop new or improved methods of breaking widely used cryptography, signaling how quickly… [+61 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "He Turns Down $250,000 a Year to Quantum-Proof a Bank’s Encryption, Sure the Paycheck Would Cost Him Social Security. It Wouldn’t Have Cost a Dime, and Saying No Costs Him $750,000",
+      "description": "He Turns Down $250,000 a Year to Quantum-Proof a Bank’s Encryption, Sure the Paycheck Would Cost Him Social Security. It Wouldn’t Have Cost a Dime, and Saying No Costs Him $750,000\nA 67-year-old cryptography engineer collecting $3,400 a month in Social Securi…",
+      "url": "https://biztoc.com/x/bfcba04650f752c9",
+      "urlToImage": "https://cdn.biztoc.com/bfcba04650f752c9_s.webp",
+      "publishedAt": "2026-12-09T01:25:37Z",
+      "content": "He Turns Down $250,000 a Year to Quantum-Proof a Banks Encryption, Sure the Paycheck Would Cost Him Social Security. It Wouldnt Have Cost a Dime, and Saying No Costs Him $750,000A 67-year-old cryptog… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption - The Verge",
+      "description": "Anthropic blocks Claude from cybersecurity research that could crack encryptionThe Verge A.I. May Threaten Vital Tool for Digital Security, N.S.A. FearsThe New York Times Anthropic restricts Claude AI models from being used to break cryptographyCNBC NSA Advis…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187009196",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T00:33:42Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Anthropic, OpenAI Found Flaw In Weaker Version of Elliptic Curve Cryptography",
+      "description": "According to The New York Times, AI models from Anthropic and OpenAI reportedly uncovered a weakness in a version of elliptic curve cryptography (ECC), a widely used standard that secures web browsing, banking transactions and cryptocurrencies, without requir…",
+      "url": "https://it.slashdot.org/story/26/12/08/2327220/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography",
+      "urlToImage": "https://a.fsdn.com/sd/topics/ai_64.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "The discoveries involve \"a serious mathematical attack\" on ECC, people familiar with the matter told the Times. Anthropic first discovered the weakness in October, and OpenAI largely replicated it in… [+1781 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Amy Ralph",
+      "title": "Crypto-agility: practical steps for deploying post-quantum cryptography",
+      "description": "Based on headlines in the news lately, you might be asking whether cryptography has been cracked, and if you need to update all your algorithms today!? Cryptography didn't break, but the time interval between \"it could\" and \"it broke\" just got a lot shorter.L…",
+      "url": "https://www.redhat.com/en/blog/crypto-agility-practical-steps-deploying-post-quantum-cryptography",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-infra-pattern-A3.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "Based on headlines in the news lately, you might be asking whether cryptography has been cracked, and if you need to update all your algorithms today!? Cryptography didn't break, but the time interva… [+7148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Nuno Martins, Tricia McConnell",
+      "title": "Automating post-quantum cryptography discovery with scoped remediation",
+      "description": "In this blog:A cryptographically relevant quantum computer does not need to exist yet for organizations to have a post-quantum cryptography (PQC) problem. Sensitive data captured today can potentially be decrypted later. Security operations teams need policy,…",
+      "url": "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-infra-pattern-3.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "In this blog:\r\n<ul><li>A cryptographically relevant quantum computer does not need to exist yet for organizations to have a post-quantum cryptography (PQC) problem. </li><li>Sensitive data captured t… [+11884 chars]"
+    }
+  ]
+}

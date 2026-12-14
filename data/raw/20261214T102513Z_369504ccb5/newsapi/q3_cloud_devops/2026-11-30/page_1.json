@@ -1,0 +1,123 @@
+{
+  "status": "ok",
+  "totalResults": 9,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Viral Gandhi Zscaler",
+      "title": "ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase",
+      "description": "IntroductionThe internet of things (IOT) and operational technology (OT) attack surface isn’t diminishing, it’s accelerating in lockstep with adoption. Compounding this growth, AI-assisted vulnerability research is helping attackers find and weaponize flaws i…",
+      "url": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/ot_iot_blogheader_700x467px_02.jpg",
+      "publishedAt": "2026-11-30T21:14:46Z",
+      "content": "Zscaler secures IoT and OT environments through a cloud-native, AI-driven Zero Trust architecture delivered as part of the Zero Trust Branch\r\n. Rather than extending the corporate network to every si… [+2184 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Commvault adds ransomware detection and AI agent access to Clumio CloudRecover for AWS",
+      "description": "Data protection provider Commvault Systems Inc. today unveiled new capabilities for Clumio CloudRecover, its fully managed, cloud-native recovery service for Amazon Web Services Inc. environments, at the AWS re:Invent conference in Las Vegas. One of the addit…",
+      "url": "https://siliconangle.com/2026/11/30/commvault-adds-ransomware-detection-and-ai-agent-access-to-clumio-cloudrecover-for-aws/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/commvault1-800x494.png",
+      "publishedAt": "2026-11-30T13:30:22Z",
+      "content": "Data protection provider Commvault Systems Inc. today unveiled new capabilities for Clumio CloudRecover, its fully managed, cloud-native recovery service for Amazon Web Services Inc. environments, at… [+3881 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Rupal Jain, Pradeep Anandapu",
+      "title": "Retention, context, trust: turning observability data into business impact",
+      "description": "* **What it is:** A blueprint for pairing your observability platform with Databricks, streaming observability data to Zerobus Ingest for long-term retention.\r\n* **The challenge:** Observability data and business data live apart; teams delete history after 7–…",
+      "url": "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
+      "urlToImage": "https://www.databricks.com/sites/default/files/blog_images/retention-context-trust-turning-observability-data-into-blog-img-og.png",
+      "publishedAt": "2026-11-30T13:30:00Z",
+      "content": "It's 2:00 AM and your checkout service is giving errors. Your observability tool flags the incident in seconds. That's its job, and it does it well. But it can't tell you whether this has happened be… [+12639 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Starcio.com"
+      },
+      "author": "Isaac Sacolick",
+      "title": "3 Required Features in a Governed AI Citizen Development Platform",
+      "description": "AI citizen development can empower frontline employees to solve workflow problems, but unmanaged tools risk creating shadow AI and costly technical debt. Organizations need governed platforms that keep workflows in review, provide built-in DevOps and security…",
+      "url": "https://drive.starcio.com/2026/11/governed-ai-citizen-development-platform/",
+      "urlToImage": "https://i0.wp.com/drive.starcio.com/wp-content/uploads/2026/11/AI-Citizen-Development.jpg?fit=1600%2C900&ssl=1",
+      "publishedAt": "2026-11-30T13:30:00Z",
+      "content": "Ive been hearing more stories of companies opening the doors to AI citizen development. Today, employees can be given AI tools to build applications using prompts, connect to other services using MCP… [+5070 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Theresa Hammer, Alex Nastetsky, Philip Nord",
+      "title": "Diagnosing serverless job performance: A practitioner's guide to query performance insights",
+      "description": "* **What's new:** Query Performance Insights is GA and now surfaced in the Jobs UI. This includes flagging queries with insights, rolled-up data volumes, and a one-click \"Optimize\" option for your Job using Genie Code.\r\n* **Verifying the problem:**  Use the j…",
+      "url": "https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-11/2026-11-Blog-Diagnosing-serverless-job-performance-A-practitioner-s-guide-to-query-performance-insights-OG-1200x628-2x.png",
+      "publishedAt": "2026-11-30T07:22:16Z",
+      "content": "When a job slows down, you have many places to start investigating and no obvious order to do it in. Query metrics, the code, the input data layout: each one can eat an afternoon, and you often dont … [+10679 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "description": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T06:00:00Z",
+      "content": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFor… [+1676 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Php.net"
+      },
+      "author": null,
+      "title": "redis 6.4.0RC2",
+      "description": "--- Sponsors ---\n\nA-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BV\nAvtandil Kikabidze - https://github.com/akalongman\nBoring Observability - https://github.com/boring-o11y\nGeoffrey Hoffman - https://github.com/phpguru\nOpen LMS - https:…",
+      "url": "https://pecl.php.net/package-changelog.php?package=redis&release=6.4.0RC2",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T03:54:01Z",
+      "content": "--- Sponsors ---A-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BVAvtandil Kikabidze - https://github.com/akalongmanBoring Observability - https://github.com/boring-o11yGeoffrey… [+15382 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Drupal Association blog: Shaping the Future of DrupalCon: A Message from the DrupalCon Global Executive Committee",
+      "description": "In August, the Drupal Association Board of Directors approved a new strategic direction for DrupalCon. It is based on recommendations from the DrupalCon Global Executive Committee (GEC), and it comes down to three changes:\r\n\n<ul>\n<li>Put the community first. …",
+      "url": "https://www.drupal.org/association/blog/shaping-the-future-of-drupalcon-a-message-from-the-drupalcon-global-executive-committee",
+      "urlToImage": "https://www.drupal.org/sites/all/themes/bluecheese/images/drupal_meta_image.png",
+      "publishedAt": "2026-11-30T02:30:33Z",
+      "content": "In August, the Drupal Association Board of Directors approved a new strategic direction for DrupalCon. It is based on recommendations from the DrupalCon Global Executive Committee (GEC), and it comes… [+8816 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "mk",
+      "title": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว",
+      "description": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว\n\n \n Body\r\n\n Microsoft Azure เปิดบริการให้เช่าใช้ VM ที่เป็น ซีพียู Azure Cobalt 200 ของไมโครซอฟท์เอง และมีประสิทธิภาพดีขึ้นจาก Cobalt 100 รุ่นก่อนถึง 50%\r\n\nCobalt 200 พัฒนาอยู่บนสถาปัตยกรรม Arm…",
+      "url": "https://www.blognone.com/node/152277",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-11/azure-cobalt-header-image.webp",
+      "publishedAt": "2026-11-30T02:23:49Z",
+      "content": "Microsoft Azure VM Azure Cobalt 200 Cobalt 100 50%\r\nCobalt 200 Arm Neoverse V3 3.2GHz 3.6GHz, 3nm TSMC, SoC 132 1 vCPU 1 \r\nVM Azure psv7 Dplsv7, Epsv7 1 vCPU + 2 GiB 1vCPU + 16 GiB 14 region\r\n Cobalt… [+93 chars]"
+    }
+  ]
+}

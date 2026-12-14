@@ -1,0 +1,90 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 5,
+  "articles": [
+    {
+      "id": "dcd73e7f39cd118f48de3a78255b9010",
+      "title": "In sounds quantum alarm, asks organisations to identify encryption gaps and upgrade systems",
+      "description": "India's cybersecurity response agency has advised organizations to identify vulnerabilities in their encryption systems and plan upgrades. This advisory comes due to concerns over AI and quantum computing potentially compromising sensitive data. Organizations must assess their exposure and develop a timeline for adopting quantum-safe encryption. The agency outlined a phased approach prioritizing public-facing systems, followed by internal security and databases.",
+      "content": "Synopsis\nIndia's cybersecurity response agency has advised organizations to identify vulnerabilities in their encryption systems and plan upgrades. This advisory comes due to concerns over AI and quantum computing potentially compromising sensitive d... [4167 chars]",
+      "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/cert-in-sounds-quantum-alarm-asks-organisations-to-identify-encryption-gaps-and-upgrade-systems/articleshow/136488510.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-97952,resizemode-75,msid-136488510/industry/indl-goods/svs/engineering/cert-in-sounds-quantum-alarm-asks-organisations-to-identify-encryption-gaps-and-upgrade-systems.jpg",
+      "publishedAt": "2026-12-05T23:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a27d97f534f3fbbef884a0e21bc8e043",
+      "title": "This Tool Lets You Know If Your Local Police Department Uses Flock Cameras",
+      "description": "Free, crowdsourced databases are the best way to spot surveillance cameras in your neighborhood.",
+      "content": "Police surveillance cameras and data-gathering tools are being put to use across the United States, and as public debate rages around these highly contentious topics, Flock cameras are fanning the flames. One popular response to law enforcement's rap... [3015 chars]",
+      "url": "https://www.engadget.com/2331633/tool-know-of-local-police-uses-flock-cameras/",
+      "image": "https://www.engadget.com/img/gallery/this-tool-lets-you-know-if-your-local-police-department-uses-flock-cameras/l-intro-1796069356.jpg",
+      "publishedAt": "2026-12-05T14:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "549a7a859b2345bbe231b00e7244ef99",
+        "name": "Engadget",
+        "url": "https://www.engadget.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3487f5efe4d617ecf1cb1cbd8771c6d7",
+      "title": "The fingerprint never forgets: A look at how a national fingerprint database is changing crime detection in Tamil Nadu",
+      "description": "In 2016, burglars stole 450 sovereigns of gold jewellery from a magistrate’s house in Chennai’s Kotturpuram.",
+      "content": "Burglars in Chennai’s Kotturpuram stole gold jewellery, leading to a long investigation (AI image)\nIn 2016, burglars stole 450 sovereigns of gold jewellery from a magistrate’s house in Chennai’s Kotturpuram. Nearly seven years later, the National Aut... [2396 chars]",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/the-fingerprint-never-forgets-a-look-at-how-a-national-fingerprint-database-is-changing-crime-detection-in-tamil-nadu/articleshow/136477208.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136477371,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-05T10:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e8aa8fae140a0f75fe67f81674e071fc",
+      "title": "Inside The SCP Foundation, The Internet’s Creepiest Collaborative Fiction Universe",
+      "description": "Inside the internet’s weirdest classified database",
+      "content": "Mashable's Emmett Smith and Mark Stetson go down the SCP Foundation rabbit hole with special guest Matt Fornwald to unpack one of the internet’s biggest and strangest collaborative fiction projects. From its 2007 origins as a single 4chan creepypasta... [261 chars]",
+      "url": "https://in.mashable.com/entertainment/117020/inside-the-scp-foundation-the-internets-creepiest-collaborative-fiction-universe",
+      "image": "https://sm.mashable.com/t/mashable_in/video/i/inside-the/inside-the-scp-foundation-the-internets-creepiest-collaborat_v3ev.1200.jpg",
+      "publishedAt": "2026-12-05T10:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "e894895ef041ab9c6cb7fe7223531f53",
+        "name": "Mashable India",
+        "url": "https://in.mashable.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "acbd442f3d70c79584290f263779bd15",
+      "title": "Now It's Woolworths: Hackers Breach Database Of 14 Million Australian Customer Records",
+      "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
+      "content": "Authored by AAP via The Epoch Times,\nCybercriminals gained access to a database with about 14 million Australian customer records, in another major blow to supermarket giant Woolworths.\nIn a statement to the Australian Securities Exchange on Dec. 4, ... [1733 chars]",
+      "url": "https://www.zerohedge.com/technology/now-its-woolworths-hackers-breach-database-14-million-australian-customer-records",
+      "image": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/id5946759-GettyImages-2079997329-1_80.jpg?itok=qiIB2Sdc",
+      "publishedAt": "2026-12-05T04:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "26f1ac0f127e346707d5f2a114f4ceaf",
+        "name": "ZeroHedge",
+        "url": "https://www.zerohedge.com",
+        "country": "us"
+      }
+    }
+  ]
+}

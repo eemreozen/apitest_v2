@@ -1,0 +1,1007 @@
+{
+  "status": "ok",
+  "totalResults": 77,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Adam Corsetti",
+      "title": "As hopes for Half-Life 3 news fade, Steam backend updates The Orange Box collection",
+      "description": "Valve may resurrect its best-selling collection of games from 2007. Steam records for The Orange Box, which includes Half-Life 2 and Portal, saw activity for the first time in 13 years. The company could introduce a new version before an anticipated Half-Life…",
+      "url": "https://www.notebookcheck.net/As-hopes-for-Half-Life-3-news-fade-Steam-backend-updates-The-Orange-Box-collection.1473145.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TheOrangeBoxCase.jpg",
+      "publishedAt": "2026-12-09T23:54:00Z",
+      "content": "Unlike last years event, expectations for Half-Life 3 news at The Game Awards 2026 are low. Still, Steam's backend update for The Orange Box may point to a Valve announcement. The popular collection … [+1873 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": "Richard Thomson",
+      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "description": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
+      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "urlToImage": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/As-Nocturne-3840-2160.webp",
+      "publishedAt": "2026-12-09T23:51:07Z",
+      "content": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can stay hidden until GPU work begins.\r\nThe NV… [+15768 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.org"
+      },
+      "author": "Jeffrey Paul",
+      "title": "X-post: Introducing the WordPress Abilities Composer Package",
+      "description": "The new WordPress Abilities package provides plugins with Abilities API integrations for Core WordPress entities.",
+      "url": "https://make.wordpress.org/ai/2026/12/09/introducing-the-wordpress-abilities-composer-package/",
+      "urlToImage": "https://s.w.org/images/home/wordpress-default-ogimage.png",
+      "publishedAt": "2026-12-09T23:15:51Z",
+      "content": "As part of the AI Building Blocks for WordPress initiative, WordPress 6.9 introduced the Abilities APIAbilities APIA core WordPress API (introduced in 6.9) that creates a central registry of capabili… [+14045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [0b61886]: Refs #37498 -- Improved performance of GEOSCoordSeq.tuple. Creating a ...",
+      "description": "Refs #37498 -- Improved performance of GEOSCoordSeq.tuple.\n\n\nCreating a tuple version of a GEOSCoordSeq currently makes a C API call\nfor every ordinate for every point in the sequence. This can be avoided\nby using GEOSCoordSeq_copyToBuffer to copy ordinates t…",
+      "url": "https://github.com/django/django/commit/0b6188682a3bbf9dec8e7ca7764f8a63a753104b",
+      "urlToImage": "https://opengraph.githubassets.com/e6d55e3f96ea924b082148eed8e9494053bff79cd173ce81483a5bd74e662d9c/django/django/commit/0b6188682a3bbf9dec8e7ca7764f8a63a753104b",
+      "publishedAt": "2026-12-09T23:04:47Z",
+      "content": "Expand file tree\r\nCollapse file tree\r\nFooter\r\nYou cant perform that action at this time."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CryptoSlate"
+      },
+      "author": "Liam Akiba Wright",
+      "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
+      "description": "Demeter documents replacements for everyday calls, while a Cardano Foundation gateway needs older stake and pool records.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api/",
+      "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/blockfrost-api-migration-960x720.webp",
+      "publishedAt": "2026-12-09T22:40:48Z",
+      "content": "Blockfrost is shutting down its hosted Cardano API in stages, starting with the Preview test network on Dec. 15, while mainnet access is due to end Jan. 31, 2027.\r\nTxPipes Demeter documents replaceme… [+5091 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "F4llen",
+      "title": "Meta Conversions API for Laravel Go",
+      "description": "Meta (Facebook) Conversions API (CAPI) for Laravel Go: hashed customer data, fbp/fbc capture, queued batch sending with retries, and a test fake. - f4llenz/laravel-meta-capi-go",
+      "url": "https://github.com/f4llenz/laravel-meta-capi-go",
+      "urlToImage": "https://opengraph.githubassets.com/600ca418f3a140dd2f542b1d975c9a5a0296b2ee39b82c016ad261b8b6f4cc55/f4llenz/laravel-meta-capi-go",
+      "publishedAt": "2026-12-09T22:00:00Z",
+      "content": "Send server events to the Meta (Facebook) Conversions API\r\n(CAPI) from a Laravel Go application. The package hashes customer data the way\r\nMeta's own server SDKs do, reads and writes the Pixel's _fbp… [+21210 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)",
+      "description": "Ergotamine-Coder-26B-A3B - +66.7% immutable coding uplift over stock Inkling-2-Mini, 146 tok/s on Apple Silicon, 3.6x lower frontier API spend. Open weights, eval harness &amp; pure-CPU GGUF export...",
+      "url": "https://github.com/RemergentSky/ergotamine",
+      "urlToImage": "https://repository-images.githubusercontent.com/1488934300/c55c593b-5547-4534-8706-275453ada731",
+      "publishedAt": "2026-12-09T21:55:39Z",
+      "content": "remergentsky.com ·\r\n Hugging Face Weights ·\r\n Model Card ·\r\n MacBook Splash Setup ·\r\n Eval Harness ·\r\n Lab Notebook\r\nErgotamine-Coder-26B-A3B(Batch 01: ergotamine) is a 3.4B-active local coding engin… [+12558 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "向 AI 提問用多少電？OpenAI 公開 ChatGPT 每次查詢用電量",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796852020524\"} -->\nOpenAI 於 2026 年 12 月 9 日在 OpenAI 網誌公佈 ChatGPT 與 Codex 的用水、用電及碳排放估算，數據來自同年 7 月的真實請求與處理請求的數據中心記錄。公司稱，這是業界首份同時報告數據中心現場用水及發電過程用水的研究；過往估算差異則與量度範圍、假設、地點及能源來源不同有關。\n<!-- /wp:paragraph…",
+      "url": "https://www.newmobilelife.com/2026/12/10/openai-ai-water-electricity/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/cover-nml.jpg",
+      "publishedAt": "2026-12-09T21:38:05Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796852020524\"} -->\nOpenAI 於 2026 年 12 月 9 日在 OpenAI 網誌公佈 ChatGPT 與 Codex 的用水、用電及碳排放估算，數據來自同年 7 月的真實請求與處理請求的數據中心記錄。公司稱，這是業界首份同時報告數據中心現場… [+1845 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Sci-Fi Aliens - Sidekick Modular Characters by Synty by Synty Studios",
+      "description": "Create a variety of alien archetypes, horned humanoids, and extraterrestrial beings. Make a player character creator, using Synty's premium Sidekick Modular Character Creator tool!Synty Studios presents: Sci-Fi Aliens – Sidekick Modular CharactersThis Sidekic…",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/sci-fi/sci-fi-aliens-sidekick-modular-characters-by-synty-438456",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/7afac963-0a58-4759-88be-65e5d95c01d7.jpg",
+      "publishedAt": "2026-12-09T21:29:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "s-stude",
+      "title": "Show HN: Diffwood 1.0 – Tauri v2 Mac app to view Git history",
+      "description": "Diffwood is a read-only Git repository explorer for macOS: browse branches, history and commits without changing the repository. Tauri v2 + React + TypeScript; the Rust backend runs the Git command...",
+      "url": "https://github.com/s-stude/diffwood",
+      "urlToImage": "https://opengraph.githubassets.com/f104bca013541856f6b1cbdb3ddfec848ad40a24ce9c3a3e8840b3cbedac2e61/s-stude/diffwood",
+      "publishedAt": "2026-12-09T20:52:58Z",
+      "content": "A fast, read-only Git explorer for macOS. Diffwood shows your branches, the commit history with its graph, the details of each commit and clear file diffs. It never changes your repository: it runs o… [+5259 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "CVE-2026-120352: Apache Airflow FAB provider: FAB auth manager issues API tokens without a valid password for accounts that have no local password",
+      "description": "Posted by Shahar Epstein on Dec 09Severity: critical \n\nAffected versions:\n\n- Apache Airflow FAB provider 2.0.0 before 3.12.0\n\nDescription:\n\nIn the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager's API token endpoint (POST \n/au…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1068",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-09T19:54:20Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Shahar Epstein &lt;shahar () apache org&gt;Date: Wed, 09 Dec 2026 19:41:52 +0000\r\nSeverity: critical \r\nAffected versions:\r\n- Apache Airflow FAB provider 2.0.0 be… [+1747 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Google's Nano Banana 3 Threatens Kuaishou's Kling Growth Story, But Adds Little For Alphabet",
+      "description": "Alphabet Inc. (NASDAQ:GOOGL) released Nano Banana 3 on Tuesday and priced 2K images at $0.05 each through its API, about 21% below the $0.063 listed for Kling Image 4.0, the image model Kuaishou Technology (OTC:KUASF)",
+      "url": "https://biztoc.com/x/c415071293f85d88",
+      "urlToImage": "https://cdn.biztoc.com/c415071293f85d88_s.webp",
+      "publishedAt": "2026-12-09T19:18:40Z",
+      "content": "Alphabet Inc. (NASDAQ:GOOGL) released Nano Banana 3 on Tuesday and priced 2K images at $0.05 each through its API, about 21% below the $0.063 listed for Kling Image 4.0, the image model Kuaishou Tech… [+76 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Open-weight models are now dominating OpenRouter",
+      "description": "A year's worth of AI token usage data from OpenRouter suggests that open-weight models are increasingly eating into their closed-weight brethren's share of token traffic.\nOpenRouter, which lets users route their AI workloads to various models through a single…",
+      "url": "https://biztoc.com/x/9380da7798a648fa",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-09T19:17:35Z",
+      "content": "A year's worth of AI token usage data from OpenRouter suggests that open-weight models are increasingly eating into their closed-weight brethren's share of token traffic.OpenRouter, which lets users … [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "FrankerRewool",
+      "title": "Show HN: FRCC – A C compiler written in Rust",
+      "description": "Hi HN,Out of frustration at the slowness of GCC and for the love of low level optimisation, I have been building a standalone Rust based x86-64 Linux C compiler, which I am calling FRCC.FRCC has evolved to include:\n- A bespoke C front-end that supports standa…",
+      "url": "https://github.com/FrankerRewool/franker-compiler",
+      "urlToImage": "https://opengraph.githubassets.com/88f8dbd87dabcaa045cc9c714f042de9432970fc87639c1efb37b01c19d2b2c9/FrankerRewool/franker-compiler",
+      "publishedAt": "2026-12-09T18:43:11Z",
+      "content": "An independent, open-source C compiler infrastructure written in Rust.\r\nCLI: frcc. License: Apache-2.0.\r\nFRC owns its whole pipeline: a hand-written C11 lexer and preprocessor,\r\na recursive-descent p… [+5662 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": null,
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "description": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
+      "url": "https://isc.sans.edu/diary/33594",
+      "urlToImage": "https://isc.sans.edu/diaryimages/images/roads.png",
+      "publishedAt": "2026-12-09T18:12:08Z",
+      "content": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? Everything in this diary assumes one thing about your setup. Your site s… [+24307 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Sudeep Singh Sr Manager",
+      "title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+      "description": "IntroductionIn November 2026, Zscaler ThreatLabz identified a campaign conducted by an unidentified Chinese-speaking threat actor. The threat actor utilized Cairn, an open source agentic offensive framework (AOF), along with the DeepSeek-Flash-Cyber AI model …",
+      "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/cairn_blog_cover.jpg",
+      "publishedAt": "2026-12-09T18:05:58Z",
+      "content": "ThreatLabz analyzed the prompts used by the threat actor to guide the AI-assisted attacks and identified several repeatable operational playbooks. Based on our analysis, the threat actor extensively … [+6597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD & Intel GPUs in New Evolve Benchmarks",
+      "description": "Last week, we reported on Microsoft's official release of DirectX 12 Shader Model 6.10, which introduced a unified approach to hardware-accelerated neural rendering through the new Linear Algebra (LinAlg) API. Now, Traverse Research, the developer behind the …",
+      "url": "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature.webp",
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "content": "Last week, we reported on Microsoft's official release of DirectX 12 Shader Model 6.10, which introduced a unified approach to hardware-accelerated neural rendering through the new Linear Algebra (Li… [+4939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Madhu Samhitha Vangara",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "description": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchas…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/08/ML-22380-featured-image.png",
+      "publishedAt": "2026-12-09T17:59:42Z",
+      "content": "As agentic commerce gains momentum merhcants are adding AI agents to their sites and apps to help their customers to look for a flight, a concert ticket, or a pair of running shoes. Many work with co… [+36763 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ComicBook.com"
+      },
+      "author": "Michael Leri",
+      "title": "Mortal Kombat 9 and MKX Remasters Speculation Runs Rampant Following New Update",
+      "description": "Image Courtesy of Warner Bros. Games\n\nIt is all but confirmed that NetherRealm Studios is going to officially reveal Injustice 3 at the Game Awards, given the convincing leaks. However, that might not be all the studio has in store for the show. Recent backen…",
+      "url": "https://comicbook.com/gaming/news/mortal-kombat-9-and-mkx-remasters-speculation-runs-rampant-following-new-update/",
+      "urlToImage": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/mk9.jpg",
+      "publishedAt": "2026-12-09T17:58:22Z",
+      "content": "It is all but confirmed that NetherRealm Studios is going to officially reveal Injustice 3 at the Game Awards, given the convincing leaks. However, that might not be all the studio has in store for t… [+3017 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crewtavo.com"
+      },
+      "author": "jviars",
+      "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
+      "description": "I own a lawn care company, but quickly learned how expensive (no more per-seat pricing!) the field service software can get, so I made my own and open-sourced it (AGPL-3.0) for anyone to use or build off of. I use it for my own company as well. It has a speci…",
+      "url": "https://crewtavo.com/",
+      "urlToImage": "https://crewtavo.com/og/crewtavo.png",
+      "publishedAt": "2026-12-09T17:45:07Z",
+      "content": "Whats the catch?\r\nThere isnt one hidden anywhere. The software is free for every business, with every feature. What costs money is hosting, paid to Railway (its Hobby plan is $5 a month, usage includ… [+3465 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "Drupal Security Team",
+      "title": "Spambot - Critical - PHP object injection - SA-CONTRIB-2026-0387",
+      "description": "Project: \r\nSpambot \r\nProject machine name: \r\nspambot\r\nDate: \r\n2026-December-09\r\nSecurity risk: \r\nCritical 17 ∕ 25 AC:Complex/A:None/CI:All/II:All/E:Theoretical/TD:Uncommon\r\nVulnerability: \r\nPHP object injection\r\nAffected versions: \r\nCVE IDs: \r\nCVE-2026-148960…",
+      "url": "https://www.drupal.org/sa-contrib-2026-0387",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:05:54Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Vladimir Beskorovainyi",
+      "title": "AI Writes the App, You Install It - I Attacked My Own Runtime the Day After Launch",
+      "description": "I attacked deskhatch, my open runtime for AI-written desktop apps: a launcher command injection, an API key sent to a stranger, silent installs. Fixed in 0.2.4.",
+      "url": "https://hackernoon.com/ai-writes-the-app-you-install-it-i-attacked-my-own-runtime-the-day-after-launch",
+      "urlToImage": "https://hackernoon.imgix.net/images/Q2hVgZeRZPdwV7UkvDTUm20BD9b2-9q93crk.gif.webp",
+      "publishedAt": "2026-12-09T17:00:29Z",
+      "content": "On November 24, Anthropic began rolling out \"Install as app\" for Claude in beta (announcement). An artifact Claude built in a chat becomes a Mac or Windows app with its own icon and window. The annou… [+14373 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Transform now validates modernized .NET applications (Preview)",
+      "description": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform. AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI valid…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T17:00:00Z",
+      "content": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform. AWS Transform now checks that a transformed application behaves like the original by running three… [+1481 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Michael Kan",
+      "title": "AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It",
+      "description": "The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation.\nA severe vulnerability in Microsoft’s popular Windows web server software is raising fears of mass exploi…",
+      "url": "https://uk.pcmag.com/ai/168974/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/a/ai-uncover/ai-uncovers-severe-windows-server-flaw-and-hackers-are-alrea_24uy.jpg",
+      "publishedAt": "2026-12-09T16:51:56Z",
+      "content": "A severe vulnerability in Microsofts popular Windows web server software is raising fears of mass exploitation amid signs that hackers are already trying to capitalize on the threat.  \r\nMicrosoft dis… [+3064 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Michael Kan",
+      "title": "AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It",
+      "description": "The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation.\nA severe vulnerability in Microsoft’s popular Windows web server software is raising fears of mass exploi…",
+      "url": "https://uk.pcmag.com/ai/168974/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting-it",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/a/ai-uncover/ai-uncovers-severe-windows-server-flaw-and-hackers-are-alrea_z5um.jpg",
+      "publishedAt": "2026-12-09T16:51:56Z",
+      "content": "A severe vulnerability in Microsofts popular Windows web server software is raising fears of mass exploitation amid signs that hackers are already trying to capitalize on the threat.  \r\nMicrosoft dis… [+3064 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "staticsnow",
+      "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+      "description": "Hi HN, we're Mike, Matt and Edward, the founders of Partite AI. We’ve built Partite Mesh, an open-source engine written in Go that runs AI agents as a service your app calls, instead of as code inside your product. It's a similar idea to Claude Managed Agents…",
+      "url": "https://github.com/partite-ai/mesh",
+      "urlToImage": "https://opengraph.githubassets.com/67cc3bea51c275edfd8ea219400c4790e3a72b924fc55a31d199a10fb2745b2c/partite-ai/mesh",
+      "publishedAt": "2026-12-09T16:27:13Z",
+      "content": "Partite Mesh is a managed agent platform designed to make it easy to embed agentic features in your application. You define a graph of agents, the tools each agent may use, and how they pass work to … [+8903 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Ekaterina Petrova",
+      "title": "Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code",
+      "description": "Swift export is now in Beta, starting with Kotlin 2.5.0. It turns the shared Kotlin code of a Kotlin Multiplatform project into a Swift API, with no Objective-C layer in between. For iOS developers, shared code now looks like the rest of their Swift code: try…",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/swift-export-beta-blog-social-share-2560x1440-1-1.png",
+      "publishedAt": "2026-12-09T16:00:03Z",
+      "content": "Swift export is now in Beta, starting with Kotlin 2.5.0. It turns the shared Kotlin code of a Kotlin Multiplatform project into a Swift API, with no Objective-C layer in between. For iOS developers, … [+8761 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ormem.app"
+      },
+      "author": "suyogedth",
+      "title": "Show HN: Ormem – Long-term memory for AI agents, 94% on LongMemEval",
+      "description": "Long-term memory API for AI assistants, agents and robots. Stores conversations and documents, recalls the relevant ones for each question, and returns the sources behind every answer.",
+      "url": "https://ormem.app/api.html",
+      "urlToImage": "https://ormem.app/og-image.png",
+      "publishedAt": "2026-12-09T15:50:45Z",
+      "content": "Answered by gpt-6-luna. Graded by gpt-6.1-sol with LongMemEval's grading prompts.\r\nEach question comes with about 50 past chats with an assistant, around 115,000 tokens. Ormem has to find the right o… [+84 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Orbital.ooo"
+      },
+      "author": "meindnoch",
+      "title": "Show HN: Orbital – Electron Customization Pipeline",
+      "description": "When building an advanced desktop app with Electron, sooner or later you'll run into a bug or need to customize some built-in behavior that requires diving into Electron's (or Chromium's) internals. Maybe you need to tweak V8's allocator to address a performa…",
+      "url": "https://orbital.ooo/",
+      "urlToImage": "https://orbital.ooo/opengraph-image.png?opengraph-image.41rgxcv85jfqy.png",
+      "publishedAt": "2026-12-09T15:37:18Z",
+      "content": "&gt;Build our fork as 45.2.3 for mac, windows and linux, and tell me when it's installable.Build our fork as 45.2.3 for mac, windows and linux, and tell me when it's installable.\r\norbital.build(actio… [+389 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "thiagogonzagade",
+      "title": "Show HN: Opsllama – a local SRE agent for diagnosing K8s and cloud",
+      "description": "SRE diagnostic agent for Kubernetes and cloud infrastructure, running on local models. Investigates incidents through typed, read-only tools and returns a schema-validated report. No hosted LLM API...",
+      "url": "https://github.com/opsllama/opsllama",
+      "urlToImage": "https://repository-images.githubusercontent.com/1227307778/2250007c-348a-4433-a2f3-12346c30bb5e",
+      "publishedAt": "2026-12-09T15:32:15Z",
+      "content": "opsllama is a Go CLI for SREs and platform engineers that investigates Kubernetes and AWS incidents with a local model served by Ollama. The model works only through typed, read-only API tools, and e… [+43804 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "3ammarketer.com"
+      },
+      "author": null,
+      "title": "Show HN: LLM API cost calculator with a dated price history for 452 models",
+      "description": "Article URL: https://3ammarketer.com/data/model-pricing/calculator\nComments URL: https://news.ycombinator.com/item?id=50823593\nPoints: 1\n# Comments: 0",
+      "url": "https://3ammarketer.com/data/model-pricing/calculator",
+      "urlToImage": "https://3ammarketer.com/api/og/ieSiTinX8v3xeyfkckZaCW?title=LLM+API+Cost+Calculator%3A+Monthly+Token+Cost+by+Model",
+      "publishedAt": "2026-12-09T15:15:34Z",
+      "content": "Cheapest of 12: Anthropic Claude Haiku 5.5, $2.00 per month. Anthropic Claude Opus 5.5 costs $80.00, 40 times as much: picking the cheapest saves $78.00 a month.\r\n<table>Monthly cost by model, cheape… [+2575 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Underseal.io"
+      },
+      "author": "jonlazar12",
+      "title": "Show HN: Underseal – Post-quantum encrypted text classification API (FHE)",
+      "description": "Article URL: https://underseal.io\nComments URL: https://news.ycombinator.com/item?id=50823391\nPoints: 1\n# Comments: 0",
+      "url": "https://underseal.io",
+      "urlToImage": "https://underseal.io/static/brand/underseal-share-1200x630.png?v=13a470ea",
+      "publishedAt": "2026-12-09T15:01:07Z",
+      "content": "We can't read your data. Early access December 9th.\r\nCan't wait? Hash the word ‘unlock’ with SHA-256 to get in.\r\n?\r\nmacOS$printf unlock | shasum -a 256\r\nCopied\r\nLinux$printf unlock | sha256sum\r\nCopie… [+176 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "IBM 與 AWS 成立聯合轉型團隊　主攻認證 AI 代理與量子安全",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796826585129\"} -->\nIBM 新聞稿指出，IBM 與 Amazon Web Services（AWS）於 2026 年 12 月 9 日宣佈成立 IBM AWS Transformation Group（IATG），結合 IBM Consulting 的行業專業及 AWS 的雲端與 AI 服務，協助企業以代理式 AI 重新設計核心業務流程，並為後量子時代建立安全基礎。\n…",
+      "url": "https://www.newmobilelife.com/2026/12/09/ibm-aws-ai-transformation-group/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/lockup-social.png",
+      "publishedAt": "2026-12-09T14:51:09Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796826585129\"} -->\nIBM 新聞稿指出，IBM 與 Amazon Web Services（AWS）於 2026 年 12 月 9 日宣佈成立 IBM AWS Transformation Group（IATG），結合 IBM Consulting … [+1909 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "shahriar13",
+      "title": "Show HN: Freelm – a library that pools free LLM API tiers, with failover",
+      "description": "Free LLM API for Python &amp; Node.js: a free-only, lightweight LiteLLM/OpenRouter alternative. One OpenAI-compatible client and local /v1 endpoint over Gemini, Groq, OpenRouter, Cloudflare, NIM, Z...",
+      "url": "https://github.com/shihabshahrier/freelm",
+      "urlToImage": "https://opengraph.githubassets.com/766e0899fddea9d0a021b014b13569decb5b52e304b916361fa0be835247ea00/shihabshahrier/freelm",
+      "publishedAt": "2026-12-09T14:42:35Z",
+      "content": "freelm turns the free tiers of Google Gemini, Groq, OpenRouter, Cloudflare Workers AI, NVIDIA NIM, Z.ai,\r\nCohere, Requesty and Kilo into one OpenAI-compatible LLM in your Python or TypeScript code, o… [+28587 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seroundtable.com"
+      },
+      "author": "Barry Schwartz",
+      "title": "Google Adds API Access To Search Console AI Performance Data & Platform Properties",
+      "description": "Google announced it has now given us API access to both the AI performance data and platform properties within Google Search Console. Google wrote, \"Today, we're bringing generative AI performance dat",
+      "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+      "urlToImage": "https://images.seroundtable.com/google-api-data-ePLcWXlB.jpg",
+      "publishedAt": "2026-12-09T14:08:36Z",
+      "content": "Google announced it has now given us API access to both the AI performance data and platform properties within Google Search Console. Google wrote, \"Today, we're bringing generative AI performance da… [+3785 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "tim_yas",
+      "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+      "description": "Official MCP server for YourAppSpace Core — Visual Schema Designer, Data Grid UI, REST APIs, and Row/Field-Level Security for AI coding agents (Claude Code, Cursor, Codex). - yourappspace/yourappsp...",
+      "url": "https://github.com/yourappspace/yourappspace-mcp",
+      "urlToImage": "https://opengraph.githubassets.com/bf7e0134a2fef4072778085bad51d491b92535b8cdb4da0492bbd371e9aa7439/yourappspace/yourappspace-mcp",
+      "publishedAt": "2026-12-09T14:05:34Z",
+      "content": "Give AI coding agents (Claude Code, Cursor, OpenAI Codex CLI, JetBrains AI Assistant) a structured backend with a built-in Visual Schema Designer, Data Grid UI, auto-generated REST APIs, and Row/Fiel… [+10499 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "gurov",
+      "title": "Show HN: Brevier – a reading browser without JavaScript",
+      "description": "I've had the idea to create a browser for a long time. As a longtime frontend developer, at some point the abundance of CSS and JS became irritating rather than inspiring when reading articles. Now I have the opportunity to implement the idea using Claude Cod…",
+      "url": "https://github.com/gurov/brevier",
+      "urlToImage": "https://opengraph.githubassets.com/2529aed210605283e6dab91988fe37e30f86cafa2dac983a63e6837d58eef038/gurov/brevier",
+      "publishedAt": "2026-12-09T13:57:05Z",
+      "content": "A browser for reading. Brevier downloads a page, turns it into clean text on your own\r\ncomputer, and sets it in the typography you chose not the one the site chose.\r\n<ul><li>Articles without scripts,… [+32466 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Trisha Mahajan",
+      "title": "No consultation with President on major business decisions since he took office: Trump Media",
+      "description": "The Trump Media & Technology Group, under the leadership of interim CEO Kevin McGurn, is operating independently from Donald Trump's direction on key strategies. The company is diversifying its services beyond social media and faces financial challenges due t…",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/no-consultation-with-president-on-major-business-decisions-since-he-took-office-trump-media/articleshow/136594009.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136595229/136595229.jpg",
+      "publishedAt": "2026-12-09T13:45:17Z",
+      "content": "Donald Trump's media company, Trump Media & Technology Group, has not consulted the US president on any major business decisions since he took office, the company's interim CEO Kevin McGurn has said,… [+4665 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "mroops0111",
+      "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
+      "description": "I built openapi-mcp-gateway, which turns an OpenAPI spec into an MCP server. There are already many similar projects, but I added features that I found useful in practice and that are often overlooked, including multiple auth methods, dynamic tool exposure, a…",
+      "url": "https://github.com/mroops0111/openapi-mcp-gateway",
+      "urlToImage": "https://repository-images.githubusercontent.com/1214038989/20b06335-9b43-4833-8512-3dee2363be0c",
+      "publishedAt": "2026-12-09T13:40:32Z",
+      "content": "Mount any OpenAPI spec as a Model Context Protocol (MCP) server from one YAML file, with no code to write. Fine-grained access control decides who may call each operation and which values the model m… [+1421 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "termwire_dev",
+      "title": "Show HN: JackedIN – SSH/Telnet/serial terminal with CLI and token-protected API",
+      "description": "JackedIN™ 1.4.1 — What's new\nJackedIN 1.4.1 is for Windows 10/11, Linux x86_64 (Debian/Ubuntu) and Raspberry Pi OS 64-bit (arm64). Trial and license terms are unchanged. You get a 72-hour trial. Af...",
+      "url": "https://github.com/getpathprobe/jackedin-releases/releases/tag/v1.4.1",
+      "urlToImage": "https://opengraph.githubassets.com/67e300ba8490db4eb4b24dd03f85e372d9daafe23523ecad1f703188f2559e9c/getpathprobe/jackedin-releases/releases/tag/v1.4.1",
+      "publishedAt": "2026-12-09T13:37:10Z",
+      "content": "JackedIN 1.4.1 is for Windows 10/11, Linux x86_64 (Debian/Ubuntu) and Raspberry Pi OS 64-bit (arm64). Trial and license terms are unchanged. You get a 72-hour trial. After that, one license covers on… [+3051 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "john_getsales",
+      "title": "Show HN: A LinkedIn MCP server that puts 190 actions behind three tools",
+      "description": "Managed LinkedIn MCP server for AI agents: search, connect, message and enrich on LinkedIn from Claude, ChatGPT or Cursor. 20,000+ accounts on this stack, under 1% ever restricted. - gtm-api/linked...",
+      "url": "https://github.com/gtm-api/linkedin-mcp",
+      "urlToImage": "https://opengraph.githubassets.com/b11b22c9fa896ff6d04ed0114952b85753eb69bb9468603d9d067733a9791abd/gtm-api/linkedin-mcp",
+      "publishedAt": "2026-12-09T13:30:48Z",
+      "content": "A managed LinkedIn MCP server from gtm-api.com: it gives an AI agent one endpoint, three MCP tools and 190+ typed LinkedIn actions over the Model Context Protocol, so Claude, ChatGPT or Cursor can se… [+12788 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [775ec03]: Fixed #37373 -- Deprecated QuerySet.extra(select, where, order_by). ...",
+      "description": "Fixed #37373 -- Deprecated QuerySet.extra(select, where, order_by).\n\n\nThe documentation has hinted at an eventual deprecation since the addition of\nthe Expressions API which introduced the RawSQL expression that can now be used\nin annotate(), filter(), and or…",
+      "url": "https://github.com/django/django/commit/775ec034c9592ac994cea2b80abdc8575cf2244f",
+      "urlToImage": "https://opengraph.githubassets.com/e9aa2f513b210f0cd43272b4c674202f180e6b67196d11a34b27d4585300ee7e/django/django/commit/775ec034c9592ac994cea2b80abdc8575cf2244f",
+      "publishedAt": "2026-12-09T13:18:48Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\nFixed #37373 -- Deprecated QuerySet.extra(select, where, order_by).\r\nThe documentation has hinted at an eventual deprecat… [+1257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wptavern.com"
+      },
+      "author": "Nathan Wrigley",
+      "title": "WPTavern: #245 – Ross Morsali on How WordPress Might Adapt to Automated Browsing",
+      "description": "Transcript\n[00:00:19] Nathan Wrigley: Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley.\r\n\n\n\n\nJukebox is a podcast which is dedicated to all things WordPress, the people, the events, the plugins, the blocks, the themes, and in this case…",
+      "url": "https://wptavern.com/podcast/245-ross-morsali-on-how-wordpress-might-adapt-to-automated-browsing/",
+      "urlToImage": "https://wptavern.com/wp-content/uploads/2026/12/245-Ross-Morsali-on-How-WordPress-Might-Adapt-to-Automated-Browsing.jpg",
+      "publishedAt": "2026-12-09T13:00:00Z",
+      "content": "[00:00:19] Nathan Wrigley: Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley.\r\nJukebox is a podcast which is dedicated to all things WordPress, the people, the events, the plug… [+44588 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dealnews.com"
+      },
+      "author": null,
+      "title": "The Complete 2026 AI Agents & Automation Masterclass for $20",
+      "description": "The Complete 2026 AI Agents & Automation Masterclass is $20, down from $120 at StackSocial. It's four Eduonix courses covering OpenClaw, Claude Code, and Claude Cowork, with lifetime access and 13.5 hours of lessons. AI model API usage and VPS hosting for the…",
+      "url": "https://www.dealnews.com/The-Complete-2026-AI-Agents-Automation-Masterclass-for-20/22481455.html",
+      "urlToImage": "https://d.dlnws.com/64599/1796820887-product_348633_product_shots1.jpg?h=769&w=1024",
+      "publishedAt": "2026-12-09T12:54:54Z",
+      "content": "moreSelect eligible Claude Duet users get $500 in promotional credit each week, up to $3,000 in total, from November 23 through December 31, 2026. The credit is added automatically to qualifying US a… [+715 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Layered Post FX — Per-Layer Post Processing for URP by AssetMustard",
+      "description": "Apply separate URP Volume Profiles to different layers. Use bloom, depth of field, color grading, and more on selected objects without affecting the entire scene.<ul><li>Assign a separate URP Volume Profile to each layer group</li><li>Use multiple post-proces…",
+      "url": "https://assetstore.unity.com/packages/tools/particles-effects/layered-post-fx-per-layer-post-processing-for-urp-432122",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/137a94b2-3b1f-4d70-af18-605606592d6e.jpg",
+      "publishedAt": "2026-12-09T12:40:13Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "金管會明年逐步取消非約定轉帳OTP驗證",
+      "description": "因應近期國內金融業接連發生網路銀行帳戶遭異常轉帳、盜轉，以及保險公司系統遭未經授權存取導致個資外洩等資安事件，金管會表示，已責成相關金融機構查明原因、控制損害，並妥善處理客戶權益保障事宜。面對AI技術快速發展，使網路攻擊更具自動化與隱蔽性，金融業須持續提升資安防護與應變能力。金管會指出，日前已發布「金融業資安防護強化措施」，要求各金融機構於今年底前完成十四項自我評估，提報董事會審議。針對對外且可接觸客戶個資或資金的系統，應優先全面檢視對外連線點、修補重大漏洞、落實多因子驗證（MFA）、強化服務帳號及API金鑰管理…",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_628ae894-7a7e-4c8f-bea0-c02af97e8b27",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T12:35:40Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Zeljka Zorz",
+      "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+      "description": "Marking the last Patch Tuesday of 2026, Microsoft released fixes and/or mitigations for over 1,300 vulnerabilities, including “NemesIIS” (CVE-2026-142748) – a critical bug that, according to VulnCheck, affects millions of internet-facing hosts and “provides a…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/05/14201550/patch_tuesday_news1.webp",
+      "publishedAt": "2026-12-09T11:55:49Z",
+      "content": "Marking the last Patch Tuesday of 2026, Microsoft released fixes and/or mitigations for over 1,300 vulnerabilities, including “NemesIIS” (CVE-2026-142748) – a critical bug that, according to VulnChec… [+4670 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Daily Swig"
+      },
+      "author": null,
+      "title": "2026.12",
+      "description": "This release lets you group issues by issue type, sign in with OpenID Connect, and scan APIs that sign every request. It also fixes a number of bugs. Group issues by issue type Issue lists now have a",
+      "url": "https://portswigger.net/burp/releases/dast-2026-12",
+      "urlToImage": "https://portswigger.net/content/images/logos/portswigger-twittercardlogo.png",
+      "publishedAt": "2026-12-09T11:49:21Z",
+      "content": "This release lets you group issues by issue type, sign in with OpenID Connect, and scan APIs that sign every request. It also fixes a number of bugs.\r\nGroup issues by issue type\r\nIssue lists now have… [+2501 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Anthropic tests giving Claude agents their own credentials",
+      "description": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source:…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/03/11120920/anthropic-1-1500.webp",
+      "publishedAt": "2026-12-09T11:05:17Z",
+      "content": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Cl… [+1849 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Andrei Tognolo",
+      "title": "Presentation: Evolving Wise Architecture to Power a Global Account",
+      "description": "Andrei Tognolo explains how Wise transformed its monolithic architecture to power a global account with 900+ microservices. He discusses strategies for decoupling domain building blocks, key modularization patterns and red flags, and how engineering leaders n…",
+      "url": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/",
+      "urlToImage": "https://res.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/en/mediumimage/AndreiTognolo-medium-1794401917296.jpg",
+      "publishedAt": "2026-12-09T11:00:00Z",
+      "content": "Transcript\r\nAndrei Tognolo: Today I'll be talking about how we evolved Wise architecture to power global account. I'm Andrei Tognolo. I'm a staff engineer at Wise. I joined in 2016. I've worked in di… [+44914 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bloomidea.com"
+      },
+      "author": null,
+      "title": "BloomIdea: Target Drupal Commerce promotions and payment methods by the visitor's country",
+      "description": "You want a 10% promotion for shoppers in Spain, or MB WAY offered only to customers in Portugal. Drupal Commerce has conditions for that, and they all read the customer's address. On the product page and in the cart there is no address yet: the customer types…",
+      "url": "https://bloomidea.com/en/blog/target-drupal-commerce-promotions-and-payment-methods-visitors-country",
+      "urlToImage": "https://bloomidea.com/sites/default/files/styles/og_image/public/blog/commerce-visitor-country-condition-hero.png?itok=A7ahsveQ",
+      "publishedAt": "2026-12-09T10:58:01Z",
+      "content": "You want a 10% promotion for shoppers in Spain, or MB WAY offered only to customers in Portugal. Drupal Commerce has conditions for that, and they all read the customer's address. On the product page… [+3869 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "FMT Reporters",
+      "title": "Subsidi diesel tersedia bagi feri Kudat-Pulau Banggi mulai 1 Jan",
+      "description": "Kementerian Kewangan lulus syor susulan kesukaran penduduk apabila pengendali feri kurangkan kekerapan perjalanan akibat tekanan kos bahan api",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/09/subsidi-diesel-tersedia-bagi-feri-kudat-pulau-banggi-mulai-1-jan",
+      "urlToImage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/10/759bf09b-c22b-4266-ac15-58fa5e7221a8-Laluan-feri-Kudat-Pulau-Banggi-fb-pic-191026.jpg",
+      "publishedAt": "2026-12-09T10:45:00Z",
+      "content": "Oktober lalu Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup Armizan Mohd Ali kemuka cadangan sedia subsidi diesel bagi feri laluan KudatPulau Banggi yang digunakan penduduk setempat. (Gambar Fac… [+1545 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Business Optimization Models Ready 60x Faster Through Latest Innovation from JIJ",
+      "description": "Unique approach to mathematical formulation of problems for computation also shows a 64% increase in high-quality solutions, deploying finished models as callable APIs.\nTOKYO, Dec. 9, 2026 /PRNewswire/ -- JIJ Inc., a company specializing in mathematical formu…",
+      "url": "https://biztoc.com/x/fccca21b7b3f3dc1",
+      "urlToImage": "https://cdn.biztoc.com/fccca21b7b3f3dc1_s.webp",
+      "publishedAt": "2026-12-09T10:32:13Z",
+      "content": "Unique approach to mathematical formulation of problems for computation also shows a 64% increase in high-quality solutions, deploying finished models as callable APIs.TOKYO, Dec. 9, 2026 /PRNewswire… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Atlara.ai"
+      },
+      "author": "sachinsaara",
+      "title": "Show HN: Atlara – an OpenAI-compatible API that runs on your own machines first",
+      "description": "Lower AI development and production costs with the Atlara proxy, prompt compression, free code review, and an OpenAI-compatible intelligent routing API.",
+      "url": "https://atlara.ai/developers",
+      "urlToImage": "https://atlara.ai/atlara-social.png?v=3",
+      "publishedAt": "2026-12-09T10:27:59Z",
+      "content": "Add Atlara Code Review to private or public repositories. Open a pull request and the review arrives as a comment within minutes: key issues with file and line, possible bugs and security concerns, w… [+119 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "SocketJack Multiplayer by SocketJack",
+      "description": "Add multiplayer to a Unity game with a prefab setup wizard, synchronized 3D and 2D movement, playable co-op samples, and live network diagnostics.<ul><li>Unity and scripting — Unity 6 and Unity 2022.3 LTS with the .NET Standard 2.1 API Compatibility Level. En…",
+      "url": "https://assetstore.unity.com/packages/tools/network/socketjack-multiplayer-426092",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/59870789-9352-4206-8ac1-ffa1345b66f7.jpg",
+      "publishedAt": "2026-12-09T09:15:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Ionut Ilascu",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange emai…",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Microsoft_IIS_ASP.NET.jpg",
+      "publishedAt": "2026-12-09T09:00:37Z",
+      "content": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to bre… [+5589 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Verdict"
+      },
+      "author": "Swagath Bandhakavi",
+      "title": "Google releases Nano Banana 3 for enterprise creative workflows",
+      "description": "Google has released Nano Banana 3 through the Gemini for business API, positioning it as the company's most precise image generation model with granular editing and structured output for enterprise creative teams.",
+      "url": "https://www.verdict.co.uk/google-nano-banana-3-enterprise/",
+      "urlToImage": "https://www.techmonitor.ai/wp-content/uploads/sites/29/2026/12/Google-banana.jpg",
+      "publishedAt": "2026-12-09T08:44:03Z",
+      "content": "Google has released Nano Banana 3 through the Gemini for business API, positioning it as the company’s most precise image generation model with granular editing and structured output for enterprise c… [+3637 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sergiu Gatlan",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "description": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/09/SAP.jpg",
+      "publishedAt": "2026-12-09T08:25:38Z",
+      "content": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway.\r\nThe Commerce Cloud f… [+3196 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Apple 多項服務全球故障 5 小時　App Store、Apple Music 受影響",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796804198758\"} -->\nApple 多項服務全球出現故障，App Store、Apple Music、Apple TV、iTunes Store 及 Podcasts 均受影響。Apple 系統狀態頁顯示，五項服務曾在香港／台灣時間早上 08：37 出現問題，已於中午 1 :55 恢復，故障歷時約 5 小時 18 分鐘；頁面現時顯示全部服務運作正常。\n<!-- /wp:p…",
+      "url": "https://www.newmobilelife.com/2026/12/09/apple-services-outage/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/appstore-icon-nml.jpg",
+      "publishedAt": "2026-12-09T08:22:46Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796804198758\"} -->\nApple 多項服務全球出現故障，App Store、Apple Music、Apple TV、iTunes Store 及 Podcasts 均受影響。Apple 系統狀態頁顯示，五項服務曾在香港／台灣時間早上 08：37 出現… [+1457 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+      "description": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect op…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "content": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically … [+981 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "FMT Reporters",
+      "title": "Dakwaan 7 warga asing ditahan mengaku polis Filipina disiasat",
+      "description": "Mereka ditahan bersama beberapa senjata api antaranya M16, pelancar grenad, dan tiga pistol.",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/09/dakwaan-7-warga-asing-ditahan-mengaku-polis-filipina-disiasat",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T06:00:38Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "WordPress 7.2: 83 Verbesserungen bei der Barrierefreiheit - www.drweb.de",
+      "description": "<ol><li>WordPress 7.2: 83 Verbesserungen bei der Barrierefreiheit  www.drweb.de\r\n</li><li>WordPress 7.2: Neues Theme Ipsum und Zufalls-Endpunkt für Blogs  heise online\r\n</li><li>WordPress 7.2: Neues Standard-Theme Ipsum, Textverläufe und schnellerer Adminbere…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYkFVX3lxTE40YnhBZUpHZEE1b1lxaVVuRGF4ODRVU2JRdExaaGV3eklGS0NlLURSUWRIVDNpMERVb19pSFRZTlJNVU83X1V2eHZmRGRSbUlQaWpWQmgxYUZmVDBuYlgta2NR?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBLTgVpkXhpbbj_1mZ-R5DwQ_tn39GvL_dsv-miUTsjM_URSyv8-SHfPqIgE4LBX7XUD8aeJc6TcsVGe8xYWHJYrQg8DsTz",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T05:44:16Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Katalogpromosi.com"
+      },
+      "author": "katalogpromosi_admin",
+      "title": "Novotel Tangerang Ginza Countdown Party 2027",
+      "description": "Novotel Tangerang Ginza Countdown Party 2027 pada 31 Desember 2026 dengan pesta kembang api, dinner buffet, dan paket staycation. Sedang mencari tempat merayakan malam Tahun Baru 2027 bersama keluarga di Tangerang? Novotel Tangerang menghadirkan Ginza - [ bac…",
+      "url": "https://katalogpromosi.com/novotel-tangerang-ginza-countdown-party-2027/",
+      "urlToImage": "https://katalogpromosi.com/wp-content/uploads/2026/12/novotel-tangerang-ginza-countdown-party-2027-halaman-01.jpg",
+      "publishedAt": "2026-12-09T04:16:34Z",
+      "content": "Novotel Tangerang Ginza Countdown Party 2027 pada 31 Desember 2026 dengan pesta kembang api, dinner buffet, dan paket staycation.\r\nSedang mencari tempat merayakan malam Tahun Baru 2027 bersama keluar… [+7090 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "AFP",
+      "title": "2 maut di klinik gigi Jepun selepas laporan tembakan",
+      "description": "Jurucakap polis Hiroshima berkata objek menyerupai senjata api ditemui di lokasi kejadian dan penyiasat tidak tolak kemungkinan berlaku pembunuhan.",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/09/2-maut-di-klinik-gigi-jepun-selepas-laporan-tembakan",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T04:16:23Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Katalogpromosi.com"
+      },
+      "author": "katalogpromosi_admin",
+      "title": "Dreamville Beach Club Grand Carnival New Year’s Eve 2027",
+      "description": "Dreamville Beach Club Grand Carnival New Year’s Eve 2027 pada 31 Desember 2026, gratis masuk dengan carnival games dan pesta kembang api. Menutup tahun dengan suasana pesta di beach club bisa menjadi pilihan menarik untuk - [ baca lebih lanjut ] -\nThe post Dr…",
+      "url": "https://katalogpromosi.com/dreamville-beach-club-grand-carnival-new-year/",
+      "urlToImage": "https://katalogpromosi.com/wp-content/uploads/2026/12/dreamville-beach-club-grand-carnival-new-year-2027.jpg",
+      "publishedAt": "2026-12-09T03:32:56Z",
+      "content": "Dreamville Beach Club Grand Carnival New Years Eve 2027 pada 31 Desember 2026, gratis masuk dengan carnival games dan pesta kembang api.\r\nMenutup tahun dengan suasana pesta di beach club bisa menjadi… [+5476 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vyoma.digital"
+      },
+      "author": "prashantrais",
+      "title": "Show HN: Zero-integration reverse proxy and AES-GCM C2V/V2C license guard",
+      "description": "Vyoma Licence Manager is a SaaS Licensing and Licence Management Software for developers and software vendors. It automates activations, protects intellectual property, and simplifies license management via secure APIs.",
+      "url": "https://slm.vyoma.digital/",
+      "urlToImage": "https://slm.vyoma.digital/images/LMS_Shield.png",
+      "publishedAt": "2026-12-09T03:08:53Z",
+      "content": "Easy Integration\r\nEnforcement, Your Way.\r\nNo platform-specific SDK. No build changes. No language lock-in.Vyoma SLM validates over a simple local API call; OR skip integration entirely with our Zero-… [+1325 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Porsche.com"
+      },
+      "author": null,
+      "title": "Porsche Design System",
+      "description": "��Ȫ�This is your all-in-one toolkit for creating high-quality, visually stunning web applications. With intuitive Figma libraries, robust Web Components, and comprehensive guidelines, it's built and tested to embody Porsche's signature quality and design prin…",
+      "url": "https://designsystem.porsche.com/v4/",
+      "urlToImage": "https://designsystem.porsche.com/assets/og-image.png",
+      "publishedAt": "2026-12-09T02:20:10Z",
+      "content": "Components\r\nare designed to cover common use cases out of the box. You can customize them through their public interface: Properties, Slots, and CSS variables. Don't override internals, as this may b… [+251 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": "Dr Johannes B. Ullrich",
+      "title": "Microsoft Patch Tuesday; IIS2Bleed HTTP.sys Memory Leak; Linux TCP Port Hijack (Dec 09th, 2026)",
+      "description": "Johannes reviews Microsoft's December 2026 Patch Tuesday with 1,329 fixes, the IIS2Bleed (CVE-2026-145705) memory leak in Windows HTTP.sys that can expose web.config on IIS, and a patched Linux kernel bug (CVE-2026-143532) that lets any local user hijack anot…",
+      "url": "https://isc.sans.edu/podcastdetail/10210",
+      "urlToImage": "https://isc.sans.edu/images/podcast1400.jpg",
+      "publishedAt": "2026-12-09T02:00:02Z",
+      "content": "Johannes reviews Microsoft's December 2026 Patch Tuesday with 1,329 fixes, the IIS2Bleed (CVE-2026-145705) memory leak in Windows HTTP.sys that can expose web.config on IIS, and a patched Linux kerne… [+2165 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Adam Corsetti",
+      "title": "Persona 6 Steam leak points to The Game Awards release date news or trailer",
+      "description": "The famous Atlus JRPG series could have a major presence at The Game Awards 2026. Steam backend revisions have supplied a fresh Persona 6 leak, possibly including a logo and other artwork. Reports suggest a late 2027 release date after Persona 4 Revival ships…",
+      "url": "https://www.notebookcheck.net/Persona-6-Steam-leak-points-to-The-Game-Awards-release-date-news-or-trailer.1472122.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Persona6SegaLogo.jpg",
+      "publishedAt": "2026-12-09T01:33:00Z",
+      "content": "After a series of Persona6leaks, hopes are high for an appearance at The Game Awards 2026. The latest hint comes from Steam backend activity that references new assets. At the December 10th event, fa… [+1755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "Need for Speed III: Hot Pursuit Recompiled to Run Natively on PC, PS3, and PS Vita",
+      "description": "We recently covered a recompilation of the original Need for Speed for PC, and now a separate project has brought Need for Speed III: Hot Pursuit to modern Windows. The PC version of Need for Speed III: Hot Pursuit already exists, and it was released back in …",
+      "url": "https://www.techpowerup.com/355609/need-for-speed-iii-hot-pursuit-recompiled-to-run-natively-on-pc-ps3-and-ps-vita",
+      "urlToImage": "https://www.techpowerup.com/img/HLBIIk1R1erh1EKP.jpg",
+      "publishedAt": "2026-12-09T01:01:35Z",
+      "content": "We recently covered a recompilation of the original Need for Speed for PC, and now a separate project has brought Need for Speed III: Hot Pursuit to modern Windows. The PC version of Need for Speed I… [+1349 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jonalmeida.com"
+      },
+      "author": "Jonathan Almeida",
+      "title": "Jonathan Almeida: Useful bookmark keywords for Firefox (mobile) development",
+      "description": "EDIT (2026-12-08): Updated with sfd, bug, and phab keywords.\nFirefox has support for keyword search in the address bar, which is handy during development at Mozilla. There are often many sources of information to look through and being able to get to them eff…",
+      "url": "https://jonalmeida.com/blog/browser-keyboard-shortcuts-mozilla-mobile/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T00:46:00Z",
+      "content": "EDIT (2026-12-08): Updated with sfd, bug, and phab keywords.\r\nFirefox has support for keyword search in the address bar, which is handy during development at Mozilla. There are often many sources of … [+3953 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "arjin",
+      "title": "Nano Banana 3 มาแล้ว เน้นการแก้ไขรูปภาพที่แม่นยำ แยกแยะวัตถุ สั่งแก้ไขเฉพาะเลเยอร์ได้",
+      "description": "Nano Banana 3 มาแล้ว เน้นการแก้ไขรูปภาพที่แม่นยำ แยกแยะวัตถุ สั่งแก้ไขเฉพาะเลเยอร์ได้\n\n \n Body\r\n\n กูเกิลอัปเดตโมเดล AI สร้างรูปภาพรุ่นใหม่ Nano Banana 3 โดยชูจุดเด่นเรื่องการแก้ไขแบบลงรายละเอียดที่แม่นยำมากขึ้น สามารถแยกแยะวัตถุ-เลเยอร์ในภาพทำให้การสั่งแก้ไขภ…",
+      "url": "https://www.blognone.com/node/152351",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/yt_thumbnail_blur3.width-1300.png",
+      "publishedAt": "2026-12-09T00:28:16Z",
+      "content": "AI Nano Banana 3 -\r\n Nano Banana 3 4 1 prompt Google AI Pro Ultra 10 \r\n - \r\nNano Banana 3 SVG \r\nNano Banana 3 Gemini , Google Search, Google Antigravity, Google Pics, Google Flow, Gemini API Gemini N… [+9 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "OilPrice.com"
+      },
+      "author": "Julianne Geiger",
+      "title": "US Gasoline, Distillate Inventories See Huge Gains",
+      "description": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4. In the week prior, US crude oil inventories fell 1.191 million barrels. Commercial crude oil inventories…",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
+      "urlToImage": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
+      "publishedAt": "2026-12-09T00:12:26Z",
+      "content": "Washington is discussing Polands proposal…\r\nQatarEnergy has signed a 10-year…\r\nBy Julianne Geiger - Dec 08, 2026, 6:12 PM CSTThe American Petroleum Institute (API) estimated that crude oil inventorie… [+2196 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ipinfo.io"
+      },
+      "author": "João Tomé",
+      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+      "description": "IPinfo is a free, comprehensive IP data and API service providing fast, accurate IP address details, including IP geolocation, company, ASN, and crucial privacy detection details (VPN, proxy, Tor). We offer a powerful, free tier with unlimited API requests. G…",
+      "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+      "urlToImage": "https://ipinfo.io/static/images/layout/logo.svg",
+      "publishedAt": "2026-12-09T00:03:49Z",
+      "content": "In February 2026, Amazon, Microsoft, and Google together passed the US military in registered IPv4 addresses. Nobody announced it, and no website went down. Like much of what changed on the Internet … [+16095 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Chris Ferreira",
+      "title": "Red Hat AI 3.6: Laying the foundation for AI-native gateway capabilities",
+      "description": "AI is changing what a gateway needs to do.Traditional gateways were designed to route APIs, protect endpoints, and apply predictable controls to relatively compact requests. AI workloads are different. Model selection, token use, safety signals, and even rout…",
+      "url": "https://www.redhat.com/en/blog/ai-gateway-36-laying-foundation-ai-native-gateway-capabilities",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-default1-blue.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "AI is changing what a gateway needs to do.\r\nTraditional gateways were designed to route APIs, protect endpoints, and apply predictable controls to relatively compact requests. AI workloads are differ… [+6080 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": "Daniel Waisberg",
+      "title": "Generative AI performance data and platform properties in the Search Console API",
+      "description": "Today, we're bringing generative AI performance data and platform properties to the\n Search Console API. Following\n last week's Search Console reporting updates,\n this release brings two of the most requested capabilities from the Search ecosystem into the AP…",
+      "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "urlToImage": "https://developers.google.com/static/search/blog/images/social-share-blog.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "Wednesday, December 9, 2026\r\nToday, we're bringing generative AI performance data and platform properties to the\r\n Search Console API. Following\r\n last week's Search Console reporting updates,\r\n this… [+5642 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Jerry Peng, Navneeth Nair, Jay Palaniappan, Dattatraya Walake",
+      "title": "Spark is now the best engine for batch and real-time processing",
+      "description": "- Major architecture improvements: Spark Real-Time Mode (RTM) delivers up to 100x lower latency than micro-batch mode, and Spark 4.3 saves progress in the background with asynchronous progress tracking to eliminate processing pauses. On a stateless pipeline, …",
+      "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-12/01-banner-og-2400x1256.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "If you run Apache Spark and need millisecond latency, the answer had previously been adding a second engine, such as Apache Flink. That means two systems to deploy, two security models and two skill … [+10678 chars]"
+    }
+  ]
+}

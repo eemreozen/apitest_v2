@@ -1,0 +1,106 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 6,
+  "articles": [
+    {
+      "id": "08ffe43ea1e34aef34c8f5f3d77bdbf9",
+      "title": "Supabase rebuilds its backend for agent",
+      "description": "Agent-native governance is reshaping Supabase Inc. as AI agents create 60% of its new databases and security chiefs push to rein in shadow IT.",
+      "content": "AI agents and nontechnical employees are now building software, and the backends behind that software are struggling to keep up. At Supabase Inc., creating a database now happens at machine speed, which makes agent-native governance a security priori... [2977 chars]",
+      "url": "https://siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Kris-Talajic-head-of-sales-AMER-of-Supabase-Inc.-and-Harold-Gimenez-vice-president-of-product-and-technology-of-Supabase-AWS-re-Invent-2026.jpg",
+      "publishedAt": "2026-12-03T18:41:31Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ea88b7fc05c928ed8408ef334d5bf29b",
+      "title": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+      "description": "For organizations operating servers, APIs, cloud infrastructure, or proprietary software, the December 2026 advisories convert post-quantum readiness into an immediate 2027 execution plan.",
+      "content": "Over the past week, an extraordinary chain of events has rattled the very foundations of internet security. Viral social media rumors claimed artificial intelligence had cracked the encryption protecting online banking. U.S. national security agencie... [25691 chars]",
+      "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/3eCm0yAxJkbwHS7U2P820I/ca1760ebfa67b95b8661f1029b9a85cc/Thoughtful_man_studies_colorful_padlocks.png?w=800&q=75",
+      "publishedAt": "2026-12-03T17:05:19Z",
+      "lang": "en",
+      "source": {
+        "id": "b669a363e34e1a8211e6f2cd9c5420a4",
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "cbdfd5ad3ad2d2eeef3a37e1e2678bf2",
+      "title": "Bitcoin.com Explorer Becomes the First Full-Featured Bitcoin Block Explorer With Its Own Free MCP Server for AI Agents",
+      "description": "Claude, ChatGPT and other AI tools can now read Bitcoin blocks, transactions and addresses directly from Bitcoin.com Explorer, with a plain-English explanation of every record. No API key or sign-up needed.",
+      "content": "Claude, ChatGPT and other AI tools can now read Bitcoin blocks, transactions and addresses directly from Bitcoin.com Explorer, with a plain-English explanation of every record. No API key or sign-up needed.\nDUBAI, United Arab Emirates, Dec. 03, 2026 ... [2895 chars]",
+      "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/globenewswire/bitcoincom-explorer-becomes-the-first-full-featured-bitcoin-block-explorer-with-its-own-free-mcp-server-for-ai-agents/2483051",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/03/1335377.jpg",
+      "publishedAt": "2026-12-03T13:48:26Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "b35bb72cf7ea89005c6f8acfa9bff198",
+      "title": "A Homecoming At Dr Reddy’s: Ex-Sun Pharma Executive Returns To Lead API Business",
+      "description": "Dr. Reddy’s Laboratories has appointed S. Damodharan as CEO of its API business, effective December 3. He brings more than 32 years of pharmaceutical industry experience.",
+      "content": "Dr. Reddy's Laboratories has appointed S. Damodharan as Chief Executive Officer of its active pharmaceutical ingredients (API) business, bringing an industry veteran with more than three decades of experience into a leadership role.\nThe appointment t... [1912 chars]",
+      "url": "https://www.ndtvprofit.com/business/a-homecoming-at-dr-reddy-s-ex-sun-pharma-executive-returns-to-lead-api-business-12412903",
+      "image": "https://c.ndtvimg.com/2026-12/0t1nawddj_dr-reddys-appoints-pharma-veteran-s-damodharan-to-lead-api-business_625x300_03_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-03T13:14:30Z",
+      "lang": "en",
+      "source": {
+        "id": "73aabc646bff1356a46223f250cc6b52",
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "456b7c66658ac152cb8a4e70c1d896f0",
+      "title": "Aurobindo Pharma arm receives US FDA report for Andhra Pradesh unit; inspection closed",
+      "description": "The Aurobindo Pharma facility, located at Sancham village in Ranasthalam mandal, Srikakulam district, manufactures active pharmaceutical ingredients (APIs) and pharmaceutical formulation intermediates.",
+      "content": "Aurobindo Pharma Ltd. on Thursday, December 3, said its wholly owned subsidiary, Auroactive Pharma Private Limited, has received an Establishment Inspection Report (EIR) from the United States Food and Drug Administration (US FDA) for its manufacturi... [2410 chars]",
+      "url": "https://www.cnbctv18.com/market/aurobindo-pharma-share-price-usfda-report-inspection-closed-andhra-pradesh-unit-eir-20047305.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/07/aurobindo-pharma-2026-07-e9bf208f3ef18d1ade4cf2169db82d67.jpeg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-03T07:58:59Z",
+      "lang": "en",
+      "source": {
+        "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7adcb71bfedb9b77df18e4f7b0314789",
+      "title": "Piramal Pharma hits 52-week high, zooms 94% from March low; here's why",
+      "description": "Piramal Pharma Share Price: Piramal Pharma has approved a multiphase, multi-year investment of $50 million to add 243 KL of API manufacturing capacity at its Digwal facility.",
+      "content": "Home / Markets / News / Piramal Pharma hits 52-week high, zooms 94% from March low; here's why\nPiramal Pharma hits 52-week high, zooms 94% from March low; here's why\nPiramal Pharma has approved a multiphase, multi-year investment of $50 million to ad... [3941 chars]",
+      "url": "https://www.business-standard.com/markets/news/piramal-pharma-hits-52-week-high-zooms-94-from-march-low-here-s-why-126120300192_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-01/28/thumb/fitandfill/1200X628/1738080690-8692.jpg",
+      "publishedAt": "2026-12-03T04:38:05Z",
+      "lang": "en",
+      "source": {
+        "id": "44d394a4e765f82b49b452e4302a72b0",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com",
+        "country": "in"
+      }
+    }
+  ]
+}

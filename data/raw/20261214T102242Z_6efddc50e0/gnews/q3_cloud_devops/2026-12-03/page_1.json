@@ -1,0 +1,42 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 2,
+  "articles": [
+    {
+      "id": "3652d5751dc7ed1dd88e072ed36366b7",
+      "title": "Autonomous Remediation Platforms for SRE Teams in 2027",
+      "description": "For most of the last decade, observability vendors competed on how much data they could collect and how quickly they could surface an anomaly. That race…",
+      "content": "From AI investigation to autonomous remediation\nFor most of the last decade, observability vendors competed on how much data they could collect and how quickly they could surface an anomaly. That race produced excellent dashboards. It also produced t... [13415 chars]",
+      "url": "https://techbullion.com/autonomous-remediation-platforms-for-sre-teams-in-2027/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/featured-43-scaled.jpg",
+      "publishedAt": "2026-12-03T16:44:02Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "e2629eda2023507ff9d9b43df57b85db",
+      "title": "Ramco Systems Earns Frost & Sullivan's 2026 Asia-Pacific Technology Innovation Leadership Recognition for Payroll Solutions Innovation",
+      "description": "Ramco Systems is recognized for its cloud-native payroll platform, single-codebase architecture, AI-driven compliance capabilities, and ability to deliver scalable payroll solutions across complex APAC markets.",
+      "content": "Ramco Systems is recognized for its cloud-native payroll platform, single-codebase architecture, AI-driven compliance capabilities, and ability to deliver scalable payroll solutions across complex APAC markets.\nCHENNAI, India, Dec. 3, 2026 /PRNewswir... [6666 chars]",
+      "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/pr-newswire/ramco-systems-earns-frost-sullivans-2026-asia-pacific-technology-innovation-leadership-recognition-for-payroll-solutions-innovation/2482690",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-03T06:23:17Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

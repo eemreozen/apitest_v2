@@ -1,0 +1,22 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 1,
+    "total": 1
+  },
+  "data": [
+    {
+      "author": "James Paton",
+      "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+      "description": "The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand by offering more affordable electric and hybrid vehicles.",
+      "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+      "source": "The New York Times",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Germany-Ford-02-wpgh/01Biz-Germany-Ford-02-wpgh-mediumSquareAt3X.jpg",
+      "category": "technology",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-01T17:41:01+00:00"
+    }
+  ]
+}

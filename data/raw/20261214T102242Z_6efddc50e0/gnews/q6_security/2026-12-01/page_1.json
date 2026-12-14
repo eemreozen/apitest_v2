@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 41,
+  "articles": [
+    {
+      "id": "c7dd4955021eb4f8fed7e63734c2370b",
+      "title": "Anthropic research on lattice cryptography sparks debate over future cyber threats",
+      "description": "Anthropic says its findings do not threaten current encryption, but they have raised questions about AI’s ability to expose weaknesses in post-quantum security",
+      "content": "For years, governments and cryptographers have been building encryption strong enough to survive quantum computers. Now, after days of speculation that set off doomsday talk online, Anthropic has said its research targets a far narrower problem than ... [3880 chars]",
+      "url": "https://www.telegraphindia.com/world/anthropic-lattice-cryptography-research-what-its-findings-mean-for-cybersecurity-prnt/cid/2192259",
+      "image": "https://assets.telegraphindia.com/telegraph/2026/Nov/1794329216_1793090491_anthropic.jpg",
+      "publishedAt": "2026-12-01T23:00:37Z",
+      "lang": "en",
+      "source": {
+        "id": "93a4f054e09bde095cda5265e575a952",
+        "name": "Telegraph India",
+        "url": "https://www.telegraphindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b0bb8132ced17071a3bed19d08811498",
+      "title": "Experts say RSA-2048 not publicly cracked despite AI worries",
+      "description": "After rumors of AI cracking RSA encryption subsided, concerns shifted to potential vulnerabilities in post-quantum encryption standards, highlighting AI's impact on cryptography.",
+      "content": "Worried that AI might have cracked the encryption keeping your bank account safe? Good news: those rumors about RSA-2048 being cracked are fading fast, with no public claim from any AI lab.\nWhile Elon Musk stirred things up online, experts are now fo... [631 chars]",
+      "url": "https://www.newsbytesapp.com/news/science/experts-say-rsa-2048-not-publicly-cracked-despite-ai-worries/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_3621796160610.jpg",
+      "publishedAt": "2026-12-01T21:31:11Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "169bf5af79ffc7a138cdc5177fa0898e",
+      "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
+      "description": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
+      "content": "In brief\nAnthropic published research showing a theoretical quantum attack on the structured lattices behind new post-quantum standards.\nThe attack only works at sizes far larger than anything used in practice, so today's systems are safe.\nVitalik Bu... [3669 chars]",
+      "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg",
+      "publishedAt": "2026-12-01T20:16:02Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ea5864982f8faf8787c88f84d7dcbcee",
+      "title": "Anthropic reports cryptography advances amid fears of data risk",
+      "description": "AI company Anthropic recently shared new findings in post-quantum cryptography, emphasizing its significance against future threats. The research was conducted using private AI models and involved collaboration with external cryptographers and government representatives. While these algorithms do not affect current security systems, they raise concerns about long-term trust in lattice structures. Experts believe that quantum computing will ultimately increase the risks to existing cryptographic protocols.",
+      "content": "Synopsis\nAI company Anthropic recently shared new findings in post-quantum cryptography, emphasizing its significance against future threats. The research was conducted using private AI models and involved collaboration with external cryptographers a... [269 chars]",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/anthropic-reports-cryptography-advances-amid-fears-of-data-risk/articleshow/136346755.cms",
+      "image": "https://img.etimg.com/thumb/msid-136346800,width-1200,height-900,imgsize-163064,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-01T19:32:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9e35b4286fe231b6c58b1ef18e9aa37d",
+      "title": "OpenAI reportedly tells staff to keep its AI off encryption-breaking maths",
+      "description": "OpenAI isn’t ending cryptography work, but staff shouldn’t ask its models to break it, The Information reports. Lattice cryptography is on the list.",
+      "content": "OpenAI has told its researchers to stop using its AI on maths that could break encryption, The Information reported. Its chief research officer, Mark Chen, warned that a breakthrough could “melt the internet”.\nChen told staff on 12 November that the ... [1303 chars]",
+      "url": "https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet",
+      "image": "https://media.thenextweb.com/2026/10/openai-logo-smartphone-red-screen.jpg",
+      "publishedAt": "2026-12-01T18:46:13Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ceb290f3761fcba0cbe9c00cc2b2f8ce",
+      "title": "Checkmarx Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing for Eighth Time",
+      "description": "Recognized for Completeness of Vision and Ability to Execute",
+      "content": "Recognized for Completeness of Vision and Ability to Execute\nMOUNTAIN VIEW, Calif., Dec. 01, 2026 (GLOBE NEWSWIRE) -- Checkmarx, the leader in agentic application security, today announced that it has been named a Leader in the 2026 Gartner® Magic Qu... [7534 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/checkmarx-named-a-leader-in-the-2026-gartner-magic-quadrant-for-application-security-testing-for-eighth-time/2481514",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332394.png",
+      "publishedAt": "2026-12-01T17:56:06Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "b5a772998e7e2d325af6820548f79b74",
+      "title": "The encryption keeping your money safe can no longer be taken for granted",
+      "description": "There's no need to panic about Anthropic's AI cryptography breakthrough – at least, not yet",
+      "content": "For the last few days, wild stories have been flying around claiming that AI labs had cracked encryption but weren’t telling anyone. For a maths professor like me, it was strange to see a maths question being front page news, but why do we all care?\n... [4286 chars]",
+      "url": "https://inews.co.uk/opinion/encryption-keeping-money-safe-no-longer-taken-granted-4942179",
+      "image": "https://inews.co.uk/wp-content/uploads/2026/08/SEI_308163136.jpg?w=1200&h=675&crop=1",
+      "publishedAt": "2026-12-01T17:54:38Z",
+      "lang": "en",
+      "source": {
+        "id": "3fd81fec6996d2b507b61bb0ac5fbca0",
+        "name": "The i Paper",
+        "url": "https://inews.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "f360565caa89ae1c9d0675e240adf6e1",
+      "title": "Anthropic says no immediate threat to online security",
+      "description": "Anthropic reports no immediate risk to online security despite theoretical encryption weaknesses found in lattice cryptography research.",
+      "content": "Anthropic said on Monday (November 29, 2026) that its AI models had found a new method to crack complex math problems used for secure encryption, but noted that there was no immediate threat.\nThe findings come as global unease mounts over how well le... [2709 chars]",
+      "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-no-immediate-threat-to-online-security/article71766539.ece",
+      "image": "https://th-i.thgim.com/public/incoming/vrj96d/article71766563.ece/alternates/LANDSCAPE_1200/2026-11-30T080954Z_1896450434_RC2MQOAOZ9P1_RTRMADP_3_AI-ANTHROPIC-AUSTRALIA.JPG",
+      "publishedAt": "2026-12-01T17:01:44Z",
+      "lang": "en",
+      "source": {
+        "id": "b33a42ef1c098421f66aad47a76d6a3c",
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "c09be868e67b0e2943b1db315d2eb53a",
+      "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+      "description": "After days of speculation about broken encryption, Anthropic published four research papers that pose no practical threat to existing security systems. We've seen this kind of AI research hype before.",
+      "content": "After days of speculation that Anthropic had figured out how to break some of the world's strongest encryption algorithms, the AI company released four research papers on Tuesday with a considerably less alarming finding: Today's encryption standards... [3443 chars]",
+      "url": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
+      "publishedAt": "2026-12-01T17:00:54Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8bd11d6568d8cbac07361d232a4a3707",
+      "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
+      "description": "AI advances in math and cryptography challenge what humans thought was possible, while a new Whitney exhibition explores the history of internet art",
+      "content": "Hello, and welcome to TechScape. I’m your host, Blake Montgomery, US tech editor at the Guardian, writing to you while contemplating my antipathy towards menus with photos obviously generated by artificial intelligence. Why do I recoil when I see the... [8162 chars]",
+      "url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
+      "image": "https://i.guim.co.uk/img/media/cef5a8a81b369bba5300d16e44b6bde6336b4772/165_0_3502_2800/master/3502.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ceff41d1047acf24db57b56e5393bb63",
+      "publishedAt": "2026-12-01T14:52:12Z",
+      "lang": "en",
+      "source": {
+        "id": "01558c024928d45cf320f6f75eede787",
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com",
+        "country": "gb"
+      }
+    }
+  ]
+}

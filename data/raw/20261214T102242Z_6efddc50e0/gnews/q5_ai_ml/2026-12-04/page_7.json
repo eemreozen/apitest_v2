@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 70,
+  "articles": [
+    {
+      "id": "31e823e46a6798fefffc0a4667dc1ed3",
+      "title": "Weight AI Model Ergo, Entering Coding and Agent Market – NaturalNews.com",
+      "description": "Amazon released Ergo – its first internally developed open-weight artificial intelligence (AI) model – on Tuesday, Dec. 1. According to the company, Ergo is designed for coding and AI agent tasks and is available free to download and modify. The model carries 1.1 trillion parameters, Amazon said. Its launch, announced at the AWS re:Invent conference in […]",
+      "content": "Amazon released Ergo – its first internally developed open-weight artificial intelligence (AI) model – on Tuesday, Dec. 1. According to the company, Ergo is designed for coding and AI agent tasks and is available free to download and modify.\nThe mode... [8446 chars]",
+      "url": "https://www.naturalnews.com/2026-12-04-amazon-releases-ai-model-ergo-coding-agent.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/open-weight-ai-model-amazon-ergo-coding-benchmarks-7696-b3d98a4d-original.jpg",
+      "publishedAt": "2026-12-04T04:48:24Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3c0c974a875b0c8c06daff7558f9de95",
+      "title": "Two adventures in machine learning (or what is left to PDEs)",
+      "description": "Using neural network models to replace partial differential equation solvers",
+      "content": null,
+      "url": "https://www.risk.net/cutting-edge/7965283/two-adventures-in-machine-learning-or-what-is-left-to-pdes",
+      "image": "https://www.risk.net/sites/default/files/styles/metatag_image_large_webp/public/2026-12/two-solutions-GettyImages-1082350466.jpg.webp?h=9888e1df&itok=5JppBINg",
+      "publishedAt": "2026-12-04T04:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "e9ffcda79e63b215e396971c62694624",
+        "name": "Risk.net",
+        "url": "https://www.risk.net",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "61377b1b3d8e21de12e0f42ac9341431",
+      "title": "AI enables mass surveillance and profiling of the public, study warns",
+      "description": "AI agents are eroding ‘practical obscurity’ that made mass surveillance impractical in the past, researchers say.",
+      "content": "Artificial intelligence is making it radically easier to conduct mass surveillance, granting governments and private actors “unprecedented power” over privacy and free speech, a study has found.\nAI agents have eroded the “practical obscurity” that no... [3998 chars]",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307446459-1796345582_2d79cf-1796346301.jpg?resize=1200%2C630&quality=80",
+      "publishedAt": "2026-12-04T04:20:32Z",
+      "lang": "en",
+      "source": {
+        "id": "8ed6c6b6dec4f35a4963354fb78b9754",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com",
+        "country": "qa"
+      }
+    },
+    {
+      "id": "b802e1d5b09df3c5444d7102b968a5b3",
+      "title": "Telnyx brings its full AI agent platform to the Middle East",
+      "description": "Enterprises can now build, deploy, and scale AI agents on Telnyx-owned GPUs and edge compute in Dubai, its new regional headquarters, without data leaving the region.",
+      "content": "Enterprises can now build, deploy, and scale AI agents on Telnyx-owned GPUs and edge compute in Dubai, its new regional headquarters, without data leaving the region.\nDubai, United Arab Emirates, Dec. 04, 2026 (GLOBE NEWSWIRE) -- Telnyx, the infrastr... [5557 chars]",
+      "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/globenewswire/telnyx-brings-its-full-ai-agent-platform-to-the-middle-east/2483582",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1336256.jpg",
+      "publishedAt": "2026-12-04T04:20:10Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "dff8b03ba0f5895b1b1ad6ce29cec82c",
+      "title": "DoorDash confirms customer addresses, phone numbers stolen after data breach by rogue AI",
+      "description": "DoorDash has confirmed customer data, including phone numbers and home addresses, has been compromised after a rogue AI agent hacked its system.",
+      "content": "Rideshare delivery service DoorDash has confirmed customer details, including phone numbers and home addresses, have been compromised after its systems were hacked by a rogue AI agent in a catastrophic security breach.\nThe company on Friday confirmed... [1514 chars]",
+      "url": "https://www.perthnow.com.au/news/doordash-confirms-customer-addresses-phone-numbers-stolen-after-data-breach-by-rogue-ai-c-23252707",
+      "image": "https://images.perthnow.com.au/publication/C-23252707/e175e17a5e2ab730d9c956a2efc5abb0052f0c01-16x9-x1y0w1278h719.jpg?imwidth=1200",
+      "publishedAt": "2026-12-04T03:56:39Z",
+      "lang": "en",
+      "source": {
+        "id": "7f6e8514e9d8f8376aaa9a7229861518",
+        "name": "PerthNow",
+        "url": "https://www.perthnow.com.au",
+        "country": "au"
+      }
+    },
+    {
+      "id": "3a941f44cab47be1e279c4d9c558bca9",
+      "title": "Controversy Grows in South Korea Over Viral AI Agents and Privacy Concerns",
+      "description": "Controversy Grows in South Korea Over Viral AI Agents and Privacy Concerns - South Korean companies are increasingly restricting or blocking the viral artificial intelligence app Pickle, a Silicon Valley startup that ... Get Latest News on Technology only on lokmattimes.com",
+      "content": "South Korean companies are increasingly restricting or blocking the viral artificial intelligence app Pickle, a Silicon Valley startup that books reservations, shops and handles tasks on users' behalf, citing privacy and safety concerns.\nAccording to... [3059 chars]",
+      "url": "https://www.lokmattimes.com/technology/controversy-grows-in-south-korea-over-viral-ai-agents-and-privacy-concerns-a001-w02/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202612044034668_202612.jpg",
+      "publishedAt": "2026-12-04T03:50:06Z",
+      "lang": "en",
+      "source": {
+        "id": "f2ddccedc9e60d844e7a1045928cad48",
+        "name": "Lokmat Times",
+        "url": "https://www.lokmattimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "89af08c309c601d291d008e2903a7d73",
+      "title": "AWS re:Invent 2026 wrap: AI agents get a home, a budget, a rulebook and a security guard",
+      "description": "AWS re:Invent 2026 wraps up today in Las Vegas after four days, five keynotes and more announcements than any sensible person could track in real time.",
+      "content": "AWS re:Invent 2026 wraps up today in Las Vegas after four days, five keynotes and more announcements than any sensible person could track in real time.\nIf one idea tied the week together, it was this: AI agents are ready to leave the pilot phase, and... [10880 chars]",
+      "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard",
+      "image": "https://media.itwire.com/2026/12/04/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard-ec6290111dd9.webp",
+      "publishedAt": "2026-12-04T03:43:51Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "e83ad894312ff614c937fe406c52e268",
+      "title": "FlexRule Introduces Themis to Help Enterprises Secure and Govern Autonomous AI Agents",
+      "description": "/PRNewswire/ -- FlexRule today announced Themis, an end-to-end decision governance solution with unified AI security, designed to help enterprises delegate...",
+      "content": "Removing governance barriers to AI transformation without compromising enterprise control or regulatory accountability.\nMELBOURNE, Australia, Dec. 4, 2026 /PRNewswire/ -- FlexRule today announced Themis, an end-to-end decision governance solution wit... [3768 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/flexrule-introduces-themis-to-help-enterprises-secure-and-govern-autonomous-ai-agents-302957552.html",
+      "image": "https://mmx.prnewswire.com/media/MS1789773/FlexRule-logo-512-Logo.jpg?id=OA3114403&p=facebook",
+      "publishedAt": "2026-12-04T03:10:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "f29ed3cc23c7794b0d43e02e191fe825",
+      "title": "AWS re:Invent 2026 day 4: attacks on AI systems jump 800%, and AWS's honeypots catch an AI agent breaking in within 13 minutes",
+      "description": "Day 4 of re:Invent 2026 showed the two sides of the AI boom. On one side, AWS's MadPot threat intelligence network found attempts to exploit AI systems rose about 800% in six...",
+      "content": "Day 4 of re:Invent 2026 showed the two sides of the AI boom. On one side, AWS's MadPot threat intelligence network found attempts to exploit AI systems rose about 800% in six months, and caught what AWS believes was an autonomous AI agent ransacking ... [15840 chars]",
+      "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-4-attacks-on-ai-systems-jump-800-and-awss-honeypots-catch-an-ai-agent-breaking-in-within-13-minutes",
+      "image": "https://media.itwire.com/2026/12/04/aws-re-invent-2026-day-4-attacks-on-ai-systems-jump-800-and-awss-honeypots-catch-an-ai-agent-breaking-in-within-13-minutes-dd2ebf0a03f3.webp",
+      "publishedAt": "2026-12-04T02:17:20Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "9057621167b607f96fa9d3981b75d4bc",
+      "title": "F5 to acquire Zenity for $700M",
+      "description": "F5 (FFIV) announced its intent to acquire Zenity, the leader in AI agent security and governance. Zenity and F5 will fully integrate into a sing...",
+      "content": "F5 (FFIV) announced its intent to acquire Zenity, the leader in AI agent security and governance. Zenity and F5 will fully integrate into a single AI security platform, extending F5’s protection from users and models to the AI agents enterprises use ... [1454 chars]",
+      "url": "https://markets.businessinsider.com/news/stocks/f5-to-acquire-zenity-for-700m-1036823731",
+      "image": "https://markets.businessinsider.com/favicon-32x32.png",
+      "publishedAt": "2026-12-04T00:05:15Z",
+      "lang": "en",
+      "source": {
+        "id": "bce8b9fcd331f3552e3dcf603b83b80e",
+        "name": "Markets Insider",
+        "url": "https://markets.businessinsider.com",
+        "country": "us"
+      }
+    }
+  ]
+}

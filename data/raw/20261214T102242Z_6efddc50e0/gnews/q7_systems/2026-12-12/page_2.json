@@ -1,0 +1,26 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 11,
+  "articles": [
+    {
+      "id": "bf68a8022ae44ce7b1894f1484ede07f",
+      "title": "Vietnam Bets on Homegrown Drones to Modernize Its Military",
+      "description": "HANOI: The backpack drones of Vietnam's Real-time Robotics have won powerful friends in the US, where the company is among a select group of manufacturers to secure Department of Defense approval for import, a sign of Hanoi's ambitions to modernize its military and develop homegrown weapons",
+      "content": "HANOI: The backpack drones of Vietnam’s Real-time Robotics have won powerful friends in the US, where the company is among a select group of manufacturers to secure Department of Defense approval for import, a sign of Hanoi’s ambitions to modernize i... [6050 chars]",
+      "url": "https://www.thestar.com.my/aseanplus/2026/12/12/vietnam-bets-on-homegrown-drones-to-modernize-its-military",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/12/4259264.jpg",
+      "publishedAt": "2026-12-12T04:26:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1e30d944d63d9090db5a2c2e28a8772f",
+        "name": "The Star",
+        "url": "https://www.thestar.com.my",
+        "country": "my"
+      }
+    }
+  ]
+}

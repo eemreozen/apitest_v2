@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 35,
+  "articles": [
+    {
+      "id": "6d7fd360740e85bbc1640c7c2711cfd6",
+      "title": "Pudu Robotics' PUDU D5 Joins Scientific Expedition to a Glacier in China",
+      "description": "PUDU D5 supported researchers with equipment transport, ice-core sample transport and visual documentation during fieldwork in a challenging glacier environment. SHENZHEN, China, Dec. 3, 2026 /PRNewswire/ -- Pudu Robotics, a global leader in commercial robotics, today announced that its PUDU...",
+      "content": "PUDU D5 supported researchers with equipment transport, ice-core sample transport and visual documentation during fieldwork in a challenging glacier environment.\nSHENZHEN, China, Dec. 3, 2026 /PRNewswire/ -- Pudu Robotics, a global leader in commerci... [4830 chars]",
+      "url": "https://www.tribuneindia.com/news/business/pudu-robotics-pudu-d5-joins-scientific-expedition-to-a-glacier-in-china/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTMyZjRmYWUwLWVmMWEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-12-03T13:01:05Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "56e6a3af0911f97f281aa25545f6b67c",
+      "title": "IIT placements 2026: AI, robotics, semiconductor and HFT roles gain ground as traditional hiring turns uneven",
+      "description": "AI, robotics, semiconductor and high-frequency trading roles gain ground as traditional hiring turns uneven at IITs.",
+      "content": "Prof John Jose, Head of the Centre for Career Development at IIT Guwahati, echoed the same. According to him, the institute has witnessed a slight reduction in recruitment for conventional software engineering positions. However, software skills cont... [6058 chars]",
+      "url": "https://indianexpress.com/article/education/who-is-missing-from-iit-campuses-this-year-ai-robotics-semiconductor-and-hft-kanpur-roorkee-madras-jee-main-iit-placement-10989822/",
+      "image": "https://images.indianexpress.com/2026/12/IIT-placement.jpg",
+      "publishedAt": "2026-12-03T13:00:16Z",
+      "lang": "en",
+      "source": {
+        "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "100d00a392bdb400425f73cb6114faa6",
+      "title": "Motorola Signature 27 Will Not Get GrapheneOS At Launch, Privacy Update Delayed",
+      "description": "Motorola Signature 27 will launch without GrapheneOS, as the privacy-focused operating system requires more development work.",
+      "content": "Motorola Signature 27 will launch without GrapheneOS, as the privacy-focused operating system requires more development work.\nMotorola’s upcoming Signature 27 flagship smartphone will not offer GrapheneOS at launch, delaying one of the most interesti... [2466 chars]",
+      "url": "https://www.news18.com/tech/motorola-signature-27-will-not-get-grapheneos-at-launch-privacy-update-delayed-cx-amz-10451452.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/11/Motorola-Signature-27-2026-11-cfb74ef5621a88bd15c8b0b1b6c19d22-1200x675.jpg",
+      "publishedAt": "2026-12-03T11:32:34Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7f09bd17a8cbd3cf75f09d17cfdf0619",
+      "title": "Vasant Valley Public School hosts mobile science exhibition",
+      "description": "The school hosted a mobile science exhibition organised by Chandigarh University to give pupils hands-on exposure to emerging technologies. University specialists led demonstrations and showcased projects covering robotics and coding, interacting directly with pupils to provide practical insights beyond standard coursework. Chairman Sanjay Gupta praised the initiative for fostering scientific curiosity and innovation, while Principal Anitha Rajagopalan thanked the visiting university team and urged pupils to pursue careers in science and technology.",
+      "content": null,
+      "url": "https://www.tribuneindia.com/news/schools/vasant-valley-public-school-hosts-mobile-science-exhibition/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTgyMGZkZTAwLWVmMGMtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-12-03T11:27:19Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "1c933a30ea8762d7afe2764f3bf63778",
+      "title": "Pudu Robotics' PUDU D5 Joins Scientific Expedition to a Glacier in China",
+      "description": "PUDU D5 supported researchers with equipment transport, ice-core sample transport and visual documentation during fieldwork in a challenging glacier environment.",
+      "content": "PUDU D5 supported researchers with equipment transport, ice-core sample transport and visual documentation during fieldwork in a challenging glacier environment.\nSHENZHEN, China, Dec. 3, 2026 /PRNewswire/ -- Pudu Robotics, a global leader in commerci... [3743 chars]",
+      "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/pr-newswire/pudu-robotics-pudu-d5-joins-scientific-expedition-to-a-glacier-in-china/2482869",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/03/1335072.jpg",
+      "publishedAt": "2026-12-03T11:24:51Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "5f6dc59430614b8cdf9df7079526ed5f",
+      "title": "From Telecom Hardware to Cloud-Scale Services: The Rare Engineering Skill Set Driving Modern Infrastructure",
+      "description": "Sanjay Kumar Mishra's engineering journey spans telecom hardware, networking, embedded systems and cloud-scale software, reflecting the growing demand for cross-domain expertise.",
+      "content": "Modern digital infrastructure is built upon multiple layers of technology working together seamlessly. From the hardware that powers telecommunications networks to the software platforms enabling cloud-scale services, organizations increasingly depen... [5288 chars]",
+      "url": "https://www.republicworld.com/tech/from-telecom-hardware-to-cloud-scale-services-the-rare-engineering-skill-set-driving-modern-infrastructure-2026-12-03-142457",
+      "image": "https://img.republicworld.com/all_images/2026/05/best-indian-cloud-service-providers-in-2026-balancing-cost-security-performance-1778002761254-1280x720.webp",
+      "publishedAt": "2026-12-03T11:17:06Z",
+      "lang": "en",
+      "source": {
+        "id": "e479ce8332aab31d8bac6ba9584cedbb",
+        "name": "Republic World",
+        "url": "https://www.republicworld.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "40a37e79be6db8433c465b1fbfb8f78f",
+      "title": "Pudu Robotics' PUDU D5 Joins Scientific Expedition to a Glacier in China",
+      "description": "/PRNewswire/ -- Pudu Robotics, a global leader in commercial robotics, today announced that its PUDU D5 quadruped robot joined a scientific expedition to a...",
+      "content": "PUDU D5 supported researchers with equipment transport, ice-core sample transport and visual documentation during fieldwork in a challenging glacier environment.\nSHENZHEN, China, Dec. 3, 2026 /PRNewswire/ -- Pudu Robotics, a global leader in commerci... [3743 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/pudu-robotics-pudu-d5-joins-scientific-expedition-to-a-glacier-in-china-302956685.html",
+      "image": "https://mmx.prnewswire.com/media/MS2047151/20261203041422EST_image_1.jpg?id=OA3112879&p=facebook",
+      "publishedAt": "2026-12-03T11:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "95c18245149a84bfa8467f6766c0e385",
+      "title": "US Air Force turns to humanoid robots to speed up aircraft repairs",
+      "description": "The U.S. Air Force awards $2 million a Pennsylvania-based robotics company to develop software for managing humanoid robot fleets.",
+      "content": "The U.S. Air Force has awarded a Pennsylvania-based robotics company a nearly $2 million contract to develop software for managing fleets of humanoid robots. The Air Force Sustainment Center at Robins Air Force Base in Georgia awarded Asylon Robotics... [4465 chars]",
+      "url": "https://interestingengineering.com/military/usaf-turns-to-humanoid-for-aircraft-repairs",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/US-Air-Force.jpg",
+      "publishedAt": "2026-12-03T09:33:49Z",
+      "lang": "en",
+      "source": {
+        "id": "1a6c3258d04827f52d40713ad8166b1b",
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "84b9009ee7d2bac0c92be04a8a92df9c",
+      "title": "Irish co-founded robotic cell start-up Sunrise raises $40m in Series A",
+      "description": "Irish co-founded physical automation start-up Sunrise Robotics has raised $40m in a Series A funding round led by Atomico.",
+      "content": "Irishman Joe Perrott is one of three co-founders of the Slovenian-based company.\nIrish co-founded physical automation start-up Sunrise Robotics has raised $40m in a Series A funding round led by Atomico.\nThe company, which is based in Ljubljana, Slov... [2684 chars]",
+      "url": "https://www.siliconrepublic.com/start-ups/robotic-cells-start-up-sunrise-raises-40m-ai-automation",
+      "image": "https://www.siliconrepublic.com/wp-content/uploads/2026/12/Sunrise_Robotics_Founders_1.jpg",
+      "publishedAt": "2026-12-03T09:08:49Z",
+      "lang": "en",
+      "source": {
+        "id": "59749bcce0ec90ed59071c45c44738b7",
+        "name": "Siliconrepublic.com",
+        "url": "https://www.siliconrepublic.com",
+        "country": "ie"
+      }
+    },
+    {
+      "id": "74527db68294b943d394528583c5ead2",
+      "title": "From Robot Dogs to Humanoids, China Tightens Export Controls on Robotics",
+      "description": "The new rules cover high-performance robots, integrated joints, specialised software and technologies, with exporters requiring government approval from",
+      "content": "China has announced export controls on certain advanced legged robots and related technologies, citing national security concerns. The Ministry of Commerce (MOFCOM) and the General Administration of Customs issued the announcement jointly.\nThe restri... [3996 chars]",
+      "url": "https://analyticsindiamag.com/ai-news/china-imposes-export-controls-on-advanced-legged-robots-and-related-innovations",
+      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1779863069072-t8tmz9.webp&v=2",
+      "publishedAt": "2026-12-03T07:12:02Z",
+      "lang": "en",
+      "source": {
+        "id": "628299239469ffa8b7dbb809aabbcc2e",
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com",
+        "country": "in"
+      }
+    }
+  ]
+}

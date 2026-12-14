@@ -1,0 +1,74 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 4,
+  "articles": [
+    {
+      "id": "386b618d349e03c056832aa2ca55db6f",
+      "title": "Sex offender rugby star Api Ratuniyarawa deported from UK after being jailed for attacking three teens in a bar",
+      "description": "SEX offender rugby star Api Ratuniyarawa has been deported, The Sun can reveal.\nThe Fijian father of four, 40, was jailed in 2024 for attacking...",
+      "content": "SEX offender rugby star Api Ratuniyarawa has been deported, The Sun can reveal.\nThe Fijian father of four, 40, was jailed in 2024 for attacking three teens in a bar.\nRatuniyarawa went on a booze binge in Cardiff for three days in 2023, just before he... [827 chars]",
+      "url": "https://www.thesun.co.uk/sport/41204275/api-ratuniyarawa-deported-uk-rugby/",
+      "image": "https://www.thesun.co.uk/wp-content/uploads/2026/11/newspress-collage-9d6x4rr6h-1795991997505.jpg?quality=90&strip=all&1795992016&w=1920&h=1080&crop=1",
+      "publishedAt": "2026-11-29T23:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f35c9e0c433f608ad7c48c3d4818bec4",
+        "name": "The Sun",
+        "url": "https://www.thesun.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "55c38c6a6c378316eafaa42a60bc365c",
+      "title": "Inside the governance concerns that led to the shutdown of Accel",
+      "description": "Founded by Vishal Virani, Rahul Shingala, and Deepak Dhanak in 2021, the startup was initially known as DhiWise, a developer-workflow automation platform. It later pivoted to AI-powered app development, allowing users to build applications using natural language prompts.",
+      "content": null,
+      "url": "https://economictimes.indiatimes.com/tech/startups/accel-backed-ai-vibe-coding-startup-rocket-to-shut-down/articleshow/136264006.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-79014,resizemode-75,msid-136264006/tech/startups/accel-backed-ai-vibe-coding-startup-rocket-to-shut-down.jpg",
+      "publishedAt": "2026-11-29T09:55:52Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4637ede67cf2b08d6b701d0abfb2e117",
+      "title": "Northeast debut of Guns N'' Roses in Guwahati: The backend story",
+      "description": "Northeast debut of Guns N'' Roses in Guwahati: The backend story",
+      "content": "New Delhi, Nov 29 (PTI) A passionate audience, a strong musical heritage and an enabling environment for large-scale live entertainment tipped the scales in favour of Guwahati for the Northeast debut of legendary American band Guns N’ Roses, accordin... [4990 chars]",
+      "url": "https://www.news18.com/agency-feeds/northeast-debut-of-guns-n-roses-in-guwahati-the-backend-story-10445368.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/07/News18_Entertainment_Section_Default_Image_1600x900-2025-07-a98755bd5651c00eb91d546772bdcf31-16x9.jpg",
+      "publishedAt": "2026-11-29T06:45:03Z",
+      "lang": "en",
+      "source": {
+        "id": "ca84296ef941bfa461f4239a2290cb99",
+        "name": "News18",
+        "url": "https://www.news18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "036c392398fd12c336280aaa10083f4d",
+      "title": "Northeast debut of Guns N'' Roses in Guwahati: The backend story",
+      "description": "Northeast debut of Guns N'' Roses in Guwahati: The backend story",
+      "content": "The vivacious group, comprising frontman Axl Rose, guitarists Slash, Duff McKagan and Richard Fortus, keyboardist Dizzy Reed and drummer Isaac Carpenter, entertained a 30,000-strong crowd at Guwahati's Khanapara Veterinary Ground on November 17 for a... [4682 chars]",
+      "url": "https://www.hindustantimes.com/cities/others/northeast-debut-of-guns-n-roses-in-guwahati-the-backend-story-101795934597163.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/09/22/1600x900/logo/Cities_Image_Ai_Generated_2_version_1790062416079_y1DW_1790062447010_L0sX_ed9b5eee-44ba-4f65-bb29-aee7b16f9ea7_THhB.png",
+      "publishedAt": "2026-11-29T06:43:16Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

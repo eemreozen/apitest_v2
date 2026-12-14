@@ -1,0 +1,26 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 11,
+  "articles": [
+    {
+      "id": "f91aa6b0e9d7cae351a4251fb46280cf",
+      "title": "IT Deptt probes city firm over suspected sharing of banks’ secret data",
+      "description": "by simran shrivastava : a nagpur-based software company that provides banking and financial data processing systems to major banks has come under the income tax (it) department’s scanner over suspected siphoning and sharing of sensitive b",
+      "content": "Figment Global Solutions Private Limited, Shankar Nagar.\nBy Simran Shrivastava :\nA Nagpur-based software company that provides banking and financial data processing systems to major banks has come under the Income Tax (IT) Department’s scanner over s... [1981 chars]",
+      "url": "https://www.thehitavada.com//Encyc/2026/12/8/it-deptt-probes-city-firm-over-suspected-sharing-of-banks-secret-data.html",
+      "image": "https://www.thehitavada.com/Encyc/2026/12/8/IT-Deptt-probes-city-firm-over-suspected-sharing_202612081145223373.jpg",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "2ff4b6327735b249ca9fe9bb8f044251",
+        "name": "The Hitavada",
+        "url": "https://www.thehitavada.com",
+        "country": "in"
+      }
+    }
+  ]
+}

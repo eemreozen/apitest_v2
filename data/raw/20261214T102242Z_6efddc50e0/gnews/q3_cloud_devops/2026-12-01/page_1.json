@@ -1,0 +1,122 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 7,
+  "articles": [
+    {
+      "id": "91a7e3d899645046012115fa92dab348",
+      "title": "Sunshine Coast Health Deploys Murj to Modernise Implantable Cardiac Device Management Across 3,500 Patients",
+      "description": "First Australian implementation delivers cloud-native workflow automation and unified device data consolidation.BIRTINYA, Australia, Dec. 2, 2026 /PRNewswire/ -- Murj®, a cardiac device management software company based in Santa Cruz, California, today announced the successful go-live of its platform at Sunshine Coast Health in Birtinya, Queensland. The deployment marks Murj's first operational clinic go-live in Australia following its recent commercial expansion into the Australia and New Zealand (ANZ) region. The Birtinya hospital tracks device telemetry and transmission cadence for approximately 3,500 cardiac implantable electronic device (CIED) patients. By deploying Murj, the service transitions to a cloud-native architecture designed to consolidate multi-manufacturer device data under a single administrative operating model.",
+      "content": "First Australian implementation delivers cloud-native workflow automation and unified device data consolidation.\nBIRTINYA, Australia, Dec. 2, 2026 /PRNewswire/ -- Murj®, a cardiac device management software company based in Santa Cruz, California, to... [4339 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/sunshine-coast-health-deploys-murj-to-modernise-implantable-cardiac-device-management-across-3500-patients/2481656",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332590.jpg",
+      "publishedAt": "2026-12-01T22:35:09Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "b969c9bc569908066fef2ed1dd5223cb",
+      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+      "description": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies",
+      "content": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies use to put agents on the internet\nSAN FRANCISCO — KERNEL, the browser infrastructure company fo... [5273 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/business-wire/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/bw20261201789893_dsc_9144.jpeg?resize=1200,800",
+      "publishedAt": "2026-12-01T14:59:34Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "2f757bfec9aca1973338599069e158b1",
+      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+      "description": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies",
+      "content": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies use to put agents on the internet\nSAN FRANCISCO — KERNEL, the browser infrastructure company fo... [5273 chars]",
+      "url": "https://www.nugget.ca/press-releases/business-wire/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/12/bw20261201789893_dsc_9144.jpeg?resize=1200,800",
+      "publishedAt": "2026-12-01T14:59:08Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "cc4d3ed3557a7d23407f2223667035e0",
+      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+      "description": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies",
+      "content": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies use to put agents on the internet\nSAN FRANCISCO — KERNEL, the browser infrastructure company fo... [5273 chars]",
+      "url": "https://www.thewhig.com/press-releases/business-wire/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/bw20261201789893_dsc_9144.jpeg?resize=1200,800",
+      "publishedAt": "2026-12-01T14:58:33Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "c8795a22d50195c1d5ad2e6f2296b752",
+      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+      "description": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies",
+      "content": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies use to put agents on the internet\nSAN FRANCISCO — KERNEL, the browser infrastructure company fo... [5273 chars]",
+      "url": "https://financialpost.com/press-releases/business-wire/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet/",
+      "image": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/bw20261201789893_dsc_9144.jpeg?resize=1200,800",
+      "publishedAt": "2026-12-01T14:57:58Z",
+      "lang": "en",
+      "source": {
+        "id": "2492bcb79914b2ce3d9867453dae22ac",
+        "name": "Financial Post",
+        "url": "https://financialpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "e6e0596ea704556d9ef4885e5f80ea1a",
+      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+      "description": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies",
+      "content": "Lightspeed led the round at a $600 million valuation and will fund agent identity, payments, and observability to scale the cloud browsers 4,000 companies use to put agents on the internet\nSAN FRANCISCO — KERNEL, the browser infrastructure company fo... [5273 chars]",
+      "url": "https://nationalpost.com/press-releases/business-wire/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet/",
+      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/bw20261201789893_dsc_9144.jpeg?resize=1200,800",
+      "publishedAt": "2026-12-01T14:57:53Z",
+      "lang": "en",
+      "source": {
+        "id": "21429acfcc768f50c40264e7c8cbe16c",
+        "name": "National Post",
+        "url": "https://nationalpost.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "5a0e73f3e1e21f0fb1e4e1cf62f35bc1",
+      "title": "Modernizing Automotive Software Systems with Cloud-Native Solutions",
+      "description": "Most automotive software problems are architecture problems, not code problems. A telematics backend built for 50,000 vehicles struggles at five million, and patching it won't change that.",
+      "content": "Most automotive software problems are architecture problems, not code problems. A telematics backend built for 50,000 vehicles struggles at five million, and patching it won't change that. Teams that invest in cloud computing development services usu... [4226 chars]",
+      "url": "https://techbullion.com/modernizing-automotive-software-systems-with-cloud-native-solutions/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/featured-hd-8.jpg",
+      "publishedAt": "2026-12-01T07:56:08Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    }
+  ]
+}

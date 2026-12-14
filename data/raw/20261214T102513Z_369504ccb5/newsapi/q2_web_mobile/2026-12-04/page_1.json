@@ -1,0 +1,877 @@
+{
+  "status": "ok",
+  "totalResults": 67,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "EFF"
+      },
+      "author": "Erica Portnoy, Brad Warren",
+      "title": "How EFF and Certbot Are Working to Protect Websites",
+      "description": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting software like Certbot ready to protect nearl…",
+      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+      "urlToImage": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
+      "publishedAt": "2026-12-04T23:38:28Z",
+      "content": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, theres a lot of work to do to protect peoples privacy, but were hard at … [+6379 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "15 More iPhone Duo Apps Worth Trying",
+      "description": "Apple says more than 400,000 apps are now optimized for the iPhone Duo, and there are clever new experiences coming out regularly. We're still waiting on many existing apps to add support, but in the meantime, there's plenty new to try.\n\n\n\n\n\nWe've rounded up …",
+      "url": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/",
+      "urlToImage": "https://images.macrumors.com/t/ifbR3Qrh8B0iBV79tkEVQ_Q5KTs=/1600x0/article-new/2026/12/screens-5-iphone-duo.jpg",
+      "publishedAt": "2026-12-04T23:20:06Z",
+      "content": "Apple says more than 400,000 apps are now optimized for the iPhone Duo, and there are clever new experiences coming out regularly. We're still waiting on many existing apps to add support, but in the… [+5288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "description": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countr…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T22:55:00Z",
+      "content": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's netw… [+1253 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "description": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's l…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T21:43:00Z",
+      "content": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical mo… [+1079 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "The pico6502 Crams a Raspberry Pi RP2350B, Virtual Drives, and a Web Server Into a 40-Pin 6502 Socket",
+      "description": "Developer Philip Smart sells the $78 drop-in board for BBC Micro and Apple I machines, running up to three times faster than original silicon.",
+      "url": "https://lockergnome.com/the-pico6502-crams-a-raspberry-pi-rp2350b-virtual-drives-and-a/",
+      "urlToImage": "https://lockergnome.com/_astro/the-pico6502-crams-a-raspberry-pi-rp2350b-virtual-drives-and-a.Cq2MwLTj_ZdPB4i.jpg",
+      "publishedAt": "2026-12-04T21:35:28Z",
+      "content": "TL;DR\r\nThe pico6502 is a 52 by 19 mm dual-chip board that mimics a MOS 6502 processor using eight RP2350B PIO state machines while an ESP32-S3 handles virtual disks, cassette loading, Econet over IP,… [+5676 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stkit.dev"
+      },
+      "author": "level09",
+      "title": "Show HN: Stk, an agent-native web framework with a built-in verification loop",
+      "description": "stk is a Python framework for apps that coding agents build. It shows them the real app, gives every change one place to land, and checks their work in a real browser, so done means done.",
+      "url": "https://stkit.dev/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T21:34:41Z",
+      "content": "Less guessing, more asking\r\nInstead of guessing from files, the agent asks. stk doctor answers whether the app can start, and every line that isn't a tick carries the command that fixes it. stk inspe… [+2213 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vercel.app"
+      },
+      "author": "Fares-Solomon",
+      "title": "Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%",
+      "description": "Article URL: https://attic-pi.vercel.app/\nComments URL: https://news.ycombinator.com/item?id=50767171\nPoints: 1\n# Comments: 0",
+      "url": "https://attic-pi.vercel.app/",
+      "urlToImage": "https://attic-pi.vercel.app/og.png",
+      "publishedAt": "2026-12-04T21:31:24Z",
+      "content": "Does Attic see my prompts?\r\nNo. Attic runs on your Mac and sends requests straight to the providers you set up. The request log is a local file.\r\nWhat does it cost?\r\nThere's no pricing yet. You pay y… [+1002 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Someone Built Laravel for COBOL, and Its 188-Line Endpoints Beat PHP on Tail Latency",
+      "description": "GitHub user pihedy wrapped GnuCOBOL, lighttpd, and CGI into a satirical web framework that spawns a fresh process per request and enforces 72-column punch-card line limits.",
+      "url": "https://lockergnome.com/laravel-for-cobol-beats-php-tail-latency/",
+      "urlToImage": "https://lockergnome.com/_astro/laravel-for-cobol-beats-php-tail-latency.hqH_j-mD_1ma0EP.jpg",
+      "publishedAt": "2026-12-04T21:15:06Z",
+      "content": "TL;DR\r\nLaravel for COBOL is a working parody framework that runs Blade templates, middleware, and VSAM-backed models in 1959-era enterprise syntax. On a $5 VPS benchmark, it trails stock PHP on raw t… [+5015 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "sebastianmusial",
+      "title": "Show HN: Askdare, the Next.js successor to our Assistants API chatbot library",
+      "description": "Dare to ask. An AI chat for any website, served by your Next.js app on the official OpenAI SDK: one route, one script tag, no database. - boldare/askdare",
+      "url": "https://github.com/boldare/askdare",
+      "urlToImage": "https://opengraph.githubassets.com/53a5efccc30e82bea224793e74674b8e539ec8023968f096f8ba3798de78a055/boldare/askdare",
+      "publishedAt": "2026-12-04T21:05:43Z",
+      "content": "An AI chatbot for any website, served by your Next.js app on the official OpenAI SDK.One route, one script tag, no database required.\r\nLive demo ·\r\n Deploy in 5 minutes ·\r\n Documentation ·\r\n npm ·\r\n … [+7341 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Therning.org"
+      },
+      "author": "Magnus Therning",
+      "title": "Magnus Therning: Emacs salmagundi, gptel setup, 2026-12-04",
+      "description": "gptel and presets\r\n\n\n\nFor a while now I've included a rather bad configuration of gptel in my Emacs\nsetup. For various reasons I'm not a big user of AI, I simply doesn't find it\nvery interesting. I've tried a few LLMs, and each time I want to try a new one\nI'…",
+      "url": "https://magnus.therning.org/2026-12-04-emacs-salmagundi,-gptel-setup,-2026-12-04.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T20:33:00Z",
+      "content": "For a while now I've included a rather bad configuration of gptel in my Emacs\r\nsetup. For various reasons I'm not a big user of AI, I simply doesn't find it\r\nvery interesting. I've tried a few LLMs, … [+1073 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Deepen Desai EVP, Chief Security Officer",
+      "title": "Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography",
+      "description": "IntroductionPost-quantum cryptography (PQC) has been on the radar of enterprise security leaders for the past several years but has largely been treated as a multi-year compliance horizon. However, recent advances in AI-assisted cryptographic research have he…",
+      "url": "https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/pqc_cover.jpg",
+      "publishedAt": "2026-12-04T20:27:08Z",
+      "content": "Zscaler has invested in building post-quantum cryptography capabilities that address core requirements. \r\nEstablishing cryptographic posture\r\nZscaler's inline architecture  provides automated, contin… [+3307 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wasmer.app"
+      },
+      "author": "baalimago",
+      "title": "Show HN: Product Story Testsuite – Which language makes the cheapest CRUD apps?",
+      "description": "A leaderboard of what it costs coding agents to keep one API alive through a story of changing releases, by model, harness version and language.",
+      "url": "https://product-story-testsuite.wasmer.app/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T19:12:03Z",
+      "content": "KNL-201Leaderboard\r\nReleases passed, mean of complete runs. Ties go to the cheaper.\r\nKNL-202Cost against distance\r\nOne dot per run. Up and left is better.\r\nKNL-204Every run, release by release\r\n<ul><… [+1191 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "HackRead"
+      },
+      "author": "Owais Sultan",
+      "title": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
+      "description": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
+      "url": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
+      "urlToImage": "https://hackread.com/wp-content/uploads/2026/12/deploy-healthcare-fax-api-without-expose-legacy-lines.png",
+      "publishedAt": "2026-12-04T18:49:18Z",
+      "content": "Healthcare exchange still includes fax. Even as CMS-0057-F FHIR APIs launch in January 2027, many clinical and post-acute partners still rely on fax, so healthcare applications in 2027 still rely on … [+8110 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Harika Mariyala, Saurav Bhowmick",
+      "title": "How to read Unity Catalog Iceberg tables on GCP",
+      "description": "* Unity Catalog Iceberg tables are standard metadata and Parquet in your GCS bucket — any Iceberg REST client reads and writes them, no Databricks libraries needed\r\n* The same table files register into a Hive metastore with Iceberg's register_table — no Datab…",
+      "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-12/blog-og-How-to-read-Unity-Catalog-Iceberg-tables-on-GCP.png",
+      "publishedAt": "2026-12-04T18:10:00Z",
+      "content": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet files stored in your own Google Cloud Storage (GCS) bucket on Google Cloud Platform (GCP). Open source Apache Spa… [+16602 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "rantanplan",
+      "title": "FlePubDetect  Fixed-Layout EPUB Detection for Calibre",
+      "description": "Calibre has no built-in way to identify or filter Fixed Layout EPUBs (pre-paginated comics, manga, picture books, graphic novels). If your library contains many such titles, there is no way to tell them apart from reflowable EPUBs  until now.\n\nFlePubDetect s…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=8aa47a32e01f08395105a94afb00bf47&p=4626662#post4626662",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T17:44:22Z",
+      "content": "Calibre has no built-in way to identify or filter Fixed Layout EPUBs (pre-paginated comics, manga, picture books, graphic novels). If your library contains many such titles, there is no way to tell t… [+916 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "New York Times to shut down APIs to protect content from unauthorized use",
+      "description": "Dec 4 : The New York Times said on Friday it was shutting down its application programming interfaces (APIs) to protect its intellectual property from unauthorized use.APIs let developers pull a publisher's content or data directly into their own apps and pro…",
+      "url": "https://www.channelnewsasia.com/business/new-york-times-shut-down-apis-protect-content-unauthorized-use-6605626",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--XbWQk3T2--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T154909Z_1_LYNXMPEMB31EL_RTROPTP_3_USA-TRUMP-NEW-YORK-TIMES.JPG?itok=O-bNSqIn",
+      "publishedAt": "2026-12-04T15:49:09Z",
+      "content": "Dec 4 : The New York Times said on Friday it was shutting down its application programming interfaces (APIs) to protect its intellectual property from unauthorized use.\r\nAPIs let developers pull a pu… [+334 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Nathaniel Hang",
+      "title": "A Force Multiplier for the NOC: How MSPs Can Unlock Practical AgenticOps with Cisco IQ APIs",
+      "description": "Scaling an MSP by adding headcount is obsolete. With enterprise networks facing 4,100 daily alerts, AgenticOps is the solution. Learn how Cisco IQ for Partners enables autonomous, proactive operations to scale revenue and retain top talent.",
+      "url": "https://blogs.cisco.com/partner/a-force-multiplier-for-the-noc-how-msps-can-unlock-practical-agenticops-with-cisco-iq-apis",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/Banner-BLOG-_-A-Force-Multiplier-for-the-NOC.png",
+      "publishedAt": "2026-12-04T15:30:14Z",
+      "content": "For two decades, scaling an MSP meant adding headcount as network complexity grew. Today, that math breaks down.\r\nAccording to the 2026 Cisco and Omdia Report, The Impact of Agentic AI on Network Ope… [+5403 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "caludio",
+      "title": "Show HN: Bzot – A small C static web server with built-in full-text search",
+      "description": "Article URL: https://github.com/claudioc/bzot\nComments URL: https://news.ycombinator.com/item?id=50761930\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/claudioc/bzot",
+      "urlToImage": "https://opengraph.githubassets.com/f301a062a55df3f8ae3e9dccaeb66e550e1dd3790eea651da68756f6f4343d34/claudioc/bzot",
+      "publishedAt": "2026-12-04T15:15:17Z",
+      "content": "A small, hardened HTTP/HTTPS static web server written in C, Built with Zero Overhead &amp; Tracking for serving personal sites and static blogs without dragging a framework or runtime onto a VPS.\r\n … [+38900 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Secure Share",
+      "description": "Secure Share lets site administrators generate one-time, zero-knowledge encrypted links to safely share passwords, API keys, and sensitive text without requiring recipients to have a Drupal account.\r\n\nFeatures\r\n\nSharing credentials over email, Slack, or chat …",
+      "url": "https://www.drupal.org/project/secure_share",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T14:56:03Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Selectra",
+      "title": "Statistiques des jours Tempo par saison depuis 2022",
+      "description": "Une ligne par saison Tempo depuis 2022-2023, à jour au 4 décembre 2026 : nombre de jours bleus, blancs et rouges, premier et dernier jour blanc et rouge, répartition des jours rouges par mois, jours blancs tombés un samedi, plus longues séries de jours rouges…",
+      "url": "https://www.data.gouv.fr/datasets/statistiques-des-jours-tempo-par-saison-depuis-2022",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_Statistiques%2Bdes%2Bjours%2BTempo%2Bpar%2Bsaison%2Bdepuis%2B2022%2CorgName_Selectra%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0L2JkLzYzNzc3NjRiYzc0NzBkODFjOGZkYWE5ZTc0MTJiMy0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9zdGF0aXN0aXF1ZXMtZGVzLWpvdXJzLXRlbXBvLXBhci1zYWlzb24tZGVwdWlzLTIwMjIi%2Cs_3SJH-OV18VQQjAqr.png",
+      "publishedAt": "2026-12-04T14:24:37Z",
+      "content": "Une ligne par saison Tempo depuis 2022-2023, à jour au 4 décembre 2026 : nombre de jours bleus, blancs et rouges, premier et dernier jour blanc et rouge, répartition des jours rouges par mois, jours … [+2638 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Selectra",
+      "title": "Historique des couleurs Tempo d'EDF depuis 2022",
+      "description": "La couleur de chaque jour Tempo (bleu, blanc ou rouge) depuis le début de la saison 2022-2023, une ligne par jour, à jour au 4 décembre 2026.\n\nL'option Tempo du tarif réglementé de vente d'électricité d'EDF compte, chaque saison (1er septembre – 31 août), 22 …",
+      "url": "https://www.data.gouv.fr/datasets/historique-des-couleurs-tempo-dedf-depuis-2022",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_Historique%2Bdes%2Bcouleurs%2BTempo%2Bd'EDF%2Bdepuis%2B2022%2CorgName_Selectra%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0L2JkLzYzNzc3NjRiYzc0NzBkODFjOGZkYWE5ZTc0MTJiMy0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9oaXN0b3JpcXVlLWRlcy1jb3VsZXVycy10ZW1wby1kZWRmLWRlcHVpcy0yMDIyIg%2Cs_w4J0K1RbyupCgFfH.png",
+      "publishedAt": "2026-12-04T14:24:37Z",
+      "content": "La couleur de chaque jour Tempo (bleu, blanc ou rouge) depuis le début de la saison 2022-2023, une ligne par jour, à jour au 4 décembre 2026.\r\n\nL'option Tempo du tarif réglementé de vente d'électrici… [+1989 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Forrester.com"
+      },
+      "author": "Shylaja Nathan",
+      "title": "Oracle AI World 2026: Oracle Gives AI Agents The Business Context To Act.",
+      "description": "AI agents can access databases, documents, applications, and APIs. Just because an agent has access, does not mean the agent has understanding. To reason and act reliably, an agent must understand what business terms mean, how entities relate, which metric de…",
+      "url": "https://www.forrester.com/blogs/oracle-ai-world-2026-oracle-gives-ai-agents-the-business-context-to-act/",
+      "urlToImage": "https://go.forrester.com/wp-content/uploads/2022/03/FMK_FORR_GenericSocialImage_220314.jpg",
+      "publishedAt": "2026-12-04T14:18:28Z",
+      "content": "AI agents can access databases, documents, applications, and APIs. Just because an agent has access, does not mean the agent has understanding. To reason and act reliably, an agent must understand wh… [+5148 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "cataConst",
+      "title": "Show HN: Unit Converter – keyboard and screen reader friendly",
+      "description": "Hi !\nI’ve created a unit converter as a personal project, but more and more I’ve tried to improve it as much I can, I like doing frontend.\nFew important things that I take care in this project:\n- dark mode in bluemarine/cyan\n- WCAG 2.2 AA implemented as much …",
+      "url": "https://news.ycombinator.com/item?id=50760965",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T14:07:55Z",
+      "content": "Hi !\r\nIve created a unit converter as a personal project, but more and more Ive tried to improve it as much I can, I like doing frontend.\r\nFew important things that I take care in this project:\r\n- da… [+732 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tweet-brain.com"
+      },
+      "author": "imranshah10140",
+      "title": "Show HN: I made a free directory to find the best X Articles by topic",
+      "description": "Hi HN – my name is Imran. I’m a solo developer.Whilst there is some great in-depth material on X, it can be difficult to find. The X search functionality is optimised for searching for tweets and therefore, even good articles may become less easily searchable…",
+      "url": "https://directory.tweet-brain.com/",
+      "urlToImage": "https://directory.tweet-brain.com/og.png",
+      "publishedAt": "2026-12-04T13:52:12Z",
+      "content": "AIHow to Make Money on with Grok Bot (REAL GUIDE)\r\nBig audience or zero followers, expert or complete beginner. You can make money with Grok Bot. There are six realistic ways to make money with Grok … [+49 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.com"
+      },
+      "author": "Colin J.E. Lupton",
+      "title": "Colin Lupton: Random Lisp Libraries: cl-falsify",
+      "description": "Today's library is cl-falsify, a full-blown Scientific Debugging test framework, designed to support Robust Programming. Tests state a claim; each run is an attempt to falsify it; and verdicts come from the results of repeated, seeded trials. Apply the scient…",
+      "url": "https://cjelupton.wordpress.com/2026/12/04/random-lisp-libraries-cl-falsify/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T13:15:40Z",
+      "content": "Todays library is cl-falsify, a full-blown Scientific Debugging test framework, designed to support Robust Programming. Tests state a claim; each run is an attempt to falsify it; and verdicts come fr… [+3228 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Apple Newsroom"
+      },
+      "author": "xander_1024",
+      "title": "Show HN: Everglow – a private AI journal for iPhone that cites your own entries",
+      "description": "Everglow is a private AI journal for life in motion. Write about changing friendships, a new job, or the everyday moments you want to remember. Ask questions about your past entries and reflect with context from your own words.\n\nWRITE YOUR LIFE, IN YOUR WORDS…",
+      "url": "https://apps.apple.com/us/app/everglow-ai-journal-diary/id6775044981",
+      "urlToImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/36/b7/8336b781-6e77-3d81-c293-b116177a8947/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1200x630wa.png",
+      "publishedAt": "2026-12-04T13:06:58Z",
+      "content": "Bring your journal with you and a rebuilt map of your people.\r\nIMPORT FROM ANOTHER APP\r\n Move your journal into Everglow from a file, a folder of notes, a CSV or JSON export, a batch of screenshots (… [+1240 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fusion-stack.dev"
+      },
+      "author": "Glenn Jacobs",
+      "title": "Fusion Stack - Ship APIs you never have to break",
+      "description": "Ship APIs you never have to break: date-based versioning, JSON:API, idempotency, HTTP caching and a typed TypeScript client, for Laravel and Laravel for Rust.",
+      "url": "https://fusion-stack.dev/?utm_source=laravelnews&utm_medium=link&utm_campaign=laravelnews",
+      "urlToImage": "https://fusion-stack.dev/og.png",
+      "publishedAt": "2026-12-04T13:00:00Z",
+      "content": "For Laravel and Laravel for Rust\r\n Date-based versioning, JSON:API, idempotency and HTTP caching for Laravel and Laravel for Rust, with one API format, a typed TypeScript client and an API reference … [+102 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Asoapi.dev"
+      },
+      "author": "ghuuuif",
+      "title": "Show HN: Asoapi – App Store intelligence API, remote MCP, and free ASO tools",
+      "description": "Discover breakout App Store apps, export 1-2 star competitor reviews as CSV, and optimize iOS ASO keywords via REST API or remote MCP. Credits never expire.",
+      "url": "https://asoapi.dev/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T12:41:59Z",
+      "content": "REST API + Remote MCP · Credits Never Expire\r\n Spot newly launched breakout apps on App Store charts, mine 12★ competitor reviews into product pain points, and score ASO keywords from one line of MCP… [+118 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Cinematic Sun by Dmitry Andreev",
+      "description": "A living sun for cinematics and close-ups in URP and HDRP. One magnetic field drives sunspots, coronal loops, volumetric prominences and flares. Eight looks, five quality tiers, Timeline tracks.<ul><li>  URP 17.3 (Render Graph) and HDRP 17.3, Unity 6000.3.</l…",
+      "url": "https://assetstore.unity.com/packages/vfx/shaders/cinematic-sun-430470",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/1ad93eb9-9d39-44d4-9fb0-326c571b3c18.jpg",
+      "publishedAt": "2026-12-04T12:16:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bitcoinfoundation.org"
+      },
+      "author": "Eddie Muller",
+      "title": "MiniMax M4 Debuts via API at $3.10 per Million Output Tokens",
+      "description": "MiniMax M4 launches via API at $3.10 per million output tokens, with weights due in weeks and a test showing lower costs but slower answers than GLM-5.4.\nThe post MiniMax M4 Debuts via API at $3.10 per Million Output Tokens appeared first on Bitcoin Foundatio…",
+      "url": "https://bitcoinfoundation.org/news/ai/minimax-m4-debuts-via-api-at-3-10-per-million-output-tokens/",
+      "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/minimax-m4-debuts-via-api-at-3-10-per-million-output-tokens.webp",
+      "publishedAt": "2026-12-04T12:04:15Z",
+      "content": "MiniMax launched its MiniMax M4 flagship through its API on December 3, 2026, pricing output at $3.10 per million tokens, according to The Defiant. The company says the model weights will follow with… [+3542 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "B Hamner",
+      "title": "Redis Streams for Laravel with Eloquent-style Publishing and Queue-style Consumers",
+      "description": "Eloquent- and queue-style API for Redis Streams consumer groups. - bhamner/laravel-redis-streams",
+      "url": "https://github.com/bhamner/laravel-redis-streams",
+      "urlToImage": "https://opengraph.githubassets.com/61154a4e310bf9768e480f9d749eadc08c12a56111ec98508e29538a8edc4d93/bhamner/laravel-redis-streams",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "content": "A Laravel package for publishing and consuming events using Redis Streams, with an Eloquent-inspired API and queue-style workers.\r\nDefine streams, dispatch typed events, and consume messages across m… [+23160 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "description": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog\r\n, based on evidence of active exploitation.\r\n\n\n<ul>\n<li>\n\nCVE-2026-80325\r\n Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability…",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "content": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog\r\n, based on evidence of active exploitation.\r\n<ul><li>CVE-2026-80325\r\n Ping Identity PingIDM Incorrect Pe… [+1672 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Django-news.com"
+      },
+      "author": "Django News",
+      "title": "Issue 366: Meet the DSF's First Executive Director",
+      "description": "News\nWelcome Our Executive Director\nWe are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\nDjango security releases issued: 6.1.4, 6.0.11, and 5.2.20\nSeven security fixes, two of them rated high. A RasterField…",
+      "url": "https://django-news.com/archive/issue-366-meet-the-dsfs-first-executive-director/",
+      "urlToImage": "https://i.ytimg.com/vi/KQjNfEAWSao/maxresdefault.jpg",
+      "publishedAt": "2026-12-04T11:25:06Z",
+      "content": "News\r\nWe are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\r\nSeven security fixes, two of them rated high. A RasterField file write could enable rem… [+5571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Mazen Touati",
+      "title": "Nimbus v1.0.0 Released: Laravel API Client with MCP, Sandbox, Time Travel, Insights and Much More",
+      "description": "Hey everyone, I'm happy to announce that Nimbus is now out of alpha. I shipped the first alpha in October 2025, and since then there have been thirteen alpha releases. Thank you to everyone who tri...",
+      "url": "https://github.com/sunchayn/nimbus/discussions/241",
+      "urlToImage": "https://opengraph.githubassets.com/172c0deafcb0d3c76c51d609fc7fea7c078a9cacfe90dfba22098310756be65d/sunchayn/nimbus/discussions/241",
+      "publishedAt": "2026-12-04T11:00:00Z",
+      "content": "Hey everyone,\r\nI'm happy to announce that Nimbus is now out of alpha.\r\nI shipped the first alpha in October 2025, and since then there have been thirteen alpha releases. Thank you to everyone who tri… [+7139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Selectra",
+      "title": "Statistiques des jours EJP par saison depuis 2016",
+      "description": "Une ligne par saison EJP depuis 2016-2017, à jour au 4 décembre 2026 : nombre de jours EJP placés, premier et dernier jour, répartition par mois et par jour de la semaine, et plus longue série de jours EJP consécutifs.\n\nCes chiffres répondent aux questions qu…",
+      "url": "https://www.data.gouv.fr/datasets/statistiques-des-jours-ejp-par-saison-depuis-2016",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_Statistiques%2Bdes%2Bjours%2BEJP%2Bpar%2Bsaison%2Bdepuis%2B2016%2CorgName_Selectra%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0L2JkLzYzNzc3NjRiYzc0NzBkODFjOGZkYWE5ZTc0MTJiMy0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9zdGF0aXN0aXF1ZXMtZGVzLWpvdXJzLWVqcC1wYXItc2Fpc29uLWRlcHVpcy0yMDE2Ig%2Cs_BQL2oCuLc6WnKnQW.png",
+      "publishedAt": "2026-12-04T10:29:45Z",
+      "content": "Une ligne par saison EJP depuis 2016-2017, à jour au 4 décembre 2026 : nombre de jours EJP placés, premier et dernier jour, répartition par mois et par jour de la semaine, et plus longue série de jou… [+1771 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Selectra",
+      "title": "Historique des jours EJP d'EDF depuis 2016",
+      "description": "La liste de tous les jours EJP (Effacement Jours de Pointe) annoncés par EDF depuis la saison 2016-2017 : une ligne par jour EJP, et un calendrier jour par jour de chaque saison.\n\nL'option EJP du tarif réglementé de vente d'électricité compte 22 jours de poin…",
+      "url": "https://www.data.gouv.fr/datasets/historique-des-jours-ejp-dedf-depuis-2016",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_Historique%2Bdes%2Bjours%2BEJP%2Bd'EDF%2Bdepuis%2B2016%2CorgName_Selectra%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0L2JkLzYzNzc3NjRiYzc0NzBkODFjOGZkYWE5ZTc0MTJiMy0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9oaXN0b3JpcXVlLWRlcy1qb3Vycy1lanAtZGVkZi1kZXB1aXMtMjAxNiI%2Cs_DxhzLkd8Klfl7TGE.png",
+      "publishedAt": "2026-12-04T10:29:24Z",
+      "content": "La liste de tous les jours EJP (Effacement Jours de Pointe) annoncés par EDF depuis la saison 2016-2017 : une ligne par jour EJP, et un calendrier jour par jour de chaque saison.\r\n\nL'option EJP du ta… [+2779 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "daffie",
+      "title": "PostgreSQL connections can now be configured to use SSL/TLS",
+      "description": "Change record status: \r\nPublished\r\nProject: \r\nDrupal core\r\nIntroduced in branch: \r\n12.1.x\r\nIntroduced in version: \r\n12.1.0\r\nIssue links: \r\nhttps://www.drupal.org/node/850600\r\nDescription: \r\nThe PostgreSQL driver now accepts four optional connection options th…",
+      "url": "https://www.drupal.org/node/3637156",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T10:22:29Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "retailgators",
+      "title": "App Data Scraping API Services | RetailGators",
+      "description": "Use RetailGators app data scraping API services to collect mobile app prices, reviews, rankings, and performance data for real-time app intelligence.",
+      "url": "https://slashdot.org/submission/17352761/app-data-scraping-api-services--retailgators",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T09:58:40Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Stylized Tropical Water – Free (URP) by 3Dev Studio",
+      "description": "Stylized tropical water for URP with clear shallows, layered waves, shoreline foam, receiver caustics and three editable material presets.Rendering• Depth-aware shallow/deep color and transmission over opaque geometry.• Multi-direction vertex swells plus two …",
+      "url": "https://assetstore.unity.com/packages/vfx/shaders/stylized-tropical-water-free-urp-433534",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/244c99db-e7e7-417f-bd48-7eece9d50614.jpg",
+      "publishedAt": "2026-12-04T09:44:40Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextbigwhat.com"
+      },
+      "author": "Editorial Team",
+      "title": "Supabase Enhances Backend for AI-Driven governance",
+      "description": "Supabase is upgrading its backend to support AI-driven app development while addressing security concerns linked to increased shadow IT.\nThe post Supabase Enhances Backend for AI-Driven governance appeared first on NextBigWhat.",
+      "url": "https://nextbigwhat.com/supabase-enhances-backend-for-ai-driven-governance/",
+      "urlToImage": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/11/nbw-fallback-3.jpg?fit=1600%2C900&ssl=1",
+      "publishedAt": "2026-12-04T09:34:11Z",
+      "content": "China has introduced draft rules aimed at preventing emotional attachments between people and robots, including a one-click feature for emotional shutdowns and mandatory reminders that robots are not… [+10 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextbigwhat.com"
+      },
+      "author": "Editorial Team",
+      "title": "Mid-conversation instructions in Gemini API",
+      "description": "Mid-conversation system instructions.\nThe post Mid-conversation instructions in Gemini API appeared first on NextBigWhat.",
+      "url": "https://nextbigwhat.com/mid-conversation-system-instructions/",
+      "urlToImage": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/12/hero_light_1a_horizon_2784x1566.width-1300.png?fit=1300%2C731&ssl=1",
+      "publishedAt": "2026-12-04T09:29:29Z",
+      "content": "Gemini API Mid-conversation system instructions.\r\nThe Gemini API now allows developers to update system instructions or tools mid-conversation while preserving the prompt cache.\r\nThe Daily BriefStay … [+341 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "vivasmm",
+      "title": "How to Grow Telegram and Instagram Accounts More Effectively in 2026",
+      "description": "Growing on social media is more competitive than ever. Organic reach alone is often not enough, especially for new channels and pages. Many creators and businesses now combine quality content with smart tools to improve their results faster. One platform that…",
+      "url": "https://slashdot.org/submission/17352759/how-to-grow-telegram-and-instagram-accounts-more-effectively-in-2026",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T09:10:29Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "Météo-France",
+      "title": "Données d'observation du réseau sol",
+      "description": "Données d'observation sur plus de 2000 stations françaises (métropole et outre mer) au pas de 6 minutes ou horaire pour les 24 dernières heures.\\\nCe jeu de données renvoie vers le portail des API Météo-France",
+      "url": "https://www.data.gouv.fr/datasets/donnees-dobservation-du-reseau-sol",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~RG9ubsOpZXMgZCdvYnNlcnZhdGlvbiBkdSByw6lzZWF1IHNvbCA%2CorgName_~TcOpdMOpby1GcmFuY2U%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzgxLzYzNzQwMDNlOTA0ZmFkOWRkYWM3NDM2MzE1ZmQxNS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_0%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9kb25uZWVzLWRvYnNlcnZhdGlvbi1kdS1yZXNlYXUtc29sIg%2Cs_J5-v6Ow9hq74G7xM.png",
+      "publishedAt": "2026-12-04T08:06:28Z",
+      "content": "Données d'observation sur plus de 2000 stations françaises (métropole et outre mer) au pas de 6 minutes ou horaire pour les 24 dernières heures.\\\nCe jeu de données renvoie vers le portail des API Mét… [+8 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Michael69101",
+      "title": "I think I know why Windows 11 Crashes",
+      "description": "I think I know why Windows 11 Crashes - posted in Windows Crashes and Blue Screen of Death (BSOD) Help and Support: Amost no one uses the CD Reader and the Burner anymore of being mostly USB Drives,SD cards, and Memory Sticks if those are still being used and…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820276/i-think-i-know-why-windows-11-crashes/",
+      "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+      "publishedAt": "2026-12-04T07:26:06Z",
+      "content": "Amost no one uses the CD Reader and the Burner anymore of being mostly USB Drives,SD cards, and Memory Sticks if those are still being used and why will they have to skip Windows 8 to Windows 9, beca… [+665 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
+      "description": "DeepSeek has published a risk-management framework setting conditions for future model releases, including restrictions on opening weights when capabilities reach the global frontier in specified risk areas. The policy separately evaluates downloadable models…",
+      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-04T07:13:02Z",
+      "content": "DeepSeek has published a risk-management framework setting conditions for future model releases, including restrictions on opening weights when capabilities reach the global frontier in specified ris… [+992 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "MiniMax launches M4 flagship model with million-token context and domestic chip support",
+      "description": "MiniMax has released M4, a multimodal flagship model with 2.74 trillion parameters, 66 billion activated per token and a one-million-token context window. Available through MiniMax Code and its API, the model targets extended software engineering tasks alongs…",
+      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-04T07:10:58Z",
+      "content": "MiniMax has released M4, a multimodal flagship model with 2.74 trillion parameters, 66 billion activated per token and a one-million-token context window. Available through MiniMax Code and its API, … [+889 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogdoandroid.com"
+      },
+      "author": "edward",
+      "title": "Gemini API updates: Proven ways to enhance conversations",
+      "description": "Gemini API updates bring significant improvements to conversation dynamics, enhancing user experience and interaction.",
+      "url": "https://blogdoandroid.com/gemini-api-updates/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T05:44:19Z",
+      "content": "Gemini API updates are transforming how conversations flow in AI models. These mid-conversation updates enhance the responsiveness and relevance of interactions.\r\nWhat are Gemini API mid-conversation… [+9967 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "火山引擎：官方渠道是当前可提供Seedance API接入服务的唯一合法途径",
+      "description": "36氪获悉，火山引擎发布Seedance API转售事件声明称，近期，公司收到上海警方的协查通知，有群众因购买非官方的Seedance API被诈骗700余万。特此提醒终端客户：接入未经官方授权的模型API，存在较大的数据隐私、商业秘密、资金诈骗和内容安全风险，目前已有多家终端客户因此遭到较大损失及纠纷。市场上任何出现以“火山 Seedance 模型接口”“Seedance 低价中转接口”“代充代调 Seedance API”等名义提供服务的公司，并非火山引擎官方授权的接入方式，也不代表字节跳动或火山引擎提供任何…",
+      "url": "https://36kr.com/newsflashes/4097443428975621?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T04:54:59Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "wesgrimes",
+      "title": "Show HN: Nails, a Rails-inspired web framework in Rust",
+      "description": "Rails conventions in Rust: generators, Active Record-style models, migrations, jobs, mailers and browser tests, on SQLite or Postgres. - wesleygrimes/nails",
+      "url": "https://github.com/wesleygrimes/nails",
+      "urlToImage": "https://repository-images.githubusercontent.com/1479539778/6e6a1d70-41c1-466f-b17a-91848f3caeab",
+      "publishedAt": "2026-12-04T03:44:52Z",
+      "content": "If you know Rails, you already know most of Nails. nails new,\r\nnails g scaffold, db:migrate, fixtures and system tests work the way you\r\nexpect, with the same names and the same app layout. Your mode… [+9183 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.androidauthority.com/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.geekdad.com/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "Anne Muhammad",
+      "title": "Lindung kertas SPM setaraf senjata api, kata pakar",
+      "description": "Amer Fawwaz Mohamad Yasid daripada UiTM berkata bilik simpan kertas soalan perlu dikawal seperti bilik kebal senjata api balai polis atau kem tentera.",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/04/lindung-kertas-spm-setaraf-senjata-api-kata-pakar",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.androidguys.com/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.cultofmac.com/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://deals.slashdot.org/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "EveryAI Box Starter Plan: Lifetime Subscription for $59",
+      "description": "Expires April 16, 2027 06:59 PST\n\n\n\n\n Buy now and get 87% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\n1M Monthly Credits, 2-Model Compare, Zero Monthly Fees\r\n\nEveryAI Box Starter Plan gives you lifetime access to top AI models f…",
+      "url": "https://store.boingboing.net/sales/everyai-box-starter-plan-lifetime-subscription?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/a89c469863c1eea36de669bbb94343193d23afc9/store/e3e325c451eab82ccea75fb21052d87d5fbdc185065e98bc6c2ba01566f6/sale_330664_primary_image.jpg",
+      "publishedAt": "2026-12-04T03:00:00Z",
+      "content": "EveryAI Box Starter Plan gives you lifetime access to top AI models from OpenAI, Anthropic, Google, and xAI, plus 50 tools for images, video, voice, SEO, and documents, for one payment. You get 1 mil… [+2352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "mk",
+      "title": "กูเกิลอัพเดต Android 17 QPR2 ปรับปรุงการใช้หน่วยความจำและโหมด PiP",
+      "description": "กูเกิลอัพเดต Android 17 QPR2 ปรับปรุงการใช้หน่วยความจำและโหมด PiP\n\n \n Body\r\n\n กูเกิลออกอัพเดต Android 17 QPR2 เป็นการอัพเดตย่อยของระบบปฏิบัติการ Android 17 ประจำไตรมาส (ตามนโยบายช่วงหลังของกูเกิลที่อัพเดตย่อยทุกไตรมาส) โดยนับเลข SDK เป็นเวอร์ชัน 37.2 ที่ยังถื…",
+      "url": "https://www.blognone.com/node/152308",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/blur_regions_android17.webp",
+      "publishedAt": "2026-12-04T02:33:22Z",
+      "content": "Android 17 QPR2 Android 17 () SDK 37.2 target SDK 37\r\n<ul><li>App Memory Budgets (MemoryBudgetManager) OS OS </li><li>Display Jank OS (jank) </li><li>Picture-in-Picture Picture-in-Picture (PiP) </li>… [+124 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "Anne Muhammad",
+      "title": "Nilai risiko sebelum bekal senjata api kepada SWCorp",
+      "description": "Operasi bersepadu bersama polis, perkongsian risikan dan penggunaan teknologi pemantauan antara langkah alternatif bagi menjamin keselamatan anggota.",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/04/nilai-risiko-sebelum-bekal-senjata-api-kepada-swcorp",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T01:30:00Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "YouTube Insights 推出　Google 讓廣告商追蹤文化趨勢",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796347127494\"} -->\nGoogle 官方公佈於 2026 年 12 月 3 日推出 YouTube Insights，作為 Insights Finder 的演進版本，協助行銷人員更深入瞭解 YouTube 上正在發生的事。新工具同日起陸續向合資格廣告商及代理商推出。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"canvasCla…",
+      "url": "https://www.newmobilelife.com/2026/12/04/youtube-insights-launch/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/youtube-insights-01.jpg",
+      "publishedAt": "2026-12-04T01:19:17Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796347127494\"} -->\nGoogle 官方公佈於 2026 年 12 月 3 日推出 YouTube Insights，作為 Insights Finder 的演進版本，協助行銷人員更深入瞭解 YouTube 上正在發生的事。新工具同日起陸續向合資格廣告… [+1504 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ctlogs.dev"
+      },
+      "author": null,
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "description": "JSON API over the Certificate Transparency record: certificates by domain, subdomains, organization, serial number, public key (SPKI) and fingerprint, with cursor pagination.",
+      "url": "https://ctlogs.dev/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T01:05:36Z",
+      "content": "Map the attack surface of many domains. Run a client portfolio, a vendor list or your own estate through the API and get every hostname that ever had a certificate — for attack-surface assessments, t… [+846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "zaproxy w2026-12-03",
+      "description": "Open-source web application security scanner for automated vulnerability detection, manual penetration testing, and API security testing with a proxy-based interception engine.",
+      "url": "https://kitploit.com/en/posts/zaproxy-c40176e76d508782",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/398/fa33e121c784c45619d6df719a64d221186b6b31b1797514cc5e0709bb74a470.png",
+      "publishedAt": "2026-12-04T00:43:21Z",
+      "content": "OsintHunter\r\nletox4/osinthunter\r\n The ultimate OSINT toolkit: investigation graph, confidence scoring, alias families, map, timeline and reports. 49 modules, 400+ sites, no API keys required."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Windows 11 工作列搜尋　12 月 8 日起加入可選 Copilot",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796344560479\"} -->\n微軟在 Ignite 2026 確認，Copilot 將以可選功能重返 Windows 11 工作列，整合至新版 Windows 搜尋，而非另設獨立介面。用戶須主動開啟才會看到 Copilot 答案；消息指，新搜尋預計隨 12 月 8 日更新送到更多電腦。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"canv…",
+      "url": "https://www.newmobilelife.com/2026/12/04/windows-11-taskbar-search-copilot/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/windows11-search-01.jpg",
+      "publishedAt": "2026-12-04T00:36:28Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796344560479\"} -->\n微軟在 Ignite 2026 確認，Copilot 將以可選功能重返 Windows 11 工作列，整合至新版 Windows 搜尋，而非另設獨立介面。用戶須主動開啟才會看到 Copilot 答案；消息指，新搜尋預計隨 12 月… [+1868 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "MiniMax发布原生多模态模型M4",
+      "description": "36氪获悉，MiniMax宣布正式发布MiniMax M4。据介绍，这是一个拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型。国内API定价为每百万Token输入5元、输出20元、缓存读取0.3元；海外API定价为每百万Token输入0.8美元、输出3.1美元、缓存读取0.05美元。",
+      "url": "https://36kr.com/newsflashes/4097167529624579?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:14:20Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Well-typed.com"
+      },
+      "author": "Zubin Duggal",
+      "title": "Well-Typed.Com: When an interruptible call isn't interruptible",
+      "description": "Asynchronous exceptions are fundamental to Haskell’s concurrency model, allowing\nus to cancel expensive operations and interrupt long-running computations by\nthrowing an exception at the thread running them. They form the basis for common\nand powerful abstrac…",
+      "url": "https://well-typed.com/blog/2026/12/interruptible-ffi/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "Asynchronous exceptions are fundamental to Haskells concurrency model, allowing\r\nus to cancel expensive operations and interrupt long-running computations by\r\nthrowing an exception at the thread runn… [+58510 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonology.net"
+      },
+      "author": null,
+      "title": "Daily Hacker News for 2026-12-03",
+      "description": "The 10 highest-rated articles on\nHacker News\non December 03, 2026 which have not appeared on any previous\nHacker News Daily\nare:\n<ul>\n<li>\nNvidia partners with SpaceX to launch datacenters into space\n(comments)\n</li>\n<li>\nThe end of freelance web development\n…",
+      "url": "https://www.daemonology.net/hn-daily/2026-12-03.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "The 10 highest-rated articles on\r\nHacker News\r\non December 03, 2026 which have not appeared on any previous\r\nHacker News Daily\r\nare:"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Belderbos.dev"
+      },
+      "author": "Bob Belderbos",
+      "title": "Bob Belderbos: How to enforce least privilege with httpx",
+      "description": "Use httpx event hooks to restrict what an API client can do. A practical example of least privilege enforced in code.",
+      "url": "https://belderbos.dev/blog/hand-out-a-client-that-cant/",
+      "urlToImage": "https://belderbos.dev/images/og/hand-out-a-client-that-cant.png",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "This week I learned that httpx.Client takes an event_hooks argument. A request hook runs before each request goes out. If it raises, the request is never sent. That makes it a neat place to enforce a… [+3362 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Colan.pro"
+      },
+      "author": null,
+      "title": "Colan Schwartz: The Uninvited Scan: What an Automated Pentest Tool Tried on Our Dashboard",
+      "description": "This article was originally published on the BackUpScale blog.\nOn Saturday, October 24, 2026, somebody pointed an automated penetration-testing tool at our customer dashboard. Nobody at BackUpScale asked for a test, so it was unauthorized. Over about 100 minu…",
+      "url": "https://colan.pro/blog/uninvited-scan-of-our-dashboard/",
+      "urlToImage": "https://colan.pro/blog/uninvited-scan-of-our-dashboard/uninvited-scan-of-our-dashboard.webp",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "This article was originally published on the BackUpScale blog.\r\nOn Saturday, October 24, 2026, somebody pointed an automated penetration-testing tool at our customer dashboard. Nobody at BackUpScale … [+16171 chars]"
+    }
+  ]
+}

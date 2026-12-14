@@ -1,0 +1,106 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 8,
+    "total": 8
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "Ryanair report data breach, affecting half a million passengers",
+      "description": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Technology",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+      "category": "technology",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-11T21:22:27+00:00"
+    },
+    {
+      "author": null,
+      "title": "Swiss lake mud helps uncover signs of microbial life from 2.7 billion years ago",
+      "description": "Several billion years ago, the oceans contained very little oxygen. How, then, did the microbes living in them respire? Clues may lie in the mud at the bottom of lakes today. In oxygen-depleted environments, some microorganisms use a substance dissolved in the water—sulfate—to respire. In doing so, they release reduced sulfur, which can react with iron to form tiny grains of a mineral known as pyrite. These grains can be preserved in rocks for billions of years.",
+      "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
+      "source": "Phys.org - News And Articles On Science And Technology",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tracing-ancient-microb.jpg",
+      "category": "science",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-12-11T21:20:06+00:00"
+    },
+    {
+      "author": null,
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-11T11:15:53+00:00"
+    },
+    {
+      "author": null,
+      "title": "Goal Visualizer - NHL.com",
+      "description": "Goal Visualizer&nbsp;&nbsp;NHL.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BRnN4U1Q0RXg1Q3lOYlQ1T012R2dqVC1JbHZSWkdRYlpSTGZJTk5SVHlpeUFjd3NoM2ZpVWNUSjBpY3RfVTFkZmNheTF3aU4ycGtxcnBQSEx5TUFNcUR3?oc=5",
+      "source": "Google News Technology CA",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "ca",
+      "published_at": "2026-12-11T10:25:39+00:00"
+    },
+    {
+      "author": null,
+      "title": "GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance",
+      "description": "Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Entertainment & Arts",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3630/live/ab08cc50-f52d-11f1-8195-9b194497d3ab.jpg",
+      "category": "entertainment",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-11T07:18:13+00:00"
+    },
+    {
+      "author": null,
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "description": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1eb/live/de8566d0-f51c-11f1-837f-0d579f3a0e88.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-11T05:24:33+00:00"
+    },
+    {
+      "author": null,
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
+      "category": "general",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-11T04:19:31+00:00"
+    },
+    {
+      "author": null,
+      "title": "I was in excruciating pain for years but doctors asked if it was all in my head",
+      "description": "Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - Health",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/145d/live/36175830-f4ba-11f1-a177-cdd300155b36.jpg",
+      "category": "health",
+      "language": "en",
+      "country": "gb",
+      "published_at": "2026-12-11T01:21:52+00:00"
+    }
+  ]
+}

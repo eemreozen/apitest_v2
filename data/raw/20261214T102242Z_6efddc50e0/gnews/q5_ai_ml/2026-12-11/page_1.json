@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 58,
+  "articles": [
+    {
+      "id": "e3854a18b351105d2473ccbfbe827353",
+      "title": "OpenAI’s GPT-6.3 Astra lets you drop video or audio and have the LLM look over it",
+      "description": "Analyzing video nuance just got a lot better.",
+      "content": "Summary\nOpenAI’s GPT-6.3 Astra is now available to paid-plan users.\nIt processes audio directly, potentially detecting tone and background sounds transcripts miss.\nIt can track subtle video motion and align sound with action; real-world performance r... [1548 chars]",
+      "url": "https://www.xda-developers.com/openais-gpt-63-astra-lets-you-drop-video-or-audio-and-have-the-llm-look-over-it/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/macbook-showing-chatgpt-s-customize-your-dot-panel-with-a-blue-water-drop-pet-selected.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T22:56:49Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e5e31105c96d05d670cbcb0594610423",
+      "title": "Meta Will Start Blocking AI Agents From WhatsApp",
+      "description": "Agent apps like Instinct are already moving to other platforms.",
+      "content": "If you’re using AI agents on WhatsApp to help handle tasks like dinner reservations, flights and paying monthly bills, you’ll have to find a new way starting Monday, Dec. 14. That’s when Meta will block AI agents from accessing WhatsApp, including Me... [1219 chars]",
+      "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/02becf02-6f98-48bc-82d0-4ea3b698fb2f.jpg",
+      "publishedAt": "2026-12-11T22:27:31Z",
+      "lang": "en",
+      "source": {
+        "id": "6f4f13c21bb217801ab4b37c367f97aa",
+        "name": "CNET",
+        "url": "https://www.cnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3e31c08f5feca1977ac43338ac427c42",
+      "title": "Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway",
+      "description": "Meta has dedicated nearly half of its Q4 advertising budget so far to promote the personal AI agent as seeks to maintain early momentum",
+      "content": null,
+      "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+      "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/muse-download-image.png?w=600&h=315&crop=1",
+      "publishedAt": "2026-12-11T21:31:03Z",
+      "lang": "en",
+      "source": {
+        "id": "e9159c384a74cd663934e35c84b61001",
+        "name": "Adweek",
+        "url": "https://www.adweek.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "cee0ef1043bf1ef819e1f4cf4e159729",
+      "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says - and Microsoft hasn't confirmed a fix",
+      "description": "Zscaler says an AI agent used a leaked machine key to exploit a Power BI Report Server zero-day. Microsoft hasn't confirmed a fix. Here's what to check now.",
+      "content": "Zscaler ThreatLabz reported Wednesday that a Chinese-speaking attacker with existing administrative credentials found a zero-day in a Power BI report server and an AI agent exploited it, in a campaign that targeted more than 50 organizations. The age... [4570 chars]",
+      "url": "https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/1HbRXFOqOjAoKkGl6bOna6/f97e39553cd2a804a7947a8265262a89/Gemini_Generated_Image_ie9t7xie9t7xie9t.jpeg?w=800&q=75",
+      "publishedAt": "2026-12-11T20:48:19Z",
+      "lang": "en",
+      "source": {
+        "id": "b669a363e34e1a8211e6f2cd9c5420a4",
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "44d77df1ea0a1592e6c646723d33a58c",
+      "title": "AI-led cyber threats open new business for IT firms",
+      "description": "Companies deploy AI agents to detect vulnerabilities and strengthen cyber defences",
+      "content": "As attacks become more sophisticated and spread across networks, applications and cloud infrastructure, companies are moving beyond periodic security assessments towards continuous, automated monitoring and remediation.\nThe shift comes amid an increa... [3408 chars]",
+      "url": "https://www.financialexpress.com/business/news/ai-led-cyber-threats-open-new-business-for-it-firms/4407890/",
+      "image": "https://images.financialexpressdigital.com/2026/12/ai-hack-canada-govt_20261211184514.jpg",
+      "publishedAt": "2026-12-11T18:49:10Z",
+      "lang": "en",
+      "source": {
+        "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+        "name": "The Financial Express",
+        "url": "https://www.financialexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "5f3b1d9ee9d394ab3656ab3e64525c30",
+      "title": "Hinge to introduce more checks for user safety: CTO Ben Celebicic",
+      "description": "Hinge plans to add machine learning-based checks, facial recognition and manual reviews to curb fake profiles, scams and offensive behaviour on its dating platform.",
+      "content": "In an interaction, Celebicic said that some India-first features include sending people a warning when they try to leave the platform right after a few conversations with their potential matches, and prompts that will act as filters for offensive com... [1641 chars]",
+      "url": "https://www.business-standard.com/companies/news/hinge-to-introduce-more-safety-checks-on-its-platform-says-cto-126121101104_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/11/thumb/fitandfill/1200X628/1796996974-4023.jpg",
+      "publishedAt": "2026-12-11T18:00:52Z",
+      "lang": "en",
+      "source": {
+        "id": "44d394a4e765f82b49b452e4302a72b0",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ca50ff6fb5e8b395b528e3c3a585ef9b",
+      "title": "What the world's largest enterprises are asking before they trust AI agents in production",
+      "description": "By Jenny Medeiros for Redpanda Most enterprises have proved that AI agents can do useful work. The harder question comes next: how do you keep autonomous agents under control once they’re in production and touching real data, money, and customers? That question now sits squarely with the CIO. Redpanda offers insight into the challenges large enterprises",
+      "content": "By Jenny Medeiros for Redpanda\nMost enterprises have proved that AI agents can do useful work. The harder question comes next: how do you keep autonomous agents under control once they’re in production and touching real data, money, and customers?\nTh... [6147 chars]",
+      "url": "https://abc17news.com/stacker-ai/2026/12/11/what-the-worlds-largest-enterprises-are-asking-before-they-trust-ai-agents-in-production/",
+      "image": "https://abc17news.b-cdn.net/abc17news.com/2026/12/Redpanda-What-the-world-s-largest.jpg",
+      "publishedAt": "2026-12-11T17:40:13Z",
+      "lang": "en",
+      "source": {
+        "id": "d5a02d07558c5563d72576efc406e608",
+        "name": "ABC17News.com",
+        "url": "https://abc17news.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2a3b43656a7616e86a7e7a6d79826f19",
+      "title": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent - but some users aren’t happy it comes as a separate app",
+      "description": "Claude Duet is out of preview, but it's a bit late to the party",
+      "content": "Claude Duet has moved out of research preview and is now available\nDuet is a proactive personal AI agent that can act as an always-on personal assistant\nUK, EEA, and Swiss users will have to wait a bit longer to use the app\nThe wait for Anthropic’s p... [3129 chars]",
+      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+      "image": "https://cdn.mos.cms.futurecdn.net/TXJmY4YvJJX4uB9PQVtZPg-1920-80.jpg",
+      "publishedAt": "2026-12-11T17:24:29Z",
+      "lang": "en",
+      "source": {
+        "id": "76684855c5d801b81fd06490668d04fe",
+        "name": "TechRadar",
+        "url": "https://www.techradar.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "6ab8917ef87d0416779cae630a77146c",
+      "title": "Cloudflare open-sources Infire, its AI engine, as new models outpace it",
+      "description": "Cloudflare has released its Rust inference engine Infire as open source, saying keeping it current with new AI models took too much time from research.",
+      "content": "Cloudflare has open-sourced Infire, the Rust inference engine it built to get more out of each GPU, as a research reference under Apache 2.0. It says Infire beat SGLang in its own tests but is a generation behind on new models. It will not use Infire... [1654 chars]",
+      "url": "https://thenextweb.com/news/cloudflare-open-sources-infire-rust-inference-engine",
+      "image": "https://media.thenextweb.com/2026/12/glowing-globe-gpu-chip-server-isometric-illustration.jpg",
+      "publishedAt": "2026-12-11T16:43:12Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a3124e8ab4ba7f7f793dfc9d4c2c07a1",
+      "title": "Sabi Builds On-Device AI Models for Brain-Computer Interfaces, Powered by AMD",
+      "description": "PALO ALTO, Calif., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Sabi today announced a collaboration with AMD to explore how personal AI inference can support the next generation of consumer brain-computer interfaces, which Sabi calls Brain-AI interface. The effort pairs Sabi’s work in Brain-AI Interface with AMD Ryzen™ AI processors, as both companies prepare demonstrations for CES 2027.",
+      "content": "PALO ALTO, Calif., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Sabi today announced a collaboration with AMD to explore how personal AI inference can support the next generation of consumer brain-computer interfaces, which Sabi calls Brain-AI interface. The ef... [3504 chars]",
+      "url": "https://www.manilatimes.net/2026/12/12/tmt-newswire/globenewswire/sabi-builds-on-device-ai-models-for-brain-computer-interfaces-powered-by-amd/2488721",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1346505.jpg",
+      "publishedAt": "2026-12-11T16:32:04Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

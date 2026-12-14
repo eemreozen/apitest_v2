@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 28,
+  "articles": [
+    {
+      "id": "e6956448739d468cc92f3d14887edf01",
+      "title": "iDroid brings iOS 27 to Android as an app",
+      "description": "iOS belongs on iPhones, but a developer’s iDroid project runs Apple’s mobile operating system as an app on Android.",
+      "content": "No root access or unlocked bootloader required: iDroid is an Android app that brings Apple’s iOS to Android smartphones. Since its developer taps Apple’s servers to download iOS 27.2.1, the project is likely to be short-lived. Apple generally doesn’t... [3205 chars]",
+      "url": "https://www.heise.de/en/news/iDroid-brings-iOS-27-to-Android-as-an-app-11557922.html",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/2/1/2/idroid-ios-27-android-c5767f07c96eb2be.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+      "publishedAt": "2026-12-11T21:25:00Z",
+      "lang": "en",
+      "source": {
+        "id": "165f98c53fa93f5fbe7b94a6d1e55949",
+        "name": "Heise Online",
+        "url": "https://www.heise.de",
+        "country": "de"
+      }
+    },
+    {
+      "id": "261073d004ca9daa38985d15eaefb642",
+      "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+      "description": "The contract marks the first production award for the Army’s Autonomy Transport Vehicle System, which aims to reduce soldiers’ exposure to threats and ease the manpower burden of moving supplies.",
+      "content": "WASHINGTON — The Army awarded Carnegie Robotics a $605.7 million indefinite-delivery/indefinite-quantity contract for the service’s Autonomy Transport Vehicle System (ATV-S), the Pentagon announced Thursday.\nThe award marks the first production contr... [2149 chars]",
+      "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/9966429-scaled-e1797011595659.jpg",
+      "publishedAt": "2026-12-11T19:58:00Z",
+      "lang": "en",
+      "source": {
+        "id": "391302f06b19835f4e0d9f8b4aa57091",
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e12b373570d3f23bb6becbb139b3ab07",
+      "title": "Agility Robotics gains 14% as recent upswing continues",
+      "description": "Agility Robotics shares rise 14% to $10.42 amid Digit v5 attention; Seeking Alpha analysis cites commercialization potential, losses and possible dilution.",
+      "content": "Dec 11, 2026, 2:41 PM ETAgility Robotics, Inc. (AGLT) StockBy : SA NewsAI-generated\nHumanoid robotics company Agility Robotics (AGLT) advanced 14% on Friday as the stock extended its run of attention around the Digit v5 robot. The stock rose $1.29 to... [732 chars]",
+      "url": "https://seekingalpha.com/news/4681810-agility-robotics-gains-14-as-recent-upswing-continues",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2235904811/image_2235904811.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-11T19:41:49Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "402081f7cb62e523fdd78b0a6c9e696c",
+      "title": "Serve Robotics and T-Mobile enter a physical AI partnership",
+      "description": "Serve Robotics and T-Mobile announce a multi-year 5G partnership connecting an initial fleet of 1.7K delivery robots and developing physical AI...",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4681593-serve-robotics-and-t-mobile-enter-a-physical-ai-partnership",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2214651343/image_2214651343.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-11T18:47:19Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "323e50a8a8dfe489f6423bdc0baabde3",
+      "title": "Agility Robotics: Project Hail Mary",
+      "description": "Agility Robotics, Inc. remains a call option on whether a U.S. humanoid firm with real deployment evidence can thrive this decade.",
+      "content": "Analyst’s Disclosure: I/we have a beneficial long position in the shares of AGLT either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (oth... [743 chars]",
+      "url": "https://seekingalpha.com/article/4977158-agility-robotics-project-hail-mary",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2255663652/image_2255663652.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-11T17:13:53Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5497bbaaec85e5c5b1aa94866287565b",
+      "title": "Meet Vivaan Shah, the Mumbai schoolboy who helped develop two devices for children to learn and practise Braille without a computer and reportedly won first place at a robotics championship in South K",
+      "description": "Vivaan Shah, a young Mumbai schoolboy, has developed Braille-learning machines for visually impaired kids which has earned him international recognition.",
+      "content": "Vivaan Shah\nVivaan Shah, a young Mumbai schoolboy, has developed Braille-learning machines for visually impaired kids which has earned him international recognition. Understanding the issues faced by blind children, the young boy got an opportunity t... [4441 chars]",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/meet-vivaan-shah-the-mumbai-schoolboy-who-helped-develop-two-devices-for-children-to-learn-and-practise-braille-without-a-computer-and-reportedly-won-first-place-at-a-robotics-championship-in-south-korea/articleshow/136645955.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136646042,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-11T16:47:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "cc7875297fc530650a8690c7017e5d5d",
+      "title": "Intuitive Surgical, SS Innovations plan ₹820cr, over ₹1,000cr India investments",
+      "description": "Surgical robotics is drawing new investments in India as both public and private hospitals increasingly adopt robotic-assisted procedures.",
+      "content": "Big moves are happening in India's healthcare tech: Intuitive Surgical, a US giant, plans to invest around ₹820 crore to build its first dedicated surgical systems manufacturing facility outside the US, near Chennai for its da Vinci 5 robotic systems... [691 chars]",
+      "url": "https://www.newsbytesapp.com/news/business/intuitive-surgical-ss-innovations-plan-rs820cr-over-rs1000cr-india-investments/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_9261797001822.jpg",
+      "publishedAt": "2026-12-11T15:12:33Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4977bc64da9924bd0f0c42db6f074221",
+      "title": "Surgical robotics attracts fresh investments as India steps up adoption in public, pvt hospitals",
+      "description": "Surgical robotics is attracting fresh investments in India, with global and domestic medical technology companies looking to expand their manufacturing presence as hospitals increasingly adopt robotic-assisted procedures. US-based Intuitive Surgical plans to invest around ₹820 crore in a manufacturing facility at the SIPCOT Medical Devices Park in Oragadam near Chennai",
+      "content": "Surgical robotics is attracting fresh investments in India, with global and domestic medical technology companies looking to expand their manufacturing presence as hospitals increasingly adopt robotic-assisted procedures. US-based Intuitive Surgical ... [4235 chars]",
+      "url": "https://www.thehindubusinessline.com/latest-news/surgical-robotics-attracts-fresh-investments-as-india-steps-up-adoption-in-public-pvt-hospitals/article71804796.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/otugz2/article71804993.ece/alternates/LANDSCAPE_1200/iStock-1530778744.jpg",
+      "publishedAt": "2026-12-11T14:50:35Z",
+      "lang": "en",
+      "source": {
+        "id": "680f00482cbf9f314921fefd917871d9",
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "b055ccf4af778769938f21a2810e4cf6",
+      "title": "Keep abreast of emerging technologies, Tamil Nadu Higher Education Minister tells students",
+      "description": "Tamil Nadu Higher Education Minister urges students to stay updated on AI, Robotics, Biotechnology and adopt lifelong learning.",
+      "content": "Tamil Nadu Minister for Higher Education P. Viswanathan on Friday (December 11) called upon students to keep themselves abreast of emerging technologies such as Artificial Intelligence, Robotics and Biotechnology,\nA mindset of lifelong learning shoul... [1197 chars]",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/keep-abreast-of-emerging-technologies-tamil-nadu-higher-education-minister-tells-students/article71804202.ece",
+      "image": "https://www.thehindu.com/theme/images/og-image.png",
+      "publishedAt": "2026-12-11T13:59:08Z",
+      "lang": "en",
+      "source": {
+        "id": "b33a42ef1c098421f66aad47a76d6a3c",
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "1ab8846d98956d4238235f21cc93516a",
+      "title": "Amazon: If I Could Own Only One Stock For 10 Years",
+      "description": "The bull case for Amazon.com, Inc.: cloud, AI chips and robotics diversify growth, with a 24x forward P/E falling to 17x in FY 2028.",
+      "content": "Analyst’s Disclosure: I/we have a beneficial long position in the shares of AMZN, GOOGL either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for ... [686 chars]",
+      "url": "https://seekingalpha.com/article/4977065-amazon-if-i-could-own-only-one-stock-for-10-years",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1452541809/image_1452541809.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-11T13:30:57Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    }
+  ]
+}

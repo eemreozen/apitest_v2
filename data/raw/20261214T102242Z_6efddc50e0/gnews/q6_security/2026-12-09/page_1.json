@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 50,
+  "articles": [
+    {
+      "id": "ab2494c959fac3743cb672e5fc4acb06",
+      "title": "‘Prove You Broke Cryptography Or Shut Up’",
+      "description": "Strike founder and CEO Jack Mallers said the quantum scare is “largely overblown” and praised the cryptography upgrade design that Bitcoin developers posted in less than a week.",
+      "content": "Strike founder and CEO Jack Mallers told Bitcoin Magazine TV on Wednesday that fears about quantum computing and AI breaking cryptography are “largely overblown,” and gave Bitcoin’s response “a 10 out of 10 in regards to reaction to what we know.”\nTh... [3931 chars]",
+      "url": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Jack-Mallers-Twenty-One-Capital-Vows-to-Buy-‘As-Much-Bitcoin-as-Possible.jpg",
+      "publishedAt": "2026-12-09T23:45:00Z",
+      "lang": "en",
+      "source": {
+        "id": "c7b51016224e0beee4dede7dac97511e",
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7b23fb81e44e5d4bde498ad05be62844",
+      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60",
+      "description": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+      "content": "Solana is assembling a coalition to make sure a future quantum computer can't drain its users' wallets.\nThe Solana Foundation on Wednesday launched a Post-Quantum Working Group, an alliance of 60 crypto and payments firms assembled to coordinate the ... [2075 chars]",
+      "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/solana-decrypt-style-04-gID_7.png",
+      "publishedAt": "2026-12-09T19:46:03Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "eb26e4dbc35b4230099825ffe0376b3e",
+      "title": "Palo Alto's Arora calls post-quantum cryptography shift a 'Y2K event'",
+      "description": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
+      "content": "Palo Alto Networks CEO Nikesh Arora called for a coordinated overhaul to meet post-quantum encryption standards as cybersecurity firms race to keep up with demand amid a surge in artificial intelligence-powered attacks.\n\"Updating cryptography is goin... [2126 chars]",
+      "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108137406-17458547422025-03-25t214442z_1404614266_rc2jkda1kvqf_rtrmadp_0_paloalto-stocks.jpeg?v=1753825094&w=1920&h=1080",
+      "publishedAt": "2026-12-09T18:23:05Z",
+      "lang": "en",
+      "source": {
+        "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
+        "name": "CNBC",
+        "url": "https://www.cnbc.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "87ccef82958f036e26ea39c0068a3387",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "description": "The Cloudflare CEO’s vagueposting about flaws in Bitcoin cryptography has caused a backlash.",
+      "content": "The Cloudflare CEO’s vagueposting about flaws in Bitcoin cryptography has caused a backlash.\nThe Cloudflare CEO’s vagueposting about flaws in Bitcoin cryptography has caused a backlash.\nThe Verge Daily\nA free daily digest of the news that matters mos... [282 chars]",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-12-09T18:20:18Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "40abc7a4ddeb7603ef0827ae0ae02aff",
+      "title": "Mathematicians Are Not Happy About Anthropic's New Cryptography Ban",
+      "description": "Mathematicians slammed Anthropic, calling an update to Claude's user policy limiting cryptographic research an undemocratic move.",
+      "content": "Anthropic is restricting certain types of mathematical research on its platform in the name of safety.\nAnd mathematicians are not happy about it.\nIn a blog post on Tuesday, the Claude maker said it was updating its usage policy to prevent the model f... [2122 chars]",
+      "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
+      "image": "https://i.insider.com/6b19701126e650c15721d356?width=1200&format=jpeg",
+      "publishedAt": "2026-12-09T17:58:07Z",
+      "lang": "en",
+      "source": {
+        "id": "458ddf355ab77631d3eb3dd84a0351b4",
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "d088e8dc82b5ec7333756dc90ecb60ad",
+      "title": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban",
+      "description": "Mathematicians slammed Anthropic, calling an update to Claude's user policy limiting cryptographic research an undemocratic move.",
+      "content": "Anthropic updated Claude to block math queries related to cryptography.\nMathematicians slammed the AI colossus, calling it an undemocratic move.\nAnthropic and OpenAI earlier found vulnerabilities in encryption systems underpinning internet security.\n... [2626 chars]",
+      "url": "https://www.newsbreak.com/business-insider-562169/5058532593206-mathematicians-are-not-happy-about-anthropic-s-draconian-cryptography-ban",
+      "image": "https://img.particlenews.com/img/id/2Sq1ui_1Hv5J4V800",
+      "publishedAt": "2026-12-09T17:58:07Z",
+      "lang": "en",
+      "source": {
+        "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6ed8c3be7dc082a59e229eb73a1a2c07",
+      "title": "RBI panel proposes 21 measures to prepare financial sector for quantum computing risks",
+      "description": "A Reserve Bank of India-appointed expert committee has proposed 21 recommendations under the SETU framework. These recommendations aim to bolster the financial sector's readiness for risks associated with quantum computing. Financial institutions are encouraged to adopt Quantum Policies and conduct assessments of post-quantum cryptography. A survey revealed significant gaps in preparedness and identified key constraints to transition efforts.",
+      "content": "Synopsis\nA Reserve Bank of India-appointed expert committee has proposed 21 recommendations under the SETU framework. These recommendations aim to bolster the financial sector's readiness for risks associated with quantum computing. Financial institu... [4154 chars]",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-proposes-21-strategic-measures-for-financial-sector-to-combat-quantum-computing-risks/articleshow/136600486.cms",
+      "image": "https://img.etimg.com/thumb/msid-136600518,width-1200,height-900,imgsize-165932,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-09T17:08:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2391b25c107f8885f262b3d7d2923737",
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds-But There's a Big If",
+      "description": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
+      "content": "Thirteen quantum computers and 21 seconds. That's all it would take to break into a private Bitcoin key according to the scenario researchers at Google Quantum AI and Sweden's KTH Royal Institute of Technology outlined in a new paper published Tuesda... [3086 chars]",
+      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg",
+      "publishedAt": "2026-12-09T16:16:03Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "a4e75ce5b60ae8511b2e7cadeb1785c7",
+      "title": "Bitcoin’s PT reduced to $60K, expected to underperform over time, says Standard Chartered’s Geoff Kendrick",
+      "description": "Standard Chartered cuts its year-end Bitcoin target to $60,000 from $100,000 on cryptography risks; Geoff Kendrick sees long-term underperformance.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4680854-bitcoins-pt-reduced-to-60k-expected-to-underperform-over-time-says-standard-chartereds-geoff-kendrick",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2243296768/image_2243296768.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-09T16:11:07Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "81adf45fa4b2b2ead75ce002c9263acc",
+      "title": "Anthropic restricts Claude’s cryptography work",
+      "description": "Anthropic said it is restricting the use of its Claude models to prevent them from breaking cryptography, days after word of AI advances set off alarms.",
+      "content": "Anthropic said Tuesday it is restricting the use of its Claude models to prevent them from breaking cryptography, days after word of AI advances set off alarms over the future vulnerability of some encryption systems designed to keep online informati... [4677 chars]",
+      "url": "https://www.bnnbloomberg.ca/markets/crypto/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/EJSRPXFE5VCNPLQGGA33WI5MCQ.jpg?smart=true&auth=11cc2f3d8f7280bfb31edcd139ff575506c39aa1ffa4522b84482bbd23f56ab9&width=1200&height=630",
+      "publishedAt": "2026-12-09T16:10:05Z",
+      "lang": "en",
+      "source": {
+        "id": "1b697445987e8a33f6c82842e17d60d9",
+        "name": "Bnn Bloomberg",
+        "url": "https://www.bnnbloomberg.ca",
+        "country": "ca"
+      }
+    }
+  ]
+}

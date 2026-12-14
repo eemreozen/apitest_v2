@@ -1,0 +1,149 @@
+{
+  "q1_development": {
+    "id": "b5ccd73fe23a43b678cd14b75ef6bf8f36abefbb2a208a169b889bb1ae46b7c1",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59Z",
+      "page": 1,
+      "language": "en",
+      "pageSize": 1,
+      "searchIn": "title,description",
+      "excludeDomains": "pypi.org",
+      "sortBy": "publishedAt",
+      "q": "\"open source\" OR \"open-source\" OR \"developer tools\" OR SDK OR \"programming language\" OR compiler OR debugger OR toolchain OR \"package manager\" OR \"code editor\" OR \"software library\" OR \"unit testing\""
+    },
+    "matches": 955,
+    "checked_at": "2026-12-14T08:37:38.651970+00:00",
+    "period_pages": 10,
+    "daily_full_min": 14,
+    "daily_full_max": 23,
+    "random_min": 14,
+    "random_max": 23
+  },
+  "q2_web_mobile": {
+    "id": "9c017a60727df604b29302325c9f5da4fc3eb3dabd1177141c3c4bd0ba318155",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59Z",
+      "page": 1,
+      "language": "en",
+      "pageSize": 1,
+      "searchIn": "title,description",
+      "excludeDomains": "pypi.org",
+      "sortBy": "publishedAt",
+      "q": "\"web development\" OR frontend OR backend OR \"web framework\" OR \"mobile development\" OR \"app development\" OR \"web components\" OR API OR APIs OR \"web server\" OR \"UI library\" OR microservices"
+    },
+    "matches": 783,
+    "checked_at": "2026-12-14T08:37:40.052480+00:00",
+    "period_pages": 8,
+    "daily_full_min": 14,
+    "daily_full_max": 21,
+    "random_min": 14,
+    "random_max": 21
+  },
+  "q3_cloud_devops": {
+    "id": "f64ddbeb5edf6dccc1c687a4c4de56a6a9846bfa4a58251c58db70b7370dec7c",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59Z",
+      "page": 1,
+      "language": "en",
+      "pageSize": 1,
+      "searchIn": "title,description",
+      "excludeDomains": "pypi.org",
+      "sortBy": "publishedAt",
+      "q": "DevOps OR \"CI/CD\" OR serverless OR \"container orchestration\" OR \"infrastructure as code\" OR observability OR \"distributed tracing\" OR \"service mesh\" OR \"cloud native\" OR \"edge computing\" OR GitOps"
+    },
+    "matches": 133,
+    "checked_at": "2026-12-14T08:37:41.479341+00:00",
+    "period_pages": 2,
+    "daily_full_min": 14,
+    "daily_full_max": 15,
+    "random_min": 14,
+    "random_max": 15
+  },
+  "q4_data": {
+    "id": "bf3be8ed67eabb683a36cbb3bf4db599d9d448b3a35825d32958fa7de92d64f8",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59Z",
+      "page": 1,
+      "language": "en",
+      "pageSize": 1,
+      "searchIn": "title,description",
+      "excludeDomains": "pypi.org",
+      "sortBy": "publishedAt",
+      "q": "database OR databases OR SQL OR NoSQL OR \"query engine\" OR \"data pipeline\" OR \"stream processing\" OR \"data warehouse\" OR \"data lake\" OR \"vector search\" OR \"data engineering\" OR \"data processing\""
+    },
+    "matches": 698,
+    "checked_at": "2026-12-14T08:37:42.884607+00:00",
+    "period_pages": 7,
+    "daily_full_min": 14,
+    "daily_full_max": 20,
+    "random_min": 14,
+    "random_max": 20
+  },
+  "q5_ai_ml": {
+    "id": "c532eafb21772073d0ca2be9cb22344247713a04a24296938a589208766b4e94",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59Z",
+      "page": 1,
+      "language": "en",
+      "pageSize": 1,
+      "searchIn": "title,description",
+      "excludeDomains": "pypi.org",
+      "sortBy": "publishedAt",
+      "q": "\"machine learning\" OR LLM OR LLMs OR \"AI agents\" OR \"AI agent\" OR inference OR \"fine-tuning\" OR embeddings OR \"deep learning\" OR MLOps OR \"generative AI\" OR \"neural network\" OR \"computer vision\""
+    },
+    "matches": 2017,
+    "checked_at": "2026-12-14T08:37:44.291098+00:00",
+    "period_pages": 21,
+    "daily_full_min": 21,
+    "daily_full_max": 34,
+    "random_min": 14,
+    "random_max": 28
+  },
+  "q6_security": {
+    "id": "a9a02ccc1d0ed3f9da919136185d6f4203fe69f9b6eaacd70317eaaf3ea8fc23",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59Z",
+      "page": 1,
+      "language": "en",
+      "pageSize": 1,
+      "searchIn": "title,description",
+      "excludeDomains": "pypi.org",
+      "sortBy": "publishedAt",
+      "q": "\"application security\" OR \"secure coding\" OR \"memory safety\" OR cryptography OR \"API security\" OR passkeys OR OAuth OR \"zero trust\" OR \"static analysis\" OR \"software supply chain\" OR \"code signing\""
+    },
+    "matches": 765,
+    "checked_at": "2026-12-14T08:37:45.686347+00:00",
+    "period_pages": 8,
+    "daily_full_min": 14,
+    "daily_full_max": 21,
+    "random_min": 14,
+    "random_max": 21
+  },
+  "q7_systems": {
+    "id": "06155f08f1b465efb6a910ea4c5d6a6f5f7d296531148e987a76b1bc4ecf78e0",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59Z",
+      "page": 1,
+      "language": "en",
+      "pageSize": 1,
+      "searchIn": "title,description",
+      "excludeDomains": "pypi.org",
+      "sortBy": "publishedAt",
+      "q": "\"embedded systems\" OR microcontroller OR firmware OR \"operating system\" OR kernel OR \"device driver\" OR RTOS OR \"GPU programming\" OR \"parallel computing\" OR robotics OR \"digital twin\""
+    },
+    "matches": 875,
+    "checked_at": "2026-12-14T08:37:47.085290+00:00",
+    "period_pages": 9,
+    "daily_full_min": 14,
+    "daily_full_max": 22,
+    "random_min": 14,
+    "random_max": 22
+  }
+}

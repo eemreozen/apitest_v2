@@ -1,0 +1,74 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 4,
+  "articles": [
+    {
+      "id": "21b59010ccb1c039229e3ba84b147278",
+      "title": "Opsio Expands EU-Hosted AI Automation Across Its Managed IT Services",
+      "description": "Opsio, a Swedish managed IT provider, is expanding AI-assisted operations across its managed cloud, DevOps, and security services using a private AI gateway hosted in the European Union.",
+      "content": "Karlstad, Sweden–(Newsfile Corp. – December 6, 2026) – Opsio has expanded AI-assisted automation across its managed IT services, introducing structured operational workflows built for organizations across Sweden, the Nordic countries, and the Europea... [2686 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/opsio-expands-eu-hosted-ai-automation-across-its-managed-it-services/",
+      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-12-06T18:53:49Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "60bce55bc8d331ffa3b3a7b2c129931d",
+      "title": "Opsio Expands EU-Hosted AI Automation Across Its Managed IT Services",
+      "description": "Opsio, a Swedish managed IT provider, is expanding AI-assisted operations across its managed cloud, DevOps, and security services using a private AI gateway hosted in the European Union.",
+      "content": "Karlstad, Sweden–(Newsfile Corp. – December 6, 2026) – Opsio has expanded AI-assisted automation across its managed IT services, introducing structured operational workflows built for organizations across Sweden, the Nordic countries, and the Europea... [2686 chars]",
+      "url": "https://www.nugget.ca/press-releases/newsfile/opsio-expands-eu-hosted-ai-automation-across-its-managed-it-services/",
+      "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/09/316359.jpg?resize=1200,900",
+      "publishedAt": "2026-12-06T18:53:36Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "b0f3fc37080e4a8a8cff35ad98f5a9f9",
+      "title": "Opsio Expands EU-Hosted AI Automation Across Its Managed IT Services",
+      "description": "Opsio, a Swedish managed IT provider, is expanding AI-assisted operations across its managed cloud, DevOps, and security services using a private AI gateway hosted in the European Union.",
+      "content": "Karlstad, Sweden–(Newsfile Corp. – December 6, 2026) – Opsio has expanded AI-assisted automation across its managed IT services, introducing structured operational workflows built for organizations across Sweden, the Nordic countries, and the Europea... [2686 chars]",
+      "url": "https://lfpress.com/press-releases/newsfile/opsio-expands-eu-hosted-ai-automation-across-its-managed-it-services/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-12-06T18:53:24Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "cc1c2c23e2447173b807ffa009018e70",
+      "title": "Opsio Expands EU-Hosted AI Automation Across Its Managed IT Services",
+      "description": "Opsio, a Swedish managed IT provider, is expanding AI-assisted operations across its managed cloud, DevOps, and security services using a private AI gateway hosted in the European Union.",
+      "content": "Karlstad, Sweden–(Newsfile Corp. – December 6, 2026) – Opsio has expanded AI-assisted automation across its managed IT services, introducing structured operational workflows built for organizations across Sweden, the Nordic countries, and the Europea... [2686 chars]",
+      "url": "https://www.thewhig.com/press-releases/newsfile/opsio-expands-eu-hosted-ai-automation-across-its-managed-it-services/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/09/315654.jpg?resize=1200,900",
+      "publishedAt": "2026-12-06T18:53:16Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

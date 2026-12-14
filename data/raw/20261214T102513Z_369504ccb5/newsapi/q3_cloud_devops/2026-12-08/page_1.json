@@ -1,0 +1,123 @@
+{
+  "status": "ok",
+  "totalResults": 9,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+      "description": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version r…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T22:43:00Z",
+      "content": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major ver… [+1174 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Suthan Phillips",
+      "title": "How Spokeo built real-time Apache Spark observability on Amazon EMR on EC2",
+      "description": "Learn how Spokeo rebuilt real-time Apache Spark observability on Amazon EMR on EC2 after Ganglia was removed from newer releases, using Apache Spark's GraphiteSink, Telegraf, a self-hosted Prometheus server, and Amazon Managed Grafana to persist and visualize…",
+      "url": "https://aws.amazon.com/blogs/big-data/how-spokeo-built-real-time-apache-spark-observability-on-amazon-emr-on-ec2/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/30/BDB-6240-featured-image.png",
+      "publishedAt": "2026-12-08T21:29:07Z",
+      "content": "Spokeo is a people search platform. It organizes more than 12 billion public records from thousands of data sources into reports on over 300 million people, covering contact information, social profi… [+16622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Research Special Operations",
+      "title": "Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)",
+      "description": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild.Microsoft patched 1323 CVEs in its December …",
+      "url": "https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/december-2026-patch-tuesday.png",
+      "publishedAt": "2026-12-08T19:03:40Z",
+      "content": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, withfourzero-days, including two that were exploite… [+18892 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Christopher Shum",
+      "title": "MongoDB Atlas Infinite Is Now Backed by a 99.995% Uptime SLA",
+      "description": "Two months ago, MongoDB launched Atlas Infinite in public preview. Demand has exceeded our expectations, and we have been impressed by what customers are already building on it.Today, we are making it easier to adopt Atlas Infinite. We are excited to announce…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-infinite-now-backed-by-99-point-995-percent-uptime-sla",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltcff78071075985b6/6b16b8e3b1e186ca24ec11d4/Atlas_Infinite_99_Uptime_SLA_Blog_Meta.png",
+      "publishedAt": "2026-12-08T15:00:00Z",
+      "content": "Two months ago, MongoDB launched \r\nAtlas Infinite in public preview. Demand has exceeded our expectations, and we have been impressed by what customers are already building on it.Today, we are making… [+5403 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Phpdeveloper.org"
+      },
+      "author": "byChris Cornutt",
+      "title": "Community News: Latest PECL Releases (12.08.2026)",
+      "description": "Latest PECL Releases:<ul><li>bsdiff 0.3.0\n- Relicense under BSD-3-Clause (the bundled bsdiff library stays BSD-2-Clause).\r\n\n<ul>\n<li>Support PHP 8.6.</li>\n<li>bsdiff_patch(): reject diff files that do not fit in memory (fixes a heap overflow on 32-bit platfor…",
+      "url": "http://www.phpdeveloper.org/news/27881",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T08:05:23Z",
+      "content": "redis 6.4.0RC3--- Sponsors ---\r\nA-VISION Advisering en Begeleiding B.V. - https://github.com/A-VISION-BV\r\nAvtandil Kikabidze - https://github.com/akalongman\r\nBoring Observability - https://github.com… [+5185 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "ShinyaKoyano",
+      "title": "Show HN: Dewil – Serverless Illustration SNS Built on Veilid and JPEG XL",
+      "description": "Article URL: https://github.com/moli-green/moli-sns\nComments URL: https://news.ycombinator.com/item?id=50804023\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/moli-green/moli-sns",
+      "urlToImage": "https://opengraph.githubassets.com/65359ef3105b411ed436c0f5bed242bd5eac47ca6857af4d6b7a452485ee790f/moli-green/moli-sns",
+      "publishedAt": "2026-12-08T03:51:19Z",
+      "content": "A decentralized peer-to-peer (P2P) illustration SNS built with Veilid (DHT &amp; Private Routes), JPEG XL (JXL) progressive image delivery, and Tauri v2 with no central user database or media server.… [+3335 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": null,
+      "title": "NAISS and Bull Select Red Hat as the Cloud-Native AI Foundation for Sweden AI Factory",
+      "description": "Red Hat, the world's leading provider of open source solutions, today announced that Red Hat OpenShift will serve as the cloud-native software foundation for the Sweden AI Factory (AIF), hosted and operated by the National Academic Infrastructure for Supercom…",
+      "url": "https://www.redhat.com/en/about/press-releases/naiss-and-bull-select-red-hat-cloud-native-ai-foundation-sweden-ai-factory",
+      "urlToImage": "https://www.redhat.com/profiles/rh/themes/redhatdotcom/img/logo-rh-og-image.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "STOCKHOLM - December 8, 2026\r\nRed Hat, the world's leading provider of open source solutions, today announced that Red Hat OpenShift will serve as the cloud-native software foundation for the Sweden … [+4118 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Suhas Kashyap, Jehlum Vitasta Pandit",
+      "title": "Full inference-stack observability now GA in Red Hat AI 3.6: monitor LLM inference, latency, and GPU utilization in production",
+      "description": "When something goes wrong with an AI inference workload, finding the cause is rarely straightforward. Platform teams end up manually hunting through disconnected logs, guessing at metrics, and piecing together a picture from multiple systems, often without th…",
+      "url": "https://www.redhat.com/en/blog/full-inference-stack-observability-now-ga-red-hat-ai-36-monitor-llm-inference-latency-and-gpu-utilization-production",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-AI-ML-pattern-pink.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "When something goes wrong with an AI inference workload, finding the cause is rarely straightforward. Platform teams end up manually hunting through disconnected logs, guessing at metrics, and piecin… [+4249 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Luca Ferrari, Luis Javier Arizmendi Alonso",
+      "title": "Moving data off the edge: What to send, how to send it, and what to be careful about",
+      "description": "We've spent a good amount of time working with customers on edge architectures, and we keep seeing the same pattern: Everyone plans the compute layer first (which node, which OS, which container runtime) but leaves the data movement as a secondary problem, wh…",
+      "url": "https://www.redhat.com/en/blog/moving-data-edge-what-send-how-send-it-and-what-be-careful-about",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-TME-pattern-B2.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "We've spent a good amount of time working with customers on edge architectures, and we keep seeing the same pattern: Everyone plans the compute layer first (which node, which OS, which container runt… [+24995 chars]"
+    }
+  ]
+}

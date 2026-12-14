@@ -1,0 +1,162 @@
+{
+  "status": "ok",
+  "totalResults": 12,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "Darival",
+      "title": "[GUI Plugin] Author Age",
+      "description": "*Author Age*\n\nReading a book at exactly the same age its author was when writing it creates a special connection: you share the same stage of life, the same concerns and the same view of the world from which the work was born. Author Age adds that age to your…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=c992e5f07e56813d504f7483524c0cdf&p=4628416#post4628416",
+      "urlToImage": null,
+      "publishedAt": "2026-12-12T21:16:11Z",
+      "content": "Author AgeReading a book at exactly the same age its author was when writing it creates a special connection: you share the same stage of life, the same concerns and the same view of the world from w… [+4581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Researchbuzz.me"
+      },
+      "author": "Tara Calishain",
+      "title": "Protect Sensitive Locations, New Zealand Businesses, University of Arkansas, More: Saturday Afternoon ResearchBuzz, December 12, 2026",
+      "description": "NEW RESOURCES Found on Bluesky: Protect Sensitive Locations. \"In January 2025, the administration rescinded longstanding guidance that limited immigration enforcement at or near schools, houses of worship, medical facilities, and other places people go for es…",
+      "url": "https://researchbuzz.me/2026/12/12/protect-sensitive-locations-new-zealand-businesses-university-of-arkansas-more-saturday-afternoon-researchbuzz-december-12-2026/",
+      "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+      "publishedAt": "2026-12-12T20:11:35Z",
+      "content": "NEW RESOURCES \r\nFound on Bluesky: Protect Sensitive Locations. “In January 2025, the administration rescinded longstanding guidance that limited immigration enforcement at or near schools, houses of … [+5271 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theinstant.cc"
+      },
+      "author": "Gshaheen",
+      "title": "Show HN: Endurance Fuel Database",
+      "description": "Filterable, sortable first-party endurance nutrition database comparing gels, drink mixes, chews, waffles, bars, and solids across calories, available carbs, glucose:fructose ratios, normalized sodium, caffeine, additional electrolytes/actives, unit cost, cos…",
+      "url": "https://theinstant.cc/fuel",
+      "urlToImage": "https://theinstant.cc/og/gel.png",
+      "publishedAt": "2026-12-12T18:44:54Z",
+      "content": "Where does the nutrition data in the Endurance Fuel Database come from?\r\nEvery product entry is collected directly from first-party brand websites and official Nutrition Facts panels, never from crow… [+1663 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gutenbergtimes.com"
+      },
+      "author": "Birgit Pauli-Haack",
+      "title": "Gutenberg Times: Release week: WordPress 7.2 “Vince”, WP-CLI 3.0, AI Experiments 1.6, Gutenberg 24.6 – Weekend Edition 381",
+      "description": "Howdy,\n\n\n\nAfter a virtual meetup with my team, my second week back had me diving head first into the WordPress community at WordCamp Athens. I met so many new people and caught up with friends I hadn’t seen in years. It was lovely. I tweeted a few pictures.\n\n…",
+      "url": "https://gutenbergtimes.com/release-week-7-2-wp-cli-3-0-gutenberg-24-6-weekend-edition-381/",
+      "urlToImage": "https://gutenbergtimes.com/wp-content/uploads/2026/12/Alps-in-December-by-Birgit-Pauli-Haack-web.jpg",
+      "publishedAt": "2026-12-12T16:21:22Z",
+      "content": "Howdy,\r\nAfter a virtual meetup with my team, my second week back had me diving head first into the WordPress community at WordCamp Athens. I met so many new people and caught up with friends I hadn’t… [+10070 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "Joel Loynds",
+      "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+      "description": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9 9950X3D2.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/qM75a6REUxCmkS35rmzitF-1200-80.jpg",
+      "publishedAt": "2026-12-12T15:40:00Z",
+      "content": "Intel's unreleased Core Ultra 9 4970K BFC, one of the company's answers to AMD's dominant Ryzen X3D CPUs, has surfaced in Geekbench 7 results. This Nova Lake chip is one of Intel's first to implement… [+4094 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Raw Story"
+      },
+      "author": "Bennito L. Kelty",
+      "title": "Trump loyalist arrested after secret FBI memo allegedly lands in the wrong inbox: report",
+      "description": "A State Department official who once bragged about how much he loves working on President Donald Trump's immigration crackdown is now facing federal charges.Joseph Rittenhouse, a political appointee who served as a special adviser in the State Department's Bu…",
+      "url": "https://www.rawstory.com/state-department-2678706860/",
+      "urlToImage": "https://www.rawstory.com/media-library/file-photo-the-seal-of-the-united-states-department-of-state-is-seen-in-washington-u-s-january-26-2017-reuters-joshua-robe.jpg?id=68918075&width=1200&height=1200&coordinates=816%2C0%2C817%2C0",
+      "publishedAt": "2026-12-12T14:50:06Z",
+      "content": "A State Department official who once bragged about how much he loves working on President Donald Trump's immigration crackdown is now facing federal charges.\r\nJoseph Rittenhouse, a political appointe… [+2244 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thegatewaypundit.com"
+      },
+      "author": "Jim Hᴏft",
+      "title": "FBI Arrests State Department Official Accused of Stealing Passport and Visa Records, Feeding Sensitive Information Into Grok AI — Classified FBI Documents Found in Personal Google Account",
+      "description": "A senior Trump political appointee at the State Department who publicly boasted about revoking visas has been arrested by the FBI and charged with misdemeanor theft of government property for allegedly pilfering records from the agency’s sensitive Consular Co…",
+      "url": "https://www.thegatewaypundit.com/2026/12/fbi-arrests-state-department-official-accused-stealing-passport/",
+      "urlToImage": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/blurred-frame-2026-12-12t030325.483-1200x630.jpg",
+      "publishedAt": "2026-12-12T14:00:35Z",
+      "content": "Joseph Joe Rittenhouse (Credit: @Overlord26/X)\r\nA senior Trump political appointee at the State Department who publicly boasted about revoking visas has been arrested by the FBI and charged with misd… [+4398 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Mark Zuckerberg and Jensen Huang Don’t Understand Complexity of AI: Anthropic CEO Dario Amodei Says ‘This",
+      "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command…",
+      "url": "https://biztoc.com/x/26e424f67ec2f50f",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-12T13:19:40Z",
+      "content": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block … [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "Smart AI Agents",
+      "description": "eBook Details: Paperback: 471 pages Published: December 11, 2026 Language: English ISBN-10: 1809316383 ISBN-13: 978-1809316387 eBook Description: Smart AI Agents: Build Self-Learning Agents That Reuse Reasoning and Reduce LLM Costs. Build cost-efficient, self…",
+      "url": "https://www.wowebook.org/smart-ai-agents/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/Smart-AI-Agents.webp",
+      "publishedAt": "2026-12-12T11:40:18Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 471 pages</li><li>Published: December 11, 2026</li><li>Language: English</li><li>ISBN-10: 1809316383</li><li>ISBN-13: 978-1809316387</li></ul>eBook Description:\r\nSm… [+287 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dri.es"
+      },
+      "author": null,
+      "title": "Drupal 12 released",
+      "description": "Yesterday, we released Drupal 12!\nDrupal 12 delivers our biggest performance gains in a decade. When the cache is empty, Drupal 12 can serve a page with fewer than half the database queries Drupal 11.0 needed.\nOur password protections have to keep up as attac…",
+      "url": "https://dri.es/drupal-12-released",
+      "urlToImage": "https://dri.es/themes/custom/dries/img/site-card.png",
+      "publishedAt": "2026-12-12T10:07:45Z",
+      "content": "Drupal 12 is out with its biggest performance gains in a decade, Argon2id password hashing, Drush commands in core, and Symfony 8.2 support.Yesterday, we released Drupal 12!\r\nDrupal 12 delivers our b… [+1553 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New York Post"
+      },
+      "author": "Victor Nava",
+      "title": "Ex-State Dept. official charged with stealing from government’s visa and passport database",
+      "description": "Rittenhouse, a former actor, is no longer employed at the State Department.",
+      "url": "https://nypost.com/2026/12/11/us-news/ex-state-dept-official-charged-with-stealing-from-governments-visa-and-passport-database/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151870931.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-12T04:06:46Z",
+      "content": "A State Department official was arrested by the FBI Wednesday and accused of stealing material from a government visa and passport database. \r\nJoe Rittenhouse, who worked as a senior adviser at the B… [+2379 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mercola.com"
+      },
+      "author": "Dr Joseph Mercola",
+      "title": "Low Magnesium Linked to Psoriasis and Eczema in New Research",
+      "description": "Your skin rebuilds itself constantly. Cells at the base of the outer layer divide, move up, flatten, and form a waterproof shield, while cells deeper down lay down collagen and coordinate repair after every scrape. Each of those steps depends on enzymes, and …",
+      "url": "https://articles.mercola.com/sites/articles/archive/2026/12/12/low-magnesium-linked-psoriasis-eczema.aspx",
+      "urlToImage": "https://media.mercola.com/ImageServer/Public/2026/December/FB/low-magnesium-linked-psoriasis-eczema-fb.jpg",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "content": "Your skin rebuilds itself constantly. Cells at the base of the outer layer divide, move up, flatten, and form a waterproof shield, while cells deeper down lay down collagen and coordinate repair afte… [+10419 chars]"
+    }
+  ]
+}

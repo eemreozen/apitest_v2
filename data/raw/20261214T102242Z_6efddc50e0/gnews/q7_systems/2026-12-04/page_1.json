@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 23,
+  "articles": [
+    {
+      "id": "e4db61b86cf02ee709da2ad74ce3b792",
+      "title": "Delivery robots are learning sidewalk manners",
+      "description": "Serve Robotics' new Shared-Space Foundation Model teaches delivery robots sidewalk etiquette, with the company reporting robots moving nearly 20% faster in crowded areas.",
+      "content": "Have you ever been walking toward someone on a sidewalk and found yourself doing that awkward little dance where you both move in the same direction? Eventually, one of you stops and lets the other person pass. Now, think about how a delivery robot w... [8622 chars]",
+      "url": "https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/serve-robotics-sidewalk-delivery-robot-people-1.jpg",
+      "publishedAt": "2026-12-04T21:30:38Z",
+      "lang": "en",
+      "source": {
+        "id": "8da923084554b2821233d6c5c5f02c97",
+        "name": "Fox News",
+        "url": "https://www.foxnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "fd13ea4daa07f36621f0c06c99f0ae4f",
+      "title": "powered robotics factory in Huntsville, with two more to follow",
+      "description": "CEO Ed Mehr told Breaking Defense that the forthcoming Alabama facility will initially focus on producing components for the JASSM cruise missile, and that other defense platforms could follow.",
+      "content": "WASHINGTON — Manufacturing startup Machina is planning a series of new factories at home and abroad, with defense serving as a key initial focus of the AI robotics firm, its top executive told Breaking Defense.\n“This is going to be the largest produc... [3673 chars]",
+      "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Machina-Labs-RoboCraftsman-Platform_20251-e1796410375516.jpeg",
+      "publishedAt": "2026-12-04T20:37:00Z",
+      "lang": "en",
+      "source": {
+        "id": "391302f06b19835f4e0d9f8b4aa57091",
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b052935844e736c4d305a5acc9dee3b8",
+      "title": "FOFO Enters Embodied AI and Robotics Market with Up to US$3.0 Million Robot Training Data Agreement",
+      "description": "US$1.0millionfirmfirstorder;globalembodiedAImarketprojectedtoreachUS$23billionby 2030",
+      "content": "US$1.0millionfirmfirstorder;globalembodiedAImarketprojectedtoreachUS$23billionby 2030\nHighlights\nUptoUS$3.0MillionAgreement: HF Helios AI Pte Limited (\"HF Helios\"), FOFO's wholly owned Singapore subsidiary, has signed a binding Embodied AI Data Purch... [8167 chars]",
+      "url": "https://www.manilatimes.net/2026/12/05/tmt-newswire/pr-newswire/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us30-million-robot-training-data-agreement/2484042",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-04T20:32:19Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "0380c8bcce8a307182ddfebdf5149ed8",
+      "title": "'My Heart Is Full Of Pride': Madhuri Dixit Nene's Son's Startup Bags Investment From Y Combinator",
+      "description": "Ryan Nene's Interlatent is building Ivy, a platform that helps AI agents analyse video for robotics, sports analytics and livestream clipping.",
+      "content": "Madhuri Dixit has congratulated her son Ryan after his AI startup, Interlatent, was selected for backing by Y Combinator. The 21-year-old is the company's co-founder and chief technology officer (CTO). Interlatent is developing technology to help AI ... [2495 chars]",
+      "url": "https://www.ndtvprofit.com/technology/my-heart-is-full-of-pride-madhuri-dixit-nenes-sons-startup-bags-investment-from-y-combinator-12419077",
+      "image": "https://c.ndtvimg.com/2026-12/ef6pokd5s_madhuri-dixit_625x300_04_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-04T17:21:14Z",
+      "lang": "en",
+      "source": {
+        "id": "73aabc646bff1356a46223f250cc6b52",
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "89c3d372d9bc9669975ab685f507092a",
+      "title": "Turkey pledges $30 billion for AI, tech by 2030: What to know",
+      "description": "Turkey’s industry minister named data centers and industrial robotics among the priorities in Ankara’s push to attract high-tech investment.",
+      "content": "ANKARA — Turkey plans to offer more than $30 billion in incentives by 2030 for high-tech investments in priority areas including semiconductors, batteries and artificial intelligence, Industry and Technology Minister Mehmet Fatih Kacir said Friday as... [756 chars]",
+      "url": "https://www.al-monitor.com/index%2ephp/originals/2026/12/turkey-pledges-30-billion-ai-tech-2030-what-know",
+      "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/GettyImages-679721416.jpg?h=c5d87c4f&itok=aLD0R70d",
+      "publishedAt": "2026-12-04T17:16:20Z",
+      "lang": "en",
+      "source": {
+        "id": "df3038aaa802741cdad6eb4698aa1552",
+        "name": "Al-Monitor",
+        "url": "https://www.al-monitor.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "76a2730a2defb9cc3daa817fc47407c9",
+      "title": "Turkey pledges $30 billion for AI, tech by 2030: What to know",
+      "description": "Turkey’s industry minister named data centers and industrial robotics among the priorities in Ankara’s push to attract high-tech investment.",
+      "content": "ANKARA — Turkey plans to offer more than $30 billion in incentives by 2030 for high-tech investments in priority areas including semiconductors, batteries and artificial intelligence, Industry and Technology Minister Mehmet Fatih Kacir said Friday as... [756 chars]",
+      "url": "https://www.al-monitor.com/index%2Ephp/originals/2026/12/turkey-pledges-30-billion-ai-tech-2030-what-know",
+      "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/GettyImages-679721416.jpg?h=c5d87c4f&itok=aLD0R70d",
+      "publishedAt": "2026-12-04T17:16:20Z",
+      "lang": "en",
+      "source": {
+        "id": "df3038aaa802741cdad6eb4698aa1552",
+        "name": "Al-Monitor",
+        "url": "https://www.al-monitor.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3baecf3f048c991734802d2db120bed2",
+      "title": "Turkey pledges $30 billion for AI, tech by 2030: What to know",
+      "description": "Turkey’s industry minister named data centers and industrial robotics among the priorities in Ankara’s push to attract high-tech investment.",
+      "content": "ANKARA — Turkey plans to offer more than $30 billion in incentives by 2030 for high-tech investments in priority areas including semiconductors, batteries and artificial intelligence, Industry and Technology Minister Mehmet Fatih Kacir said Friday as... [756 chars]",
+      "url": "https://www.al-monitor.com/originals/2026/12/turkey-pledges-30-billion-ai-tech-2030-what-know",
+      "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/GettyImages-679721416.jpg?h=c5d87c4f&itok=aLD0R70d",
+      "publishedAt": "2026-12-04T17:16:20Z",
+      "lang": "en",
+      "source": {
+        "id": "df3038aaa802741cdad6eb4698aa1552",
+        "name": "Al-Monitor",
+        "url": "https://www.al-monitor.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "78cabd0af5c4e1c93bc570e8f0458cc3",
+      "title": "China’s new robotics export controls will harm US innovation, analysts warn",
+      "description": "Western technology firms are still heavily reliant on Chinese robotics hardware and software, analysts say",
+      "content": "Beijing’s sweeping new export controls on high-performance robotics are set to deal a blow to Western innovation, hampering research and development across a sector still heavily reliant on Chinese hardware and software, analysts say.\nThe restriction... [4353 chars]",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/04/4243489.jpg",
+      "publishedAt": "2026-12-04T13:57:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1e30d944d63d9090db5a2c2e28a8772f",
+        "name": "The Star",
+        "url": "https://www.thestar.com.my",
+        "country": "my"
+      }
+    },
+    {
+      "id": "e55c29f6697a5da24d9fd308d46efe14",
+      "title": "Aspire For Her Partners With TwinCafe To Provide AI-Powered Career Mentorship To Over One Million Women Across India",
+      "description": "Aspire For Her has signed an MoU with AI-powered digital twin platform TwinCafe to expand access to career mentorship for women across India. The partnership aims to reach over 10 lakh women, particularly in smaller towns and underserved communities. The initiative will offer guidance on career development, interview preparation and entrepreneurship, the partnering organisations said.",
+      "content": "Mumbai: Aspire For Her, a platform promoting women's participation in the workforce, has signed a memorandum of understanding (MoU) with TwinCafe, an AI-powered digital twin platform developed by Viven AI, to expand access to mentorship and career gu... [2355 chars]",
+      "url": "https://www.freepressjournal.in/mumbai/aspire-for-her-partners-with-twincafe-to-provide-ai-powered-career-mentorship-to-over-one-million-women-across-india",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-04/zsz82dd5/IMG-20261204-WA0080.jpg",
+      "publishedAt": "2026-12-04T12:37:42Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "960592dc2c2a2050e91c57c431cd51d2",
+      "title": "Beyond Smartphones & Appliances! Samsung & LG Eye Humanoid Robot Debuts At CES 2027",
+      "description": "Samsung and LG are expected to showcase advanced robotics technologies at CES 2027 in Las Vegas. Samsung is developing two humanoid robots focused on industrial tasks and object manipulation, while LG is expected to present an upgraded CLOiD home robot. Both companies are accelerating research and development in physical AI.",
+      "content": "Seoul, Dec 4: Two South Korean tech giants — Samsung Electronics and LG Electronics — are expected to unveil their humanoid robots at next year's CES technology trade show, but with different areas of focus, industry officials said on Friday.\nThe two... [2286 chars]",
+      "url": "https://www.freepressjournal.in/tech/beyond-smartphones-appliances-samsung-lg-eye-humanoid-robot-debuts-at-ces-2027",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-04/ua38tadu/HYfteCjb0AAWMHm.jpeg",
+      "publishedAt": "2026-12-04T11:29:33Z",
+      "lang": "en",
+      "source": {
+        "id": "7eeaf9a839918543cc708f2d331c3be4",
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in",
+        "country": "in"
+      }
+    }
+  ]
+}

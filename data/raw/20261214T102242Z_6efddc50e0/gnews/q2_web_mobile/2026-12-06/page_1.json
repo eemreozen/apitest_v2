@@ -1,0 +1,26 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 1,
+  "articles": [
+    {
+      "id": "47ca518e670c5844641c02d3c1498030",
+      "title": "Horoscope Today, 7th December 2026: Libra, Scorpio and Sagittarius Focus on Financial Security, Personal Leadership and Quiet Reflection",
+      "description": "Monday's planetary alignment spotlights resource consolidation, radiant personal leadership, and quiet behind-the-scenes reflection as the Moon transits through Scorpio. Supported by direct Mercury and Venus alongside Jupiter in Leo and Saturn in Pisces, each sign experiences a clear, purposeful flow. Libra focuses on accumulated wealth, portfolio reviews, and grounded workplace speech; Scorpio steps into peak personal magnetism, intuitive authority, and decisive leadership; and Sagittarius pivots inward for quiet solo research, backend closure, and restorative rest.",
+      "content": "Synopsis\nMonday's planetary alignment spotlights resource consolidation, radiant personal leadership, and quiet behind-the-scenes reflection as the Moon transits through Scorpio. Supported by direct Mercury and Venus alongside Jupiter in Leo and Satu... [376 chars]",
+      "url": "https://economictimes.indiatimes.com/astrology/horoscope/horoscope-today-7th-december-2026-libra-scorpio-and-sagittarius-focus-on-financial-security-personal-leadership-and-quiet-reflection/articleshow/136483276.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-137262,resizemode-75,msid-136483276/astrology/horoscope/horoscope-today-7th-december-2026-libra-scorpio-and-sagittarius-focus-on-financial-security-personal-leadership-and-quiet-reflection.jpg",
+      "publishedAt": "2026-12-06T14:35:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

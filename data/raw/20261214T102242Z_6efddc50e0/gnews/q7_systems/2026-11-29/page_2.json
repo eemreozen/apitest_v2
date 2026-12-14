@@ -1,0 +1,106 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 16,
+  "articles": [
+    {
+      "id": "85da1a5dd5331637e7fddf3c361f0027",
+      "title": "CZ-backed YZi Labs invests over $900M as crypto portfolio posts 3.33x return",
+      "description": "YZi Labs deploys over $900 million across 134 investments in two years as its crypto portfolio records a 3.33x book return and robotics leads funding.",
+      "content": "YZi Labs, the investment firm formerly known as Binance Labs, has deployed more than $900 million across 134 investments between 2025 and 2026, with its cryptocurrency and blockchain portfolio recording a book return of 3.33 times invested capital.\nS... [5307 chars]",
+      "url": "https://crypto.news/yzi-labs-900-million-investments-crypto-returns/",
+      "image": "https://media.crypto.news/2024/12/crypto-news-Changpeng-CZ-Zhao-option05.webp",
+      "publishedAt": "2026-11-29T10:52:51Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "d8b6731693be684f1c42fcb62b696d7f",
+      "title": "Samsung Electronics to unveil humanoid robot prototype at CES 2027",
+      "description": "Samsung plans to unveil its humanoid robot prototype at CES 2027 in Las Vegas, as the company steps up its push into robotics and AI-driven manufacturing.",
+      "content": "Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers.\nT... [2151 chars]",
+      "url": "https://www.cnbctv18.com/technology/samsung-electronics-humanoid-robot-prototype-unveil-at-ces-2027-20043778.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/11/samsung-electronics-2026-11-e778d6795dda44c5d4b0631b48f16979.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-11-29T10:02:51Z",
+      "lang": "en",
+      "source": {
+        "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "486a73253da5d4740ac716ea0475aa47",
+      "title": "Bournemouth & Poole College secured £2 million for centre",
+      "description": "Bournemouth & Poole College secures nearly £2m from the Office for Students for a Poole centre teaching autonomous systems, robotics and AI engineering.",
+      "content": "Bournemouth & Poole College received the investment from the Office for Students to establish a Centre for Autonomous Marine and Advanced Autonomous Systems.\nThe centre will equip higher-level engineering students with access to advanced technologies... [1083 chars]",
+      "url": "https://www.bournemouthecho.co.uk/news/26769630.bournemouth-poole-college-secured-2-million-centre/",
+      "image": "https://www.bournemouthecho.co.uk/resources/images/21773415.jpg?type=og-image&xType=0&yType=144",
+      "publishedAt": "2026-11-29T05:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "ede8a6e3a0db780828c29284735fe691",
+        "name": "Daily Echo",
+        "url": "https://www.bournemouthecho.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "a5761c161d88a9eb515e57c18d9a00b2",
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "description": "Samsung Electronics previews its first humanoid robot, plans January reveal and CES 2025 showcase, advancing RX unit and factory-to-consumer robotics ambition.",
+      "content": "Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil ​the model to the public in January, a person familiar with the ‌matter said, as the maker of memory chips and smartphones ​seeks new growth drivers... [2213 chars]",
+      "url": "https://www.thehindubusinessline.com/info-tech/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/article71756881.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/mcnxe7/article71756890.ece/alternates/LANDSCAPE_1200/2026-11-13T001004Z_2142204425_RC2LEGAHL4NY_RTRMADP_3_MODINE-M-A-SAMSUNG.JPG",
+      "publishedAt": "2026-11-29T03:57:55Z",
+      "lang": "en",
+      "source": {
+        "id": "680f00482cbf9f314921fefd917871d9",
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "5c0c09f197352083ade4830338202b5c",
+      "title": "How physical AI gave machines eyes, touch, and common sense in 2026",
+      "description": "Discover the breakthroughs powering physical AI in 2026, including NVIDIA Alpamayo, the Waymo World Model, and embodied robotics.",
+      "content": "For the past several years, artificial intelligence lived primarily inside chat windows and data centers, generating text, code, and images without ever touching a physical object. In 2026, that boundary has decisively broken down. Physical AI, intel... [4822 chars]",
+      "url": "https://interestingengineering.com/ai-robotics/physical-ai-gave-machines-eyes-touch",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-FPhysical-AI.jpg",
+      "publishedAt": "2026-11-29T03:12:14Z",
+      "lang": "en",
+      "source": {
+        "id": "1a6c3258d04827f52d40713ad8166b1b",
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "3ee8d2badff9e04a0ea694c57f5aa358",
+      "title": "Beyond IT and AI: The skills India needs for 50 lakh manufacturing jobs",
+      "description": "India's capital goods and strategic manufacturing sectors could create 50 lakh jobs over five years. Employers will increasingly seek practical expertise in automation, robotics and precision engineering.",
+      "content": "India's capital goods and strategic manufacturing sectors could generate 50 lakh job opportunities over the next five years, creating demand for skilled workers and specialised engineering professionals across industries such as defence manufacturing... [5600 chars]",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/50-lakh-manufacturing-jobs-5-years-skills-indian-employers-will-need-educ-3048992-2026-11-29",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/indias-manufacturing-sector-could-create-50-lakh-jobs-what-skills-will-companies-look-for-283820172-16x9_0.jpg?VersionId=AHfLpTlcN41En99345ZKlt1PYAuGaXMi",
+      "publishedAt": "2026-11-29T02:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    }
+  ]
+}

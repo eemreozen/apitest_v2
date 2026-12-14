@@ -1,0 +1,149 @@
+{
+  "q1_development": {
+    "id": "e6b0dac8413edc46491018de2c985e88772cee97677d6ab8f2efac65807682ae",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59.999Z",
+      "page": 1,
+      "lang": "en",
+      "max": 1,
+      "in": "title,description",
+      "nullable": "description,content,image",
+      "sortby": "publishedAt",
+      "q": "\"open source\" OR \"open-source\" OR \"developer tools\" OR SDK OR \"programming language\" OR compiler OR debugger OR toolchain OR \"package manager\" OR \"code editor\" OR \"software library\" OR \"unit testing\""
+    },
+    "checked_at": "2026-12-14T10:16:57.456232+00:00",
+    "matches": 146,
+    "period_pages": 15,
+    "daily_full_min": 15,
+    "daily_full_max": 28,
+    "random_min": 14,
+    "random_max": 27
+  },
+  "q2_web_mobile": {
+    "id": "861801ef781f6ac6767466a65cc13d796f4b36be84f3bb489f926a54fab7248e",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59.999Z",
+      "page": 1,
+      "lang": "en",
+      "max": 1,
+      "in": "title,description",
+      "nullable": "description,content,image",
+      "sortby": "publishedAt",
+      "q": "\"web development\" OR frontend OR backend OR \"web framework\" OR \"mobile development\" OR \"app development\" OR \"web components\" OR API OR APIs OR \"web server\" OR \"UI library\" OR microservices"
+    },
+    "checked_at": "2026-12-14T10:16:59.066954+00:00",
+    "matches": 160,
+    "period_pages": 16,
+    "daily_full_min": 16,
+    "daily_full_max": 29,
+    "random_min": 14,
+    "random_max": 28
+  },
+  "q3_cloud_devops": {
+    "id": "abbeebf58ef22f57df0c00f4aee37fbf2c68d0b46b008ff7f48a8d4b14841da8",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59.999Z",
+      "page": 1,
+      "lang": "en",
+      "max": 1,
+      "in": "title,description",
+      "nullable": "description,content,image",
+      "sortby": "publishedAt",
+      "q": "DevOps OR \"CI/CD\" OR serverless OR \"container orchestration\" OR \"infrastructure as code\" OR observability OR \"distributed tracing\" OR \"service mesh\" OR \"cloud native\" OR \"edge computing\" OR GitOps"
+    },
+    "checked_at": "2026-12-14T10:17:00.771961+00:00",
+    "matches": 30,
+    "period_pages": 3,
+    "daily_full_min": 14,
+    "daily_full_max": 16,
+    "random_min": 14,
+    "random_max": 16
+  },
+  "q4_data": {
+    "id": "566b759818e699f4948e6276f46a20bbd214109b8faa0c4e9ad0f3c94a927b3c",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59.999Z",
+      "page": 1,
+      "lang": "en",
+      "max": 1,
+      "in": "title,description",
+      "nullable": "description,content,image",
+      "sortby": "publishedAt",
+      "q": "database OR databases OR SQL OR NoSQL OR \"query engine\" OR \"data pipeline\" OR \"stream processing\" OR \"data warehouse\" OR \"data lake\" OR \"vector search\" OR \"data engineering\" OR \"data processing\""
+    },
+    "checked_at": "2026-12-14T10:17:02.451560+00:00",
+    "matches": 206,
+    "period_pages": 21,
+    "daily_full_min": 21,
+    "daily_full_max": 34,
+    "random_min": 14,
+    "random_max": 28
+  },
+  "q5_ai_ml": {
+    "id": "b16f9f92a8dead029bc13d41f683799bc968a47f6490eea111976eba0f6bfbc9",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59.999Z",
+      "page": 1,
+      "lang": "en",
+      "max": 1,
+      "in": "title,description",
+      "nullable": "description,content,image",
+      "sortby": "publishedAt",
+      "q": "\"machine learning\" OR LLM OR LLMs OR \"AI agents\" OR \"AI agent\" OR inference OR \"fine-tuning\" OR embeddings OR \"deep learning\" OR MLOps OR \"generative AI\" OR \"neural network\" OR \"computer vision\""
+    },
+    "checked_at": "2026-12-14T10:17:04.157191+00:00",
+    "matches": 1199,
+    "period_pages": 120,
+    "daily_full_min": 120,
+    "daily_full_max": 133,
+    "random_min": 14,
+    "random_max": 28
+  },
+  "q6_security": {
+    "id": "aabd51c3818515f2bbd367de6d09b16d6a20faed66566b422b3eb8fdb63f3018",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59.999Z",
+      "page": 1,
+      "lang": "en",
+      "max": 1,
+      "in": "title,description",
+      "nullable": "description,content,image",
+      "sortby": "publishedAt",
+      "q": "\"application security\" OR \"secure coding\" OR \"memory safety\" OR cryptography OR \"API security\" OR passkeys OR OAuth OR \"zero trust\" OR \"static analysis\" OR \"software supply chain\" OR \"code signing\""
+    },
+    "checked_at": "2026-12-14T10:17:05.783392+00:00",
+    "matches": 583,
+    "period_pages": 59,
+    "daily_full_min": 59,
+    "daily_full_max": 72,
+    "random_min": 14,
+    "random_max": 28
+  },
+  "q7_systems": {
+    "id": "b1a000f903c34af50d1f9f4837b783a8f24b5d8490bf48aaed200fdd47bfd66a",
+    "params": {
+      "from": "2026-11-29T00:00:00Z",
+      "to": "2026-12-12T23:59:59.999Z",
+      "page": 1,
+      "lang": "en",
+      "max": 1,
+      "in": "title,description",
+      "nullable": "description,content,image",
+      "sortby": "publishedAt",
+      "q": "\"embedded systems\" OR microcontroller OR firmware OR \"operating system\" OR kernel OR \"device driver\" OR RTOS OR \"GPU programming\" OR \"parallel computing\" OR robotics OR \"digital twin\""
+    },
+    "checked_at": "2026-12-14T10:17:07.406629+00:00",
+    "matches": 443,
+    "period_pages": 45,
+    "daily_full_min": 45,
+    "daily_full_max": 58,
+    "random_min": 14,
+    "random_max": 28
+  }
+}

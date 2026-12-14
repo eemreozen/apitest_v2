@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "totalResults": 10,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Kaleigh Bisconti",
+      "title": "Inside the Cisco Store: Real-world tech in action",
+      "description": "Learn how the Cisco Store achieves zero downtime and cuts energy usage by 66% using edge AI, unified observability, and intelligent networking. Discover a blueprint for scaling resilient, automated retail operations.",
+      "url": "https://blogs.cisco.com/cisco-on-cisco/inside-the-cisco-store-real-world-tech-in-action",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/Screenshot-2026-12-09-at-2.43.39-PM.png",
+      "publishedAt": "2026-12-10T23:00:23Z",
+      "content": "See how the Cisco Store uses edge AI, intelligent networking, and unified observability to keep transactions moving, cut energy waste, and automate operations across permanent and pop-up locations. \r… [+5783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ty Borrell",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "description": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock Ag…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-21997-featured-image.png",
+      "publishedAt": "2026-12-10T22:29:27Z",
+      "content": "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles… [+20846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Heroku.com"
+      },
+      "author": "Benjamin Pitts",
+      "title": "Full-Stack Monitoring for Heroku and Beyond Using the Hosted Graphite Add-On",
+      "description": "Heroku Partner Guest Post from Hosted Graphite Heroku provides developers with a quick way to get their code into production, and once an application is live, teams can build on that foundation with deeper system-wide observability. A production application c…",
+      "url": "https://www.heroku.com/blog/full-stack-monitoring-using-the-hosted-graphite-add-on/",
+      "urlToImage": "https://www.heroku.com/wp-content/uploads/2026/12/HG1-WebDynos.png",
+      "publishedAt": "2026-12-10T20:02:33Z",
+      "content": "Heroku provides developers with a quick way to get their code into production, and once an application is live, teams can build on that foundation with deeper system-wide observability.\r\nA production… [+8746 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Grafana.com"
+      },
+      "author": null,
+      "title": "Grafana introduces open-weight models for Observability",
+      "description": "Grafana O11y-1 Flash runs on your own infrastructure, allowing teams to own the AI behind their observability. Grafana Gavel-1 tells them whether their AI agents did what users asked.",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "urlToImage": "https://a-us.storyblok.com/f/1022730/1200x630/62a8514d48/default-og.png/m/1200x630/filters:format(jpeg):quality(80)/",
+      "publishedAt": "2026-12-10T19:37:37Z",
+      "content": "SAN FRANCISCO December 10, 2026 Grafana Labs, the company behind the open agentic observability cloud, today introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built … [+7463 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Sudipta Sarkar",
+      "title": "A decade of Amazon Redshift at Flutter UKI",
+      "description": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against replayed production workloads and …",
+      "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/03/BDB-6330-featured-image.png",
+      "publishedAt": "2026-12-10T16:53:43Z",
+      "content": "This post is co-written with Sudipta Sarkar, Camelia Santoma, and Adrian Suciu from Flutter UKI.\r\nFlutter UKI is part of Flutter Entertainment, the worlds #1 online sports betting and gaming operator… [+28202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) OnLogic Launches Karbon K420 Series Fanless Industrial Edge Computers",
+      "description": "Global edge computing specialist, OnLogic (www.onlogic.com), has introduced the Karbon 420 Series, a new family of rugged, fanless computers engineered for localized data logging, machine control, and edge automation. The systems are designed for deployments …",
+      "url": "https://www.techpowerup.com/355678/onlogic-launches-karbon-k420-series-fanless-industrial-edge-computers",
+      "urlToImage": "https://www.techpowerup.com/img/CS9JFPX4nEzGKICS.jpg",
+      "publishedAt": "2026-12-10T13:49:31Z",
+      "content": "Global edge computing specialist, OnLogic (www.onlogic.com), has introduced the Karbon 420 Series, a new family of rugged, fanless computers engineered for localized data logging, machine control, an… [+3954 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+      "description": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable r…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "content": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your A… [+959 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "Trustworthy AI",
+      "description": "eBook Details: Paperback: 170 pages Published: November 27, 2026 Language: English ISBN-10: 1809204291 ISBN-13: 978-1809204295 eBook Description: Trustworthy AI: Red Teaming, Runtime Assurance, and the Architecture of Secure Intelligence. Move beyond AI align…",
+      "url": "https://www.wowebook.org/trustworthy-ai/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/Trustworthy-AI.webp",
+      "publishedAt": "2026-12-10T07:26:16Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 170 pages</li><li>Published: November 27, 2026</li><li>Language: English</li><li>ISBN-10: 1809204291</li><li>ISBN-13: 978-1809204295</li></ul>eBook Description:\r\nTr… [+289 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Zehua Li, S. Hessam M. Mehr",
+      "title": "Accelerated investigation of complex reaction cascades via programmable aerosol chemistry coupled to online mass spectrometry",
+      "description": "The study of molecular self-assembly is complicated by the inability to interrogate intermediates in their native state, poor observability due to insoluble products, and reaction conditions incompatible with real-time monitoring. Here the authors present a p…",
+      "url": "https://www.nature.com/articles/s41467-026-80262-9.pdf",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reprod… [+848 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Elastic.co"
+      },
+      "author": "Lucy Wang, Alex Chalkias",
+      "title": "Google Cloud Private Service Connect for Elastic Cloud Serverless is now generally available",
+      "description": "Elastic Cloud Serverless now supports Google Cloud Private Service Connect (PSC), generally available as of December 2026. You can connect your Google Cloud VPCs directly to your Serverless projects over Private Service Connect.",
+      "url": "https://www.elastic.co/blog/google-cloud-private-service-connect-elastic-cloud-serverless",
+      "urlToImage": "https://images.contentstack.io/v3/assets/bltefdd0b53724fa2ce/bltab5503dfd9f0f4a2/6b16f9119f21550ab5e8b91d/image1.jpg",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "Elastic Cloud Serverless now supports Google Cloud Private Service Connect (PSC), generally available as of December 10, 2026. You can connect your Google Cloud VPCs directly to your Serverless proje… [+6951 chars]"
+    }
+  ]
+}

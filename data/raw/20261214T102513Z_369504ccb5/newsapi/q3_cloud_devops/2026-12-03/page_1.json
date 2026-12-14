@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "totalResults": 6,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Forrester.com"
+      },
+      "author": "Charles Betz",
+      "title": "Agentic AI Needs An Operating Model, Not Another Stack Diagram",
+      "description": "The agentic AI architecture diagrams are multiplying. There are approximately a million of them by now. Most are useful. They map the models, retrieval-augmented generation, memory, context, model gateways, tool calling, orchestration, observability, and othe…",
+      "url": "https://www.forrester.com/blogs/agentic-ai-needs-an-operating-model-not-another-stack-diagram/",
+      "urlToImage": "https://go.forrester.com/wp-content/uploads/2026/12/AI-Management-And-Control-Concerns-Over-IT-Management-Domains-Download-Figure.png",
+      "publishedAt": "2026-12-03T21:30:59Z",
+      "content": "The agentic AI architecture diagrams are multiplying. There are approximately a million of them by now.\r\nMost are useful. They map the models, retrieval-augmented generation, memory, context, model g… [+4664 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "vsunderland",
+      "title": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have",
+      "description": "Hi, I'm Victor one of the co-founders of Contrast.Our team built Lakeserve and open-source analytical database for open table foramts because we kept seeing that realtime (sub-second) analytics options required moving a secondary copy of the data custom forma…",
+      "url": "https://github.com/contrastdata/lakeserve",
+      "urlToImage": "https://opengraph.githubassets.com/94a7dc7c66adb9b636caad1ab76e2e03557897b6b5439a03bd58bd4c72d7c89c/contrastdata/lakeserve",
+      "publishedAt": "2026-12-03T19:32:49Z",
+      "content": "Realtime analytics on Apache Iceberg, compatible with Apache Spark Connect. Written in Rust.\r\nStatus: preview. See status.\r\nBenchmarks ·\r\n Quickstart ·\r\n Documentation ·\r\n Deploying ·\r\n Continuous in… [+5103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Alpine Linux 3.25 Modernizes Its Lightweight Foundation With Kernel 7.3 and PostgreSQL 19",
+      "description": "by George Whittaker\r\n\n \n Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Released on December 3, 2026, the first v…",
+      "url": "https://www.linuxjournal.com/content/alpine-linux-325-modernizes-its-lightweight-foundation-kernel-73-and-postgresql-19",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Releas… [+50645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Atlassian.com"
+      },
+      "author": "Angela Leaf",
+      "title": "Atlassian named a Leader in the 2026 Forrester Wave™ for DevOps Platforms",
+      "description": "Since Forrester last evaluated DevOps Platforms in June 2025, AI coding agents have gone mainstream, and writing code has gone from a bottleneck to an open floodgate. Yes, AI is making developers faster, but it’s not necessarily making their work easier. Atla…",
+      "url": "https://www.atlassian.com/blog/company-news/forrester-devops-wave-2026",
+      "urlToImage": "https://atlassianblog.wpengine.com/wp-content/uploads/2026/12/forrester-blog-header.jpeg",
+      "publishedAt": "2026-12-03T14:48:31Z",
+      "content": "Since Forrester last evaluated DevOps Platforms in June 2025, AI coding agents have gone mainstream, and writing code has gone from a bottleneck to an open floodgate.\r\nYes, AI is making developers fa… [+4894 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": null,
+      "title": "(g+) Tool-Migration in der Realität: Von Azure Devops zu Github Enterprise - wenn der Umzug zum ...",
+      "description": "Repositories sind in Stunden zu Github Enterprise umgezogen. Pipelines, Berechtigungen und Benutzerkonten beschäftigen die Teams aber noch monatelang. Ein Erfahrungsbericht von Rene Koch (Softwareentwicklung, Server)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Ftool-migration-in-der-realitaet-von-azure-devops-zu-github-enterprise-wenn-der-umzug-zum-umbau-wird-2612-215960.html&referer=https%3A%2F%2Ft.co%2Ff410f6a0ba",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T12:30:01Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
+      "description": "DevAI has announced Blast Radius, which shows IT teams which business applications and hardware a patch or migration will affect before they run it. Recent major outages have exposed the complexity of seemingly simple upgrades or migrations. Blast Radius trac…",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-03T08:14:17Z",
+      "content": "DevAI has announced Blast Radius, which shows IT teams which business applications and hardware a patch or migration will affect before they run it. Recent major outages have exposed the complexity o… [+2807 chars]"
+    }
+  ]
+}

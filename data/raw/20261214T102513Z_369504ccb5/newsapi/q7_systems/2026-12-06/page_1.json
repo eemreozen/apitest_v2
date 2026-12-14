@@ -1,0 +1,448 @@
+{
+  "status": "ok",
+  "totalResults": 34,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "The Punch"
+      },
+      "author": "Justice Okamgba",
+      "title": "GITEX: Investors, startups eye opportunities in robotics industry",
+      "description": "Investors, technology startups and global manufacturers are exploring opportunities in the expanding robotics industry as advances in artificial intelligence accelerate the development of machines capable of performing tasks traditionally handled by humans.\n\n…",
+      "url": "https://punchng.com/gitex-investors-startups-eye-opportunities-in-robotics-industry/",
+      "urlToImage": "https://cdn.punchng.com/wp-content/uploads/2026/12/07001427/WhatsApp-Image-2026-12-07-at-00.13.37_1796598867-1000x630.webp",
+      "publishedAt": "2026-12-06T23:22:10Z",
+      "content": "Investors, technology startups and global manufacturers are exploring opportunities in the expanding robotics industry as advances in artificial intelligence accelerate the development of machines ca… [+5109 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leicarumors.com"
+      },
+      "author": "LR admin",
+      "title": "Top 10 most viewed LeicaRumors posts for November 2026",
+      "description": "Here are the most popular LeicaRumors posts for November 2026: Updated Leica M12 camera rumors Coming soon: new firmware update for Leica SL3, SL3-S, SL3-P, Q3, and Q3 43 cameras New Leica Q3 43 Monochrom camera rumored to be announced in early December 2026 …",
+      "url": "https://leicarumors.com/2026/12/06/top-10-most-viewed-leicarumors-posts-for-november-2026.aspx/",
+      "urlToImage": "http://leicarumors.com/wp-content/uploads/2026/01/Top-ten-most-popular-LeicaRumors-posts.png",
+      "publishedAt": "2026-12-06T23:20:02Z",
+      "content": "FCC disclosure statement: this post may contain affiliate links or promotions that do not cost readers anything but help keep this website alive. As an Amazon Associate, I earn from qualifying purcha… [+253 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Photorumors.com"
+      },
+      "author": "PR admin",
+      "title": "What else is new?",
+      "description": "Ricoh Imaging issues warning against unauthorized camera firmware modifications Ricoh announced the end of support for the Image Sync app A deep dive into the OM SYSTEM’s PEN mirrorless camera OM SYSTEM PEN debuts at #2 on Yodobashi Camera’s best-seller list\n…",
+      "url": "https://photorumors.com/2026/12/06/what-else-is-new-946/",
+      "urlToImage": "http://photorumors.com/wp-content/uploads/2025/08/What-else-is-new-banner-3.jpg",
+      "publishedAt": "2026-12-06T22:54:25Z",
+      "content": "FCC disclosure statement: this post may contain affiliate links or promotions that do not cost readers anything but help keep this website alive. As an Amazon Associate, I earn from qualifying purcha… [+253 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Xdsl.dev"
+      },
+      "author": "superlopuh",
+      "title": "Show HN: ExoJIT: define and run fused kernels in Python",
+      "description": "We combined three projects to let programmers define and execute code from Python.\nCode written using the Exo[0] framework is converted to LLVM IR using xDSL[1], and run using Numba's llvmlite[2].\nThe linked post shows how JAX can be outperformed with a fused…",
+      "url": "https://xdsl.dev/blog/2026/11/22/exojit/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T22:03:40Z",
+      "content": "User-schedulable languages like the Exo\r\nPython-DSL let users write numerical kernels and declaratively optimize their\r\nscheduling (e.g. loop unrolling).\r\nSo far, benchmarking any given schedule in t… [+6606 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Twit.tv"
+      },
+      "author": "TWiT",
+      "title": "Untitled Linux Show 282: Fixing the Camel",
+      "description": "Anti-Cheat on Linux is finally here, and Omarchy hopes to be where you try it. The Kernel is fixing bugs, and fixing its reporting process. Gnome says no to a Discord feature, you might want to turn off IPv6, and Plasma closes a third of its bugs. Then the gu…",
+      "url": "https://twit.tv/shows/untitled-linux-show/episodes/282",
+      "urlToImage": "https://elroy.twit.tv/sites/default/files/images/episodes/2026/12/863937/hero/ULS0282_thumbnail.jpg",
+      "publishedAt": "2026-12-06T21:52:59Z",
+      "content": "Anti-Cheat on Linux is finally here, and Omarchy hopes to be where you try it. The Kernel is fixing bugs, and fixing its reporting process. Gnome says no to a Discord feature, you might want to turn … [+689 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "description": "The firmware for MediaTek MT7601U USB NICs. Contribute to matu6968/open-mt7601u-fw development by creating an account on GitHub.",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "urlToImage": "https://opengraph.githubassets.com/e5a8c89381253f79e513d60c8d2511ac9cdcb48d692d76295d6931b5d70b405d/matu6968/open-mt7601u-fw",
+      "publishedAt": "2026-12-06T21:33:36Z",
+      "content": "RAM firmware for MediaTek MT7601U USB 802.11n adapters. The target is station\r\noperation with Linux's in-tree mt7601u driver. Linux handles association, key\r\ninstallation, channel selection, and rate… [+4690 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": "Tim Michals",
+      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "description": "By Tim Michals  Embedded Linux, Edge AI & Robotics Engineering Blog   Cubie A7Z v2 Boot-Up: What's New in v2 and Why One Unified Image?  We...",
+      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+      "urlToImage": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vZ7tp1v9OQn0ybYkEV2iqVPsET9uYq1dgd0GGMrOVWxWfHfmZssgvVHH6GQvQEOmjzO3OsL9I0aXSTzY9hWwZkKotc0qXUdytooymo4YHKv9NIIokJ36oyfAGa_AEh14rkcIyk4d4GPHiW08n--Tp-9COWsz7U3eHMBZt_3Ys1BWgsiuOb=w1200-h630-p-k-no-nu",
+      "publishedAt": "2026-12-06T21:29:40Z",
+      "content": "By Tim MichalsEmbedded Linux, Edge AI &amp; Robotics Engineering Blog\r\nCubie A7Z v2 Boot-Up: What's New in v2 and Why One Unified Image?\r\nWe just got the new Radxa Cubie A7Z v2 on the bench\r\nand brou… [+27662 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'trace-v7.4-rc5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=530b1298053f061019cf07dc73e77ddd1448e96d",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T20:43:53Z",
+      "content": "Pull tracing fixes from Steven Rostedt:\n\n - Fix lseek crash when reading recursed_functions file\n\n The recursed_functions file used the normal seq_lseek method for its\n lseek handler but if the file … [+7819 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "Windows Games Can Now Run Natively on Apple Silicon Through DAISY 1.2",
+      "description": "Previously, running a Windows game on a Mac required Wine or Apple's Rosetta 2 translation layer. However, NullMoth Systems is now taking a different route with DAISY, which is a free tool that rewrites a game's Windows executable into a regular macOS app. Th…",
+      "url": "https://www.techpowerup.com/355531/windows-games-can-now-run-natively-on-apple-silicon-through-daisy-1-2",
+      "urlToImage": "https://www.techpowerup.com/img/J7IZXJ9gzKOekTai.jpg",
+      "publishedAt": "2026-12-06T19:37:50Z",
+      "content": "Previously, running a Windows game on a Mac required Wine or Apple's Rosetta 2 translation layer. However, NullMoth Systems is now taking a different route with DAISY, which is a free tool that rewri… [+1250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "Windows All (7, 8.1, 10, 11) All Editions With Updates AIO 47in1 November 2026 Pre-Activated",
+      "description": "Description: This is Full ISO With All Windows 11, 10, 8.1, 7. Updates have been integrated until July 2025. You can install Windows with Word, Excel, PowerPoint, Access, Publisher, Outlook, and OneNote pre-installed or without. There are no cosmetic changes …",
+      "url": "https://post.rlsbb.cc/windows-all-7-8-1-10-11-all-editions-with-updates-aio-47in1-november-2026-pre-activated/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T18:50:37Z",
+      "content": "Description: This is Full ISO With All Windows 11, 10, 8.1, 7. Updates have been integrated until July 2025. You can install Windows with Word, Excel, PowerPoint, Access, Publisher, Outlook, and OneN… [+2867 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxgizmos.com"
+      },
+      "author": "Giorgio Mendoza",
+      "title": "Ubuntu-capable Orange Pi SBC with HiSilicon Hi3403 for low-power AI vision",
+      "description": "Targeting onboard vision, industrial inspection, and edge AI applications, the Orange Pi AIFLY is an 89 × 56mm single-board computer based on the HiSilicon Hi3403 processor. Its hardware includes a 10.4 TOPS NPU, an integrated 500MHz microcontroller for real-…",
+      "url": "https://linuxgizmos.com/ubuntu-capable-orange-pi-sbc-with-hisilicon-hi3403-for-low-power-ai-vision/",
+      "urlToImage": "https://linuxgizmos.com/files/OrangePi-AIFLY-top.png",
+      "publishedAt": "2026-12-06T18:25:04Z",
+      "content": "Twitter/XFacebook LinkedInRedditPinterestEmail\r\nTargeting onboard vision, industrial inspection, and edge AI applications, the Orange Pi AIFLY is an 89 × 56mm single-board computer based on the HiSil… [+4889 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'x86-urgent-2026-12-06' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=55b53566aca7ffffa2b0447ffc02e6b1dabca634",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T18:09:15Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Tom Nardi",
+      "title": "Open Firmware for Miniware Soldering Gear",
+      "description": "For the price, Miniware’s range of soldering irons and hot plates are solid enough pieces of hardware. But like so many gadgets today, their capabilities are arbitrarily limited by the …read more",
+      "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/openware_feat.jpg",
+      "publishedAt": "2026-12-06T18:00:00Z",
+      "content": "For the price, Miniware’s range of soldering irons and hot plates are solid enough pieces of hardware. But like so many gadgets today, their capabilities are arbitrarily limited by the software they … [+1209 chars]"
+    },
+    {
+      "source": {
+        "id": "fox-news",
+        "name": "Fox News"
+      },
+      "author": "Kurt Knutsson CyberGuy Report",
+      "title": "$650 3D-printed robotic hand could change robotics",
+      "description": "NJIT's 3D-printed PHD-Hand costs under $650, can open containers and tools and perform sign language gestures, aiming to be a Ford Model T of robot hands.",
+      "url": "https://www.foxnews.com/tech/650-3d-printed-robotic-hand-could-change-robotics",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/3d-printed-robot-hand.jpg",
+      "publishedAt": "2026-12-06T17:50:46Z",
+      "content": "The next time you twist open a jar or pick up a screwdriver, consider how much your fingers have to do to make that happen. Most of us don't give it a second thought. Yet even some of today's most ad… [+8263 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'sched-urgent-2026-12-06' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=bb8d40b86d3f662f4ada53fcc36853d0f879821a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T17:48:29Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'perf-urgent-2026-12-06' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7ec0451069a65a7cd6d9b2d1db2cbf3888064dfd",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T17:46:52Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'locking-urgent-2026-12-06' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0086c6d89f196036895781359a9e067f37fcb9c7",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T17:45:27Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'parisc-for-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/deller/parisc-linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3056a4a23e22dba4a8522e14e0ad649a620cd7d0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T17:11:49Z",
+      "content": "Pull parisc fixes from Helge Deller:\n\n - Fix side-effects in the __get_user() macro triggered by e.g. a\n post-increment which broke select()/pselect6() on a 64-bit kernel\n\n - Fix potential boot issue… [+680 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'vfs-7.4-rc6.fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=96a5c140c94b2ffddc7396ad04190161c6caa87a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T16:15:44Z",
+      "content": "Pull vfs fixes from Christian Brauner:\n\n - Close two ways out of a namespaced chroot:\n\n - Refuse setns() into a user namespace from inside a chroot unless\n the caller has CAP_SYS_CHROOT in its curren… [+4472 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Samir Makwana",
+      "title": "A Raspberry Pi Pico is a better first microcontroller than an ESP32, and the reasons have nothing to do with price",
+      "description": "Learn the hardware before a framework hides it",
+      "url": "https://www.xda-developers.com/raspberry-pi-pico-better-first-microcontroller-than-esp32-nothing-price/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/raspberry-pi-pico-with-esp32-boards.JPG?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-06T16:00:21Z",
+      "content": "Most beginner advice for picking a microcontroller points to ESP32. It has Wi-Fi and Bluetooth built in on the chip; ESPHome turns a YAML file into a working sensor, and theres a large community to h… [+5374 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Audioz.download"
+      },
+      "author": "meatintheoven",
+      "title": "REQ: MPC Samples MPC Bible 3 Rev. 7 by MPC-Tutor [pdf/epub]",
+      "description": "<!--TBegin:https://audioz.download/uploads/posts/2026-12/1796542685_1457325338.webp|--><!--TEnd-->The Complete Course For MPC3MPC Bible 3 is the ultimate course for standalone MPCs, packed with hands-on tutorials built from the ground up for the MPC3 firmware…",
+      "url": "https://audioz.download/request/305599-download_req-mpc-bible-rev-7-by-mpc-tutor-pdf-epub.html",
+      "urlToImage": "https://audioz.download/templates/Default/img/SM_Icon.png",
+      "publishedAt": "2026-12-06T15:28:18Z",
+      "content": "The Complete Course For MPC3MPC Bible 3 is the ultimate course for standalone MPCs, packed with hands-on tutorials built from the ground up for the MPC3 firmware. Fully structured, easy-to-follow and… [+780 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "corbet",
+      "title": "Five more stable kernel updates",
+      "description": "The\n7.3.8,\n6.18.67,\n6.12.121,\n6.6.164, and\n6.1.194\nstable kernel updates have been released; each contains another large set\nof important fixes.",
+      "url": "https://lwn.net/Articles/1111654/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T15:09:49Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hurriyet Daily News"
+      },
+      "author": null,
+      "title": "Gov’t to offer over $30 bln in incentives for chip, battery and AI investments",
+      "description": "Türkiye plans to provide more than $30 billion in investment incentives by 2030 for high-tech industries, including semiconductors, batteries, artificial intelligence and industrial robotics, Industry and Technology Minister Mehmet Fatih Kacır has stated.",
+      "url": "https://www.hurriyetdailynews.com/govt-to-offer-over-30-bln-in-incentives-for-chip-battery-and-ai-investments-230204",
+      "urlToImage": "https://image.hurimg.com/i/hurriyet/75/650x400/6b1544210b0ee21195c68ac2.jpg",
+      "publishedAt": "2026-12-06T11:17:30Z",
+      "content": "ISTANBUL\r\nTurkish Industry and Technology Minister Mehmet Fatih Kacr spoke at the third Rising Türkiye Summit in Istanbul on Dec. 4, 2026.\r\nTürkiye plans to provide more than $30 billion in investmen… [+1768 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "ET Online",
+      "title": "‘IAF Fully Prepared’: Air Chief Marshal updates on strike capabilities, mission Sudarshan Chakra",
+      "description": "<p>Air Chief Marshal Ashutosh Dixit speaks on India's air defence preparedness, Operation Sindoor and the IAF's ability to conduct long-range strikes. At IIT (ISM) Dhanbad's centenary carnival, he also outlines the Air Force's focus on AI, autonomous systems,…",
+      "url": "https://economictimes.indiatimes.com/news/defence/iaf-fully-prepared-air-chief-marshal-updates-on-strike-capabilities-mission-sudarshan-chakra/videoshow/136496739.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136496739,width-1200,height-900,overlay-etdefence/news/defence/iaf-fully-prepared-air-chief-marshal-updates-on-strike-capabilities-mission-sudarshan-chakra.jpg",
+      "publishedAt": "2026-12-06T09:08:02Z",
+      "content": "Air Chief Marshal Ashutosh Dixit speaks on India's air defence preparedness, Operation Sindoor and the IAF's ability to conduct long-range strikes. At IIT (ISM) Dhanbad's centenary carnival, he also … [+136 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tldrdailynews.com"
+      },
+      "author": "lucamark",
+      "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+      "description": "Intel has officially documented a Hyper-Threading flaw affecting multiple generations of Core processors, including Alder Lake, Raptor Lake, and Meteor Lake. The issue, identified in November 2026 specification updates, causes one logical thread to delay inst…",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "urlToImage": "https://tldrdailynews.com/og/6fbTyuuPmzy4uwogD.png",
+      "publishedAt": "2026-12-06T07:53:47Z",
+      "content": "Intel has officially documented a Hyper-Threading flaw affecting multiple generations of Core processors, including Alder Lake, Raptor Lake, and Meteor Lake. The issue, identified in November 2026 sp… [+3644 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
+      "description": "\"It was a good run for these,\" Greg Kroah-Hartman wrote this week on the Linux kernel mailing list, \"but people should now move on to a 'modern' release.\" \n\nSlashdot reader prisoninmate shares this article about the last Linux 5.x kernels reaching EOL — Linux…",
+      "url": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life",
+      "urlToImage": "https://a.fsdn.com/sd/topics/linux_64.png",
+      "publishedAt": "2026-12-06T05:34:00Z",
+      "content": "\"It was a good run for these,\" Greg Kroah-Hartman wrote this week on the Linux kernel mailing list, \"but people should now move on to a 'modern' release.\"Slashdot reader prisoninmate shares this arti… [+1331 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Archived OpenFrame 1 Firmware Kept OpenPeak's Abandoned Hardware Talking by Swapping \"openpeak.net\" for \"openbeak.net\"",
+      "description": "Uploader BirdsLikeWires preserved full 1 GB storage images with MD5 checksums for two post-shutdown builds that also unlock root SSH and expand user space to 674 MB.",
+      "url": "https://lockergnome.com/openframe-1-firmware-openpeak-openbeak-one-letter-swap/",
+      "urlToImage": "https://lockergnome.com/_astro/openframe-1-firmware-openpeak-openbeak-one-letter-swap.U2mKxcmG_mCrXh.jpg",
+      "publishedAt": "2026-12-06T05:01:27Z",
+      "content": "TL;DR\r\nTwo post-shutdown firmware builds for OpenPeaks OpenFrame 1numbered 30300 and 30301have landed in a new Internet Archive upload. Made years after official updates stopped, the pair adds root a… [+5207 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dealnews.com"
+      },
+      "author": null,
+      "title": "SeekBox S3 Pro Android 4K Streaming Box for $159 + free shipping to the U.S.",
+      "description": "With promo code \"DEALNEWS\", the SeekBox S3 Pro streaming box costs $159, dropping down from $299. Upgrade your TV entertainment with 4K streaming, access to live channels, movies, and shows, plus Wi-Fi 6 connectivity and easy plug-and-play setup with no month…",
+      "url": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html",
+      "urlToImage": "https://d.dlnws.com/64599/1795707238-seekbox_set_s3_pro.png?h=576&w=1024",
+      "publishedAt": "2026-12-06T05:01:00Z",
+      "content": "moreWith promo code \"DEALNEWS\", the SeekBox S3 Pro streaming box costs $159, dropping down from $299. Upgrade your TV entertainment with 4K streaming, access to live channels, movies, and shows, plus… [+435 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Illinois.edu"
+      },
+      "author": null,
+      "title": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
+      "description": "Continuing candidate four-body orbits into complex collision boundaries rules out shape-shifting branches, collapsing constant-spread planar motion to rigid rotation across positive masses (144 symbolic/Arb verifiers, 8,656 lines of Lean 4, and SymLean in-ker…",
+      "url": "https://saariproject.web.illinois.edu/",
+      "urlToImage": "https://saariproject.web.illinois.edu/assets/story_figures/social_preview_card.jpg",
+      "publishedAt": "2026-12-06T03:08:48Z",
+      "content": "Chaotic three-sun orbits popularized in 3 Body Problem[1] defy closed-form prediction, yet Donald G. Saari conjectured in 1969 that constant overall spread still forces rigid rotation. Resolving this… [+27221 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Goodereader"
+      },
+      "author": "Michael Kozlowski",
+      "title": "Supernote releases new update for the Nomad and Manta",
+      "description": "Supernote released a firmware update for the Supernote Manta and Supernote Nomad that introduces clickable tables of contents in exported PDFs, real-time pinch-to-zoom, and a back gesture for third-party apps.\nThe post Supernote releases new update for the No…",
+      "url": "https://goodereader.com/blog/electronic-readers/supernote-releases-new-update-for-the-nomad-and-manta",
+      "urlToImage": "https://media.goodereader.com/blog/uploads/images/2026/12/05214704/MantanNomad-100-copy.png",
+      "publishedAt": "2026-12-06T02:49:50Z",
+      "content": "Supernote Chauvet 3.32.46 (released December 3, 2026) is a firmware update for the Supernote Manta and Supernote Nomad that introduces clickable tables of contents in exported PDFs, real-time pinch-t… [+1896 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'firewire-fixes-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/ieee1394/linux1394",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d14d00a5fea1ee2540be6a2238314b7ba1e41f86",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T02:31:31Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'bpf-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f675d60c148fd68d967d27270c79c75ad665d9c1",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T02:04:22Z",
+      "content": "Pull bpf fixes from Alexei Starovoitov:\n \"Small fixes for various bugs. The main themes:\n\n - fix use-after-free in links to modules that fail to load and in\n inode storage\n\n - add missing checks to f… [+1597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Dimitri Fourny's vibeOS Boots an LLM-Written Rust Desktop From a 739 KiB Kernel in 10 Milliseconds",
+      "description": "Built over four days with zero third-party crates, the experimental QEMU guest swaps hand-coded engineering for coordinated agents, a 10.8 MiB image, and 1,150+ hermetic tests.",
+      "url": "https://lockergnome.com/vibeos-llm-written-rust-desktop-739-kib-kernel/",
+      "urlToImage": "https://lockergnome.com/_astro/vibeos-llm-written-rust-desktop-739-kib-kernel.Sgh6_jEW_uX0Ly.jpg",
+      "publishedAt": "2026-12-06T01:48:33Z",
+      "content": "TL;DR\r\nvibeOS is a from-scratch arm64 operating system written entirely by language models in Rust, booting a 739 KiB kernel to a live graphical desktop in 10 milliseconds while idling at 11 MiB of R… [+5685 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'i2c-fixes-7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9d6d8bdd5ad5f97fc1894cdf89a6aeb3184d49d3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T00:38:13Z",
+      "content": "Pull i2c fixes from Andi Shyti:\n \"Three driver fixes around initialization and cleanup, plus a\n DesignWare maintainer update.\n\n - omap: avoid deselecting the mux twice on removal\n\n - rtl9300: ensure … [+488 chars]"
+    }
+  ]
+}

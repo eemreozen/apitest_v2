@@ -1,0 +1,106 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 36,
+  "articles": [
+    {
+      "id": "58cb4f01fb7421c882ab0154b9260e13",
+      "title": "Why read a book when AI can do it for you?",
+      "description": "With a personal literary AI agent summarising Proust and helping us drop references to Kafka, are we becoming better-informed readers or just better-equipped impostors?",
+      "content": "It has become par for the course. Authors are regularly being accused of using AI to write their works. Some say that the process is inevitable, and no writer will be immune. A lot depends on how you use it, they claim: Is it a helpful tool under you... [3680 chars]",
+      "url": "https://www.firstpost.com/lifestyle/why-read-a-book-when-ai-can-do-it-for-you-14065990.html",
+      "image": "https://images.firstpost.com/uploads/2026/12/ddl-54-2026-12-8c48ffad2891102ae9cdf5b188e578b6-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-12T03:52:09Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "cc0e61c1c97bf72dc29b846d5251185c",
+      "title": "AI agent Instinct gets its own app ahead of reported WhatsApp removal: What users should know",
+      "description": "AI startup Instinct has launched its Android app and opened early access to its iOS version ahead of WhatsApp removing its AI agent on December 14, 2026. The company is expanding to RCS, Telegram and Signal as Meta faces regulatory scrutiny over restrictions on rival AI assistants.",
+      "content": "AI startup Instinct has launched its standalone Android app and opened early access to an iOS version as it prepares to lose access to WhatsApp on December 14, 2026. Meta's announcement of the third-party AI agents on its messaging app will push the ... [3042 chars]",
+      "url": "https://www.livemint.com/ai/ai-agent-instinct-gets-its-own-app-ahead-of-reported-whatsapp-removal-what-users-should-know-11797046437671.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/2-0-1238292641-RTX3G546-0_1679617304050_1702443656484_1797046724730_VmPD_3c571f75-6d25-47a1-955f-24309b7d6697_e27i.jpg",
+      "publishedAt": "2026-12-12T03:41:13Z",
+      "lang": "en",
+      "source": {
+        "id": "3bd4bd306c42647825fa42989624c036",
+        "name": "Livemint",
+        "url": "https://www.livemint.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "52bffc7d94fc678d8c1cdd8f9a8e91bb",
+      "title": "AI agents to use 1,000 times more tokens than humans soon: Elon Musk",
+      "description": "Musk was reacting to a post with figures from OpenRouter, the model routing platform, drawn from its State of AI 2026 report published on December 8. In the week of November 23, API keys classified as agentic consumed 203 trillion tokens, against 24.4 trillion for human keys and 23.1 trillion for mixed use, or 8.3 times human usage.",
+      "content": "Synopsis\nMusk was reacting to a post with figures from OpenRouter, the model routing platform, drawn from its State of AI 2026 report published on December 8. In the week of November 23, API keys classified as agentic consumed 203 trillion tokens, ag... [1636 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/technology/ai-agents-to-use-1000-times-more-tokens-than-humans-soon-elon-musk/articleshow/136671420.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-50108,resizemode-75,msid-136671420/tech/technology/ai-agents-to-use-1000-times-more-tokens-than-humans-soon-elon-musk.jpg",
+      "publishedAt": "2026-12-12T03:17:44Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "13648c78ce093320a6b56de4b67386a8",
+      "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+      "description": "It is developing devices tailored for the generative AI era, opening up a new revenue stream. Read more at straitstimes.com.",
+      "content": "OpenAI will not reveal what its consumer hardware device is until 2027, rather than provide a first look in 2026 as initially planned, Fortune reported on Dec 11.\nOpenAI did not immediately respond to a Reuters request for comment.\nOpenAI is developi... [915 chars]",
+      "url": "https://www.straitstimes.com/world/united-states/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/cfb47e8fe3faf23b14ce22886ad1c05c01817c0bc57605a6f354816f25bc207e?t=og",
+      "publishedAt": "2026-12-12T03:05:00Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "3a1a5bafe886b88312fa9f990717ead9",
+      "title": "Mark Cuban Calls His AI Overload \"Agent Anxiety\", Suggests Bringing Back Human Interns",
+      "description": "Just a couple of months back, he praised AI agents during a podcast appearance for handling boring and time-consuming chores.",
+      "content": "Billionaire entrepreneur Mark Cuban has shared a fresh headache from using artificial intelligence (AI) at work. He said that his AI agents are digging up so much clutter that it apparently has become an \"agent anxiety\". In a post on X, Cuban explain... [1849 chars]",
+      "url": "https://www.ndtv.com/offbeat/mark-cuban-calls-his-ai-overload-agent-anxiety-suggests-bringing-back-human-interns-12452826",
+      "image": "https://c.ndtvimg.com/2026-12/97fpmr5b7_artificial-intelligence_625x300_12_December_26.jpeg",
+      "publishedAt": "2026-12-12T02:53:38Z",
+      "lang": "en",
+      "source": {
+        "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2bbef5ab82296292fe2caafe48aacd1d",
+      "title": "Cybersecurity AI Agents Need Evidence Checks Beyond Task Scores",
+      "description": "A review of agentic artificial intelligence in cybersecurity concludes that completing a task is not enough to establish that an agent is trustworthy. These",
+      "content": "A review of agentic artificial intelligence in cybersecurity concludes that completing a task is not enough to establish that an agent is trustworthy. These systems can gather evidence, use security tools and recommend or execute responses, so an err... [10982 chars]",
+      "url": "https://www.europesays.com/3437086/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797034447.png",
+      "publishedAt": "2026-12-12T00:14:05Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    }
+  ]
+}

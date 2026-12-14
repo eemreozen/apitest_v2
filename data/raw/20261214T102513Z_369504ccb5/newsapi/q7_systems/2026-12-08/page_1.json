@@ -1,0 +1,1020 @@
+{
+  "status": "ok",
+  "totalResults": 79,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Anthropic job post revealed it's building robots. It was yanked after we asked about it",
+      "description": "Dario Amodei leads Anthropic. The company deleted its listing for a robotics security researcher.\nMichael Nagle/Bloomberg via Getty Images\nAnthropic sought a security researcher to help protect what it calls \"our in-house robot builds\" and third-party robots.…",
+      "url": "https://biztoc.com/x/44d6c9e08575f4ae",
+      "urlToImage": "https://cdn.biztoc.com/44d6c9e08575f4ae_s.webp",
+      "publishedAt": "2026-12-08T23:54:12Z",
+      "content": "Dario Amodei leads Anthropic. The company deleted its listing for a robotics security researcher.Michael Nagle/Bloomberg via Getty ImagesAnthropic sought a security researcher to help protect what it… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "description": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures, the company announced Tuesday. The newest funding has come just about two months after it closed a $60 million series B led by Sequoi…",
+      "url": "https://biztoc.com/x/922ce6857f3c5b0a",
+      "urlToImage": "https://cdn.biztoc.com/922ce6857f3c5b0a_s.webp",
+      "publishedAt": "2026-12-08T23:08:41Z",
+      "content": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures, the company announced Tuesday. The newest funding has come just about two… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Lucas Ropek",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round | TechCrunch",
+      "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
+      "publishedAt": "2026-12-08T23:00:13Z",
+      "content": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures, the company announced Tuesday. The newest funding has come just about two… [+1338 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Armbian.com"
+      },
+      "author": "Michael Robinson",
+      "title": "ARMBIAN: Github Highlights",
+      "description": "This cycle centers on a reworked first-boot and desktop installation experience, broad board and SoC enablement across Rockchip, Allwinner, SpacemiT and CIX platforms, and continued kernel maintenance with CVE backports.The first-run wizard sees substantial i…",
+      "url": "https://blog.armbian.com/github-highlights-53/",
+      "urlToImage": "https://blog.armbian.com/content/images/size/w1200/2026/12/dec8_fixed.png",
+      "publishedAt": "2026-12-08T22:22:10Z",
+      "content": "This cycle centers on a reworked first-boot and desktop installation experience, broad board and SoC enablement across Rockchip, Allwinner, SpacemiT and CIX platforms, and continued kernel maintenanc… [+25201 chars]"
+    },
+    {
+      "source": {
+        "id": "fox-news",
+        "name": "Fox News"
+      },
+      "author": "Kurt Knutsson CyberGuy Report",
+      "title": "Hackers infect home and travel routers with malware",
+      "description": "GL.iNet says hackers exploited its GoodCloud service to install malware on routers and KVM devices, and a firmware update alone won't clean them.",
+      "url": "https://www.foxnews.com/tech/hackers-infect-home-travel-routers-malware",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/wifi-data-privacy-2.jpg",
+      "publishedAt": "2026-12-08T21:30:35Z",
+      "content": "You might have bought a travel router to make your internet connection more secure while staying at a hotel or vacation rental. Perhaps you have one at home that lets you securely access your network… [+17310 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Nine-Year-Old Linux Kernel Bug Could Let Attackers Snoop, Hijack Network Traffic",
+      "description": "A nine-year-old vulnerability in the Linux kernel's TCP implementation (CVE-2026-143532, CVSS score 7.8) could allow unprivileged attackers to intercept and hijack network traffic under certain conditions without disrupting legitimate applications. The flaw h…",
+      "url": "https://it.slashdot.org/story/26/12/08/206225/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic",
+      "urlToImage": "https://a.fsdn.com/sd/topics/security_64.png",
+      "publishedAt": "2026-12-08T21:00:00Z",
+      "content": "Per [security researcher Juan Agustin Niccolini's] post to the oss-security mailing list on Monday, the issue starts from the very moment the vulnerable kernel binds a TCP port when it checks to ensu… [+1550 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "K8s.now"
+      },
+      "author": "buildItN0w_",
+      "title": "Show HN: Full Kubernetes in Browser",
+      "description": "Based on the unkernel.dev Linux Kernel in WebAssembly. A fully functional Kubernetes (k3s) cluster in the browser\n\nComments URL: https://news.ycombinator.com/item?id=50814458\nPoints: 2\n# Comments: 0",
+      "url": "https://k8s.now/",
+      "urlToImage": "https://k8s.now/og.png",
+      "publishedAt": "2026-12-08T20:55:32Z",
+      "content": "k8s.now boots Linux in WebAssembly and runs K3s on it. No account, no install, no server behind your cluster.\r\nStart a clusterNeeds Chrome, about 4 GB of free memory, and a download of about 115 MB.\r… [+101 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "EST900 Gives a Year-2000 Motorola T900 Pager an ESP32 Brain Transplant for Android Texts and Meshtastic",
+      "description": "Born from a Christmas 2000 hand-me-down and a tangle of jumper wires, this open-firmware hardware kit skips iPhones entirely, swaps standard AA batteries for a 3.7V rechargeable cell, and bills buyers up front.",
+      "url": "https://lockergnome.com/est900-motorola-t900-pager-esp32-android-meshtastic/",
+      "urlToImage": "https://lockergnome.com/_astro/est900-motorola-t900-pager-esp32-android-meshtastic.Cgvuvd9v_v0c5p.jpg",
+      "publishedAt": "2026-12-08T20:52:26Z",
+      "content": "TL;DR\r\nEST900 is an independent ESP32-S3 replacement circuit board and custom firmware that drops inside an original Motorola Talkabout T900 pager, keeping its 120 x 32 screen and physical keyboard w… [+5180 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "Elisabeth",
+      "title": "X0X-RMX Turns The M-VAVE FM-1 Into A 909/808/303 Groovebox",
+      "description": "X0X-RMX is free groovebox firmware for the M-VAVE FM-1, combining 909, 808 and dual 303 parts with breakbeat playback. Version 1.1.0 adds USB backup, filtering and parameter resets, with a compatibility caveat for newer FM-1 units.… Read More X0X-RMX Turns Th…",
+      "url": "https://www.synthtopia.com/content/2026/12/08/x0x-rmx-turns-the-m-vave-fm-1-into-a-909-808-303-groovebox/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/10/x0x-rmx-banner-1280x320-1.png",
+      "publishedAt": "2026-12-08T20:46:21Z",
+      "content": "Mr-Roboto‘s X0X-RMX is an independent, open-source firmware project that turns the M-VAVE FM-1 into a stereo groovebox, combining TR-909- and TR-808-style drum machines, two TB-303-inspired bass synt… [+1867 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Robotic HomeView With Movable Arm Could Launch in 2027",
+      "description": "Apple wants to release a new version of the HomeView with a robotic arm in 2027, reports Bloomberg. If Apple meets its development goal and fixes issues with hardware and software, the product could be previewed as soon as WWDC and could launch before the end…",
+      "url": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/",
+      "urlToImage": "https://images.macrumors.com/t/F95Gw8bXhN76F101YFLohLAA37o=/1600x0/article-new/2026/10/homeview-entertainment-feature-2.jpg",
+      "publishedAt": "2026-12-08T20:41:11Z",
+      "content": "Apple wants to release a new version of the HomeView with a robotic arm in 2027, reports Bloomberg. If Apple meets its development goal and fixes issues with hardware and software, the product could … [+1909 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "description": "Amazon&rsquo;s new delivery robots are part of a broader push into robotics, drones.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187007382",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T20:14:04Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Polly Allcock",
+      "title": "Garmin releases new wearable update with Morning Report fix",
+      "description": "The Garmin firmware version 3.34 update is now available for users of one of the brand’s wearables. It tackles bugs linked to the popular Morning Report feature and another of the vivosmart 5’s functions.",
+      "url": "https://www.notebookcheck.net/Garmin-releases-new-wearable-update-with-Morning-Report-fix.1471993.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Garmin-vivosmart-5-Software-Update-Version-3.34.jpg",
+      "publishedAt": "2026-12-08T19:30:00Z",
+      "content": "Garmin is rolling out firmware version 3.34 for the vivosmart 5 fitness tracker. This is only the second update to land for this wearable in 2026, arriving around nine months after the version 3.32 u… [+1076 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "A software-defined radio running on a microcontroller - Adafruit",
+      "description": "A software-defined radio running on a microcontroller  Adafruit",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWh3aFBEOHlTR193VE9EeDRWN2VIcjB5SkRYNUZJWnFlR0tmUkxwVmsyeVZhVjhYQlhMZjl2b0pXeldkSW9YNDBrc2FsSEg0UGt1M1l6YkxSNHJUSk5aWFhad3BxT29mT1BDWVlvX0JjRFBlMmFvak9YRHFnd1JVa0tlR0NyNDRNemdiMlYwbmNEak5GNGc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCdcObp2xmZUw6EEdPHfribwQCcgQx7oIAkD1bvCsAoC7luR6AhjfI4ZmnaG3moi93nzio5lyp0NO80in14OFH7Ui2fdvui",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T19:09:56Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Research Special Operations",
+      "title": "Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)",
+      "description": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild.Microsoft patched 1323 CVEs in its December …",
+      "url": "https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/december-2026-patch-tuesday.png",
+      "publishedAt": "2026-12-08T19:03:40Z",
+      "content": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, withfourzero-days, including two that were exploite… [+18892 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Open-Source Terminal Ghostty Dodges a 1 KiB macOS Kernel Cap to Tear Through 150 MB in 566 Milliseconds",
+      "description": "After seven months and 2,889 commits from 172 contributors, the non-profit Mac and Linux terminal also drops hidden-tab GPU memory to 18 MiB and fixes blurry fractional scaling on Linux.",
+      "url": "https://lockergnome.com/ghostty-dodges-macos-kernel-cap-terminal-speed/",
+      "urlToImage": "https://lockergnome.com/_astro/ghostty-dodges-macos-kernel-cap-terminal-speed.YETTzOXk_2w0PKi.jpg",
+      "publishedAt": "2026-12-08T18:58:26Z",
+      "content": "TL;DR\r\nGhostty split macOS pseudo-terminal reads and VT parsing onto separate threads after its maintainers caught the kernel capping every pty read at about 1 KiB. That workaround pushes macOS I/O t… [+5881 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "This $20 Kindle Paperwhite From 2012 Took a Firmware Time-Hop to Run KOReader and a Root Linux Shell",
+      "description": "Amazon cut off account logins on its oldest e-readers and broke modern web exploits, so one tinkerer rescued a sticky-backed bargain with a USB cable and airplane mode.",
+      "url": "https://lockergnome.com/kindle-paperwhite-firmware-downgrade-koreader-linux/",
+      "urlToImage": "https://lockergnome.com/_astro/kindle-paperwhite-firmware-downgrade-koreader-linux.DKDyn29F_Z2h8bjO.jpg",
+      "publishedAt": "2026-12-08T18:58:26Z",
+      "content": "TL;DR\r\nA tinkerer named Issei picked up a used first-generation Kindle Paperwhite for $20 with a working battery and flip-out case, then bypassed Amazons dead login servers and a broken browser HTTPS… [+6111 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
+      "description": "Here's hoping you're in a kernel update-level holiday lull right about now",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187006452",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T18:53:32Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Brandon Vigliarolo",
+      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
+      "description": "Here's hoping you're in a kernel update-level holiday lull right about now",
+      "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+      "urlToImage": "https://image.theregister.com/255452.webp?width=1200",
+      "publishedAt": "2026-12-08T18:46:00Z",
+      "content": "Time to update that Linux kernel again - unless youre okay with leaving a vulnerability unpatched that could let an  attacker hijack TCP traffic, that is.\r\nThe vulnerability is cataloged as CVE-2026-… [+2793 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Dynamic Advisor Solutions Introduces Wealth360 AI™, Bringing Control and Ownership of Client Intelligence to Independent Advisory Practices",
+      "description": "Sovereign, secure AI operating system integrates within Dynamic's platform, helping advisors increase efficiency, harness their own data and deliver more personalized service\nPHOENIX, December 08, 2026--(BUSINESS WIRE)--Dynamic Advisor Solutions dba Dynamic W…",
+      "url": "https://biztoc.com/x/ff718e4bad4ace36",
+      "urlToImage": "https://cdn.biztoc.com/ff718e4bad4ace36_s.webp",
+      "publishedAt": "2026-12-08T18:41:33Z",
+      "content": "Sovereign, secure AI operating system integrates within Dynamic's platform, helping advisors increase efficiency, harness their own data and deliver more personalized servicePHOENIX, December 08, 202… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "‘I do want a robot to lift my dad’: Block and Amazon leaders on what it will take for robots to help at home",
+      "description": "“My father is 85 years old. If he falls, he needs help getting up,” Tye Brady, chief technologist for Amazon Robotics, said at a Fortune Brainstorm AI roundtable moderated by Fortune senior AI reporter Beatrice Nolan on Monday. Brady said he doesn’t want a ro…",
+      "url": "https://biztoc.com/x/08d402cc0a23c545",
+      "urlToImage": "https://cdn.biztoc.com/08d402cc0a23c545_s.webp",
+      "publishedAt": "2026-12-08T18:37:02Z",
+      "content": "My father is 85 years old. If he falls, he needs help getting up, Tye Brady, chief technologist for Amazon Robotics, said at a Fortune Brainstorm AI roundtable moderated by Fortune senior AI reporter… [+142 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Wen Shao",
+      "title": "‘I do want a robot to lift my dad’: Block and Amazon leaders on what it will take for robots to help at home",
+      "description": "Amazon Robotics’ Tye Brady wants a robot that can help his 85-year-old dad into bed. Agility’s Jonathan Hurst says home chores are 20 to 30 years off.",
+      "url": "https://fortune.com/2026/12/08/robots-home-care-amazon-robotics-tye-brady-agility-hurst-brainstorm-ai/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/last-mile-physical-ai-panelists-brainstorm-ai-2026.jpg",
+      "publishedAt": "2026-12-08T18:14:38Z",
+      "content": "My father is 85 years old. If he falls, he needs help getting up, Tye Brady, chief technologist for Amazon Robotics, said at a Fortune Brainstorm AI roundtable moderated by Fortune senior AI reporter… [+3947 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Tesla’s Sky-High Valuation: Can Robotaxis and Robotics Justify a 167x Forward P/E?",
+      "description": "Tesla’s Sky-High Valuation: Can Robotaxis and Robotics Justify a 167x Forward P/E?\nWe put the 24/7 Wall St. price target for Tesla (NASDAQ:TSLA | TSLA Price Prediction) at $417.71 over the next 12 months. That is 17.09% above the current price of $356.74.\nTes…",
+      "url": "https://biztoc.com/x/c75bc8899aecd48e",
+      "urlToImage": "https://cdn.biztoc.com/c75bc8899aecd48e_s.webp",
+      "publishedAt": "2026-12-08T18:10:30Z",
+      "content": "Teslas Sky-High Valuation: Can Robotaxis and Robotics Justify a 167x Forward P/E?We put the 24/7 Wall St. price target for Tesla (NASDAQ:TSLA | TSLA Price Prediction) at $417.71 over the next 12 mont… [+142 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": null,
+      "title": "System76 Launches Meerkat Linux Mini PC with Intel Core Ultra 7, 96 GB of RAM, and Dual 2.5 GbE",
+      "description": "System76 has officially launched its new Meerket mini PC line-up, with both the Meerkat Ultra and Meerkat Core variants coming in the same compact 144 × 117 × 42 mm chassis. The only differences between the Meerkat Ultra and the Core are that the Core is only…",
+      "url": "https://www.techpowerup.com/355588/system76-launches-meerkat-linux-mini-pc-with-intel-core-ultra-7-96-gb-of-ram-and-dual-2-5-gbe",
+      "urlToImage": "https://www.techpowerup.com/img/THfpnOIQfN9poDCc.jpg",
+      "publishedAt": "2026-12-08T18:00:08Z",
+      "content": "System76 has officially launched its new Meerket mini PC line-up, with both the Meerkat Ultra and Meerkat Core variants coming in the same compact 144 × 117 × 42 mm chassis. The only differences betw… [+1704 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'erofs-for-7.4-rc7-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a881f0a88e12fc971c84ea699875540ecc3681e0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T17:59:55Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'probes-fixes-v7.4-rc6' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cdbff996b9c6c0da838ae123222f7454a4888001",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T17:15:38Z",
+      "content": "Pull probes fixes from Masami Hiramatsu:\n\n - x86: Fix boundary check in insn_jump_into_range()\n\n Treat the overwritten region [start, start + len) as a half-open\n range instead of inclusive at the up… [+718 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Raspberry Pi 5 Introduces Deep Sleep With Sub-Watt Power Consumption and Instant System Resume",
+      "description": "by George Whittaker\r\n\n \n Raspberry Pi has introduced preview support for suspend-to-RAM on its latest generation of single-board computers, bringing a long-awaited power management capability to the Raspberry Pi 5, Compute Module 5, Raspberry Pi 500, and Rasp…",
+      "url": "https://www.linuxjournal.com/content/raspberry-pi-5-introduces-deep-sleep-sub-watt-power-consumption-and-instant-system-resume",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "content": "Raspberry Pi has introduced preview support for suspend-to-RAM on its latest generation of single-board computers, bringing a long-awaited power management capability to the Raspberry Pi 5, Compute M… [+38306 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Harold Fritts",
+      "title": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio",
+      "description": "AMD has acquired Robotec.ai, a Warsaw, Poland-based developer of robotics and autonomous vehicle simulation software, adding a simulation layer to its physical AI portfolio. Robotec.ai’s stack connects open-source and commercial simulation tools into a single…",
+      "url": "https://www.storagereview.com/news/amd-acquires-robotec-ai-robotics-simulation-physical-ai",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Storagereview-amdrobotec.jpg",
+      "publishedAt": "2026-12-08T16:27:51Z",
+      "content": "AMD has acquired Robotec.ai, a Warsaw, Poland-based developer of robotics and autonomous vehicle simulation software, adding a simulation layer to its physical AI portfolio. Robotec.ai’s stack connec… [+2663 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": "adegirmenci",
+      "title": "DOPER: Deep Object Pose Estimation Revisited",
+      "description": "DOPER: Deep Object Pose Estimation Revisited\n\n We present DOPER, an RGB pose estimation framework that shares a visual backbone across object detection, segmentation, and keypoint prediction to recover the 6D pose of known objects through Perspective-n-Point.…",
+      "url": "https://research.nvidia.com/publication/_doper-deep-object-pose-estimation-revisited",
+      "urlToImage": "https://research.nvidia.com/sites/default/files/publications/doper-logo.png",
+      "publishedAt": "2026-12-08T15:36:42Z",
+      "content": "We present DOPER, an RGB pose estimation framework that shares a visual backbone across object detection, segmentation, and keypoint prediction to recover the 6D pose of known objects through Perspec… [+1067 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "DIYphotography"
+      },
+      "author": "Dunja Đuđić Kalinin",
+      "title": "This Guy Hacked his Fujifilm X-Pro3 to Show Film Recipes on the Hidden Sub-Monitor",
+      "description": "The Fujifilm X-Pro3’s tiny sub-monitor is one of its most charming quirks. Now, one X-Pro3 owner has taught it a new trick. Their custom firmware...\nThe post This Guy Hacked his Fujifilm X-Pro3 to Show Film Recipes on the Hidden Sub-Monitor appeared first on …",
+      "url": "https://www.diyphotography.net/fujifilm-x-pro3-hack-shows-film-recipes-on-hidden-sub-monitor/",
+      "urlToImage": "https://www.diyphotography.net/wp-content/uploads/2026/12/monitor_camera_01-1.webp",
+      "publishedAt": "2026-12-08T15:10:07Z",
+      "content": "The Fujifilm X-Pro3’s tiny sub-monitor is one of its most charming quirks. Now, one X-Pro3 owner has taught it a new trick. Their custom firmware makes it show full film simulation recipes, not just … [+1182 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "daroc",
+      "title": "Security updates for Tuesday",
+      "description": "Security updates have been issued by AlmaLinux (firefox, glib2, haproxy, ipa, iscsi-initiator-utils, mariadb:10.11, mariadb:11.8, nodejs:22, qt5-qtbase, spice, thunderbird, tigervnc, and zstd), Debian (aegisub, corosync-qdevice, libcgi-pm-perl, strongswan, an…",
+      "url": "https://lwn.net/Articles/1112286/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T14:28:19Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "dhadmin",
+      "title": "Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
+      "description": "Randomwaves Drumboy Pro firmware 1.10 adds ten sample-or-synth layers, five drum and five melodic engines, expanded routing, new effects and deeper sequencing to the open-source DIY drum machine.… Read More Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Ex…",
+      "url": "https://www.synthtopia.com/content/2026/12/08/drumboy-pro-firmware-1-10-adds-10-synth-engines-expanded-routing/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/01/randomwaves-drumboy-pro-drum-machine.jpg",
+      "publishedAt": "2026-12-08T14:00:19Z",
+      "content": "Randomwaves has released firmware 1.10 for the Drumboy Pro, adding ten synthesizer engines alongside expanded sound routing, effects and sequencing features.\r\nThe update is free for owners of the ope… [+1582 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
+      "description": "The nascent physical artificial intelligence industry has showcased multiple iterations of humanoid robots that it hopes will one day be able to work alongside humans. But the Philadelphia-based startup Burro Inc. believes a very different and much more pract…",
+      "url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-07-11-55-38.png",
+      "publishedAt": "2026-12-08T14:00:14Z",
+      "content": "The nascent physical artificial intelligence industry has showcased multiple iterations of humanoid robots that it hopes will one day be able to work alongside humans. But the Philadelphia-based star… [+5980 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Folachodé Ulrich Gildas Akogou, Yves Boladé Djimba, Ifagbémi Bienvenue Chabi, Janvier Mêlégnonfan Kindossi, Carole Nadia Adjouavi Sossa-Vihotogbé, Franck Hongbété, Adéchola Pierre Polycarpe Kayodé",
+      "title": "Machine vision-assisted phenotyping of raw cashew nuts: Shape descriptors and size distribution as predictors of kernel output ratio in Benin",
+      "description": "Raw cashew nuts (RCN) are food products with commercial interest in West Africa. As exported food products in West African countries, RCN pricing is dependent to the quality. Quality inspection is usually performed with invasive manual methods which are time …",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364261",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364261.g004&size=inline",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "content": "Abstract\r\nRaw cashew nuts (RCN) are food products with commercial interest in West Africa. As exported food products in West African countries, RCN pricing is dependent to the quality. Quality inspec… [+32573 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "Galaxy Tab S12 series gets November 2026 security update",
+      "description": "Samsung has released new software updates for the Galaxy Tab S12+ and Galaxy Tab S12 Ultra. The updates bring the November 2026 security patch, which fixes 179 vulnerabilities found in previous firmware versions, making the tablets more secure. As usual, Sams…",
+      "url": "https://www.sammobile.com/news/galaxy-tab-s12-series-gets-november-2026-security-update/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/10/Galaxy-Tab-S12-Ultra-review-One-UI-lock-screen.jpg",
+      "publishedAt": "2026-12-08T13:51:30Z",
+      "content": "Samsung has released new software updates for the Galaxy Tab S12+ and Galaxy Tab S12 Ultra. The updates bring the November 2026 security patch, which fixes 179 vulnerabilities found in previous firmw… [+987 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Tesla Stock Can Surge Nearly 36% Without SpaceX Merger, Dan Ives Says — Bets on Physical AI and Optimus -…",
+      "description": "Dan Ives sees nearly 36% upside for Tesla stock to $500 without a SpaceX merger, citing physical AI, autonomous technology and robotics.",
+      "url": "https://biztoc.com/x/aa334c1c05cf8944",
+      "urlToImage": "https://cdn.biztoc.com/aa334c1c05cf8944_s.webp",
+      "publishedAt": "2026-12-08T13:33:42Z",
+      "content": "Dan Ives sees nearly 36% upside for Tesla stock to $500 without a SpaceX merger, citing physical AI, autonomous technology and robotics.\r\nThis story appeared on benzinga.com, 2026-12-08 13:09:58."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "MDA SPACE AND CANADIAN SPACE AGENCY REPURPOSE CANADARM3 TECHNOLOGIES TO DELIVER ROBOTICS TO THE MOON",
+      "description": "TORONTO, Dec. 8, 2026 /CNW/ -- MDA Space Ltd. (TSX: MDA) (NYSE: MDA), a trusted mission partner to the rapidly expanding global space industry, today",
+      "url": "https://biztoc.com/x/695bd34bad378b29",
+      "urlToImage": "https://cdn.biztoc.com/695bd34bad378b29_s.webp",
+      "publishedAt": "2026-12-08T13:32:56Z",
+      "content": "TORONTO, Dec. 8, 2026 /CNW/ -- MDA Space Ltd. (TSX: MDA) (NYSE: MDA), a trusted mission partner to the rapidly expanding global space industry, today\r\nThis story appeared on financialpost.com, 2026-1… [+13 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
+      "description": "Matias Gay’s free FM-1 Multiverse 1.0 combines 12 audiovisual instruments into two selectable firmware packages for the M-VAVE FM-1, with individual sounds, visuals, controls and GPL-licensed source code.… Read More FM-1 Multiverse 1.0 Brings 12 New Audiovisu…",
+      "url": "https://www.synthtopia.com/content/2026/12/08/fm-1-multiverse-1-0-brings-12-new-audiovisual-instruments-to-m-vave-fm-1/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/10/m-wave-fm-1-1-synthesizer.jpg",
+      "publishedAt": "2026-12-08T13:31:25Z",
+      "content": "Independent developer Matias Gay has introduced FM-1 Multiverse 1.0, a free collection of 12 audiovisual instruments for the M-VAVE FM-1.\r\nThe release combines the instruments into two firmware packa… [+1032 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Provideocoalition.com"
+      },
+      "author": "PVC News Staff",
+      "title": "Fujifilm Releases GFX ETERNA 55 Firmware 1.20 With ProRemote Support and MXF Playback",
+      "description": "Fujifilm has released firmware version 1.20 for the GFX ETERNA 55. The update adds support for ETERNA ProRemote and the VF-GFXC2 viewfinder, and enables in-camera MXF playback. Remote camera control The ETERNA ProRemote app runs on iOS and iPadOS 17 or later,…",
+      "url": "https://www.provideocoalition.com/fujifilm-gfx-eterna-55-firmware-1-20/",
+      "urlToImage": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2550b-1024x683.jpg",
+      "publishedAt": "2026-12-08T13:23:13Z",
+      "content": "Fujifilm has released firmware version 1.20 for the GFX ETERNA 55. The update adds support for ETERNA ProRemote and the VF-GFXC2 viewfinder, and enables in-camera MXF playback.\r\nThe Fujifilm GFX Eter… [+2348 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "ABB Robotics and Meltio Help U.S. Manufacturers Take Parts Supply Into Their Own Hands",
+      "description": "U.S.-built systems help manufacturers produce parts locally, reduce downtime and strengthen domestic production\n- New Meltio Robot Cell cuts manufacturing time for metal parts from three days to three hours\n- Latest technology supports on-demand production an…",
+      "url": "https://biztoc.com/x/80cefbe397253baf",
+      "urlToImage": "https://cdn.biztoc.com/80cefbe397253baf_s.webp",
+      "publishedAt": "2026-12-08T13:04:36Z",
+      "content": "U.S.-built systems help manufacturers produce parts locally, reduce downtime and strengthen domestic production- New Meltio Robot Cell cuts manufacturing time for metal parts from three days to three… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Mihai Matei",
+      "title": "Samsung monthly updates: December 2026 security patch detailed",
+      "description": "Samsung hasn't released the December 2026 security patch yet, but the official bulletin is now available online. As usual, the firmware will address vulnerabilities found in Android OS and Samsung's own software. On the Android side, the December 2026 securit…",
+      "url": "https://www.sammobile.com/news/samsung-monthly-updates-december-2026-security-patch-detailed/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/09/Galaxy-Z-Flip-8-review-One-UI-9.jpg",
+      "publishedAt": "2026-12-08T13:03:11Z",
+      "content": "Samsung hasn't released the December 2026 security patch yet, but the official bulletin is now available online. As usual, the firmware will address vulnerabilities found in Android OS and Samsung's … [+783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "AP",
+      "title": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
+      "description": "Tesla and SpaceX have called off their proposed merger after failing to agree on deal terms, including valuation, Reuters reported. The announcement ends months of discussions over what could have been the largest corporate merger in history, combining Tesla'…",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/valuation-deadlock/slideshow/136562390.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136562390,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+      "publishedAt": "2026-12-08T12:59:30Z",
+      "content": "Dec 08, 2026, 06:33:54 PM IST\r\nTesla and SpaceX have called off their proposed merger after failing to agree on deal terms, including valuation, Reuters reported. The announcement ends months of disc… [+1567 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Hannes Brecher",
+      "title": "Leica cracks down on AI camera hacks, teases exciting feature",
+      "description": "Artificial intelligence makes it easier than ever to bypass security mechanisms and modify camera firmware. Leica now plans to take action against these practices, but also hints that customers may eventually be able to create and share their own Leica Looks …",
+      "url": "https://www.notebookcheck.net/Leica-cracks-down-on-AI-camera-hacks-teases-exciting-feature.1471799.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Leica-Q3-F1.jpg",
+      "publishedAt": "2026-12-08T12:39:00Z",
+      "content": "From OM System to Hasselblad, the firmware of numerous cameras has been modified with the help of AI models over the past few months. These modifications can be used to port features from newer model… [+1194 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Why Wall Street’s New $300 Target for CrowdStrike Might Actually Be Too Conservative",
+      "description": "Why Wall Street’s New $300 Target for CrowdStrike Might Actually Be Too Conservative\nCrowdStrike (NASDAQ:CRWD | CRWD Price Prediction) has repositioned itself as AI security infrastructure, and CEO George Kurtz now calls Falcon “the security operating system …",
+      "url": "https://biztoc.com/x/e1f422f9ba480e8d",
+      "urlToImage": "https://cdn.biztoc.com/e1f422f9ba480e8d_s.webp",
+      "publishedAt": "2026-12-08T12:31:16Z",
+      "content": "Why Wall Streets New $300 Target for CrowdStrike Might Actually Be Too ConservativeCrowdStrike (NASDAQ:CRWD | CRWD Price Prediction) has repositioned itself as AI security infrastructure, and CEO Geo… [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "steanlab",
+      "title": "Show HN: LibreS3Lite – Open firmware for cloud-dead Picooc S3 Lite scales",
+      "description": "Cloud-free ESP8266EX firmware & 10-metric 50 kHz BIA engine for Picooc S3 Lite Wi-Fi scales: MQTT, Home Assistant Auto-Discovery, Webhooks & Health Connect. - steanlab/LibreS3Lite",
+      "url": "https://github.com/steanlab/LibreS3Lite",
+      "urlToImage": "https://repository-images.githubusercontent.com/1488275329/638196fc-7c7c-4d2d-a2bf-d722f79649f0",
+      "publishedAt": "2026-12-08T12:08:41Z",
+      "content": "An open-source project (MIT License) providing cloud-free firmware and a complete local body composition calculation stack for the Picooc S3 Lite Wi-Fi smart scale (ESP8266EX revision). It preserves … [+5087 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Linux-Kernel 5.10 und 5.15: RIP - heise online",
+      "description": "<ol><li>Linux-Kernel 5.10 und 5.15: RIP  heise online\r\n</li><li>Linux-Kernel 5.10 und 5.15 erreichen ihr Supportende  Linux-Magazin\r\n</li><li>Linux 5.10.y und 5.15.y haben Upstream-EOL erreicht  NeoTeo\r\n</li><li>Linux 5.10 und 5.15: Support endet mit Tausende…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiekFVX3lxTE1RXzB2U29nVzFFTlV1d21GbEdfUjhFZm9nTkl1b1JGWjJWOThMVjR1clNZNW1RdTFCUXdKalJZbDJGQTVOanRmUGFnN1B3R1prdGtPbDMwR3Y0RFI4MFF3Z2VucGVyVTRaSXdNakpjamY3dUtJbm9aVER3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDT14M2_BrjHj1AggOIXoplcpVjd3N44ucFGHdSCFmu3ss3hInO_Qgyr1oOoYSYLCfaLjsgbF765E5v0U9nXVpdIx4lHbL3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:05:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Microsoft Finally Makes Windows 11 Laptops Wake Up Faster From Sleep Without Unnecessarily Draining Their Batteries",
+      "description": "If you've ever opened your Windows 11 laptop expecting to immediately pick up where you left off, only to be greeted by a lengthy loading screen or, worse yet, a completely drained battery, you're certainly not alone. Microsoft has acknowledged these longstan…",
+      "url": "https://wccftech.com/microsoft-finally-makes-windows-11-laptops-wake-up-faster-from-sleep-without-unnecessarily-draining-their-batteries/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-25.jpg",
+      "publishedAt": "2026-12-08T12:04:39Z",
+      "content": "If you've ever opened your Windows 11 laptop expecting to immediately pick up where you left off, only to be greeted by a lengthy loading screen or, worse yet, a completely drained battery, you're ce… [+3456 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Hitachi Energy RTU500 series CMU",
+      "description": "View CSAF\nSummary\nHitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Rec…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "content": "87 Affected Products\r\nRTU500 series CMU Firmware versions 13.5.1 13.5.4\r\nProduct Status: known_affected, recommended\r\nRemediations\r\nVendor fixUpdate to CMU Firmware version 13.9.2\r\nMitigationFollow g… [+17189 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "description": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applicatio…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "content": "10 Affected Products\r\nEnergy Management System Plus All Versions\r\nProduct Status: fixed, known_affected\r\nRemediations\r\nMitigationSchneider Electric is working on a remediation and will update this se… [+5484 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityweek.com"
+      },
+      "author": "Associated Press",
+      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "description": "Transnet Port Terminals said a key operating system was taken offline after the attack.\nThe post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+      "urlToImage": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "content": "South Africas state-owned ports operator on Monday began restoring operations at five container terminals in Durban the countrys busiest port that were halted over the weekend after what the company … [+2794 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fujirumors.com"
+      },
+      "author": "Patrick",
+      "title": "Fujifilm Updates GFX Eterna 55 and Releases Firmware Update Roadmap",
+      "description": "Fujifilm has released a new update 1.20 for the GFX Eterna 55 as well as an updated firmware roadmap – previous roadmap here. All details below. Fujifilm has recently slashed the price of the GFX Eterna 55, selling it for $9,999 instead of $16,500 if you get …",
+      "url": "https://www.fujirumors.com/fujifilm-updates-gfx-eterna-55-and-releases-firmware-update-roadmap/",
+      "urlToImage": "https://www.fujirumors.com/wp-content/uploads/2026/12/GFX-Eterna-55-Firmware.jpg",
+      "publishedAt": "2026-12-08T11:48:22Z",
+      "content": "Fujifilm has released a new update 1.20 for the GFX Eterna 55 as well as an updated firmware roadmap – previous roadmap here. All details below.\r\nFujifilm has recently slashed the price of the GFX Et… [+5065 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MarTech Series"
+      },
+      "author": "Business Wire",
+      "title": "Emergent Launches AI Video Agent and Social Media Manager, Giving SMBs an AI Marketing Team to Build and Grow Autonomous Businesses",
+      "description": "Emergent, the AI operating system for small businesses, announced the launch of Video Agent, an AI-powered solution that transforms simple ideas into high-quality, production-ready video advertisements",
+      "url": "https://martechseries.com/video/video-platforms/emergent-launches-ai-video-agent-and-social-media-manager-giving-smbs-an-ai-marketing-team-to-build-and-grow-autonomous-businesses/",
+      "urlToImage": "https://martechseries.com/wp-content/uploads/2026/11/MarTech-Series-11.jpg",
+      "publishedAt": "2026-12-08T11:33:52Z",
+      "content": "Emergent, the AI operating system for small businesses, announced the launch of Video Agent, an AI-powered solution that transforms simple ideas into high-quality, production-ready video advertisemen… [+4593 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": "Marc Stöckel",
+      "title": "Über TCP-Ports: Neun Jahre alte Linux-Lücke ermöglicht Lauschangriff",
+      "description": "Im Linux-Kernel klafft seit 2017 eine Sicherheitslücke, mit der sich unter bestimmten Bedingungen unbemerkt TCP-Traffic mitschneiden lässt. (Sicherheitslücke, Linux-Kernel)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html&referer=https%3A%2F%2Ft.co%2Fe92a7294fa",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T11:33:01Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "thfeed",
+      "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
+      "description": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187001569",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T10:32:05Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "editors@tomshardware.com (Jhet Borja) , Jhet Borja",
+      "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
+      "description": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
+      "url": "https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/FZYWmLyY9kU7VxzyJh4JEC-2560-80.jpg",
+      "publishedAt": "2026-12-08T10:25:00Z",
+      "content": "You could easily turn any TV into a smart one with the myriad of smart TV sticks you can buy online. However, thats not what software engineer Quentin Santos wanted. His TV is already connected to hi… [+2396 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aps.org"
+      },
+      "author": "M. A. Rajabpour",
+      "title": "Microscopic origin of the Shannon-Rényi boundary phase in the critical Ising chain",
+      "description": "Shannon-R\\'enyi entropies extract universal information from the full measurement distribution of a quantum many-body state and have recently become experimentally accessible probes of conformal data. Yet their microscopic evaluation remains difficult even in…",
+      "url": "https://link.aps.org/doi/10.1103/c6tr-pw57",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "content": "Shannon-Rényi entropies extract universal information from the full measurement distribution of a quantum many-body state and have recently become experimentally accessible probes of conformal data. … [+938 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Infosecurity Magazine"
+      },
+      "author": "Phil Muncaster",
+      "title": "South African Port Giant Transnet Reboots After Malware Incident",
+      "description": "Transnet declared a major incident impacting its NAVIS terminal operating system",
+      "url": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
+      "urlToImage": "https://assets.infosecurity-magazine.com/webpage/og/a0e39bce-f779-4ec9-abec-2060981b6f96.jpg",
+      "publishedAt": "2026-12-08T09:30:00Z",
+      "content": "South Africas state-owned terminal operator has revealed it is commencing a phased recovery after declaring a major incident on December 4 following a malware infection.\r\nTransnet Port Terminals (TPT… [+2436 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Tesla Bull Ross Gerber blames Elon Musk for Tesla and SpaceX failing to agree on a merger; says: He has the habit of …",
+      "description": "The recent merger talks between Tesla and SpaceX fell apart due to disputes over company valuation and the division of ownership. Ross Gerber emphasized that Elon Musk's statements complicated the negotiations. Tesla's special committee chose to reject the me…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/tesla-bull-ross-gerber-blames-elon-musk-for-tesla-and-spacex-failing-to-agree-on-a-merger-says-he-has-the-habit-of-/articleshow/136555063.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136555077/136555077.jpg",
+      "publishedAt": "2026-12-08T09:24:11Z",
+      "content": "Tesla Bull and Gerber Kawasaki Wealth Management co-founder Ross Gerber has now blamed Elon Musk for the collapse of merger talks between Tesla and SpaceX. Gerber argued that the billionaire’s habit … [+4783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Staff",
+      "title": "Youibot’s Hong Kong IPO: How Its Robots Entered Semiconductor Factories",
+      "description": "Editor’s note: This article is republished from Jumpstart, a TechNode Group publication. Chinese robotics company Youibot passed its Hong Kong IPO listing hearing on November 29, bringing its factory automation business closer to the public markets. Founded i…",
+      "url": "https://technode.com/2026/12/08/youibot-hong-kong-ipo-semiconductor-robots/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-08T09:22:13Z",
+      "content": "Every Wednesday and Friday, TechNodes Briefing newsletter delivers a roundup of the most important news in China tech, straight to your inbox.\r\nEditors note: This article is republished from Jumpstar… [+7982 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Antaranews.com"
+      },
+      "author": "PR Wire",
+      "title": "RoboSense Reports Third Quarter 2026 Unaudited Financial Results",
+      "description": "RoboSense Technology Co., Ltd (\"RoboSense\" or the \"Company\") (HKEX: 02498), a pioneering robotics technology platform company for Physical ...",
+      "url": "https://en.antaranews.com/news/448443/robosense-reports-third-quarter-2026-unaudited-financial-results",
+      "urlToImage": "https://cdn.antaranews.com/cache/1200x800/2026/12/08/ROBOSENSE.jpg",
+      "publishedAt": "2026-12-08T09:21:08Z",
+      "content": "Key Financial &amp; Operational Highlights<ul><li>Quarterly revenue was RMB672.7 million, up 65.2% year over year</li><li>Quarterly LiDAR sales volume was approximately 575,500 units, up 210.1% year … [+4547 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Hartley Charlton",
+      "title": "Apple Announced AirPods Max Six Years Ago Today",
+      "description": "Apple announced the AirPods Max six years ago today, marking the company's first push into the high-end over-ear headphones market under its own brand name.\n\n\n\n\n\nRumors about Apple's work on a pair of high-end headphones, at the time believed to be called the…",
+      "url": "https://www.macrumors.com/2026/12/08/apple-announced-airpods-max-six-years-ago/",
+      "urlToImage": "https://images.macrumors.com/t/osTwhOYrVIcKazV00XmXPxIc07g=/1600x0/article-new/2024/02/Airpods-Max-Feature-Blue.jpg",
+      "publishedAt": "2026-12-08T09:00:12Z",
+      "content": "Apple announced the AirPods Max six years ago today, marking the company's first push into the high-end over-ear headphones market under its own brand name.\r\nRumors about Apple's work on a pair of hi… [+3525 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "Samsung updates Galaxy M15 with One UI 9.0 (Android 17)",
+      "description": "Samsung has released a new software update for the Galaxy M15. It brings the much-awaited One UI 9.0. Based on Android 17, it brings a bunch of new features. The update also packs the November 2026 security patch, which addresses 179 vulnerabilities present i…",
+      "url": "https://www.sammobile.com/news/samsung-updates-galaxy-m15-with-one-ui-9-0-android-17/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/09/Galaxy-S26-FE-review-12.jpg",
+      "publishedAt": "2026-12-08T08:53:37Z",
+      "content": "Samsung has released a new software update for the Galaxy M15. It brings the much-awaited One UI 9.0. Based on Android 17, it brings a bunch of new features. The update also packs the November 2026 s… [+978 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Invntr.dev"
+      },
+      "author": "yashodhanmohan",
+      "title": "Show HN: Invntr – Sandboxed engineering lab and blind AI peer review (Rust)",
+      "description": "Invntr is an open-source sandboxed verification kernel and package registry for autonomous agents. Every instrument passes known-answer physics before it may run, every reading traces to a journaled run ID, and an adversarial reviewer tries to break every cla…",
+      "url": "https://invntr.dev",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T07:42:37Z",
+      "content": "<ol><li>An agent writes an instrument\r\nA folder with a program and a short manifest: what goes in, what comes out, in which units.\r\n</li><li>It has to get known answers right\r\nTextbook formulas, exac… [+2238 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Soundonsound.com"
+      },
+      "author": "Luke Wood",
+      "title": "Sound Devices reveal 8-Series v12 Firmware",
+      "description": "Sound Devices have just released a major firmware update that brings a powerful new Mix Automation feature to their 833, 888, and Scorpio mixer-recorders.",
+      "url": "https://www.soundonsound.com/news/sound-devices-reveal-8-series-v12-firmware",
+      "urlToImage": "https://dt7v1i9vyp3mf.cloudfront.net/styles/news_large/s3/imagelibrary/s/sound_devices_mix_automation-hc6STXvkwSO5bUMlytrSdEajO4jqBcxj.jpg",
+      "publishedAt": "2026-12-08T07:30:00Z",
+      "content": "Sound Devices have just released a major firmware update that brings some powerful new features to their 833, 888, and Scorpio mixer-recorders. The update includes a number of enhancements, but the m… [+1930 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Soundonsound.com"
+      },
+      "author": "Luke Wood",
+      "title": "Sound Devices 8-Series v12 Firmware",
+      "description": "Sound Devices have just released a major firmware update that brings a powerful new Mix Automation feature to their 833, 888, and Scorpio mixer-recorders.",
+      "url": "https://www.soundonsound.com/news/sound-devices-8-series-v12-firmware",
+      "urlToImage": "https://www.soundonsound.com/s3/files/styles/news_large/s3/imagelibrary/s/sound_devices_mix_automation.jpg",
+      "publishedAt": "2026-12-08T07:30:00Z",
+      "content": "Sound Devices have just released a major firmware update that brings some powerful new features to their 833, 888, and Scorpio mixer-recorders. The update includes a number of enhancements, but the m… [+1930 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Antaranews.com"
+      },
+      "author": "PR Wire",
+      "title": "SANY Advances Toward an AI-Native Robotics Future at bauma CHINA 2026",
+      "description": "Step into SANY's intelligence hall at bauma CHINA 2026, and tomorrow's job site is already at work. An autonomous wheel loader plans its own route and ...",
+      "url": "https://en.antaranews.com/news/448347/sany-advances-toward-an-ai-native-robotics-future-at-bauma-china-2026",
+      "urlToImage": "https://cdn.antaranews.com/cache/1200x800/2026/12/08/sany-hall.jpg",
+      "publishedAt": "2026-12-08T07:28:54Z",
+      "content": "Shanghai (ANTARA/PRNewswire)- Step into SANY's intelligence hall at bauma CHINA 2026, and tomorrow's job site is already at work. An autonomous wheel loader plans its own route and loads material una… [+2930 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "DeepSeek takes stake in Shanghai robotics startup",
+      "description": "DeepSeek has acquired a roughly 1.25% stake in Shanghai-based robotics startup Wenyu Wali, according to corporate records cited by The Beijing News. The investment was recorded as part of an angel financing round completed on December 3. The startup was estab…",
+      "url": "https://technode.com/2026/12/08/deepseek-takes-stake-in-shanghai-robotics-startup/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-08T06:15:50Z",
+      "content": "DeepSeek has acquired a roughly 1.25% stake in Shanghai-based robotics startup Wenyu Wali, according to corporate records cited by The Beijing News. The investment was recorded as part of an angel fi… [+708 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Arnaud Fanthomme, Research Scientist, Escape, Sponsored",
+      "title": "AI agents escape significantly less once you close the door",
+      "description": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It…",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/30065344/containers-drawing-1500.webp",
+      "publishedAt": "2026-12-08T06:00:35Z",
+      "content": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had … [+9939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "Galaxy A24 One UI 9.0 (Android 17) update goes global",
+      "description": "Last month, Samsung started rolling out One UI 9.0 (Android 17) to the Galaxy A24. The brand offered it first in its home country, South Korea. Now, the company has begun releasing it in more countries, with Thailand being one of the first regions to get it. …",
+      "url": "https://www.sammobile.com/news/galaxy-a24-one-ui-9-0-android-17-update-goes-global/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/09/One-UI-9.jpg",
+      "publishedAt": "2026-12-08T05:42:32Z",
+      "content": "Last month, Samsung started rolling out One UI 9.0 (Android 17) to the Galaxy A24. The brand offered it first in its home country, South Korea. Now, the company has begun releasing it in more countri… [+916 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Goodereader"
+      },
+      "author": "Michael Kozlowski",
+      "title": "Full Review of the reTerminal Sticky",
+      "description": "Turn Sticky into a pocket-sized e-reader with CrossPoint, CrossInk, or CrossMux firmware. Carry your favorite books wherever you go and enjoy distraction-free reading time.\nThe post Full Review of the reTerminal Sticky first appeared on Good e-Reader.",
+      "url": "https://goodereader.com/blog/electronic-readers/full-review-of-the-reterminal-sticky",
+      "urlToImage": "https://media.goodereader.com/blog/uploads/images/2026/12/08003707/P1390637.JPG",
+      "publishedAt": "2026-12-08T05:00:23Z",
+      "content": "The Seeed Studio reTerminal Sticky is a compact, magnetic 3.97-inch e-paper display built as an AI-powered digital sticky note, smart home panel, and open-source pocket e-reader. Retailing for $49 US… [+2106 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Taipei Jenchieh Chiang",
+      "title": "Japan targets physical AI leadership as Nvidia, Qualcomm expand robotics push",
+      "description": "Japan has made physical AI one of 17 national growth strategies, targeting the deployment of 10 million AI robots and more than 30% of the global market by 2040. The initiative aims to use Japan's manufacturing base and address labor shortages caused by a shr…",
+      "url": "https://www.digitimes.com/news/a20261208PD208/nvidia-qualcomm-market-manufacturing-growth.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261208PD208_files/2_b.jpg",
+      "publishedAt": "2026-12-08T03:26:36Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Leicarumors.com"
+      },
+      "author": "LR admin",
+      "title": "Msetter: a new free web app to configure Leica M11, M11-P, M11 Monochrom, and M-EV1 settings on a big screen",
+      "description": "A reader emailed me saying he reverse-engineered the Leica M11-P firmware to make it easier to save and load camera configurations across bodies, and released the result as a free web app called Msetter. Instead of scrolling through menus on the back of the c…",
+      "url": "https://leicarumors.com/2026/12/07/msetter-a-new-free-web-app-to-configure-leica-m11-m11-p-m11-monochrom-and-m-ev1-settings-on-a-big-screen.aspx/",
+      "urlToImage": "http://leicarumors.com/wp-content/uploads/2026/12/Msetter-free-web-app-configure-Leica-M11-M11-P-M11-Monochrom-M-EV1-settings-on-big-screen-desktop-1.jpeg",
+      "publishedAt": "2026-12-08T01:24:12Z",
+      "content": "A reader emailed me saying he reverse-engineered the Leica M11-P firmware to make it easier to save and load camera configurations across bodies, and released the result as a free web app called Mset… [+897 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "kimoupro",
+      "title": "Show HN: Vesper, an open source coding agent for terminal and desktop",
+      "description": "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama. - Kernel-Hunter/vesper",
+      "url": "https://github.com/Kernel-Hunter/vesper",
+      "urlToImage": "https://opengraph.githubassets.com/a051a4b44673baf0a227b39d65432e597860876c5249985e19e1f576c41a8fec/Kernel-Hunter/vesper",
+      "publishedAt": "2026-12-08T01:14:01Z",
+      "content": "macOS and Linux:\r\ncurl -fsSL https://raw.githubusercontent.com/Kernel-Hunter/vesper/main/install.sh | bash\r\nWindows (PowerShell):\r\nirm https://raw.githubusercontent.com/Kernel-Hunter/vesper/main/inst… [+43221 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mitchellrepublic.com"
+      },
+      "author": "Landon Dierks, The Daily Republic, Mitchell, S.D",
+      "title": "South Dakota Prep Media preseason basketball polls for 2026-27: Kernel girls open at No. 4 in Class AA",
+      "description": "Dec. 7—MITCHELL — The Mitchell High School girls basketball team will tip off its 2026-27 season as the No. 4-ranked team in Class AA, per the preseason South Dakota Prep Media poll issued on Monday. The Kernels garnered 40 vote points in the preseason poll, …",
+      "url": "https://www.mitchellrepublic.com/sports/prep/south-dakota-prep-media-preseason-basketball-polls-for-2026-27-kernel-girls-open-at-no-4-in-class-aa",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+      "publishedAt": "2026-12-08T00:47:00Z",
+      "content": "Dec. 7MITCHELL The Mitchell High School girls basketball team will tip off its 2026-27 season as the No. 4-ranked team in Class AA, per the preseason South Dakota Prep Media poll issued on Monday.\r\nT… [+4929 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Antaranews.com"
+      },
+      "author": "PR Wire",
+      "title": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
+      "description": "-Speria and Apelie Robotics, a research and development company and parent of AviRobots, are partnering to explore how intelligent automation and robotics ...",
+      "url": "https://en.antaranews.com/news/448243/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming",
+      "urlToImage": "https://img.antaranews.com/cache/1200x800/no-image.jpg",
+      "publishedAt": "2026-12-08T00:32:25Z",
+      "content": "Stockholm--(ANTARA/Business Wire)--Speria and Apelie Robotics, a research and development company and parent of AviRobots, are partnering to explore how intelligent automation and robotics could be i… [+2614 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "Intel Wildcat Lake-R Shows Up in Linux Patch as a \"Refresh\"",
+      "description": "The rumored \"Wildcat Lake-R\" has surfaced again which is expected to be a refresh of Intel's budget mobile CPU lineup. Intel's first Linux kernel patch for \"Wildcat Lake-R\" showed up on the kernel mailing list on December 1. The patch doesn't say much, but th…",
+      "url": "https://www.techpowerup.com/355567/intel-wildcat-lake-r-shows-up-in-linux-patch-as-a-refresh",
+      "urlToImage": "https://www.techpowerup.com/img/ctCbBzCJHcKAhxDC.jpg",
+      "publishedAt": "2026-12-08T00:22:14Z",
+      "content": "The rumored \"Wildcat Lake-R\" has surfaced again which is expected to be a refresh of Intel's budget mobile CPU lineup. Intel's first Linux kernel patch for \"Wildcat Lake-R\" showed up on the kernel ma… [+1369 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "John Gibson, Serena Cheung",
+      "title": "Accelerating hybrid cloud and AI innovation with Red Hat at AWS re:Invent 2026",
+      "description": "Enterprises are rapidly scaling AI workloads, modernizing applications, and expanding Kubernetes across hybrid cloud estates. Yet platform, security, and operations teams navigate familiar friction: inconsistent operating system (OS) baselines, vulnerability …",
+      "url": "https://www.redhat.com/en/blog/red-hat-aws-reinvent-2026-accelerating-hybrid-cloud-and-ai-innovation",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-virtualization-pattern-A.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "Enterprises are rapidly scaling AI workloads, modernizing applications, and expanding Kubernetes across hybrid cloud estates. Yet platform, security, and operations teams navigate familiar friction: … [+7250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tails.net"
+      },
+      "author": null,
+      "title": "Tails: Tails 7.19",
+      "description": "New feature\n\n\n<ul>\n<li>Warn when the Persistent Storage is getting full.\r\n\n\n\r\n</li>\n</ul>\n\n\nChanges and updates\n\n\n<ul>\n<li>Update Tor Browser to 16.0.4.\r\n</li>\n<li>Update the Tor client to 0.4.9.18.\r\n</li>\n<li>Update the Linux kernel to 6.12.121.\r\n</li>\n<li>U…",
+      "url": "https://tails.net/news/version_7.19/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "New feature\r\n<ul><li>Warn when the Persistent Storage is getting full.\r\n</li></ul>Changes and updates\r\n<ul><li>Update Tor Browser to 16.0.4.\r\n</li><li>Update the Tor client to 0.4.9.18.\r\n</li><li>Upd… [+1058 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ruby-lang.org"
+      },
+      "author": null,
+      "title": "Ruby 4.1.0-preview2 Released",
+      "description": "We are pleased to announce the release of Ruby 4.1.0-preview2.\nRuby 4.0 introduces Ractor local GC, Windows support of YJIT, autoload_relative,\nand adds many improvements.\n\nRactor improvements\n\nA lot of work has gone into making Ractors more stable, performan…",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/",
+      "urlToImage": "https://www.ruby-lang.org/images/og-image.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "Posted by naruse on 8 Dec 2026\r\nWe are pleased to announce the release of Ruby 4.1.0-preview2.\r\nRuby 4.0 introduces Ractor local GC, Windows support of YJIT, autoload_relative,\r\nand adds many improve… [+25270 chars]"
+    }
+  ]
+}

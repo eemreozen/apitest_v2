@@ -1,0 +1,331 @@
+{
+  "status": "ok",
+  "totalResults": 25,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Thurrott.com"
+      },
+      "author": "Paul Thurrott",
+      "title": "Tailscale Makes Remote Connectivity Simpler and Safer For Free ⭐",
+      "description": "Tailscale is a free, open source, simple, and secure solution for remotely accessing computers and other devices across the Internet. I’m experimenting with it now on a NAS to see whether it’s a good complement to Synology Drive and a seamless way to stream m…",
+      "url": "https://www.thurrott.com/review/344347/tailscale-makes-remote-connectivity-simpler-and-safer-for-free",
+      "urlToImage": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/11/tailspin-apple-tv.jpg",
+      "publishedAt": "2026-11-29T23:01:06Z",
+      "content": "Tailscale is a free, open source, simple, and secure solution for remotely accessing computers and other devices across the Internet. I'm experimenting with it now on a NAS to see whether it's a good… [+2776 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Hermes_dev",
+      "title": "Show HN: Supalock – Open-source security scanner and agent skills for Supabase",
+      "description": "Find the leaks in your Lovable, Bolt, v0, Cursor &amp; Claude Code Supabase app before someone else dumps your database. 128 curated vulnerability patterns, 76 static checks, 8 Open Agent Skills, 4...",
+      "url": "https://github.com/hermes-lekkas/supalock",
+      "urlToImage": "https://opengraph.githubassets.com/920b188604e9c77d0a0a23aca769ef306b4d2cb9ea638ba6acb89d429e7f95ef/hermes-lekkas/supalock",
+      "publishedAt": "2026-11-29T21:35:26Z",
+      "content": "Find the leaks in your Lovable, Bolt, v0, Cursor &amp; Claude Code Supabase app before someone else dumps your database.\r\nSupalock is a local-first, open-source security scanner + multi-agent skill b… [+9307 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "VIXER 2.1 Video Mixer Adds Multichannel Audio, Four-Screen Video Mapping",
+      "description": "VIXER 2.1 is a free, open-source audio-reactive video mixer with multichannel audio, a DAW-style timeline, projection mapping, automation and up to four independent video outputs.… Read More VIXER 2.1 Video Mixer Adds Multichannel Audio, Four-Screen Video Map…",
+      "url": "https://www.synthtopia.com/content/2026/11/29/vixer-2-1-video-mixer-adds-multichannel-audio-four-screen-video-mapping/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/11/feliciano-chiriaco-vixer-interface.jpg",
+      "publishedAt": "2026-11-29T21:23:48Z",
+      "content": "Developer Feliciano Chiriaco has released VIXER 2.1, a free, open-source audio-reactive video mixer for live performance, projection mapping and VJ work.\r\nThe latest beta adds multichannel audio supp… [+2565 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tone3000.com"
+      },
+      "author": null,
+      "title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+      "description": "The most accurate and best sounding amp modeling technology in history. Open source. Runs on a $3 chip. Available now.",
+      "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+      "urlToImage": "https://cdn.sanity.io/images/cwdo0dfy/production/6c9cc8ebe86890652a02ab47cd05d8c62c98c67a-1280x720.png",
+      "publishedAt": "2026-11-29T21:05:26Z",
+      "content": "Today we're launching Architecture 2 (A2), the next generation of Neural Amp Modeler (NAM) built by TONE3000, in partnership with NAM creator Steve Atkinson.\r\nA2 lets anyone create hyper-accurate neu… [+7847 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "authentik version/2026.11.0-rc3",
+      "description": "Provides open-source SSO and identity provider functionality with SAML, OAuth2/OIDC, LDAP, and RADIUS support for centralized authentication, authorization, and access management.",
+      "url": "https://kitploit.com/en/posts/authentik-4bccc37061094f52",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/50747/f3ebbcd539b9e915df894173e2c1f8b932d85a067fe4aaa1a85dfe94e7ec8ab2-social-v1.webp",
+      "publishedAt": "2026-11-29T20:26:08Z",
+      "content": "What is authentik?\r\nauthentik is an open-source Identity Provider (IdP) for modern SSO. It supports SAML, OAuth2/OIDC, LDAP, RADIUS, and more, designed for self-hosting from small labs to large produ… [+1159 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Arxiv.org"
+      },
+      "author": "Jeremy G. Siek, Matthew Heimerdinger, Tianyu Chen, Darshal Shetty",
+      "title": "Denotational Results in Compiler Correctness and Comparisons with Operational",
+      "description": "Anyone setting out to prove a compiler correct must choose a style of semantics. The CakeML and CompCert projects, among others, show that operational semantics such as abstract machines and interpreters are viable choices. In this paper we explore whether de…",
+      "url": "https://arxiv.org/abs/2611.31724",
+      "urlToImage": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "publishedAt": "2026-11-29T19:12:18Z",
+      "content": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\r\nBoth individuals and organizations that work with arXivLabs have embraced and acce… [+257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Patchy Is a Free, Open-Source Photoshop Alternative With 98.7% PSD Rendering Accuracy, Outperforming GIMP, Krita, and Photopea in Developer Tests",
+      "description": "If you're tired of paying for an Adobe Photoshop subscription but reluctant to switch to an alternative due to concerns over Photoshop Document (PSD) compatibility, Patchy might be exactly what you've been looking for. The rapidly evolving, free, and open-sou…",
+      "url": "https://wccftech.com/patchy-is-a-free-open-source-photoshop-alternative-with-98-7-psd-rendering-accuracy-outperforming-gimp-krita-and-photopea-in-developer-tests/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-86.jpg",
+      "publishedAt": "2026-11-29T19:00:00Z",
+      "content": "If you're tired of paying for an Adobe Photoshop subscription but reluctant to switch to an alternative due to concerns over Photoshop Document (PSD) compatibility, Patchy might be exactly what you'v… [+3680 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "Long-Time Slashdot Reader Open Sources 'QuakeC Studio' IDE with Quick Edit-and-Play Loop",
+      "description": "In 1996 John Carmack developed QuakeC, a compiled language for programming Quake. \n\n30 years later Arlo (Slashdot reader #1,223) stopped by with an early Christmas present:\n\nI've been building QuakeC Studio, a free, open-source IDE for QuakeC. It runs on macO…",
+      "url": "https://games.slashdot.org/story/26/11/29/0526245/long-time-slashdot-reader-open-sources-quakec-studio-ide-with-quick-edit-and-play-loop",
+      "urlToImage": "https://a.fsdn.com/sd/topics/topicquake.gif",
+      "publishedAt": "2026-11-29T18:15:00Z",
+      "content": "In 1996 John Carmack developed QuakeC, a compiled language for programming Quake.30 years later Arlo (Slashdot reader #1,223) stopped by with an early Christmas present:\r\nI've been building QuakeC St… [+1425 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
+      "description": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resources as code. You can now version, review,…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic… [+1299 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Europa.eu"
+      },
+      "author": null,
+      "title": "Levers of influence: Africa - Securing interests",
+      "description": "Levers of influence: Africa - Securing interests\nchristian.diet…\nSun, 11/29/2026 - 18:51\n\n\n 10 minutes\n \n \r\n\n\r\n\nKey takeaways\r\n\n<ul>\n<li>The EU, the US, China, India and Türkiye stand out for the breadth of their engagement with the continent, but none plays …",
+      "url": "https://www.iss.europa.eu/publications/analysis/levers-influence-africa-securing-interests",
+      "urlToImage": "https://www.iss.europa.eu/sites/default/files/2026-11/sec.jpg",
+      "publishedAt": "2026-11-29T17:51:07Z",
+      "content": "Arms transfers(1)\r\nBetween 2016 and 2025, Russia, France, and the US were the largest suppliers of arms to African countries, followed by Germany and China. Taken together, the top five suppliers acc… [+7991 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Europa.eu"
+      },
+      "author": null,
+      "title": "Levers of influence: Middle East and the Gulf - Securing interests",
+      "description": "Levers of influence: Middle East and the Gulf - Securing interests\nchristian.diet…\nSun, 11/29/2026 - 18:49\n\n\n 7 minutes\n \n \r\n\n\r\n\nKey takeaways\r\n\n<ul>\n<li>The US remains the main security partner in the Middle East and the Gulf. It has been the primary arms su…",
+      "url": "https://www.iss.europa.eu/publications/analysis/levers-influence-middle-east-and-gulf-securing-interests",
+      "urlToImage": "https://www.iss.europa.eu/sites/default/files/2026-11/sec.jpg",
+      "publishedAt": "2026-11-29T17:49:34Z",
+      "content": "Arms transfers(2)\r\nThe US has been the main arms provider to the region, particularly to Saudi Arabia, Qatar and the UAE. France and Italy followed, with Qatar as main recipient.\r\nArms transfers from… [+3615 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Trafilaturacore.com"
+      },
+      "author": "seky",
+      "title": "Show HN: Trafilatura Core, a TS Port of Trafilatura, a tool to gather web text",
+      "description": "Work with HTML you supply: extract the main content or retain the document for cleanup, then return compact HTML. Set the treatment of comments, tables, images, and links.\n\nTrafilatura Core has maintained open-source TypeScript and native Python libraries. It…",
+      "url": "https://www.trafilaturacore.com/",
+      "urlToImage": "https://www.trafilaturacore.com/_next/static/media/opengraph.2cis7gk16muqg.png",
+      "publishedAt": "2026-11-29T16:34:21Z",
+      "content": "Clean supplied HTML, adjust extraction settings, or generate TypeScript and Python examples."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rubyflow.com"
+      },
+      "author": "Emanuel Comsa",
+      "title": "BroHub: an audited production console, credentials review and Redis cache browser in",
+      "description": "We kept rebuilding the same admin tools in every Rails app, so we packaged them into one open source gem (MIT). BroHub mounts one dashboard inside your app, with four opt-in tools:",
+      "url": "https://rubyflow.com/p/zf8yb7-brohub-an-audited-production-console-credentials-review-and-redis-cache-browser-",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T15:15:01Z",
+      "content": "We kept rebuilding the same admin tools in every Rails app, so we packaged them into one open source gem (MIT). BroHub mounts one dashboard inside your app, with four opt-in tools:\r\n<ul><li>SafeBro r… [+833 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Quicklisp.org"
+      },
+      "author": null,
+      "title": "November 2026 Quicklisp dist update now available",
+      "description": "New projects:<ul><li>0conf — Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. — MIT</li><li>adjuvant — Various utility functions and macros used in several packages. — MIT</li><li>affinity — A higher layer of abstraction over CFFI. — MIT…",
+      "url": "https://blog.quicklisp.org/2026/11/november-2026-quicklisp-dist-update-now.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T14:50:10Z",
+      "content": "New projects:\r\n<ul><li>0conf  Pure Common Lisp mDNS (RFC 6762) and DNS-SD (RFC 6763) implementation. MIT</li><li>adjuvant  Various utility functions and macros used in several packages. MIT</li><li>a… [+16669 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "jph",
+      "title": "Show HN: CodeFloe.com for digital sovereignty and digital residency",
+      "description": "I'm evaluating CodeFloe.com for digital sovereignty and digital residency in Europe. What this means to me is ensuring my projects are hosted in Europe in addition to the United States.I donated to CodeFloe today because it's working very well during my evalu…",
+      "url": "https://news.ycombinator.com/item?id=50687808",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T13:41:56Z",
+      "content": "I'm evaluating CodeFloe.com for digital sovereignty and digital residency in Europe. What this means to me is ensuring my projects are hosted in Europe in addition to the United States.I donated to C… [+966 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Ash",
+      "title": "AI Text & Image to 3D Generator Pro 3.2.16",
+      "description": "Description: Powered by cutting-edge, open-source AI models like Shap-E, TripoSR, and Stable Fast 3D, this tool allows you to generate high-quality 3D meshes locally on your PC. No expensive cloud subscriptions, no hidden fees, and complete privacy—your data …",
+      "url": "https://post.rlsbb.cc/ai-text-image-to-3d-generator-pro-3-2-16/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T12:49:05Z",
+      "content": "Description: Powered by cutting-edge, open-source AI models like Shap-E, TripoSR, and Stable Fast 3D, this tool allows you to generate high-quality 3D meshes locally on your PC. No expensive cloud su… [+1635 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Userisaziz",
+      "title": "Show HN: Google Maps Leads Scraper – open-source, searches an area tile by tile",
+      "description": "Free open-source Google Maps scraper for lead generation. Scan any area tile by tile, find business emails, phones &amp; websites, export CSV. Windows, macOS, Linux. - userisaziz/google-maps-leads-...",
+      "url": "https://github.com/userisaziz/google-maps-leads-scraper",
+      "urlToImage": "https://opengraph.githubassets.com/c5898a38e052cba91d47504325a654a66d43785cd543374e7f2f5b0bc27e7f5f/userisaziz/google-maps-leads-scraper",
+      "publishedAt": "2026-11-29T09:33:51Z",
+      "content": "Google Maps stops one search at about 100 places. This desktop app gets past that limit: it splits the area you choose into a grid and searches it tile by tile. If a tile comes back full, it is split… [+3135 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": null,
+      "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+      "description": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main…",
+      "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2023/07/16184416/week-in-review2.jpg",
+      "publishedAt": "2026-11-29T09:00:10Z",
+      "content": "Heres an overview of some of last weeks most interesting news, articles, interviews and videos:\r\nXalgorix: Open-source AI penetration testing toolXalgorix, an open-source AI penetration testing tool,… [+16986 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "kunkka19xx",
+      "title": "Show HN: macOS Spotlight Replacement",
+      "description": "An open-source, cross OS, community-driven launcher. A lightweight alternative to Spotlight and Raycast. Made with ❤️ from Viet Nam  - kunkka19xx/look",
+      "url": "https://github.com/kunkka19xx/look",
+      "urlToImage": "https://opengraph.githubassets.com/0c36911f858f81f6c88743891e860a25bbf0d2b816e1038c16090c59c5b4a7ab/kunkka19xx/look",
+      "publishedAt": "2026-11-29T08:30:19Z",
+      "content": "A keyboard-first, local-first launcher for macOS, Windows, and Linux. Open apps, files, folders, clipboard history, and quick commands without leaving the keyboard.\r\nDocs · User guide · lookbook · Di… [+14093 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Renato Losio",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "description": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search r…",
+      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/pinecone-postgresql-vector/en/headerimage/generatedHeaderImage-1794852803545.jpg",
+      "publishedAt": "2026-11-29T08:08:00Z",
+      "content": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index … [+3254 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS announces the Multicloud Placement Advisor",
+      "description": "AWS today announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable approach to deciding where each workload belongs across their cloud service providers. Without an objective way …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "content": "AWS today announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable approach to deciding where each workload belongs acr… [+1290 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Huawei-csl.com"
+      },
+      "author": "felipek",
+      "title": "MACaQ: Model Agnostic Calibrated Quantization | Huawei Computing Systems Lab",
+      "description": "One quantizer for text, images, audio, video and 3D. Explore the method, results and open-source integrations in our interactive blog.",
+      "url": "https://huawei-csl.com/blog/macaq/",
+      "urlToImage": "https://huawei-csl.com/assets/content/macaq/macaq-social-cover.png",
+      "publishedAt": "2026-11-29T05:47:02Z",
+      "content": "Last updated 1 September 2026\r\nThis website sets no cookies, uses no analytics, and loads nothing from\r\n third-party servers. The only personal data involved is the technical\r\n information your brows… [+4552 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Bill Gates says open-source AI can now break the software that runs hospitals, banks and power grids; warns: You're going to see a dramatic increase in...",
+      "description": "Microsoft co-founder Bill Gates warned that open-source AI models can be used to attack banks, hospitals and power grids. Speaking at the FT's Future of AI summit, Gates said open-weight models with safeguards removed make cyberattacks hard to detect, and fix…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-says-open-source-ai-can-now-break-the-software-that-runs-hospitals-banks-and-power-grids-warns-youre-going-to-see-a-dramatic-increase-in-/articleshow/136259749.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136259772/136259772.jpg",
+      "publishedAt": "2026-11-29T04:47:21Z",
+      "content": "Microsoft co-founder Bill Gates has warned that open-source AI models can be used to break the software that keeps hospitals, banks and power grids running, and that the world may not even notice unt… [+3414 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "webbrain-one",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "description": "Article URL: https://github.com/webbrain-one/webbrain\nComments URL: https://news.ycombinator.com/item?id=50684551\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "urlToImage": "https://repository-images.githubusercontent.com/1202954853/1f13bc3e-c6ee-4e8c-8ef3-cd7721f0b646",
+      "publishedAt": "2026-11-29T02:52:45Z",
+      "content": "Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your choice of LLM.\r\nEnglish ·\r\n ·\r\n ·\r\n Français ·\r\n ·\r\n Türkçe ·\r\n Docs ·\r\n Website ·\r\n… [+19048 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Rahim Amir Noorali",
+      "title": "Free RTX Lens app watches RTX 5090 and RTX 5080 power connectors pin by pin, but theres a hardware catch",
+      "description": "RTX Lens, a free, open-source Windows app, tracks per-pin current on the 12V-2x6 connectors used by Nvidia's GeForce RTX 5090 and RTX 5080, with phone alerts and optional automatic shutdown. Per-pin data, however, requires an Asus ROG Astral card, a Thermal G…",
+      "url": "https://www.notebookcheck.net/Free-RTX-Lens-app-watches-RTX-5090-and-RTX-5080-power-connectors-pin-by-pin-but-theres-a-hardware-catch.1462410.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/rtx-lens-new-tool-monitors-12v2x6-connectors-for-rtx-5090-5080-via-andrey-matveev-pexels.jpg.jpeg",
+      "publishedAt": "2026-11-29T01:27:00Z",
+      "content": "ⓘ Andrey Matveev via Pexels\r\nA custom gaming PC with an RTX GPU using traditional 8-pin connectors\r\nRTX Lens, a free, open-source Windows app, tracks per-pin current on the 12V-2x6 connectors used by… [+4345 chars]"
+    }
+  ]
+}

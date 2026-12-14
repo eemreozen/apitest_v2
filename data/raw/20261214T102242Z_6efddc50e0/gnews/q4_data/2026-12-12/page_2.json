@@ -1,0 +1,90 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 15,
+  "articles": [
+    {
+      "id": "c4ad303c153fde7a0370e32eac7306fb",
+      "title": "Former Trump aide charged with stealing US government data amid visa crackdown",
+      "description": "A former US State Department official appointed under President Donald Trump has been charged with stealing government information from a database containing sensitive visa and passport...",
+      "content": "A former US State Department official appointed under President Donald Trump has been charged with stealing government information from a database containing sensitive visa and passport records.\nJoseph Rittenhouse, who served as a senior adviser in t... [1212 chars]",
+      "url": "https://www.thenews.com.pk/latest/1427363-former-trump-aide-charged-with-stealing-us-government-data-amid-visa-crackdown",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-12/1427363_110122_updates.jpg",
+      "publishedAt": "2026-12-12T06:00:42Z",
+      "lang": "en",
+      "source": {
+        "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+        "name": "The News International",
+        "url": "https://www.thenews.com.pk",
+        "country": "pk"
+      }
+    },
+    {
+      "id": "4b9bfd515193963868d7a4b6086c077b",
+      "title": "Ex-State Dept. official charged with stealing from government’s visa and passport database",
+      "description": "A State Department official was arrested by the FBI Wednesday and accused of stealing material from a government visa and passport database.",
+      "content": "A State Department official was arrested by the FBI Wednesday and accused of stealing material from a government visa and passport database.\nJoe Rittenhouse, who worked as a senior adviser at the Bureau of Consular Affairs, was charged with one misde... [2007 chars]",
+      "url": "https://nypost.com/2026/12/11/us-news/ex-state-dept-official-charged-with-stealing-from-governments-visa-and-passport-database/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151870931.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-12T04:06:46Z",
+      "lang": "en",
+      "source": {
+        "id": "95a96a1867c4dac6f720e9d08d4c1b96",
+        "name": "New York Post",
+        "url": "https://nypost.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0e1c8377d2625c35e632819c595d4dd6",
+      "title": "BISP, Balochistan govt agree to integrate social protection databases",
+      "description": "ISLAMABAD  -  The Benazir Income Support Programme (BISP) and the government of Balochistan have agreed to integrate federal and provincial social protection",
+      "content": "ISLAMABAD - The Benazir Income Support Programme (BISP) and the government of Balochistan have agreed to integrate federal and provincial social protection databases to improve the identification and coverage of vulnerable families.\nThe agreement was... [1103 chars]",
+      "url": "https://www.nation.com.pk/12-Dec-2026/bisp-balochistan-govt-agree-integrate-social-protection-databases",
+      "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+      "publishedAt": "2026-12-12T03:24:00Z",
+      "lang": "en",
+      "source": {
+        "id": "a3391c15eb1d3136f9b9dd080940d0e8",
+        "name": "The Nation",
+        "url": "https://www.nation.com.pk",
+        "country": "pk"
+      }
+    },
+    {
+      "id": "07fef62c3b664d38be18b9659c3359ff",
+      "title": "Massive Cyberattack Leaks Passport Data Of World Leaders Including PM Modi's: Report",
+      "description": "Nigeria has confirmed a large-scale breach of its migration database, and Britain has begun an urgent investigation.",
+      "content": "A security researcher has published what appear to be passport images of world leaders, royals and business figures, including Prime Minister Narendra Modi, after claiming he broke into immigration systems in six countries.\nNigeria has confirmed a la... [2567 chars]",
+      "url": "https://www.ndtvprofit.com/world/massive-cyberattack-leaks-passport-data-of-world-leaders-including-pm-modis-report-12452784",
+      "image": "https://c.ndtvimg.com/2026-12/44jizhb8u_modi_625x300_07_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-12T02:29:47Z",
+      "lang": "en",
+      "source": {
+        "id": "73aabc646bff1356a46223f250cc6b52",
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "dc5a0d02e9fe9e20d0ffacf86ffb46d7",
+      "title": "Vivo T6 CE 5G India launch expected soon as smartphone appears on certification website",
+      "description": "Vivo T6 CE 5G has reportedly appeared on the IMEI database, hinting at an upcoming launch in India and select global markets. The listing follows the appearance of the Vivo T6 Lite 5G on the Bluetooth SIG website. Specifications, pricing and launch details of the upcoming smartphone remain unknown.",
+      "content": "Vivo looks ready to grow its T-series lineup with a new device, the T6 CE 5G. This upcoming phone just popped up on the IMEI database, hinting that Vivo is gearing up for a launch in India and maybe a few other markets. We does not get any specs or d... [2203 chars]",
+      "url": "https://www.indiatvnews.com/technology/news/vivo-t6-ce-5g-india-launch-expected-soon-as-smartphone-appears-on-certification-website-2026-12-11-1061624",
+      "image": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/defender-sport-in-the-works-compact-off-roader-to-get-hybrid-and-ev-options-74-1796995957.jpg",
+      "publishedAt": "2026-12-12T01:15:01Z",
+      "lang": "en",
+      "source": {
+        "id": "143b993b193f72147f3de29ebcfbf505",
+        "name": "India TV News",
+        "url": "https://www.indiatvnews.com",
+        "country": "in"
+      }
+    }
+  ]
+}

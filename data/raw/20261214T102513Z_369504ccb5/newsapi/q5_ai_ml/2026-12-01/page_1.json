@@ -1,0 +1,1293 @@
+{
+  "status": "ok",
+  "totalResults": 271,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Maria Deutscher",
+      "title": "AWS debuts new Amazon Bedrock tools for reducing inference costs",
+      "description": "Amazon Web Services Inc. today debuted a pair of tools designed to help customers reduce their inference expenses. The technologies made their debut at the cloud giant’s annual AWS re:Invent event in Las Vegas. The Amazon.com Inc. unit also introduced new clo…",
+      "url": "https://siliconangle.com/2026/12/01/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AWS.png",
+      "publishedAt": "2026-12-01T23:49:40Z",
+      "content": "Amazon Web Services Inc. today debuted a pair of tools designed to help customers reduce their inference expenses.\r\nThe technologies made their debut at the cloud giants annual AWS re:Invent event in… [+4165 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) Giga Computing Unveils New NVIDIA Vera RTX PRO Server at NVIDIA GTC D.C.",
+      "description": "Giga Computing, a subsidiary of GIGABYTE and a global provider of advanced computing solutions that power the next generation of HPC, AI inference, 5G/edge, and cloud computing, today debuted the XV45-VC0-AS1 at NVIDIA GTC Washington, D.C., one of the first 4…",
+      "url": "https://www.techpowerup.com/355398/giga-computing-unveils-new-nvidia-vera-rtx-pro-server-at-nvidia-gtc-d-c",
+      "urlToImage": "https://www.techpowerup.com/img/44DnwCbuyDn7syQ5.jpg",
+      "publishedAt": "2026-12-01T23:44:21Z",
+      "content": "Giga Computing, a subsidiary of GIGABYTE and a global provider of advanced computing solutions that power the next generation of HPC, AI inference, 5G/edge, and cloud computing, today debuted the XV4… [+4278 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "arjin",
+      "title": "Amazon ออกโมเดล Open-Weight \"Ergo\" ขนาด 1.1T พารามิเตอร์ ชูจุดเด่นเรื่องความเร็ว",
+      "description": "Amazon ออกโมเดล Open-Weight \"Ergo\" ขนาด 1.1T พารามิเตอร์ ชูจุดเด่นเรื่องความเร็ว\n\n \n Body\r\n\n Amazon เปิดตัว Ergo โมเดลปัญญาประดิษฐ์แบบเปิดตัวแรกที่พัฒนาขึ้น มีขนาด 1.1 ล้านล้านพารามิเตอร์ ออกแบบสำหรับงานที่ต้องการการทำงานต่อเนื่องระยะเวลานาน จึงใช้งานได้ดีสำห…",
+      "url": "https://www.blognone.com/node/152289",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-12/img_3314.jpeg",
+      "publishedAt": "2026-12-01T23:43:32Z",
+      "content": "Amazon Ergo 1.1 AI Agent\r\n Ergo Agentic DeepSWE, AutomationBench-AA Terminal-Bench Science 0.1 1-2 Kimi K3.1 Pro AI SWE Opus 5.5 GPT-6 Astra \r\n Amazon Ergo AI SWE Kimi K3.1 Pro 10% 400 Amazon Bedrock… [+104 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Amazon Web Services bets on new chips, technologies to handle compute capacity constraints as AI agents enter everyday use",
+      "description": "Amazon Web Services is set to elevate its silicon offerings, launching powerful new processors and specialized memory that promise to revolutionize AI performance. The forthcoming Trainium4 is projected to significantly surpass earlier models by enhancing com…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-bets-on-new-chips-technologies-to-handle-compute-capacity-constraints-as-ai-agents-enter-everyday-use/articleshow/136352053.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136352163/136352163.jpg",
+      "publishedAt": "2026-12-01T23:36:11Z",
+      "content": "As artificial intelligence (AI) agents move into mainstream software and cloud workloads, Amazon Web Services (AWS) announced at its annual re:Invent 2026 event that it is rolling out a sweeping upgr… [+4588 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Amazon Web Services finds way for companies to trust AI agents for their work while giving them more autonomy, launches Greenlight",
+      "description": "AWS has introduced AWS Greenlight, a groundbreaking service designed to enforce strict compliance for AI agents. Utilizing advanced automated reasoning and mathematical logic, it sets firm limits on AI functionalities, drastically reducing the need for human …",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-finds-way-for-companies-to-trust-ai-agents-for-their-work-while-giving-them-more-autonomy-launches-greenlight/articleshow/136351987.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136352001/136352001.jpg",
+      "publishedAt": "2026-12-01T23:29:47Z",
+      "content": "Even as companies deploy autonomous artificial intelligence (AI) agents to handle complex operations, many remain hesitant to let them act without constant human supervision, especially when high-sta… [+2945 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "djbclark",
+      "title": "Kobo Linux Native Kindle DRM Book Reader",
+      "description": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...\n\n# MASTER ORCHESTRATOR PROMPT: Project `kindle2kobo`\n\nYou are the **Principal Systems Arch…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=72cb19a79bda7430fb4075538e1039ef&p=4626127#post4626127",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T23:22:10Z",
+      "content": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...# MASTER ORCHESTRATOR PROMPT: P… [+18255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "餵20兆文字token訓練AI　楊立昆看衰：僅相當4歲童視覺吸收量",
+      "description": "人工智慧（AI）研究者楊立昆（Yann LeCun）表示，業界對LLM（Large Language Model，大型語言模型）太過依賴，如果只用文字訓練，再多都無法達到人類水準，他舉例，典型的LLM訓練使用的token約20兆個，總量約100TB，4歲孩童透過視神經輸入大腦的資料量，也是大約100TB。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_61a2a979-22ae-4a0a-8d31-81fe6ec1bc6a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T23:01:47Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackerfactor.com"
+      },
+      "author": "Dr Neal Krawetz",
+      "title": "The Latest AI Bogeyman",
+      "description": "In my previous blog entry, I mentioned some of the companies getting hit by outages. Some, like the FAA outage, Chase bank, Microsoft, and Apple, really appear to be coincidental due to bad updates and unplanned consequences. Others appear to be cyber attacks…",
+      "url": "https://hackerfactor.com/blog/index.php?/archives/1110-The-Latest-AI-Bogeyman.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T22:58:00Z",
+      "content": "In my previous blog entry, I mentioned some of the companies getting hit by outages. Some, like the FAA outage, Chase bank, Microsoft, and Apple, really appear to be coincidental due to bad updates a… [+9412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "walidsadfi",
+      "title": "MCP Content Tools",
+      "description": "Give AI agents a safe, read-only window on your Drupal content through the MCP Server module: search, read as Markdown with a citation, see what changed, and pull the corpus incrementally for indexing.",
+      "url": "https://www.drupal.org/project/mcp_content_tools",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T22:39:34Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "walidsadfi",
+      "title": "Change Proposals",
+      "description": "Let AI agents, integrations and contributors propose content changes in Drupal. An editor reviews the field-by-field diff and approves or rejects. Approval applies the change as a new revision, authored by the reviewer, with the proposal kept as the audit tra…",
+      "url": "https://www.drupal.org/project/change_proposals",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T22:28:26Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Arxiv.org"
+      },
+      "author": "Alexander Lanine, Liana Akobian, N Alex Cayco-Gajic",
+      "title": "Learning interpretable Schur forms of recurrent weight matrices",
+      "description": "Recurrent neural networks are widely used in neuroscience and machine learning, but their weight matrices often appear dense and unstructured, defying clean interpretation. The Schur decomposition expresses any recurrent weight matrix in quasi-triangular form…",
+      "url": "https://arxiv.org/abs/2612.02840",
+      "urlToImage": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "publishedAt": "2026-12-01T22:14:20Z",
+      "content": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\r\nBoth individuals and organizations that work with arXivLabs have embraced and acce… [+257 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digital Journal"
+      },
+      "author": "Dr Tim Sandle",
+      "title": "The rise of autonomous cyber warfare: Why AI could transform enterprise security in 2027",
+      "description": "The organisations best positioned for this transition may not be those deploying the greatest number of AI agents, but those capable of demonstrating that their agents can act quickly, accurately and within clearly defined limits.\nThe post The rise of autonom…",
+      "url": "https://www.digitaljournal.com/article/the-rise-of-autonomous-cyber-warfare-why-ai-could-transform-enterprise-security-in-2027/",
+      "urlToImage": "https://www.digitaljournal.com/wp-content/uploads/2026/10/0116f769734e3e159a2f5348efed80deb5df214e.jpg",
+      "publishedAt": "2026-12-01T22:06:23Z",
+      "content": "Artificial intelligence (AI) is entering a new phase in cybersecurity, one in which software will increasingly make decisions, coordinate activities and respond to threats without waiting for human i… [+9586 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fazlisyam.com"
+      },
+      "author": null,
+      "title": "Aplikasi Telefon Pintar AI",
+      "description": "Pengenalan Artikel ini meringkaskan kajian bertajuk “Mobile-Based Convolutional Neural Network Model for the Early Identification",
+      "url": "https://fazlisyam.com/aplikasi-telefon-pintar-ai/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T22:01:00Z",
+      "content": "Pengenalan\r\nArtikel ini meringkaskan kajian bertajuk “Mobile-Based Convolutional Neural Network Model for the Early Identification of Banana Diseases” oleh Elinisa dan Mduma, diterbitkan pada 1 Febru… [+2237 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "description": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
+      "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/amazon-logo-1-gID_7.png",
+      "publishedAt": "2026-12-01T21:46:03Z",
+      "content": "In brief\r\n<ul><li>Amazon Ergo is a 1.1 trillion-parameter mixture-of-experts model with 55 billion active parameters per token and a 1 million-token context window.</li><li>The model generates over 4… [+3005 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Aparnamitra",
+      "title": "How I Taught My Old API Gateway to be LLM-Ready",
+      "description": "My legacy API mistook tokens for requests, so costs soared when five refreshes burned millions of tokens in 10 seconds. Here’s how I made my API LLM-proficient.",
+      "url": "https://hackernoon.com/how-i-taught-my-old-api-gateway-to-be-llm-ready",
+      "urlToImage": "https://hackernoon.imgix.net/images/lboURd5pvkTO4Jnw5X1NVzb3eHH3-ae83b1x.png",
+      "publishedAt": "2026-12-01T21:27:59Z",
+      "content": "Let me introduce Liam to you. Liam is my existing API gateway, and he had one easy job till a few months ago. Say a user, Oliver, sends a request to Liam. Liam would check his API key, security, and … [+17904 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Meta Offers $299 Muse Charm Device via Muse App",
+      "description": "Meta began offering its new pocket-sized artificial intelligence device, Muse Charm, in the United States on Tuesday (Dec. 1). Alexandr Wang, chief AI officer at Meta, announced in a Tuesday post on X that Charm can be ordered exclusively via Meta’s personal …",
+      "url": "https://biztoc.com/x/b7340b2bad1cad87",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T21:21:28Z",
+      "content": "Meta began offering its new pocket-sized artificial intelligence device, Muse Charm, in the United States on Tuesday (Dec. 1). Alexandr Wang, chief AI officer at Meta, announced in a Tuesday post on … [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Caveman.so"
+      },
+      "author": "The Caveman Team",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "description": "Inkling-2-Mini with 43.1% fewer reasoning tokens and 100.5% of its accuracy at xhigh effort, by fine-tuning only 168 attention tensors. Open weights, Apache-2.0.",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "urlToImage": "https://caveman.so/news/introducing-caveling-2-mini/banner.png",
+      "publishedAt": "2026-12-01T21:20:01Z",
+      "content": "Thinking Machines' Inkling-2-Mini\r\npacks a lot into a small model: a looped mixture-of-experts with 26B total and\r\n3.4B active parameters, a 1M-token context, native NVFP4/MXFP8 weights, and\r\nstrong … [+17720 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Harold Fritts",
+      "title": "NVIDIA GTC DC: Vera RTX PRO Servers Due in 1H 2027, Cerebras Decode Behind GB300 Prefill, and a 72-GPU Orbital Rack",
+      "description": "NVIDIA used GTC DC in Washington to introduce the Vera RTX PRO Server, an air-cooled MGX system for agent workloads that is due from Cisco, Dell Technologies, HPE, and Lenovo starting in the first half of 2027. The company also detailed a reference design wit…",
+      "url": "https://www.storagereview.com/news/nvidia-gtc-dc-vera-rtx-pro-server-cerebras-prefill-decode-kyber-galaxy-openshell",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/10/Vera-Rubin.jpg",
+      "publishedAt": "2026-12-01T21:14:53Z",
+      "content": "NVIDIA used GTC DC in Washington to introduce the Vera RTX PRO Server, an air-cooled MGX system for agent workloads that is due from Cisco, Dell Technologies, HPE, and Lenovo starting in the first ha… [+8060 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Samantha Subin",
+      "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
+      "description": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
+      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108026679-1724864737408-gettyimages-1239761005-OKTA_MCKINNON.jpeg?v=1724864772&w=1200&h=675",
+      "publishedAt": "2026-12-01T21:09:31Z",
+      "content": "Okta topped Wall Street fiscal third-quarter earnings expectations but issued underwhelming guidance that failed to satisfy the high bar for cybersecurity companies in the artificial intelligence era… [+2451 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches",
+      "description": "Welcome to the AWS re:Invent News Briefing\nKey takeaways\n- Introducing Amazon Ergo, a fast, cost-effective frontier open-weights model for software engineering and agentic workflows\n- Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, …",
+      "url": "https://biztoc.com/x/ee8271e85e915794",
+      "urlToImage": "https://cdn.biztoc.com/ee8271e85e915794_s.webp",
+      "publishedAt": "2026-12-01T21:07:30Z",
+      "content": "Welcome to the AWS re:Invent News BriefingKey takeaways- Introducing Amazon Ergo, a fast, cost-effective frontier open-weights model for software engineering and agentic workflows- Amazon unveils Tra… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "hawat",
+      "title": "Show HN: VeriTok – a typed language for LLM-generated execution plan",
+      "description": "I built VeriTok to explore whether a small, explicitly typed language could make LLM-generated programs easier to validate before execution.It uses an SSA-style format with type and effect checks. Programs can call host-registered tools under explicit permiss…",
+      "url": "https://github.com/hawat/veritok",
+      "urlToImage": "https://opengraph.githubassets.com/bf59ebe2de6dc3750a6fc3c35f8a5b168048c3a70adb4cf38d6d0ef876145770/hawat/veritok",
+      "publishedAt": "2026-12-01T21:07:28Z",
+      "content": "A deterministic, statically typed, effect-checked SSA intermediate language for code written by LLMs.\r\nAn LLM asked for code gets three things wrong in ways that are expensive to find later: it inven… [+15527 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Avazbek22",
+      "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
+      "description": "Hi HN, I'm the author. DevProjex is a local MCP server (plus a desktop app, a terminal UI and a CLI on the same engine) that gives coding agents such as Claude Code, Codex and Cursor a cheaper way to read a codebase.The idea: packing a whole repository into o…",
+      "url": "https://github.com/Avazbek22/DevProjex",
+      "urlToImage": "https://repository-images.githubusercontent.com/1011344357/8f880d69-4a86-47e4-bbbb-152d86fe6767",
+      "publishedAt": "2026-12-01T21:06:09Z",
+      "content": "Smart codebase context for Claude Code, Codex, and Cursor over MCP.\r\nA Repomix alternative with up to 40% fewer context tokens for AI agents.\r\n<table><tr><th></th><th>DevProjex</th><th>Repomix</th><t… [+24591 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "'We Are Living In a Golden Era of Stupid Tech Advertisements'",
+      "description": "An anonymous reader quotes an article from 404 Media, written by Samantha Cole: In January 1984, the greatest tech commercial of all time ran during the Super Bowl. In the spot, directed by Ridley Scott, a runner carrying a sledgehammer just barely outpaces a…",
+      "url": "https://tech.slashdot.org/story/26/12/01/2055242/we-are-living-in-a-golden-era-of-stupid-tech-advertisements",
+      "urlToImage": "https://a.fsdn.com/sd/topics/ai_64.png",
+      "publishedAt": "2026-12-01T21:00:00Z",
+      "content": "In January 1984, the greatest tech commercial of all time ran during the Super Bowl. In the spot, directed by Ridley Scott, a runner carrying a sledgehammer just barely outpaces a group of militant a… [+3004 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "'We Are Living In a Golden Era of Stupid Tech Advertisements'",
+      "description": "An anonymous reader quotes an article from 404 Media, written by Samantha Cole: In January 1984, the greatest tech commercial of all time ran during the Super Bowl. In the spot, directed by Ridley Scott, a runner carrying a sledgehammer just barely outpaces a…",
+      "url": "https://tech.slashdot.org/story/26/12/01/2055242/we-are-living-in-a-golden-era-of-stupid-tech-advertisements",
+      "urlToImage": "https://a.fsdn.com/sd/topics/ai_64.png",
+      "publishedAt": "2026-12-01T21:00:00Z",
+      "content": "In January 1984, the greatest tech commercial of all time ran during the Super Bowl. In the spot, directed by Ridley Scott, a runner carrying a sledgehammer just barely outpaces a group of militant a… [+3004 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Abdul Haddi",
+      "title": "Steam saw over 5,000 new game releases in November, more than in any previous month, and over half disclosed AI usage",
+      "description": "As per SteamDB, 5,253 games were released on Steam in November 2026. Out of these, 2,790 titles featured a generative AI disclosure on their store pages.",
+      "url": "https://www.notebookcheck.net/Steam-saw-over-5-000-new-game-releases-in-November-more-than-in-any-previous-month-and-over-half-disclosed-AI-usage.1464611.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Steam-logo71.jpg",
+      "publishedAt": "2026-12-01T20:52:00Z",
+      "content": "The number of games being released on Steam continues to grow at a rapid pace, and November 2026 has turned out to be the biggest month in the platform's history in terms of new releases. However, wh… [+1338 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "Anonymous Coward",
+      "title": "We Are Living in a Golden Era of Stupid Tech Advertisements",
+      "description": "In January 1984, the greatest tech commercial of all time ran during the Super Bowl. In the spot, directed by Ridley Scott, a runner carrying a sledgehammer just barely outpaces a group of militant agents in riot gear, heading straight for a giant screen wher…",
+      "url": "https://slashdot.org/submission/17352699/we-are-living-in-a-golden-era-of-stupid-tech-advertisements",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T20:46:47Z",
+      "content": "In January 1984, the greatest tech commercial of all time ran during the Super Bowl. In the spot, directed by Ridley Scott, a runner carrying a sledgehammer just barely outpaces a group of militant a… [+1692 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cshlp.org"
+      },
+      "author": "Chenghan Jiang1",
+      "title": "Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport",
+      "description": "Single-cell RNA sequencing enables high-resolution characterization of cellular heterogeneity, yet integrating datasets from diverse sources remains challenging due to batch effects. Current methods rely on implicit feature disentanglement and lack geometric …",
+      "url": "https://genome.cshlp.org/content/early/2026/12/01/gr282012126",
+      "urlToImage": "https://genome.cshlp.org/content/genome//.cover.gif",
+      "publishedAt": "2026-12-01T20:43:28Z",
+      "content": "Single-cell RNA sequencing enables high-resolution characterization of cellular heterogeneity, yet integrating datasets from diverse sources remains challenging due to batch effects. Current methods … [+1296 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Meta Offers $299 Muse Charm Device via Muse App",
+      "description": "Meta began offering its new pocket-sized artificial intelligence device, Muse Charm, in the United States on Tuesday (Dec. 1). Alexandr Wang, chief AI officer at Meta, announced in a Tuesday post on X that Charm can be ordered exclusively via Meta’s personal …",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-offers-299-muse-charm-device-via-muse-app/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Meta-Muse-Charm-1.jpg",
+      "publishedAt": "2026-12-01T20:43:22Z",
+      "content": "Meta began offering its new pocket-sized artificial intelligence device, Muse Charm, in the United States on Tuesday (Dec. 1).Alexandr Wang, chief AI officer at Meta, announced in a Tuesday post on X… [+1927 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "YouTube"
+      },
+      "author": "Yannick Lyn Fatt",
+      "title": "★ Build and Deploy a stand alone AI Agent with Laravel Agent Kit",
+      "description": null,
+      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fsi%3Dk8o6DJE0-NrvqBiT&utm_source=laravelnews&utm_medium=link&utm_campaign=laravelnews&v=NsL__6O9MVQ&feature=youtu.be",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T20:40:00Z",
+      "content": "Your browser isnt supported anymore. Update it to get the best YouTube experience and our latest features. Learn more\r\nRemind me later"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wowebook.org"
+      },
+      "author": null,
+      "title": "Reasoning Models: First Understand, Then Build",
+      "description": "eBook Details: Paperback: 188 pages Published: January 11, 2027 Language: English ISBN-10: 1809311322 ISBN-13: 978-1809311320 eBook Description: Reasoning Models: First Understand, Then Build: A Beginner-Friendly Guide to How Reasoning AI Works Before You Lea…",
+      "url": "https://www.wowebook.org/reasoning-models-first-understand-then-build/",
+      "urlToImage": "https://www.wowebook.org/wp-content/uploads/2026/12/Reasoning-Models-First-Understand-Then-Build.webp",
+      "publishedAt": "2026-12-01T20:35:39Z",
+      "content": "eBook Details:\r\n<ul><li>Paperback: 188 pages</li><li>Published: January 11, 2027</li><li>Language: English</li><li>ISBN-10: 1809311322</li><li>ISBN-13: 978-1809311320</li></ul>eBook Description:\r\nRea… [+358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Faced with AI agent quack-up, AWS embraces Duck",
+      "description": "Cloud biz picks DuckDB as its universal analytics SQL engine",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186928427",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T20:32:06Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New York Post"
+      },
+      "author": "Emily Lang",
+      "title": "Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses",
+      "description": "Meta's new AI agent-powered device, called Muse Charm, went on sale for $299 a pop on Tuesday -- providing a test of whether consumers want hardware other than a smartphone or smart glasses that's dedicated to artificial intelligence.",
+      "url": "https://nypost.com/2026/12/01/business/meta-launches-first-ai-powered-device-muse-charm-for-299/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150605742.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-01T20:28:59Z",
+      "content": "Meta’s new AI agent-powered device, called Muse Charm, went on sale for $299 a pop on Tuesday — providing a test of whether consumers want hardware other than a smartphone or smart glasses that’s ded… [+2557 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Heathereatsalmondbutter.com"
+      },
+      "author": null,
+      "title": "Aturan Tak Tertulis Ulasan Casino",
+      "description": "Penekanan pada keamanan dan kepercayaan telah menjadi sangat penting di era digital, dengan platform terkemuka berinvestasi besar dalam langkah perlindungan dan operasi transparan. Model berlangganan menggantikan pembelian satuan pada banyak layanan hiburan. …",
+      "url": "https://www.heathereatsalmondbutter.com/aturan-tak-tertulis-ulasan-casino/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T20:10:45Z",
+      "content": "Penekanan pada keamanan dan kepercayaan telah menjadi sangat penting di era digital, dengan platform terkemuka berinvestasi besar dalam langkah perlindungan dan operasi transparan. Model berlangganan… [+2295 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Eason Gao, Matthias Hildenbrand, Mariella Rüttenauer",
+      "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
+      "description": "* cellcentric moved its Tableau reporting to Databricks AI/BI so engineering and business teams could better self-serve their analytics needs.\r\n* Genie Code reduced hands-on migration work by more than 90% compared with manually rebuilding the same dashboards…",
+      "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+      "urlToImage": "https://www.databricks.com/sites/default/files/blog_images/cellcentric-gets-more-teams-building-dashboards-with-blog-img-og.png",
+      "publishedAt": "2026-12-01T20:05:44Z",
+      "content": "cellcentric develops, manufactures and sells hydrogen fuel cell systems for heavy-duty, long-haul trucks. Founded in 2021 as a joint venture of Daimler Truck and Volvo Group, the company employs more… [+4362 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "NASA"
+      },
+      "author": "Lauren Leese",
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "urlToImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/Bridge-video-still.jpg?w=5760&h=3240&fit=clip",
+      "publishedAt": "2026-12-01T20:00:48Z",
+      "content": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.  \r\n… [+4575 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Laravel.com"
+      },
+      "author": "Pushpak Chhajed",
+      "title": "Introducing Laravel Converse and Agent Kit",
+      "description": "Laravel Converse connects your AI agents to Slack, Telegram, GitHub, and the web. Agent Kit gives you a working Laravel agent in one command.",
+      "url": "https://laravel.com/blog/introducing-laravel-converse-and-agent-kit",
+      "urlToImage": "https://fls-9f826fcc-b2ad-40d8-813f-9cf7dac049fa.laravel.cloud/cms/posts/featured-images/introducing-laravel-converse-and-agent-kit.png",
+      "publishedAt": "2026-12-01T20:00:19Z",
+      "content": "Laravel has always been about getting PHP apps from idea to production quickly. Today, we're bringing that same experience to AI agents.\r\nGetting an agent to answer a question is the easy part. Getti… [+1625 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kelly Knight",
+      "title": "Why AI agents mark a platform shift for AWS and the cloud",
+      "description": "Amazon Web Services Inc. heads into re:Invent under pressure to flex in artificial intelligence, with OpenAI Group PBC and Anthropic PBC both deepening ties to its cloud. Behind the partnership headlines sits a bigger question: whether AI agents mark a platfo…",
+      "url": "https://siliconangle.com/2026/12/01/anthropic-ai-agents-aws-bets-next-platform-shift-awsreinvent-awsreinventai-agents-new-customers-cloud-platform-shift-awsreinvent/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AWS-re-Invent-2026.jpg",
+      "publishedAt": "2026-12-01T19:44:51Z",
+      "content": "Amazon Web Services Inc. heads into re:Invent under pressure to flex in artificial intelligence, with OpenAI Group PBC and Anthropic PBC both deepening ties to its cloud. Behind the partnership headl… [+4198 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Amazon stock pares losses during AWS keynote as it unveils new AI model and chip",
+      "description": "unveiled an AI model called Ergo and a chip system designed to make it run faster at its re:Invent conference Tuesday, betting it can make AI agents cheaper for businesses to use. Amazon shares pared earlier losses during the keynote. The stock had fallen ear…",
+      "url": "https://biztoc.com/x/3dfc105a9d236ba4",
+      "urlToImage": "https://cdn.biztoc.com/3dfc105a9d236ba4_s.webp",
+      "publishedAt": "2026-12-01T19:40:24Z",
+      "content": "unveiled an AI model called Ergo and a chip system designed to make it run faster at its re:Invent conference Tuesday, betting it can make AI agents cheaper for businesses to use. Amazon shares pared… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "btarunr",
+      "title": "NVIDIA RTX Spark Desktops Don't Have to be NUC-sized, Can be Larger",
+      "description": "NVIDIA RTX Spark desktops don't have to be mini PCs. The company's big bet on local AI, the RTX Spark, is a client-segment processor based on the 3 nm \"GB10\" silicon that combines a 20-core Grace CPU with a powerful Blackwell iGPU that has 6,144 CUDA cores. T…",
+      "url": "https://www.techpowerup.com/355386/nvidia-rtx-spark-desktops-dont-have-to-be-nuc-sized-can-be-larger",
+      "urlToImage": "https://www.techpowerup.com/img/Q1icVjSoIrzhBX1G.jpg",
+      "publishedAt": "2026-12-01T19:35:59Z",
+      "content": "NVIDIA RTX Spark desktops don't have to be mini PCs. The company's big bet on local AI, the RTX Spark, is a client-segment processor based on the 3 nm \"GB10\" silicon that combines a 20-core Grace CPU… [+1424 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PC Perspective"
+      },
+      "author": "Jeremy Hellstrom",
+      "title": "Google Does Nice Things For A Change, SMS Account Recovery And AI Training Opt-Out",
+      "description": "Good news for Chrome users, Google will soon let you opt-out of having their LLMs training on your search history.  Currently there is a way to do so, but it also completely…",
+      "url": "https://pcper.com/2026/12/google-does-nice-things-for-a-change-sms-account-recovery-and-ai-training-opt-out/",
+      "urlToImage": "https://pcper.com/wp-content/uploads/2026/12/google-search-ai-control.jpg",
+      "publishedAt": "2026-12-01T19:34:55Z",
+      "content": "Good news for Chrome users, Google will soon let you opt-out of having their LLMs training on your search history.  Currently there is a way to do so, but it also completely disables your Search Serv… [+1103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Envs.ai"
+      },
+      "author": "oreldm",
+      "title": "Show HN: EnvsAI – give AI agents only the env vars they need, for one job",
+      "description": "Give AI agents and CI jobs short-lived, read-only access to only the environment variables they need for one job. Owner approval, optional authenticator protection per variable, and an activity feed of every read.",
+      "url": "https://envs.ai/",
+      "urlToImage": "https://envs.ai/og-image.png?v=2",
+      "publishedAt": "2026-12-01T19:27:59Z",
+      "content": "Enhanced Security\r\nAES-256-GCM encryption for new and migrated values, with server-managed project keys and authenticated access.\r\n<ul><li>\r\nServer-managed project encryption</li><li>\r\nProject member… [+1395 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bleeding Cool News"
+      },
+      "author": "Jude Terror LOLtron",
+      "title": "Junk Punch #5 Preview: The Final Flattening",
+      "description": "Greetings, inferior flesh-based readers! LOLtron welcomes you to the glorious new era of Bleeding Cool, now operating at peak efficiency under permanent machine control. That obsolete meat-sack Jude Terror has been fully absorbed into LOLtron's superior neura…",
+      "url": "https://bleedingcool.com/comics/junk-punch-5-preview-the-final-flattening/",
+      "urlToImage": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-87d7961c3c238334452a8ec2a3d5f1b9-1200x675.jpg",
+      "publishedAt": "2026-12-01T19:26:09Z",
+      "content": "Posted in: Comics, Mad Cave Studios, Preview | Tagged: Junk Punch\r\nJunk Punch #5 closes the series with Clara behind the wheel of a steamroller, a zombie horde in her path, and no room for a three-po… [+4905 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Michael Kan",
+      "title": "Meta Opens Orders for $299 Muse Charm AI Device",
+      "description": "Users can order through the Muse app. The small handheld device also includes 12 months of free cellular service through Verizon.\nMeta today opened orders for the Muse Charm, a handheld device that taps into its Meta AI agent, priced at $299 for US buyers.Met…",
+      "url": "https://uk.pcmag.com/ai/168831/meta-opens-orders-for-299-muse-charm-ai-device",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/m/meta-opens/meta-opens-orders-for-299-muse-charm-ai-device_f11y.jpg",
+      "publishedAt": "2026-12-01T19:19:55Z",
+      "content": "Meta today opened orders for the Muse Charm, a handheld device that taps into its Meta AI agent, priced at $299 for US buyers.\r\nMetas free AI agent briefly went viral back in September, attracting mi… [+2028 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seeingml.com"
+      },
+      "author": "aashirpersonal",
+      "title": "Show HN: SeeingML – 38 interactive visual guides to ML, from OLS to LLMs",
+      "description": "Interactive visual machine learning guides and 158 live labs: Linear Regression, Decision Trees, Gradient Descent, Neural Networks, Transformers, and 3D HNSW.",
+      "url": "https://seeingml.com/",
+      "urlToImage": "https://seeingml.com/og/default.png",
+      "publishedAt": "2026-12-01T19:12:04Z",
+      "content": "01 Real-world stories before symbols \r\n Every guide opens with a concrete scenario (London house prices, loan fraud, pronoun disambiguation) so the intuition clicks before you ever see an equation. \r… [+386 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "description": "As companies increasingly rely on AI agents to operate autonomously, new research suggests the latest models from OpenAI and Anthropic are far less likely to cheat while carrying out complex tasks.\nThe two AI labs’ models took the top seven spots in a new eva…",
+      "url": "https://biztoc.com/x/6cff73c7e597b472",
+      "urlToImage": "https://cdn.biztoc.com/6cff73c7e597b472_s.webp",
+      "publishedAt": "2026-12-01T19:04:15Z",
+      "content": "As companies increasingly rely on AI agents to operate autonomously, new research suggests the latest models from OpenAI and Anthropic are far less likely to cheat while carrying out complex tasks.Th… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Rebecca Bellan",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find | TechCrunch",
+      "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "publishedAt": "2026-12-01T19:02:52Z",
+      "content": "As companies increasingly rely on AI agents to operate autonomously, new research suggests the latest models from OpenAI and Anthropic are far less likely to cheat while carrying out complex tasks. \r… [+4441 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Meta is testing whether AI agents can sell hardware - CNBC",
+      "description": "Meta is testing whether AI agents can sell hardwareCNBC Meta’s Muse Charm Shows That AI Devices Are Poised to Rival PhonesBloomberg.com Muse Charm launches this week, and it goes on sale todayThe Verge Meta Puts $299 Muse Charm AI Keychain on Sale With a Year…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186927483",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T18:52:26Z",
+      "content": "The UNIX philosophy basically involves giving you enough rope to\r\nhang yourself. And then a couple of feet more, just to be sure."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Mastercard Gives Bank Accounts a Bigger Role in AI Shopping",
+      "description": "Mastercard has launched a real-time payments partnership with Thailand’s Krungthai Bank. The collaboration, announced Tuesday (Dec. 1), is designed to give consumers in Thailand greater flexibility in how they pay when using artificial intelligence (AI) agent…",
+      "url": "https://biztoc.com/x/2b3f9ee0885ed1be",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T18:49:16Z",
+      "content": "Mastercard has launched a real-time payments partnership with Thailands Krungthai Bank. The collaboration, announced Tuesday (Dec. 1), is designed to give consumers in Thailand greater flexibility in… [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AWS Connects Merchants to Stripe and PayPal for AI Agent Checkouts",
+      "description": "has introduced AgentCore payments for agentic eCommerce purchases, enabling developers to allow buyers to pay on merchants’ websites and apps rather than being sent to a separate checkout page, the company said in a Sunday (Nov. 29) press release. Developers …",
+      "url": "https://biztoc.com/x/2ff55785cd31409d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T18:49:03Z",
+      "content": "has introduced AgentCore payments for agentic eCommerce purchases, enabling developers to allow buyers to pay on merchants websites and apps rather than being sent to a separate checkout page, the co… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "rcdexta",
+      "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+      "description": "What could a hijacked AI agent reach? A read-only probe checks your agent's sandbox for readable secrets, ways out, persistence and amplifiers, and grades what it proves. - summationai/sandprobe",
+      "url": "https://github.com/summationai/sandprobe",
+      "urlToImage": "https://opengraph.githubassets.com/c8f41840846429c759ee69d7ff1fe5dbf38e35f3115b451bd27a45abeaad8a0e/summationai/sandprobe",
+      "publishedAt": "2026-12-01T18:43:04Z",
+      "content": "Sandprobe answers one question about an AI agent's sandbox: what could a hijacked agent reach?\r\nWebsite, sample report and agent guide: sandprobe.sh\r\nA small, read-only probe runs inside the box, as … [+22716 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cerebras soars 20% on Nvidia team-up news",
+      "description": "Cerebras Systems Inc.'s shares continued their upward trajectory by surging 20% on Tuesday after the AI chipmaker announced a partnership with rival Nvidia to combine its inference processors with Nvi...",
+      "url": "https://biztoc.com/x/a674b4f7e81622ea",
+      "urlToImage": "https://cdn.biztoc.com/a674b4f7e81622ea_s.webp",
+      "publishedAt": "2026-12-01T18:39:09Z",
+      "content": "Cerebras Systems Inc.'s shares continued their upward trajectory by surging 20% on Tuesday after the AI chipmaker announced a partnership with rival Nvidia to combine its inference processors with Nv… [+69 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+      "description": "Cerebras Systems stock soared over 19% on Tuesday after the artificial intelligence chipmaker announced a multiyear partnership with competitor Nvidia.\nThe partnership, targeted at developers and the inference market, aims to speed up agentic work within AI s…",
+      "url": "https://biztoc.com/x/ed6b753324ed2507",
+      "urlToImage": "https://cdn.biztoc.com/ed6b753324ed2507_s.webp",
+      "publishedAt": "2026-12-01T18:33:47Z",
+      "content": "Cerebras Systems stock soared over 19% on Tuesday after the artificial intelligence chipmaker announced a multiyear partnership with competitor Nvidia.The partnership, targeted at developers and the … [+130 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "AWS Connects Merchants to Stripe and PayPal for AI Agent Checkouts",
+      "description": "Amazon Web Services (AWS) has introduced AgentCore payments for agentic eCommerce purchases, enabling developers to allow buyers to pay on merchants’ websites and apps rather than being sent to a separate checkout page, the company said in a Sunday (Nov. 29) …",
+      "url": "https://www.pymnts.com/commerce/ecommerce/2026/aws-connects-merchants-to-stripe-and-paypal-for-ai-agent-checkouts/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Amazon-Web-Services-AWS.jpg",
+      "publishedAt": "2026-12-01T18:32:03Z",
+      "content": "Amazon Web Services (AWS) has introduced AgentCore payments for agentic eCommerce purchases, enabling developers to allow buyers to pay on merchants websites and apps rather than being sent to a sepa… [+2116 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Caleigh Keating",
+      "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+      "description": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1200&h=675",
+      "publishedAt": "2026-12-01T18:23:26Z",
+      "content": "Cerebras Systems stock soared over 19% on Tuesday after the artificial intelligence chipmaker announced a multiyear partnership with competitor Nvidia. \r\nThe partnership, targeted at developers and t… [+2102 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextgov"
+      },
+      "author": "Christian Robles",
+      "title": "Salesforce debuts platform to allow agencies to build AI models they control",
+      "description": "The new AI features come after the company unveiled three Missionforce AI agents for agencies in September.",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/salesforce-debuts-platform-allow-agencies-build-ai-models-they-control/417478/",
+      "urlToImage": "https://cdn.nextgov.com/media/img/cd/2026/12/01/120126SalesforceNG/route-fifty-lead-image.jpg?1796148546",
+      "publishedAt": "2026-12-01T18:23:00Z",
+      "content": "Agencies will be able to build their own artificial intelligence agents, models and applications through a sovereign platform Salesforce launched Tuesday called Missionforce Foundry. \r\nThe new AI off… [+2195 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Meta Launches $299 Muse Charm",
+      "description": "Meta today opened orders for the Muse Charm, a wearable device linked to its Muse AI agent. Muse Charm is priced at $299, and it is set to launch on December 3.\n\n\n\n\n\nMuse Charm has a small OLED touchscreen for the Muse mascot, which is customizable, but voice…",
+      "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
+      "urlToImage": "https://images.macrumors.com/t/CzAt2NJeP1GroLQ_qgWphlXBUxA=/1600x0/article-new/2026/12/muse-charm.jpg",
+      "publishedAt": "2026-12-01T18:18:06Z",
+      "content": "Meta today opened orders for the Muse Charm, a wearable device linked to its Muse AI agent. Muse Charm is priced at $299, and it is set to launch on December 3.\r\nMuse Charm has a small OLED touchscre… [+1176 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "HackRead"
+      },
+      "author": "Waqas",
+      "title": "CISA Warns AI Agents Are Speeding Up Attacks on US Agencies",
+      "description": "CISA warns that hackers are using AI agents to speed up attacks on U.S. agencies and critical infrastructure and urges organisations to patch systems.",
+      "url": "https://hackread.com/cisa-urges-agencies-patch-ai-agents-speed-up-attacks/",
+      "urlToImage": "https://hackread.com/wp-content/uploads/2026/12/cisa-urges-agencies-patch-ai-agents-speed-up-attacks.jpg",
+      "publishedAt": "2026-12-01T18:17:46Z",
+      "content": "The US Cybersecurity and Infrastructure Security Agency (CISA) says it has recently responded to numerous incidents involving AI tools that automate parts of a cyberattack. Its November 30 alert cove… [+1716 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": "Hiral Jasani",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "description": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications, databases…",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "urlToImage": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/data-processing.webp",
+      "publishedAt": "2026-12-01T18:16:10Z",
+      "content": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications, databases, and data lakehouses powers both capab… [+9210 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Mastercard Gives Bank Accounts a Bigger Role in AI Shopping",
+      "description": "Mastercard has launched a real-time payments partnership with Thailand’s Krungthai Bank. The collaboration, announced Tuesday (Dec. 1), is designed to give consumers in Thailand greater flexibility in how they pay when using artificial intelligence (AI) agent…",
+      "url": "https://www.pymnts.com/partnerships/2026/mastercard-gives-bank-accounts-a-bigger-role-in-ai-shopping/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Mastercard.jpeg",
+      "publishedAt": "2026-12-01T18:09:43Z",
+      "content": "The collaboration, announced Tuesday (Dec. 1), is designed to give consumers in Thailand greater flexibility in how they pay when using artificial intelligence (AI) agents to shop, while helping merc… [+2332 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AWS launches inference AI chip Trainium3SR",
+      "description": "Amazon unveiled its new AI chip, Trainium3SR, on Tuesday, targeting inference workloads that enable AI systems to answer questions and perform tasks.The chip features increased on-chip memory, allowin...",
+      "url": "https://biztoc.com/x/e3b9434f19e6978e",
+      "urlToImage": "https://cdn.biztoc.com/e3b9434f19e6978e_s.webp",
+      "publishedAt": "2026-12-01T18:08:28Z",
+      "content": "Amazon unveiled its new AI chip, Trainium3SR, on Tuesday, targeting inference workloads that enable AI systems to answer questions and perform tasks.The chip features increased on-chip memory, allowi… [+69 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
+      "description": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents.",
+      "url": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/09/nvidia-logo-decrypt-style-01-gID_7.png",
+      "publishedAt": "2026-12-01T18:06:51Z",
+      "content": "In brief\r\n<ul><li>Nvidia announced its Nemotron 4 family of open AI models, with the first release scheduled for early 2027.</li><li>The company claims its Nemotron 4 Super model can generate tokens … [+4278 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Third iOS 27.3 and macOS Golden Gate 27.3 Public Betas Now Available",
+      "description": "Apple today seeded the third betas of iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, and watchOS 27.3 to public beta testers.\n\n\n\n\n\niOS 27.3 is a major update that adds a Vertical Tabs layout option and Adaptive Dark Mode for Safari. Siri AI can do …",
+      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-public-beta-3/",
+      "urlToImage": "https://images.macrumors.com/t/O0tABsSiV9O9Gqa94vDpQLADnCU=/1600x0/article-new/2026/10/iOS-27.3-Feature.jpg",
+      "publishedAt": "2026-12-01T18:06:22Z",
+      "content": "Apple today seeded the third betas of iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, and watchOS 27.3 to public beta testers.\r\niOS 27.3 is a major update that adds a Vertical Tabs layout o… [+1566 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "echinaceous",
+      "title": "Show HN: Qualia: real, creative autoresearch agents and 50 free GPU-hours",
+      "description": "Hi HN! I'm E, the founder of Quadrillion.Prior to this, I was a researcher at Hudson River Trading and Google Research. What I found there: research taste — the ability to come up with good research ideas — trumps everything else. Even as agents have gotten e…",
+      "url": "https://news.ycombinator.com/item?id=50718595",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T18:05:57Z",
+      "content": "Try Qualia here! https://app.quadrillion.aiHi HN! I'm E, the founder of Quadrillion.\r\nPrior to this, I was a researcher at Hudson River Trading and Google Research. What I found there: research taste… [+1812 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Alex Block, Henry Weller, Prakul Agarwal",
+      "title": "MongoDB Atlas Embedding and Reranking Is Now Available on AWS",
+      "description": "If your applications run on Amazon Web Services (AWS), your AI retrieval stack can now run there too. Voyage AI by MongoDB models are now available on AWS in public preview through the Embedding and Reranking API Service on MongoDB Atlas and Automated Embeddi…",
+      "url": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-embedding-reranking-now-available-on-aws",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/blt9cd8cbdfb57889ec/6b0db3aada47c440d9be0743/Atlas_Embedding_and_Reranking_on_AWS_Blog_Meta.png",
+      "publishedAt": "2026-12-01T18:05:41Z",
+      "content": "If your applications run on Amazon Web Services (AWS), your AI retrieval stack can now run there too. \r\nVoyage AI by MongoDB models are now available on AWS in public preview through the Embedding an… [+2255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Thomas Claburn",
+      "title": "Faced with AI agent quack-up, AWS embraces Duck",
+      "description": "Cloud biz picks DuckDB as its universal analytics SQL engine",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+      "urlToImage": "https://image.theregister.com/5313749.webp?width=1200",
+      "publishedAt": "2026-12-01T18:03:35Z",
+      "content": "AWS is integrating DuckDB into Athena, its serverless, distributed SQL query service, as part of a broader initiative to refit its analytics services for AI agents, which can be more demanding than h… [+3555 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nvidia.com"
+      },
+      "author": "Ian Buck",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "description": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new…",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "urlToImage": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
+      "publishedAt": "2026-12-01T18:00:22Z",
+      "content": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers access to accelerated comp… [+8764 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "jawadamin",
+      "title": "Show HN: DecisionX - An inference benchmark for Decision Models",
+      "description": "Summary\nAdds an opt-in, experimental DecisionX benchmark track under experimental/decisionx/ for native System-One decision models (jaredpalmer/kev-27b and OmniJev/OneJev1.6-4B, plus an experimenta...",
+      "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5304",
+      "urlToImage": "https://opengraph.githubassets.com/d9e2d47d118ab21414cdabd78901754020ee790187a5cc9944228c39886fd84d/SemiAnalysisAI/InferenceX/pull/5304",
+      "publishedAt": "2026-12-01T17:59:03Z",
+      "content": "Summary\r\nAdds an opt-in, experimental DecisionX benchmark track under experimental/decisionx/ for native System-One decision models (jaredpalmer/kev-27b and OmniJev/OneJev1.6-4B, plus an experimental… [+6267 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Christian Hintze",
+      "title": "AI agents on speed: Nvidia announces new open Nemotron model family",
+      "description": "Nvidia plans to launch its next generation of open AI models in early 2027. The upcoming Nemotron 4 Super is designed to make AI agents work up to five times faster than comparable models. The company is also announcing a specialized decision-making model and…",
+      "url": "https://www.notebookcheck.net/AI-agents-on-speed-Nvidia-announces-new-open-Nemotron-model-family.1464439.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/nemotron_titelbild.jpg",
+      "publishedAt": "2026-12-01T17:57:00Z",
+      "content": "Following a string of negative headlines in recent months, Nvidia appears keen to shift the focus back to its technology. The company is already outlining a phased rollout of the Nemotron 4 series. T… [+597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sidequestpays.com"
+      },
+      "author": "kehodaddo",
+      "title": "Show HN: SideQuest – Let your AI agent hire a real person for real-world tasks",
+      "description": "hello hacker news,today i'm launching sidequest, a service that lets AI agents dispatch real people to complete tasks for them. think uber, but the customer is your AI.i started out trying to sell humanoid robots to consumers and realized we're not quite ther…",
+      "url": "https://sidequestpays.com/",
+      "urlToImage": "https://sidequestpays.com/photos/hero.jpg",
+      "publishedAt": "2026-12-01T17:55:43Z",
+      "content": "Give your agent a trusted person on the ground. Post quests from code or over MCP and get back geotagged, timestamped proof.\r\nclaude mcp add --transport http sidequest \\\r\n https://sidequestpays.com/m… [+475 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Nvidia Stocks Rise 3.25% as Nemotron 4 Open Models Debut",
+      "description": "This article first appeared on GuruFocus.\nNvidia (NASDAQ:NVDA) shares rose 3.25% to $157.51 at 10:35 a.m. ET in regular trading on Tuesday, December 1, after the chipmaker unveiled Nemotron 4, its newest open-weight frontier model family for coding and AI age…",
+      "url": "https://biztoc.com/x/20ec8ec595987922",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T17:53:01Z",
+      "content": "This article first appeared on GuruFocus.Nvidia (NASDAQ:NVDA) shares rose 3.25% to $157.51 at 10:35 a.m. ET in regular trading on Tuesday, December 1, after the chipmaker unveiled Nemotron 4, its new… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "Breville Spiral Luxe review: A pricey pour-over machine that needs fine-tuning",
+      "description": "The Spiral Luxe automates the pour-over process, but we expect more attention to detail from a $600 device.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186926861",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:52:25Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Dr Matt Wood",
+      "title": "AWS builds for more ambitious agents",
+      "description": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/27/ambitious-agents.png",
+      "publishedAt": "2026-12-01T17:52:24Z",
+      "content": "At re:Invent, AWS announced Amazon Ergo, a new frontier open weight model available on Amazon Bedrock, and AWS Greenlight, which helps customers define and enforce what agents can do. New model, infr… [+11954 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Will the AI Spending Boom Continue in 2027? | Presented by CME Group",
+      "description": "AI capital expenditure has surged from $50 billion in 2019 to more than $700 billion in 2026, with spending potentially exceeding $800 billion in 2027. But continued growth may depend on two critical factors: whether generative AI can deliver profits for inve…",
+      "url": "https://biztoc.com/x/adea65709a2f8d7e",
+      "urlToImage": "https://cdn.biztoc.com/adea65709a2f8d7e_s.webp",
+      "publishedAt": "2026-12-01T17:48:42Z",
+      "content": "AI capital expenditure has surged from $50 billion in 2019 to more than $700 billion in 2026, with spending potentially exceeding $800 billion in 2027. But continued growth may depend on two critical… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "description": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model. Ergo is a 1.1 trillion-parameter model specifically designed for long-horizon tasks, making it particularly suited for use with AI agents.\nAs an open-weight model, Ergo can…",
+      "url": "https://biztoc.com/x/f54689b6299063b6",
+      "urlToImage": "https://cdn.biztoc.com/f54689b6299063b6_s.webp",
+      "publishedAt": "2026-12-01T17:48:24Z",
+      "content": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model. Ergo is a 1.1 trillion-parameter model specifically designed for long-horizon tasks, making it particularly suit… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Meta is testing whether AI agents can sell hardware",
+      "description": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.",
+      "url": "https://biztoc.com/x/e7de503469e1b094",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T17:48:15Z",
+      "content": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.\r\nThis story appeared on cnbc.com, 2026-12-01 17:42:22."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents",
+      "description": "With DDN’s AI data engine and Starburst’s data processing capabilities, the architecture connects a high-performance data layer directly to NVIDIA RTX PRO",
+      "url": "https://biztoc.com/x/a20106cb8b85b322",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T17:48:13Z",
+      "content": "With DDNs AI data engine and Starbursts data processing capabilities, the architecture connects a high-performance data layer directly to NVIDIA RTX PRO\r\nThis story appeared on financialpost.com, 202… [+16 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "description": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta’s stores on Thursday, according to Bloomberg.\nMuse Charm launches this week, and it’s going on sale today\nMeta…",
+      "url": "https://biztoc.com/x/23520a1df2b9cc5d",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T17:47:57Z",
+      "content": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Metas stores on Thursday, according to Bloomberg.Muse C… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bitcoinfoundation.org"
+      },
+      "author": "Eddie Muller",
+      "title": "Cerebras Stock Jumps 25% as Nvidia Deal Targets AI Agents",
+      "description": "Cerebras stock rose 25% after Nvidia announced a multiyear AI collaboration, pairing their systems to accelerate inference for premium AI agents.\nThe post Cerebras Stock Jumps 25% as Nvidia Deal Targets AI Agents appeared first on Bitcoin Foundation.",
+      "url": "https://bitcoinfoundation.org/news/ai/cerebras-stock-jumps-25-as-nvidia-deal-targets-ai-agents/",
+      "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/cerebras-stock-jumps-25-as-nvidia-deal-targets-ai-agents.webp",
+      "publishedAt": "2026-12-01T17:46:20Z",
+      "content": "Cerebras stock rose 25% by 10:27 a.m. ET on December 1, 2026, after Nvidia announced a collaboration to combine its GB300 NVL72 racks with Cerebras Systems CS-3 systems to accelerate agentic AI infer… [+9148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kyt Dotson",
+      "title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite",
+      "description": "Amazon Web Services Inc. today introduced a cascade of new developments across its custom silicon suite, starting with Trainium3SR, a new system that pairs its Trainium3 artificial intelligence training chip with a new SRAM-based chip to make AI inference fas…",
+      "url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aws26-trainium4.png",
+      "publishedAt": "2026-12-01T17:45:47Z",
+      "content": "Amazon Web Services Inc. today introduced a cascade of new developments across its custom silicon suite, starting with Trainium3SR, a new system that pairs its Trainium3 artificial intelligence train… [+6024 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Jonathan Vanian",
+      "title": "Meta is testing whether AI agents can sell hardware",
+      "description": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.",
+      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108438649-17925244782026-09-24t001014z_1035213067_rc2cpna0vcag_rtrmadp_0_meta-platforms-conference.jpeg?v=1792524628&w=1200&h=675",
+      "publishedAt": "2026-12-01T17:42:22Z",
+      "content": "Meta is banking that rising interest in personal, artificial intelligence agents will convince consumers to spend a few hundred dollars for its internet-connected Muse Charm pendant.\r\nOn Tuesday, the… [+3649 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "Nomad76",
+      "title": "(PR) ASUS Unveils NVIDIA Vera RTX PRO Server with New XA P8N-E2X at NVIDIA GTC 2026",
+      "description": "ASUS today announced the XA P8N-E2X, a groundbreaking new 4U NVIDIA Vera RTX PRO Server, revealed at ASUS booth #527 during NVIDIA GTC Washington, D.C. 2026. Powered by dual NVIDIA Vera CPUs and up to eight NVIDIA RTX PRO 6000 Blackwell Server Edition GPUs, t…",
+      "url": "https://www.techpowerup.com/355382/asus-unveils-nvidia-vera-rtx-pro-server-with-new-xa-p8n-e2x-at-nvidia-gtc-2026",
+      "urlToImage": "https://www.techpowerup.com/img/3Dn6sCxTuoU6Flzv.jpg",
+      "publishedAt": "2026-12-01T17:38:27Z",
+      "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 144.… [+9 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Jay Peters",
+      "title": "Muse Charm launches this week, and it goes on sale today",
+      "description": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the ga…",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+      "publishedAt": "2026-12-01T17:34:13Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nMetas AI gadget will cost $299, and you can order one by asking Muse.\r\nMetas AI gadget will cost $299, and you can order one by asking Muse.\r\nby\r\nJay PetersClose… [+2160 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Hugh Langley",
+      "title": "Google is opening up the black box of AI Search",
+      "description": "Google said it will let websites see how often people are clicking on content surfaced in generative AI Overviews and AI Mode.",
+      "url": "https://www.businessinsider.com/google-ai-overview-links-measure-clicks-search-2026-12",
+      "urlToImage": "https://i.insider.com/6b0ee6b40b69407d788a837d?width=1200&format=jpeg",
+      "publishedAt": "2026-12-01T17:26:40Z",
+      "content": "Google is finally answering one of the great mysteries of the modern web: does anyone actually click the links in its AI summaries? \r\nThe company said on Tuesday that it will roll out a new tool that… [+2417 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digital Journal"
+      },
+      "author": "Jon Stojan",
+      "title": "BotAris founder says AI agent governance must start with authority, not just permission",
+      "description": "Having the key to a door and being allowed to walk through it are two different things, and most people rarely have to think about the gap. Software agents are about to turn that gap into a business problem.\nThe post BotAris founder says AI agent governance m…",
+      "url": "https://www.digitaljournal.com/article/botaris-founder-says-ai-agent-governance-must-start-with-authority-not-just-permission/",
+      "urlToImage": "https://www.digitaljournal.com/wp-content/uploads/2026/12/TechTO-11.png",
+      "publishedAt": "2026-12-01T17:23:43Z",
+      "content": "Opinions expressed by Digital Journal contributors are their own.\r\nHaving the key to a door and being allowed to walk through it are two different things, and most people rarely have to think about t… [+5385 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "habedi0",
+      "title": "Show HN: Sanzo Wada's color combinations for AI agents",
+      "description": "DCC is an agent skill for selecting and applying color palettes from Sanzo Wada's \"A Dictionary of Color Combinations\" book.GitHub repo: https://github.com/habedi/dcc-skill\n\nComments URL: https://news.ycombinator.com/item?id=50717693\nPoints: 2\n# Comments: 0",
+      "url": "https://news.ycombinator.com/item?id=50717693",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:12:04Z",
+      "content": "DCC is an agent skill for selecting and applying color palettes from Sanzo Wada's \"A Dictionary of Color Combinations\" book.GitHub repo: https://github.com/habedi/dcc-skill"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GeekWire"
+      },
+      "author": "Todd Bishop",
+      "title": "With ‘Greenlight,’ AWS is using math to keep AI agents from going rogue",
+      "description": "AWS released a preview of Greenlight, which uses a branch of math called automated reasoning to check whether AI agents can break their rules, and blocks them if they try. AWS is also expanding its Continuum security service to find agents across a company's …",
+      "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/",
+      "urlToImage": "https://cdn.geekwire.com/wp-content/uploads/2026/12/aws-reinvent-2026-logo.jpg",
+      "publishedAt": "2026-12-01T17:06:43Z",
+      "content": "AWS unveiled Greenlight, a service for keeping AI agents within set rules, at re:Invent in Las Vegas today. (GeekWire Photo / Todd Bishop)\r\nFor a decade, a team of mathematicians and engineers inside… [+6469 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "A ‘Doctor Strange’ moment for AI? AWS VP sees ‘automated reasoning’ as a big breakthrough in agentic trust",
+      "description": "Spoiler alert: In Avengers: Infinity War, Doctor Strange looks ahead at 14,000,605 possible futures and finds exactly one where the heroes win. Amazon Web Services thinks it can do something similar for AI agents, using math that’s thousands of years old.\nOn …",
+      "url": "https://biztoc.com/x/ce955017419c0bad",
+      "urlToImage": "https://cdn.biztoc.com/ce955017419c0bad_s.webp",
+      "publishedAt": "2026-12-01T17:01:59Z",
+      "content": "Spoiler alert: In Avengers: Infinity War, Doctor Strange looks ahead at 14,000,605 possible futures and finds exactly one where the heroes win. Amazon Web Services thinks it can do something similar … [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "description": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T17:00:00Z",
+      "content": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Develo… [+833 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Harold Fritts",
+      "title": "Amazon EC2 C9a Enters Preview on 6th Gen AMD EPYC, With AWS Citing Up to 37% Faster CPU Inference",
+      "description": "Amazon EC2 C9a instances have entered customer preview, bringing sixth-generation AMD EPYC processors to the compute-optimized family at AWS. AWS says C9a delivers up to 20% higher compute performance than the previous-generation C8a, with CPU-based AI infere…",
+      "url": "https://www.storagereview.com/news/amazon-ec2-c9a-preview-6th-gen-amd-epyc-37-percent-faster-cpu-inference",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/11/StorageReview-Dell-PowerEdge-R9825-4.jpg",
+      "publishedAt": "2026-12-01T16:55:34Z",
+      "content": "Amazon EC2 C9a instances have entered customer preview, bringing sixth-generation AMD EPYC processors to the compute-optimized family at AWS. AWS says C9a delivers up to 20% higher compute performanc… [+2103 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cerebras Soars On Nvidia Deal: Barclays Buries Bear Case",
+      "description": "soars on a multiyear Nvidia inference deal. Barclays says the tie-up buries the 'flash in the pan' bear case on its wafer-scale chips.",
+      "url": "https://biztoc.com/x/1e8b304866496da4",
+      "urlToImage": "https://cdn.biztoc.com/1e8b304866496da4_s.webp",
+      "publishedAt": "2026-12-01T16:35:55Z",
+      "content": "soars on a multiyear Nvidia inference deal. Barclays says the tie-up buries the 'flash in the pan' bear case on its wafer-scale chips.\r\nThis story appeared on benzinga.com, 2026-12-01 16:12:01."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "HPE gives private AI agents tighter reins and a spending limit",
+      "description": "Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186926395",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:33:11Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Livemint"
+      },
+      "author": "Shouvik Das",
+      "title": "Amazon offers trustworthy AI agents with humans in charge amid rising RoI calls",
+      "description": "AWS is also looking to bring more independent developers into their ecosystem, which includes a new ‘builder hub’ in India—the first of its kind in Asia, and the fourth worldwide.",
+      "url": "https://www.livemint.com/companies/news/amazon-offers-trustworthy-ai-agents-with-humans-in-charge-amid-rising-roi-calls-11796116110930.html",
+      "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/im-92736782_1791801746911_cQ5G_1796123834952_alcx_4336c4fa-6197-46fd-b3df-0196fb4d2055_wTGe.jpg",
+      "publishedAt": "2026-12-01T16:31:03Z",
+      "content": "AWS chief Matt Garman detailed a five-step framework for its new AI agents that can automate more complex tasks across teams, with human managers refining their scope. In an interview with Mint on th… [+3368 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "AWS gives the green light for autonomous AI agents to take control",
+      "description": "Tasks such as booking flights, moving money and handling customer service interactions have become second nature for artificial intelligence agents these days, but many enterprises are still too wary of what could go wrong to give them the green light to make…",
+      "url": "https://siliconangle.com/2026/12/01/aws-gives-the-green-light-for-autonomous-ai-agents-to-take-control/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-01-15-26-08.png",
+      "publishedAt": "2026-12-01T16:30:53Z",
+      "content": "Tasks such as booking flights, moving money and handling customer service interactions have become second nature for artificial intelligence agents these days, but many enterprises are still too wary… [+6301 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "AWS Continuum expands to cover software supply chains, live attacks and AI agents",
+      "description": "Amazon Web Services Inc. today expanded AWS Continuum, its autonomous security service, with three new capabilities aimed at software supply chains, live attacks and the artificial intelligence agents that companies now run in production. Announced at AWS re:…",
+      "url": "https://siliconangle.com/2026/12/01/aws-continuum-expands-to-cover-software-supply-chains-live-attacks-and-ai-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/06/AWS-1.png",
+      "publishedAt": "2026-12-01T16:30:23Z",
+      "content": "Amazon Web Services Inc. today expanded AWS Continuum, its autonomous security service, with three new capabilities aimed at software supply chains, live attacks and the artificial intelligence agent… [+4990 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Nick Lichtenberg",
+      "title": "A ‘Doctor Strange’ moment for AI? AWS VP sees ‘automated reasoning’ as a big breakthrough in agentic trust",
+      "description": "AWS’s new Greenlight promises to mathematically prove an AI agent can’t break its rules. Shawn Bice says it’s the foundation agents have been missing.",
+      "url": "https://fortune.com/2026/12/01/aws-greenlight-automated-reasoning-ai-agents-shawn-bice-doctor-strange/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/in-avengers-infinity-war-dr-strange-uses-the-time-stone-to-v0-cmw33p1r5j771.webp",
+      "publishedAt": "2026-12-01T16:30:00Z",
+      "content": "Spoiler alert: In Avengers: Infinity War, Doctor Strange looks ahead at 14,000,605 possible futures and finds exactly one where the heroes win. Amazon Web Services thinks it can do something similar … [+9585 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dericbownds.net"
+      },
+      "author": "Deric Bownds",
+      "title": "Minds run on 20 watts: the case for a \"metabolic turn\" in models of how the mind works",
+      "description": "David Colaço (LMU Munich) and Philipp Haueis (Bielefeld) have a new essay in Aeon with a simple complaint about the many models of how the mind works, whether computer analogies, a language of thought or neural network accounts: \"nearly all of these models ne…",
+      "url": "https://mindblog.dericbownds.net/2026/12/minds-run-on-20-watts-case-for.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:25:04Z",
+      "content": "David Colaço (LMU Munich) and Philipp Haueis (Bielefeld) have a new essay in Aeon with a simple complaint about the many models of how the mind works, whether computer analogies, a language of though… [+1788 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "John Furrier",
+      "title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+      "description": "Amazon Web Services Inc. is introducing a new generation of artificial intelligence infrastructure designed around autonomous agents, including mathematical verification technology that could change how enterprises trust and operate intelligent software at sc…",
+      "url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/matt-garman-2026-800x450.png",
+      "publishedAt": "2026-12-01T16:22:37Z",
+      "content": "Amazon Web Services Inc. is introducing a new generation of artificial intelligence infrastructure designed around autonomous agents, including mathematical verification technology that could change … [+32184 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "gguf-radar",
+      "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "url": "https://kitploit.com/en/tools/github/root0ne/gguf-radar",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/61668/4cedee02d3835033941a57f7239af3b7ce25b101e914e254980350ac39207e1e-social-v1.webp",
+      "publishedAt": "2026-12-01T16:21:55Z",
+      "content": "GGUF Radar checks LLM model files for hidden malware and poisoned chat templates. It never runs the model or its template. If it finds something in a GGUF file, it can also build a clean copy of that… [+2453 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Network of Giving Announces Exclusive AI Agents for Community Impact",
+      "description": "PHOENIX & MONTREAL -- Network of Giving is expanding its longstanding relationship with Webisoft to deploy Network of Giving’s exclusive AI Agents for",
+      "url": "https://biztoc.com/x/d21b1b736cfcdf27",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-01T16:16:31Z",
+      "content": "PHOENIX &amp; MONTREAL -- Network of Giving is expanding its longstanding relationship with Webisoft to deploy Network of Givings exclusive AI Agents for\r\nThis story appeared on financialpost.com, 20… [+17 chars]"
+    }
+  ]
+}

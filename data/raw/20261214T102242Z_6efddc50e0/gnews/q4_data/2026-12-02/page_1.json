@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 21,
+  "articles": [
+    {
+      "id": "ec7291fee9867f31323e54bedcc95f52",
+      "title": "Analysis uncovers alarming lung cancer trends among nonsmokers",
+      "description": "In the first analysis of lung cancer data from the U.S. National Cancer Database, researchers from the American Cancer Society and Emory University's Rollins School of Public Health found that more than 13% of newly diagnosed lung cancer patients had never smoked.",
+      "content": "In the first analysis of lung cancer data from the U.S. National Cancer Database, researchers from the American Cancer Society and Emory University's Rollins School of Public Health found that more than 13% of newly diagnosed lung cancer patients had... [3040 chars]",
+      "url": "https://medicalxpress.com/news/2026-12-analysis-uncovers-alarming-lung-cancer.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2024/lung.jpg",
+      "publishedAt": "2026-12-02T21:30:01Z",
+      "lang": "en",
+      "source": {
+        "id": "0a4c92a1a91d0994627a96e134064d69",
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "7b0017a7e999315f07f406998ce77e6a",
+      "title": "Niti bats for updated beneficiary database to boost food security",
+      "description": "NITI Aayog emphasizes the importance of aligning beneficiary databases with demographic shifts for better food security. The organization highlights the need to reduce both exclusion and inclusion errors in food distribution. Digital public infrastructure is suggested as a solution to manage the food subsidy burden effectively. Emerging challenges, including changing dietary patterns, affect Indias food systems considerably.",
+      "content": "Synopsis\nNITI Aayog emphasizes the importance of aligning beneficiary databases with demographic shifts for better food security. The organization highlights the need to reduce both exclusion and inclusion errors in food distribution. Digital public ... [2419 chars]",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/niti-bats-for-updated-beneficiary-database-to-boost-food-security/articleshow/136389860.cms",
+      "image": "https://img.etimg.com/thumb/msid-136389891,width-1200,height-900,imgsize-112932,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-02T19:44:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "533de84c51393b3725fa5ef22c3f3fd9",
+      "title": "Sale of $18.5M listing breaks Vancouver Island MLS record",
+      "description": "The dollar figure of a sprawling estate has surpassed every other residential sale on the multiple listing service (MLS) database for Vancouver Island.",
+      "content": null,
+      "url": "https://www.ctvnews.ca/vancouver/vancouver-island/article/185m-listing-breaks-mls-home-sale-record-on-vancouver-island/",
+      "image": "https://www.ctvnews.ca/resizer/v2/EI6MZRD3ENFL5F5HNVJKI56FU4.png?smart=true&auth=68958e1f42c59768c65062a2ae979ad1439cfc5a5def26dc14291eed435f5b42&width=1200&height=630",
+      "publishedAt": "2026-12-02T18:37:30Z",
+      "lang": "en",
+      "source": {
+        "id": "e55c1af7919a90a5984858d4d76c5d39",
+        "name": "Ctv News Channel",
+        "url": "https://www.ctvnews.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "b3d6b0da685d93ddf4db31a530087a28",
+      "title": "Hardware Wallet Hacks in 2026: What SafePal's Exposed Order Records Mean for Buyers and How IronWallet Differs",
+      "description": "SafePal’s latest security update adds an order-database chapter to hardware wallet hacks in 2026. On Nov. 28, the wallet maker disclosed 37,542 more exposed crypto payment order records and admitted it can no longer identify or contact the buyers behind them. The records hold names, email addresses, countries, order IDs, products bought and payment IDs, […]",
+      "content": "SafePal’s latest security update adds an order-database chapter to hardware wallet hacks in 2026. On Nov. 28, the wallet maker disclosed 37,542 more exposed crypto payment order records and admitted it can no longer identify or contact the buyers beh... [6418 chars]",
+      "url": "https://techbullion.com/hardware-wallet-hacks-in-2026-what-safepals-exposed-order-records-mean-for-buyers-and-how-ironwallet-differs/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/image1-3-1024x683.png",
+      "publishedAt": "2026-12-02T17:02:03Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "116be66dadd7e7bce0e0c403e9776acd",
+      "title": "AWS adapts its Aurora database to the demands of AI agents",
+      "description": "AWS adapts its Aurora database to the demands of AI agents - SiliconANGLE",
+      "content": "Amazon Web Services Inc. is expanding its Aurora relational database management system with capabilities designed to meet the changing demands that AI agents are placing on database infrastructure, from accelerating software development to making ope... [5267 chars]",
+      "url": "https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/01/dataspheres-geralt-pixabay.jpg",
+      "publishedAt": "2026-12-02T16:30:24Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "17704ff56f80d57b1a03f0d5c80ea19d",
+      "title": "The robotics training bottleneck is knowing which data is good enough",
+      "description": "Robots need better training data, not just more of it. Data evaluation should be a distinct stage between data processing and training.",
+      "content": "The robotics industry is becoming increasingly capable of collecting training data.\nHuman operators can now control robots remotely in real time and record tasks from first-person perspectives. Meanwhile, advanced systems can convert those recordings... [4631 chars]",
+      "url": "https://thenextweb.com/news/robotics-training-data-quality-ai-judges-sapien",
+      "image": "https://media.thenextweb.com/2026/12/sapien-logo-white-on-blue.jpg",
+      "publishedAt": "2026-12-02T14:54:06Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "4be05c228868ac310899c35dec0daaba",
+      "title": "Results of Ohio House race change after 2,500 missing ballots counted",
+      "description": "After 2,567 uncounted early ballots were discovered due to a database rebuild error, the results for a state house race were changed.",
+      "content": "Almost a month after Election Day, a tightly contested Ohio House race has flipped after more than 2,500 uncounted early ballots surfaced in a county whose elections board was already under state oversight.\nAccording to Toledo television station WTVG... [1743 chars]",
+      "url": "https://www.al.com/news/2026/12/results-of-ohio-house-race-change-after-2500-missing-ballots-counted.html",
+      "image": "https://www.al.com/resizer/v2/B5EMS52VXVD6HIF2YNMNBZXSTU.jpg?auth=be0f2ecd6a91446ad5f711f52d4a6eb86ee4b0aaa339d5b2f3b504d7a745a3dc&width=1280&smart=true",
+      "publishedAt": "2026-12-02T14:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "6d317e2944258f799763413d14b479f4",
+        "name": "AL.com",
+        "url": "https://www.al.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ba6e0f5cc795f65dd0b4513a88f82651",
+      "title": "Results of Ohio House race change after 2,500 missing ballots counted",
+      "description": "After 2,567 uncounted early ballots were discovered due to a database rebuild error, the results for a state house race were changed.",
+      "content": "Almost a month after Election Day, a tightly contested Ohio House race has flipped after more than 2,500 uncounted early ballots surfaced in a county whose elections board was already under state oversight.\nAccording to Toledo television station WTVG... [1743 chars]",
+      "url": "https://www.syracuse.com/us-news/2026/12/results-of-ohio-house-race-change-after-2500-missing-ballots-counted.html",
+      "image": "https://www.syracuse.com/resizer/v2/B5EMS52VXVD6HIF2YNMNBZXSTU.jpg?auth=be0f2ecd6a91446ad5f711f52d4a6eb86ee4b0aaa339d5b2f3b504d7a745a3dc&width=1280&smart=true",
+      "publishedAt": "2026-12-02T14:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "ef7e6e09e25972fdce7ad08e2eb03331",
+        "name": "syracuse.com",
+        "url": "https://www.syracuse.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "0bb664cedf50dfa88429c83223ebca31",
+      "title": "Results of Ohio House race change after 2,500 missing ballots counted",
+      "description": "After 2,567 uncounted early ballots were discovered due to a database rebuild error, the results for a state house race were changed.",
+      "content": "Almost a month after Election Day, a tightly contested Ohio House race has flipped after more than 2,500 uncounted early ballots surfaced in a county whose elections board was already under state oversight.\nAccording to Toledo television station WTVG... [1743 chars]",
+      "url": "https://www.oregonlive.com/nation/2026/12/results-of-ohio-house-race-change-after-2500-missing-ballots-counted.html",
+      "image": "https://www.oregonlive.com/resizer/v2/B5EMS52VXVD6HIF2YNMNBZXSTU.jpg?auth=be0f2ecd6a91446ad5f711f52d4a6eb86ee4b0aaa339d5b2f3b504d7a745a3dc&width=1280&smart=true",
+      "publishedAt": "2026-12-02T14:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "ad679e3c7caaa4d82a4efb8f9e7d62b5",
+        "name": "The Oregonian",
+        "url": "https://www.oregonlive.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c9c0be27dcd0be812e0eb932b9c2e618",
+      "title": "Results of Ohio House race change after 2,500 missing ballots counted",
+      "description": "After 2,567 uncounted early ballots were discovered due to a database rebuild error, the results for a state house race were changed.",
+      "content": "Almost a month after Election Day, a tightly contested Ohio House race has flipped after more than 2,500 uncounted early ballots surfaced in a county whose elections board was already under state oversight.\nAccording to Toledo television station WTVG... [1743 chars]",
+      "url": "https://www.pennlive.com/news/2026/12/results-of-ohio-house-race-change-after-2500-missing-ballots-counted.html",
+      "image": "https://www.pennlive.com/resizer/v2/B5EMS52VXVD6HIF2YNMNBZXSTU.jpg?auth=be0f2ecd6a91446ad5f711f52d4a6eb86ee4b0aaa339d5b2f3b504d7a745a3dc&width=1280&smart=true",
+      "publishedAt": "2026-12-02T14:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "016c9538dd6aa60fb4f29fca8674d6b7",
+        "name": "Mechanicsburg Patriot News ",
+        "url": "https://www.pennlive.com",
+        "country": "us"
+      }
+    }
+  ]
+}

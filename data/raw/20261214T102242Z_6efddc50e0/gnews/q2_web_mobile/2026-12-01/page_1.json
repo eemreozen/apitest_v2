@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 19,
+  "articles": [
+    {
+      "id": "717ae6684761ff926b4eeea358a26e5a",
+      "title": "VMFS USA Cloud Open API Brings Limitless Vending to Operators",
+      "description": null,
+      "content": null,
+      "url": "https://www.apg-wi.com/online_features/press_releases/vmfs-usa-cloud-open-api-brings-limitless-vending-to-operators/article_27c97b81-3635-5a83-ac10-08a8d24028e2.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/apg-wi.com/content/tncms/custom/image/bc89ece4-a255-11e4-92ab-0fd37d769966.jpg",
+      "publishedAt": "2026-12-01T23:40:03Z",
+      "lang": "en",
+      "source": {
+        "id": "1f12cbd96a5e81993e89c183ea1216a5",
+        "name": "APG-WI",
+        "url": "https://www.apg-wi.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "c2d9d2718a51cc06e1243b75299b96e1",
+      "title": "US Crude Oil Inventories Dip As Product Inventories Increase",
+      "description": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 1.191 million barrels in the week ending November 27.",
+      "content": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 1.191 million barrels in the week ending November 27. In the week prior, US crude oil inventories rose by just 126,000 barrels.\nCommercial crude ... [1934 chars]",
+      "url": "https://www.europesays.com/3414702/",
+      "image": "https://www.europesays.com/wp-content/uploads/2025/04/eu-1200x1200-1.png",
+      "publishedAt": "2026-12-01T23:33:11Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6e18a63e9232de436060a16d2193ea1b",
+      "title": "Yanolja Launches YCS API and Introduces MCP Module to Simplify Hotel Platform Connections",
+      "description": "Developed by hospitality technology subsidiary Yanolja Cloud Solution (YCS), the YCS API lets YCS hotels across 170+ countries connect third-party tools across 23 operational categoriesThe new Model Context Protocol (MCP) module connects Claude and ChatGPT to YCS API guides and endpoints, letting hotel teams set up integrations in plain languageSEOUL, South Korea, Dec. 2, 2026 /PRNewswire/ -- Yanolja, a global travel technology company, today announced the launch of the YCS API and the introduction of a Model Context Protocol (MCP) module, developed by its hospitality technology subsidiary, Yanolja Cloud Solution (YCS). YCS hotels across 170+ countries can now connect their daily operational systems to YCS and use Claude and ChatGPT to build those connections without hiring a programmer.",
+      "content": "Developed by hospitality technology subsidiary Yanolja Cloud Solution (YCS), the YCS API lets YCS hotels across 170+ countries connect third-party tools across 23 operational categories\nThe new Model Context Protocol (MCP) module connects Claude and ... [3512 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/yanolja-launches-ycs-api-and-introduces-mcp-module-to-simplify-hotel-platform-connections/2481666",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332618.jpg",
+      "publishedAt": "2026-12-01T23:15:16Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "150414c4b9c86ad02f1259102d9c93d1",
+      "title": "U.S. crude stockpiles fell 1.2M barrels last week, API says",
+      "description": "The American Petroleum Institute reportedly shows a draw of 1.19M barrels of oil in US commercial stockpiles for the week ending November 27.",
+      "content": null,
+      "url": "https://seekingalpha.com/news/4678431-u-s-crude-stockpiles-fell-1_2m-barrels-last-week-api-says",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/969855842/image_969855842.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-01T23:02:40Z",
+      "lang": "en",
+      "source": {
+        "id": "a6d401909ca644c4ffb332486c9cfaea",
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "6d7932ad469932ab97ce92d14e0ff964",
+      "title": "I finally found an emulator frontend that adds 3D box art to my retro game library, and my collection looks better than ever",
+      "description": "Emulation can't replicate the feeling of owning and holding a videogame, but with BoxShelf, you can get much closer. But it needs some improvement.",
+      "content": "One of the best things about emulation today is that, since emulating old consoles has become so easy, many projects are now focusing on the act of browsing and displaying these games. ES-DE is a great example of this, showing off and organizing my g... [6366 chars]",
+      "url": "https://www.xda-developers.com/finally-found-emulator-frontend-that-adds-3d-box-art-to-retro-game-library/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/boxshelf-on-laptop.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-01T23:00:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "814e723b2b0129fbe6bdc65502b2130b",
+      "title": "BingoPlus details process for verifying Lucky Spin jackpot claims",
+      "description": "DIGIPLUS Interactive Corp. has outlined its procedures for verifying jackpot claims on its BingoPlus platform following complaints over alleged unpaid winnings from its Lucky Spin game, citing the need to match player notifications with game and transaction records before releasing prizes. Juan Fermin Rayos del Sol, legal counsel of DigiPlus, said the verification process starts with a screenshot submitted by a player followed by checks against the game's spin records, winner information and backend data. The company said an in-app pop-up notification is an essential part of the verification process under the game's approved mechanics. The notification, together with corresponding game and transaction records, must establish that a jackpot was actually won. Once the records confirm a legitimate win, the prize is credited to the player's BingoPlus account. The winner must also undergo identity verification before claiming the money. The explanation followed findings by the Philippine Amusement and Gaming Corp. (Pagcor) on complaints involving alleged jackpot wins in Lucky Spin. Pagcor said its examination of backend game records and transaction data found that system records were consistent with actual game results. The regulator also said the complainants covered by its investigation had not…",
+      "content": "DIGIPLUS Interactive Corp. has outlined its procedures for verifying jackpot claims on its BingoPlus platform following complaints over alleged unpaid winnings from its Lucky Spin game, citing the need to match player notifications with game and tran... [2633 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/business/font-color000000span-stylewhite-space-collapse-preservebingoplus-details-process-for-verifying-lucky-spin-jackpot-claimsnbspspanfont/2481631",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-01T22:04:00Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "60c75b86ce196c8d4bc2af26dd132bc7",
+      "title": "US Crude Oil Inventories Dip As Product Inventories Increase",
+      "description": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 1.191 million barrels in the week ending November 27",
+      "content": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 1.191 million barrels in the week ending November 27. In the week prior, US crude oil inventories rose by just 126,000 barrels.\nCommercial crude ... [2100 chars]",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Dip-As-Product-Inventories-Increase.html",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_0cwxw1yizm.jpg",
+      "publishedAt": "2026-12-01T21:52:50Z",
+      "lang": "en",
+      "source": {
+        "id": "1fc0d2b0cf3d92c9d8bfae0b4ee9b6ce",
+        "name": "OilPrice",
+        "url": "https://oilprice.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "750c4d450c91e0e67f66e4a8a8dc0cb8",
+      "title": "Blockfrost to close Cardano mainnet API on Jan. 31, 2027",
+      "description": "Blockfrost will close its Cardano mainnet API on Jan. 31, 2027, after December testnet and IPFS cutoffs. Developers can migrate to TxPipe’s Demeter.",
+      "content": "Cardano API provider Blockfrost has announced it will shut down its mainnet service on Jan. 31, 2027, with testnet and file hosting access set to end in December.\nBlockfrost said in a Dec. 1 announcement that it had entered maintenance mode, ending n... [4263 chars]",
+      "url": "https://crypto.news/blockfrost-cardano-mainnet-api-shutdown/",
+      "image": "https://media.crypto.news/2026/06/Cardano.webp",
+      "publishedAt": "2026-12-01T18:10:05Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "04c77934206c5626c8d9bc59d166dae6",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "description": "Docker fixed a Sandboxes flaw that could let malicious updates to previously approved third-party agent kits redirect API keys to attacker servers.",
+      "content": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\nAfter one approval from the developer, a later ... [5221 chars]",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1700-nu-rw-lo-l85-e365/docker-api.jpg",
+      "publishedAt": "2026-12-01T15:40:00Z",
+      "lang": "en",
+      "source": {
+        "id": "bc002b453215c04fa081a97f2c6679b9",
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ffe72d7824eac309a9f561b7a828a74d",
+      "title": "Dr. Reddy’s resumes commercial supplies of semaglutide",
+      "description": "Dr. Reddy’s restarts commercial semaglutide supplies after resolving API validation issues, with products to roll out across markets.",
+      "content": "Nearly five months after it halted commercial supplies of generic semaglutide drugmaker Dr. Reddy’s Laboratories has announced resumption of the supplies after resolving the issue associated with the active pharmaceutical ingredient (API) used in the... [799 chars]",
+      "url": "https://www.thehindu.com/business/Industry/dr-reddys-resumes-commercial-supplies-of-semaglutide/article71766173.ece",
+      "image": "https://th-i.thgim.com/public/incoming/cpzlwr/article71766246.ece/alternates/LANDSCAPE_1200/Gedeon-RichterGQ7G3JP3O.4.jpg.jpg",
+      "publishedAt": "2026-12-01T15:37:36Z",
+      "lang": "en",
+      "source": {
+        "id": "b33a42ef1c098421f66aad47a76d6a3c",
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com",
+        "country": "in"
+      }
+    }
+  ]
+}

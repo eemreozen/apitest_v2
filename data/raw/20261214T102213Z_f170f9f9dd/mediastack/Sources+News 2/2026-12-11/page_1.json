@@ -1,0 +1,22 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 1,
+    "total": 1
+  },
+  "data": [
+    {
+      "author": "Paul Kunert",
+      "title": "GAIA-X needs a product, a price and a support desk. Fast",
+      "description": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
+      "url": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+      "source": "theregister",
+      "image": "https://image.theregister.com/?imageId=5308746&width=800",
+      "category": "general",
+      "language": "en",
+      "country": "uk",
+      "published_at": "2026-12-11T10:15:00+00:00"
+    }
+  ]
+}

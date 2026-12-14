@@ -1,0 +1,42 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 22,
+  "articles": [
+    {
+      "id": "e8d62fa856d07214cde3194851362797",
+      "title": "Bid Banana Launches Premium Subscription with New Integrations and MCP for Government Bid Search",
+      "description": "The new tier adds AI assistant search (MCP), API access and bulk CSV exports, so teams can find opportunities and contract data inside the tools they already use.",
+      "content": "Palisades, New York–(Newsfile Corp. – December 1, 2026) – Bid Banana, a bid search platform that simplifies government bid search for small businesses, today announced the launch of Bid Banana Premium. The new subscription tier brings AI bid search i... [2484 chars]",
+      "url": "https://lfpress.com/press-releases/newsfile/bid-banana-launches-premium-subscription-with-new-integrations-and-mcp-for-government-bid-search/",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/326593.jpg?resize=1200,900",
+      "publishedAt": "2026-12-02T00:50:53Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "6ecb03617e5122ad716755d334c6bd90",
+      "title": "Bid Banana Launches Premium Subscription with New Integrations and MCP for Government Bid Search",
+      "description": "The new tier adds AI assistant search (MCP), API access and bulk CSV exports, so teams can find opportunities and contract data inside the tools they already use.",
+      "content": "Palisades, New York–(Newsfile Corp. – December 1, 2026) – Bid Banana, a bid search platform that simplifies government bid search for small businesses, today announced the launch of Bid Banana Premium. The new subscription tier brings AI bid search i... [2484 chars]",
+      "url": "https://www.thewhig.com/press-releases/newsfile/bid-banana-launches-premium-subscription-with-new-integrations-and-mcp-for-government-bid-search/",
+      "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/326593.jpg?resize=1200,900",
+      "publishedAt": "2026-12-02T00:50:41Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

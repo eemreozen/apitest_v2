@@ -1,0 +1,877 @@
+{
+  "status": "ok",
+  "totalResults": 67,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "RadarManif",
+      "title": "Grèves à la SNCF : journées perdues chaque année depuis 1947",
+      "description": "Le nombre de journées perdues lors de mouvements sociaux à la SNCF, chaque année de 1947 à 2022, l'effectif à disposition et le rapport des deux (journées perdues par agent).\n\n**Origine** : jeu open data de la SNCF « Journées perdues lors de mouvements sociau…",
+      "url": "https://www.data.gouv.fr/datasets/greves-a-la-sncf-journees-perdues-chaque-annee-depuis-1947",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~R3LDqHZlcyDDoCBsYSBTTkNGIDogam91cm7DqWVzIHBlcmR1ZXMgY2hhcXVlIGFubsOpZSBkZXB1aXMgMTk0Nw%2CorgName_RadarManif%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzUyLzVmMzg2Y2U4YWQ0NzBkYTQ3YmFiMTE0OTZmYjgyNS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9ncmV2ZXMtYS1sYS1zbmNmLWpvdXJuZWVzLXBlcmR1ZXMtY2hhcXVlLWFubmVlLWRlcHVpcy0xOTQ3Ig%2Cs_2LunCzuEhKqiqvyY.png",
+      "publishedAt": "2026-11-30T21:38:09Z",
+      "content": "Le nombre de journées perdues lors de mouvements sociaux à la SNCF, chaque année de 1947 à 2022, l'effectif à disposition et le rapport des deux (journées perdues par agent).\r\n\nOrigine : jeu open dat… [+1137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Monryte.com"
+      },
+      "author": "adrianbsandu",
+      "title": "Show HN: FederationPulse – find memory leaks across micro-frontend boundaries",
+      "description": "The Manifest V3 Chromium Runtime Diagnostic Engine & Autonomous Guard for Module Federation and Micro-Frontend boundary leak detection.",
+      "url": "https://federationpulse.monryte.com/",
+      "urlToImage": "https://federationpulse.monryte.com/store-media/store_header_banner.png",
+      "publishedAt": "2026-11-30T21:06:11Z",
+      "content": "1-Click Live Virtual Hot-Patching\r\nInstantly neutralize orphaned window/document event listeners, polling setInterval timers, and dangling DOM elements directly on live user sessions without requirin… [+1996 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Humandex.ai"
+      },
+      "author": "sigitov",
+      "title": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong?",
+      "description": "Here hundreds of people post their resumes every month in the \"Who wants to be hired?\" thread (tomorrow, December 1, we expect a new post).Lately hiring has changed radically. Recruiters increasingly search for candidates directly through AI, not through Link…",
+      "url": "https://humandex.ai/hn",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T20:21:42Z",
+      "content": "For each poster with a real name in their résumé, site or post, ChatGPT, Gemini and Perplexity get one question: Who is [name], [role] in [city]?. Each answer is compared with what the person wrote a… [+47395 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": null,
+      "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+      "description": "Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST \nDescription: \nWe identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. When an API key bound to an allowlisted host through HTTP_REQUEST_TOKEN_C…",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-204-aws/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T20:10:27Z",
+      "content": "Bulletin ID: 2026-204-AWSScope: AWSContent Type: Important (requires attention)Publication Date: 11/30/2026 12:00 PM PST\r\nDescription:\r\nStrands Agents Tools is a package of pre-built tools for the St… [+1402 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [49e366a]: [6.1.x] Refs #37505 -- Skipped ...",
+      "description": "[6.1.x] Refs #37505 -- Skipped test_combined_default_ordering_by_related_fields on Oracle.\n\n\nThis test raises ORA-00907: missing right parenthesis. As Simon proposed\nwhen reviewing fbe902d4a4b8b9dcb371509b25ba8feff3852e64, we could elide\nordering in combined …",
+      "url": "https://github.com/django/django/commit/49e366a67c3c43a76320fb809aea96da2eb84492",
+      "urlToImage": "https://opengraph.githubassets.com/3bcf88ab5b4707fea8c6cf77c952a69031f5fabd7bca53f5e62923ff13ca1f3e/django/django/commit/49e366a67c3c43a76320fb809aea96da2eb84492",
+      "publishedAt": "2026-11-30T20:08:24Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\n[6.1.x] Refs #37505 -- Skipped test_combined_default_ordering_by_related_fields on Oracle.\r\nThis test raises ORA-00907: m… [+641 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "RadarManif",
+      "title": "Perturbations des transports dues aux grèves et manifestations, tous réseaux, en temps réel",
+      "description": "Les alertes publiées par les réseaux de transport eux-mêmes (flux GTFS-RT du point d'accès national transport.data.gouv.fr) quand une grève ou une manifestation perturbe le service, réunies dans un seul format pour toute la France.\n\nPour chaque alerte : le ré…",
+      "url": "https://www.data.gouv.fr/datasets/perturbations-des-transports-dues-aux-greves-et-manifestations-tous-reseaux-en-temps-reel",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~UGVydHVyYmF0aW9ucyBkZXMgdHJhbnNwb3J0cyBkdWVzIGF1eCBncsOodmVzIGV0IG1hbmlmZXN0YXRpb25zLCB0b3VzIHLDqXNlYXV4LCBlbiB0ZW1wcyByw6llbA%2CorgName_RadarManif%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzUyLzVmMzg2Y2U4YWQ0NzBkYTQ3YmFiMTE0OTZmYjgyNS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9wZXJ0dXJiYXRpb25zLWRlcy10cmFuc3BvcnRzLWR1ZXMtYXV4LWdyZXZlcy1ldC1tYW5pZmVzdGF0aW9ucy10b3VzLXJlc2VhdXgtZW4tdGVtcHMtcmVlbCI%2Cs_th1ZKCy9KN9LqByC.png",
+      "publishedAt": "2026-11-30T20:08:05Z",
+      "content": "Les alertes publiées par les réseaux de transport eux-mêmes (flux GTFS-RT du point d'accès national transport.data.gouv.fr) quand une grève ou une manifestation perturbe le service, réunies dans un s… [+461 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gouv.fr"
+      },
+      "author": "RadarManif",
+      "title": "Grèves en France : séries officielles réunies et vérifiées (1975-2026)",
+      "description": "Les séries publiques sur les grèves, réunies dans un même format et vérifiées valeur par valeur contre les fichiers de leurs producteurs :\n\n- **Secteur privé** (Dares, ministère du Travail) : journées individuelles non travaillées pour fait de grève depuis 19…",
+      "url": "https://www.data.gouv.fr/datasets/greves-en-france-series-officielles-reunies-et-verifiees-1975-2026",
+      "urlToImage": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~R3LDqHZlcyBlbiBGcmFuY2UgOiBzw6lyaWVzIG9mZmljaWVsbGVzIHLDqXVuaWVzIGV0IHbDqXJpZmnDqWVzICgxOTc1LTIwMjYp%2CorgName_RadarManif%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0LzUyLzVmMzg2Y2U4YWQ0NzBkYTQ3YmFiMTE0OTZmYjgyNS0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9ncmV2ZXMtZW4tZnJhbmNlLXNlcmllcy1vZmZpY2llbGxlcy1yZXVuaWVzLWV0LXZlcmlmaWVlcy0xOTc1LTIwMjYi%2Cs_tMPIAjXFNL9BHb2h.png",
+      "publishedAt": "2026-11-30T20:08:03Z",
+      "content": "Les séries publiques sur les grèves, réunies dans un même format et vérifiées valeur par valeur contre les fichiers de leurs producteurs :\r\n\n<ul>\n<li>Secteur privé (Dares, ministère du Travail) : jou… [+1059 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Jacob Walls",
+      "title": "Changeset [fe7b7dc]: Refs #37505 -- Skipped ...",
+      "description": "Refs #37505 -- Skipped test_combined_default_ordering_by_related_fields on Oracle.\n\n\nThis test raises ORA-00907: missing right parenthesis. As Simon proposed\nwhen reviewing fbe902d4a4b8b9dcb371509b25ba8feff3852e64, we could elide\nordering in combined queries …",
+      "url": "https://github.com/django/django/commit/fe7b7dc8b47937e6e4e7979a8b2ec1ba0fa122b2",
+      "urlToImage": "https://opengraph.githubassets.com/599cb8509bf942144013384b7822ee63bc5f94ee6da2b0a1067aff94ba4ebbc4/django/django/commit/fe7b7dc8b47937e6e4e7979a8b2ec1ba0fa122b2",
+      "publishedAt": "2026-11-30T20:07:49Z",
+      "content": "Browse filesBrowse the repository at this point in the history\r\nBrowse files\r\nRefs #37505 -- Skipped test_combined_default_ordering_by_related_fields on Oracle.\r\nThis test raises ORA-00907: missing r… [+601 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Interconnect - last mile is now generally available with AT&T",
+      "description": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. \nAWS Interconnect - last mile gives you managed, private, resil…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T19:30:00Z",
+      "content": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's netw… [+1189 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "Vicbona",
+      "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+      "description": "Hi HN. I've been building Cubebot for the past few months and wanted to share it here. It's open source (Apache-2.0) and self-hosted. The idea is simple: instead of an AI chat that forgets everything when you close the tab, you get a team of agents that live …",
+      "url": "https://github.com/vicotrbb/cubebot",
+      "urlToImage": "https://repository-images.githubusercontent.com/1433538793/15b2194d-96c0-4dc5-803b-90d84cab2c40",
+      "publishedAt": "2026-11-30T19:19:16Z",
+      "content": "Persistent AI agents on infrastructure you control.\r\nCubebot is a self-hosted platform for a team of AI agents that live with you. Each agent has its own name, memory, workspace and computer. You wor… [+6998 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "baigumair",
+      "title": "Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
+      "description": "Repo: https://github.com/UmairBaig8/tapy\nDocs & Demo: https://umairbaig8.github.io/tapy/Hi HN! I built `tapy` because I got tired of maintaining 15 separate MCP servers, Python venvs, and API keys just to let an AI safely inspect a local Postgres DB, Docker l…",
+      "url": "https://news.ycombinator.com/item?id=50704470",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T19:11:06Z",
+      "content": "Repo: https://github.com/UmairBaig8/tapy\r\nDocs &amp; Demo: https://umairbaig8.github.io/tapy/Hi HN! I built `tapy` because I got tired of maintaining 15 separate MCP servers, Python venvs, and API ke… [+1547 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "AntonioCardenas",
+      "title": "Show HN: Unmistakable – Offline SARIF scanner and skill to stop \"AI slop\" UIs",
+      "description": "Anti-slop frontend design skill for coding agents: bans purple gradients, neon glows, glass cards, heavy shadows, and mixed icon sets, keeps micrographics in one graphic language, with a 57-rule of...",
+      "url": "https://github.com/AntonioCardenas/unmistakable",
+      "urlToImage": "https://repository-images.githubusercontent.com/1472791985/17d21b5b-787d-4d2a-83bf-769c43399277",
+      "publishedAt": "2026-11-30T18:20:57Z",
+      "content": "Stop shipping AI slop.A design skill for coding agents that bans the purple gradients, neon glows, glass cards, and 50/50 heroes every model defaults to, keeps every icon and graphic in one visual la… [+16722 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bugpit.dev"
+      },
+      "author": "umars1",
+      "title": "Show HN: Bugpit – find the traffic where your back end falls over",
+      "description": "A free system design game. Build an app's backend from simple blocks, send it traffic, watch it fail for real reasons, and fix it.",
+      "url": "https://www.bugpit.dev/",
+      "urlToImage": "https://www.bugpit.dev/og-image.png",
+      "publishedAt": "2026-11-30T17:22:24Z",
+      "content": "Bugpit is a free system design game that runs in your browser. Build an app's backend from simple blocks:\r\n servers, load balancers, caches, databases and queues. Send it real traffic, watch it slow … [+872 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blueping.dev"
+      },
+      "author": "vincentjouanne",
+      "title": "Show HN: Secure email infra for AI agents",
+      "description": "Hey HN, I'm Vince, I'm building Blueping with some friends.The idea is simple: we want AI agents to be able to get email addresses / an email infrastructure without any human in the loop (if wanted) and at a (very!) affordable price.-> Agents can get an inbox…",
+      "url": "https://blueping.dev/",
+      "urlToImage": "https://blueping.dev/og/site.png",
+      "publishedAt": "2026-11-30T17:20:56Z",
+      "content": "How do I give my AI agent its own email address?\r\nSign up, then create an inbox with one API call, from the dashboard, the MCP server or the CLI. Or give your agent the prompt on this page: it reads … [+3582 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Michael Redlich",
+      "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+      "description": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Secu…",
+      "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/java-news-roundup-nov23-2026/en/headerimage/java-news-roundup-image-1796057541963.jpg",
+      "publishedAt": "2026-11-30T17:00:00Z",
+      "content": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; … [+4148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EBS now supports multi-Availability Zone volumes",
+      "description": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independen…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T16:45:00Z",
+      "content": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volu… [+997 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "GitHub - meta/facebook-python-business-sdk: Python SDK for Meta Marketing APIs",
+      "description": "Python SDK for Meta Marketing APIs. Contribute to meta/facebook-python-business-sdk development by creating an account on GitHub.",
+      "url": "https://github.com/meta/facebook-python-business-sdk",
+      "urlToImage": "https://opengraph.githubassets.com/0987c1920f0355ab4dd521e50aef386ab998d5053dc15aff1aa05c460381eadc/meta/facebook-python-business-sdk",
+      "publishedAt": "2026-11-30T16:26:54Z",
+      "content": "The Facebook Business SDK is a one-stop-shop to help our partners better serve their businesses. Partners are using multiple Facebook API's to serve the needs of their clients. Adopting all these API… [+17367 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": "fronset",
+      "title": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step",
+      "description": "Fronset is just me. It began as a deep research application on an LLM pipeline; I wanted to get a feel for how LLM driven applications will look in the future. My first scenario was Nova (https://nova.kapualabs.com), a content and financial-analysis publicati…",
+      "url": "https://news.ycombinator.com/item?id=50701847",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T16:22:52Z",
+      "content": "Fronset is just me. It began as a deep research application on an LLM pipeline; I wanted to get a feel for how LLM driven applications will look in the future. My first scenario was Nova (https://nov… [+3184 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Mark Downie, Tina Schrepfer LI",
+      "title": "Build for What’s Next: A New Compatibility Model for Visual Studio Extensions",
+      "description": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio installs the right one automatically, so you can adopt new APIs without leaving earlier versions behind.\nThe post Bui…",
+      "url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
+      "urlToImage": "https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2026/01/VS-logo-featured-image.webp",
+      "publishedAt": "2026-11-30T16:00:00Z",
+      "content": "Last year, with Visual Studio 2026, we took the first step in modernizing extension compatibility: the Visual Studio Installer now automatically brings your installed VSIX extensions forward when you… [+3385 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "No contributors listed",
+      "title": "wagtail-gunsnprices",
+      "description": "Django Packages stores information on fetched packages and provides easy comparison tools for them. Public APIs include PyPI, GitHub, and Bitbucket.",
+      "url": "https://www.djangopackages.org/packages/p/wagtail-gunsnprices/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fwagtail-gunsnprices%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-11-30T15:53:27Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+77 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "Enhanced-HIBP-Checker",
+      "description": "PyQt6 desktop app that checks emails and passwords against Have I Been Pwned (k-anonymity for passwords) and gives security advice through a local Ollama AI advisor. API key stored in your OS keyring.",
+      "url": "https://kitploit.com/en/tools/github/mrfrazer25/enhanced-hibp-checker",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/61643/de14703ff820eeed73147b4cece9ce3db2a5e77bbc7e6bb62084d216922f67d0-social-v1.webp",
+      "publishedAt": "2026-11-30T15:33:25Z",
+      "content": "Enhanced HIBP Checker is a Python desktop application that helps you improve your online security. It checks email addresses or usernames against the Have I Been Pwned (HIBP) breach database, checks … [+6722 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Imperva.com"
+      },
+      "author": "Gabi Sharadin",
+      "title": "Ghost Bits: Imperva Customers Protected Against Unicode Encoding Bypass Attacks",
+      "description": "TL;DR: Ghost Bits is an attack technique disclosed at Black Hat Asia 2026 that exploits inconsistencies in how security systems and backend applications interpret Unicode characters. By manipulating character encoding, attackers can disguise malicious payload…",
+      "url": "https://www.imperva.com/blog/ghost-bits-imperva-customers-protected-against-unicode-encoding-bypass-attacks/",
+      "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2026/11/Ghost-Bits_-Neon-Cyber-Shield-1.png",
+      "publishedAt": "2026-11-30T15:33:07Z",
+      "content": "TL;DR: Ghost Bits is an attack technique disclosed at Black Hat Asia 2026 that exploits inconsistencies in how security systems and backend applications interpret Unicode characters. By manipulating … [+6796 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Motionographer.com"
+      },
+      "author": "Staff",
+      "title": "Vendredi Society Opens VS/Goods, a Shop for Motion Templates and Mockups",
+      "description": "The French design studio’s shop brings together animated mockups, presentation templates and interactive web components.",
+      "url": "https://motionographer.com/news/vendredi-society-vs-goods-motion-templates-mockups/",
+      "urlToImage": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/vs-goods-homepage.jpg?fit=1200%2C960&quality=89&ssl=1",
+      "publishedAt": "2026-11-30T15:18:29Z",
+      "content": "French design studio Vendredi Society has opened VS/Goods, a shop for animated mockups, Motion Design templates, and interactive web components. Its aimed at designers who want to show a project in m… [+415 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Opencommerce.sh"
+      },
+      "author": "keyserfaty",
+      "title": "Show HN: Add opencommerce to Muse and get Cyber Monday deals in seconds",
+      "description": "Hi HN, I'm Karen, CEO at Agentcard.We've been building opencommerce, one API for agents to search and buy across stores. Today we opened it to people as a remote MCP server: shop.opencommerce.sh/mcp. To use it in Muse (or try it with other agents) and get the…",
+      "url": "https://try.opencommerce.sh/",
+      "urlToImage": "https://try.opencommerce.sh/opengraph-image.png?opengraph-image.1brw6sict28pc.png?dpl=dpl_3XJf8W1AwTF8G7uFL5Z89KiwqYSq",
+      "publishedAt": "2026-11-30T15:16:30Z",
+      "content": "Set up OpenCommerce shopping for me. OpenCommerce lets you search real stores (Amazon, Walmart, Target, Best Buy and millions more), build carts, and place orders that I approve myself. Do these step… [+2461 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Saastr.com"
+      },
+      "author": "Jason Lemkin",
+      "title": "Raising API Prices for 2027? Your Customers’ AI Agents Will Find Ways to Pay Less. Ours Already Do.",
+      "description": "If you’re planning price increases for 2027, especially on your API, plan for your customers’ AI agents to start working around them the day they take effect. Ours already do. During the 2026 round of price increases, most B2B customers couldn’t do much about…",
+      "url": "https://www.saastr.com/raising-api-prices-for-2027-your-customers-ai-agents-will-find-ways-to-pay-less-ours-already-do/",
+      "urlToImage": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/11/media-generation-api-pricing-2027-featured-v2-0-16c9301d-03ca-4d75-a6c1-6281e89fc082-scaled.webp?fit=1000%2C667&quality=65&ssl=1",
+      "publishedAt": "2026-11-30T15:00:21Z",
+      "content": "If you’re planning price increases for 2027, especially on your API, plan for your customers’ AI agents to start working around them the day they take effect.\r\nOurs already do.\r\nDuring the 2026 round… [+9005 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "sedak",
+      "title": "Show HN: Terraform provider for my UK ISP's home router (Sky Hub, no API)",
+      "description": "Unofficial Terraform provider for the Sky Hub (Sagemcom SR200) router: drives the reverse-engineered admin UI. LAN-only. - fredericgermain/terraform-provider-skyhub",
+      "url": "https://github.com/fredericgermain/terraform-provider-skyhub",
+      "urlToImage": "https://opengraph.githubassets.com/83535ea6f88f00185f842bf5e88954a5b83f7e4bf2e076f4b95102f1d2b23d8d/fredericgermain/terraform-provider-skyhub",
+      "publishedAt": "2026-11-30T14:57:38Z",
+      "content": "Terraform provider for the Sky Hub (Sagemcom SR200 family) home router. The hub has no API;\r\nthe provider drives its admin web UI (HTTP Digest auth, HTML forms, per-page CSRF sessionKey)\r\nthrough the… [+6203 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": "chauhankiran",
+      "title": "Show HN: Kavtaut – Locally Only GUI API Client",
+      "description": "Article URL: https://chauhankiran.blogspot.com/p/kavtaut.html\nComments URL: https://news.ycombinator.com/item?id=50700604\nPoints: 1\n# Comments: 0",
+      "url": "https://chauhankiran.blogspot.com/p/kavtaut.html",
+      "urlToImage": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tVNGIvklg02WwLe0Drp2kTXcH8rOu1i6bWu9fKNC_Wq84ERnNulUwgiG-KGh0dBfeOEj7HuWvgoO_qRQjg8t8-7lbPkYdJ2EXrhFpS3zWti5lJQlFJk3eUNQ1GaM4CPSZvy8NCT6DF4taUg6Or5WTYkqF2iOCSKLBljMExhKE8TxaCnvsOh-bRq49TNXA=w1200-h630-p-k-no-nu",
+      "publishedAt": "2026-11-30T14:55:03Z",
+      "content": "Kavtaut is a desktop HTTP and GraphQL client built with Electron and plain JavaScript. Compose requests, inspect responses, and keep reusable requests organized in a local workspace. There is no acco… [+1572 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Drupal AI Initiative: From keynote demo to open source product: OpenKnowledgebase on the Drupal AI stack",
+      "description": "Image: drunomics (OpenKnowledgebase 1.0.0-beta3)\r\n\nAt DrupalCon Rotterdam in September, the DriesNote showed three things Drupal AI can do:\r\n\n<ul>\n<li>answer from a site's own content and cite its sources,</li>\n<li>let an AI assistant draft changes that wait …",
+      "url": "https://www.drupal.org/about/ai/initiatives/blog/from-keynote-demo-to-open-source-product-openknowledgebase-on-the-drupal-ai-stack",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T14:26:38Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Armbian.com"
+      },
+      "author": "Michael Robinson",
+      "title": "ARMBIAN: Armbian desktop: changes from August to November 2026",
+      "description": "SummaryBetween August and November 2026, Armbian desktops on Debian trixie, Debian forky and Ubuntu resolute got a new desktop (Hyprland), a graphical first-run wizard, a Software Updater, and the latest NVIDIA driver from the Armbian repository. Most of the …",
+      "url": "https://blog.armbian.com/armbian-desktop-changes-from-august-to-november-2026/",
+      "urlToImage": "https://blog.armbian.com/content/images/size/w1200/2026/11/00-greeter.webp",
+      "publishedAt": "2026-11-30T14:07:50Z",
+      "content": "Between August and November 2026, Armbian desktops on Debian trixie, Debian forky and Ubuntu resolute got a new desktop (Hyprland), a graphical first-run wizard, a Software Updater, and the latest NV… [+3810 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blognone.com"
+      },
+      "author": "lew",
+      "title": "กูเกิลยืนยัน ไม่แบนบัญชีแม้ใช้ Antigravity ผิดเงื่อนไข แบนแค่รายบริการ",
+      "description": "กูเกิลยืนยัน ไม่แบนบัญชีแม้ใช้ Antigravity ผิดเงื่อนไข แบนแค่รายบริการ\n\n \n Body\r\n\n กูเกิลออกมาชี้แจงเหตุการณ์ที่ Noah Dunnagan (@itsnoahd) นักพัฒนา backend ของแพลตฟอร์มคลาวด์ Railway ถูกแบนบัญชีกูเกิลทั้งบัญชี โดยระบุว่าเกี่ยวข้องกับการใช้ Antigravity จนทำให้…",
+      "url": "https://www.blognone.com/node/152278",
+      "urlToImage": "https://www.blognone.com/sites/default/files/news-feature-image/2026/2026-11/unknown-18.webp",
+      "publishedAt": "2026-11-30T14:07:47Z",
+      "content": "Noah Dunnagan (@itsnoahd) backend Railway Antigravity Antigravity , , , YouTube \r\n Antigravity Antigravity \r\n Noah Antigravity \r\nSundar Pichai Noah SMS \r\n - @NewsFromGoogle"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "WW2 Ruined City – Stalingrad 1942 (Eastern Front Modular Environment) by Matei Ioan Alexandru",
+      "description": "Photoreal ruined 1942 Eastern Front city for Unity 6: 531 modular models with LODs, 12 prebuilt ruins, 4 moods, one-key dry / wet / snow, smoke and fire. URP and HDRP, 5 demo scenes.<ul><li>Unity version - Unity 6000.0 and above</li><li>Render pipelines - URP…",
+      "url": "https://assetstore.unity.com/packages/3d/environments/historic/ww2-ruined-city-stalingrad-1942-eastern-front-modular-environmen-437662",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/402745de-a03d-4024-bb4d-188703373236.jpg",
+      "publishedAt": "2026-11-30T14:00:24Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "jzb",
+      "title": "Security updates for Monday",
+      "description": "Security updates have been issued by Debian (chromium, cifs-utils, cups, dnsdist, ironic, libdbi-perl, libde265, libzstd, patch, postfixadmin, rails, request-tracker5, roundcube, ruby-rmagick, symfony, and zlib), Fedora (assimp, bcftools, caddy, clamav, cri-o…",
+      "url": "https://lwn.net/Articles/1110572/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T13:45:03Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "APi Group Announces Closing of Previously Announced Financing Transaction",
+      "description": "NEW BRIGHTON, Minn., November 30, 2026--(BUSINESS WIRE)--APi Group Corporation (NYSE: APG) (\"APi\" or the \"Company\") today announced the closing of its previously announced financing transaction: a private offering of €500 million in aggregate principal amount…",
+      "url": "https://biztoc.com/x/a0a23fa3988c2ee8",
+      "urlToImage": "https://cdn.biztoc.com/a0a23fa3988c2ee8_s.webp",
+      "publishedAt": "2026-11-30T13:38:04Z",
+      "content": "NEW BRIGHTON, Minn., November 30, 2026--(BUSINESS WIRE)--APi Group Corporation (NYSE: APG) (\"APi\" or the \"Company\") today announced the closing of its previously announced financing transaction: a pr… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": "d0t15t",
+      "title": "AI Input Sanitizer",
+      "description": "AI Input Sanitizer detects and removes sensitive identifiers from questions before they reach AI services. It helps website visitors use AI search and chat without sending recognized personal identifiers to an AI provider.\r\n\nThe module checks text locally on …",
+      "url": "https://www.drupal.org/project/ai_input_sanitizer",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T13:10:32Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "James Peckham",
+      "title": "RuneScape Players Told to Reset Passwords After Security Breach",
+      "description": "The issues affect players of both RuneScape and Old School RuneScape, but the developers say payment details are safe.\nPopular online multiplayer games RuneScape and Old School RuneScape are telling players to change their passwords as soon as possible after …",
+      "url": "https://uk.pcmag.com/games/168753/runescape-players-told-to-reset-passwords-after-security-breach",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/r/runescape-/runescape-players-told-to-reset-passwords-after-security-bre_4f28.jpg",
+      "publishedAt": "2026-11-30T12:40:31Z",
+      "content": "Popular online multiplayer games RuneScape and Old School RuneScape are telling players to change their passwords as soon as possible after a security breach in which someone gained access to the bac… [+1634 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "ShadowStamp – Blob Shadow Generator for URP & Built-in by Groundwork Labs",
+      "description": "Generate soft blob shadows for Unity 6 URP and Built-in. Create mesh silhouettes or reusable shapes with ground snapping, height fade and instanced Quad rendering.Features- Generate blob-shadow PNG textures from mesh silhouettes or fitted shapes.- Circle, ell…",
+      "url": "https://assetstore.unity.com/packages/tools/particles-effects/shadowstamp-blob-shadow-generator-for-urp-built-in-424102",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/cc9a3443-8b81-43fb-aa3f-ce7aadf0a2c6.jpg",
+      "publishedAt": "2026-11-30T12:32:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangopackages.org"
+      },
+      "author": "codingjoe, dependabot[bot, pre-commit-ci[bot",
+      "title": "relay",
+      "description": "Django Packages stores information on fetched packages and provides easy comparison tools for them. Public APIs include PyPI, GitHub, and Bitbucket.",
+      "url": "https://www.djangopackages.org/packages/p/relay/",
+      "urlToImage": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Frelay%2Fopengraph%2F%3Fv%3D2/opengraph/",
+      "publishedAt": "2026-11-30T12:05:33Z",
+      "content": "© 2010-2026 Contributors,\r\n2010-2021 funded by Two Scoops Press, an imprint of Feldroy.Originally developed by Daniel Roy Greenfeld &amp; Audrey Roy Greenfeld.\r\nThank you to our maintainers and contr… [+77 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "description": "Purpose\nCISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are l…",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "content": "Purpose\r\nCISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions … [+3951 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "LookForge – Stylized Looks for URP by Berzan",
+      "description": "69 one-click looks for URP: procedural sky, lighting, toon shading & outlines, post-processing and full screen stylization — blended together at runtime.<ul><li>Unity 6.0 LTS or newer, Universal Render Pipeline 17 (Render Graph) — tested on 6000.0 LTS and 600…",
+      "url": "https://assetstore.unity.com/packages/vfx/shaders/lookforge-stylized-looks-for-urp-428942",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/e519bce7-7ea1-4041-bb65-e411764b6b70.jpg",
+      "publishedAt": "2026-11-30T11:57:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Nested Tooltips – RPG & Strategy UI System by jackmirza",
+      "description": "Build linked RPG item descriptions, strategy glossaries, and codex UI with nested tooltips, pinning, keyboard navigation, editable catalogs, and themes.FEATURES• Nested branch depth configurable from 1 to 8; the sample demonstrates 4 levels• Click/Submit acti…",
+      "url": "https://assetstore.unity.com/packages/tools/gui/nested-tooltips-rpg-strategy-ui-system-424688",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/2e42875a-f32d-4d61-a8a6-12ddcb86ca0f.jpg",
+      "publishedAt": "2026-11-30T11:54:12Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Easy Ship Kit for Steam by AdroVGames",
+      "description": "Build for Windows, Linux and macOS and upload to Steam in one click — with checks that catch test builds, missing fog and stripped shaders before players do.Features• Build profiles: platforms, scenes, defines, scripting backend, output folder, Steam App ID, …",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/easy-ship-kit-for-steam-422018",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/48721ec4-ebae-44c3-b8e7-df48cc122fd3.jpg",
+      "publishedAt": "2026-11-30T11:39:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "Bernama",
+      "title": "5 lelaki bersenjata api larikan barang kemas lebih RM14 juta",
+      "description": "Polis berkata semua suspek dipercayai melarikan diri dengan Honda Civic putih bernombor pendaftaran disyaki palsu.",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/30/5-lelaki-bersenjata-api-larikan-barang-kemas-lebih-rm14-juta",
+      "urlToImage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/11/b12dd41f-fe1f-41fb-9278-c0d9f5bff9d3-kedai-emas-dirompak-polis-pic-301126.jpg",
+      "publishedAt": "2026-11-30T11:20:00Z",
+      "content": "Ketua Polis Negeri Sembilan Alzafny Ahmad berkata lima lelaki bersenjatakan dua senjata api menyerupai pistol dan sebilah kapak menyamun sebuah kedai emas di Jalan Yam Tuan Besar petang tadi. (Gambar… [+779 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Scry - The Inspector That Understands Your Code by Juste Tools",
+      "description": "An Inspector that reads your C# code: every field, property and method, live, with the right control, buttons you can undo, and no attributes or custom editors to write.Website | User manual | Contact\r\nScry replaces Unity's Inspector with one that reads your …",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/scry-the-inspector-that-understands-your-code-424744",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/768d0d55-8e95-423b-b353-3491ff965c7c.jpg",
+      "publishedAt": "2026-11-30T11:17:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pharaonic.dev"
+      },
+      "author": "Moamen Eltouny",
+      "title": "How to Build Reliable Laravel APIs: Responses, Versioning and Idempotency",
+      "description": "Build Laravel APIs with consistent JSON responses, backward-compatible versions and safe request retries without creating duplicate orders or payments.",
+      "url": "https://pharaonic.dev/guides/laravel/reliable-laravel-apis",
+      "urlToImage": "https://pharaonic.dev/guides/laravel/reliable-laravel-apis/assets/cover.webp",
+      "publishedAt": "2026-11-30T11:00:00Z",
+      "content": "A customer submits an order from a mobile application. The server creates the order, but the connection drops before the response arrives. The application retries, and a second order appears. Meanwhi… [+23837 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "Fijian rugby player who assaulted three teens deported from UK",
+      "description": "A Fijian international rugby player who was jailed for sexually assaulting three teenagers in a bar in Wales has been deported from the UK. Api Ratuniyarawa attacked the three young women on three consecutive nights inside the VIP area of a bar in Cardiff day…",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_6f819cb3-f8f4-40c1-9520-4edc61beb0c1",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T10:48:27Z",
+      "content": "If you click 'Accept all', we and our partners, including 251 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us… [+1173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Slate Lite UI Runtime Kit by KinaForge Studio",
+      "description": "Slate Lite is a production-grade, resolution-independent uGUI / Canvas design system and UI component kit built natively for Unity 2021.3 LTS through Unity 6+.• Supported Engines: Unity 2021.3 LTS, 2022.3 LTS, 2023.x, Unity 6.x• Render Pipelines: Built-in, UR…",
+      "url": "https://assetstore.unity.com/packages/tools/gui/slate-lite-ui-runtime-kit-421930",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/119ef836-b0a4-4231-8a09-8d062c10113c.jpg",
+      "publishedAt": "2026-11-30T10:47:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Bunwise - Complete Logic Puzzle Game Template by Hyperbyte",
+      "description": "Build your own logic puzzle game with Bunwise: a complete Unity template with powerful editors, unlimited level generation, daily challenges, ads and IAP. For Android, iOS and WebGL.Compatibility<ul><li>Unity 6.4 (6000.4) or later; URP or the Built-in Render …",
+      "url": "https://assetstore.unity.com/packages/templates/packs/bunwise-complete-logic-puzzle-game-template-418128",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/12045572-3fd8-4d31-a316-748d1ed59348.jpg",
+      "publishedAt": "2026-11-30T10:42:17Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Gameplay Links - Simple Gameplay Logic by Imilkowski Dev",
+      "description": "Build quickly gameplay interactions directly in the Unity Inspector with simple WHEN → IF → THEN rules. Connect objects, events and variables, create timed sequences, puzzles, prototypes and more.Demo requirements: The supplied demo scenes use Built-in Render…",
+      "url": "https://assetstore.unity.com/packages/tools/visual-scripting/gameplay-links-simple-gameplay-logic-416340",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/299fd41d-d74d-44c7-9c66-2803592a3611.jpg",
+      "publishedAt": "2026-11-30T10:42:11Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Localization kit by GreyDoorGames",
+      "description": "Localize your Unity game in minutes. Text, images and audio in 12+ languages, with Arabic, Thai and Tamil shaped right. Import CSV or Google Sheets, work offline, catch missing texts before release.Key features<ul><li>Five-step Setup Wizard, then a Localized …",
+      "url": "https://assetstore.unity.com/packages/tools/localization/localization-kit-423892",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/70e34d62-234f-45a8-90b5-b9f5b670f204.jpg",
+      "publishedAt": "2026-11-30T10:26:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "Anonymous Coward",
+      "title": "Cybersecurity company breach exposed customer cloud access keys",
+      "description": "Radware discloses breach exposing customer cloud access keys \n\n\"Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) manag…",
+      "url": "https://slashdot.org/submission/17352639/cybersecurity-company-breach-exposed-customer-cloud-access-keys",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T10:22:42Z",
+      "content": "Radware discloses breach exposing customer cloud access keys\"Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unse… [+270 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Invora.dev"
+      },
+      "author": "Furkhankazi",
+      "title": "Show HN: Invora– REST API for Germany XRechnung 3.0(KoSIT) & Saudi Zatca Phase 2",
+      "description": "Article URL: https://invora.dev\nComments URL: https://news.ycombinator.com/item?id=50698014\nPoints: 1\n# Comments: 0",
+      "url": "https://invora.dev/",
+      "urlToImage": "https://invora.dev/og-image.png",
+      "publishedAt": "2026-11-30T10:19:06Z",
+      "content": "$19 / month\r\n300 issued invoices / month\r\nFor solo founders, micro-SaaS &amp; freelancers shipping EN 16931 or ZATCA.\r\n<ul><li>\r\n300 issued e-invoices / month</li><li>\r\nXRechnung 3.0 + ZUGFeRD 2.2 BY… [+1211 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lucius.digital"
+      },
+      "author": null,
+      "title": "Lucius Digital: OpenLucius 3.0.0-beta3 released: workspace-wide search now available",
+      "description": "Search is here. OpenLucius 3.0 beta3 ships with a search module: workspace-wide search across every group you belong to.\r\n\nTeam workspaces can get messy over time. Messages, tasks, documents, comments and files pile up in dozens of groups, and sooner or later…",
+      "url": "https://www.lucius.digital/en/blog/openlucius-300-beta3-released-workspace-wide-search-now-available",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T09:56:49Z",
+      "content": "What your users get\r\nType a word in the search bar at the top of any page, press Enter, and OpenLucius shows everything that matches, across all your groups, on one page.\r\nOne search box for everythi… [+2964 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Univention.com"
+      },
+      "author": "Vanessa Knoop",
+      "title": "Univention Corporate Server: SCIM as a Tool for Integrations: How Nubus Connects Applications via an Open Standard",
+      "description": "Key Facts at a Glance \r\n\n \n \n<ul>\n<li>SCIM is the open standard with which an IAM actively provisions user accounts into connected applications. It complements OIDC and SAML, which handle login.</li>\n<li>Nubus supports pull (e.g. LDAP) and push (e.g. SCIM). S…",
+      "url": "https://www.univention.com/blog-en/2026/11/scim-as-a-tool-for-integrations-how-nubus-connects-applications-via-an-open-standard/",
+      "urlToImage": "https://www.univention.de/wp-content/uploads/2026/11/Blog-Header-SCIM-EN.png",
+      "publishedAt": "2026-11-30T09:50:02Z",
+      "content": "Reliable integrations need a leading instance in which users, roles, and permissions are managed – a single source of truth. An IAM is ideally suited to this role: it stores permission assignments ce… [+731 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dailymail.com"
+      },
+      "author": "Michael Pavitt",
+      "title": "Sex offender rugby star Api Ratuniyarawa is DEPORTED after being jailed for attacking three teenagers in Cardiff nightclub",
+      "description": "The former London Irish and Northampton forward had admitted guilt on two counts of assault by penetration and one of sexual assault at between October 31 and November 2 in 2023.",
+      "url": "https://www.dailymail.com/sport/rugbyunion/article-16332205/Sex-offender-rugby-star-Api-Ratuniyarawa-DEPORTED-jailed-attacking-three-teenagers.html",
+      "urlToImage": "https://i.dailymail.com/1s/2026/11/30/09/112804621-0-image-m-13_1796030429223.jpg",
+      "publishedAt": "2026-11-30T09:37:38Z",
+      "content": "Fijian rugby player Api Ratuniyarawa has been deported from the UK after being jailed for sexually assaulting three teenage women in a bar.\r\nRatuniyarawa was sentenced to two years and ten months in … [+1841 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Antigravity 自訂代理多抽 4 倍配額　官方捱批後宣佈回滾",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796028916629\"} -->\n有開發者於 11 月 26 日在 GitHub issue #1890 報告，Antigravity CLI 1.5.17 版指定自訂代理執行時，每個 token 的每週及五小時配額增至 4 倍。團隊於 11 月 30 日表示已回滾改動。\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"canvasClassNa…",
+      "url": "https://www.newmobilelife.com/2026/11/30/antigravity-custom-agent-quota/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/11/antigravity-ide.webp",
+      "publishedAt": "2026-11-30T08:56:33Z",
+      "content": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796028916629\"} -->\n有開發者於 11 月 26 日在 GitHub issue #1890 報告，Antigravity CLI 1.5.17 版指定自訂代理執行時，每個 token 的每週及五小時配額增至 4 倍。團隊於 11 月 30 日表示已回… [+1836 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+      "description": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "content": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly wr… [+1459 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+      "description": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full server-side rendering for Next.js, SvelteKit…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "content": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice,… [+2198 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Daniel Curtis",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "description": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Tur…",
+      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/nextjs-16-4-cache-components/en/headerimage/generatedHeaderImage-1795790930305.jpg",
+      "publishedAt": "2026-11-30T06:46:00Z",
+      "content": "Vercel released Next.js 16.4 on October 6, 2026 with a change of recommendation as much as a change of features. Cache Components, the opt-in caching model introduced in 16.0, are now the team's sugg… [+3622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Daniel Curtis",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "description": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Tur…",
+      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/nextjs-16-4-cache-components/en/headerimage/generatedHeaderImage-1795790930305.jpg",
+      "publishedAt": "2026-11-30T06:46:00Z",
+      "content": "Vercel released Next.js 16.4 on October 6, 2026 with a change of recommendation as much as a change of features. Cache Components, the opt-in caching model introduced in 16.0, are now the team's sugg… [+3622 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "Dan Moffat",
+      "title": "Fijian rugby player who sexually assaulted three women deported",
+      "description": "Api Ratuniyarawa was deported earlier this year after being jailed for sexually assaulting three women in a bar.",
+      "url": "https://www.bbc.co.uk/news/articles/cjn50ed1e6k3o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04ff/live/25ae4e10-ea8b-11f1-a739-457c2295eaba.jpg",
+      "publishedAt": "2026-11-30T06:01:04Z",
+      "content": "The court heard the three incidents happened in the days leading up to the match.\r\nNone of the victims, who were all 19 , knew Ratuniyarawa, or each other beforehand.\r\nAfter admitting the charges he … [+584 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "description": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T06:00:00Z",
+      "content": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFor… [+1676 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Keen.cloud"
+      },
+      "author": "_mig5",
+      "title": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
+      "description": "Hi HN, I'm Miguel. At the start of 2026 I began developing an ISMS/compliance management tool for an ISO27001-accredited org. That org ended up recently going insolvent (boo), but allowed me to open source the tool a month or two ago (yay).It's a bit of a bla…",
+      "url": "https://keen.cloud/",
+      "urlToImage": "https://keen.cloud/assets/keen-share.png",
+      "publishedAt": "2026-11-30T05:17:44Z",
+      "content": "Choose a region and explore your own isolated instance and URL, with fictional risks, documents, people and mapped evidence already in place.\r\nThe clock starts when you request the demo. After 30 day… [+68 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ibm.com"
+      },
+      "author": null,
+      "title": "IBM DS8000 RESTful API and Ansible: A Practical Guide to Storage Automation",
+      "description": "This IBM® Redpaper™ publication describes the concepts, architecture, and design of the IBM Storage DS8000 RESTful API. It demonstrates how clients can initiate RESTful API communications with IBM Storage DS8000 systems by using a web browser, the cURL...",
+      "url": "https://www.redbooks.ibm.com/docs/MD260046/MD260046.html",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T04:41:17Z",
+      "content": "Purpose of this document\r\nRepresentational State Transfer (REST) is a stateless architectural style and development approach that uses existing web technology and protocols, primarily Hypertext Trans… [+4917 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tuladb.com"
+      },
+      "author": "shubham3582",
+      "title": "Show HN: TulaDB – a ledger database with holds, limits and idempotent retries",
+      "description": "Run a three-node TulaDB cluster with the dashboard, the REST API, Prometheus and Grafana on your machine with Docker or Podman, from the release's container images, then walk the API with the Postman collection.",
+      "url": "https://tuladb.com/docs/quick-eval/",
+      "urlToImage": "https://tuladb.com/og/docs-quick-eval.png",
+      "publishedAt": "2026-11-30T03:29:14Z",
+      "content": "The fastest way to see every TulaDB component working together on a developer machine. The eval download starts a three-node cluster with the operator dashboard, the REST API (the Python SDK server),… [+13910 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Adam Corsetti",
+      "title": "Dominating GTA 6 PS5 player count leaks from PSN, still rising after release date",
+      "description": "PlayStation console owners can now access statistics similar to what Steam displays. A datamine of the PSN backend divulged a GTA 6 weekly player count of nearly 44 million. That’s more than twice the next ranked PS5 game and continues to rise daily.",
+      "url": "https://www.notebookcheck.net/Dominating-GTA-6-PS5-player-count-leaks-from-PSN-still-rising-after-release-date.1462985.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA6PlayerCountBannerPSD5.jpg",
+      "publishedAt": "2026-11-30T02:07:00Z",
+      "content": "Sony boasted staggering launch numbers in the PlayStation blog for Rockstars new crime adventure. However, leaked GTA 6 PS5 weekly player counts show how its audience is still growing. As of November… [+1835 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "arcodash",
+      "title": "arcodash 0.2: open-source SQL dashboards with scheduled data checks, with PostgreSQL support",
+      "description": "arcodash is a new open-source (AGPL-3.0) project for SQL dashboards and data checks. You write SQL against a data source, build dashboards, and attach checks for freshness, null rate and row counts that run on the same scheduler as the queries they protect. W…",
+      "url": "https://www.postgresql.org/about/news/arcodash-02-open-source-sql-dashboards-with-scheduled-data-checks-with-postgresql-support-3453/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "arcodash is a new open-source (AGPL-3.0) project for SQL dashboards and data checks. You write SQL against a data source, build dashboards, and attach checks for freshness, null rate and row counts t… [+652 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Data-bene.io"
+      },
+      "author": "Josef Machytka",
+      "title": "Josef Machytka: PostgreSQL Conference Asia 2026 in Hong Kong",
+      "description": "On November 17 and 18, 2026, I had the pleasure and privilege of representing Data Bene at PostgreSQL Conference Asia 2026 in Hong Kong. The conference took place in the InnoCentre in Kowloon Tong. It was the tenth edition of PGConf.Asia, but the series was i…",
+      "url": "https://www.data-bene.io/en/blog/postgresql-conference-asia-2026-in-hong-kong/",
+      "urlToImage": "https://www.data-bene.io/assets/og-images/en-postgresql-conference-asia-2026-in-hong-kong-preview.jpeg",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "On November 17 and 18, 2026, I had the pleasure and privilege of representing Data Bene at PostgreSQL Conference Asia 2026 in Hong Kong. The conference took place in the InnoCentre in Kowloon Tong. I… [+11529 chars]"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 2,
+  "articles": [
+    {
+      "id": "c5dc34e3299367db8e5aa1a882fb0efd",
+      "title": "Hiring a DevOps Engineer in the UK: Where Most Searches Go Wrong",
+      "description": "Few roles cause as much confusion in a hiring plan as DevOps. Job titles overlap, tool lists run to thirty items, and salary expectations shift every quarter.",
+      "content": "Few roles cause as much confusion in a hiring plan as DevOps. Job titles overlap, tool lists run to thirty items, and salary expectations shift every quarter. Specialist agencies such as ProdReady Recruitment see the same mistakes repeated across com... [6038 chars]",
+      "url": "https://techbullion.com/hiring-a-devops-engineer-in-the-uk-where-most-searches-go-wrong/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/11/featured-hd-10.jpg",
+      "publishedAt": "2026-11-30T13:13:47Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "f0d23b8611587a05c8652a1ec79ba21a",
+      "title": "LocalStack Expands LocalStack for AWS Capabilities for Validating Agentic AI Applications Locally",
+      "description": "ZURICH, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Today at AWS re:Invent, LocalStack, the market leader in local cloud development, announced support for local inference for Amazon Bedrock, local testing for AI agents built with Amazon Bedrock AgentCore, local testing for Amazon EventBridge custom event bus and advanced observability into failures with LocalStack App Inspector to simplify debugging. With these new capabilities, LocalStack makes it easier for developers and AI agents to validate applications locally before shipping to AWS, including those building AI agents and customer-facing AI solutions.",
+      "content": "ZURICH, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Today at AWS re:Invent, LocalStack, the market leader in local cloud development, announced support for local inference for Amazon Bedrock, local testing for AI agents built with Amazon Bedrock AgentCore, loc... [5077 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/localstack-expands-localstack-for-aws-capabilities-for-validating-agentic-ai-applications-locally/2479839",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329360.png",
+      "publishedAt": "2026-11-30T08:18:16Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

@@ -1,0 +1,903 @@
+{
+  "status": "ok",
+  "totalResults": 69,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Philippine Star"
+      },
+      "author": null,
+      "title": "917Ventures supports Whale’s Philippine expansion as demand for enterprise AI grows",
+      "description": "<p>Global enterprise AI company Whale is expanding into the Philippine market through a distributorship agreement with 917Ventures, Globe’s venture builder, bringing its AI Operating System to businesses seeking to connect artificial intelligence with the sys…",
+      "url": "https://www.philstar.com/business/technology/2026/12/11/2576116/917ventures-supports-whales-philippine-expansion-demand-enterprise-ai-grows",
+      "urlToImage": "https://media.philstar.com/photos/2026/12/11/philstar-business_2026-12-11_07-49-46.jpg",
+      "publishedAt": "2026-12-10T23:53:20Z",
+      "content": "MANILA, Philippines — Global enterprise AI company Whale is expanding into the Philippine market through a distributorship agreement with 917Ventures, Globe’s venture builder, bringing its AI Operati… [+2577 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'kbuild-fixes-7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/kbuild/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b3b75d4f18c4fe2f2be3cb718095483d46330808",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T23:35:29Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Binary.ninja"
+      },
+      "author": "Xusheng Li",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "description": "Recovering HDCP private keys and lc128 from monitor firmware and beyond",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "urlToImage": "https://binary.ninja/blog/images/hdcp-2x/aeon-lc128-assembly.png",
+      "publishedAt": "2026-12-10T23:32:35Z",
+      "content": "Back in October, my AI agent accidentally discovered an HDCP 2.x receiver certificate and its private key in a public monitor firmware update. As I dug deeper, the leak expanded to 12 receiver identi… [+18950 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'scsi-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4f92b4eb53d9cd3f0ecc51983758621efbae9307",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T22:56:30Z",
+      "content": "Pull SCSI fixes from James Bottomley:\n \"Fixes mostly in drivers. The two core updates are a change to\n unsuspend a device before resetting it (in case the link is powered\n down meaning the reset gets… [+1029 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": null,
+      "title": "Linux 7.5 Adds Initial Support for Apple M4 and M5-Series MacBook Air and Pro Devices",
+      "description": "Linux 7.5 is still a way out, with the official merge window only opening sometime in late-December, however, it's lining up to be an important release for hardware support, with patches already suggesting initial AMD RDNA 5 support is due in the new kernel v…",
+      "url": "https://www.techpowerup.com/355695/linux-7-5-adds-initial-support-for-apple-m4-and-m5-series-macbook-air-and-pro-devices",
+      "urlToImage": "https://www.techpowerup.com/img/gNVbEADmYVIgNRqN.jpg",
+      "publishedAt": "2026-12-10T22:30:32Z",
+      "content": "Linux 7.5 is still a way out, with the official merge window only opening sometime in late-December, however, it's lining up to be an important release for hardware support, with patches already sugg… [+1230 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Libsyn.com"
+      },
+      "author": null,
+      "title": "Are we still doing IIS? - PSW #956",
+      "description": "In the security news this week: Stories we had in common: <ul> <li>Fortra yanks Cobalt Strike (Larry & Dave)</li> <li>The office power strip that listens (Larry & Dave)</li> <li>Motorola T900 pager and Meshtastic (Larry & Dave)</li> </ul> Paul: <ul> <li>OpenA…",
+      "url": "https://sites.libsyn.com/18678/are-we-still-doing-iis-psw-956",
+      "urlToImage": "http://assets.libsyn.com/content/209808552?height=250&width=250&overlay=true",
+      "publishedAt": "2026-12-10T22:00:00Z",
+      "content": "Welcome to the Security Weekly Podcast Network, your all-in-one source for the latest in cybersecurity! This feed features a diverse lineup of shows, including Application Security Weekly, Business S… [+454 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextgov"
+      },
+      "author": "Edward Graham",
+      "title": "Robotics industry must take bigger role in countering China, lawmakers say",
+      "description": "“If you're waiting for government to figure it out, you're going to be waiting a hell of a long time,” Rep. Bill Huizenga, R-Mich., said.",
+      "url": "https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
+      "urlToImage": "https://cdn.nextgov.com/media/img/cd/2026/12/10/GettyImages_2275469925/route-fifty-lead-image.jpg?1796939265",
+      "publishedAt": "2026-12-10T21:47:00Z",
+      "content": "The domestic robotics industry needs to do more to advocate for itself if the U.S. hopes to narrow Chinas lead in developing the emerging technologies, lawmakers said on Wednesday, including looking … [+5638 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "linux-cve",
+      "description": "Determine Linux package vulnerabilities according to official distribution advisories: six intelligence sources (Debian / Ubuntu / Alpine / Arch / RHEL / SUSE), available offline, with controlled automated remediation. Not a kernel CVE tracker.",
+      "url": "https://kitploit.com/en/tools/github/aronwang001/linux-cve",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/65836/aa0baf74bd88044559329c6fe7e2ba3aea8f53db8b306f9778d32141c87000c4-social-v1.webp",
+      "publishedAt": "2026-12-10T21:00:32Z",
+      "content": "| English\r\nCross-checks every installed package on a Linux host against six official\r\nvulnerability data sources and reports four separate verdicts affected, fixed,\r\nnot affected, unknown then perfor… [+8143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Soldiersystems.net"
+      },
+      "author": "Eric G",
+      "title": "Textron Systems Launches SignalSmith Scenario Development Workstation",
+      "description": "Textron Systems announces SignalSmith™, an AI-assisted scenario development workstation powered by field proven electronic warfare (EW) simulator firmware. SignalSmith™ performs signal creation, analysis, scenario scripting, and supports electronic warfare (E…",
+      "url": "https://soldiersystems.net/2026/12/10/textron-systems-launches-signalsmith-scenario-development-workstation/",
+      "urlToImage": "https://soldiersystems.net/wp-content/uploads/2026/12/image-20.jpeg",
+      "publishedAt": "2026-12-10T21:00:00Z",
+      "content": "<ul><li>Textron Systems announces SignalSmith, an AI-assisted scenario development workstation powered by field proven electronic warfare (EW) simulator firmware.</li></ul><ul><li>SignalSmith perform… [+2096 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'media/v7.4-4' of git://git.kernel.org/pub/scm/linux/kernel/git/mchehab/linux-media",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=17e6e84b2d0a9fe8d44fb3bf491cfea0729ebc19",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T20:33:34Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "iDroid",
+      "description": "Runs unmodified iOS user space natively on arm64 Android inside an app sandbox, using a custom XNU-replacement kernel (ikernel) with no emulation or hypervisor.",
+      "url": "https://kitploit.com/en/tools/github/tiann/idroid",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/65839/54405815db77e4fd31da51aeea69ca6e4b82b34b620f3c32a6c2105f8cbbbc08-social-v1.webp",
+      "publishedAt": "2026-12-10T19:59:55Z",
+      "content": "iDroid runs the user space of an unmodified iOS firmware on Android: launchd, about two\r\nhundred daemons, backboardd and SpringBoard, up to the Home Screen. The firmware's code\r\nruns natively on the … [+7366 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "AleksandarK",
+      "title": "AMD's RDNA 5 Changes Cache Structure, No More Infinity Cache?",
+      "description": "AMD's RDNA 5 graphics card generation is approaching, and we're receiving more microarchitecture details from the Linux patches submitted by AMD GPU firmware engineers working on its enablement. One of the most surprising features is the potential removal of …",
+      "url": "https://www.techpowerup.com/355687/amds-rdna-5-changes-cache-structure-no-more-infinity-cache",
+      "urlToImage": "https://www.techpowerup.com/img/53VdEZSuUpiopG8l.jpg",
+      "publishedAt": "2026-12-10T19:24:11Z",
+      "content": "AMD's RDNA 5 graphics card generation is approaching, and we're receiving more microarchitecture details from the Linux patches submitted by AMD GPU firmware engineers working on its enablement. One … [+2140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "佳能11月營收年月雙增　擴大布局AI生態系手握人形機器人又一好牌！",
+      "description": "光學大廠佳能今（2026）年前11個月累計營收已經超越去（2025）年全年成績，11月單月營收亦繳出「年月雙增」的成績。近年積極轉型的佳能，抓緊人工智慧（AI）大腦擴大布局生態系，近期攜手宏羚深化策略合作，共同取得資安業者「誠雲科技」32%之股權跨足資安市場。在中美科技角力範圍已經擴張至人形機器人之際，佳能與能率亞洲投資美國人形機器人Agility Robotics亦有有望領頭表現。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ce7e08c4-9f50-413a-b8b6-507d30d42f80",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T19:15:00Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anarc.at"
+      },
+      "author": null,
+      "title": "Antoine Beaupré: The deal with Framework",
+      "description": "I sometimes get questions about the Framework computer, either\nbecause someone asks me \"what computer do you have there?\" or \"what's\nup with the drama?\"\n\nI think it's time to provide an update.\n\nHardware\n\nI own two Framework laptops:\n\n<ul>\n<li>a Framework 13 …",
+      "url": "https://anarc.at/blog/2026-11-19-framework-updates",
+      "urlToImage": "https://anarc.at/apple-touch-icon.png",
+      "publishedAt": "2026-12-10T18:35:38Z",
+      "content": "The deal with Framework\r\n<ol><li>blog</li></ol>\r\nI sometimes get questions about the Framework computer, either\r\nbecause someone asks me \"what computer do you have there?\" or \"what's\r\nup with the dra… [+12391 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "Program SLX Helps New M-VAVE FM-1 Players Learn By Playing",
+      "description": "Program SLX is a free web app from Tobia Marconi that teaches M-VAVE FM-1 users through short creative exercises, musical prompts and guided use of SLOOP firmware.… Read More Program SLX Helps New M-VAVE FM-1 Players Learn By Playing",
+      "url": "https://www.synthtopia.com/content/2026/12/10/program-slx-helps-new-m-vave-fm-1-players-learn-by-playing/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/10/m-wave-fm-1-1-synthesizer.jpg",
+      "publishedAt": "2026-12-10T18:01:32Z",
+      "content": "Developer Tobia Marconi has created Program SLX, a free browser-based learning tool designed to help new players get started with the M-VAVE FM-1 by making music instead of working through convention… [+1960 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nofilmschool.com"
+      },
+      "author": "Jourdan Aldredge",
+      "title": "Wanna Be a RED-Head? This KOMODO-X Essentials Pack Gets a $2,000 Holiday Savings Discount",
+      "description": "Despite RED Digital Cinema being acquired by Nikon back in 2024\r\n (has it really been that long already?), RED cameras are still around, capable, and in demand. While there aren’t as many reasons to become a RED-head now because of this acquisition (and with …",
+      "url": "https://nofilmschool.com/red-komodo-x-essentials-pack",
+      "urlToImage": "https://nofilmschool.com/media-library/image.jpg?id=68898972&width=1200&height=600&coordinates=0%2C37%2C0%2C38",
+      "publishedAt": "2026-12-10T17:48:08Z",
+      "content": "Despite RED Digital Cinema being acquired by Nikon back in 2024\r\n (has it really been that long already?), RED cameras are still around, capable, and in demand. While there arent as many reasons to b… [+2417 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Rogo Raises $400 Million to Expand AI Operating System for Investment Banks",
+      "description": "Rogo raised $400 million in a Series E funding round to continue expanding its artificial intelligence (AI) operating system for financial services, the company said in a Thursday (Dec. 10) press release. The round valued Rogo at $3.75 billion, according to t…",
+      "url": "https://biztoc.com/x/2abfeda0b2e6f64f",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-10T17:25:14Z",
+      "content": "Rogo raised $400 million in a Series E funding round to continue expanding its artificial intelligence (AI) operating system for financial services, the company said in a Thursday (Dec. 10) press rel… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "XPeng Shifts from EVs into AI Gear with Hong Kong Hub, Big Robotics Ambitions",
+      "description": "XPeng robotics expansion advances with a Hong Kong AI hub ahead of its planned 2027 humanoid robot launch and projected 50% profit margin.",
+      "url": "https://biztoc.com/x/f8d47d230fb885dc",
+      "urlToImage": "https://cdn.biztoc.com/f8d47d230fb885dc_s.webp",
+      "publishedAt": "2026-12-10T17:24:49Z",
+      "content": "XPeng robotics expansion advances with a Hong Kong AI hub ahead of its planned 2027 humanoid robot launch and projected 50% profit margin.\r\nThis story appeared on benzinga.com, 2026-12-10 16:54:07."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Xen Security Advisory 544 v2 (CVE-2026-145923,CVE-2026-145927) - Linux: frontends and backends can trigger UAF in each other",
+      "description": "Posted by Xen . org security team on Dec 10 Xen Security Advisory CVE-2026-145923,CVE-2026-145927 / XSA-544\n version 2\n\n Linux: frontends and backends can trigger UAF in each other\n\nUPDATES IN VERSION 2\n====================\n\nCVEs assigned.\n\nISSUE DESCRIPTION\n…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1084",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-10T17:19:17Z",
+      "content": "From: Xen.org security team &lt;security () xen org&gt;Date: Thu, 10 Dec 2026 16:39:24 +0000\r\n-----BEGIN PGP SIGNED MESSAGE-----\r\nHash: SHA256\r\nXen Security Advisory CVE-2026-145923,CVE-2026-145927 /… [+2907 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Times News Network",
+      "title": "​​​Beware of cyber fraud in name of Transport Department, RTOs warn",
+      "description": "RTOs warn of cyber fraud via fake links and apps for licences, registration and e-challans; use only parivahan.gov.in. Report scams at cybercrime.gov.in or 1930.",
+      "url": "https://timesofindia.indiatimes.com/city/aurangabad/beware-of-cyber-fraud-in-name-of-transport-department-rtos-warn/articleshow/136632700.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136387610/136387610.jpg",
+      "publishedAt": "2026-12-10T17:19:16Z",
+      "content": "Follow Us On Social Media\r\n'No progress, no setbacks': Canada PM Carney on trade negotiations with US'Game has only just begun and they have opened the door to it': Orry hits back after Sara Ali Khan… [+2037 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'net-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7da4f133091d83bfe59d83ba2f82a313e3713bfd",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T17:12:54Z",
+      "content": "Pull networking fixes from Paolo Abeni:\n \"Including fixes from wireless and netfilter.\n\n Notably this includes the fix for one of the very few core functional\n regressions reported since the LLM era … [+3072 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Linux 7.5 Lays the Groundwork for Native Apple M4 Pro, M4 Max, and M5 Mac Support",
+      "description": "by George Whittaker\r\n\n \n Linux kernel developers are expanding native support for Apple Silicon with a new collection of Device Tree updates targeting the Apple M4 Pro, M4 Max, and M5 processors. Submitted on December 10, 2026, by Apple Silicon kernel maintai…",
+      "url": "https://www.linuxjournal.com/content/linux-75-lays-groundwork-native-apple-m4-pro-m4-max-and-m5-mac-support",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "content": "Linux kernel developers are expanding native support for Apple Silicon with a new collection of Device Tree updates targeting the Apple M4 Pro, M4 Max, and M5 processors. Submitted on December 10, 20… [+41126 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Rogo Raises $400 Million to Expand AI Operating System for Investment Banks",
+      "description": "Rogo raised $400 million in a Series E funding round to continue expanding its artificial intelligence (AI) operating system for financial services, the company said in a Thursday (Dec. 10) press release. The round valued Rogo at $3.75 billion, according to t…",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/rogo-raises-400-million-to-expand-ai-operating-system-for-investment-banks/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Rogo-AI-investments-banking-funding.jpeg",
+      "publishedAt": "2026-12-10T16:59:18Z",
+      "content": "Rogo\r\n raised $400 million in a Series E funding round to continue expanding its artificial intelligence (AI) operating system for financial services, the company said in a Thursday (Dec. 10) press r… [+2176 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kyt Dotson",
+      "title": "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training",
+      "description": "Robotics perception startup Lyte AI Inc. announced the launch of a reality-to-simulation solution that captures a physical space, reconstructs it in 3D space and turns it into a simulation-ready environment. The solution provides a workflow that simulation to…",
+      "url": "https://siliconangle.com/2026/12/10/physical-ai-perception-startup-lyte-launches-reality-to-simulation-solution-to-assist-robotic-training/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/robot-in-scene-lyte-ai.png",
+      "publishedAt": "2026-12-10T16:45:03Z",
+      "content": "Robotics perception startup Lyte AI Inc. announced the launch of a reality-to-simulation solution that captures a physical space, reconstructs it in 3D space and turns it into a simulation-ready envi… [+4228 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 's390-7.4-4' of git://git.kernel.org/pub/scm/linux/kernel/git/s390/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=15e8f9651c2027eaee7a0db01a8a219876f47287",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T16:32:08Z",
+      "content": "Pull s390 fixes from Alexander Gordeev:\n\n - Fix OCF event HMC-network and CPC name length calculation to avoid a\n potentional read beyond the SCLP GDS name data\n\n - Make SCLP GDS event parsing robust… [+725 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kyt Dotson",
+      "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+      "description": "Black Forest Labs Inc., best known for its FLUX open-source artificial intelligence models for image and video generation, today announced it acquired Mimic Robotics AG, a Zurich-based robotic learning company. The companies did not reveal the value of the ac…",
+      "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/b8a70870eacfbf7dd3c89794440631ff0f215697-1522x1014-1.png",
+      "publishedAt": "2026-12-10T16:20:16Z",
+      "content": "Black Forest Labs Inc., best known for its FLUX open-source artificial intelligence models for image and video generation, today announced it has acquired Mimic Robotics AG, a Zurich-based robotic le… [+5391 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'mm-core-7.4-rc7' of git://git.kernel.org/pub/scm/linux/kernel/git/mm/core",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ecdd76e78d56d51bf195362dadf8860d861b0a35",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T16:08:16Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "Lenovo ThinkCentre M720s SFF (2019) i5 3GHz 16GB RAM 256GB SSD Win11Pro (Refurbished) for $279",
+      "description": "Expires December 12, 2126 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nA Full-Power Desktop for Your Office or Home Office\r\n\nGet a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor…",
+      "url": "https://deals.geekdad.com/sales/lenovo-thinkcentre-m720s-sff-2019-i5-3ghz-16gb-ram-256gb-ssd-win11pro-refurbished?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/8d9fd107afbd9c34c1f56f8f6064b4b67b86216d/store/e3be75bdd9d62b47cb1f428d7b23940adfa776696e287b0943b29846f0f4/sale_330699_primary_image.jpg",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "Get a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor, 16GB of RAM and Windows 11 Pro, ready for all-day office and home-office work. It keeps browsers, Office… [+2410 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "Lenovo ThinkCentre M720s SFF (2019) i5 3GHz 16GB RAM 256GB SSD Win11Pro (Refurbished) for $279",
+      "description": "Expires December 12, 2126 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nA Full-Power Desktop for Your Office or Home Office\r\n\nGet a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor…",
+      "url": "https://deals.androidauthority.com/sales/lenovo-thinkcentre-m720s-sff-2019-i5-3ghz-16gb-ram-256gb-ssd-win11pro-refurbished?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/8d9fd107afbd9c34c1f56f8f6064b4b67b86216d/store/e3be75bdd9d62b47cb1f428d7b23940adfa776696e287b0943b29846f0f4/sale_330699_primary_image.jpg",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "Get a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor, 16GB of RAM and Windows 11 Pro, ready for all-day office and home-office work. It keeps browsers, Office… [+2410 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "Lenovo ThinkCentre M720s SFF (2019) i5 3GHz 16GB RAM 256GB SSD Win11Pro (Refurbished) for $279",
+      "description": "Expires December 12, 2126 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nA Full-Power Desktop for Your Office or Home Office\r\n\nGet a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor…",
+      "url": "https://deals.androidguys.com/sales/lenovo-thinkcentre-m720s-sff-2019-i5-3ghz-16gb-ram-256gb-ssd-win11pro-refurbished?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/8d9fd107afbd9c34c1f56f8f6064b4b67b86216d/store/e3be75bdd9d62b47cb1f428d7b23940adfa776696e287b0943b29846f0f4/sale_330699_primary_image.jpg",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "Get a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor, 16GB of RAM and Windows 11 Pro, ready for all-day office and home-office work. It keeps browsers, Office… [+2410 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "Lenovo ThinkCentre M720s SFF (2019) i5 3GHz 16GB RAM 256GB SSD Win11Pro (Refurbished) for $279",
+      "description": "Expires December 12, 2126 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nA Full-Power Desktop for Your Office or Home Office\r\n\nGet a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor…",
+      "url": "https://store.boingboing.net/sales/lenovo-thinkcentre-m720s-sff-2019-i5-3ghz-16gb-ram-256gb-ssd-win11pro-refurbished?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/8d9fd107afbd9c34c1f56f8f6064b4b67b86216d/store/e3be75bdd9d62b47cb1f428d7b23940adfa776696e287b0943b29846f0f4/sale_330699_primary_image.jpg",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "Get a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor, 16GB of RAM and Windows 11 Pro, ready for all-day office and home-office work. It keeps browsers, Office… [+2410 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "Lenovo ThinkCentre M720s SFF (2019) i5 3GHz 16GB RAM 256GB SSD Win11Pro (Refurbished) for $279",
+      "description": "Expires December 12, 2126 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nA Full-Power Desktop for Your Office or Home Office\r\n\nGet a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor…",
+      "url": "https://deals.cultofmac.com/sales/lenovo-thinkcentre-m720s-sff-2019-i5-3ghz-16gb-ram-256gb-ssd-win11pro-refurbished?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/8d9fd107afbd9c34c1f56f8f6064b4b67b86216d/store/e3be75bdd9d62b47cb1f428d7b23940adfa776696e287b0943b29846f0f4/sale_330699_primary_image.jpg",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "Get a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor, 16GB of RAM and Windows 11 Pro, ready for all-day office and home-office work. It keeps browsers, Office… [+2410 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "Lenovo ThinkCentre M720s SFF (2019) i5 3GHz 16GB RAM 256GB SSD Win11Pro (Refurbished) for $279",
+      "description": "Expires December 12, 2126 07:59 PST\n\n\n\n\n Buy now and get 33% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nA Full-Power Desktop for Your Office or Home Office\r\n\nGet a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor…",
+      "url": "https://deals.slashdot.org/sales/lenovo-thinkcentre-m720s-sff-2019-i5-3ghz-16gb-ram-256gb-ssd-win11pro-refurbished?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/8d9fd107afbd9c34c1f56f8f6064b4b67b86216d/store/e3be75bdd9d62b47cb1f428d7b23940adfa776696e287b0943b29846f0f4/sale_330699_primary_image.jpg",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "Get a business-grade Lenovo ThinkCentre desktop with a 6-core 9th Gen Intel Core i5 processor, 16GB of RAM and Windows 11 Pro, ready for all-day office and home-office work. It keeps browsers, Office… [+2410 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "PandaPay Reaches 628% ROI Less Than 3 Months After Deploying Zoho One, Zoho’s All-in-One Business Operating System",
+      "description": "PandaPay, a North American payment solutions provider, reduced application total cost of ownership by 42% with Zoho OneZoho was chosen over Salesforce and",
+      "url": "https://biztoc.com/x/df6134428166d8dc",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-10T15:53:38Z",
+      "content": "PandaPay, a North American payment solutions provider, reduced application total cost of ownership by 42% with Zoho OneZoho was chosen over Salesforce and\r\nThis story appeared on financialpost.com, 2… [+18 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Tim Hardwick",
+      "title": "Philips Hue Wired Cameras and Doorbell Now Work With Apple Home",
+      "description": "Philips Hue is rolling out a firmware update that brings Apple Home support to its wired Hue Secure cameras and video doorbell. The Home app can show live video and send activity alerts, but HomeKit Secure Video recording doesn't appear to be supported. \n\n\n\nT…",
+      "url": "https://www.macrumors.com/2026/12/10/philips-hue-cameras-doorbell-with-apple-home/",
+      "urlToImage": "https://images.macrumors.com/t/lpZNxXASr_JLZ6kAHYnt8f2Mpes=/1600x0/article-new/2025/09/hue-secure-doorbell.jpg",
+      "publishedAt": "2026-12-10T15:41:55Z",
+      "content": "Philips Hue is rolling out a firmware update that brings Apple Home support to its wired Hue Secure cameras and video doorbell. The Home app can show live video and send activity alerts, but HomeKit … [+317 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Luminous-landscape.com"
+      },
+      "author": "Swindy",
+      "title": "Ricoh Warns GR Owners Away From Hacked Firmware",
+      "description": "If you’ve seen GR shooters showing off custom boot screens, new aspect ratios or extra video modes, you’ve seen the firmware hacking wave that AI...\nThe post Ricoh Warns GR Owners Away From Hacked Firmware appeared first on Luminous Landscape.",
+      "url": "https://luminous-landscape.com/ricoh-warns-gr-owners-away-from-hacked-firmware/",
+      "urlToImage": "https://luminous-landscape.com/wp-content/uploads/2026/12/img-RICOH_GR_IV.jpg",
+      "publishedAt": "2026-12-10T15:19:31Z",
+      "content": "If you’ve seen GR shooters showing off custom boot screens, new aspect ratios or extra video modes, you’ve seen the firmware hacking wave that AI coding tools set off this year. On December 3, Ricoh … [+1866 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "Dreadbox Artemis Gets New Modulation Matrix And BBD Effects In Firmware v1.2.0",
+      "description": "Dreadbox's Artemis v1.2.0 firmware adds a dedicated modulation matrix, two BBD effects, expanded rhythmic options and preset-preview features, alongside improvements to the synth's reverbs and several bug fixes.… Read More Dreadbox Artemis Gets New Modulation…",
+      "url": "https://www.synthtopia.com/content/2026/12/10/dreadbox-artemis-gets-new-modulation-matrix-and-bbd-effects-in-firmware-v1-2-0/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2024/11/dreadbox-artemis-preview.jpg",
+      "publishedAt": "2026-12-10T15:17:24Z",
+      "content": "Dreadbox has released version 1.2.0 of the firmware for its Artemis synthesizer, adding a dedicated modulation matrix, two new BBD-based effects and a range of workflow improvements.\r\nThe update also… [+1926 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "daroc",
+      "title": "Security updates for Thursday",
+      "description": "Security updates have been issued by AlmaLinux (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd),…",
+      "url": "https://lwn.net/Articles/1112853/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T14:17:13Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Guardforce AI Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+      "description": "NEW YORK, NY, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Guardforce AI Co., Limited (\"Guardforce AI\" or the \"Company\") (NASDAQ: GFAI), a technology-enabled service company providing solutions in Agentic AI, smart solutions in automation, robotics, and secured logistic…",
+      "url": "https://biztoc.com/x/41d9b016f84bac8e",
+      "urlToImage": "https://cdn.biztoc.com/41d9b016f84bac8e_s.webp",
+      "publishedAt": "2026-12-10T14:09:25Z",
+      "content": "NEW YORK, NY, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Guardforce AI Co., Limited (\"Guardforce AI\" or the \"Company\") (NASDAQ: GFAI), a technology-enabled service company providing solutions in Agentic AI, s… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Zoltan Vardai",
+      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+      "description": "The EF introduced a new framework for mapping the funding priorities for the critical infrastructure that keeps Ethereum secure, decentralized and accessible.",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight-1280x853.webp",
+      "publishedAt": "2026-12-10T13:20:33Z",
+      "content": "The Ethereum Foundation said Wednesday it plans to review the Ethereum Kernel, its framework for prioritizing infrastructure funding, for the first time in the second quarter of 2027.\r\nThe foundation… [+934 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "The Usual Suspects Jade Brings Roland JD-990 Emulation To Your DAW",
+      "description": "The Usual Suspects has released Jade, a free Roland JD-990 emulation that runs the original firmware and DSP code, with a graphical editor, patch import, expansion support and a 192-voice Stack Mode.… Read More The Usual Suspects Jade Brings Roland JD-990 Emu…",
+      "url": "https://www.synthtopia.com/content/2026/12/10/the-usual-suspects-jade-brings-roland-jd-990-emulation-to-your-daw/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/12/jade-editor.webp",
+      "publishedAt": "2026-12-10T13:17:34Z",
+      "content": "The Usual Suspects has released Jade, a free software emulation of the 1993 Roland JD-990 Super JD rack synthesizer.\r\nRather than modeling the instrument’s sound, Jade runs the original firmware and … [+2658 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "redelectricity",
+      "title": "Show HN: Litz – Rust/WASM Firmware and MNA Circuit Simulator with MCP and CI",
+      "description": "Article URL: https://github.com/Litz-Sim/litz\nComments URL: https://news.ycombinator.com/item?id=50837790\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/Litz-Sim/litz",
+      "urlToImage": "https://opengraph.githubassets.com/599d9b0566cbe3b04857147e75ea2eff2b88db7007c5eb52f4437de3b880ecf2/Litz-Sim/litz",
+      "publishedAt": "2026-12-10T13:14:47Z",
+      "content": "Litz is an open-source electronics and firmware simulator. A diagram.json file describes the parts and wiring, a manifest names the firmware image, and Litz boots that image on an emulated microcontr… [+12384 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Tim Hardwick",
+      "title": "iOS 27 Runs on Android Phones in New Open-Source Project",
+      "description": "Some might call it sacrilege, but a new open-source app called iDroid has managed to boot iOS 27.2.1 on an Android phone. It basically runs iOS inside an Android app, meaning users can switch back to Android OS without restarting their phone. \n\n\n\n\n\nPublished …",
+      "url": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/",
+      "urlToImage": "https://images.macrumors.com/t/CKc91MQVuwF8cFpXswaJgWaCBR0=/1600x0/article-new/2026/12/idroid.jpeg",
+      "publishedAt": "2026-12-10T12:22:59Z",
+      "content": "Some might call it sacrilege, but a new open-source app called iDroid has managed to boot iOS 27.2.1 on an Android phone. It basically runs iOS inside an Android app, meaning users can switch back to… [+1291 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Sungrow Logger1000A",
+      "description": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials.\nThe following versions of Sungrow Logger1000A are affe…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "View CSAF\r\nSummary\r\nSuccessful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded crede… [+5748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Sunhillo Sureline",
+      "description": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device.\nThe following versions of Sunhillo Sureline are affected:\n<ul>\n<li>Sureline…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "6 Affected Products\r\nSunhillo Sureline &lt;9.1.5\r\nProduct Status: known_affected\r\nRemediations\r\nVendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends th… [+2164 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Paolo Abeni",
+      "title": "Merge tag 'wireless-2026-12-03' of https://git.kernel.org/pub/scm/linux/kernel/git/wireless/wireless",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=08d0d57c8b4e3bb880f959d2ef94c67d4cce8a40",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T11:26:49Z",
+      "content": "Johannes Berg says:\n\n====================\nMore fixes:\n - nxpwifi: various LLM-driven corner-case fixes\n - brcmfmac: similar validation fixes\n - mac80211:\n - monitor mode fixe\n - AP_VLAN fixes\n - pars… [+1682 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Robotics: Europe’s 10 most-funded companies in H1 2026",
+      "description": "European robotics funding in H1 2026 was characterised by\nstrong geographical concentration, with Germany leading investment activity,\nfollowed by Spain and Norway.\nLater-stage funding rounds accounted for the majority of\ncapital raised, driven by a handful o…",
+      "url": "https://biztoc.com/x/bad0cb0f2dabb26c",
+      "urlToImage": "https://cdn.biztoc.com/bad0cb0f2dabb26c_s.webp",
+      "publishedAt": "2026-12-10T11:13:48Z",
+      "content": "European robotics funding in H1 2026 was characterised bystrong geographical concentration, with Germany leading investment activity,followed by Spain and Norway.Later-stage funding rounds accounted … [+133 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "editors@tomshardware.com (Jowi Morales) , Jowi Morales",
+      "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+      "description": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/y5wCHQoNSMbWsCzSYHhUEX-1920-80.jpg",
+      "publishedAt": "2026-12-10T11:00:00Z",
+      "content": "Japanese chip foundry startup Rapidus, which is backed by billions of dollars from Tokyo and other private investors, said that it plans to deploy a digital twin of its factories with the help of Nvi… [+2964 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Black Forest Labs buys Mimic Robotics in a nine-figure deal",
+      "description": "Black Forest Labs, the German AI startup best known for its image and video AI models, has acquired a Zurich university spinout in a nine-figure deal, as it looks to expand its robotics work into hardware and factory deployments.\nBlack Forest Labs said the de…",
+      "url": "https://biztoc.com/x/2f247438b7932ae4",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-10T10:37:30Z",
+      "content": "Black Forest Labs, the German AI startup best known for its image and video AI models, has acquired a Zurich university spinout in a nine-figure deal, as it looks to expand its robotics work into har… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": "Michael Linden",
+      "title": "Mimic Robotics: Black Forest Labs schielt auf Roboter",
+      "description": "Das Freiburger KI-Unternehmen Black Forest Labs soll über den Kauf von Mimic Robotics verhandeln und den Einstieg in die Robotik planen. (KI, Roboter)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fmimic-robotics-black-forest-labs-schielt-auf-roboter-2612-216211.html&referer=https%3A%2F%2Ft.co%2F67ece9091a",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T10:11:05Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Paolo Abeni",
+      "title": "Merge tag 'nf-26-12-08' of git://git.kernel.org/pub/scm/linux/kernel/git/netfilter/nf",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a4aecf38d4ea4e0aa15adea98e9b2c00c450e317",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T09:47:28Z",
+      "content": "Pablo Neira Ayuso says:\n\n====================\nNetfilter fixes for net\n\nThe following patchset contains Netfilter fixes for net, one patch for\nnfnetlink_queue and two patches for IPv6 defrag for connt… [+1025 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "The Rise Of \"Supersoldiers\": Ukraine Troops Test US-Made Exoskeletons",
+      "description": "The Rise Of \"Supersoldiers\": Ukraine Troops Test US-Made Exoskeletons \n \nThe proliferation of Group 1-3 drones across Ukraine's battlefield, alongside rapid hyper advances in robotics and increasingly automated kill chains, points to a major shift in warfare …",
+      "url": "https://biztoc.com/x/09f0f69016be9468",
+      "urlToImage": "https://cdn.biztoc.com/09f0f69016be9468_s.webp",
+      "publishedAt": "2026-12-10T09:21:39Z",
+      "content": "The Rise Of \"Supersoldiers\": Ukraine Troops Test US-Made Exoskeletons \r\nThe proliferation of Group 1-3 drones across Ukraine's battlefield, alongside rapid hyper advances in robotics and increasingly… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
+      "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Age…",
+      "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
+      "publishedAt": "2026-12-10T08:15:13Z",
+      "content": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog\r\nThe U.S. Cybersecurity and Infrastructure Sec… [+5975 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "DNSB",
+      "title": "Firmware 6.1.286258",
+      "description": "At this time, it appears that Kobo has released another public version of the Kobo v6.1.xxxxxx firmware. Firmware v6.1.286258 is available from the usual links for V6 firmware and via the OTA update.\n\nThe Release Note are available from https://api.kobobooks.…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=3e9897aadd10dd92375630879158b92c&p=4627887#post4627887",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T07:53:10Z",
+      "content": "Thanks for participating in our Beta. If you have any feedback, please visit kobo.com/betaAfter updating:• You'll need to link your Libby (OverDrive) library card again; go to Discover &gt; Libby to … [+4360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Canonrumors.com"
+      },
+      "author": "Craig Blair",
+      "title": "Major Firmware Update Coming for the EOS R5 Mark II and EOS R1",
+      "description": "We have been told that major new firmware for the EOS R5 Mark II and EOS R1 is now being tested in the real world. The new firmware is reportedly scheduled for release in early February, but with anything software related, that's generally a moving target. Wh…",
+      "url": "https://www.canonrumors.com/major-firmware-update-coming-for-the-eos-r5-mark-ii-and-eos-r1/",
+      "urlToImage": "https://www.canonrumors.com/wp-content/uploads/2025/12/new-feature-firmware-update-for-the-eos-r5-mark-ii-and-eos-r1.jpg",
+      "publishedAt": "2026-12-10T07:39:09Z",
+      "content": "<table><tr><td>When you purchase through links on our site, we may earn an affiliate commission. Here's how it works.\r\n</td></tr>\r\n</table>\r\nWe have been told that major new firmware for the EOS R5 M… [+1033 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "Horizon Robotics unveils HWM-0 world model trained largely on human video",
+      "description": "Horizon Robotics has introduced HWM-0, a robot foundation world model that combines task understanding, prediction of physical changes and action generation. The system learns from approximately 107,000 hours of physical interaction data, most of it first-per…",
+      "url": "https://technode.com/2026/12/10/horizon-robotics-unveils-hwm-0-world-model-trained-largely-on-human-video/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-10T07:10:52Z",
+      "content": "Horizon Robotics has introduced HWM-0, a robot foundation world model that combines task understanding, prediction of physical changes and action generation. The system learns from approximately 107,… [+839 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fontsinuse.com"
+      },
+      "author": "Jonas Pelzer",
+      "title": "Zayah",
+      "description": "Contributed by Jonas PelzerLicense: All Rights Reserved. Zayah is an Amsterdam-based company developing interactive Digital Twin solutions for buildings, industrial facilities and urban environments. Its technology helps organizations visualize, simulate and …",
+      "url": "https://fontsinuse.com/uses/81695/zayah",
+      "urlToImage": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81695/zayah&k=5f23cdada56379fd7068d0b9eed8e14d&v=1b78d686",
+      "publishedAt": "2026-12-10T05:38:00Z",
+      "content": "Zayah is an Amsterdam-based company developing interactive Digital Twin solutions for buildings, industrial facilities and urban environments. Its technology helps organizations visualize, simulate a… [+302 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "My Nintendo News"
+      },
+      "author": "nintendojam",
+      "title": "Nintendo Switch 2 firmware updated to Version 23.6.0 (patch notes)",
+      "description": "A system update is now available for Nintendo Switch 2 alongside the original Nintendo Switch family of systems, bringing the firmware to Version 23.6.0. The patch notes for both consoles are the same, with unspecified improvements being made to the user expe…",
+      "url": "https://mynintendonews.com/2026/12/10/nintendo-switch-2-firmware-updated-to-version-23-6-0-patch-notes/",
+      "urlToImage": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2025/04/nintendo_switch_2-1.jpg?fit=1920%2C998&ssl=1",
+      "publishedAt": "2026-12-10T04:35:06Z",
+      "content": "A system update is now available for Nintendo Switch 2 alongside the original Nintendo Switch family of systems, bringing the firmware to Version 23.6.0. The patch notes for both consoles are the sam… [+360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Lily Hess",
+      "title": "Neousys Technology eyes 2027 growth from defense, semiconductor applications",
+      "description": "Driven by business growth and price adjustments following component price increases, rugged embedded systems maker Neousys Technology posted revenue of NT$1.932 billion (US$58.6 million) in the first three quarters of 2026, with earnings per share (EPS) of NT…",
+      "url": "https://www.digitimes.com/news/a20261209PD240/growth-business-price-2027-2026.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261209PD240_files/1_b.jpg",
+      "publishedAt": "2026-12-10T04:17:57Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Eifeh Strom",
+      "title": "Laster Tech Mexico plant sees orders through 2029",
+      "description": "LED automotive lighting module maker Laster Tech said its plant in Mexico has begun initial production, with order intake remaining strong and visibility extending through 2029. The group aims to build a dual-growth strategy centered on automotive electronics…",
+      "url": "https://www.digitimes.com/news/a20261209PD246/plant-automotive-mexico-laster-production.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261209PD246_files/1_b.jpg",
+      "publishedAt": "2026-12-10T02:55:46Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Charlene Chen",
+      "title": "Rapidus unveils digital-twin platform to accelerate advanced chip manufacturing",
+      "description": "Rapidus has announced Rapidus DREAM, an integrated platform that combines semiconductor manufacturing simulation technology with a digital-twin platform, as the Japanese chipmaker seeks to shorten development cycles and build an AI-centered autonomous foundry.",
+      "url": "https://www.digitimes.com/news/a20261210VL210/rapidus-manufacturing-production-design-data.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261210VL210_files/2_2b.jpg",
+      "publishedAt": "2026-12-10T02:33:06Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Charlene Chen",
+      "title": "AMD acquires Robotec.ai to expand physical AI and robotics simulation",
+      "description": "AMD has acquired Robotec.ai, a Warsaw, Poland-based robotics and autonomous-vehicle simulation company, to expand its physical AI capabilities and accelerate the development and deployment of robotics and autonomous systems on AMD hardware. Financial terms we…",
+      "url": "https://www.digitimes.com/news/a20261210VL212.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261210VL212_files/2_2b.jpg",
+      "publishedAt": "2026-12-10T02:20:30Z",
+      "content": "AMD has acquired Robotec.ai, a Warsaw, Poland-based robotics and autonomous-vehicle simulation company, to expand its physical AI capabilities and accelerate the development and deployment of robotic… [+42 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Humanoid robot soldier wows China air show, but combat use may be years away - Reuters",
+      "description": "<ol><li>Humanoid robot soldier wows China air show, but combat use may be years away  Reuters\r\n</li><li>Forget robot soldiers. China just unveiled far more troubling weapons  AFR\r\n</li><li>China Unveils Bulletproof Robot Soldier and Drone Carrier  조선일보\r\n</li>…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jB4uQJjMZbFMvJFNGFHVmCJhlaeijZh8HDjlHRd3GFHreFc0IVX92PALhAHVHYjB8TRwVrqlI_HPni_bWMxW2hSAHNFQek3",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T01:57:19Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Taipei Jenchieh Chiang",
+      "title": "Japan's TEL to upgrade new plant with AI and robots",
+      "description": "Tokyo Electron (TEL) president Toshiki Kawai said at SEMICON Japan in Tokyo on December 9 that the company will use artificial intelligence (AI) and robotics to accelerate the digital transformation (DX) of semiconductor manufacturing.",
+      "url": "https://www.digitimes.com/news/a20261210PD205/tokyo-electron-nvidia-plant-equipment-digital-transformation.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261210PD205_files/3_b.jpg",
+      "publishedAt": "2026-12-10T01:41:18Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mitchellrepublic.com"
+      },
+      "author": "Landon Dierks, The Daily Republic, Mitchell, S.D",
+      "title": "Climb continues for Kernel girls basketball under Wes Morgan's leadership",
+      "description": "Dec. 9—MITCHELL — After graduating just one player from a 15-win state tournament team, preseason expectations started high and are on the rise for the Mitchell High School girls basketball program ahead of the 2026-27 campaign. Wes Morgan, who was the progra…",
+      "url": "https://www.mitchellrepublic.com/sports/prep/climb-continues-for-kernel-girls-basketball-under-wes-morgans-leadership",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+      "publishedAt": "2026-12-10T00:56:00Z",
+      "content": "Dec. 9MITCHELL After graduating just one player from a 15-win state tournament team, preseason expectations started high and are on the rise for the Mitchell High School girls basketball program ahea… [+2496 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'wq-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:29:24Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'cgroup-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/cgroup",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=469d8be630a2ade5da000b06bd1e12412400af36",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:22:18Z",
+      "content": "Pull cgroup fixes from Tejun Heo:\n\n - A cgroup.procs read could miss a process that never left the cgroup\n when an attempt to migrate it failed in the middle of the read\n\n - Freezer: a cgroup with bo… [+518 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'sched_ext-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/sched_ext",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1746acc780bfdb79d27e0dfbba66c6a737d89396",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:18:47Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'libcrypto-fixes-for-linus' of git://git.kernel.org/pub/scm/linux/kernel/git/ebiggers/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c19bf10219fda08c9dcaa8aea6a9d324e2348789",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:16:12Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    }
+  ]
+}

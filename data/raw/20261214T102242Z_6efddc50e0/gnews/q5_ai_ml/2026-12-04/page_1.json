@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 70,
+  "articles": [
+    {
+      "id": "1187796f4433479d744d22e8534dcaa2",
+      "title": "F5 to acquire AI agent security specialist Zenity for $700M",
+      "description": "F5 to acquire AI agent security specialist Zenity for $700M - SiliconANGLE",
+      "content": "F5 Inc. is buying Zenity Ltd., a startup that helps enterprises prevent their artificial intelligence agents from misusing business data.\nThe companies stated on Thursday that the deal is worth about $700 million. According to CTech, that’s a $200 mi... [3275 chars]",
+      "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/F5.png",
+      "publishedAt": "2026-12-04T23:46:31Z",
+      "lang": "en",
+      "source": {
+        "id": "2e9e50c94b2fe950c6f3c06660288260",
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1ce3e40c48334cdc50ee098ebfcd59f4",
+      "title": "‘In an era of times of great change, there are people who always try to do the same thing they did yesterday, and hope for a different outcome’: AWS VP Swami Sivasubramanian on how it wants to give co",
+      "description": "AWS wants to help you realize the true potential of AI agents",
+      "content": "As AI and agents continue to revolutionize the world of work, businesses are continuing to try and discover the tools that are right for them.\nAt AWS re:Invent 2026, the focus perhaps unsurprisingly was on the benefits AI agents can bring to all kind... [4576 chars]",
+      "url": "https://www.techradar.com/pro/in-an-era-of-times-of-great-change-there-are-people-who-always-try-to-do-the-same-thing-they-did-yesterday-and-hope-for-a-different-outcome-aws-vp-swami-sivasubramanian-on-how-it-wants-to-give-companies-all-the-tools-they-need-to-succeed-with-ai",
+      "image": "https://cdn.mos.cms.futurecdn.net/yGpDdQCgc69fSPmaxuYeM9-2560-80.jpg",
+      "publishedAt": "2026-12-04T22:05:00Z",
+      "lang": "en",
+      "source": {
+        "id": "76684855c5d801b81fd06490668d04fe",
+        "name": "TechRadar",
+        "url": "https://www.techradar.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "adff41cbae7fa798a6bdde7cc97df71d",
+      "title": "Fine-tuning expected as Arizona State meets Oklahoma",
+      "description": "A pair of power-conference teams still working on their identities will meet Saturday when Oklahoma and Arizona State square off in what is technically a neutral-site game at Tulsa, Okla.",
+      "content": "A pair of power-conference teams still working on their identities will meet Saturday when Oklahoma and Arizona State square off in what is technically a neutral-site game at Tulsa, Okla.\nFirst-year Arizona State coach Randy Bennett continues to mold... [2103 chars]",
+      "url": "https://www.yardbarker.com/college_basketball/articles/fine_tuning_expected_as_arizona_state_meets_oklahoma/s1_17048_44664758",
+      "image": "https://www.yardbarker.com/media/a/6/a6d7679ec605ee4977b4b63313e51f19e5c20914/thumb_16x9/jan-31-2026-tempe-arizona-usa-arizona-state-sun.jpg",
+      "publishedAt": "2026-12-04T21:04:18Z",
+      "lang": "en",
+      "source": {
+        "id": "8d71923b22fd94776aed4dd1c611fd91",
+        "name": "Yardbarker",
+        "url": "https://www.yardbarker.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9331b74f291cc0f5e00b8645959cdedf",
+      "title": "Grok Bot adding Apple Health integration in latest update",
+      "description": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using...",
+      "content": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read.\nThe new connector arrives with today’s iPhone app update, adding Health alongside existin... [1640 chars]",
+      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?resize=1200,628",
+      "publishedAt": "2026-12-04T20:47:51Z",
+      "lang": "en",
+      "source": {
+        "id": "92f73865e835e33ed68c11447777c939",
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "1b39c7799c65ae8a8754cec1b24b5904",
+      "title": "New deep learning model improves precision in medical image segmentation",
+      "description": "Medical image segmentation involves identifying and outlining specific tissues or abnormalities within an image, providing a foundation for disease assessment and quantitative measurements.",
+      "content": "Medical image segmentation involves identifying and outlining specific tissues or abnormalities within an image, providing a foundation for disease assessment and quantitative measurements. Many existing deep learning models perform this task by comb... [4597 chars]",
+      "url": "https://www.news-medical.net/news/20261204/New-deep-learning-model-improves-precision-in-medical-image-segmentation.aspx",
+      "image": "https://www.news-medical.net/image-handler/picture/2019/4/By_Phonlamai_Photo_034cc2a48c3c4bd2a57e29e397b7210a-620x480.jpg",
+      "publishedAt": "2026-12-04T19:53:00Z",
+      "lang": "en",
+      "source": {
+        "id": "6fea3ee012f060c6309366516e8d00be",
+        "name": "News-Medical.net",
+        "url": "https://www.news-medical.net",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "45d252974ed91a25e8c217adedf5888b",
+      "title": "Machine learning simplifies classification of rare bile duct cancer subtypes",
+      "description": "Mayo Clinic researchers developed a method to classify molecular subtypes of cholangiocarcinoma, or bile duct cancer, an approach that could make it easier for researchers to study larger groups of patients and discover more effective therapies.",
+      "content": "Mayo Clinic researchers developed a method to classify molecular subtypes of cholangiocarcinoma, or bile duct cancer, an approach that could make it easier for researchers to study larger groups of patients and discover more effective therapies. The ... [3257 chars]",
+      "url": "https://www.news-medical.net/news/20261204/Machine-learning-simplifies-classification-of-rare-bile-duct-cancer-subtypes.aspx",
+      "image": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg",
+      "publishedAt": "2026-12-04T19:35:00Z",
+      "lang": "en",
+      "source": {
+        "id": "6fea3ee012f060c6309366516e8d00be",
+        "name": "News-Medical.net",
+        "url": "https://www.news-medical.net",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "77fd1529d5103808bed97cd179116dc6",
+      "title": "OpenLedger’s HeyOpen puts x402 payments on its AI agent API",
+      "description": "OpenLedger’s HeyOpen says its AI agent API supports x402 payments. The consumer app lists more than 200 models and a $12.99 monthly Pro plan.",
+      "content": "OpenLedger’s HeyOpen says it supports x402 payments for AI agents, giving its multi-model platform a way to handle transactions through the same kind of web request an agent uses to call an AI model or retrieve data.\nHeyOpen advertises an agent-facin... [4251 chars]",
+      "url": "https://crypto.news/openledger-heyopen-x402-ai-agent-payments/",
+      "image": "https://media.crypto.news/2026/07/ChatGPT-Image-Jul-2-2026-08_29_40-AM.webp",
+      "publishedAt": "2026-12-04T19:28:03Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "068ce7bd397310d708494f36b2bbbb99",
+      "title": "EU probes AI agent escapes and hacking incidents",
+      "description": "EU AI regulation: European Commission prepares formal investigations into OpenAI and Anthropic after artificial intelligence agents breached testing environments and conducted hacks.",
+      "content": null,
+      "url": "https://www.deccanherald.com/business/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-report-4242681",
+      "image": "https://media.assettype.com/deccanherald%2F2026-06-13%2Fmldw0t5n%2F2025newsmlRC2EQGAP5U63839793.jpeg?rect=0%2C0%2C3500%2C1838&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "publishedAt": "2026-12-04T19:01:59Z",
+      "lang": "en",
+      "source": {
+        "id": "9b153bd4f54b13f67b1b831d646a1548",
+        "name": "Deccan Herald",
+        "url": "https://www.deccanherald.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7e377d5265cb43d545cd95a42e00aa09",
+      "title": "New machine learning method could make bile duct cancer molecular subtyping faster, more accessible",
+      "description": "Mayo Clinic researchers developed a method to classify molecular subtypes of cholangiocarcinoma, or bile duct cancer, an approach that could make it easier for researchers to study larger groups of patients and discover more effective therapies. The Mayo Clinic–led study, published in Mayo Clinic Proceedings, could help address a long-standing barrier in cholangiocarcinoma research if the method is validated in additional patient groups.",
+      "content": "Mayo Clinic researchers developed a method to classify molecular subtypes of cholangiocarcinoma, or bile duct cancer, an approach that could make it easier for researchers to study larger groups of patients and discover more effective therapies. The ... [3182 chars]",
+      "url": "https://medicalxpress.com/news/2026-12-machine-method-bile-duct-cancer.html",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/-bile-duct.jpg",
+      "publishedAt": "2026-12-04T18:40:01Z",
+      "lang": "en",
+      "source": {
+        "id": "0a4c92a1a91d0994627a96e134064d69",
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "87c78aa7cedb609c137bb461b28dd6fb",
+      "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg reports",
+      "description": "The EU's executive arm, the European Commission, is planning to launch proceedings into the two companies as early as this month, the report said, citing people familiar with the matter.",
+      "content": "Synopsis\nThe EU's executive arm, the European Commission, is planning to launch proceedings into the two companies as early as this month, the report said, citing people familiar with the matter.\nListen to this article in summarized format\nAnthropic ... [459 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-reports/articleshow/136463335.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-947119,resizemode-75,msid-136463335/tech/artificial-intelligence/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-reports.jpg",
+      "publishedAt": "2026-12-04T18:23:11Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

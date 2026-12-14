@@ -1,0 +1,122 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 7,
+  "articles": [
+    {
+      "id": "e70802e7c7e173966038cebaf68ffcf8",
+      "title": "I am tired of Notion's free plan restrictions, so I switched to a better open-source alternative",
+      "description": "A powerful workspace without the paywalls",
+      "content": "Notion has been one of my favorite productivity tools, thanks to its flexible databases, block-based editor, and ability to accommodate almost any workflow. However, the more I rely on it, the more I notice the growing limitations of its free plan.\nI... [5297 chars]",
+      "url": "https://www.xda-developers.com/notion-free-plan-getting-too-restrictive-found-open-source-alternative/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/affine-running-on-windows.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-09T19:00:23Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "42361fd78a466eeca6f2915f2b3db519",
+      "title": "I replaced Notion, Excel, and Airtable with one powerful open-source tool; I can't go back",
+      "description": "One workspace to rule them all",
+      "content": "My productivity setup was starting to get complicated. I relied on Notion to organize my projects, Excel to manage financial data, and Airtable to build custom databases. I wanted a single solution that could handle my data-heavy workflows without fo... [5541 chars]",
+      "url": "https://www.xda-developers.com/replaced-notion-excel-airtable-with-one-powerful-open-source-tool/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/using-baserow-instead-of-airtable-notion-excel.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-09T12:30:22Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "8106e0cac1cd9e73e4eeaca4200fc60f",
+      "title": "Don’t Get Left Behind on AI or You Will Join the Serf Class",
+      "description": "Don’t Get Left Behind on AI I believe open-source local AI is the most freedom-enhancing invention in human history. That is not hyperbole; it is an assessment of where the leverage sits. For the first time, an individual with a $500 graphics card and a downloaded model has the kind of research, translation, and content-production […]",
+      "content": "Don't Get Left Behind on AI\nI believe open-source local AI is the most freedom-enhancing invention in human history. That is not hyperbole; it is an assessment of where the leverage sits. For the first time, an individual with a $500 graphics card an... [15984 chars]",
+      "url": "https://www.naturalnews.com/2026-12-09-dont-get-left-behind-on-ai.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/open-source-ai-local-ai-bitcoin-7352-1796794918050-dfb63951-original.jpg",
+      "publishedAt": "2026-12-09T05:55:17Z",
+      "lang": "en",
+      "source": {
+        "id": "188e9ebf53d05fc7ba360240a0b28154",
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "51d1394173141330d7cb16f37b95d492",
+      "title": "tunes its OSINT requirements, from ad tech to social media",
+      "description": "The North Atlantic alliance wants to provide its analysts with a new platform for integrating open-source intelligence, including advertising cookies and other geolocation data acquired from private",
+      "content": "This subscriber-only article is brought to you by the editorial team.\nKeep reading with one of these options:\nA free article\nAccess one article of your choice, set up unlimited personalised keyword alerts and receive the Morning Brief every day at 4:... [876 chars]",
+      "url": "https://www.intelligenceonline.com/americas/2026/12/09/nato-fine-tunes-its-osint-requirements-from-ad-tech-to-social-media,110947225-art",
+      "image": "https://www.intelligenceonline.com/utils/imagesocial/Linkedin?rnd=800905&web=1&text=MjdQaWJtNGZMcG5mdHhSb2dSeDBkUT090&file64=SU9cQXJ0aWNsZXNcTkFUTyBQQU5PLmpwZw==",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "fbb87bcd8137c4fb0ccf3175703ecb09",
+        "name": "Intelligence Online",
+        "url": "https://www.intelligenceonline.com",
+        "country": "fr"
+      }
+    },
+    {
+      "id": "0e16b99c506fa607be50cf032eafaee2",
+      "title": "ModelBest and OpenBMB Release MiniCPM5-15B-A2.5B, the First On-Device Model to Reach Gold-Medal Level at Both the IMO and the CMO",
+      "description": "BEIJING, Dec. 9, 2026 /PRNewswire/ -- On Dec. 4, 2026, ModelBest, together with the OpenBMB open-source community, released and open-sourced MiniCPM5-15B-A2.5B, a native on-device agentic foundation model designed from the ground up to run capable AI agents locally on smartphones and PCs.",
+      "content": "BEIJING, Dec. 9, 2026 /PRNewswire/ -- On Dec. 4, 2026, ModelBest, together with the OpenBMB open-source community, released and open-sourced MiniCPM5-15B-A2.5B, a native on-device agentic foundation model designed from the ground up to run capable AI... [3210 chars]",
+      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/modelbest-and-openbmb-release-minicpm5-15b-a25b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo/2486462",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-09T04:13:24Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "cddb05e12a80c1b45198bdc8939779f4",
+      "title": "TIER IV to develop autonomous transport infrastructure connecting port and inland hubs with Suzuyo and Suzuyo Auto Transportation under Japanese government program",
+      "description": "TOKYO, Dec. 9, 2026 /PRNewswire/ -- TIER IV, the pioneering force behind open-source software for autonomous driving, is partnering with Suzuyo and Suzuyo Auto Transportation to develop autonomous transport infrastructure for trunk-line logistics. This initiative follows the selection of a project proposed by Suzuyo for an autonomous truck demonstration program led by Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT). Japan's logistics sector is grappling with driver shortages exacerbated by an aging workforce and compliance with strict overtime regulations, bringing automation into focus as a labor-saving solution for long-haul transport. While government-led initiatives have been optimizing operations on highways and at port terminals, automation on local roads connecting ports and inland hubs to expressways has not kept pace, creating a barrier to end-to-end logistics networks. Following the project's selection under the MLIT program, TIER IV is collaborating with Suzuyo and Suzuyo Auto Transportation to launch demonstration trials covering such roads.",
+      "content": "TOKYO, Dec. 9, 2026 /PRNewswire/ -- TIER IV, the pioneering force behind open-source software for autonomous driving, is partnering with Suzuyo and Suzuyo Auto Transportation to develop autonomous transport infrastructure for trunk-line logistics. Th... [4811 chars]",
+      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/tier-iv-to-develop-autonomous-transport-infrastructure-connecting-port-and-inland-hubs-with-suzuyo-and-suzuyo-auto-transportation-under-japanese-government-program/2486445",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/09/1342007.jpg",
+      "publishedAt": "2026-12-09T02:53:03Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "6e905841cf4649bcd60b90462fcc1957",
+      "title": "I ditched my Figma subscription for an open-source alternative that Claude can directly control",
+      "description": "This free design tool just got a lot harder to ignore",
+      "content": "Figma has its own MCP server, and I've been using it without any issues. On paper, it's exactly what designers want from AI right now; an assistant that can reach into your design files and make changes for you, or basically collaborate with you and ... [6192 chars]",
+      "url": "https://www.xda-developers.com/ditched-figma-subscription-for-open-source-alternative-that-claude-can-directly-control/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/penpot-claude-mcp-on-desktop-pc.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-09T00:00:20Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    }
+  ]
+}

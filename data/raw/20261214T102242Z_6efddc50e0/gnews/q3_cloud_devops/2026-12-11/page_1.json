@@ -1,0 +1,26 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 1,
+  "articles": [
+    {
+      "id": "b5e27e7087daa764ac94fe88826de954",
+      "title": "Riverbed Makes Cybersecurity More Effective With Intelligent Observability",
+      "description": "Enhanced observability capabilities uncover security exposure across applications, networks and devices, patch faster and more precisely, and see how AI agents affect IT...",
+      "content": "COMPANY NEWS: Enhanced observability capabilities uncover security exposure across applications, networks and devices, patch faster and more precisely, and see how AI agents affect IT operations\nNew AppResponse features to identify and report on the ... [9514 chars]",
+      "url": "https://itwire.com/guest-articles/company-news/riverbed-makes-cybersecurity-more-effective-with-intelligent-observability",
+      "image": "https://media.itwire.com/2026/12/11/riverbed-makes-cybersecurity-more-effective-with-intelligent-observability-bdc26e271a64.png",
+      "publishedAt": "2026-12-11T01:02:35Z",
+      "lang": "en",
+      "source": {
+        "id": "10cbfb3760cfcdeb78c733c527f0e814",
+        "name": "iTWire",
+        "url": "https://itwire.com",
+        "country": "au"
+      }
+    }
+  ]
+}

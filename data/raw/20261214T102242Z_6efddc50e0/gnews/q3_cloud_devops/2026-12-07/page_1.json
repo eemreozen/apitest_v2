@@ -1,0 +1,58 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 3,
+  "articles": [
+    {
+      "id": "4035d7d8219e1ce9cdf5dd339578e43d",
+      "title": "Mavenir Wins Glotel Award for NTN IoT Innovation",
+      "description": "LONDON, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Mavenir, the cloud-native network infrastructure provider building the future of networks, today announced that its Full-Stack NTN platform has won the IoT Innovation",
+      "content": null,
+      "url": "https://www.thestar.com/globenewswire/mavenir-wins-glotel-award-for-ntn-iot-innovation/article_30ee2ebf-d103-5aa2-a30e-d3fd642e7f07.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600",
+      "publishedAt": "2026-12-07T15:14:26Z",
+      "lang": "en",
+      "source": {
+        "id": "93e59eaaf800fc544a6df1a4fc5c0cdc",
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "4dee7271ebb945327384f77b19f351b6",
+      "title": "An evening of innovation, insights, networking: Technophiles India hosts 8th edition of Sundowner with DevOps",
+      "description": "On November 20, 2026, Mumbai played host to the 8th Edition of Sundowner with DevOps, a premier gathering for technology enthusiasts. The event showcased leaders sharing insights on the latest advancements and challenges in the tech landscape, emphasizing themes such as DevSecOps and cybersecurity. Furthermore, YugabyteDB presented Leadership Awards, honoring remarkable achievements in the field and fostering valuable networking among industry professionals.",
+      "content": "Synopsis\nOn November 20, 2026, Mumbai played host to the 8th Edition of Sundowner with DevOps, a premier gathering for technology enthusiasts. The event showcased leaders sharing insights on the latest advancements and challenges in the tech landscap... [8162 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops/articleshow/136528377.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-163792,resizemode-75,msid-136528377/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops.jpg",
+      "publishedAt": "2026-12-07T12:10:46Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7fba6276c72a863a4880355aa864121f",
+      "title": "Top 6 Test Management & Automation Platforms Compared: Why Modern QA Teams Are Switching to Testomat.io",
+      "description": "Compare Testomat.io, TestRail, PractiTest, Testmo, Xray, and Zephyr across Playwright sync, CI/CD reporting, and AI QA workflows to pick the best platform.",
+      "content": "519\nFast release cycles, widespread adoption of playwright testing, and the rise of agentic AI workflows have exposed a major flaw in legacy quality assurance tools: most test management systems were built for static manual spreadsheets, not living c... [7672 chars]",
+      "url": "https://www.newsx.com/tech-and-auto/top-6-test-management-i-automation-platforms-compared-why-modern-qa-teams-are-switching-to-testomat-io-297469/",
+      "image": "https://storage.scalenut.com/prod/user-upload-images/2a1fa5fc-f073-4444-8cc6-2f73f2b92412.png",
+      "publishedAt": "2026-12-07T07:27:35Z",
+      "lang": "en",
+      "source": {
+        "id": "90a6e6fbc82cfa821ac49fdb5c404789",
+        "name": "NewsX",
+        "url": "https://www.newsx.com",
+        "country": "in"
+      }
+    }
+  ]
+}

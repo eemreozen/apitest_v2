@@ -1,0 +1,1072 @@
+{
+  "status": "ok",
+  "totalResults": 82,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "adrianbyte",
+      "title": "Show HN: BoltOS kernel: an x86-64 hobby kernel",
+      "description": "The BoltOS kernel on its own: boot chain, memory, a preemptive scheduler, ring 3, Plan 9 namespaces and a shell, in 181 KB - adriantips/boltkernel",
+      "url": "https://github.com/adriantips/boltkernel",
+      "urlToImage": "https://opengraph.githubassets.com/abeda9cc55a919ab5a0b527a4b3c0875b90501cd073ac44f99c5f31f1555370e/adriantips/boltkernel",
+      "publishedAt": "2026-12-09T23:26:51Z",
+      "content": "The kernel from BoltOS, on its\r\nown. No desktop, no apps, no network stack, no drivers past a keyboard and a\r\nscreen: just the part that makes the machine an operating system.\r\nIt boots from its own … [+2494 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "The Week in Synths For November 30–December 6, 2026",
+      "description": "A look back at November 30–December 6: 51 new stories on FM-1 firmware, experimental synths, production tools and classic-hardware revivals, plus the week’s most-discussed posts and archive activity.… Read More The Week in Synths For November 30–December 6, 2…",
+      "url": "https://www.synthtopia.com/content/2026/12/09/the-week-in-synths-for-november-30-december-6-2026/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2026/12/hydrasynth-oxygene-edition-preview.jpg",
+      "publishedAt": "2026-12-09T23:16:53Z",
+      "content": "Here’s a roundup of the biggest stories for electronic musicians from the last week.\r\nThe biggest story this week was the expanding M-VAVE FM-1 ecosystem: independent firmware projects and companion … [+12555 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Colliers adds three brokers in San Mateo as AI demand fuels Peninsula office rebound",
+      "description": "Colliers has hired three brokers for its San Mateo office as demand from AI and robotics companies drives leasing activity. The firm is tracking more than 500,000 square feet of potential development.",
+      "url": "https://biztoc.com/x/5d138354233fd309",
+      "urlToImage": "https://cdn.biztoc.com/5d138354233fd309_s.webp",
+      "publishedAt": "2026-12-09T23:04:12Z",
+      "content": "Colliers has hired three brokers for its San Mateo office as demand from AI and robotics companies drives leasing activity. The firm is tracking more than 500,000 square feet of potential development… [+62 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Elon Musk Says You Can Live Better Than a Billionaire. You Just Need to Use the Products He’s Creating",
+      "description": "People can have ‘universal epic income’ thanks to advanced AI and robotics, Musk recently boasted on X.",
+      "url": "https://biztoc.com/x/fcdc339b4fb3205a",
+      "urlToImage": "https://cdn.biztoc.com/fcdc339b4fb3205a_s.webp",
+      "publishedAt": "2026-12-09T22:18:46Z",
+      "content": "People can have universal epic income thanks to advanced AI and robotics, Musk recently boasted on X.\r\nThis story appeared on inc.com, 2026-12-09 21:55:55."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "AleksandarK",
+      "title": "Microsoft Wants Windows PCs to Run Games Faster Without Hardware Upgrades in 2027",
+      "description": "Microsoft has outlined its plans for Windows PC gaming in 2027, following a year of several improvements to its gaming ecosystem. In its annual Windows PC gaming review, the company highlighted work across Windows, graphics drivers, and game development tools…",
+      "url": "https://www.techpowerup.com/355654/microsoft-wants-windows-pcs-to-run-games-faster-without-hardware-upgrades-in-2027",
+      "urlToImage": "https://www.techpowerup.com/img/D8B5KgFYxE4i8LrW.jpg",
+      "publishedAt": "2026-12-09T22:04:41Z",
+      "content": "Microsoft has outlined its plans for Windows PC gaming in 2027, following a year of several improvements to its gaming ecosystem. In its annual Windows PC gaming review, the company highlighted work … [+2045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'nfsd-7.4-3' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e844957d87c06463e4a63eae5a2544b9fec88b31",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T21:55:52Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": null,
+      "title": "GitHub - goccy/go-linux: A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo",
+      "description": "A Linux machine inside a Go process: a real Linux kernel, translated to Go, that boots in 23 milliseconds on memory of its own and reaches nothing of the host but what its Config gives it. No daemon, no root, no hypervisor, no cgo. The kernel is unkernel's (L…",
+      "url": "https://github.com/goccy/go-linux",
+      "urlToImage": "https://opengraph.githubassets.com/769605414eca04cc142308d127d352d7c59a69183d9b096d6bed0bcbb5ba70a4/goccy/go-linux",
+      "publishedAt": "2026-12-09T21:17:06Z",
+      "content": "A Linux machine inside a Go process: a real Linux kernel, translated to\r\nGo, that boots in 23 milliseconds on memory of its own and reaches\r\nnothing of the host but what its Config gives it. No daemo… [+17924 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Florian Schmitt",
+      "title": "Amazon Alexa Tablet 12 Pro review: Optimized for Alexa, but a worthy choice even without Prime",
+      "description": "The next sale is sure to come. | The Amazon Alexa Tablet 12 Pro, complete with a keyboard cover and stylus, aims to not only entertain, but also perform well as a work device. It features a new operating system, AI support, and, of course, integration with Am…",
+      "url": "https://www.notebookcheck.net/Amazon-Alexa-Tablet-12-Pro-review-The-top-tablet-now-with-open-Android-a-matte-screen-and-a-stylus.1471653.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro.JPG",
+      "publishedAt": "2026-12-09T21:02:00Z",
+      "content": "In the past, Amazon's Fire tablets used a heavily customized version of Android, which was limited by its own app store and featured a layout heavily geared towards content consumption.\r\nWith the dev… [+670 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nofilmschool.com"
+      },
+      "author": "Jourdan Aldredge",
+      "title": "Blackmagic RAW Player Gets Support for Panasonic SHX1, Sony FX6, and Apple Media Extensions",
+      "description": "To go along with the news of some firmware support being released for Blackmagic Video Assist with update 3.24 being released, which will see Blackmagic Video Assist 12G HDR models receive support for Blackmagic RAW for Sony FX6 cameras, we also have some upd…",
+      "url": "https://nofilmschool.com/blackmagic-raw-player-update-6-1",
+      "urlToImage": "https://nofilmschool.com/media-library/image.jpg?id=68879828&width=1200&height=600&coordinates=146%2C0%2C146%2C0",
+      "publishedAt": "2026-12-09T20:15:02Z",
+      "content": "To go along with the news of some firmware support being released for Blackmagic Video Assist with update 3.24 being released, which will see Blackmagic Video Assist 12G HDR models receive support fo… [+1342 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name - 9to5Google",
+      "description": "<ol><li>New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name  9to5Google\r\n</li><li>New Google Home Speaker and Nest Wifi Pro firmware updates rolling out  9to5Google\r\n</li><li>Gemini for Home can now remember what…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkktZUpkN19jTFlzM2xRakItNW9OM0lRVktsUUJVWVc3X19xNEV2LWYtY0RlaTdpdmhXVVVqdk5qQ0RnYjBrUUEwU3R0M3RXVHFTRTVEMnk1UTdaZGdibjFMNTdrQUQwSHNzc0x2X3A3MG9TdHV0UU1zNF9BMzNTb2dkT0xEb1FPZFNXUXpn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCX1qVdk6Ql9d5sFr1Ijnt-uU3f58S75NMDrE9Y99Rtdeo7e_XMdKJzXnLtftKI25Ab8SJzUgWkPiEU7TewOL1Zh1l05NyL",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T20:05:00Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5google.com"
+      },
+      "author": "Abner Li",
+      "title": "New Google Home Speaker and Nest Wifi Pro firmware updates rolling out",
+      "description": "With the latest Google Home release notes, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect.\n\n\n\n more…",
+      "url": "https://9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26/",
+      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Google-Home-Speaker-12.jpg?quality=82&strip=all",
+      "publishedAt": "2026-12-09T19:18:23Z",
+      "content": "With the latest Google Home release notes, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect.\r\nThe Google Home Speaker and Nest Mini benefit from … [+1389 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "South Korean robotics firms expand into Palo Alto, Mountain View",
+      "description": "Ludo Robotics, founded by South Korean gaming company Krafton, is establishing its headquarters in Palo Alto. Holiday Robotics, which raised $105 million earlier this year, leased space in Mountain View.",
+      "url": "https://biztoc.com/x/655372c7ebed9527",
+      "urlToImage": "https://cdn.biztoc.com/655372c7ebed9527_s.webp",
+      "publishedAt": "2026-12-09T19:17:36Z",
+      "content": "Ludo Robotics, founded by South Korean gaming company Krafton, is establishing its headquarters in Palo Alto. Holiday Robotics, which raised $105 million earlier this year, leased space in Mountain V… [+65 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nofilmschool.com"
+      },
+      "author": "Jourdan Aldredge",
+      "title": "The DJI Osmo Pocket 4P Gets a Boost With Latest Firmware Update, But Still Not Available in the US",
+      "description": "In one of the more depressing ongoing sagas of the year, the DJI drone ban story\r\n that won’t go away has continued on and very much spilled over to now include non-drone products being banned, or at least not released, in the United States.The DJI Osmo Pocke…",
+      "url": "https://nofilmschool.com/dji-osmo-pocket-4p-firmware-update",
+      "urlToImage": "https://nofilmschool.com/media-library/image.jpg?id=68880327&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "publishedAt": "2026-12-09T19:15:02Z",
+      "content": "In one of the more depressing ongoing sagas of the year, the DJI drone ban story\r\n that wont go away has continued on and very much spilled over to now include non-drone products being banned, or at … [+1598 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Samsung Makes Its Largest-Ever Acquisition With $14.5 Billion Purchase of Modexus",
+      "description": "Samsung Electronics has agreed to acquire U.S. cooling systems maker Modexus Solutions for approximately $14.5 billion in its largest-ever acquisition, \"as the South Korean tech giant seeks to expand its presence in the fast-growing AI data center cooling mar…",
+      "url": "https://slashdot.org/story/26/12/09/1846221/samsung-makes-its-largest-ever-acquisition-with-145-billion-purchase-of-modexus",
+      "urlToImage": "https://a.fsdn.com/sd/topics/ai_64.png",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "content": "The acquisition announced Wednesday has been unanimously approved by the boards of both companies, and will see Samsung acquire a 100% of Modexus, which will operate as its standalone subsidiary. \"Th… [+697 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Manitoba Hydro inks $665M deal with Siemens to sell software operation - CTV News",
+      "description": "<ol><li>Manitoba Hydro inks $665M deal with Siemens to sell software operation  CTV News\r\n</li><li>Manitoba Hydro announces Siemens to acquire PSCAD operations from Manitoba Hydro International  Manitoba Hydro\r\n</li><li>Manitoba Hydro inks $665M deal with Sie…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHlqdmQ0SWxyNHlFYjlfbVVQTW5SMmx1d2M0QkZiQzV6cXpXYkNiWlZlMjJRZGJURGVUaUNDTTljQWVfMm1PVHJzZEU2bWliaDFZR1g1NGo1cUpxTVFQU3dwdHlBSU94XzMwNHp4WDc5OHItbUNWT2VlT1hoRVFSV0h4NHRVS1VZRXZQZmNYR2gwWHNzSGNUbWZWRG05dEhpU3M5LVNuV0dzNk5jODYw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAvYsHiC8e_0YoYtT32gdUAMuuXqcwvEimGsVvCRkXLZTwITM2iqkIC8vC7QdOvCLDy4k5eft75O33GlQ8tm0PK5M5ZBzhJ",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T18:55:35Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "MASTERGRID INTRODUCES THE OPERATING SYSTEM FOR MAJOR EVENTS, TRANSFORMING HOW THE LIVE EVENT INDUSTRY PLANS, BUILDS AND OPERATES",
+      "description": "Developed by veteran live event and technology executives, MasterGrid's EOS™ unifies site planning, infrastructure, production, event operations, incident unified command and financial management within one interconnected platform.\nPerfect for festivals, fair…",
+      "url": "https://biztoc.com/x/0c99fc7c57efa35d",
+      "urlToImage": "https://cdn.biztoc.com/0c99fc7c57efa35d_s.webp",
+      "publishedAt": "2026-12-09T18:51:13Z",
+      "content": "Developed by veteran live event and technology executives, MasterGrid's EOS unifies site planning, infrastructure, production, event operations, incident unified command and financial management with… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Siemens and Manitoba Hydro take the electrical digital twin to the next level",
+      "description": "Siemens acquires the operations and team behind Manitoba Hydro International's PSCAD software to further develop and commercialize the technologyCombining",
+      "url": "https://biztoc.com/x/8de677b914296d1f",
+      "urlToImage": "https://cdn.biztoc.com/8de677b914296d1f_s.webp",
+      "publishedAt": "2026-12-09T18:47:00Z",
+      "content": "Siemens acquires the operations and team behind Manitoba Hydro International's PSCAD software to further develop and commercialize the technologyCombining\r\nThis story appeared on financialpost.com, 2… [+18 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Martand Mishra",
+      "title": "Combat robotics at play",
+      "description": "Its success relies on how it can operate in the field without creating new risks",
+      "url": "https://www.business-standard.com/blueprint-defence-magazine/reports/combat-robotics-at-play-126120700335_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/07/full/1796624794-6013.jpeg",
+      "publishedAt": "2026-12-09T18:37:40Z",
+      "content": "The growing use of unmanned systems in modern warfare is prompting armed forces around the world to look at combat robotics in order to reduce human exposure to danger, and improve surveillance and s… [+292 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Times News Network",
+      "title": "Future takes centre stage at education expo",
+      "description": "SGCCI’s Global Education and Skill Expo 2026 in Surat (Dec 11–13) features 45+ stalls, career guidance, and AI, robotics and 3D printing demos.",
+      "url": "https://timesofindia.indiatimes.com/city/surat/future-takes-centre-stage-at-education-expo/articleshow/136603159.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136603158/136603158.jpg",
+      "publishedAt": "2026-12-09T18:29:13Z",
+      "content": "Follow Us On Social Media\r\nFormer Amazon employee admits to $24 million fraud using shell companies and bogus film marketing invoices; spent stolen money on gambling, living expenses and options trad… [+1772 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Geekplus RoboShuttle Hyper Named IFOY AWARD 2027 Finalist, Highlighting High Throughput in a Compact Footprint",
+      "description": "BEIJING, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Geekplus (HKEX: 2590), a global leader in intelligent robotics, today announced that RoboShuttle Hyper (RS",
+      "url": "https://biztoc.com/x/48c6a5e18437c10f",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-09T17:46:19Z",
+      "content": "BEIJING, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Geekplus (HKEX: 2590), a global leader in intelligent robotics, today announced that RoboShuttle Hyper (RS\r\nThis story appeared on financialpost.com, 2026-1… [+13 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kyt Dotson",
+      "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
+      "description": "Seattle-based robotics startup Reflection Robotics Inc. launched today, unveiling a precision manufacturing robot foundation model that can learn new workflows in a day rather than months. The company also announced it closed a $12 million seed round in July,…",
+      "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/365298-1-scaled.jpg",
+      "publishedAt": "2026-12-09T17:40:23Z",
+      "content": "Seattle-based robotics startup Reflection Robotics Inc. launched today, unveiling a precision manufacturing robot foundation model that can learn new workflows in a day rather than months.\r\nThe compa… [+4137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Huggingai.cn"
+      },
+      "author": "evil_yam",
+      "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
+      "description": "A lightweight Rust operating system for AI agents. Explore two-way Unix pipelines, job budgets and worked cases you can run from the first shell prompt.",
+      "url": "https://taiji-os.huggingai.cn/#browser",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T16:59:48Z",
+      "content": "The Rust kernel boots to a shell. Agents such as Codex and Claude Code can use the host CLI to run commands inside Taiji OS. Each local instance keeps its work files across boots.\r\nBoot Taiji OS in t… [+1068 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kernel.org"
+      },
+      "author": "Linus Torvalds",
+      "title": "Merge tag 'xsa544-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/xen/tip",
+      "description": "Browse git repositories hosted by the Linux Foundation.",
+      "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a05103f5540130b1e8f2ebb8836b04c6f28cc504",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T16:03:05Z",
+      "content": "Loading...Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.This is a measure against bots and malicious requests similar to a CAPTCHA. However, … [+480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ubergizmo"
+      },
+      "author": "Paulo Montenegro",
+      "title": "Google Ends Software Support For Pixel 6 And Pixel 6 Pro",
+      "description": "Google has officially ended software support for two of its older flagship smartphones, the Pixel 6 and Pixel 6 Pro. Originally released in 2021, both devices have reached the end of their update lifecycle, according to an update on Google’s official Pixel so…",
+      "url": "https://www.ubergizmo.com/2026/12/google-ends-support-pixel-6/",
+      "urlToImage": "https://i0.wp.com/cdnbunny.ubergizmo.com/wp-content/uploads/2022/06/google-pixel-6-pro.jpg",
+      "publishedAt": "2026-12-09T16:00:41Z",
+      "content": "Google has officially ended software support for two of its older flagship smartphones, the Pixel 6 and Pixel 6 Pro. Originally released in 2021, both devices have reached the end of their update lif… [+1803 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": null,
+      "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+      "description": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.\nT…",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "content": "On-Premises Physical Devices\r\nIf exploitation is suspected on a physical appliance, Cisco recommends contacting the Cisco Technical Assistance Center (TAC) for further support. To expedite Cisco's in… [+5386 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "AleksandarK",
+      "title": "Microsoft Admits Windows 11 Hardware Demands Are Costing Consumers More",
+      "description": "Microsoft has acknowledged that Windows 11's growing hardware demands are becoming a burden, with everyone increasingly having to raise their hardware standards just to maintain a responsive and pleasant OS experience. This can add to the cost of deploying an…",
+      "url": "https://www.techpowerup.com/355624/microsoft-admits-windows-11-hardware-demands-are-costing-consumers-more",
+      "urlToImage": "https://www.techpowerup.com/img/1w3EAiEzARNX7MOi.jpg",
+      "publishedAt": "2026-12-09T15:59:53Z",
+      "content": "www-client/vivaldi in w11 pro on both hardware installation vs my linux kernel + openrc + i3wm shows massive DRAM differences.For a pure browser experience, using chrome / firefox / vivaldi ... you m… [+1944 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products",
+      "description": "Microsoft is wrapping up 2026 with a particularly substantial Windows 11 update. Released on December 8 as part of the company's final Patch Tuesday of the year, the cumulative update KB5135566 brings several long-awaited improvements to the operating system,…",
+      "url": "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-4.jpg",
+      "publishedAt": "2026-12-09T15:16:00Z",
+      "content": "Microsoft is wrapping up 2026 with a particularly substantial Windows 11 update. Released on December 8 as part of the company's final Patch Tuesday of the year, the cumulative update KB5135566 bring… [+4007 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lwn.net"
+      },
+      "author": "daroc",
+      "title": "Security updates for Wednesday",
+      "description": "Security updates have been issued by Debian (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux), Fedora (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helpe…",
+      "url": "https://lwn.net/Articles/1112672/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T14:31:53Z",
+      "content": "Copyright © 2026, Eklektix, Inc.Comments and public postings are copyrighted by their creators.Linux is a registered trademark of Linus Torvalds"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Expression of Concern: On the solutions of fractional differential equations with modified Mittag-Leffler kernel and Dirac Delta function: Analytical results and numerical simulations",
+      "title": "Expression of Concern: On the solutions of fractional differential equations with modified Mittag-Leffler kernel and Dirac Delta function: Analytical results and numerical simulations",
+      "description": null,
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364165",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "content": "Citation: The PLOS One Editors (2026) Expression of Concern: On the solutions of fractional differential equations with modified Mittag-Leffler kernel and Dirac Delta function: Analytical results and… [+403 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "This elevator is headed for a kernel panic",
+      "description": "We all know the feeling. You're standing in an elevator. The lights flicker. An ominous grinding noise comes from somewhere. One option is to panic. Or, in the case of this Raspberry Pi, to have a kernel panic.\nWindows has its blue screen of death; Linux and …",
+      "url": "https://biztoc.com/x/90333a4863b9538c",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-09T13:45:28Z",
+      "content": "We all know the feeling. You're standing in an elevator. The lights flicker. An ominous grinding noise comes from somewhere. One option is to panic. Or, in the case of this Raspberry Pi, to have a ke… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Synthtopia.com"
+      },
+      "author": "synthhead",
+      "title": "LIVEnPERF Firmware Brings Live-Performance Features To M-VAVE FM-1 & SMK-37",
+      "description": "Developer Jimmhy Araya’s free, open-source LIVEnPERF 0.7 beta adds setlists, performance controls and MIDI integration for stage use on the M-VAVE FM-1 and SMK-37 keyboards.… Read More LIVEnPERF Firmware Brings Live-Performance Features To M-VAVE FM-1 & SMK-37",
+      "url": "https://www.synthtopia.com/content/2026/12/09/livenperf-firmware-brings-live-performance-features-to-m-vave-fm-1-smk-37/",
+      "urlToImage": "https://www.synthtopia.com/wp-content/uploads/2025/06/m-wave-SMK-37-yamaha-dx7.jpg",
+      "publishedAt": "2026-12-09T13:33:55Z",
+      "content": "Developer Jimmhy Araya let us know that they’ve released LIVEnPERF 0.7, a free, open-source firmware beta designed to turn the M-VAVE FM-1 and SMK-37 keyboards into instruments for live performance. … [+2314 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techdirt"
+      },
+      "author": "Karl Bode",
+      "title": "Elon Musk Fails To Bury His Failing Tesla/Optimum Memestock Bullshit Deep Within SpaceX",
+      "description": "To hear Elon Musk and his cultish fanboys tell it, the white supremacist fake engineer intends to pivot seamlessly from electric vehicles and rocket launches into AI and robotics/automation. A cornerstone of that effort involves Musk pretending that he’ll lau…",
+      "url": "http://www.techdirt.com/2026/12/09/elon-musk-fails-to-bury-his-failing-tesla-optimum-memestock-bullshit-deep-within-spacex/",
+      "urlToImage": "http://www.techdirt.com/wp-content/themes/techdirt/assets/images/td-rect-logo-white.png",
+      "publishedAt": "2026-12-09T13:31:15Z",
+      "content": "from the perpetual-motion-machine,-except-it's-fraud dept\r\nTo hear Elon Musk and his cultish fanboys tell it, the white supremacist fake engineer intends to pivot seamlessly from electric vehicles an… [+4710 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "johnbacus",
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "description": "Article URL: https://commonplace-technologies.github.io/kernel/testbed/\nComments URL: https://news.ycombinator.com/item?id=50822260\nPoints: 1\n# Comments: 1",
+      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T13:21:22Z",
+      "content": "Click a face, edge or corner to inspect it. Drag with the left or middle button to orbit, Shift and middle or the right button to pan, and use the wheel to zoom about the cursor; a middle double-clic… [+112 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "What's Going On With Nokia Stock Wednesday?",
+      "description": "Nokia teams with SK Telecom and NVIDIA on a RAN digital twin hitting 92% signal accuracy to cut 6G testing costs and risk.",
+      "url": "https://biztoc.com/x/49a81e2792ea2b47",
+      "urlToImage": "https://cdn.biztoc.com/49a81e2792ea2b47_s.webp",
+      "publishedAt": "2026-12-09T13:16:23Z",
+      "content": "Nokia teams with SK Telecom and NVIDIA on a RAN digital twin hitting 92% signal accuracy to cut 6G testing costs and risk.\r\nThis story appeared on benzinga.com, 2026-12-09 12:48:06."
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Eurobites: Nokia tests digital-twin tech with SK Telecom, Nvidia - Light Reading",
+      "description": "Eurobites: Nokia tests digital-twin tech with SK Telecom, Nvidia  Light Reading",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWI4dHlkZmNlVE9vdjlKVmVaLWhoQnc5N1NxdG0yMnk3SDVyYWNMeXp0LWE0TzJmNzFSdnlsV0hybHFVVHRLMV9UTE5wc2tzdkpUNFp6YW5JT2FmWU9LVHBPRTY1QkpkMUJZNjhhNGJ3Z29ETWxQWmthaV9jUERkTG9ERXVFZmhWS2tmanJYbHRmZTVzdzkySXZEVGpIS0xtRkVzbFRTVVNnQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBMEAgaUJulzEj63C6fPlXCo_vgRAZOgSjDuBh7ERvMC0AHKSeRkQCvc3fqM5ZvSBvSW-UHF8e-6fV0ciTJnWY9UW9Mcjv2",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T13:15:57Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "Samsung updates Galaxy A54, A34 with December 2026 security patch",
+      "description": "The Galaxy A54 and the Galaxy A34 units across the globe are getting new software updates. These updates bring the November 2026 security patch, which addresses 179 vulnerabilities present in the previous firmware, making the two phones more secure than befor…",
+      "url": "https://www.sammobile.com/news/samsung-updates-galaxy-a54-a34-with-december-2026-security-patch/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2023/03/Galaxy-A54-5G-review-19.jpg",
+      "publishedAt": "2026-12-09T13:14:28Z",
+      "content": "The Galaxy A54 and the Galaxy A34 units across the globe are getting new software updates. These updates bring the November 2026 security patch, which addresses 179 vulnerabilities present in the pre… [+937 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "thfeed",
+      "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals",
+      "description": "Ex-Microsoft developer Dave Plummer explains that games like Solitaire, Hearts Pinball and Minesweeper were secretly used to train users and showcase new features.\n                                                                                               …",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187014204",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T12:53:00Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Terminal1, the operating system built for public companies, announced today that Leviathan Metals Corp (OTC: LVXFF) has joined the Terminal1 platform",
+      "description": "VANCOUVER, British Columbia, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Leviathan",
+      "url": "https://biztoc.com/x/43ab6b56e7be80da",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-09T12:45:30Z",
+      "content": "VANCOUVER, British Columbia, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Terminal1, the operating system built for public companies, announced today that Leviathan\r\nThis story appeared on financialpost.com, 20… [+17 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tom's Hardware UK"
+      },
+      "author": "Ben Stockton",
+      "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals",
+      "description": "Ex-Microsoft developer Dave Plummer explains that games like Solitaire, Hearts Pinball and Minesweeper were secretly used to train users and showcase new features.",
+      "url": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/bg2F6vRzMtJBz3B2qwLnVX-1920-80.png",
+      "publishedAt": "2026-12-09T12:45:15Z",
+      "content": "If youve ever played Minesweeper on a Windows PC and wondered what the point of it was, theres now an answer. Ex-Windows developer Dave W Plummer, famously responsible for the development of the Task… [+3136 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Richard Speed",
+      "title": "This elevator is headed for a kernel panic",
+      "description": "Who needs adverts when there's a boot problem to diagnose?",
+      "url": "https://www.theregister.com/offbeat/2026/12/09/this-elevator-is-headed-for-a-kernel-panic/5315064",
+      "urlToImage": "https://image.theregister.com/?imageId=5315068&width=1200",
+      "publishedAt": "2026-12-09T12:33:00Z",
+      "content": "We all know the feeling. You're standing in an elevator. The lights flicker. An ominous grinding noise comes from somewhere. One option is to panic. Or, in the case of this Raspberry Pi, to have a ke… [+1682 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TelecomTV"
+      },
+      "author": "TelecomTV Staff",
+      "title": "What’s up with… Samsung, SK Telecom, Nokia & Nvidia",
+      "description": "Samsung advances its AI-RAN plans, buys Modexus SK Telecom deploys ‘sovereign’ AI serversNokia, Nvidia demo digital twin with SK Telecom",
+      "url": "https://www.telecomtv.com/content/the-future-of-ran/what-s-up-with-samsung-sk-telecom-nokia-nvidia-56842/",
+      "urlToImage": "https://assets.telecomtv.com/assets/telecomtv/samsung-networks-mwc26-source-ours-22134.jpeg?w=1280",
+      "publishedAt": "2026-12-09T12:29:45Z",
+      "content": "In today’s industry news roundup: Samsung is making headway with its AI-RAN trials in South Korea and confirms it is acquiring datacentre cooling specialist Modexus Solutions for $14.5bn; SK Telecom … [+11094 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
+      "description": "Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now open to manufacturers of Linux-based appliances, helping raise…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-12-09T12:26:26Z",
+      "content": "Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now op… [+3423 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Agile Drone Production Combines Print Farms, Robotics, and Hybrid Tooling - Tech Briefs",
+      "description": "Agile Drone Production Combines Print Farms, Robotics, and Hybrid Tooling  Tech Briefs",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiygFBVV95cUxNWEZmNE1DUmRxUjVnMFhTOXJKSjlBcjAwcTFrOEdndFczcE9XdXBkeFZZTEhqdzc0QWRmZGprVWJjdDVTRVRRb3psZTZzSnpaOU5DVTVEMVpaeVRSUmExR2Rra1BlS3VvMHpqMVdsbVdVRDJFRXNmbWw1c2RPRTc1eU51LS1QRExQUHhYTUh4YWxUUHVFSlhXckgyTkU0WF9JOFVkelFicXB6cGZQajRQWjluVWRiYkxIWnYwdFdaWHl6cDBTRnlYVzd3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jClerMBKN5lsEVyAv5QxBcvd8FV6Z6bQ1sczedZH4DmhBP52HNgq5S18pA9URlJPZMQWGBuaa5cETxuMzE6AtZ8tZv7CTED",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T12:19:08Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach.\nThe team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how t…",
+      "url": "https://biztoc.com/x/36845b902f795875",
+      "urlToImage": "https://cdn.biztoc.com/36845b902f795875_s.webp",
+      "publishedAt": "2026-12-09T12:14:34Z",
+      "content": "Its been a season of hype for physical AI, but Reflection Robotics took a quieter approach.The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to trai… [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": "Marc Stöckel",
+      "title": "Sicherheitsupdates für Router: OpenWrt schränkt Security-Support ein",
+      "description": "Bei Routern mit OpenWrt bleibt nur noch wenig Zeit für den Wechsel auf neue Releases. Der Support für ältere Versionen soll künftig immer sofort enden. (OpenWRT, Firmware)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fsicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html&referer=https%3A%2F%2Ft.co%2F675e59b76e",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T12:08:02Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Tim Fernholz",
+      "title": "Reflection Robotics' new model aims to one-shot electronics manufacturing | TechCrunch",
+      "description": "It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
+      "publishedAt": "2026-12-09T12:02:13Z",
+      "content": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach.\r\nThe team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to t… [+4176 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "description": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n<ul>\n<li>CVE-2026-23871\r\n Meta Platforms WhatsApp Improper Input Validation Vulnerability</li>\n<li>CVE-2026-52910\r\n Linux Ke…",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "content": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\r\n<ul><li>CVE-2026-23871\r\n Meta Platforms WhatsApp Improper Input… [+1988 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "gvx",
+      "description": "Runs unmodified Linux containers and ELF64 binaries in one unprivileged process on macOS, Windows, Linux, and Android using a memory-safe Go kernel derived from gVisor.",
+      "url": "https://kitploit.com/en/tools/github/gfire-sigs/gvx",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/64214/2a5b49c9a46aefeccccf1414a50dc7e2501cde0005be4331f3a6f0edb39d5729-social-v1.webp",
+      "publishedAt": "2026-12-09T11:39:58Z",
+      "content": "Run unmodified Linux containers and ELF64 binaries inside one unprivileged process on macOS, Windows, Linux, and Android.\r\ngvx executes guest code directly on the host CPU while a memory-safe Go kern… [+6155 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Elon Musk has a new slogan for his vision of an abundant future",
+      "description": "Elon Musk says superintelligence and robotics could bring about \"universal epic income.\"\nKevin Dietsch/Getty Images\nElon Musk has a new slogan for his AI-driven future: \"universal epic income.\"\nHe says Grok and Optimus could help people live better than today…",
+      "url": "https://biztoc.com/x/aadbbf1e40cb7c02",
+      "urlToImage": "https://biztoc.com/cdn/996/og.png",
+      "publishedAt": "2026-12-09T11:29:22Z",
+      "content": "Elon Musk says superintelligence and robotics could bring about \"universal epic income.\"Kevin Dietsch/Getty ImagesElon Musk has a new slogan for his AI-driven future: \"universal epic income.\"He says … [+144 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "New update for Galaxy S25 brings December 2026 security patch",
+      "description": "Yesterday, Samsung detailed the December 2026 security patch for Galaxy smartphones, tablets, and smartwatches. Now, the brand has released it for the Galaxy S25, Galaxy S25+, and Galaxy S25 Ultra. The latest security patch addresses 49 vulnerabilities presen…",
+      "url": "https://www.sammobile.com/news/new-update-for-galaxy-s25-brings-december-2026-security-patch/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2025/04/Galaxy-S25-Ultra-review-design-3.jpg",
+      "publishedAt": "2026-12-09T11:29:14Z",
+      "content": "Yesterday, Samsung detailed the December 2026 security patch for Galaxy smartphones, tablets, and smartwatches. Now, the brand has released it for the Galaxy S25, Galaxy S25+, and Galaxy S25 Ultra.\n\n… [+869 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Amazon Robotics' chief technologist has a personal reason for wanting robots to move beyond warehouses: His 85-year-old father needs help getting into bed, and he wants technology that can assist him at home",
+      "description": "Tye Brady of Amazon Robotics envisions robots that can assist elderly individuals with mobility issues at home. Jonathan Hurst from Agility Robotics mentioned that effective assistance will require a significant amount of time and testing. While robots are cu…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-robotics-chief-technologist-has-a-personal-reason-for-wanting-robots-to-move-beyond-warehouses-his-85-year-old-father-needs-help-getting-into-bed-and-he-wants-technology-that-can-assist-him-at-home/articleshow/136590207.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136590303/136590303.jpg",
+      "publishedAt": "2026-12-09T11:12:56Z",
+      "content": "Amazon Robotics’ chief technologist Tye Brady wants a robot for his father. “My father is 85 years old. If he falls, he needs help getting up,” he said at a Fortune Brainstorm AI roundtable in San Fr… [+3541 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "Linux Reaches For the Stars With a New Operating System For Spacecraft",
+      "description": "BrianFagioli writes: The Linux Foundation has announced the launch of the Space Grade Linux Foundation, an initiative to develop and maintain an open source, Yocto-based reference distribution for spacecraft and satellites. The project originated at a NASA Go…",
+      "url": "https://linux.slashdot.org/story/26/12/09/0715229/linux-reaches-for-the-stars-with-a-new-operating-system-for-spacecraft",
+      "urlToImage": "https://a.fsdn.com/sd/topics/opensource_64.png",
+      "publishedAt": "2026-12-09T11:00:00Z",
+      "content": "The answer to the question of Life, the Universe, and Everything is...\r\nFour day work week,\r\nTwo ply toilet paper!"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Antaranews.com"
+      },
+      "author": "PR Wire",
+      "title": "Pudu Robotics Accelerates APAC and Middle East Expansion with 300% Growth and Strengthened Strategic Partnerships",
+      "description": "Pudu Robotics, a global leader in commercial robotics, brought together more than 50 distributors and customers from across Asia-Pacific (APAC) and the Middle ...",
+      "url": "https://en.antaranews.com/news/448791/pudu-robotics-accelerates-apac-and-middle-east-expansion-with-300-growth-and-strengthened-strategic-partnerships",
+      "urlToImage": "https://cdn.antaranews.com/cache/1200x800/2026/12/09/pudu-apac.jpg",
+      "publishedAt": "2026-12-09T10:24:31Z",
+      "content": "Shenzhen, China (ANTARA/PRNewswire)- Pudu Robotics, a global leader in commercial robotics, brought together more than 50 distributors and customers from across Asia-Pacific (APAC) and the Middle Eas… [+5087 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation",
+      "description": "Shift, Microagi's data-collection arm, pays operators to record themselves performing everyday tasks with head-mounted cameras, capturing footage that is used to train robots.\nshift\nThe Munich-based startup collects data from factory workers to train robots f…",
+      "url": "https://biztoc.com/x/4c93dd308c28c829",
+      "urlToImage": "https://cdn.biztoc.com/4c93dd308c28c829_s.webp",
+      "publishedAt": "2026-12-09T10:14:19Z",
+      "content": "Shift, Microagi's data-collection arm, pays operators to record themselves performing everyday tasks with head-mounted cameras, capturing footage that is used to train robots.shiftThe Munich-based st… [+148 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Rya Jetha",
+      "title": "Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation",
+      "description": "The Munich robotics startup is in talks to raise more than $100 million at a $1.1 billion valuation.",
+      "url": "https://www.businessinsider.com/microagi-robotics-funding-talks-billion-valuation",
+      "urlToImage": "https://i.insider.com/6b18770de826e23b6a9b70cc?width=1156&format=jpeg",
+      "publishedAt": "2026-12-09T10:00:02Z",
+      "content": "Shift, Microagi's data-collection arm, pays operators to record themselves performing everyday tasks with head-mounted cameras, capturing footage that is used to train robots.shift\r\n<ul><li>The Munic… [+3607 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Eugene Kim",
+      "title": "The new jobs created by Amazon's robot boom: Way more pay, way harder to get",
+      "description": "Amazon workers are trading repetitive warehouse tasks for better-paid robotics jobs. But can automation create enough new careers?",
+      "url": "https://www.businessinsider.com/amazon-warehouse-robots-new-jobs-worker-training-2026-11",
+      "urlToImage": "https://i.insider.com/6b0ef01573f126f9eccbc276?width=1200&format=jpeg",
+      "publishedAt": "2026-12-09T10:00:01Z",
+      "content": "Until a few years ago, Clint Daguplo spent his shifts at an Amazon warehouse opening boxes, placing items into storage bins, and pushing loaded carts through the aisles. Then he'd do it all over agai… [+6640 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "从硅谷少年到情感陪伴机器人创业者，他想让机器主动理解人｜36氪首发",
+      "description": "李林天照片\n 李林天，XDream Robotics创始人。连续创业者，17岁时开发的“燃林加速器”软件被甲骨文以400万美元收购。创立“飓风出行”，获保时捷创投、蔚来资本近千万美元投资。2025年创立炽梦科技，聚焦消费级陪伴机器人。\n 初中时，李林天在黑网吧做打字员，1000个字五分钱。\n 他来自河南新乡，父母离异后在姥姥家长大。小时候个子小，常被同学欺负，和同龄人的生活也不太一样。后来，他迷上网络游戏，在游戏里认识了形形色色的人，也遇到过一些愿意照顾他的朋友。\n 很多年后，李林天有了外界熟悉的身份：天才少年、…",
+      "url": "https://36kr.com/p/4104795641234948?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T09:39:14Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Lily Hess",
+      "title": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
+      "description": "AMD announced that it has acquired Robotec.ai, a Poland-based robotics simulation firm, as the chipmaker seeks to rival Nvidia's hold on the robotics software and hardware stack. The deal shows how competition is expanding beyond silicon toward system-level c…",
+      "url": "https://www.digitimes.com/news/a20261209VL238/amd-nvidia-hardware-software-testing.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261209VL238_files/2_b.jpg",
+      "publishedAt": "2026-12-09T09:02:33Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "DIYphotography"
+      },
+      "author": "Alberto Lima",
+      "title": "Godox A2 Smartphone Xenon Flash and Camera App Get a Major Update",
+      "description": "If you shoot with a Godox A2 Xenon smartphone flash, the V1.3.0 update for the Godox Camera app, paired with the latest A2 firmware, brings a big wave of practical upgrades that make mobile flash photography faster, more flexible, and much easier to finish fr…",
+      "url": "https://www.diyphotography.net/godox-a2-smartphone-xenon-flash-update/",
+      "urlToImage": "https://www.diyphotography.net/wp-content/uploads/2026/12/Godox-A2-Orange-Product-Image.jpg",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "content": "If you shoot with a Godox A2 Xenon smartphone flash, the V1.3.0 update for the Godox Camera app, paired with the latest A2 firmware, brings a big wave of practical upgrades that make mobile flash pho… [+4589 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "OMEGA",
+      "title": "Surviving Mars Relaunched Machine Utopia-RUNE",
+      "description": "Release Description:Build a new Martian colony where machines do the heavy lifting!Always dreamed of colonizing Mars without colonists? Or could your colonists simply use a helping hand? You can now staff workplaces with robots and grow your colony with fewer…",
+      "url": "https://post.rlsbb.cc/surviving-mars-relaunched-machine-utopia-rune/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T08:47:30Z",
+      "content": "Release Description:Build a new Martian colony where machines do the heavy lifting!\r\nAlways dreamed of colonizing Mars without colonists? Or could your colonists simply use a helping hand? You can no… [+3372 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Rapidus developing digital twin for Chitose semiconductor plant",
+      "description": "Artificial intelligence will be used so that improvements and innovations can be tested in the virtual replica of the chip factory.",
+      "url": "https://biztoc.com/x/c23683d4019b41d9",
+      "urlToImage": "https://cdn.biztoc.com/c23683d4019b41d9_s.webp",
+      "publishedAt": "2026-12-09T08:28:49Z",
+      "content": "Artificial intelligence will be used so that improvements and innovations can be tested in the virtual replica of the chip factory.\r\nThis story appeared on japantimes.co.jp, 2026-12-09 08:15:00."
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Farms, gins, agronomists could all benefit from digital twin tech - Farm Progress",
+      "description": "Farms, gins, agronomists could all benefit from digital twin tech  Farm Progress",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimAFBVV95cUxPQmxwSmZBU3M4bkI0d2JzTUdLRzJCMkViUXZZZ2I1eGVCb1dFSW1IQ19aQUNrQWE2NXJGemE4NDJhWW1EYVF6X0d0N0F3N0p1WDRxT1lVV1ZXbnhzZ29aeVFJVzlKcDhUcHZEQ3dXOEs2ZnlXb1NQSEF1Z21rV2ZULVltSlBCZ0dKdU5Nd0pGZFBwbmRMLTZRdg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAteSUevuP54JaAKOiwZVV_6P4KzehBH91BYBxN-mIeTX1vaBznn62uxu2mpcUfo-Xs_FGKiqR_TYmTzSIdzaucEMmSqzoU",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T07:42:21Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Digital twin technology can help farmers evaluate troubled crops - Farm Progress",
+      "description": "Digital twin technology can help farmers evaluate troubled crops  Farm Progress",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVdQZzNROGNxSlV5T3U0SDBaOWI2Si03cFRtT1dLS3BUb3VwQ2pQOThYUzBnZFVxWGxRU0NfV1JodUxzX3lpeDhYX1FrV3hPaC1fR2x0a25YUTRUSXgyRk01X0FKN0FieXdzT2lOWVJZQlh6dUpYQmd2N2RfWmhuWUxTbGxKelNRdFBUZ0dwN0pkNG41VnA4?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDRg7McklllcdrrQYaTNC02Iwk7Y0vi-jWcC5C8RYs3XCdWITynwrtrNXFCgmNZavD-TA1hohSmXH2xyim4WGB5cj_zseh7",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T07:42:21Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "As several tech leaders warn of AI models becoming dangerous, Elon Musk agrees AI is is rapidly surpassing human capabilities; but sees positives; says: Can help solve ...",
+      "description": "Elon Musk envisions a future where artificial intelligence and robotics play a central role in society, predicting the emergence of billions of ultra-smart robots over the next decade or so. He believes that advanced AI can be a solution to the economic chall…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-several-tech-leaders-warn-of-ai-models-becoming-dangerous-elon-musk-agrees-ai-is-is-rapidly-surpassing-human-capabilities-but-sees-positives-says-can-help-solve-/articleshow/136584378.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136584446/136584446.jpg",
+      "publishedAt": "2026-12-09T07:36:07Z",
+      "content": "As concerns grow among technology leaders about increasingly powerful artificial intelligence systems and the risks they may pose, Tesla and SpaceX CEO Elon Musk has said the world is already enterin… [+3943 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Abid Iqbal Shaik",
+      "title": "Samsung updates Galaxy F70 with One UI 9.0 (Android 17)",
+      "description": "Samsung has released One UI 9.0 (Android 17) for the Galaxy F70, which brings a handful of new features. At the moment, the brand is rolling out the update in India. The update is 2,262.40MB in size carries firmware version E176EXXU1BZK6 (via Kailash). It als…",
+      "url": "https://www.sammobile.com/news/samsung-updates-galaxy-f70-with-one-ui-9-0-android-17/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/05/Galaxy-S26-Ultra-One-UI-9.jpg",
+      "publishedAt": "2026-12-09T06:36:16Z",
+      "content": "Samsung has released One UI 9.0 (Android 17) for the Galaxy F70, which brings a handful of new features. At the moment, the brand is rolling out the update in India.\n\n\n\nThe update is 2,262.40MB in si… [+817 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Jenny List",
+      "title": "A Proper ESP32 OS From Scratch",
+      "description": "As microcontrollers become more powerful it’s inevitable that projects will move from simple firmware into fully-fledged operating systems. We’ve featured a few in our time, and here’s another one. [JorgeGBeltre]’s …read more",
+      "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/esp-os-featured.jpg",
+      "publishedAt": "2026-12-09T06:00:21Z",
+      "content": "As microcontrollers become more powerful it’s inevitable that projects will move from simple firmware into fully-fledged operating systems. We’ve featured a few in our time, and here’s another one. [… [+730 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kindlemodding.org"
+      },
+      "author": "mjturner",
+      "title": "Jailbreaking Your Kindle | Kindle Modding Wiki",
+      "description": "Jailbreaking Your Kindle\nLooking to jailbreak your Kindle? You’re in the right place to get started!\nHere are some important things to note before you begin. This information applies to all modern jailbreaks (legacy ones, in how they function, slightly differ…",
+      "url": "https://kindlemodding.org/jailbreaking/index.html",
+      "urlToImage": "https://kindlemodding.org/logo.png",
+      "publishedAt": "2026-12-09T05:47:02Z",
+      "content": "Looking to jailbreak your Kindle? You’re in the right place to get started!\r\nHere are some important things to note before you begin. This information applies to all modern jailbreaks (legacy ones, i… [+4344 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "They Decapped a 1993 Roland JD-990 to Build Jade, a Free Synth Plugin That Runs the Real Firmware",
+      "description": "After cracking open an undocumented Hitachi microcontroller and probing custom Fujitsu and Toshiba silicon, independent developers built a cross-platform DAW instrument that runs Roland's actual firmware if you supply your own ROMs.",
+      "url": "https://lockergnome.com/jade-roland-jd-990-decapped-synth-emulator/",
+      "urlToImage": "https://lockergnome.com/_astro/jade-roland-jd-990-decapped-synth-emulator.Cv1dnGZT_Z1pqDCJ.jpg",
+      "publishedAt": "2026-12-09T05:44:31Z",
+      "content": "TL;DR\r\nJade is a free, GPLv3-licensed software instrument (paired with the JadeFX audio effect) that emulates Rolands 1993 JD-990 Super JD rackmount synthesizer by executing its real firmware and DSP… [+6089 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Undervalued On Its AI And Automation Push?",
+      "description": "Why recent conferences put Flex stock back in focus\nFlex (FLEX) is back on investor radar after a run of high profile conference appearances and fresh commentary around its push into software, robotics, artificial intelligence and factory automation.\nThis bur…",
+      "url": "https://biztoc.com/x/96c350870f260f15",
+      "urlToImage": "https://cdn.biztoc.com/96c350870f260f15_s.webp",
+      "publishedAt": "2026-12-09T05:29:31Z",
+      "content": "Why recent conferences put Flex stock back in focusFlex (FLEX) is back on investor radar after a run of high profile conference appearances and fresh commentary around its push into software, robotic… [+145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nofilmschool.com"
+      },
+      "author": "Sponsored Content",
+      "title": "No Film School's Best Winter Holiday Deals of 2026",
+      "description": "The winter holidays are upon us, which means all the good filmmaking boys and girls out there are hanging tight between gigs and using their free time to stock up on filmmaking and videography gear and deals. As we've done in the past, we've combed through al…",
+      "url": "https://nofilmschool.com/winter-holiday-deals-2026",
+      "urlToImage": "https://nofilmschool.com/media-library/image.png?id=62299828&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "publishedAt": "2026-12-09T05:01:01Z",
+      "content": "The winter holidays are upon us, which means all the good filmmaking boys and girls out there are hanging tight between gigs and using their free time to stock up on filmmaking and videography gear a… [+4265 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Charlene Chen",
+      "title": "DeepSeek reportedly takes small stake in months-old robotics startup, widening its embodied AI bets",
+      "description": "DeepSeek has reportedly taken a stake in a Shanghai robotics startup registered only in August, its latest move in a string of embodied AI deals since the summer. The new stake is small, but STAR Market Daily said the deals mean DeepSeek has now backed both r…",
+      "url": "https://www.digitimes.com/news/a20261209VL219/deepseek-startup-shanghai-robot.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261209VL219_files/2_2b.jpg",
+      "publishedAt": "2026-12-09T04:45:00Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Rapidus Unveils Digital Twin Integration Platform",
+      "description": "SEMICON Japan, Booth W3564 -- Rapidus Corporation today announced Rapidus Digital Reinvention Engine for Autonomous Manufacturing (DREAM), an integrated platform combining manufacturing simulation technology with a digital twin framework for Rapidus' Innovati…",
+      "url": "https://biztoc.com/x/08900642bce877f9",
+      "urlToImage": "https://cdn.biztoc.com/08900642bce877f9_s.webp",
+      "publishedAt": "2026-12-09T04:43:35Z",
+      "content": "SEMICON Japan, Booth W3564 -- Rapidus Corporation today announced Rapidus Digital Reinvention Engine for Autonomous Manufacturing (DREAM), an integrated platform combining manufacturing simulation te… [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "机构：2026年第三季度全球人形机器人出货量超1.6万台",
+      "description": "36氪获悉，Counterpoint Research人形机器人研究显示，2026年第三季度，全球人形机器人出货量超过1.6万台，前三季度累计出货量突破3.8万台。智元机器人（AGIBOT）以28.8%的出货量份额位居季度首位，其后依次为宇树科技（Unitree, 26.1%）、优必选（UBTECH, 19.8%）、加速进化（Booster Robotics, 5.3%）和银河通用（Galbot, 5.0%）。全球出货量前五的厂商合计占第三季度出货量的85%，与2026年上半年的86%大致持平。",
+      "url": "https://36kr.com/newsflashes/4104453686363650?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T04:36:59Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BrianFagioli",
+      "title": "Linux reaches for the stars with a new operating system for spacecraft",
+      "description": "The Linux Foundation has announced the launch of the Space Grade Linux Foundation, an initiative to develop and maintain an open source, Yocto-based reference distribution for spacecraft and satellites. The project originated at a NASA Goddard Space Flight Ce…",
+      "url": "https://slashdot.org/submission/17352864/linux-reaches-for-the-stars-with-a-new-operating-system-for-spacecraft",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T02:59:17Z",
+      "content": "The Linux Foundation has announced the launch of the Space Grade Linux Foundation, an initiative to develop and maintain an open source, Yocto-based reference distribution for spacecraft and satellit… [+601 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "字节组织巨震，一切都指向“在AI上必须要赢”",
+      "description": "文｜张雨忻 邓咏仪\n 编辑｜张雨忻\n 昨晚，字节完成了近几年来最大的一次组织架构调整，具体为： \n 设置「产品战略」部门，统筹信息平台的产品工作，由支颖负责，向梁汝波汇报。\n 其中，抖音产品团队和TikTok产品团队，分别向张利东和周受资汇报，虚线汇报支颖。张超负责番茄、短剧和头条业务，向支颖汇报。剪映CapCut团队转向支颖汇报。张楠转为管理顾问，参与公司管理与文化相关工作。\n 韩尚佑转为负责AI新业务孵化，向周畅汇报。\n 谭待负责创造力服务平台，实线汇报给梁汝波，虚线汇报给张利东和周受资。\n 梁汝波兼任See…",
+      "url": "https://36kr.com/p/4104383594759937?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T02:36:07Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daringfireball.net"
+      },
+      "author": "John Gruber",
+      "title": "Britches Resizing",
+      "description": "So it’s a dire company-threatening crisis that Apple is “layering AI technology and Siri assistant capabilities within its existing app-based operating system and interface”, because OpenAI, Google, Meta, and Anthropic are ... *checks notes* ... layering AI t…",
+      "url": "https://daringfireball.net/2026/12/britches_resizing",
+      "urlToImage": "https://daringfireball.net/graphics/df-wide-card.png",
+      "publishedAt": "2026-12-09T02:31:09Z",
+      "content": "Mark Gurman, in his Power On column at Bloomberg this weekend, calls on Apple to completely replace iOS with some sort of AI OS (gift link):\n\n\n Apple had a successful operating system franchise in Ma… [+4697 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": "Dr Johannes B. Ullrich",
+      "title": "Microsoft Patch Tuesday; IIS2Bleed HTTP.sys Memory Leak; Linux TCP Port Hijack (Dec 09th, 2026)",
+      "description": "Johannes reviews Microsoft's December 2026 Patch Tuesday with 1,329 fixes, the IIS2Bleed (CVE-2026-145705) memory leak in Windows HTTP.sys that can expose web.config on IIS, and a patched Linux kernel bug (CVE-2026-143532) that lets any local user hijack anot…",
+      "url": "https://isc.sans.edu/podcastdetail/10210",
+      "urlToImage": "https://isc.sans.edu/images/podcast1400.jpg",
+      "publishedAt": "2026-12-09T02:00:02Z",
+      "content": "Johannes reviews Microsoft's December 2026 Patch Tuesday with 1,329 fixes, the IIS2Bleed (CVE-2026-145705) memory leak in Windows HTTP.sys that can expose web.config on IIS, and a patched Linux kerne… [+2165 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
+      "description": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027 and Tesla, Inc. (NASDAQ:TSLA) ranked 7th on this list.\nLeopold Aschenbrenner, founder of artificial intelligence-focused investment firm Situa…",
+      "url": "https://biztoc.com/x/dccc1c429e1998b8",
+      "urlToImage": "https://cdn.biztoc.com/dccc1c429e1998b8_s.webp",
+      "publishedAt": "2026-12-09T01:43:28Z",
+      "content": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027 and Tesla, Inc. (NASDAQ:TSLA) ranked 7th on this list.Leopold Aschenbrenner, found… [+151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Why Deere & Company (DE) is Among the Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+      "description": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027 and Deere & Company (NYSE:DE) ranked 10th on this list.\nLeopold Aschenbrenner, founder of artificial intelligence-focused investment firm Situ…",
+      "url": "https://biztoc.com/x/1408fdce93da6884",
+      "urlToImage": "https://cdn.biztoc.com/1408fdce93da6884_s.webp",
+      "publishedAt": "2026-12-09T01:28:47Z",
+      "content": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027 and Deere &amp; Company (NYSE:DE) ranked 10th on this list.Leopold Aschenbrenner, … [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "Need for Speed III: Hot Pursuit Recompiled to Run Natively on PC, PS3, and PS Vita",
+      "description": "We recently covered a recompilation of the original Need for Speed for PC, and now a separate project has brought Need for Speed III: Hot Pursuit to modern Windows. The PC version of Need for Speed III: Hot Pursuit already exists, and it was released back in …",
+      "url": "https://www.techpowerup.com/355609/need-for-speed-iii-hot-pursuit-recompiled-to-run-natively-on-pc-ps3-and-ps-vita",
+      "urlToImage": "https://www.techpowerup.com/img/HLBIIk1R1erh1EKP.jpg",
+      "publishedAt": "2026-12-09T01:01:35Z",
+      "content": "We recently covered a recompilation of the original Need for Speed for PC, and now a separate project has brought Need for Speed III: Hot Pursuit to modern Windows. The PC version of Need for Speed I… [+1349 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thepilotnews.com"
+      },
+      "author": "Emergent",
+      "title": "Emergent Launches AI Video Agent and Social Media Manager, Giving SMBs an AI Marketing Team to Build and Grow Autonomous Businesses",
+      "description": "Emergent, the AI operating system for small businesses, today announced the launch of Video Agent, an AI-powered solution that transforms simple ideas into...",
+      "url": "http://business.thepilotnews.com/thepilotnews/article/bizwire-2026-12-8-emergent-launches-ai-video-agent-and-social-media-manager-giving-smbs-an-ai-marketing-team-to-build-and-grow-autonomous-businesses",
+      "urlToImage": "https://mms.businesswire.com/media/20261207768035/en/2992903/5/wordmark_black_%281%29.jpg",
+      "publishedAt": "2026-12-09T00:44:41Z",
+      "content": "Emergent, the AI operating system for small businesses, today announced the launch of Video Agent, an AI-powered solution that transforms simple ideas into high-quality, production-ready video advert… [+5662 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Patentlyo.com"
+      },
+      "author": "Robin",
+      "title": "Electrical Engineering & Computer Science Patent Prosecution / Patent Agent or Associate – Law Firm – Multiple Locations (Atlanta, Denver, San Francisco, Seattle, St. Louis, Washington DC, Houston, Kansas City, Phoenix)",
+      "description": "Polsinelli is seeking a patent agent or associate to join our Electrical Engineering and Computer Science Patent Prosecution practice group. This position is open to our Atlanta, Denver, San Francisco, Seattle, St. Louis, Washington DC, Houston, Kansas City, …",
+      "url": "https://patentlyo.com/jobs/2026/12/electrical-engineering-computer-science-patent-prosecution-patent-agent-or-associate-multiple-locations-atlanta-denver-san-francisco-seattle-st-louis-washington-dc-houston-kansas-city.html",
+      "urlToImage": "https://patentlyo.com/media/2017/11/Polsinelli.jpg",
+      "publishedAt": "2026-12-09T00:18:21Z",
+      "content": "Polsinelli is seeking a patent agent or associate to join our Electrical Engineering and Computer Science Patent Prosecution practice group. This position is open to our Atlanta, Denver, San Francisc… [+1813 chars]"
+    }
+  ]
+}

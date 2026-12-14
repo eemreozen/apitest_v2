@@ -1,0 +1,22 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 1,
+    "total": 1
+  },
+  "data": [
+    {
+      "author": null,
+      "title": "Hisense Strengthens Leadership in Laser Projection with Broad Industry Recognition | Corporate - EQS News",
+      "description": "Hisense Strengthens Leadership in Laser Projection with Broad Industry Recognition | Corporate&nbsp;&nbsp;EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTXp5b09IbzhIc0F5aGxjQlVITDRPUFptRTB5cEJVY0M5VVNlN28yMEp6WGpuMk1FWHpwS3c5WE04S3AtQ2FwMzdnM0pUSWVhOTA1WE1kdFZETVpSa25PTkdxR3VZX1FZc0lvOGFtc1lfUHhHbzZYa1JXVzdZa1QyWU11WklRLS14NHU5NTdSckdhYnZQZEQwOEFhdlM4NDlvQmlmcVZzbUVDOTFCZC1zWUx5R1EtYlJMR2Z0WkJOT0t1OGVtZzMyODQxamlaOEYzZmRrdnd0eXBMLVRjcDlIUVgxdFZUdE1mQzU1UHg0SG9VbHF0?oc=5",
+      "source": "Google News Technology IN",
+      "image": null,
+      "category": "technology",
+      "language": "en",
+      "country": "in",
+      "published_at": "2026-12-10T09:10:17+00:00"
+    }
+  ]
+}

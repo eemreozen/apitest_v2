@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 22,
+  "articles": [
+    {
+      "id": "b9651165daa5c628221e8e515c3a8335",
+      "title": "North Korea shows off AI chatbot that tells users not to ask political questions",
+      "description": "North Korea has displayed a chatbot called Fountain of Wisdom, promoted as an “our style” generative AI project, according to 38 North reporting cited by",
+      "content": "North Korea has displayed a chatbot called Fountain of Wisdom, promoted as an “our style” generative AI project, according to 38 North reporting cited by Tom’s Hardware. Its on-screen warning permits only science and technology questions and explicit... [1817 chars]",
+      "url": "https://www.europesays.com/3409923/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/11/1795992488.webp",
+      "publishedAt": "2026-11-29T22:48:06Z",
+      "lang": "en",
+      "source": {
+        "id": "ed23d65928efaec6669dd2212a773d9f",
+        "name": "EUROPE SAYS",
+        "url": "https://www.europesays.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "86a426bf6e1ede4c1fd2b490778fb97a",
+      "title": "A local LLM writes my commit messages, renames my screenshots, and summarizes my RSS feeds, and none of it needs a big model",
+      "description": "I gave tiny local models my boring chores, and they haven't complained once",
+      "content": "I've tried using local LLMs for all sorts of things, from coding and troubleshooting to managing my smart home. However, smaller models struggle with most of those tasks, and getting them to produce desired results requires more effort than doing the... [5372 chars]",
+      "url": "https://www.xda-developers.com/local-llm-writes-commit-messages-renames-screenshots-summarizes-rss-feeds/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/local-llm-hero.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-29T22:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ed569118bec0f56f0964e6cc9a13c7c6",
+      "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "description": "The question teams should be asking is changing. \"Which model is best?\" matters less than \"which model needs to see this step?\"",
+      "content": "Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of t... [5407 chars]",
+      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+      "image": "https://images.ctfassets.net/jdtwqhzvc2n1/4ARHyP57uUFIFwxvoDPhHj/f564b1880f6785c4c5c2c945f7f6a8e5/u7277289442_AI_agents_sit_in_different_offices_in_a_large_off_5dfba9eb-b350-473c-9471-4f4522accbf1_2.png?w=800&q=75",
+      "publishedAt": "2026-11-29T22:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b669a363e34e1a8211e6f2cd9c5420a4",
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "99570e39b060c3f138eb93ea785f7e14",
+      "title": "AI skills rewrite fresher salary equation",
+      "description": "As companies turn cautious on overall fresher recruitment, AI-skilled graduates are becoming the exception. Candidates with practical artificial intelligence (AI) and machine learning (ML) skills are increasingly finding themselves in a differentiated talent market, commanding salary premiums of 30-60% and in some specialised tracks, packages that are two to five times higher than typical fresher salaries.",
+      "content": "Synopsis\nAs companies turn cautious on overall fresher recruitment, AI-skilled graduates are becoming the exception. Candidates with practical artificial intelligence (AI) and machine learning (ML) skills are increasingly finding themselves in a diff... [3672 chars]",
+      "url": "https://economictimes.indiatimes.com/jobs/fresher/ai-skills-rewrite-fresher-salary-equation/articleshow/136275230.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-127128,resizemode-75,msid-136275230/jobs/fresher/ai-skills-rewrite-fresher-salary-equation.jpg",
+      "publishedAt": "2026-11-29T19:38:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "007cc3d19cd4764a2e8cdf1a208f924e",
+      "title": "Computer Scientist Yann LeCun Says “We’re Never Going To Get To Human-Level AI By Just Training On Text,” As He Compares The Biggest LLMs To A 4-Year-Old",
+      "description": "Computer scientist Yann LeCun says training on text alone will never reach human-level AI, comparing the biggest LLMs to a 4-year-old’s visual data intake",
+      "content": "Prominent artificial intelligence researcher Yann LeCun is pushing back against the industry’s heavy reliance on scaling text-based LLMs, believing that training systems solely on written data will never produce human-level intelligence. In a recent ... [2618 chars]",
+      "url": "https://wccftech.com/yann-lecun-never-get-to-human-level-ai-training-on-text-4-year-old/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Computer-scientist-Yann-LeCun.jpg",
+      "publishedAt": "2026-11-29T19:26:21Z",
+      "lang": "en",
+      "source": {
+        "id": "9a68172fefded1b86fc9a95d43faf501",
+        "name": "Wccftech",
+        "url": "https://wccftech.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "270e7e6aaa8f734f56cd777cbf0e087e",
+      "title": "Will 'Free Manga' Sites Be Caught? Japan's Agency for Cultural Affairs Expands Anti-Piracy AI Overseas",
+      "description": "Japan's Agency for Cultural Affairs has expanded the scope of its anti-piracy \"AI agent,\" designed to detect illegal manga and anime content, to overseas websites where piracy damage is heavy.",
+      "content": "Japan's Agency for Cultural Affairs has expanded the scope of its anti-piracy \"AI agent,\" designed to detect illegal manga and anime content, to overseas websites where piracy damage is heavy. The agency enhanced performance by training the system to... [2779 chars]",
+      "url": "https://www.invenglobal.com/articles/29255/will-free-manga-sites-be-caught-japans-agency-for-cultural-affairs-expands-anti-piracy-ai-overseas",
+      "image": "https://static.invenglobal.com/upload/image/2026/11/29/i1795970886437145.jpeg",
+      "publishedAt": "2026-11-29T16:46:52Z",
+      "lang": "en",
+      "source": {
+        "id": "e8d7ea30b7c7cf50d2b88be83a09a0fa",
+        "name": "InvenGlobal",
+        "url": "https://www.invenglobal.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "7e0edb793331bbade46152aac05690de",
+      "title": "Can 'Free Manga' Sites Be Caught? Japan's Agency for Cultural Affairs Expands Anti-Piracy AI Overseas",
+      "description": "Japan's Agency for Cultural Affairs has expanded the scope of its anti-piracy \"AI agent,\" designed to detect illegal manga and anime content, to overseas websites where piracy damage is heavy.",
+      "content": "Japan's Agency for Cultural Affairs has expanded the scope of its anti-piracy \"AI agent,\" designed to detect illegal manga and anime content, to overseas websites where piracy damage is heavy. The agency enhanced performance by training the system to... [2758 chars]",
+      "url": "https://www.invenglobal.com/articles/29255/can-free-manga-sites-be-caught-japans-agency-for-cultural-affairs-expands-anti-piracy-ai-overseas",
+      "image": "https://static.invenglobal.com/upload/image/2026/11/29/r1795970886437145.jpeg",
+      "publishedAt": "2026-11-29T16:46:52Z",
+      "lang": "en",
+      "source": {
+        "id": "e8d7ea30b7c7cf50d2b88be83a09a0fa",
+        "name": "InvenGlobal",
+        "url": "https://www.invenglobal.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "06f214016ac57ce7e034394884d47fdf",
+      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+      "description": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
+      "content": "A few years ago, Meta’s Llama was the obvious starting point for building an AI chatbot without paying for every conversation. Today, more of those projects start with Qwen, developed by Chinese tech giant Alibaba.\nQwen, short for Tongyi Qianwen, sta... [10928 chars]",
+      "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_7-pID_4.png",
+      "publishedAt": "2026-11-29T16:01:02Z",
+      "lang": "en",
+      "source": {
+        "id": "6956007add5fc13a6721202ec906b1c4",
+        "name": "Decrypt",
+        "url": "https://decrypt.co",
+        "country": "us"
+      }
+    },
+    {
+      "id": "5666e97cc1e7687d69f1fe8704d37ea0",
+      "title": "Tech firms risk prosecution if unregulated AI agents give finance advice",
+      "description": "The FCA warns of consequences if digital personal assistants breach rules — a week after Meta launched Muse in the UK",
+      "content": null,
+      "url": "https://www.thetimes.com/business/technology/article/meta-muse-ai-agents-fca-personal-assistant-mlm8cnp3q",
+      "image": "https://www.thetimes.com/imageserver/image/0e83ce19-1380-4769-a9b1-97af9f7925e7.jpg?strip=all&format=webp&crop=6000px%2C3375px%2C0px%2C312px&resize=1200",
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "lang": "en",
+      "source": {
+        "id": "b419a989918b3665a34559f5047546b6",
+        "name": "The Sunday Times",
+        "url": "https://www.thetimes.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "62ea76db0e36846ec8d153a8e4855e8b",
+      "title": "Banks warn AI agents could leave you paying for mistakes",
+      "description": "Citi updated its banking agreement to warn that actions by third-party AI agents may be treated as authorized by customers. Regulation E protections may still apply.",
+      "content": "Would you trust an AI assistant to pay your bills or keep an eye on your spending? It sounds convenient until that assistant sends money somewhere you never intended. Now, some of America's biggest banks are warning customers that giving an AI agent ... [16009 chars]",
+      "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2023/03/1-STRESSED-MAN-ON-LAPTOP.jpg",
+      "publishedAt": "2026-11-29T15:52:32Z",
+      "lang": "en",
+      "source": {
+        "id": "8da923084554b2821233d6c5c5f02c97",
+        "name": "Fox News",
+        "url": "https://www.foxnews.com",
+        "country": "us"
+      }
+    }
+  ]
+}

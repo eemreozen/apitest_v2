@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 12,
+  "articles": [
+    {
+      "id": "bf3536a9264b3a37fae996a8b022bc8f",
+      "title": "Optimum Signal beats Hyperliquid feed by about 100 ms in tests",
+      "description": "Optimum launches Signal, a crypto market data feed it says delivered typical Hyperliquid trade updates 90 to 110 milliseconds before the public API.",
+      "content": "Optimum launched Signal on Dec. 7, saying its new market data service delivered a typical Hyperliquid trade update 90 to 110 milliseconds ahead of the exchange’s public feed in tests in Tokyo and the US.\nOptimum announced that Signal covers Ethereum,... [4292 chars]",
+      "url": "https://crypto.news/optimum-signal-hyperliquid-market-data/",
+      "image": "https://media.crypto.news/2026/06/Hyperliquidcn.webp",
+      "publishedAt": "2026-12-07T18:31:39Z",
+      "lang": "en",
+      "source": {
+        "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+        "name": "Crypto News",
+        "url": "https://crypto.news",
+        "country": "lt"
+      }
+    },
+    {
+      "id": "c8886c4e2b9eb7ff973a92ca34cca3a0",
+      "title": "Google doubles Gemini 4 Carbon and Argon API prices as launch discounts end",
+      "description": "‘A doubling on the same model is a different signal,’ says pricing tracker Alan Lui, as Google ends Gemini 4 Carbon and Argon launch discounts.",
+      "content": "Google has doubled what developers pay for its two most capable Gemini models, as their launch discounts end. Gemini 4 Carbon and Gemini 4 Argon now cost $4 per million input tokens, up from $2. Output costs $20 per million tokens, up from $10, Googl... [1754 chars]",
+      "url": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash",
+      "image": "https://media.thenextweb.com/2026/11/google-london-office-entrance-pancras-square-sign.jpg",
+      "publishedAt": "2026-12-07T17:43:22Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "47a47b1b6530a3f2bdef1ab6c347b136",
+      "title": "How to Choose a Fintech App Development Company: Detailed Guide",
+      "description": "Picking a fintech app development company is harder than picking a regular dev shop. A bug in a to-do app is annoying. A bug in a payments app moves real money to the wrong place. And most vendors look the same on paper. Everyone says “secure,” “scalable,” and “fintech experience.” So how do you tell […]",
+      "content": "Picking a fintech app development company is harder than picking a regular dev shop. A bug in a to-do app is annoying. A bug in a payments app moves real money to the wrong place.\nAnd most vendors look the same on paper. Everyone says “secure,” “scal... [13557 chars]",
+      "url": "https://techbullion.com/how-to-choose-a-fintech-app-development-company-detailed-guide/",
+      "image": "https://techbullion.com/wp-content/uploads/2026/12/Fintech-App-Development-1024x576.png",
+      "publishedAt": "2026-12-07T17:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+        "name": "TechBullion",
+        "url": "https://techbullion.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "79bd788bba9df264015db38e3f4a6f45",
+      "title": "Type Your Idea, Get An App: Why Emergent Labs Is NDTV's Startup Of The Year 2026",
+      "description": "Emergent Labs is bringing app development within everyone's reach, using AI agents to turn everyday language prompts into working applications without requiring traditional coding skills.",
+      "content": "What if building an app required nothing more than describing an idea? No coding, no navigating complicated software tools and no need to understand the technical processes that go into developing an application. This is the proposition behind Emerge... [3186 chars]",
+      "url": "https://www.ndtvprofit.com/technology/type-your-idea-get-an-app-why-emergent-labs-is-ndtvs-startup-of-the-year-2026-12431126",
+      "image": "https://c.ndtvimg.com/2026-12/19i7j6s60_ai_625x300_07_December_26.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-07T17:00:17Z",
+      "lang": "en",
+      "source": {
+        "id": "73aabc646bff1356a46223f250cc6b52",
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "35c88cbfc1b4be8b6da7178068e14172",
+      "title": "Indian cyber agencies flag AI-driven threat to banking systems, warn of large-scale financial fraud",
+      "description": "India's cybersecurity agencies have warned banks, NBFCs and fintech companies about AI-assisted attacks that could exploit vulnerabilities in banking systems and payment APIs to trigger fraudulent transactions at scale.",
+      "content": "As cyberattackers make AI an integral part of their arsenal, using it to identify and exploit vulnerabilities, India's central cybersecurity agencies have issued a warning about the growing threat to the country's banking and financial sectors. They ... [3319 chars]",
+      "url": "https://www.firstpost.com/tech/indian-cyber-agencies-flag-ai-driven-threat-to-banking-systems-warn-of-large-scale-financial-fraud-14065069.html",
+      "image": "https://images.firstpost.com/uploads/2026/12/artificial-intelligence-2-2026-12-517f3b0525f27a9388417d16767b9b6b-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-07T13:26:53Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "88b2764d5918ce82909de716b00b7272",
+      "title": "The New York Times is shutting its APIs over unauthorised use of content",
+      "description": "The New York Times is shutting down its developer APIs, with accounts and keys deleted from January 4.",
+      "content": "The New York Times is shutting down its public APIs, the interfaces that let outside developers pull its headlines, article metadata, and archive listings into their own apps.\nThe company said it wants to protect its intellectual property from unauth... [2100 chars]",
+      "url": "https://thenextweb.com/news/new-york-times-shuts-apis-unauthorised-use",
+      "image": "https://media.thenextweb.com/2026/12/new-york-times-building-entrance-sign.jpg",
+      "publishedAt": "2026-12-07T13:22:42Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "263f631e3d34864bef1700b0cbff2934",
+      "title": "Peptide Development Labs Engages Aurigene, a Dr. Reddy's Company, for Development and Eventual cGMP Manufacture of BPC-157 Acetate API",
+      "description": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug",
+      "content": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug candidate\nVANCOUVER, British Columbia, Dec. 07, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT... [11317 chars]",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/peptide-development-labs-engages-aurigene-a-dr-reddys-company-for-development-and-eventual-cgmp-manufacture-of-bpc-157-acetate-api/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MDg2MiM4MDAyMTYxIzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-07T13:17:31Z",
+      "lang": "en",
+      "source": {
+        "id": "1a3615c1358e4d862525999bb4b2aa01",
+        "name": "The Expositor",
+        "url": "https://www.brantfordexpositor.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "72eff1ac8fea0c0a2be43a5838e27a43",
+      "title": "Peptide Development Labs Engages Aurigene, a Dr. Reddy's Company, for Development and Eventual cGMP Manufacture of BPC-157 Acetate API",
+      "description": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug",
+      "content": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug candidate\nVANCOUVER, British Columbia, Dec. 07, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT... [11317 chars]",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/peptide-development-labs-engages-aurigene-a-dr-reddys-company-for-development-and-eventual-cgmp-manufacture-of-bpc-157-acetate-api/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MDg2MiM4MDAyMTYxIzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-07T13:17:24Z",
+      "lang": "en",
+      "source": {
+        "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+        "name": "The North Bay Nugget",
+        "url": "https://www.nugget.ca",
+        "country": "ca"
+      }
+    },
+    {
+      "id": "6c97fffe659dafe2d8f16541bfbc5ffd",
+      "title": "Peptide Development Labs Engages Aurigene, a Dr. Reddy's Company, for Development and Eventual cGMP Manufacture of BPC-157 Acetate API",
+      "description": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug",
+      "content": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug candidate\nVANCOUVER, British Columbia, Dec. 07, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT... [11317 chars]",
+      "url": "https://lfpress.com/press-releases/globe-newswire/peptide-development-labs-engages-aurigene-a-dr-reddys-company-for-development-and-eventual-cgmp-manufacture-of-bpc-157-acetate-api/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MDg2MiM4MDAyMTYxIzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-07T13:17:17Z",
+      "lang": "en",
+      "source": {
+        "id": "8c6e9834b8fccfc4c516038dbb543005",
+        "name": "The London Free Press",
+        "url": "https://lfpress.com",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "1e7f63daf8d3b439f94988793dc392b4",
+      "title": "Peptide Development Labs Engages Aurigene, a Dr. Reddy's Company, for Development and Eventual cGMP Manufacture of BPC-157 Acetate API",
+      "description": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug",
+      "content": "Collaboration establishes a pharmaceutical-grade development, manufacturing and regulatory pathway for PDL’s investigational BPC-157 drug candidate\nVANCOUVER, British Columbia, Dec. 07, 2026 (GLOBE NEWSWIRE) — Peptide Development Labs Inc. (CSE: PEPT... [11317 chars]",
+      "url": "https://www.thewhig.com/press-releases/globe-newswire/peptide-development-labs-engages-aurigene-a-dr-reddys-company-for-development-and-eventual-cgmp-manufacture-of-bpc-157-acetate-api/",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5MDg2MiM4MDAyMTYxIzUwMDE3MDk5NQ==",
+      "publishedAt": "2026-12-07T13:17:13Z",
+      "lang": "en",
+      "source": {
+        "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+        "name": "The Kingston Whig-Standard",
+        "url": "https://www.thewhig.com",
+        "country": "ca"
+      }
+    }
+  ]
+}

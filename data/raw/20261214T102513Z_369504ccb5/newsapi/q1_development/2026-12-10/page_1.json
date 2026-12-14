@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 60,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ty Borrell",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "description": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock Ag…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-21997-featured-image.png",
+      "publishedAt": "2026-12-10T22:29:27Z",
+      "content": "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles… [+20846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Detourssh.com"
+      },
+      "author": "INotSleep",
+      "title": "Show HN: Detour – Free open-source SSH/SFTP client for Teams",
+      "description": "Hi everyone!My team and I were building some projects that require constant use of several hosts and everyone needs to have access to them, so I decided to build Detour.Detour is an SSH/SFTP client that stores all your hosts in Git, a cloud drive (Google, Dro…",
+      "url": "https://detourssh.com/",
+      "urlToImage": "https://detourssh.com/og.png",
+      "publishedAt": "2026-12-10T22:05:38Z",
+      "content": "Terminal\r\nTabs, split panes any way you like, search, themes and shortcuts of your own. Output that comes without colours gets them: the prompt, paths, addresses, sizes and status words.\r\n45.10.12.7 … [+1700 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Open-Source Models Went “From 10% of Tokens to 80% of Tokens,” per a Top Investor. Bad News for Anthropic",
+      "description": "Key Takeaways\n- General Atlantic's Martín Escobari said open-source models went from 10% to 80% of the tokens used across his firm's portfolio over the last 12 months, at 90% lower prices.\n- That pressures Anthropic's pricing, since rivals like Meta and Aliba…",
+      "url": "https://biztoc.com/x/0829692b81761a51",
+      "urlToImage": "https://cdn.biztoc.com/0829692b81761a51_s.webp",
+      "publishedAt": "2026-12-10T21:49:14Z",
+      "content": "Key Takeaways- General Atlantic's Martín Escobari said open-source models went from 10% to 80% of the tokens used across his firm's portfolio over the last 12 months, at 90% lower prices.- That press… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Aaron Perris",
+      "title": "Discord Rolling Out Rebuilt App With Faster Performance",
+      "description": "Discord today announced the early-access launch of Project Phoenix, a rebuilt version of its app that promises faster performance and reduced memory usage. The overhaul uses the Rust programming language, replacing Electron on the Mac and React Native on the …",
+      "url": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/",
+      "urlToImage": "https://images.macrumors.com/t/3ZStz0Jd7tva-Ksk-exKgaegC5g=/1600x0/article-new/2026/12/discord-phoenix.jpg",
+      "publishedAt": "2026-12-10T21:44:52Z",
+      "content": "Discord today announced the early-access launch of Project Phoenix, a rebuilt version of its app that promises faster performance and reduced memory usage. The overhaul uses the Rust programming lang… [+281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "killshot",
+      "title": "Show HN: Aurral – Open-source music server and desktop app to replace Spotify",
+      "description": "Article URL: https://github.com/lklynet/aurral\nComments URL: https://news.ycombinator.com/item?id=50844873\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/lklynet/aurral",
+      "urlToImage": "https://opengraph.githubassets.com/49c7d7b4e5631cf3606ab8ce01e7f21bc08a52158f01408552e3bfcdc619ff14/lklynet/aurral",
+      "publishedAt": "2026-12-10T21:32:17Z",
+      "content": "Own your music. Skip the busywork. Discover, download, and listen anywhere. Desktop app or Docker container.\r\nWebsite ·\r\n Desktop ·\r\n Connect ·\r\n Docs ·\r\n Scope ·\r\n FAQ ·\r\n Discord ·\r\n Sponsor ·\r\n Bu… [+2559 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Microsoft Security Team",
+      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+      "description": "Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control.\nIn a matter of weeks, ARTEX went from an open-source…",
+      "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+      "urlToImage": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwNDI0LTlFZUJDQw?revision=5",
+      "publishedAt": "2026-12-10T20:37:18Z",
+      "content": "Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in c… [+8432 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wolvix.tv"
+      },
+      "author": "lobito25",
+      "title": "Show HN: I built an IPTV player for Linux, Mac and windows",
+      "description": "I've been developing an IPTV Player for over a year, and Wolvix Player is now ready to be tested. It currently has linux (snap and AppImage), mac (downloadable notarized, and waiting review for app store version) and Windows versions (windows store and websit…",
+      "url": "https://wolvix.tv/",
+      "urlToImage": "https://wolvix.tv/assets/og-wolvix.jpg",
+      "publishedAt": "2026-12-10T20:36:00Z",
+      "content": "M3U and Xtream API\r\nLoad a playlist by URL or file, or connect an Xtream API account with Live TV, Movies and Series. Your provider, your choice.\r\nTV guide that works\r\nPer-channel EPG, plus a Global … [+913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Why Open-Source AI Will Win",
+      "description": "Closed AI won’t disappear, but open models pose a significant competitive threat.",
+      "url": "https://biztoc.com/x/33e817a94633ca07",
+      "urlToImage": "https://cdn.biztoc.com/33e817a94633ca07_s.webp",
+      "publishedAt": "2026-12-10T20:13:29Z",
+      "content": "Closed AI wont disappear, but open models pose a significant competitive threat.\r\nThis story appeared on inc.com, 2026-12-10 19:53:00."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangoproject.com"
+      },
+      "author": "Priya Pahwa, Ryan Cheley",
+      "title": "2027 DSF Board Candidates",
+      "description": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations, are published on this page. We thank everyone who put their name forward.\n\nWe also thank the board members whose…",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates/",
+      "urlToImage": "https://media.djangoproject.com/blog/images/2026/09/generic-django-70.webp",
+      "publishedAt": "2026-12-10T20:06:00Z",
+      "content": "I am a software engineer, technology community builder and concluding Master's student at Carnegie Mellon University with professional experience building and scaling backend systems using Python and… [+3834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "hangdong",
+      "title": "FlowLog is now 4x faster than Soufflé on static analysis",
+      "description": "FlowLog is an actively developed Datalog-to-Timely compiler that turns Souffle-compatible programs into standalone Differential Dataflow executables. - flowlog-rs/flowlog",
+      "url": "https://github.com/flowlog-rs/flowlog",
+      "urlToImage": "https://repository-images.githubusercontent.com/1030094345/85fb4a69-0648-447c-a2b5-4ca0d3955fff",
+      "publishedAt": "2026-12-10T19:41:47Z",
+      "content": "status · under active development; interfaces may change.\r\nFlowLog compiles Datalog into efficient and scalable Differential Dataflow rust executables. As such, FlowLog has first-class incremental ma… [+7053 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hackaday"
+      },
+      "author": "Elliot Williams",
+      "title": "Going Inside a Chinese Military Computer",
+      "description": "Not content to simply run the Chinese PLA’s open-source Kylin on a Western CPU, [Inkbox] has sourced a surplus (military?) motherboard to match the Shenwei / Sunway CPU that he found on the u…",
+      "url": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/programming-a-rare-chinese-military-cpu-b-n7qbd0gqq-webm-shot0001_featured.png",
+      "publishedAt": "2026-12-10T19:30:51Z",
+      "content": "Not content to simply run the Chinese PLA’s open-source Kylin on a Western CPU, [Inkbox] has sourced a surplus (military?) motherboard to match the Shenwei / Sunway CPU that he found on the used mark… [+1716 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "description": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database …",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T19:00:00Z",
+      "content": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database drive… [+1124 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "sergeevdms",
+      "title": "Show HN: DevLab MCP Scanner – open-source security scanner for MCP servers",
+      "description": "Article URL: https://github.com/devlab-group/mcp-scanner\nComments URL: https://news.ycombinator.com/item?id=50841772\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/devlab-group/mcp-scanner",
+      "urlToImage": "https://opengraph.githubassets.com/ffe9f9fca7e568bf599125cece4e3b4c08700b942236f62de654917dcae61474/devlab-group/mcp-scanner",
+      "publishedAt": "2026-12-10T18:10:23Z",
+      "content": "DevLab MCP Scanner (mcp-scanner) is a security scanner for Model Context\r\nProtocol (MCP) servers. It shows what an attacker could do through a server's\r\ntools, and it reports what it could not check,… [+7318 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12",
+      "description": "With artificial intelligence increasingly shaping the future of PC gaming and computing as a whole, Microsoft is looking to tackle one of the technology's biggest underlying problems: making better use of the hardware we already own. As it turns out, even tod…",
+      "url": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg",
+      "publishedAt": "2026-12-10T18:00:00Z",
+      "content": "With artificial intelligence increasingly shaping the future of PC gaming and computing as a whole, Microsoft is looking to tackle one of the technology's biggest underlying problems: making better u… [+3309 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rlsbb.cc"
+      },
+      "author": "Tornado",
+      "title": "Hirens BootCD PE x64 v2.0.0-ORG",
+      "description": "Hiren's BootCD PE (Preinstallation Environment) is a free, bootable Windows troubleshooting and recovery toolkit that runs from a USB drive. Based on a lightweight 64-bit Windows Preinstallation Environment (like Windows 10/11 PE), it lets you start up a brok…",
+      "url": "https://post.rlsbb.cc/hirens-bootcd-pe-x64-v2-0-0-org/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T17:36:41Z",
+      "content": "Hiren's BootCD PE (Preinstallation Environment) is a free, bootable Windows troubleshooting and recovery toolkit that runs from a USB drive. Based on a lightweight 64-bit Windows Preinstallation Envi… [+1179 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "description": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons be…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T17:07:00Z",
+      "content": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every ses… [+1709 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Freelock.com"
+      },
+      "author": null,
+      "title": "Freelock Blog: Every Good Tool Starts With an Itch",
+      "description": "Every Good Tool Starts With an Itch\n\n \n \n \n \n Image\r\n\n \n\n\n\r\n\n \r\n\n\n \r\n\n\n Anonymous (not verified)\nThu, 12/10/2026 - 09:00\n\n\n Itch\n \n How a spam filter bug turned a Microsoft web producer into an open source evangelist. Open source is a vast library of free cod…",
+      "url": "https://www.freelock.com/advent/2026/10-every-good-tool-starts-itch",
+      "urlToImage": "https://www.freelock.com/sites/default/files/2026-12/door10-header.png",
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "content": "My first job in tech was web production at Microsoft in the 1990s, hand-coding HTML pages for Music Central, Microsoft's online music magazine, and its sister site, Cinemania. When those were folded … [+10503 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Runfennec.com"
+      },
+      "author": "Edward40",
+      "title": "Show HN: Fennec – Open-source, self-hostable home for any coding agent",
+      "description": "Fennec runs your agents on a cloud computer that stays on. Machines you already own take the heavy work, and you keep your favorite tools.",
+      "url": "https://runfennec.com/",
+      "urlToImage": "https://runfennec.com/og-wide.png",
+      "publishedAt": "2026-12-10T16:42:17Z",
+      "content": "Which agents does it support?+\r\nCloud execution is available for Codex, Claude Code, Antigravity, Pi, Cursor CLI, Grok Build, Grok Bot, OpenCode, Kimi Code, ZCode. Cursor CLI uses cursor-agent; your … [+2061 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wccftech"
+      },
+      "author": "Sebastian Castellanos",
+      "title": "Garry’s Mod Successor s&box Ditches Valve’s Source 2 Renderer, Delivers Over 3x Higher FPS Without Sacrificing Visual Quality",
+      "description": "\"We finally fixed our shitty performance.\" That's how Facepunch Studios, the developers behind the immensely popular Garry's Mod and Rust, announced the arrival of an entirely new rendering backend for s&box, dubbed Borealis. The open-source, GPU-driven Vulka…",
+      "url": "https://wccftech.com/garrys-mod-successor-sbox-ditches-valves-source-2-renderer-delivers-over-3x-higher-fps-without-sacrificing-visual-quality/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-29.jpg",
+      "publishedAt": "2026-12-10T16:37:23Z",
+      "content": "\"We finally fixed our shitty performance.\" That's how Facepunch Studios, the developers behind the immensely popular Garry's Mod and Rust, announced the arrival of an entirely new rendering backend f… [+4585 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Kyt Dotson",
+      "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+      "description": "Black Forest Labs Inc., best known for its FLUX open-source artificial intelligence models for image and video generation, today announced it acquired Mimic Robotics AG, a Zurich-based robotic learning company. The companies did not reveal the value of the ac…",
+      "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/b8a70870eacfbf7dd3c89794440631ff0f215697-1522x1014-1.png",
+      "publishedAt": "2026-12-10T16:20:16Z",
+      "content": "Black Forest Labs Inc., best known for its FLUX open-source artificial intelligence models for image and video generation, today announced it has acquired Mimic Robotics AG, a Zurich-based robotic le… [+5391 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gitlab.com"
+      },
+      "author": "maxnd",
+      "title": "Show HN: MxNiceEditor- An open source desktop C++/Qt6 Markdown Editor",
+      "description": "Article URL: https://gitlab.com/maxnd/mxniceeditor\nComments URL: https://news.ycombinator.com/item?id=50840151\nPoints: 1\n# Comments: 0",
+      "url": "https://gitlab.com/maxnd/mxniceeditor",
+      "urlToImage": "https://gitlab.com/uploads/-/system/project/avatar/89147305/icon.png?v=1796829436",
+      "publishedAt": "2026-12-10T16:12:19Z",
+      "content": "A Markdown editor for Windows, macOS and Linux with live formatting and so much more."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "AnneWodell",
+      "title": "Show HN: EasyShell – One AI chat for all your Linux servers",
+      "description": "Open-source, self-hosted AI workspace for Linux server operations. Troubleshoot with live host context, reuse runbooks, and review proposed changes. - easyshell-ai/easyshell",
+      "url": "https://github.com/easyshell-ai/easyshell",
+      "urlToImage": "https://opengraph.githubassets.com/d2892deb0b23b8bd83016c91d4592fa085c98ee27ea4a9deab92c603ff16c772/easyshell-ai/easyshell",
+      "publishedAt": "2026-12-10T16:03:44Z",
+      "content": "The open-source, self-hosted AI workspace for server operations.Start with a question. Decide with evidence.\r\nEnglish | | | | | \r\nQuick start · Product tour · Hosts and clusters · Docs\r\nIn a Tokyo Ra… [+10491 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Portableapps.com"
+      },
+      "author": "John T. Haller",
+      "title": "Mozilla Firefox, Portable Edition Stable 162.0 (web browser) Released",
+      "description": "A new version of Mozilla Firefox®, Portable Edition has been released. It's the Mozilla Firefox browser bundled with a PortableApps.com launcher as a portable app, so you can take your browser, bookmarks, settings and extensions on the go. And it's open sourc…",
+      "url": "https://portableapps.com/news/2026-12-10--firefox-portable-162.0-released",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T15:45:04Z",
+      "content": "A new version of Mozilla Firefox®, Portable Edition has been released. It's the Mozilla Firefox browser bundled with a PortableApps.com launcher as a portable app, so you can take your browser, bookm… [+1579 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "yossuf2000",
+      "title": "Show HN: Halfdesk – An app for each of your AI workflows, on your own agents",
+      "description": "Turn your AI workflows into real apps for your business. A free, open-source desktop app: each workflow becomes an AI Suite with its own pages, records, buttons and approvals, run by your own AI on...",
+      "url": "https://github.com/ArtKeyAi/halfdesk",
+      "urlToImage": "https://opengraph.githubassets.com/e4009318ae954a3d895f8089d2ba497c47643454f4f75149fc0946598e979af7/ArtKeyAi/halfdesk",
+      "publishedAt": "2026-12-10T15:40:13Z",
+      "content": "Turn your AI workflows into real apps for your business.\r\nHalfdesk is a free, open-source desktop app for Windows, macOS and Linux.It turns each AI workflow into an AI Suite, an app with its own page… [+16443 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Argmin.net"
+      },
+      "author": "Ben Recht",
+      "title": "The Five Boxing Wizards Jump Quickly",
+      "description": "Dipping my toes into the AI text-detection controversy, I describe how Pangram works and make another pitch for open-source AI.",
+      "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+      "urlToImage": "https://substack-post-media.s3.amazonaws.com/public/images/50f79247-1172-4d17-8342-6f2a5e29836e_840x599.jpeg",
+      "publishedAt": "2026-12-10T15:37:52Z",
+      "content": "People hate AI writing. They feel insulted when we read the Claudism in op-eds. They feel annoyed after receiving the same spammy email from three different marketers. Professors lament the fall of W… [+7133 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Isochrone.dk"
+      },
+      "author": "aubryio",
+      "title": "Show HN: Danish public transport isochrones computed in the browser",
+      "description": "After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It's powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact representation of a da…",
+      "url": "https://isochrone.dk/",
+      "urlToImage": "https://isochrone.dk/screenshots/desktop-dk.png",
+      "publishedAt": "2026-12-10T15:10:29Z",
+      "content": "Compare the best access to each area on two dates, using the same settings."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Block Siege - Block Puzzle Combat Template (Desktop & Mobile) by brevis",
+      "description": "A Unity block puzzle template where clearing lines damages enemies. Includes a playable demo, editable C# source, and a reusable prefab.<ul><li>Category — Templates → Packs</li><li>Unity and render pipeline — Tested in Unity 6000.6.0f1 with URP 17.6.0</li><li…",
+      "url": "https://assetstore.unity.com/packages/templates/packs/block-siege-block-puzzle-combat-template-desktop-mobile-433928",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/dd4c6a4a-c562-4154-9e3b-7de749edf530.jpg",
+      "publishedAt": "2026-12-10T14:48:10Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "teo_gls",
+      "title": "Show HN: Louez.io",
+      "description": " Open-source equipment rental platform. Manage inventory, reservations, customers &amp; generate contracts. Beautiful storefronts for your rental business. Self-host for free or use our cloud. Bui...",
+      "url": "https://github.com/Synapsr/Louez",
+      "urlToImage": "https://opengraph.githubassets.com/20387bcd76fc6e8a73baa7620985b3d8475752d65ba82c16074e6739eef78421/Synapsr/Louez",
+      "publishedAt": "2026-12-10T14:36:51Z",
+      "content": "Language: Français | English\r\nA customer picks their dates on your storefront the request lands in your dashboard\r\nWatch the full demo Try the hosted version\r\n If Louez can replace a subscription for… [+12262 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Here It Comes: Senate Dems Want AI Regulated Like Nukes As Anthropic-Funded Congressman Pushes ID Checks For Open-Source",
+      "description": "Here It Comes: Senate Dems Want AI Regulated Like Nukes As Anthropic-Funded Congressman Pushes ID Checks For Open-Source\n \nDemocrats don't take control of the Senate until January, and they're already building the machinery to control American AI. On Wednesda…",
+      "url": "https://biztoc.com/x/0885ed4356356bf5",
+      "urlToImage": "https://cdn.biztoc.com/0885ed4356356bf5_s.webp",
+      "publishedAt": "2026-12-10T14:36:35Z",
+      "content": "Here It Comes: Senate Dems Want AI Regulated Like Nukes As Anthropic-Funded Congressman Pushes ID Checks For Open-Source\r\nDemocrats don't take control of the Senate until January, and they're already… [+146 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "rupak_sardar",
+      "title": "Show HN: Skillc – Pure-Rust trace-JIT compiler for MCP tool chains to WASM",
+      "description": "Article URL: https://github.com/bleedZzzz/skillc\nComments URL: https://news.ycombinator.com/item?id=50838734\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/bleedZzzz/skillc",
+      "urlToImage": "https://opengraph.githubassets.com/995e327cc8d886d4a626500144c9e428968ec0def46fdcb2b2d1610d4a63b681/bleedZzzz/skillc",
+      "publishedAt": "2026-12-10T14:32:22Z",
+      "content": "Pure-Rust trace-JIT compiler for MCP agent tool trajectories.skillc wiretaps repeated multi-step tool chains, verifies exact replay equivalence, and compiles them in memory into sandboxed WebAssembly… [+5597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mactrast.com"
+      },
+      "author": "Chris Hauk",
+      "title": "New Open-Source Project Runs iOS 27 on Android Phones",
+      "description": "News to clench your pearls by: a new open-source app called iDroid has been able to boot iOS 27.2.1 on an Android phone.Read More...",
+      "url": "https://www.mactrast.com/2026/12/new-open-source-project-runs-ios-27-on-android-phones/",
+      "urlToImage": "https://www.mactrast.com/wp-content/uploads/2026/12/iDroid-screen.jpg",
+      "publishedAt": "2026-12-10T14:13:23Z",
+      "content": "News to clench your pearls by: a new open-source app called iDroid has been able to boot iOS 27.2.1 on an Android phone. The app accomplishes this by basically running iOS inside an Android app, allo… [+2994 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Most new open-source framework flaws also hit versions with no fix coming, HeroDevs finds",
+      "description": "A new report out today from open-source support provider HeroDevs Inc. finds that close to three-quarters of the vulnerabilities disclosed this year in eight popular open-source frameworks also affect older versions that no longer receive security fixes. The …",
+      "url": "https://siliconangle.com/2026/12/10/most-new-open-source-framework-flaws-also-hit-versions-with-no-fix-coming-herodevs-finds/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/herodevs.png",
+      "publishedAt": "2026-12-10T14:00:55Z",
+      "content": "A new report out today from open-source support provider HeroDevs Inc. finds that close to three-quarters of the vulnerabilities disclosed this year in eight popular open-source frameworks also affec… [+5351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreilly.com"
+      },
+      "author": "Michelle Smith",
+      "title": "Beyond the Book: An Illustrated Guide to AI Agents",
+      "description": "Maarten Grootendorst and Jay Alammar’s collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond the Book, they talk with host Vicki Reyzelman about how conte…",
+      "url": "https://www.oreilly.com/radar/beyond-the-book-an-illustrated-guide-to-ai-agents/",
+      "urlToImage": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy.png",
+      "publishedAt": "2026-12-10T14:00:54Z",
+      "content": "Maarten Grootendorst and Jay Alammars collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond th… [+28122 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jrockowitz.com"
+      },
+      "author": null,
+      "title": "Jacob Rockowitz: Vibing Drupal: Another Webform module security update, sponsoring xjm, and recognizing security as an opportunity",
+      "description": "TL;DR\r\nYou should update the Webform module. AI is uncovering security vulnerabilities faster than volunteer maintainers can triage, fix, and release them. Webform's Open Collective is providing $1,000/month for a year to support xjm's core and contrib securi…",
+      "url": "https://www.jrockowitz.com/blog/vibing-drupal-another-webform-security",
+      "urlToImage": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/1121090/963753_558921.jpeg",
+      "publishedAt": "2026-12-10T13:44:30Z",
+      "content": "Marcus, a lead contributor to Drupal's AI initiative, used AI to find, reproduce, document, and review multiple security vulnerabilities in the Webform module. At times, I struggled to keep pace with… [+303 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "marc",
+      "title": "Show HN: Texthyper – a beautiful, open-source read-it-later app (MIT)",
+      "description": "Texthyper is a read-it-later service. This is its code: the Rails app, the iOS and Android apps and the browser extension. - texthyper/texthyper",
+      "url": "https://github.com/texthyper/texthyper",
+      "urlToImage": "https://opengraph.githubassets.com/e4ab598e9e1d4b088f3aca1c9d199e4fa5a769dd2a025eb9beda701c62440641/texthyper/texthyper",
+      "publishedAt": "2026-12-10T13:30:06Z",
+      "content": "Texthyper is a read-it-later app. You save an article from anywhere, read it\r\nwithout the clutter, and highlight what is worth keeping. Every article is\r\narchived in full, so it is still yours when t… [+7411 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "ShipIt License Toolkit by ShipIt",
+      "description": "Review license evidence in Unity projects, organize findings, and export credits, notices and SBOMs for your release workflow.- Requires Unity 2022.3 LTS or newer.- Scans supported UPM dependencies, embedded packages, project assets, license and notice files,…",
+      "url": "https://assetstore.unity.com/packages/tools/network/shipit-license-toolkit-410122",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/0babec6b-76ea-4524-adda-a5356a40ce0c.jpg",
+      "publishedAt": "2026-12-10T13:10:16Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Nvidia Reflex 2 正式推出　全線 GeForce RTX 實測延遲降至 13ms",
+      "description": "<!-- wp:paragraph -->消息指，Nvidia 於 2026 年 12 月 10 日正式推出 Reflex 2 延遲降低技術，距離首次公佈已接近兩年。公司沒有解釋推出為何耗時如此之久。原有 Reflex 技術已有超過 200 款遊戲支援，可降低多人及單人遊戲的延遲；新一代 Reflex 2 首日則只在《The Finals》一款遊戲推出，玩家需要在該遊戲使用這項新技術。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->Frame Warp 技術原理<!-- /w…",
+      "url": "https://www.newmobilelife.com/2026/12/10/nvidia-reflex-2-launch/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/nvidia-reflex-2-launch-05.jpg",
+      "publishedAt": "2026-12-10T13:01:51Z",
+      "content": "<!-- wp:paragraph -->消息指，Nvidia 於 2026 年 12 月 10 日正式推出 Reflex 2 延遲降低技術，距離首次公佈已接近兩年。公司沒有解釋推出為何耗時如此之久。原有 Reflex 技術已有超過 200 款遊戲支援，可降低多人及單人遊戲的延遲；新一代 Reflex 2 首日則只在《The Finals》一款遊戲推出，玩家需要在該遊戲使用這項新技術。<!-- … [+1151 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fenshot.com"
+      },
+      "author": "scoriiu",
+      "title": "Show HN: Fenshot, a chess PDF reader where every diagram becomes a board",
+      "description": "Open a chess PDF: every diagram is found, and a click puts it on a board beside the page. Runs in your browser, free and open source.",
+      "url": "https://fenshot.com/read/",
+      "urlToImage": "https://fenshot.com/og.png",
+      "publishedAt": "2026-12-10T12:59:17Z",
+      "content": "A chess book you can play\r\nOpen a chess book as a PDF and read it here. fenshot finds the diagrams on every page; click one and the position opens on a board beside the page, with legal moves, and St… [+560 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Motionsdk.dev"
+      },
+      "author": "ajainvivek",
+      "title": "Show HN: Motion SDK – a 3D engine for AI agents, written in Rust",
+      "description": "A library of motion for agents to build scenes, animations, and interactive worlds. Compose, validate, and render with Motion SDK.",
+      "url": "https://motionsdk.dev/",
+      "urlToImage": "https://motionsdk.dev/og/default.jpg",
+      "publishedAt": "2026-12-10T12:43:40Z",
+      "content": "The skill teaches scene authoring, lighting, motion, and the feedback loop: validate, verify, render, inspect, repeat.\r\nThe docs are available as Markdown too. No screenshots needed to learn the API."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Tim Hardwick",
+      "title": "iOS 27 Runs on Android Phones in New Open-Source Project",
+      "description": "Some might call it sacrilege, but a new open-source app called iDroid has managed to boot iOS 27.2.1 on an Android phone. It basically runs iOS inside an Android app, meaning users can switch back to Android OS without restarting their phone. \n\n\n\n\n\nPublished …",
+      "url": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/",
+      "urlToImage": "https://images.macrumors.com/t/CKc91MQVuwF8cFpXswaJgWaCBR0=/1600x0/article-new/2026/12/idroid.jpeg",
+      "publishedAt": "2026-12-10T12:22:59Z",
+      "content": "Some might call it sacrilege, but a new open-source app called iDroid has managed to boot iOS 27.2.1 on an Android phone. It basically runs iOS inside an Android app, meaning users can switch back to… [+1291 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Trailofbits.com"
+      },
+      "author": "Alexis Challande, William Tan, Predrag Gruevski",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "description": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI indepe…",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "urlToImage": "https://blog.trailofbits.com/unpatched-critical-vulnerabilities-in-orjson-image-1.png",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads … [+11180 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Golem.de"
+      },
+      "author": null,
+      "title": "Open Source: Libreoffice verzeichnet deutlich mehr Downloads und Spenden",
+      "description": "Die Document Foundation führt den Anstieg auf das wachsende Interesse an digitaler Souveränität zurück. (Libreoffice, Microsoft)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fopen-source-libreoffice-verzeichnet-deutlich-mehr-downloads-und-spenden-2612-216222.html&referer=https%3A%2F%2Ft.co%2F913235ade9",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T11:41:02Z",
+      "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub… [+519 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ZDNet"
+      },
+      "author": "Radhika Rajkumar",
+      "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+      "description": "Proton has entered the coding agent race, but some may still have security doubts.",
+      "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+      "urlToImage": "https://www.zdnet.com/wp-content/uploads/sites/3/lumo-code.png?resize=1200,675",
+      "publishedAt": "2026-12-10T11:00:00Z",
+      "content": "<ul><li>Proton’s new Lumo Code is a software development version of its AI assistant.</li><li>The company recently came under fire for rushing AI-generated releases.</li><li>Agentic coding is new, an… [+3822 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Aps.org"
+      },
+      "author": "Zach Yarbrough, Olivia Godwin, Derek Davis, Gabriela González",
+      "title": "Unified matched-filter and excess-power pipeline for gravitational-wave detector characterization",
+      "description": "We present sgnax, an open-source pipeline for gravitational-wave detector characterization that delivers both matched-filter and excess-power transient triggers from a single streaming dataflow graph. Built on the stream graph navigator (sgn) framework, sgnax…",
+      "url": "https://link.aps.org/doi/10.1103/kw6s-517g",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T10:00:00Z",
+      "content": "We present sgnax, an open-source pipeline for gravitational-wave detector characterization that delivers both matched-filter and excess-power transient triggers from a single streaming dataflow graph… [+2365 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "AleksandarK",
+      "title": "NVIDIA Launches Reflex 2 with Frame Warp for up to 74% Lower Latency",
+      "description": "To minimize the latency between your mouse click and the action on the screen, NVIDIA has introduced a new technology as part of the Reflex 2 low-latency system. Called NVIDIA Reflex 2 with Frame Warp, this new low-latency approach is up to 70% faster due to …",
+      "url": "https://www.techpowerup.com/355646/nvidia-launches-reflex-2-with-frame-warp-for-up-to-74-lower-latency",
+      "urlToImage": "https://www.techpowerup.com/img/zMjlHG3cyjURnxpr.jpg",
+      "publishedAt": "2026-12-10T10:00:00Z",
+      "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 66.7… [+7 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hatamoto.dev"
+      },
+      "author": "Ajay Chavda",
+      "title": "I'm funding my open source CMS with $300K",
+      "description": "$300K from me plus friends and family including my mother who does not understand it but happy to support the cause.",
+      "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
+      "urlToImage": "https://hatamoto.dev/theme/assets/img/hatamoto-og-1200x630.png",
+      "publishedAt": "2026-12-10T09:45:07Z",
+      "content": "I have been building Hatamoto - an open source CMS in Go. Today I'm putting $300K behind its growth and development. Some of it is mine, the rest is friends and family including my mother who does no… [+3448 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Drupal AI Initiative: Defining sovereign AI: Google's Julien Blanchez on keeping control without falling behind",
+      "description": "As businesses and governments race to adopt AI, one question keeps coming up: how do you use the most capable AI available and still keep control of your data, your infrastructure and your digital future?\r\n\nIn the latest Drupal AI TV interview, James Hall (Pr…",
+      "url": "https://www.drupal.org/about/ai/initiatives/blog/defining-sovereign-ai-googles-julien-blanchez-on-keeping-control-without-falling-behind",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T09:38:25Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Drupal.org"
+      },
+      "author": null,
+      "title": "Drupal AI Initiative: What Actually Works in Enterprise AI Right Now: Notes from Drupal AI Summit Paris",
+      "description": "Speakers and organisers of Drupal AI Summit Paris 2027\n\r\n\nThe data you can't paste into an AI Tool\r\n\nFriday, 16:55. A 40-page confidential draft, a Monday deadline and one browser tab open on an AI tool. Ctrl. V.\r\n\nThat was how Dan Lemon from amazee.io opened…",
+      "url": "https://www.drupal.org/about/ai/initiatives/blog/what-actually-works-in-enterprise-ai-right-now-notes-from-drupal-ai-summit-paris",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T09:11:15Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": "google-news",
+        "name": "Google News"
+      },
+      "author": null,
+      "title": "Open-Source iDroid App Runs Unmodified iOS 27.2.1 Natively on Android - Andro-News",
+      "description": "Open-Source iDroid App Runs Unmodified iOS 27.2.1 Natively on Android  Andro-News",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVoza0E5NHBWWEk2LWg2aktwT3dYUEoyRU1Hck5RMnFKaVlNWXZsVEtaOGdfdGhUWWx4WDg1eG1rSktYQVN3bWdVcXpUMlJRbHd0XzhlcVFvZDFoRmJOMVdhNEg3QjY5YzB6VFh3WWp0cldXaDVXWXJCOHhyVnFVc0pNYkl4LWJ1TjJSdHpFNTJlUFF4cWxwU2xkVm4?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC5tpipevUE_QD_X5DS243GfaTWUvWiksPsu-gbvTH25nJO0zWkS2bTuCHu6YAiDgNGG6bCQuuXNlGFxx55BF_W5i8eyMB-",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T08:44:58Z",
+      "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Louise Burke",
+      "title": "Virtual iPhone Duo runs iOS 27.1 on Windows and folds",
+      "description": "Open-source emulator vphone-windows can now run iOS 27.1 as a virtual iPhone Duo on an x86-64 Windows PC. The latest testing shows working touch input and folding, while apps including osu! and iSH have already been installed on the virtual foldable.",
+      "url": "https://www.notebookcheck.net/Virtual-iPhone-Duo-runs-iOS-27-1-on-Windows-and-folds.1472618.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/vphone_windows_iPhone_Duo_Unfolded.png",
+      "publishedAt": "2026-12-10T08:15:00Z",
+      "content": "Getting iOS running inside Windows is unusual enough. Open-source project vphone-windows can now emulate Apple's iPhone Duo too, with a folding display that changes how apps are presented. \r\nThe proj… [+1772 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Apple Newsroom"
+      },
+      "author": "T31K",
+      "title": "Show HN: Use open source LLMs on your phone offline",
+      "description": "Run LLMs locally on your phone.\n\nOffGrid downloads open AI models and runs them on your own device. \nNo account, no API key, and your chats stay on your phone. Once a model is downloaded, it works without internet.\n\n71 OPEN MODELS\nBrowse a curated catalog tha…",
+      "url": "https://apps.apple.com/sg/app/offgrid-local-ai-chat/id6839043851",
+      "urlToImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/45/dc/b545dc46-0edd-2127-fc23-03dd13ff8559/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1200x630wa.png",
+      "publishedAt": "2026-12-10T07:15:03Z",
+      "content": "The developer, Teik Mun Wong, indicated that the apps privacy practices may include handling of data as described below. This information has not been verified by Apple. For more information, see the… [+27 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "TensorFlow 2.22: What’s new and what breaks",
+      "description": "TensorFlow is Google’s open source machine learning framework, the library developers use to build, train and deploy neural networks. Google released TensorFlow 2.22, and code that writes training logs can fail on import. Version 2.22 no longer installs Tenso…",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/10064827/tensorflow_2.22-1500.webp",
+      "publishedAt": "2026-12-10T05:50:25Z",
+      "content": "TensorFlow is Google’s open source machine learning framework, the library developers use to build, train and deploy neural networks. Google released TensorFlow 2.22, and code that writes training lo… [+2085 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "Flexalon 2: 3D & UI Layouts by Virtual Maker",
+      "description": "Build adaptive 3D and UI layouts with Flexalon 2. Arrange, scroll, animate, and drag objects with tables, grids, masonry, card hands, and more, set up in the Inspector at edit time or runtime.All C# source code is included.Supported Unity Versions: 2022.3 or …",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/flexalon-2-3d-ui-layouts-428060",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/83da1a3e-c868-4d01-b96b-d548c3c0776c.jpg",
+      "publishedAt": "2026-12-10T04:31:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stuar.tc"
+      },
+      "author": null,
+      "title": "Stuart Clark (Deciphered): Why my Drupal modules are moving to Eddy",
+      "description": "One of the first things I did when Realityloop wrapped up and I pivoted my focus back to open source development was to reach out to Alex Skrypnyk and ask for his recommendation on modern tooling for Drupal module development. He delivered then, and he has co…",
+      "url": "https://stuar.tc/writing/why-my-drupal-modules-are-moving-eddy-20261210",
+      "urlToImage": "https://stuar.tc/_og/s/o_wbqouc.png",
+      "publishedAt": "2026-12-10T03:30:00Z",
+      "content": "I've always been a fan of cloud development environments, and I was guilty of passionately promoting Gitpod in the past, until a restructure took away its free option for open source projects, and wi… [+1769 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Callable.com.ai"
+      },
+      "author": "hidoba",
+      "title": "Show HN: A 2.4M lipsync model that runs in the browser",
+      "description": "no idea why no such thing existed so i trained and then distilled it. try it with a mic or a custom file.seems pretty fucking SOTA to me for it's size out of everything open-source/open-weight.the model takes in speech and outputs parameters for the face rig …",
+      "url": "https://research.callable.com.ai/lipsync/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T02:25:28Z",
+      "content": "callable-lipsync is a small neural network that turns speech into face animation: lips and jaw, blinks, brows, gaze, head and neck rotation, and a little upper-body sway. It works on a stream, 40 ms … [+896 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Levi Li",
+      "title": "Who makes MiniMax's SSDs? China's flash memory makers line up for AI inference",
+      "description": "MiniMax's open-source MFlashKV inference engine runs on \"fully domestic\" SSDs. It moves the AI key-value (KV) cache out of high-bandwidth memory (HBM) and onto flash, cutting storage cost per unit of capacity by about 99.4%. MiniMax hasn't named the supplier,…",
+      "url": "https://www.digitimes.com/news/a20261209VL216/minimax-flash-ai-inference-ymtc-revenue.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261209VL216_files/2_2b.jpg",
+      "publishedAt": "2026-12-10T00:51:10Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the… [+288 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "pgAdmin Development Team",
+      "title": "pgAdmin 4 v9.20 Released",
+      "description": "The pgAdmin Development Team is pleased to announce the release of pgAdmin 4 version 9.20. This release of pgAdmin 4 includes 129 bug fixes and new features, including fixes for 14 security vulnerabilities (CVE-2026-145782 through CVE-2026-145795). For more d…",
+      "url": "https://www.postgresql.org/about/news/pgadmin-4-v920-released-3481/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "The pgAdmin Development Team is pleased to announce the release of pgAdmin 4 version 9.20. This release of pgAdmin 4 includes 129 bug fixes and new features, including fixes for 14 security vulnerabi… [+4856 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "dataStone Inc",
+      "title": "pg_repack_safe 1.0.0: a safe guard for REPACK (CONCURRENTLY)",
+      "description": "St. Catharines, Canada - December 7, 2026\npg_repack_safe 1.0.0 is a new open-source (MIT license) extension for PostgreSQL 19: after REPACK (CONCURRENTLY), older snapshots get an error instead of an empty table.\nThe problem\nREPACK (CONCURRENTLY), new in Postg…",
+      "url": "https://www.postgresql.org/about/news/pg_repack_safe-100-a-safe-guard-for-repack-concurrently-3467/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "St. Catharines, Canada - December 7, 2026\r\npg_repack_safe 1.0.0 is a new open-source (MIT license) extension for PostgreSQL 19: after REPACK (CONCURRENTLY), older snapshots get an error instead of an… [+2079 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Eclipsesource.com"
+      },
+      "author": "EclipseSource",
+      "title": "Jonas, Maximilian and Philip: AI Registry: A Vendor-Neutral Home for AI Agent Extensions",
+      "description": "On December 8, 2026, the Eclipse Foundation launched the AI Registry, an open-source, vendor-neutral registry for AI agent components. It builds on the Foundation’s experience running Open VSX and is …The post AI Registry: A Vendor-Neutral Home for AI Agent E…",
+      "url": "https://eclipsesource.com/blogs/2026/12/10/theiacon-2026-ai-registry/",
+      "urlToImage": "https://eclipsesource.com/images/es-logo-square.png",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "On December 8, 2026, the Eclipse Foundation launched the AI Registry, an open-source, vendor-neutral registry for AI agent components. It builds on the Foundation’s experience running Open VSX and is… [+3433 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": null,
+      "title": "CloudNativePG 1.31.0 and 1.30.3 Released!",
+      "description": "The CloudNativePG Community announces the release of\nCloudNativePG 1.31.0 and the maintenance release 1.30.3.\nCloudNativePG 1.31.0 brings safer failover and switchover, native OpenTelemetry\nlog export, improved declarative management of databases and roles, i…",
+      "url": "https://www.postgresql.org/about/news/cloudnativepg-1310-and-1303-released-3480/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "The CloudNativePG Community announces the release of\r\nCloudNativePG 1.31.0 and the maintenance release 1.30.3.\r\nCloudNativePG 1.31.0 brings safer failover and switchover, native OpenTelemetry\r\nlog ex… [+9566 chars]"
+    }
+  ]
+}

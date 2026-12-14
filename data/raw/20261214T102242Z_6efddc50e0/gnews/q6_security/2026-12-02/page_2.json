@@ -1,0 +1,106 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 16,
+  "articles": [
+    {
+      "id": "f67a0fe51606cc17e06f2635e89acf38",
+      "title": "6 Astra to Fusion Static Application Security Testing",
+      "description": "MOUNTAIN VIEW, Calif., Dec. 01, 2026 /GLOBE NEWSWIRE - AsiaNet / Customers have the option to choose from top OpenAI frontier models in Fusion SAST Checkmarx , a leader in agentic application security, today announced that OpenAI’s new frontier model,...",
+      "content": "MOUNTAIN VIEW, Calif., Dec. 01, 2026 /GLOBE NEWSWIRE - AsiaNet /\nCustomers have the option to choose from top OpenAI frontier models in Fusion SAST\nCheckmarx , a leader in agentic application security, today announced that OpenAI’s new frontier model... [2878 chars]",
+      "url": "https://www.tribuneindia.com/news/business/checkmarx-brings-openais-gpt-6-astra-to-fusion-static-application-security-testing/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYThhNDU2MGMwLWVlNDYtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "publishedAt": "2026-12-02T11:49:20Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "90930a96a3b9b2604410ff1442aff72c",
+      "title": "'Privacy protection can't afford to stand still' - IPVanish expands post-quantum protections and unveils new Linux app",
+      "description": "IPVanish kept its encryption efforts ahead of the curve with the addition of post-quantum cryptography and Linux app support",
+      "content": "IPVanish adds post-quantum cryptography (PQC) to its apps\nPQC is implemented on WireGuard across all most-used VPN apps\nA new native Linux VPN app is also live for download on supported builds\nIPVanish has just doubled down on its next-generation pri... [3069 chars]",
+      "url": "https://www.techradar.com/vpn/vpn-services/privacy-protection-cant-afford-to-stand-still-ipvanish-expands-post-quantum-protections-and-unveils-new-linux-app",
+      "image": "https://cdn.mos.cms.futurecdn.net/uRjGLuUVadcWwMQTmRQuZF-2000-80.jpg",
+      "publishedAt": "2026-12-02T10:57:20Z",
+      "lang": "en",
+      "source": {
+        "id": "76684855c5d801b81fd06490668d04fe",
+        "name": "TechRadar",
+        "url": "https://www.techradar.com",
+        "country": "au"
+      }
+    },
+    {
+      "id": "85f4b09d092a6b42390cd1d24f77f0b1",
+      "title": "Has Anthropic’s AI put internet encryption at risk?",
+      "description": "Has Anthropic’s AI cracked encryption? Understand its latest mathematical breakthrough, fears over post-quantum cryptography and why your messages and online transactions remain safe for now.",
+      "content": "The AI company announced that its models had made a mathematical breakthrough that lowered its “long-term confidence” in two major post-quantum cryptographic standards, designed to withstand attacks even from quantum computers. It described its findi... [7694 chars]",
+      "url": "https://indianexpress.com/article/explained/explained-ai/anthropic-ai-encryption-breakthrough-post-quantum-cryptography-10988223/",
+      "image": "https://images.indianexpress.com/2026/12/AI-encryption.jpg",
+      "publishedAt": "2026-12-02T09:44:02Z",
+      "lang": "en",
+      "source": {
+        "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "4e3bb12fcfa7c86c52cefcaf1bec8bdc",
+      "title": "Coforge launches ADLC platform to scale enterprise AI agents",
+      "description": "Launched Agent Development Lifecycle (ADLC) platform powered by Nuuron. Provides a seven-stage governed path from business intent to production. Features zero-trust guardrails and scenario-based evaluations in Agent Playground. Aims to reduce deployment time and operating costs for enterprise AI agents.",
+      "content": "Coforge Limited launched its Agent Development Lifecycle (ADLC) platform, powered by Nuuron, to enable enterprises to move AI agents from pilot to production. The platform provides a governed path from business intent to trusted operational autonomy.... [6686 chars]",
+      "url": "https://scanx.trade/stock-market-news/companies/coforge-launches-adlc-platform-scale-enterprise-ai-agents/57737268",
+      "image": "https://news-images.dhan.co/coforge-launches-adlc-platform-scale-enterprise-ai-agents.jpg",
+      "publishedAt": "2026-12-02T06:07:57Z",
+      "lang": "en",
+      "source": {
+        "id": "f746366686e467440a63dd26dbb72053",
+        "name": "scanx.trade",
+        "url": "https://scanx.trade",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ab9a69df66ec129d077774bd6b06a6f3",
+      "title": "AI and encryption: What Anthropic found",
+      "description": "AI and encryption: what Anthropic’s findings mean for RSA and post-quantum cryptography Read more at straitstimes.com.",
+      "content": "NEW YORK – Over the long Thanksgiving weekend, rumours spread on social media that artificial intelligence technology built by Anthropic, a leading AI company, had broken an encryption algorithm designed to protect the world’s secrets.\nSoon, the rumo... [7997 chars]",
+      "url": "https://www.straitstimes.com/world/ai-has-not-cracked-encryption-yet-but-it-is-getting-closer",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/e1656545c5d32c0340d0470eea3079a9211edb7df45eca3d7f1350191655dfc7?t=og",
+      "publishedAt": "2026-12-02T03:58:00Z",
+      "lang": "en",
+      "source": {
+        "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+        "name": "The Straits Times",
+        "url": "https://www.straitstimes.com",
+        "country": "sg"
+      }
+    },
+    {
+      "id": "b5169e76f1b90c5ebad0e13dce7687eb",
+      "title": "Are AI models putting cryptography at risk?",
+      "description": "There is reason to worry. But Anthropic’s latest results do not threaten today’s security systems | World News",
+      "content": "IT HAS BEEN an anxious few days for anyone worried about security on the internet. For over a week rumours have been spreading that frontier artificial-intelligence companies were withholding breakthroughs in cryptography that could signal the end of... [3566 chars]",
+      "url": "https://www.hindustantimes.com/world-news/are-ai-models-putting-cryptography-at-risk-101796179084848.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/photo-1555949963-ff9fe0c870eb_1796179326817_BNYZ_1796179333416_0WXn_535fbf0a-0ac7-4fd4-9ee6-a290d887d699_csP1.jpg",
+      "publishedAt": "2026-12-02T02:42:32Z",
+      "lang": "en",
+      "source": {
+        "id": "21468bec836de1ebb209ff6f78fbfe3e",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}
