@@ -4,9 +4,9 @@ from collections import Counter, defaultdict
 from itertools import combinations
 from pathlib import Path
 
-from normalizer import clean_text, match_id, pair
-from storage import DATA, ROOT, atomic, save, write_csv
-from terminal_ui import name
+from core.normalizer import clean_text, match_id, pair
+from core.storage import DATA, ROOT, atomic, save, write_csv
+from core.terminal_ui import name
 
 INPUT_FILE = DATA / "all_articles.csv"
 OUTPUT_DIR = ROOT / "reports" / "exact_matches"

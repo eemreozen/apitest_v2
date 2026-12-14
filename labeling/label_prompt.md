@@ -12,10 +12,10 @@ Bu sohbette bir kez etiketleme programını çalıştır. En fazla 100 yeni habe
 
 ## 3. Terminal
 
-Çalışma dizinini `C:\Users\emreo\Desktop\apitest\apitest_v2` olarak ayarla. Kalıcı, etkileşimli bir terminalde (PTY) aşağıdaki komutu **bu sohbet boyunca yalnızca bir kere** başlat.
+Çalışma dizinini main.py dosyasının bulunduğu depo köküne ayarla. Kalıcı, etkileşimli bir terminalde (PTY) aşağıdaki komutu **bu sohbet boyunca yalnızca bir kere** başlat.
 
 ```powershell
-python -X utf8 -u label.py
+python -X utf8 -u -m labeling.label
 ```
 
 Aynı işlem ve terminal oturumu açık kalsın. Her `LABELS>` isteminde yanıtı **aynı Python sürecinin stdin girişine**, sonunda satır sonu olacak şekilde gönder. JSON'u kabuk komutu olarak çalıştırma. Terminal kesik çıktı gösterirse aynı oturumdan devamını oku. Grubun tamamına ulaşamıyorsan tahmin etme. Gerekirse `q` ile çık ve sorunu bildir. Etkileşimli giriş desteklenmiyorsa dur ve bunu bildir.

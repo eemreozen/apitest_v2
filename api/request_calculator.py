@@ -1,4 +1,4 @@
-"""python request_calculator.py ile dönem toplamlarını sorgular ve toplama maliyetini hesaplar."""
+"""python -m api.request_calculator ile dönem toplamlarını sorgular ve toplama maliyetini hesaplar."""
 
 # Sayım ayarları. Bu dosyayı doğrudan çalıştırdığınızda seçilen API'lere istek gönderilir.
 PROVIDERS = ["mediastack", "gnews", "newsapi"]  # Tek API için örnek ["gnews"]
@@ -23,12 +23,12 @@ from typing import Callable
 import requests
 from dotenv import dotenv_values
 
-import gnews_api
-import mediastack_api
-import newsapi_api
-from normalizer import digest, published
-from storage import DATA, ROOT, log_attempt, read_json, save
-from terminal_ui import name, note, progress_line, table, width
+from api import gnews_api
+from api import mediastack_api
+from api import newsapi_api
+from core.normalizer import digest, published
+from core.storage import DATA, ROOT, log_attempt, read_json, save
+from core.terminal_ui import name, note, progress_line, table, width
 
 UTC = timezone.utc
 APIS = {"mediastack": mediastack_api, "gnews": gnews_api, "newsapi": newsapi_api}

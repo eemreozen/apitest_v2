@@ -9,9 +9,9 @@ from tempfile import TemporaryDirectory
 from threading import Barrier, Lock, get_ident
 from unittest.mock import patch
 
-import label_agy as app
-from normalizer import digest, pair
-from storage import read_json, write_csv
+from labeling import label_agy as app
+from core.normalizer import digest, pair
+from core.storage import read_json, write_csv
 
 
 # Sahte süreç her açılışta farklı kimlik verir ve ilk turda geçersiz bir etiket döndürür.
@@ -23,7 +23,7 @@ for turn, line in enumerate(sys.stdin):
     event = json.loads(line)
     assert event['event'] == 'user'
     content = event['message']['content']
-    assert 'heading' not in content and 'python label.py' not in content
+    assert 'heading' not in content and '-m labeling.label' not in content
     articles = json.loads(content.splitlines()[-1])
     reply = {a['id']: int(a['title'].split()[-1]) % 2 for a in articles}
     if turn == 0:

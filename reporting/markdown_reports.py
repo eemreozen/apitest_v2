@@ -6,9 +6,9 @@ from math import ceil
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from analysis import group, metrics, observations, text_sets
-from storage import DATA, atomic, runs
-from terminal_ui import name
+from reporting.analysis import group, metrics, observations, text_sets
+from core.storage import DATA, atomic, runs
+from core.terminal_ui import name
 
 FILES = {"mediastack": "mediastack_api.md", "gnews": "gnew_api.md",
          "newsapi": "news_api.md", "general": "genel.md"}

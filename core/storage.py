@@ -8,9 +8,9 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 from typing import Iterator, TextIO
 
-from normalizer import FIELDS, digest, normalize
+from core.normalizer import FIELDS, digest, normalize
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
 

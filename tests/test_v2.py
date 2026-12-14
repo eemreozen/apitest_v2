@@ -14,14 +14,14 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-import analysis
-import collection
-import label
+from reporting import analysis
+from api import collection
+from labeling import label
 import main
-import request_calculator as calc
-import storage
-import terminal_ui as ui
-from normalizer import digest
+from api import request_calculator as calc
+from core import storage
+from core import terminal_ui as ui
+from core.normalizer import digest
 
 DAY = date(2026, 12, 12)
 NOW = datetime(2026, 12, 14, 12, tzinfo=timezone.utc)

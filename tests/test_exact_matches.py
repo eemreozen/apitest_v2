@@ -7,9 +7,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-import analysis
-from exact_matches import analyze_matches, calculate
-from normalizer import digest, match_id, pair
+from reporting import analysis
+from reporting.exact_matches import analyze_matches, calculate
+from core.normalizer import digest, match_id, pair
 
 
 # Aynı metnin farklı URL ve kayıt kimlikleriyle gelebilmesini temsil eder.

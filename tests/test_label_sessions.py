@@ -7,10 +7,10 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-import analysis
-import label
-from normalizer import digest, match_id, pair
-from storage import read_json, save, write_csv
+from reporting import analysis
+from labeling import label
+from core.normalizer import digest, match_id, pair
+from core.storage import read_json, save, write_csv
 
 
 # Haber kimliği gerçek dışa aktarımla aynı kuralla hesaplanır.

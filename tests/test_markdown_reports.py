@@ -2,7 +2,7 @@
 import unittest
 from unittest.mock import patch
 
-from markdown_reports import daily_table, generate, pct, safe, table
+from reporting.markdown_reports import daily_table, generate, pct, safe, table
 
 
 class ReportTests(unittest.TestCase):
@@ -29,10 +29,10 @@ class ReportTests(unittest.TestCase):
         from tempfile import TemporaryDirectory
         providers = ("gnews", "newsapi", "mediastack")
         jobs = [{"provider": p} for p in providers]
-        with TemporaryDirectory() as tmp, patch("markdown_reports.runs",return_value=[]), \
-                patch("markdown_reports.observations", return_value=(jobs,[],{})) as read, \
-                patch("markdown_reports.metrics",return_value={}), patch("builtins.print"), \
-                patch("markdown_reports.render",return_value="test") as render:
+        with TemporaryDirectory() as tmp, patch("reporting.markdown_reports.runs",return_value=[]), \
+                patch("reporting.markdown_reports.observations", return_value=(jobs,[],{})) as read, \
+                patch("reporting.markdown_reports.metrics",return_value={}), patch("builtins.print"), \
+                patch("reporting.markdown_reports.render",return_value="test") as render:
             root = Path(tmp)
             generate(root/"data")
             read.assert_called_once_with(root/"data",None,None)

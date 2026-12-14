@@ -6,11 +6,11 @@ from math import ceil
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from exact_matches import analyze_matches
-from normalizer import FIELDS, match_id
-from request_calculator import APIS
-from storage import DATA, attempts, read_json, runs, save, selected, write_csv
-from terminal_ui import STATUS_NAMES, details, name, results, table
+from reporting.exact_matches import analyze_matches
+from core.normalizer import FIELDS, match_id
+from api.request_calculator import APIS
+from core.storage import DATA, attempts, read_json, runs, save, selected, write_csv
+from core.terminal_ui import STATUS_NAMES, details, name, results, table
 
 METHOD = ("Günlük rastgele sayfa örneklemesi. Her bağımsız filtre ve UTC günü için önce "
           "en yeni sayfa, ardından gerekirse seçilen tek sayfa alınır. Haberler yakın saatlerde "

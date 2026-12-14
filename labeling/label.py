@@ -8,8 +8,8 @@ from contextlib import contextmanager
 from pathlib import Path
 from typing import Callable
 
-from normalizer import clean_pair, digest, pair, usable
-from storage import ROOT, read_json, save
+from core.normalizer import clean_pair, digest, pair, usable
+from core.storage import ROOT, read_json, save
 
 INPUT_FILE = "data/all_articles.csv"
 BATCH_SIZE = 20       # Tek bir JSON yanıtında istenecek en fazla haber sayısı.

@@ -14,8 +14,8 @@ from pathlib import Path
 from queue import Empty, Queue
 from threading import Event, Lock, Thread
 
-from label import INPUT_FILE, batch_data, prepare_labels, validate_input, writer_lock
-from storage import ROOT, save
+from labeling.label import INPUT_FILE, batch_data, prepare_labels, validate_input, writer_lock
+from core.storage import ROOT, save
 
 MODEL = "gemini-4-hydrogen-medium"
 WORKERS = 3           # Aynı anda açılacak bağımsız agy süreçleri.
@@ -27,7 +27,7 @@ TIMEOUT = 300         # Bir yanıt için beklenecek en uzun süre (saniye).
 
 # Manuel talimatın sadece sınıflandırma bölümünü kullanır. Model komut çalıştırmayacak.
 def instructions() -> str:
-    text = (ROOT / "label_prompt.md").read_text(encoding="utf-8-sig")
+    text = Path(__file__).with_name("label_prompt.md").read_text(encoding="utf-8-sig")
     _, start, rest = text.partition("## 4. İkili etiketleme kriterleri")
     rules, end, _ = rest.partition("## 5.")
     if not start or not end or not rules.strip():

@@ -8,18 +8,18 @@ Yazılım ve mühendislik alanlarında eğitim içeriğine dönüştürülebilec
 
 ## Python kodlarını hangi sırayla çalıştırdık?
 
-Komutlar `apitest_v2` klasöründe çalışır.
+Komutları deponun kök dizininde çalıştırın. Paketlerin içindeki komutlar için `python -m` kullanın.
 
 | Sıra | Komut | Neden kullandık? |
 | ---: | --- | --- |
-| 1 | `python request_calculator.py` | Haberleri çekmeden önce her API için kaç isteğe ihtiyaç duyacağımızı tahmin ettik. |
+| 1 | `python -m api.request_calculator` | Haberleri çekmeden önce her API için kaç isteğe ihtiyaç duyacağımızı tahmin ettik. |
 | 2 | `python main.py` | Tüm API’leri seçerek her gün ve filtre için rastgele bir sayfadan haber topladık. |
 | 3 | `python main.py --retry-failed <run_id>` | NewsAPI’de başarısız olan işleri, tamamlanan sayfaları yeniden indirmeden tekrar denedik. |
-| 4 | `python storage.py` | Seçilen haberleri ortak alanlarla [tek bir CSV dosyasında](data/all_articles.csv) birleştirdik. |
-| 5 | `python exact_matches.py` | Başlık ve açıklamaları temizleyip karşılaştırarak hangi haberlerin birden fazla sorguda veya API’de yer aldığını belirledik. |
-| 6 | `python label_agy.py` | Gemini’ye haberleri 20’şerli gruplar halinde değerlendirttik ve her 100 haberde yeni bir sohbet başlattık. |
-| 7 | `python analysis.py --details` | Kaydedilen etiketleri haberlerle eşleştirerek API sonuçlarını, ayrıntılı tabloları ve grafikleri ürettik. |
-| 8 | `python markdown_reports.py` | Üç API raporunu ve genel karşılaştırmayı aynı verilerden oluşturduk. |
+| 4 | `python -m core.storage` | Seçilen haberleri ortak alanlarla [tek bir CSV dosyasında](data/all_articles.csv) birleştirdik. |
+| 5 | `python -m reporting.exact_matches` | Başlık ve açıklamaları temizleyip karşılaştırarak hangi haberlerin birden fazla sorguda veya API’de yer aldığını belirledik. |
+| 6 | `python -m labeling.label_agy` | Gemini’ye haberleri 20’şerli gruplar halinde değerlendirttik ve her 100 haberde yeni bir sohbet başlattık. |
+| 7 | `python -m reporting.analysis --details` | Kaydedilen etiketleri haberlerle eşleştirerek API sonuçlarını, ayrıntılı tabloları ve grafikleri ürettik. |
+| 8 | `python -m reporting.markdown_reports` | Üç API raporunu ve genel karşılaştırmayı aynı verilerden oluşturduk. |
 
 ## API sonuçları
 
@@ -58,15 +58,27 @@ Aynı haber birden fazla API’de varsa toplamda bir kez sayıldı. **Etiketleme
 - [Haber kesişimleri](reports/exact_matches/report.md) deneyler ve API’ler arasındaki ortak haber sayılarını verir.
 - [Tablolar ve grafikler](reports/general/report.md) günlük dağılımları, yayın saatlerini ve etiket sonuçlarını gösterir.
 
+## Proje dizinleri
+
+| Konum | İçerik |
+| --- | --- |
+| [main.py](main.py) | Haber toplama menüsü ve başarısız işleri yeniden başlatma komutu |
+| [api/](api/) | Mediastack, GNews ve NewsAPI istemcileri, istek hesabı ve günlük örnekleme |
+| [labeling/](labeling/) | Otomatik ve elle etiketleme kodları ile model talimatı |
+| [core/](core/) | Ortak haber biçimi, kayıt işlemleri ve terminal görünümü |
+| [reporting/](reporting/) | Kesişim hesapları, istatistikler ve Markdown raporlarını üreten kod |
+| [data/](data/) | Ham haberler, birleştirilmiş veri, çalışma kayıtları ve etiketler |
+| [reports/](reports/) | Analiz sonuçları, tablolar ve grafikler |
+| [tests/](tests/) | Çevrimdışı testler |
+
 <details>
 <summary>Kurulum, API ayarları, örnekleme yöntemi ve testler</summary>
 
 ## Kurulum
 
-Python 3.10 veya üzeriyle PowerShell'de proje kökünden başlayın.
+Python 3.10 veya üzeriyle PowerShell'de depo klasörünü açın.
 
 ```powershell
-Set-Location .\apitest_v2
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
@@ -111,7 +123,7 @@ Her sağlayıcı, UTC günü ve bağımsız filtre ayrı bir iştir. İlk istek 
 
 ## Bağımsız istek hesabı
 
-[request_calculator.py](request_calculator.py) dosyasının en üstündeki ayarları düzenleyin ve `python request_calculator.py` çalıştırın. Menü veya ek onay yoktur. **Varsayılan ayarlar her çalıştırmada 18 dönem sayımı isteği gönderebilir.** Bu işlem günlük haber örneklemesini başlatmaz.
+[request_calculator.py](api/request_calculator.py) dosyasının en üstündeki ayarları düzenleyin ve `python -m api.request_calculator` çalıştırın. Menü veya ek onay yoktur. **Varsayılan ayarlar her çalıştırmada 18 dönem sayımı isteği gönderebilir.** Bu işlem günlük haber örneklemesini başlatmaz.
 
 | Ayar | Etkisi |
 |---|---|
@@ -126,7 +138,7 @@ Her sağlayıcı, UTC günü ve bağımsız filtre ayrı bir iştir. İlk istek 
 Kayıtlı örneği çevrimdışı kontrol etmek için aşağıdaki komutu kullanın.
 
 ```powershell
-python request_calculator.py --days 14 --end 2026-12-12 --offline
+python -m api.request_calculator --days 14 --end 2026-12-12 --offline
 ```
 
 29 Kasım–12 Aralık 2026 için kayıtlı 18 filtre 16.670 eşleşme ve sıfır yeni sayım çağrısıyla 252–404 toplama isteği verir. Sağlayıcı bazında aralıklar 56–71, 98–183 ve 98–150'dir. Bu sonuçlar o döneme özgüdür. Eşleşmeler filtreler arasında tekrarlanabilir.
@@ -148,32 +160,32 @@ Her HTTP denemesi gönderim öncesinde günlüğe yazılır. Yerel sayaç sağla
 `apitest_v2` klasöründe aşağıdaki komutu bir kez çalıştırın.
 
 ```powershell
-python -X utf8 label_agy.py
+python -X utf8 -m labeling.label_agy
 ```
 
-Oturum açılmış bir Antigravity CLI gerekir. `agy models` listesinde `gemini-4-hydrogen-medium` bulunmalıdır. Python [agy akış modunu](https://antigravity.google/docs/cli/headless/) kullanır. Her turda Gemini'ye sınıflandırma ölçütleri, kısa kimlikler ve temizlenmiş başlıklarla açıklamalar gönderilir. Bu işlem model kotası kullanır. Kod, `label_prompt.md` dosyasının 4. bölümündeki ölçütleri okur.
+Oturum açılmış bir Antigravity CLI gerekir. `agy models` listesinde `gemini-4-hydrogen-medium` bulunmalıdır. Python [agy akış modunu](https://antigravity.google/docs/cli/headless/) kullanır. Her turda Gemini'ye sınıflandırma ölçütleri, kısa kimlikler ve temizlenmiş başlıklarla açıklamalar gönderilir. Bu işlem model kotası kullanır. Kod, `labeling/label_prompt.md` dosyasının 4. bölümündeki ölçütleri okur.
 
-Bir Python komutu varsayılan olarak **3 bağımsız agy süreci** başlatır. Ayrı pencereler açmanıza gerek yoktur. `python label_agy.py --workers 2` iki süreç kullanır. Kalıcı ayar için `label_agy.py` başındaki `WORKERS` değerini değiştirebilirsiniz. Bu süreçler aynı agy hesabını kullanır.
+Bir Python komutu varsayılan olarak **3 bağımsız agy süreci** başlatır. Ayrı pencereler açmanıza gerek yoktur. `python -m labeling.label_agy --workers 2` iki süreç kullanır. Kalıcı ayar için `labeling/label_agy.py` başındaki `WORKERS` değerini değiştirebilirsiniz. Bu süreçler aynı agy hesabını kullanır.
 
 Python her sürece sıradaki en fazla 100 benzersiz haberi verir (`SESSION_LIMIT`). Her sohbet 20'lik gruplar (`BATCH_SIZE`) işler. İşini erken bitiren süreç yeni bir sohbetle sıradaki 100 habere geçer. Terminalde `T2:S5(40/100)` ikinci sürecin beşinci sohbette 100 haberden 40'ını kaydettiğini gösterir. Sohbet numarası her çalıştırmada yeniden başlar. Genel ilerleme kayıtlı tüm kararları içerir.
 
-Her doğrulanmış grup tek yazıcı üzerinden `data/labels/combined.json` dosyasına kaydedilir. Hatalı JSON veya eksik kimliklerde aynı grup en fazla üç kez denenir. Kota, bağlantı veya zaman aşımı hatalarında işlem durur. Ctrl+C ile de durdurabilirsiniz. Aynı komutu tekrar çalıştırdığınızda kaydedilen kararlar atlanır. İkinci bir etiketleme komutu aynı dosyaya yazamaz. `python -X utf8 label_agy.py --status` Gemini'ye istek göndermeden güncel sayıları verir.
+Her doğrulanmış grup tek yazıcı üzerinden `data/labels/combined.json` dosyasına kaydedilir. Hatalı JSON veya eksik kimliklerde aynı grup en fazla üç kez denenir. Kota, bağlantı veya zaman aşımı hatalarında işlem durur. Ctrl+C ile de durdurabilirsiniz. Aynı komutu tekrar çalıştırdığınızda kaydedilen kararlar atlanır. İkinci bir etiketleme komutu aynı dosyaya yazamaz. `python -X utf8 -m labeling.label_agy --status` Gemini'ye istek göndermeden güncel sayıları verir.
 
 ## Elle etiketleme
 
-[Gemini için talimatı](label_prompt.md) her yeni sohbette aynen verin. Program `data/all_articles.csv` dosyasını doğrudan okur. CSV'yi sohbete yüklemeniz gerekmez. Python model çağırmaz.
+[Gemini için talimatı](labeling/label_prompt.md) her yeni sohbette aynen verin. Program `data/all_articles.csv` dosyasını doğrudan okur. CSV'yi sohbete yüklemeniz gerekmez. Python model çağırmaz.
 
 ```powershell
-python -X utf8 -u label.py
+python -X utf8 -u -m labeling.label
 ```
 
-`label.py` başındaki `BATCH_SIZE = 20` bir yanıtta gösterilen haber sayısını, `SESSION_LIMIT = 100` bir çalıştırmada kaydedilebilecek yeni karar sayısını sınırlar. Sohbeti program algılayamaz. Her sohbette yalnızca bir kez çalıştırın ve eşzamanlı oturum açmayın. `SESSION_LIMIT_REACHED` çıktısından sonra yeni sohbet açın. `COMPLETE` bekleyen haber kalmadığını bildirir. `python -X utf8 label.py --status` dosya yazmadan ilerlemeyi gösterir.
+`labeling/label.py` başındaki `BATCH_SIZE = 20` bir yanıtta gösterilen haber sayısını, `SESSION_LIMIT = 100` bir çalıştırmada kaydedilebilecek yeni karar sayısını sınırlar. Sohbeti program algılayamaz. Her sohbette yalnızca bir kez çalıştırın ve eşzamanlı oturum açmayın. `SESSION_LIMIT_REACHED` çıktısından sonra yeni sohbet açın. `COMPLETE` bekleyen haber kalmadığını bildirir. `python -X utf8 -m labeling.label --status` dosya yazmadan ilerlemeyi gösterir.
 
 Her grupta kısa kimlik, başlık ve açıklama gösterilir. `LABELS>` istemine tek satırda örneğin `{"a14d58ef204c":1,"b95f05cb382d":0}` biçiminde, ekrandaki tüm kimlikleri birer kez içeren yanıt gönderin. Yalnızca 0 ve 1 tamsayıları geçerlidir. Her geçerli grup hemen kaydedilir. `q` ile çıkabilir veya kesintiden sonra aynı komutla devam edebilirsiniz. Tamamlanmamış grup tekrar gösterilir.
 
 ## Dosyalar ve raporlar
 
-`python markdown_reports.py` komutu [genel raporu](reports/genel.md), [Mediastack](reports/mediastack_api.md), [GNews](reports/gnew_api.md) ve [NewsAPI](reports/news_api.md) raporlarını aynı veri kesitinden yeniler. Etiketleme sürerken de çalıştırabilirsiniz. Yalnızca bu dört Markdown dosyasına yazar. Etiketleme bittikten sonra nihai sayılar için aynı komutu çalıştırın.
+`python -m reporting.markdown_reports` komutu [genel raporu](reports/genel.md), [Mediastack](reports/mediastack_api.md), [GNews](reports/gnew_api.md) ve [NewsAPI](reports/news_api.md) raporlarını aynı veri kesitinden yeniler. Etiketleme sürerken de çalıştırabilirsiniz. Yalnızca bu dört Markdown dosyasına yazar. Etiketleme bittikten sonra nihai sayılar için aynı komutu çalıştırın.
 
 | Yol | İçerik |
 |---|---|
@@ -188,19 +200,19 @@ Her grupta kısa kimlik, başlık ve açıklama gösterilir. `LABELS>` istemine 
 | `reports/<provider>/`, `reports/general/` | report.md, statistics.json, tables/ ve figures/ |
 
 ```powershell
-python storage.py
-python analysis.py --provider gnews
-python analysis.py --provider mediastack --details
-python analysis.py --details
+python -m core.storage
+python -m reporting.analysis --provider gnews
+python -m reporting.analysis --provider mediastack --details
+python -m reporting.analysis --details
 ```
 
-`storage.py` tüm çalışmaların seçilmiş sayfalarından deney dosyalarını ve ortak CSV'yi tekrar oluşturur. Raporları tek çalışmaya ayırmak için `--run-id` ile kayıtlı çalışma kimliğini ekleyin. Varsayılan kapsam tüm V2 çalışmalarıdır. Henüz çalışma yoksa sahte rapor üretilmez.
+`core/storage.py` tüm çalışmaların seçilmiş sayfalarından deney dosyalarını ve ortak CSV'yi tekrar oluşturur. Raporları tek çalışmaya ayırmak için `--run-id` ile kayıtlı çalışma kimliğini ekleyin. Varsayılan kapsam tüm V2 çalışmalarıdır. Henüz çalışma yoksa sahte rapor üretilmez.
 
 Bir metin Q1 ve Q2'de ayrı sayılır. Birleşik benzersiz sayıda tek kez yer alır. Metin kimliği kırpılmış başlık ve açıklamanın sıralı JSON gösteriminin SHA-256 özetidir. Kayıt kimliği oluşuma özgüdür. Etiketlenmemiş veya çelişkili kararlar negatif sayılmaz. Ham indirme sayısı arşivdeki ilk sayfayı da içerir. Yayıncı, kategori, tekrar, saat ve etiket analizleri seçili örneği kullanır. Kaldırılmış deneyler ve keşif karşılaştırmaları üretilmez.
 
 ## Birebir haber karşılaştırması
 
-`python exact_matches.py` ortak `data/all_articles.csv` dosyasını tek seferde okur. API isteği göndermez, etiket gerekmez. Dosyanın başındaki `INPUT_FILE` ve `OUTPUT_DIR` yollarını değiştirebilirsiniz. `python analysis.py --details` da tüm çalışmalar seçildiğinde aynı karşılaştırmayı arşivdeki seçilmiş sayfalardan üretir.
+`python -m reporting.exact_matches` ortak `data/all_articles.csv` dosyasını tek seferde okur. API isteği göndermez, etiket gerekmez. Dosyanın başındaki `INPUT_FILE` ve `OUTPUT_DIR` yollarını değiştirebilirsiniz. `python -m reporting.analysis --details` da tüm çalışmalar seçildiğinde aynı karşılaştırmayı arşivdeki seçilmiş sayfalardan üretir.
 
 Başlık ve açıklama ayrı alanlardır. Her birinde baştaki ve sondaki boşluklar kırpılır, satır sonları, sekmeler ve art arda gelen boşluklar tek boşluğa indirilir. U+FEFF ve U+200B kaldırılır ve Unicode NFC uygulanır. Harf büyüklüğü ve noktalama korunur. Bir alan eksikse boş metin kabul edilir. İki alan da boşsa veya kaldırılmış içerik işareti varsa kayıt karşılaştırma dışında kalır. URL, kaynak, tarih ve etiket eşitlik koşulu değildir. Aynı olayı farklı cümlelerle anlatan haberler ayrı sayılır.
 
@@ -229,5 +241,81 @@ python -X utf8 -m unittest discover -s tests -v
 ```
 
 Yalnızca V2 testleri sahte HTTP yanıtları ve geçici dizinler kullanır. Eski proje kökünde genel test keşfi çalıştırmayın. Bazı eski betikler canlı haber toplar. BERTrend entegrasyonu sonraki aşamadır.
+
+</details>
+
+## Önerilen ortak mimari
+
+V2’de haberleri topladık, metinleri karşılaştırdık ve her haberin eğitim içeriğine uygunluğunu değerlendirdik. Aşağıdaki şema bir sonraki aşamayı gösterir.
+
+Önerilen yapıda BERTrend ile konu keşfi ve teknoloji takibi aynı veriyi paralel inceler. Eğitim potansiyeli, konu adayları ortaya çıktıktan sonra değerlendirilir.
+
+```mermaid
+flowchart TD
+    A["Veri toplama"] --> B["Ön işleme"]
+    B --> C["Konu keşfi · BERTrend"]
+    B --> D["Teknoloji takibi"]
+    C --> E["Sinyalleri birleştirme"]
+    D --> E
+    E --> F["Eğitim değerlendirmesi · LLM"]
+    F --> G["Türkçe eğitim açığı analizi"]
+    G --> H["Öncelikli eğitim önerileri"]
+
+    classDef data fill:#E5F3FF,stroke:#4886B4,color:#123F65
+    classDef analysis fill:#F1ECFF,stroke:#8264BD,color:#432B72
+    classDef result fill:#E2F6EF,stroke:#33866C,color:#154D3C
+    class A,B data
+    class C,D,E analysis
+    class F,G,H result
+```
+
+| Bileşen | Görevi |
+|:--|:--|
+| **Veri toplama** | Farklı API’lerden gelen ham kayıtları yayıncı, tarih ve sorgu bilgisiyle saklar. |
+| **Ön işleme** | Metinleri ortak biçime getirir, kopyaları ayıklar ve bağımsız yayıncıların izini korur. |
+| **Konu keşfi · BERTrend** | Benzer haberleri gruplar ve zamanla görünürlüğü artan yeni konuları arar. |
+| **Teknoloji takibi** | Bilinen teknolojilerin farklı adlarını eşleştirir ve günlük haberler içindeki paylarını izler. |
+| **Sinyalleri birleştirme** | İki analizdeki ortak adayları birleştirir, yalnızca birinde görülenleri de korur. |
+| **Eğitim değerlendirmesi · LLM** | Örnek haberlerden hangi teknik becerinin kimlere öğretilebileceğini değerlendirir. |
+| **Türkçe eğitim açığı analizi** | Türkiye’deki talep göstergelerini Türkçe ve İngilizce eğitim kaynaklarıyla karşılaştırır. |
+| **Öncelikli eğitim önerileri** | Konuları trendin gücüne ve eğitim açığına göre sıralar, her önerinin gerekçesini gösterir. |
+
+### Önerilen proje sınıfları
+
+`Application`, komut satırından ve Streamlit arayüzünden gelen istekleri aynı sınıflarla çalıştırır. Kutuların içindeki açıklamalar her sınıfın görevini, oklar ise hangi sınıfları kullandığını gösterir.
+
+[![Trend Gap Finder sınıf şeması. Application veri hazırlama, trend analizi ve eğitim fırsatlarını yönetir.](docs/SINIF_YAPISI.svg)](docs/SINIF_YAPISI.svg)
+
+<details>
+<summary>Sınıf ilişkilerini Mermaid ile görüntüle</summary>
+
+```mermaid
+classDiagram
+    direction TB
+    CLI --> Application
+    Streamlit --> Application
+    Application ..> ConfigManager
+    Application ..> LogManager
+    Application ..> DatabaseManager
+    Application --> APIManager
+    Application --> PreprocessingManager
+    Application --> TrendManager
+    Application --> OpportunityManager
+    APIManager --> QuotaManager
+    APIManager --> BaseProvider
+    BaseProvider <|-- NewsAPIProvider
+    BaseProvider <|-- GNewsProvider
+    BaseProvider <|-- MediastackProvider
+    BaseProvider <|-- MediumProvider
+    PreprocessingManager --> DuplicateDetector
+    TrendManager --> BERTrendEngine
+    TrendManager --> EntityTrendEngine
+    EntityTrendEngine --> TechnologyRegistry
+    TrendManager --> SignalFusion
+    OpportunityManager --> LLMManager
+    OpportunityManager --> ValidationManager
+    OpportunityManager --> OpportunityScorer
+    OpportunityManager --> CurriculumGenerator
+```
 
 </details>

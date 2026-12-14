@@ -5,10 +5,10 @@ from pathlib import Path
 
 import requests
 
-from collection import FAILED, RETRYABLE, create_run, execute, make_plan
-from request_calculator import APIS, api_key, check_window, period, selected_queries, utc_now
-from storage import DATA, read_json, runs
-from terminal_ui import STATUS_NAMES, name, note, progress_line, screen
+from api.collection import FAILED, RETRYABLE, create_run, execute, make_plan
+from api.request_calculator import APIS, api_key, check_window, period, selected_queries, utc_now
+from core.storage import DATA, read_json, runs
+from core.terminal_ui import STATUS_NAMES, name, note, progress_line, screen
 
 # Haber toplama ayarları. None olan bitiş tarihi UTC bugünden iki gün öncesidir.
 DAYS = 14
