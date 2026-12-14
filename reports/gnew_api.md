@@ -1,9 +1,20 @@
 # GNews API — Veri Toplama Deney Raporu
 
 **İnceleme dönemi** 29.11.2026 – 12.12.2026 (14 gün, UTC)  
-**Veri kesiti** 14.12.2026 11:40:32 UTC · Etiketleme 607/607 (%100,00)
+**Veri kesiti** 14.12.2026 12:03:03 UTC · Etiketleme 607/607
 
 [Mediastack API](mediastack_api.md) · [NewsAPI](news_api.md) · [Genel rapor](genel.md)
+
+## Terimler ve sayım kuralları
+
+- **Deney** bir sorgu veya filtre grubudur. **İş** bir UTC günü için tek bir filtrenin çalıştırılmasıdır. **İstek** API’ye yapılan her çağrıdır. Bir iş birden fazla istek gerektirebilir.
+- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, **örnek** yalnızca analiz için seçilen sayfalardaki haberleri sayar.
+- **Kayıt** veri kümesindeki bir satırdır. Başlık ve açıklama temizlendikten sonra iki alan da aynıysa bu satırlar ilgili grupta tek bir **benzersiz metin** sayılır.
+- **Tekrarlanan metin** birden fazla kayıtta görülen haberdir. **Ek kopya** ilk kayıttan sonraki her kayıttır. Aynı haber üç kez gelirse 3 kayıt, 1 benzersiz metin, 1 tekrarlanan metin ve 2 ek kopya olur.
+- **Kesişim** iki API veya deneyde de bulunan ortak metinleri gösterir. **Birleşim** tüm gruplardaki metinleri bir araya getirir ve her metni bir kez sayar.
+- **Etiketli** sütunu modelin değerlendirdiği metinleri, **bekleyen** sütunu henüz değerlendirmediklerini sayar. Model somut bir teknik eğitim konusu belirleyebildiyse **uygun (1)**, bilgi yetersizse veya içerik konu dışıysa **0** verir.
+- **Yalnız burada** diğer hiçbir grupta bulunmayan metinleri gösterir. **Yalnız burada uygun** bunların eğitim için uygun bulunan kısmıdır.
+- **Uygunluk** etiketlenen metinlerin yüzde kaçının uygun bulunduğunu gösterir. **Uygun / istek** uygun metin sayısının haber isteği sayısına bölümüdür.
 
 ## GNews API uç noktaları
 
@@ -21,13 +32,9 @@ Etiketlenen 607 metnin **93 tanesi (%15,32)** teknik eğitim konusu olarak değe
 
 Amaç, teknik eğitim konusu olabilecek haberleri hangi kaynak ve sorguların sağladığını ölçmek. Her UTC günü ve filtre için önce en yeni sayfa alındı. Erişilebilir sayfalar arasından seçilen sayfa farklıysa ikinci bir istek yapıldı. Yalnız seçilen sayfadaki haberler örneğe girdi.
 
-### 1.1. Kullanılan ölçütler
+### 1.1. Haberleri nasıl karşılaştırdık?
 
-- **İş¹** tamamlanan iş sayısını ve planlanan iş sayısını gösterir. **Kapsama** örnek sayısının eşleşme sayısına oranıdır.
-- **Eşleşme** günlük ilk yanıtlardaki sonuç sayılarının toplamıdır. Aynı haber birkaç kez eşleşebilir.
-- **Ham kayıt** arşivlenen sayfalardaki tüm satırları kapsar. **Örnek** analiz için seçilmiş satırlardır.
-- **Benzersiz metin** için başlık ve açıklama ayrı temizlenir. Unicode NFC uygulanır, görünmez ayraçlar kaldırılır, boşluklar sadeleştirilir. Harf büyüklüğü ve noktalama korunur. İki alan da eşleşmelidir.
-- **Uygunluk** uygun metin sayısının etiketli benzersiz metin sayısına oranıdır. Bekleyenler paydaya girmez.
+Başlığı ve açıklamayı ayrı ayrı temizledik. Unicode NFC uyguladık, görünmez ayraçları kaldırdık ve art arda gelen boşlukları tek boşluğa indirdik. Harf büyüklüğünü ve noktalama işaretlerini koruduk. Bir haberin iki kaydını aynı saymak için her iki alanın da eşleşmesini şart koştuk.
 
 ## 2. Arama kapsamı ve sayfa seçimi (`/api/v4/search`)
 
@@ -64,15 +71,15 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 
 ### 3.2. Sorgu sonuçları
 
-| Kapsam | İş¹ | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz | Kapsama |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 14/14 | 19 | 146 | 143 | 93 | 90 | %63,70 |
-| Q2 Web / Mobil | 14/14 | 23 | 160 | 150 | 60 | 58 | %37,50 |
-| Q3 Bulut / DevOps | 14/14 | 14 | 30 | 30 | 30 | 22 | %100,00 |
-| Q4 Veri mühendisliği | 14/14 | 18 | 206 | 138 | 98 | 97 | %47,57 |
-| Q5 Yapay zekâ | 14/14 | 27 | 1.199 | 264 | 134 | 124 | %11,18 |
-| Q6 Güvenlik | 14/14 | 22 | 583 | 199 | 119 | 113 | %20,41 |
-| Q7 Sistemler | 14/14 | 24 | 443 | 207 | 117 | 109 | %26,41 |
+| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Q1 Geliştirme | 14/14 | 19 | 146 | 143 | 93 | 90 |
+| Q2 Web / Mobil | 14/14 | 23 | 160 | 150 | 60 | 58 |
+| Q3 Bulut / DevOps | 14/14 | 14 | 30 | 30 | 30 | 22 |
+| Q4 Veri mühendisliği | 14/14 | 18 | 206 | 138 | 98 | 97 |
+| Q5 Yapay zekâ | 14/14 | 27 | 1.199 | 264 | 134 | 124 |
+| Q6 Güvenlik | 14/14 | 22 | 583 | 199 | 119 | 113 |
+| Q7 Sistemler | 14/14 | 24 | 443 | 207 | 117 | 109 |
 
 ## 4. Haber hacmi ve dağılımı
 
@@ -152,110 +159,110 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 
 Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.
 
-| Deney | Örnek | Benzersiz | Örnek payı |
-| :--- | ---: | ---: | ---: |
-| Q5 Yapay zekâ | 134 | 124 | %20,58 |
-| Q6 Güvenlik | 119 | 113 | %18,28 |
-| Q7 Sistemler | 117 | 109 | %17,97 |
-| Q4 Veri mühendisliği | 98 | 97 | %15,05 |
-| Q1 Geliştirme | 93 | 90 | %14,29 |
-| Q2 Web / Mobil | 60 | 58 | %9,22 |
-| Q3 Bulut / DevOps | 30 | 22 | %4,61 |
+| Deney | Örnek | Benzersiz |
+| :--- | ---: | ---: |
+| Q5 Yapay zekâ | 134 | 124 |
+| Q6 Güvenlik | 119 | 113 |
+| Q7 Sistemler | 117 | 109 |
+| Q4 Veri mühendisliği | 98 | 97 |
+| Q1 Geliştirme | 93 | 90 |
+| Q2 Web / Mobil | 60 | 58 |
+| Q3 Bulut / DevOps | 30 | 22 |
 
 ### 4.5. Yayıncı dağılımı
 
 En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı eksik olan yayıncılar için bağlantının alan adı kullanıldı.
 
-| Yayıncı | Örnek | Pay | Benzersiz | Etiketli | Uygun |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| The Economic Times | 41 | %6,30 | 39 | 39 | 6 |
-| The Manila Times | 33 | %5,07 | 32 | 32 | 6 |
-| XDA Developers | 22 | %3,38 | 22 | 22 | 5 |
-| NewsBytes | 16 | %2,46 | 16 | 16 | 2 |
-| Times of India | 15 | %2,30 | 15 | 15 | 2 |
-| TechBullion | 13 | %2,00 | 12 | 12 | 6 |
-| PR Newswire UK | 12 | %1,84 | 12 | 12 | 0 |
-| Seeking Alpha | 12 | %1,84 | 12 | 12 | 0 |
-| The Tribune | 11 | %1,69 | 11 | 11 | 0 |
-| Livemint | 10 | %1,54 | 10 | 10 | 3 |
+| Yayıncı | Örnek | Benzersiz | Etiketli | Uygun |
+| :--- | ---: | ---: | ---: | ---: |
+| The Economic Times | 41 | 39 | 39 | 6 |
+| The Manila Times | 33 | 32 | 32 | 6 |
+| XDA Developers | 22 | 22 | 22 | 5 |
+| NewsBytes | 16 | 16 | 16 | 2 |
+| Times of India | 15 | 15 | 15 | 2 |
+| TechBullion | 13 | 12 | 12 | 6 |
+| PR Newswire UK | 12 | 12 | 12 | 0 |
+| Seeking Alpha | 12 | 12 | 12 | 0 |
+| The Tribune | 11 | 11 | 11 | 0 |
+| Livemint | 10 | 10 | 10 | 3 |
 
 ### 4.6. Seçilen sayfalar ve yayın saatleri
 
 İçinde haber bulunan seçili sayfalar, sayfa numarasına göre sayıldı.
 
-| Sayfa | İş | İş payı |
-| :--- | ---: | ---: |
-| 1 | 46 | %48,94 |
-| 2 | 23 | %24,47 |
-| 3 | 7 | %7,45 |
-| 4 | 6 | %6,38 |
-| 5 | 4 | %4,26 |
-| 6 | 1 | %1,06 |
-| 7 | 1 | %1,06 |
-| 8 | 1 | %1,06 |
-| 9 | 1 | %1,06 |
-| 10 | 2 | %2,13 |
-| 12 | 1 | %1,06 |
-| 13 | 1 | %1,06 |
+| Sayfa | İş |
+| :--- | ---: |
+| 1 | 46 |
+| 2 | 23 |
+| 3 | 7 |
+| 4 | 6 |
+| 5 | 4 |
+| 6 | 1 |
+| 7 | 1 |
+| 8 | 1 |
+| 9 | 1 |
+| 10 | 2 |
+| 12 | 1 |
+| 13 | 1 |
 
-| UTC yayın saati | Kayıt | Örnek payı |
-| :--- | ---: | ---: |
-| 00.00–03.59 | 114 | %17,51 |
-| 04.00–07.59 | 89 | %13,67 |
-| 08.00–11.59 | 137 | %21,04 |
-| 12.00–15.59 | 143 | %21,97 |
-| 16.00–19.59 | 112 | %17,20 |
-| 20.00–23.59 | 56 | %8,60 |
+| UTC yayın saati | Kayıt |
+| :--- | ---: |
+| 00.00–03.59 | 114 |
+| 04.00–07.59 | 89 |
+| 08.00–11.59 | 137 |
+| 12.00–15.59 | 143 |
+| 16.00–19.59 | 112 |
+| 20.00–23.59 | 56 |
 
 ## 5. Tekrar analizi
 
 ### 5.1. Deney içi tekrarlar
 
-| Kapsam | Örnek | Benzersiz | Tekrarlanan metin | Ek kopya | Tekrar oranı | Yalnız burada |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 93 | 90 | 1 | 3 | %3,23 | 88 |
-| Q2 Web / Mobil | 60 | 58 | 2 | 2 | %3,33 | 55 |
-| Q3 Bulut / DevOps | 30 | 22 | 3 | 8 | %26,67 | 20 |
-| Q4 Veri mühendisliği | 98 | 97 | 1 | 1 | %1,02 | 96 |
-| Q5 Yapay zekâ | 134 | 124 | 5 | 10 | %7,46 | 120 |
-| Q6 Güvenlik | 119 | 113 | 2 | 6 | %5,04 | 113 |
-| Q7 Sistemler | 117 | 109 | 5 | 8 | %6,84 | 109 |
+| Kapsam | Örnek | Benzersiz | Tekrarlanan metin | Ek kopya | Yalnız burada |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Q1 Geliştirme | 93 | 90 | 1 | 3 | 88 |
+| Q2 Web / Mobil | 60 | 58 | 2 | 2 | 55 |
+| Q3 Bulut / DevOps | 30 | 22 | 3 | 8 | 20 |
+| Q4 Veri mühendisliği | 98 | 97 | 1 | 1 | 96 |
+| Q5 Yapay zekâ | 134 | 124 | 5 | 10 | 120 |
+| Q6 Güvenlik | 119 | 113 | 2 | 6 | 113 |
+| Q7 Sistemler | 117 | 109 | 5 | 8 | 109 |
 
-Bir metin üç kez görüldüğünde bir tekrarlanan metin ve iki ek kopya sayılır. **44 ek kopyanın** 38 tanesi deney içinde, 6 tanesi deney kapsamları birleştirilirken ortaya çıktı.
+**44 ek kopyanın** 38 tanesi deney içinde, 6 tanesi deney kapsamları birleştirilirken ortaya çıktı.
 
 ### 5.2. Deneyler arası kesişim
 
-| A | B | Ortak | Ortak etiketli | Ortak uygun | Ortak / birleşim |
-| :--- | :--- | ---: | ---: | ---: | ---: |
-| Q1 | Q2 | 0 | 0 | 0 | %0,00 |
-| Q1 | Q3 | 0 | 0 | 0 | %0,00 |
-| Q1 | Q4 | 0 | 0 | 0 | %0,00 |
-| Q1 | Q5 | 2 | 2 | 0 | %0,94 |
-| Q1 | Q6 | 0 | 0 | 0 | %0,00 |
-| Q1 | Q7 | 0 | 0 | 0 | %0,00 |
-| Q2 | Q3 | 1 | 1 | 1 | %1,27 |
-| Q2 | Q4 | 1 | 1 | 0 | %0,65 |
-| Q2 | Q5 | 1 | 1 | 0 | %0,55 |
-| Q2 | Q6 | 0 | 0 | 0 | %0,00 |
-| Q2 | Q7 | 0 | 0 | 0 | %0,00 |
-| Q3 | Q4 | 0 | 0 | 0 | %0,00 |
-| Q3 | Q5 | 1 | 1 | 1 | %0,69 |
-| Q3 | Q6 | 0 | 0 | 0 | %0,00 |
-| Q3 | Q7 | 0 | 0 | 0 | %0,00 |
-| Q4 | Q5 | 0 | 0 | 0 | %0,00 |
-| Q4 | Q6 | 0 | 0 | 0 | %0,00 |
-| Q4 | Q7 | 0 | 0 | 0 | %0,00 |
-| Q5 | Q6 | 0 | 0 | 0 | %0,00 |
-| Q5 | Q7 | 0 | 0 | 0 | %0,00 |
-| Q6 | Q7 | 0 | 0 | 0 | %0,00 |
+| A | B | Ortak | Ortak etiketli | Ortak uygun |
+| :--- | :--- | ---: | ---: | ---: |
+| Q1 | Q2 | 0 | 0 | 0 |
+| Q1 | Q3 | 0 | 0 | 0 |
+| Q1 | Q4 | 0 | 0 | 0 |
+| Q1 | Q5 | 2 | 2 | 0 |
+| Q1 | Q6 | 0 | 0 | 0 |
+| Q1 | Q7 | 0 | 0 | 0 |
+| Q2 | Q3 | 1 | 1 | 1 |
+| Q2 | Q4 | 1 | 1 | 0 |
+| Q2 | Q5 | 1 | 1 | 0 |
+| Q2 | Q6 | 0 | 0 | 0 |
+| Q2 | Q7 | 0 | 0 | 0 |
+| Q3 | Q4 | 0 | 0 | 0 |
+| Q3 | Q5 | 1 | 1 | 1 |
+| Q3 | Q6 | 0 | 0 | 0 |
+| Q3 | Q7 | 0 | 0 | 0 |
+| Q4 | Q5 | 0 | 0 | 0 |
+| Q4 | Q6 | 0 | 0 | 0 |
+| Q4 | Q7 | 0 | 0 | 0 |
+| Q5 | Q6 | 0 | 0 | 0 |
+| Q5 | Q7 | 0 | 0 | 0 |
+| Q6 | Q7 | 0 | 0 | 0 |
 
-Yalnız burada sütunu, diğer hiçbir grupta görünmeyen metinleri sayar. Bir haber üç grupta görünürse üç ikili kesişime de girer.
+Bir haber üç grupta görünürse üç ikili kesişime de girer.
 
 ## 6. LLM ile eğitim içeriği uygunluğu
 
 Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, araç veya yöntem çıkarılabiliyorsa 1 verir. Konu belirsizse veya teknik bilgi yetersizse karar 0 olur. Aynı metnin bütün kopyaları aynı kararı kullanır.
 
-### 6.1. Kapsama göre uygunluk
+### 6.1. Deney bazında uygunluk
 
 | Kapsam | Benzersiz | Etiketli | Bekleyen | Uygun | 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -267,7 +274,7 @@ Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, ara
 | Q6 Güvenlik | 113 | 113 | 0 | 21 | 92 | %18,58 | 21 | 0,95 |
 | Q7 Sistemler | 109 | 109 | 0 | 8 | 101 | %7,34 | 8 | 0,33 |
 
-Birleşimde **93 uygun**, 514 olumsuz veya yetersiz ve 0 bekleyen metin var. Uygunluk yalnız etiketli metinler üzerinden hesaplandı. İstek başına uygun metin sayısı, şu ana kadar doğrulanan uygun metinlerin haber isteği sayısına bölümüdür.
+Birleşimde **93 uygun**, 514 olumsuz veya yetersiz ve 0 bekleyen metin var.
 
 ### 6.2. Uygun haberlerin kategorileri
 
@@ -301,7 +308,7 @@ Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde 
 
 Q5 Yapay zekâ grubunda diğer gruplarda bulunmayan **120 metin** var. Örnek genelinde 192 yayıncı adı görüldü. 4 kayıtta açıklama eksik.
 
-En büyük kesişim Q1 Geliştirme ve Q5 Yapay zekâ arasında görüldü (**2 ortak metin**). Bu kesitte en fazla uygun metni **Q1 Geliştirme** sağladı. Etiketlenen 90 metnin 24 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 10.00–10.59 UTC idi (47 kayıt, %7,22).
+En büyük kesişim Q1 Geliştirme ve Q5 Yapay zekâ arasında görüldü (**2 ortak metin**). Bu kesitte en fazla uygun metni **Q1 Geliştirme** sağladı. Etiketlenen 90 metnin 24 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 10.00–10.59 UTC idi (47 kayıt).
 
 ### 7.2. Sınırlılıklar
 
@@ -330,6 +337,6 @@ Rastgele sayfa seçimi günün bütün saatlerine eşit ağırlık vermez. Aynı
 
 Q5 Yapay zekâ sorgusunda 124 benzersiz metin bulundu. Bunların 120 tanesi yalnız bu sorguda görüldü. Küçük sayfa boyutu, yüksek hacimli sorgularda günlük sonuçların daha küçük bir bölümünü örneğe taşıyor.
 
-Yalnız **Q1 Geliştirme** kullanılsaydı 93 uygun metnin 24 tanesine ulaşılacaktı (%25,81). Diğer gruplar 69 ek uygun metin sağladı.
+Yalnız **Q1 Geliştirme** kullanılsaydı 93 uygun metnin 24 tanesine ulaşılacaktı. Diğer gruplar 69 ek uygun metin sağladı.
 
 [Birleşik veri](../data/all_articles.csv) · [İstek günlüğü](../data/requests.jsonl)

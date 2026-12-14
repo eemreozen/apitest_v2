@@ -2,15 +2,24 @@
 
 2026-11-29 – 2026-12-12 UTC
 
-6899 kayıt içinde **5999 benzersiz haber**, 900 fazladan kopya ve 0 kapsam dışı kayıt var.
+## Terimler ve sayım kuralları
 
-637 farklı haber birden çok kez görüldü. Fazladan kopyaların 312 tanesi aynı deney içinde, 555 tanesi aynı API’nin farklı deneylerinde, 33 tanesi farklı API’ler birleştirilirken ortaya çıktı.
+- **Kayıt** veri kümesindeki bir satırdır. Başlık ve açıklama temizlendikten sonra iki alan da aynıysa bu satırlar ilgili grupta tek bir **benzersiz metin** sayılır.
+- **Tekrarlanan metin** birden fazla kayıtta görülen haberdir. **Ek kopya** ilk kayıttan sonraki her kayıttır. Aynı haber üç kez gelirse 3 kayıt, 1 benzersiz metin, 1 tekrarlanan metin ve 2 ek kopya olur.
+- **Kesişim** iki API veya deneyde de bulunan ortak metinleri gösterir. **Birleşim** tüm gruplardaki metinleri bir araya getirir ve her metni bir kez sayar.
+- **Yalnız A** ve **Yalnız B** karşılaştırılan iki gruptan sadece birinde görülen metinlerdir. **Kapsam dışı** kayıtların metni boş veya kaldırılmıştır.
+
+## Özet
+
+6899 kayıt içinde **5999 benzersiz haber**, 900 ek kopya ve 0 kapsam dışı kayıt var.
+
+637 farklı haber birden çok kez görüldü. Ek kopyaların 312 tanesi aynı deney içinde, 555 tanesi aynı API’nin farklı deneylerinde, 33 tanesi farklı API’ler birleştirilirken ortaya çıktı.
 
 Başlık ve açıklama ayrı ayrı temizlenir. Unicode NFC, görünmez boşlukların temizlenmesi, uç boşlukların kırpılması ve boşluk dizilerinin tek boşluğa indirilmesi sonrasında iki alan da birebir aynı olmalıdır. Harf büyüklüğü ve noktalama korunur. Boş veya kaldırılmış metinler dışarıda kalır. Yalnızca örneğe giren haberler karşılaştırılır. Kesişimler sağlayıcıların tüm yayın arşivlerine genellenemez.
 
 ## API bazında sonuçlar
 
-| API | Kayıt | Benzersiz | Tekrarlanan haber | Fazladan kopya |
+| API | Kayıt | Benzersiz | Tekrarlanan metin | Ek kopya |
 |---|---:|---:|---:|---:|
 | GNews | 651 | 607 | 25 | 44 |
 | Mediastack | 1519 | 1394 | 80 | 125 |
@@ -28,9 +37,7 @@ En az iki API'de 33, tüm API'lerde 0 ortak haber var.
 
 ## Deney içindeki tekrarlar
 
-Bir haber aynı deneyde üç kez geçerse bir tekrarlanan haber ve iki fazladan kopya sayılır.
-
-| Deney | Kayıt | Benzersiz | Tekrarlanan haber | Fazladan kopya |
+| Deney | Kayıt | Benzersiz | Tekrarlanan metin | Ek kopya |
 |---|---:|---:|---:|---:|
 | GNews / Q1  Geliştirme | 93 | 90 | 1 | 3 |
 | GNews / Q2  Web / Mobil | 60 | 58 | 2 | 2 |

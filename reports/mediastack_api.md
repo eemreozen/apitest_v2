@@ -1,9 +1,20 @@
 # Mediastack API — Veri Toplama Deney Raporu
 
 **İnceleme dönemi** 29.11.2026 – 12.12.2026 (14 gün, UTC)  
-**Veri kesiti** 14.12.2026 11:40:32 UTC · Etiketleme 1.394/1.394 (%100,00)
+**Veri kesiti** 14.12.2026 12:03:03 UTC · Etiketleme 1.394/1.394
 
 [GNews API](gnew_api.md) · [NewsAPI](news_api.md) · [Genel rapor](genel.md)
+
+## Terimler ve sayım kuralları
+
+- **Deney** bir sorgu veya filtre grubudur. **İş** bir UTC günü için tek bir filtrenin çalıştırılmasıdır. **İstek** API’ye yapılan her çağrıdır. Bir iş birden fazla istek gerektirebilir.
+- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, **örnek** yalnızca analiz için seçilen sayfalardaki haberleri sayar.
+- **Kayıt** veri kümesindeki bir satırdır. Başlık ve açıklama temizlendikten sonra iki alan da aynıysa bu satırlar ilgili grupta tek bir **benzersiz metin** sayılır.
+- **Tekrarlanan metin** birden fazla kayıtta görülen haberdir. **Ek kopya** ilk kayıttan sonraki her kayıttır. Aynı haber üç kez gelirse 3 kayıt, 1 benzersiz metin, 1 tekrarlanan metin ve 2 ek kopya olur.
+- **Kesişim** iki API veya deneyde de bulunan ortak metinleri gösterir. **Birleşim** tüm gruplardaki metinleri bir araya getirir ve her metni bir kez sayar.
+- **Etiketli** sütunu modelin değerlendirdiği metinleri, **bekleyen** sütunu henüz değerlendirmediklerini sayar. Model somut bir teknik eğitim konusu belirleyebildiyse **uygun (1)**, bilgi yetersizse veya içerik konu dışıysa **0** verir.
+- **Yalnız burada** diğer hiçbir grupta bulunmayan metinleri gösterir. **Yalnız burada uygun** bunların eğitim için uygun bulunan kısmıdır.
+- **Uygunluk** etiketlenen metinlerin yüzde kaçının uygun bulunduğunu gösterir. **Uygun / istek** uygun metin sayısının haber isteği sayısına bölümüdür.
 
 ## Mediastack API uç noktaları
 
@@ -21,13 +32,9 @@ Etiketlenen 1.394 metnin **8 tanesi (%0,57)** teknik eğitim konusu olarak değe
 
 Amaç, teknik eğitim konusu olabilecek haberleri hangi kaynak ve sorguların sağladığını ölçmek. Her UTC günü ve filtre için önce en yeni sayfa alındı. Erişilebilir sayfalar arasından seçilen sayfa farklıysa ikinci bir istek yapıldı. Yalnız seçilen sayfadaki haberler örneğe girdi.
 
-### 1.1. Kullanılan ölçütler
+### 1.1. Haberleri nasıl karşılaştırdık?
 
-- **İş¹** tamamlanan iş sayısını ve planlanan iş sayısını gösterir. **Kapsama** örnek sayısının eşleşme sayısına oranıdır.
-- **Eşleşme** günlük ilk yanıtlardaki sonuç sayılarının toplamıdır. Aynı haber birkaç kez eşleşebilir.
-- **Ham kayıt** arşivlenen sayfalardaki tüm satırları kapsar. **Örnek** analiz için seçilmiş satırlardır.
-- **Benzersiz metin** için başlık ve açıklama ayrı temizlenir. Unicode NFC uygulanır, görünmez ayraçlar kaldırılır, boşluklar sadeleştirilir. Harf büyüklüğü ve noktalama korunur. İki alan da eşleşmelidir.
-- **Uygunluk** uygun metin sayısının etiketli benzersiz metin sayısına oranıdır. Bekleyenler paydaya girmez.
+Başlığı ve açıklamayı ayrı ayrı temizledik. Unicode NFC uyguladık, görünmez ayraçları kaldırdık ve art arda gelen boşlukları tek boşluğa indirdik. Harf büyüklüğünü ve noktalama işaretlerini koruduk. Bir haberin iki kaydını aynı saymak için her iki alanın da eşleşmesini şart koştuk.
 
 ## 2. Yaklaşım A — Doğrudan haber toplama (`/news`)
 
@@ -39,10 +46,10 @@ All için kategori alanı boş bırakıldı. Technology için `categories=techno
 
 ### 2.2. Sorgu sonuçları
 
-| Kapsam | İş¹ | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz | Kapsama |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 14/14 | 26 | 7.474 | 2.516 | 1.316 | 1.231 | %17,61 |
-| Technology | 14/14 | 14 | 37 | 37 | 37 | 37 | %100,00 |
+| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| All | 14/14 | 26 | 7.474 | 2.516 | 1.316 | 1.231 |
+| Technology | 14/14 | 14 | 37 | 37 | 37 | 37 |
 
 ## 3. Yaklaşım B — Yayıncı listesiyle haber toplama
 
@@ -57,10 +64,10 @@ Bu dönem `/sources` çağrısı yapılmadı. Hazır listedeki **28 yayıncı ko
 
 ### 3.2. Yayıncı filtrelerinin sonuçları (`/news`)
 
-| Kapsam | İş¹ | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz | Kapsama |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Sources+News 1 | 14/14 | 14 | 162 | 162 | 162 | 162 | %100,00 |
-| Sources+News 2 | 14/14 | 14 | 4 | 4 | 4 | 4 | %100,00 |
+| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sources+News 1 | 14/14 | 14 | 162 | 162 | 162 | 162 |
+| Sources+News 2 | 14/14 | 14 | 4 | 4 | 4 | 4 |
 
 S1 ve S2, dağılım ve tekrar tablolarında tek bir Sources + News deneyi olarak birleştirildi.
 
@@ -68,11 +75,11 @@ S1 ve S2, dağılım ve tekrar tablolarında tek bir Sources + News deneyi olara
 
 ### 4.1. Yaklaşımların karşılaştırılması
 
-| Kapsam | İş¹ | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz | Kapsama |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 14/14 | 26 | 7.474 | 2.516 | 1.316 | 1.231 | %17,61 |
-| Technology | 14/14 | 14 | 37 | 37 | 37 | 37 | %100,00 |
-| Sources + News | 28/28 | 28 | 166 | 166 | 166 | 166 | %100,00 |
+| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| All | 14/14 | 26 | 7.474 | 2.516 | 1.316 | 1.231 |
+| Technology | 14/14 | 14 | 37 | 37 | 37 | 37 |
+| Sources + News | 28/28 | 28 | 166 | 166 | 166 | 166 |
 
 ### 4.2. Günlük haber frekansı — API toplamları
 
@@ -138,16 +145,16 @@ S1 ve S2, dağılım ve tekrar tablolarında tek bir Sources + News deneyi olara
 
 Mediastack’in haberle birlikte döndürdüğü kategoriler kullanıldı.
 
-| Kategori | Örnek | Benzersiz | Örnek payı |
-| :--- | ---: | ---: | ---: |
-| General | 1.283 | 1.199 | %84,46 |
-| Sports | 73 | 69 | %4,81 |
-| Technology | 53 | 37 | %3,49 |
-| Business | 43 | 41 | %2,83 |
-| Entertainment | 28 | 22 | %1,84 |
-| Health | 18 | 16 | %1,18 |
-| Science | 14 | 13 | %0,92 |
-| Politics | 7 | 5 | %0,46 |
+| Kategori | Örnek | Benzersiz |
+| :--- | ---: | ---: |
+| General | 1.283 | 1.199 |
+| Sports | 73 | 69 |
+| Technology | 53 | 37 |
+| Business | 43 | 41 |
+| Entertainment | 28 | 22 |
+| Health | 18 | 16 |
+| Science | 14 | 13 |
+| Politics | 7 | 5 |
 
 #### All deneyinde günlük kategori frekansları
 
@@ -172,69 +179,69 @@ Mediastack’in haberle birlikte döndürdüğü kategoriler kullanıldı.
 
 En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı eksik olan yayıncılar için bağlantının alan adı kullanıldı.
 
-| Yayıncı | Örnek | Pay | Benzersiz | Etiketli | Uygun |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| americanbankingnews | 145 | %9,55 | 145 | 145 | 0 |
-| Berita Satu | 137 | %9,02 | 137 | 137 | 0 |
-| dailymail | 81 | %5,33 | 78 | 78 | 0 |
-| dvidshub | 69 | %4,54 | 69 | 69 | 0 |
-| Jerusalem Post | 43 | %2,83 | 43 | 43 | 0 |
-| Post | 28 | %1,84 | 28 | 28 | 0 |
-| BBC | 25 | %1,65 | 21 | 21 | 0 |
-| The Age | 22 | %1,45 | 18 | 18 | 0 |
-| The Hindu | 21 | %1,38 | 21 | 21 | 0 |
-| mailonsunday | 20 | %1,32 | 20 | 20 | 0 |
+| Yayıncı | Örnek | Benzersiz | Etiketli | Uygun |
+| :--- | ---: | ---: | ---: | ---: |
+| americanbankingnews | 145 | 145 | 145 | 0 |
+| Berita Satu | 137 | 137 | 137 | 0 |
+| dailymail | 81 | 78 | 78 | 0 |
+| dvidshub | 69 | 69 | 69 | 0 |
+| Jerusalem Post | 43 | 43 | 43 | 0 |
+| Post | 28 | 28 | 28 | 0 |
+| BBC | 25 | 21 | 21 | 0 |
+| The Age | 22 | 18 | 18 | 0 |
+| The Hindu | 21 | 21 | 21 | 0 |
+| mailonsunday | 20 | 20 | 20 | 0 |
 
 ### 4.6. Seçilen sayfalar ve yayın saatleri
 
 İçinde haber bulunan seçili sayfalar, sayfa numarasına göre sayıldı.
 
-| Sayfa | İş | İş payı |
-| :--- | ---: | ---: |
-| 1 | 33 | %73,33 |
-| 2 | 4 | %8,89 |
-| 3 | 2 | %4,44 |
-| 4 | 3 | %6,67 |
-| 5 | 1 | %2,22 |
-| 6 | 1 | %2,22 |
-| 7 | 1 | %2,22 |
+| Sayfa | İş |
+| :--- | ---: |
+| 1 | 33 |
+| 2 | 4 |
+| 3 | 2 |
+| 4 | 3 |
+| 5 | 1 |
+| 6 | 1 |
+| 7 | 1 |
 
-| UTC yayın saati | Kayıt | Örnek payı |
-| :--- | ---: | ---: |
-| 00.00–03.59 | 126 | %8,29 |
-| 04.00–07.59 | 84 | %5,53 |
-| 08.00–11.59 | 449 | %29,56 |
-| 12.00–15.59 | 170 | %11,19 |
-| 16.00–19.59 | 541 | %35,62 |
-| 20.00–23.59 | 149 | %9,81 |
+| UTC yayın saati | Kayıt |
+| :--- | ---: |
+| 00.00–03.59 | 126 |
+| 04.00–07.59 | 84 |
+| 08.00–11.59 | 449 |
+| 12.00–15.59 | 170 |
+| 16.00–19.59 | 541 |
+| 20.00–23.59 | 149 |
 
 ## 5. Tekrar analizi
 
 ### 5.1. Deney içi tekrarlar
 
-| Kapsam | Örnek | Benzersiz | Tekrarlanan metin | Ek kopya | Tekrar oranı | Yalnız burada |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 1.316 | 1.231 | 41 | 85 | %6,46 | 1.200 |
-| Technology | 37 | 37 | 0 | 0 | %0,00 | 22 |
-| Sources + News | 166 | 166 | 0 | 0 | %0,00 | 133 |
+| Kapsam | Örnek | Benzersiz | Tekrarlanan metin | Ek kopya | Yalnız burada |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| All | 1.316 | 1.231 | 41 | 85 | 1.200 |
+| Technology | 37 | 37 | 0 | 0 | 22 |
+| Sources + News | 166 | 166 | 0 | 0 | 133 |
 
-Bir metin üç kez görüldüğünde bir tekrarlanan metin ve iki ek kopya sayılır. **125 ek kopyanın** 85 tanesi deney içinde, 40 tanesi deney kapsamları birleştirilirken ortaya çıktı.
+**125 ek kopyanın** 85 tanesi deney içinde, 40 tanesi deney kapsamları birleştirilirken ortaya çıktı.
 
 ### 5.2. Deneyler arası kesişim
 
-| A | B | Ortak | Ortak etiketli | Ortak uygun | Ortak / birleşim |
-| :--- | :--- | ---: | ---: | ---: | ---: |
-| All | Technology | 7 | 7 | 0 | %0,56 |
-| All | Sources | 25 | 25 | 1 | %1,82 |
-| Technology | Sources | 9 | 9 | 0 | %4,64 |
+| A | B | Ortak | Ortak etiketli | Ortak uygun |
+| :--- | :--- | ---: | ---: | ---: |
+| All | Technology | 7 | 7 | 0 |
+| All | Sources | 25 | 25 | 1 |
+| Technology | Sources | 9 | 9 | 0 |
 
-Yalnız burada sütunu, diğer hiçbir grupta görünmeyen metinleri sayar. Bir haber üç grupta görünürse üç ikili kesişime de girer.
+Bir haber üç grupta görünürse üç ikili kesişime de girer.
 
 ## 6. LLM ile eğitim içeriği uygunluğu
 
 Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, araç veya yöntem çıkarılabiliyorsa 1 verir. Konu belirsizse veya teknik bilgi yetersizse karar 0 olur. Aynı metnin bütün kopyaları aynı kararı kullanır.
 
-### 6.1. Kapsama göre uygunluk
+### 6.1. Deney bazında uygunluk
 
 | Kapsam | Benzersiz | Etiketli | Bekleyen | Uygun | 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -242,7 +249,7 @@ Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, ara
 | Technology | 37 | 37 | 0 | 0 | 37 | %0,00 | 0 | 0,00 |
 | Sources + News | 166 | 166 | 0 | 1 | 165 | %0,60 | 0 | 0,04 |
 
-Birleşimde **8 uygun**, 1.386 olumsuz veya yetersiz ve 0 bekleyen metin var. Uygunluk yalnız etiketli metinler üzerinden hesaplandı. İstek başına uygun metin sayısı, şu ana kadar doğrulanan uygun metinlerin haber isteği sayısına bölümüdür.
+Birleşimde **8 uygun**, 1.386 olumsuz veya yetersiz ve 0 bekleyen metin var.
 
 ### 6.2. Uygun haberlerin kategorileri
 
@@ -271,7 +278,7 @@ Kategoriler API yanıtındaki kategori alanını gösterir.
 
 All grubunda diğer gruplarda bulunmayan **1.200 metin** var. Örnek genelinde 293 yayıncı adı görüldü. 14 kayıtta açıklama eksik.
 
-En büyük kesişim All ve Sources + News arasında görüldü (**25 ortak metin**). Bu kesitte en fazla uygun metni **All** sağladı. Etiketlenen 1.231 metnin 8 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 09.00–09.59 UTC idi (177 kayıt, %11,65).
+En büyük kesişim All ve Sources + News arasında görüldü (**25 ortak metin**). Bu kesitte en fazla uygun metni **All** sağladı. Etiketlenen 1.231 metnin 8 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 09.00–09.59 UTC idi (177 kayıt).
 
 ### 7.2. Sınırlılıklar
 
@@ -296,6 +303,6 @@ Rastgele sayfa seçimi günün bütün saatlerine eşit ağırlık vermez. Aynı
 
 All örneği 1.231 benzersiz metin sağladı. Technology ve yayıncı filtreleri bu örneğe **163 ek metin** kazandırdı. Bu sayı, dar filtrelerin günlük All örneğinde kaçan haberleri ne ölçüde yakaladığını gösterir.
 
-Yalnız **All** kullanılsaydı 8 uygun metnin 8 tanesine ulaşılacaktı (%100,00). Diğer gruplar 0 ek uygun metin sağladı.
+Yalnız **All** kullanılsaydı 8 uygun metnin 8 tanesine ulaşılacaktı. Diğer gruplar 0 ek uygun metin sağladı.
 
 [Birleşik veri](../data/all_articles.csv) · [İstek günlüğü](../data/requests.jsonl)

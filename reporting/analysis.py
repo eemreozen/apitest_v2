@@ -10,6 +10,7 @@ from reporting.exact_matches import analyze_matches
 from core.normalizer import FIELDS, match_id
 from api.request_calculator import APIS
 from core.storage import DATA, attempts, read_json, runs, save, selected, write_csv
+from reporting.terms import glossary
 from core.terminal_ui import STATUS_NAMES, details, name, results, table
 
 METHOD = ("Günlük rastgele sayfa örneklemesi. Her bağımsız filtre ve UTC günü için önce "
@@ -311,11 +312,11 @@ def charts(folder: Path, stats: dict, daily: list, rows: list, extra: dict) -> N
 
 # Özet tabloları, dağılımları ve örneklemenin sınırlarını Markdown raporunda bir araya getirir.
 def report(stats: dict, daily: list) -> str:
-    lines = ["# Trend Gap Finder", "", METHOD, "",
+    lines = ["# Trend Gap Finder", "",
              f"UTC dönemi {min(j['day'] for j in daily)} – {max(j['day'] for j in daily)}. "
              f"Çalışma sayısı {len(stats['runs'])}.",
-             "", "## Sonuçlar", "",
-             "| Kapsam | Eşleşme | Ham | Örnek | Benzersiz | Tekrar | Etiketli | Olumlu | Bekleyen etiket | İstek |",
+             "", glossary(), "", "## Örnekleme", "", METHOD, "", "## Sonuçlar", "",
+             "| Kapsam | Eşleşme | Ham kayıt | Örnek | Benzersiz | Ek kopya | Etiketli | Uygun | Bekleyen etiket | İstek |",
              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for item in [*stats["comparison"], dict(scope="Birleşik", **stats["combined"])]:
         values = [item[k] for k in ("scope", "matches", "downloaded", "sampled", "unique",
@@ -328,7 +329,7 @@ def report(stats: dict, daily: list) -> str:
               "Etiketsiz ve çelişkili kararlar negatif sayılmaz."]
     if stats["intersections"]:
         lines += ["", "## Kesişimler", "",
-                  "| Kapsam A | Kapsam B | Ortak metin | Ortak etiketli | Ortak olumlu |",
+                  "| Kapsam A | Kapsam B | Ortak metin | Ortak etiketli | Ortak uygun |",
                   "|---|---|---:|---:|---:|"]
         for pair in stats["intersections"]:
             lines.append("| " + " | ".join(map(str, pair.values())) + " |")
@@ -414,7 +415,7 @@ def analyze(provider: str | None, detailed: bool = False, data: Path = DATA,
         save(folder / "statistics.json", stats)
         images = [f"![{p.stem}](figures/{p.name})" for p in sorted((folder / "figures").glob("*.png"))]
         report_path = folder / "report.md"
-        report_path.write_text("\n\n".join([summary, *images]), encoding="utf-8")
+        report_path.write_text("\n\n".join([summary, *images]), encoding="utf-8", newline="\n")
     results(console_sections(stats, daily, provider, report_path))
     return stats
 

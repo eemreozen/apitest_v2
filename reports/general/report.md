@@ -1,12 +1,23 @@
 # Trend Gap Finder
 
-Günlük rastgele sayfa örneklemesi. Her bağımsız filtre ve UTC günü için önce en yeni sayfa, ardından gerekirse seçilen tek sayfa alınır. Haberler yakın saatlerde kümelenebilir. Saatler eşit temsil edilmez ve haberler bağımsız seçilmez. Mediastack ve NewsAPI sayfaları 100, GNews sayfaları 10 kayıt alır. Son sayfa eksik olabilir. Hesap sınırları ve değişen toplamlar karşılaştırmayı etkiler.
-
 UTC dönemi 2026-11-29 – 2026-12-12. Çalışma sayısı 3.
+
+## Terimler ve sayım kuralları
+
+- **Deney** bir sorgu veya filtre grubudur. **İş** bir UTC günü için tek bir filtrenin çalıştırılmasıdır. **İstek** API’ye yapılan her çağrıdır. Bir iş birden fazla istek gerektirebilir.
+- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, **örnek** yalnızca analiz için seçilen sayfalardaki haberleri sayar.
+- **Kayıt** veri kümesindeki bir satırdır. Başlık ve açıklama temizlendikten sonra iki alan da aynıysa bu satırlar ilgili grupta tek bir **benzersiz metin** sayılır.
+- **Tekrarlanan metin** birden fazla kayıtta görülen haberdir. **Ek kopya** ilk kayıttan sonraki her kayıttır. Aynı haber üç kez gelirse 3 kayıt, 1 benzersiz metin, 1 tekrarlanan metin ve 2 ek kopya olur.
+- **Kesişim** iki API veya deneyde de bulunan ortak metinleri gösterir. **Birleşim** tüm gruplardaki metinleri bir araya getirir ve her metni bir kez sayar.
+- **Etiketli** sütunu modelin değerlendirdiği metinleri, **bekleyen** sütunu henüz değerlendirmediklerini sayar. Model somut bir teknik eğitim konusu belirleyebildiyse **uygun (1)**, bilgi yetersizse veya içerik konu dışıysa **0** verir.
+
+## Örnekleme
+
+Günlük rastgele sayfa örneklemesi. Her bağımsız filtre ve UTC günü için önce en yeni sayfa, ardından gerekirse seçilen tek sayfa alınır. Haberler yakın saatlerde kümelenebilir. Saatler eşit temsil edilmez ve haberler bağımsız seçilmez. Mediastack ve NewsAPI sayfaları 100, GNews sayfaları 10 kayıt alır. Son sayfa eksik olabilir. Hesap sınırları ve değişen toplamlar karşılaştırmayı etkiler.
 
 ## Sonuçlar
 
-| Kapsam | Eşleşme | Ham | Örnek | Benzersiz | Tekrar | Etiketli | Olumlu | Bekleyen etiket | İstek |
+| Kapsam | Eşleşme | Ham kayıt | Örnek | Benzersiz | Ek kopya | Etiketli | Uygun | Bekleyen etiket | İstek |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | gnews | 2767 | 1131 | 651 | 607 | 44 | 607 | 93 | 0 | 147 |
 | mediastack | 7677 | 2719 | 1519 | 1394 | 125 | 1394 | 8 | 0 | 68 |
@@ -17,7 +28,7 @@ Eşleşmeler filtreler ve çalışmalar arasında tekrar içerebilir. Eksik iş 
 
 ## Kesişimler
 
-| Kapsam A | Kapsam B | Ortak metin | Ortak etiketli | Ortak olumlu |
+| Kapsam A | Kapsam B | Ortak metin | Ortak etiketli | Ortak uygun |
 |---|---|---:|---:|---:|
 | gnews | mediastack | 0 | 0 | 0 |
 | gnews | newsapi | 32 | 32 | 3 |

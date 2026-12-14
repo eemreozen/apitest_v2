@@ -6,6 +6,7 @@ from pathlib import Path
 
 from core.normalizer import clean_text, match_id, pair
 from core.storage import DATA, ROOT, atomic, save, write_csv
+from reporting.terms import glossary
 from core.terminal_ui import name
 
 INPUT_FILE = DATA / "all_articles.csv"
@@ -128,10 +129,10 @@ def report(summary: dict) -> str:
     lines = ["# Birebir haber karşılaştırması", ""]
     if "period" in summary:
         lines += [" – ".join(summary["period"]) + " UTC", ""]
-    lines += [
+    lines += [glossary(matches_only=True), "", "## Özet", "",
              f"{total['records']} kayıt içinde **{total['unique']} benzersiz haber**, "
-             f"{total['extra_copies']} fazladan kopya ve {total['excluded']} kapsam dışı kayıt var.",
-             "", f"{total['repeated_texts']} farklı haber birden çok kez görüldü. Fazladan kopyaların "
+             f"{total['extra_copies']} ek kopya ve {total['excluded']} kapsam dışı kayıt var.",
+             "", f"{total['repeated_texts']} farklı haber birden çok kez görüldü. Ek kopyaların "
              f"{stages['within_experiment']} tanesi aynı deney içinde, "
              f"{stages['between_experiments']} tanesi aynı API’nin farklı deneylerinde, "
              f"{stages['between_providers']} tanesi farklı API’ler birleştirilirken ortaya çıktı.",
@@ -141,7 +142,7 @@ def report(summary: dict) -> str:
              "Boş veya kaldırılmış metinler dışarıda kalır. Yalnızca örneğe giren haberler karşılaştırılır. "
              "Kesişimler sağlayıcıların tüm yayın arşivlerine genellenemez.",
              "", "## API bazında sonuçlar", "",
-             "| API | Kayıt | Benzersiz | Tekrarlanan haber | Fazladan kopya |",
+             "| API | Kayıt | Benzersiz | Tekrarlanan metin | Ek kopya |",
              "|---|---:|---:|---:|---:|"]
     for row in summary["provider"]:
         lines.append(f"| {name(row['scope'])} | {row['records']} | {row['unique']} | "
@@ -156,8 +157,7 @@ def report(summary: dict) -> str:
         lines += ["", f"En az iki API'de {summary['shared_by_multiple']}, "
                   f"tüm API'lerde {summary['shared_by_all']} ortak haber var."]
     lines.extend(["", "## Deney içindeki tekrarlar", "",
-                  "Bir haber aynı deneyde üç kez geçerse bir tekrarlanan haber ve iki fazladan kopya sayılır.",
-                  "", "| Deney | Kayıt | Benzersiz | Tekrarlanan haber | Fazladan kopya |",
+                  "| Deney | Kayıt | Benzersiz | Tekrarlanan metin | Ek kopya |",
                   "|---|---:|---:|---:|---:|"])
     for row in summary["experiment"]:
         lines.append(f"| {display(row['scope'])} | {row['records']} | {row['unique']} | "
@@ -206,7 +206,7 @@ def main() -> None:
         raise SystemExit("Karşılaştırılacak kayıt bulunamadı.")
     summary = analyze_matches(rows, OUTPUT_DIR)
     total = summary["combined"]
-    print(f"{total['records']} kayıt | {total['unique']} benzersiz | {total['extra_copies']} fazladan kopya")
+    print(f"{total['records']} kayıt | {total['unique']} benzersiz | {total['extra_copies']} ek kopya")
     for item in summary["provider_intersections"]:
         print(f"{name(item['left'])} + {name(item['right'])}    {item['shared']} ortak haber")
     print(OUTPUT_DIR / "report.md")

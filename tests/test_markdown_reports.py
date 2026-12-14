@@ -2,10 +2,24 @@
 import unittest
 from unittest.mock import patch
 
-from reporting.markdown_reports import daily_table, generate, pct, safe, table
+from reporting.markdown_reports import daily_table, generate, overlaps, pct, safe, table, volume
+from reporting.terms import glossary
 
 
 class ReportTests(unittest.TestCase):
+    # Aynı metnin üç kaydını iki ek kopya olarak gösterir ve sayı tablolarına yüzde eklemez.
+    def test_counts_and_glossary(self):
+        rows = [{"usable": True, "match_id": "a"} for _ in range(3)]
+        stats = {"sampled": 3, "unique": 1, "duplicates": 2, "completed": 1, "jobs": 1,
+                 "requests": 1, "known_matches": 3, "downloaded": 3}
+        parts = {"all": ([], rows, stats)}
+        summary = volume(parts) + "\n".join(overlaps(parts, {"all": {"a"}}, {}, stats, False))
+        self.assertIn("| All | 3 | 1 | 1 | 2 | 1 |", summary)
+        self.assertNotIn("%", summary)
+        for text in (glossary(), glossary(detailed=True), glossary(matches_only=True)):
+            self.assertIn("**Ek kopya**", text)
+            self.assertIn("2 ek kopya", text)
+
     # Kısıtlı günün bilinen eşleşmesini tutar, boş günle aynı biçimde sunmaz.
     def test_missing_page(self):
         jobs = [{"day":"2026-12-01", "matches":0, "sampled":0, "status":"done"},

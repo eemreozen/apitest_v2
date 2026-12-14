@@ -8,6 +8,7 @@ from urllib.parse import urlsplit
 
 from reporting.analysis import group, metrics, observations, text_sets
 from core.storage import DATA, atomic, runs
+from reporting.terms import glossary
 from core.terminal_ui import name
 
 FILES = {"mediastack": "mediastack_api.md", "gnews": "gnew_api.md",
@@ -26,7 +27,7 @@ def fmt(value):
     return f"{value:,}".replace(",", ".") if isinstance(value, int) else str(value)
 
 
-# Kapsama, tekrar ve uygunluk oranlarında payda tablonun kapsamına göre değişir.
+# Eğitim uygunluğu için yalnız değerlendirilmiş metinleri paydaya alır.
 def pct(n, d):
     return f"%{100*n/d:.2f}".replace(".", ",") if d else "—"
 
@@ -105,9 +106,9 @@ def daily_table(parts, field):
 
 # Tüm kapsamlar aynı haber hacmi tanımlarını kullanır.
 def volume(parts):
-    return table(["Kapsam", "İş¹", "İstek", "Eşleşme", "Ham kayıt", "Örnek", "Benzersiz", "Kapsama"],
+    return table(["Kapsam", "Biten / planlanan iş", "İstek", "Eşleşme", "Ham kayıt", "Örnek", "Benzersiz"],
                  [[title(k), f"{s['completed']}/{s['jobs']}", s["requests"], s["known_matches"],
-                   s["downloaded"], s["sampled"], s["unique"], pct(s["sampled"], s["known_matches"])]
+                   s["downloaded"], s["sampled"], s["unique"]]
                   for k, (_, _, s) in parts.items()])
 
 
@@ -174,7 +175,7 @@ def distribution(p, jobs, rows, parts):
     cats = group(rows, "category" if p == "mediastack" else "experiment")
     values = []
     for k, items in sorted(cats.items(), key=lambda item: -len(item[1])):
-        values.append([title(k), len(items), len(text_sets(items)[0]), pct(len(items), len(rows))])
+        values.append([title(k), len(items), len(text_sets(items)[0])])
     comparison = volume(parts) if p in ("general", "mediastack") else table(
         ["Deney", "Yayıncı", "Açıklamasız", "Örnek alınan gün", "Benzersiz / istek"],
         [[title(k),s["publishers"],s["without_description"],len({r["day"] for r in items}),
@@ -190,7 +191,7 @@ def distribution(p, jobs, rows, parts):
     result.extend(["### 4.4. Kategorilere göre toplam haber frekansı",
                    "Mediastack’in haberle birlikte döndürdüğü kategoriler kullanıldı." if p == "mediastack" else
                    "Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.",
-                   table(["Kategori" if p == "mediastack" else "Deney", "Örnek", "Benzersiz", "Örnek payı"],values)])
+                   table(["Kategori" if p == "mediastack" else "Deney", "Örnek", "Benzersiz"],values)])
     if p == "mediastack":
         by_day = group(parts["all"][1], "day")
         keys = sorted(cats, key=lambda key: -len(cats[key]))
@@ -200,14 +201,14 @@ def distribution(p, jobs, rows, parts):
                              for counts in [Counter(r["category"] for r in by_day[day])]])])
     result.extend(["### 4.5. Yayıncı dağılımı",
                    "En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı eksik olan yayıncılar için bağlantının alan adı kullanıldı.",
-                   table(["Yayıncı", "Örnek", "Pay", "Benzersiz", "Etiketli", "Uygun"],
-                         [[safe(k),len(items),pct(len(items),len(rows)),*map(len, text_sets(items))]
+                   table(["Yayıncı", "Örnek", "Benzersiz", "Etiketli", "Uygun"],
+                         [[safe(k),len(items),*map(len, text_sets(items))]
                           for k,items in sorted(publishers.items(), key=lambda item: -len(item[1]))[:10]]),
                    "### 4.6. Seçilen sayfalar ve yayın saatleri",
                    "İçinde haber bulunan seçili sayfalar, sayfa numarasına göre sayıldı.",
-                   table(["Sayfa", "İş", "İş payı"], [[str(k),v,pct(v,sum(pages.values()))] for k,v in sorted(pages.items())]),
-                   table(["UTC yayın saati", "Kayıt", "Örnek payı"],
-                         [[f"{h:02d}.00–{h+3:02d}.59", n, pct(n,len(rows))]
+                   table(["Sayfa", "İş"], [[str(k),v] for k,v in sorted(pages.items())]),
+                   table(["UTC yayın saati", "Kayıt"],
+                         [[f"{h:02d}.00–{h+3:02d}.59", n]
                           for h in range(0,24,4) for n in [sum(hh[i] for i in range(h,h+4))]])])
     return result
 
@@ -218,21 +219,19 @@ def overlaps(parts, unique, labelled, total, general):
     for key, (_, items, s) in parts.items():
         counts = Counter(r["match_id"] for r in items if r["usable"])
         repeat.append([title(key), s["sampled"],s["unique"],sum(v>1 for v in counts.values()),
-                       s["duplicates"],pct(s["duplicates"],s["sampled"]),len(unique[key])])
+                       s["duplicates"],len(unique[key])])
     for a,b in combinations(parts,2):
         x,y = labelled[a], labelled[b]
-        pairs.append([title(a,True),title(b,True),len(x[0]&y[0]),len(x[1]&y[1]),len(x[2]&y[2]),
-                      pct(len(x[0]&y[0]),len(x[0]|y[0]))])
+        pairs.append([title(a,True),title(b,True),len(x[0]&y[0]),len(x[1]&y[1]),len(x[2]&y[2])])
     internal = sum(s["duplicates"] for _,_,s in parts.values())
     unit = "API" if general else "deney"
     result = ["## 5. Tekrar analizi", f"### 5.1. {unit.capitalize() if not general else unit} içi tekrarlar",
-              table(["Kapsam", "Örnek", "Benzersiz", "Tekrarlanan metin", "Ek kopya", "Tekrar oranı", "Yalnız burada"],repeat),
-              f"Bir metin üç kez görüldüğünde bir tekrarlanan metin ve iki ek kopya sayılır. "
+              table(["Kapsam", "Örnek", "Benzersiz", "Tekrarlanan metin", "Ek kopya", "Yalnız burada"],repeat),
               f"**{fmt(total['duplicates'])} ek kopyanın** {fmt(internal)} tanesi {unit} içinde, "
               f"{fmt(total['duplicates']-internal)} tanesi {unit} kapsamları birleştirilirken ortaya çıktı.",
               "### 5.2. " + ("API’ler" if general else "Deneyler") + " arası kesişim",
-              table(["A", "B", "Ortak", "Ortak etiketli", "Ortak uygun", "Ortak / birleşim"], pairs, 2),
-              "Yalnız burada sütunu, diğer hiçbir grupta görünmeyen metinleri sayar. Bir haber üç grupta görünürse üç ikili kesişime de girer."]
+              table(["A", "B", "Ortak", "Ortak etiketli", "Ortak uygun"], pairs, 2),
+              "Bir haber üç grupta görünürse üç ikili kesişime de girer."]
     if general:
         triple = set.intersection(*(v[0] for v in labelled.values()))
         result.append((f"Üç API’nin tamamında **{len(triple)}** ortak metin var. " if triple else
@@ -274,11 +273,10 @@ def suitability(p, parts, unique, labels, total, rows):
     return ["## 6. LLM ile eğitim içeriği uygunluğu",
             "Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, araç veya yöntem çıkarılabiliyorsa 1 verir. "
             "Konu belirsizse veya teknik bilgi yetersizse karar 0 olur. Aynı metnin bütün kopyaları aynı kararı kullanır.",
-            "### 6.1. Kapsama göre uygunluk",
+            "### 6.1. API bazında uygunluk" if p == "general" else "### 6.1. Deney bazında uygunluk",
             table(["Kapsam", "Benzersiz", "Etiketli", "Bekleyen", "Uygun", "0 kararı", "Uygunluk", "Yalnız burada uygun", "Uygun / istek"],values),
             f"Birleşimde **{fmt(total['educational'])} uygun**, {fmt(total['negative'])} olumsuz veya yetersiz ve "
-            f"{fmt(total['unlabelled'])} bekleyen metin var. Uygunluk yalnız etiketli metinler üzerinden hesaplandı. "
-            "İstek başına uygun metin sayısı, şu ana kadar doğrulanan uygun metinlerin haber isteği sayısına bölümüdür.",
+            f"{fmt(total['unlabelled'])} bekleyen metin var.",
             "### 6.2. Uygun haberlerin kategorileri",
             "Kategoriler " + ("API yanıtındaki kategori alanını gösterir." if p=="mediastack" else
                               "deney konusuna göre verildi. Aynı konudaki metinler kendi içinde tekilleştirildi."),
@@ -323,7 +321,7 @@ def findings(parts, sets, total, rows):
     if rows:
         h,n = Counter(r["hour"] for r in rows).most_common(1)[0]
         notes.append(f"Yayınların en yoğun olduğu saat {h:02d}.00–{h:02d}.59 UTC idi "
-                     f"({fmt(n)} kayıt, {pct(n,len(rows))}).")
+                     f"({fmt(n)} kayıt).")
     return " ".join(notes)
 
 
@@ -343,8 +341,9 @@ def render(p, jobs, rows, plans, costs, stamp):
     extra = max(parts,key=lambda k:len(unique[k]))
     missing = [j for j in jobs if j["status"]!="done"]
     text = [headline, f"**İnceleme dönemi** {start} – {end} ({len(dates)} gün, UTC)  \n"
-            f"**Veri kesiti** {stamp} UTC · Etiketleme {fmt(s['labelled'])}/{fmt(s['unique'])} ({pct(s['labelled'],s['unique'])})",
+            f"**Veri kesiti** {stamp} UTC · Etiketleme {fmt(s['labelled'])}/{fmt(s['unique'])}",
             " · ".join(f"[{TITLES[k] if k!='general' else 'Genel rapor'}]({file})" for k,file in FILES.items() if k!=p),
+            glossary(detailed=True),
             "## " + ("Kullanılan API uç noktaları" if general else TITLES[p]+" uç noktaları"),
             *endpoints(providers,plans),
             "## Özet",
@@ -358,12 +357,10 @@ def render(p, jobs, rows, plans, costs, stamp):
             "Amaç, teknik eğitim konusu olabilecek haberleri hangi kaynak ve sorguların sağladığını ölçmek. "
             "Her UTC günü ve filtre için önce en yeni sayfa alındı. Erişilebilir sayfalar arasından seçilen sayfa farklıysa ikinci bir istek yapıldı. "
             "Yalnız seçilen sayfadaki haberler örneğe girdi.",
-            "### 1.1. Kullanılan ölçütler",
-            "- **İş¹** tamamlanan iş sayısını ve planlanan iş sayısını gösterir. **Kapsama** örnek sayısının eşleşme sayısına oranıdır.\n"
-            "- **Eşleşme** günlük ilk yanıtlardaki sonuç sayılarının toplamıdır. Aynı haber birkaç kez eşleşebilir.\n"
-            "- **Ham kayıt** arşivlenen sayfalardaki tüm satırları kapsar. **Örnek** analiz için seçilmiş satırlardır.\n"
-            "- **Benzersiz metin** için başlık ve açıklama ayrı temizlenir. Unicode NFC uygulanır, görünmez ayraçlar kaldırılır, boşluklar sadeleştirilir. Harf büyüklüğü ve noktalama korunur. İki alan da eşleşmelidir.\n"
-            "- **Uygunluk** uygun metin sayısının etiketli benzersiz metin sayısına oranıdır. Bekleyenler paydaya girmez.",
+            "### 1.1. Haberleri nasıl karşılaştırdık?",
+            "Başlığı ve açıklamayı ayrı ayrı temizledik. Unicode NFC uyguladık, görünmez ayraçları kaldırdık "
+            "ve art arda gelen boşlukları tek boşluğa indirdik. Harf büyüklüğünü ve noktalama işaretlerini koruduk. "
+            "Bir haberin iki kaydını aynı saymak için her iki alanın da eşleşmesini şart koştuk.",
             *design(p,jobs,rows,plans),*distribution(p,jobs,rows,parts),
             *overlaps(parts,unique,sets,s,general),*suitability(p,parts,unique,sets,s,rows),
             "## 7. Bulgular ve sınırlılıklar","### 7.1. Temel bulgular",
@@ -401,7 +398,7 @@ def render(p, jobs, rows, plans, costs, stamp):
         best = max(parts,key=lambda k:len(sets[k][2]))
         other = s["educational"]-len(sets[best][2])
         text.append(f"Yalnız **{title(best)}** kullanılsaydı {fmt(s['educational'])} uygun metnin "
-                    f"{fmt(len(sets[best][2]))} tanesine ulaşılacaktı ({pct(len(sets[best][2]),s['educational'])}). "
+                    f"{fmt(len(sets[best][2]))} tanesine ulaşılacaktı. "
                     f"Diğer gruplar {fmt(other)} ek uygun metin sağladı.")
     text.append("[Birleşik veri](../data/all_articles.csv) · [İstek günlüğü](../data/requests.jsonl)")
     return "\n\n".join(text)+"\n"

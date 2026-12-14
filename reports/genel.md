@@ -1,9 +1,20 @@
 # Üç API’nin karşılaştırması — Veri Toplama Deney Raporu
 
 **İnceleme dönemi** 29.11.2026 – 12.12.2026 (14 gün, UTC)  
-**Veri kesiti** 14.12.2026 11:40:32 UTC · Etiketleme 5.999/5.999 (%100,00)
+**Veri kesiti** 14.12.2026 12:03:03 UTC · Etiketleme 5.999/5.999
 
 [Mediastack API](mediastack_api.md) · [GNews API](gnew_api.md) · [NewsAPI](news_api.md)
+
+## Terimler ve sayım kuralları
+
+- **Deney** bir sorgu veya filtre grubudur. **İş** bir UTC günü için tek bir filtrenin çalıştırılmasıdır. **İstek** API’ye yapılan her çağrıdır. Bir iş birden fazla istek gerektirebilir.
+- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, **örnek** yalnızca analiz için seçilen sayfalardaki haberleri sayar.
+- **Kayıt** veri kümesindeki bir satırdır. Başlık ve açıklama temizlendikten sonra iki alan da aynıysa bu satırlar ilgili grupta tek bir **benzersiz metin** sayılır.
+- **Tekrarlanan metin** birden fazla kayıtta görülen haberdir. **Ek kopya** ilk kayıttan sonraki her kayıttır. Aynı haber üç kez gelirse 3 kayıt, 1 benzersiz metin, 1 tekrarlanan metin ve 2 ek kopya olur.
+- **Kesişim** iki API veya deneyde de bulunan ortak metinleri gösterir. **Birleşim** tüm gruplardaki metinleri bir araya getirir ve her metni bir kez sayar.
+- **Etiketli** sütunu modelin değerlendirdiği metinleri, **bekleyen** sütunu henüz değerlendirmediklerini sayar. Model somut bir teknik eğitim konusu belirleyebildiyse **uygun (1)**, bilgi yetersizse veya içerik konu dışıysa **0** verir.
+- **Yalnız burada** diğer hiçbir grupta bulunmayan metinleri gösterir. **Yalnız burada uygun** bunların eğitim için uygun bulunan kısmıdır.
+- **Uygunluk** etiketlenen metinlerin yüzde kaçının uygun bulunduğunu gösterir. **Uygun / istek** uygun metin sayısının haber isteği sayısına bölümüdür.
 
 ## Kullanılan API uç noktaları
 
@@ -29,24 +40,20 @@ Etiketlenen 5.999 metnin **1.809 tanesi (%30,16)** teknik eğitim konusu olarak 
 
 Amaç, teknik eğitim konusu olabilecek haberleri hangi kaynak ve sorguların sağladığını ölçmek. Her UTC günü ve filtre için önce en yeni sayfa alındı. Erişilebilir sayfalar arasından seçilen sayfa farklıysa ikinci bir istek yapıldı. Yalnız seçilen sayfadaki haberler örneğe girdi.
 
-### 1.1. Kullanılan ölçütler
+### 1.1. Haberleri nasıl karşılaştırdık?
 
-- **İş¹** tamamlanan iş sayısını ve planlanan iş sayısını gösterir. **Kapsama** örnek sayısının eşleşme sayısına oranıdır.
-- **Eşleşme** günlük ilk yanıtlardaki sonuç sayılarının toplamıdır. Aynı haber birkaç kez eşleşebilir.
-- **Ham kayıt** arşivlenen sayfalardaki tüm satırları kapsar. **Örnek** analiz için seçilmiş satırlardır.
-- **Benzersiz metin** için başlık ve açıklama ayrı temizlenir. Unicode NFC uygulanır, görünmez ayraçlar kaldırılır, boşluklar sadeleştirilir. Harf büyüklüğü ve noktalama korunur. İki alan da eşleşmelidir.
-- **Uygunluk** uygun metin sayısının etiketli benzersiz metin sayısına oranıdır. Bekleyenler paydaya girmez.
+Başlığı ve açıklamayı ayrı ayrı temizledik. Unicode NFC uyguladık, görünmez ayraçları kaldırdık ve art arda gelen boşlukları tek boşluğa indirdik. Harf büyüklüğünü ve noktalama işaretlerini koruduk. Bir haberin iki kaydını aynı saymak için her iki alanın da eşleşmesini şart koştuk.
 
 ## 2. Kategori ve yayıncı filtreleri — Mediastack
 
 All bütün kategorileri, Technology teknoloji akışını kapsar. Sources + News aynı yayıncı listesini iki gruba böler.
 
-| Kapsam | İş¹ | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz | Kapsama |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 14/14 | 26 | 7.474 | 2.516 | 1.316 | 1.231 | %17,61 |
-| Technology | 14/14 | 14 | 37 | 37 | 37 | 37 | %100,00 |
-| Sources+News 1 | 14/14 | 14 | 162 | 162 | 162 | 162 | %100,00 |
-| Sources+News 2 | 14/14 | 14 | 4 | 4 | 4 | 4 | %100,00 |
+| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| All | 14/14 | 26 | 7.474 | 2.516 | 1.316 | 1.231 |
+| Technology | 14/14 | 14 | 37 | 37 | 37 | 37 |
+| Sources+News 1 | 14/14 | 14 | 162 | 162 | 162 | 162 |
+| Sources+News 2 | 14/14 | 14 | 4 | 4 | 4 | 4 |
 
 ## 3. Anahtar kelime araması — GNews ve NewsAPI
 
@@ -66,11 +73,11 @@ Her satır aynı konu grubunu iki API’de karşılaştırır. Son sütun yalnı
 
 ### 4.1. Yaklaşımların karşılaştırılması
 
-| Kapsam | İş¹ | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz | Kapsama |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Mediastack | 56/56 | 68 | 7.677 | 2.719 | 1.519 | 1.394 | %19,79 |
-| GNews | 98/98 | 147 | 2.767 | 1.131 | 651 | 607 | %23,53 |
-| NewsAPI | 92/98 | 124 | 6.229 | 5.329 | 4.729 | 4.031 | %75,92 |
+| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mediastack | 56/56 | 68 | 7.677 | 2.719 | 1.519 | 1.394 |
+| GNews | 98/98 | 147 | 2.767 | 1.131 | 651 | 607 |
+| NewsAPI | 92/98 | 124 | 6.229 | 5.329 | 4.729 | 4.031 |
 
 ### 4.2. Günlük haber frekansı — API toplamları
 
@@ -138,85 +145,85 @@ Her satır aynı konu grubunu iki API’de karşılaştırır. Son sütun yalnı
 
 Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.
 
-| Deney | Örnek | Benzersiz | Örnek payı |
-| :--- | ---: | ---: | ---: |
-| All | 1.316 | 1.231 | %19,08 |
-| Q7 Sistemler | 989 | 934 | %14,34 |
-| Q5 Yapay zekâ | 962 | 914 | %13,94 |
-| Q1 Geliştirme | 915 | 892 | %13,26 |
-| Q2 Web / Mobil | 843 | 810 | %12,22 |
-| Q4 Veri mühendisliği | 783 | 735 | %11,35 |
-| Q6 Güvenlik | 725 | 689 | %10,51 |
-| Sources + News | 166 | 166 | %2,41 |
-| Q3 Bulut / DevOps | 163 | 147 | %2,36 |
-| Technology | 37 | 37 | %0,54 |
+| Deney | Örnek | Benzersiz |
+| :--- | ---: | ---: |
+| All | 1.316 | 1.231 |
+| Q7 Sistemler | 989 | 934 |
+| Q5 Yapay zekâ | 962 | 914 |
+| Q1 Geliştirme | 915 | 892 |
+| Q2 Web / Mobil | 843 | 810 |
+| Q4 Veri mühendisliği | 783 | 735 |
+| Q6 Güvenlik | 725 | 689 |
+| Sources + News | 166 | 166 |
+| Q3 Bulut / DevOps | 163 | 147 |
+| Technology | 37 | 37 |
 
 ### 4.5. Yayıncı dağılımı
 
 En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı eksik olan yayıncılar için bağlantının alan adı kullanıldı.
 
-| Yayıncı | Örnek | Pay | Benzersiz | Etiketli | Uygun |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| Biztoc.com | 474 | %6,87 | 464 | 464 | 43 |
-| Github.com | 360 | %5,22 | 294 | 294 | 276 |
-| Amazon.com | 191 | %2,77 | 133 | 133 | 123 |
-| americanbankingnews | 145 | %2,10 | 145 | 145 | 0 |
-| Slashdot.org | 138 | %2,00 | 121 | 121 | 31 |
-| Berita Satu | 137 | %1,99 | 137 | 137 | 0 |
-| Unity.com | 94 | %1,36 | 84 | 84 | 47 |
-| Kernel.org | 94 | %1,36 | 92 | 92 | 5 |
-| SiliconANGLE News | 88 | %1,28 | 74 | 74 | 31 |
-| The Times of India | 83 | %1,20 | 83 | 83 | 7 |
+| Yayıncı | Örnek | Benzersiz | Etiketli | Uygun |
+| :--- | ---: | ---: | ---: | ---: |
+| Biztoc.com | 474 | 464 | 464 | 43 |
+| Github.com | 360 | 294 | 294 | 276 |
+| Amazon.com | 191 | 133 | 133 | 123 |
+| americanbankingnews | 145 | 145 | 145 | 0 |
+| Slashdot.org | 138 | 121 | 121 | 31 |
+| Berita Satu | 137 | 137 | 137 | 0 |
+| Unity.com | 94 | 84 | 84 | 47 |
+| Kernel.org | 94 | 92 | 92 | 5 |
+| SiliconANGLE News | 88 | 74 | 74 | 31 |
+| The Times of India | 83 | 83 | 83 | 7 |
 
 ### 4.6. Seçilen sayfalar ve yayın saatleri
 
 İçinde haber bulunan seçili sayfalar, sayfa numarasına göre sayıldı.
 
-| Sayfa | İş | İş payı |
-| :--- | ---: | ---: |
-| 1 | 171 | %74,03 |
-| 2 | 27 | %11,69 |
-| 3 | 9 | %3,90 |
-| 4 | 9 | %3,90 |
-| 5 | 5 | %2,16 |
-| 6 | 2 | %0,87 |
-| 7 | 2 | %0,87 |
-| 8 | 1 | %0,43 |
-| 9 | 1 | %0,43 |
-| 10 | 2 | %0,87 |
-| 12 | 1 | %0,43 |
-| 13 | 1 | %0,43 |
+| Sayfa | İş |
+| :--- | ---: |
+| 1 | 171 |
+| 2 | 27 |
+| 3 | 9 |
+| 4 | 9 |
+| 5 | 5 |
+| 6 | 2 |
+| 7 | 2 |
+| 8 | 1 |
+| 9 | 1 |
+| 10 | 2 |
+| 12 | 1 |
+| 13 | 1 |
 
-| UTC yayın saati | Kayıt | Örnek payı |
-| :--- | ---: | ---: |
-| 00.00–03.59 | 770 | %11,16 |
-| 04.00–07.59 | 543 | %7,87 |
-| 08.00–11.59 | 1.261 | %18,28 |
-| 12.00–15.59 | 1.483 | %21,50 |
-| 16.00–19.59 | 1.835 | %26,60 |
-| 20.00–23.59 | 1.007 | %14,60 |
+| UTC yayın saati | Kayıt |
+| :--- | ---: |
+| 00.00–03.59 | 770 |
+| 04.00–07.59 | 543 |
+| 08.00–11.59 | 1.261 |
+| 12.00–15.59 | 1.483 |
+| 16.00–19.59 | 1.835 |
+| 20.00–23.59 | 1.007 |
 
 ## 5. Tekrar analizi
 
 ### 5.1. API içi tekrarlar
 
-| Kapsam | Örnek | Benzersiz | Tekrarlanan metin | Ek kopya | Tekrar oranı | Yalnız burada |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Mediastack | 1.519 | 1.394 | 80 | 125 | %8,23 | 1.393 |
-| GNews | 651 | 607 | 25 | 44 | %6,76 | 575 |
-| NewsAPI | 4.729 | 4.031 | 503 | 698 | %14,76 | 3.998 |
+| Kapsam | Örnek | Benzersiz | Tekrarlanan metin | Ek kopya | Yalnız burada |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Mediastack | 1.519 | 1.394 | 80 | 125 | 1.393 |
+| GNews | 651 | 607 | 25 | 44 | 575 |
+| NewsAPI | 4.729 | 4.031 | 503 | 698 | 3.998 |
 
-Bir metin üç kez görüldüğünde bir tekrarlanan metin ve iki ek kopya sayılır. **900 ek kopyanın** 867 tanesi API içinde, 33 tanesi API kapsamları birleştirilirken ortaya çıktı.
+**900 ek kopyanın** 867 tanesi API içinde, 33 tanesi API kapsamları birleştirilirken ortaya çıktı.
 
 ### 5.2. API’ler arası kesişim
 
-| A | B | Ortak | Ortak etiketli | Ortak uygun | Ortak / birleşim |
-| :--- | :--- | ---: | ---: | ---: | ---: |
-| Mediastack | GNews | 0 | 0 | 0 | %0,00 |
-| Mediastack | NewsAPI | 1 | 1 | 0 | %0,02 |
-| GNews | NewsAPI | 32 | 32 | 3 | %0,69 |
+| A | B | Ortak | Ortak etiketli | Ortak uygun |
+| :--- | :--- | ---: | ---: | ---: |
+| Mediastack | GNews | 0 | 0 | 0 |
+| Mediastack | NewsAPI | 1 | 1 | 0 |
+| GNews | NewsAPI | 32 | 32 | 3 |
 
-Yalnız burada sütunu, diğer hiçbir grupta görünmeyen metinleri sayar. Bir haber üç grupta görünürse üç ikili kesişime de girer.
+Bir haber üç grupta görünürse üç ikili kesişime de girer.
 
 Üç API’nin tamamında ortak bir metin bulunmadı. [Deney çiftleri ve ayrıntılı kesişimler](exact_matches/report.md)
 
@@ -224,7 +231,7 @@ Yalnız burada sütunu, diğer hiçbir grupta görünmeyen metinleri sayar. Bir 
 
 Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, araç veya yöntem çıkarılabiliyorsa 1 verir. Konu belirsizse veya teknik bilgi yetersizse karar 0 olur. Aynı metnin bütün kopyaları aynı kararı kullanır.
 
-### 6.1. Kapsama göre uygunluk
+### 6.1. API bazında uygunluk
 
 | Kapsam | Benzersiz | Etiketli | Bekleyen | Uygun | 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -232,7 +239,7 @@ Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, ara
 | GNews | 607 | 607 | 0 | 93 | 514 | %15,32 | 90 | 0,63 |
 | NewsAPI | 4.031 | 4.031 | 0 | 1.711 | 2.320 | %42,45 | 1.708 | 13,80 |
 
-Birleşimde **1.809 uygun**, 4.190 olumsuz veya yetersiz ve 0 bekleyen metin var. Uygunluk yalnız etiketli metinler üzerinden hesaplandı. İstek başına uygun metin sayısı, şu ana kadar doğrulanan uygun metinlerin haber isteği sayısına bölümüdür.
+Birleşimde **1.809 uygun**, 4.190 olumsuz veya yetersiz ve 0 bekleyen metin var.
 
 ### 6.2. Uygun haberlerin kategorileri
 
@@ -265,7 +272,7 @@ Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde 
 
 NewsAPI grubunda diğer gruplarda bulunmayan **3.998 metin** var. Örnek genelinde 1.258 yayıncı adı görüldü. 38 kayıtta açıklama eksik.
 
-En büyük kesişim GNews ve NewsAPI arasında görüldü (**32 ortak metin**). Bu kesitte en fazla uygun metni **NewsAPI** sağladı. Etiketlenen 4.031 metnin 1.711 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 17.00–17.59 UTC idi (496 kayıt, %7,19).
+En büyük kesişim GNews ve NewsAPI arasında görüldü (**32 ortak metin**). Bu kesitte en fazla uygun metni **NewsAPI** sağladı. Etiketlenen 4.031 metnin 1.711 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 17.00–17.59 UTC idi (496 kayıt).
 
 ### 7.2. Sınırlılıklar
 
