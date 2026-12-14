@@ -86,30 +86,55 @@ def settings(p, plans):
     return ", ".join(f"`{k}={params[k]}`" for k in fields if k in params)
 
 
+COUNT_ORDER = "**API’nin bildirdiği / indirilen / analize giren**"
+
+
+# Haber sayılarının sırasını günlük ve dönemlik tablolarda aynı tutar.
+def counts(matches, downloaded, sampled):
+    return "/".join(fmt(n) if n is not None else "—" for n in (matches, downloaded, sampled))
+
+
+# Birden fazla filtre aynı güne denk geldiğinde her aşamayı kendi içinde toplar.
+def job_counts(jobs):
+    if not jobs:
+        return "—"
+    known = [j["matches"] for j in jobs if j["matches"] is not None]
+    return counts(sum(known) if known else None, sum(j["downloaded"] for j in jobs),
+                  sum(j["sampled"] for j in jobs))
+
+
 # Sıfır eşleşmeli günlerle erişim hatası olan günleri farklı işaretler.
-def daily_table(parts, field):
+def daily_table(parts):
     daily = {k: group(jobs, "day") for k, (jobs, _, _) in parts.items()}
     values = []
     for day in sorted(set().union(*daily.values())):
-        row, total = [day], 0
+        row, day_jobs = [day], []
         for days in daily.values():
             items = days[day]
-            n = sum(j[field] or 0 for j in items)
-            total += n
+            day_jobs.extend(items)
             missing = any(j["status"] != "done" for j in items)
-            row.append("—" if not items else f"{fmt(n)}†" if missing else n)
-        values.append([*row, total])
-    values.append(["**Toplam**", *[sum(j[field] or 0 for j in jobs) for jobs, _, _ in parts.values()],
-                   sum(row[-1] for row in values)])
+            row.append(job_counts(items) + ("†" if missing else ""))
+        values.append([*row, job_counts(day_jobs)])
+    batches = [jobs for jobs, _, _ in parts.values()]
+    values.append(["**Toplam**", *map(job_counts, batches),
+                   job_counts([j for jobs in batches for j in jobs])])
     return table(["UTC günü", *[title(k, True) for k in parts], "Toplam"], values)
 
 
 # Tüm kapsamlar aynı haber hacmi tanımlarını kullanır.
-def volume(parts):
-    return table(["Kapsam", "Biten / planlanan iş", "İstek", "Eşleşme", "Ham kayıt", "Örnek", "Benzersiz"],
-                 [[title(k), f"{s['completed']}/{s['jobs']}", s["requests"], s["known_matches"],
-                   s["downloaded"], s["sampled"], s["unique"]]
-                  for k, (_, _, s) in parts.items()])
+def volume(parts, details=False):
+    headers = ["Kapsam", "Biten / planlanan iş", "İstek", "Haber sayıları", "Benzersiz"]
+    if details:
+        headers.extend(["Yayıncı", "Açıklamasız", "Örnek alınan gün", "Benzersiz / istek"])
+    values = []
+    for k, (_, items, s) in parts.items():
+        row = [title(k), f"{s['completed']}/{s['jobs']}", s["requests"],
+               counts(s["known_matches"], s["downloaded"], s["sampled"]), s["unique"]]
+        if details:
+            row.extend([s["publishers"], s["without_description"], len({r["day"] for r in items}),
+                        f"{s['unique']/s['requests']:.2f}".replace(".", ",") if s["requests"] else "—"])
+        values.append(row)
+    return f"“Haber sayıları” sütununda sırasıyla {COUNT_ORDER} kayıt sayıları yer alır.\n\n" + table(headers, values)
 
 
 # Her veri kaynağının gerçekten yürütülen deneylerini iki yöntem bölümünde açıklar.
@@ -134,10 +159,9 @@ def design(p, jobs, rows, plans):
         sources = [j for j in plans[p] if j["params"].get("sources")]
         codes = {j["filter"]: j["params"]["sources"].split(",") for j in sources}
         sections.extend(["## 2. Yaklaşım A — Doğrudan haber toplama (`/news`)",
-                         "### 2.1. Sorgu parametreleri", settings(p, plans),
+                         settings(p, plans),
                          "All için kategori alanı boş bırakıldı. Technology için `categories=technology` kullanıldı. "
                          "Her gün `date` değişti. Seçilen sayfanın başlangıç kaydı `offset` ile belirlendi.",
-                         "### 2.2. Sorgu sonuçları", volume({k:v for k,v in filters.items() if k not in codes}),
                          "## 3. Yaklaşım B — Yayıncı listesiyle haber toplama",
                          "### 3.1. Kaynak seçimi",
                          f"Bu dönem `/sources` çağrısı yapılmadı. Hazır listedeki **{len(set().union(*codes.values()))} yayıncı kodu** iki bağımsız filtreye ayrıldı.",
@@ -160,56 +184,44 @@ def design(p, jobs, rows, plans):
                              ["Tamamlandı, örnek boş", sum(j["status"] == "done" and not j["sampled"] for j in jobs)],
                              ["Tamamlanamadı", sum(j["status"] != "done" for j in jobs)]]),
                          f"## 3. Anahtar kelimeyle haber toplama (`{path}`)",
-                         "### 3.1. Sorgu parametreleri",
-                         table(["Deney", "Arama ifadesi (`q`)", "Karakter"], [[title(k), f"`{safe(v)}`",len(v)] for k,v in queries.items()], 2),
-                         "### 3.2. Sorgu sonuçları", volume(breakdown(jobs, rows, "experiment"))])
+                         table(["Deney", "Arama ifadesi (`q`)", "Karakter"], [[title(k), f"`{safe(v)}`",len(v)] for k,v in queries.items()], 2)])
     return sections
 
 
 
-# Kategori, yayıncı, saat ve gün dağılımlarını seçilen ve indirilen sayfalar için ayrı verir.
+# Günlük sayıları tek tabloda, sayfa ve saat dağılımlarını kendi birimleriyle gösterir.
 def distribution(p, jobs, rows, parts):
     hh = Counter(r["hour"] for r in rows)
     pages = Counter(j["selected_page"] for j in jobs if j["sampled"])
     publishers = group(rows, "publisher")
-    cats = group(rows, "category" if p == "mediastack" else "experiment")
-    values = []
-    for k, items in sorted(cats.items(), key=lambda item: -len(item[1])):
-        values.append([title(k), len(items), len(text_sets(items)[0])])
-    comparison = volume(parts) if p in ("general", "mediastack") else table(
-        ["Deney", "Yayıncı", "Açıklamasız", "Örnek alınan gün", "Benzersiz / istek"],
-        [[title(k),s["publishers"],s["without_description"],len({r["day"] for r in items}),
-          f"{s['unique']/s['requests']:.2f}".replace(".",",") if s["requests"] else "—"]
-         for k,(_,items,s) in parts.items()])
+    comparison = volume(parts, details=p in ("gnews", "newsapi"))
     result = ["## 4. Haber hacmi ve dağılımı", "### 4.1. Yaklaşımların karşılaştırılması",
               comparison,
-              "### 4.2. Günlük haber frekansı — API toplamları", daily_table(parts, "matches"),
-              "### 4.3. Günlük indirilen haber frekansı", daily_table(parts, "downloaded"),
-              "#### Analize giren kayıtlar", daily_table(parts, "sampled")]
+              "### 4.2. Günlük haber sayıları",
+              f"Her hücrede sırasıyla {COUNT_ORDER} kayıt sayıları gösterilir.",
+              daily_table(parts)]
     if any(j["status"] != "done" for j in jobs):
-        result.append("† Bu hücrede en az bir eksik iş var. İlk sayfadaki eşleşme sayısı biliniyor. Erişilemeyen seçili sayfadan örneğe kayıt eklenmedi.")
-    result.extend(["### 4.4. Kategorilere göre toplam haber frekansı",
-                   "Mediastack’in haberle birlikte döndürdüğü kategoriler kullanıldı." if p == "mediastack" else
-                   "Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.",
-                   table(["Kategori" if p == "mediastack" else "Deney", "Örnek", "Benzersiz"],values)])
+        result.append("† En az bir iş tamamlanamadı. Bilinen eşleşmeler ve indirilen kayıtlar toplama dahil. "
+                      "Erişilemeyen sayfadan analize kayıt eklenmedi.")
     if p == "mediastack":
+        cats = group(rows, "category")
         by_day = group(parts["all"][1], "day")
         keys = sorted(cats, key=lambda key: -len(cats[key]))
         result.extend(["#### All deneyinde günlük kategori frekansları",
                        table(["UTC günü", *keys, "Toplam"], [[day, *[counts[key] for key in keys], len(by_day[day])]
                              for day in sorted({j["day"] for j in jobs})
                              for counts in [Counter(r["category"] for r in by_day[day])]])])
-    result.extend(["### 4.5. Yayıncı dağılımı",
+    result.extend(["### 4.3. Yayıncı dağılımı",
                    "En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı eksik olan yayıncılar için bağlantının alan adı kullanıldı.",
                    table(["Yayıncı", "Örnek", "Benzersiz", "Etiketli", "Uygun"],
                          [[safe(k),len(items),*map(len, text_sets(items))]
                           for k,items in sorted(publishers.items(), key=lambda item: -len(item[1]))[:10]]),
-                   "### 4.6. Seçilen sayfalar ve yayın saatleri",
+                   "### 4.4. Seçilen sayfalar ve yayın saatleri",
                    "İçinde haber bulunan seçili sayfalar, sayfa numarasına göre sayıldı.",
-                   table(["Sayfa", "İş"], [[str(k),v] for k,v in sorted(pages.items())]),
-                   table(["UTC yayın saati", "Kayıt"],
-                         [[f"{h:02d}.00–{h+3:02d}.59", n]
-                          for h in range(0,24,4) for n in [sum(hh[i] for i in range(h,h+4))]])])
+                   table(["Sayfa", *sorted(pages)], [["İş", *[pages[k] for k in sorted(pages)]]])
+                   if pages else "Örnek alınan sayfa yok.",
+                   table(["Yayın saati (UTC)", *[f"{h:02d}.00–{h+3:02d}.59" for h in range(0,24,4)]],
+                         [["Kayıt", *[sum(hh[i] for i in range(h,h+4)) for h in range(0,24,4)]]])])
     return result
 
 
@@ -254,34 +266,54 @@ def examples(parts):
     return table(["Kapsam", "UTC günü", "Yayıncı", "Haber başlığı"],values,4) if values else "Henüz uygun örnek yok."
 
 
-# Uygunluk oranını yalnız etiketlenmiş metinlerden hesaplar. Bekleyenler negatif sayılmaz.
+# Her yayıncının uygun metinlerini kendi içinde tekilleştirir.
+def suitable_publishers(items, yes):
+    publishers = group([r for r in items if r["match_id"] in yes], "publisher")
+    sizes = {pub: len(text_sets(batch)[0]) for pub, batch in publishers.items()}
+    if not sizes:
+        return [0, "—"]
+    leading = max(sizes, key=sizes.get)
+    return [len(sizes), f"{safe(leading)} ({sizes[leading]})"]
+
+
+# Sorgu ve konu aynıysa yayıncı bilgilerini ayrı bir tabloda tekrarlamaz.
 def suitability(p, parts, unique, labels, total, rows):
+    by_query = p in ("gnews", "newsapi")
+    publisher_headers = ["Uygun yayıncı", "En çok uygun metin sağlayan yayıncı"]
+    headers = ["Kapsam", "Benzersiz", "Etiketli / bekleyen", "Uygun / 0 kararı",
+               "Uygunluk", "Yalnız burada uygun", "Uygun / istek"]
+    if by_query:
+        headers.extend(publisher_headers)
     values = []
-    for k, (_,_,s) in parts.items():
-        values.append([title(k),s["unique"], s["labelled"],s["unlabelled"],s["educational"],s["negative"],
-                       pct(s["educational"],s["labelled"]),len(unique[k]&labels[k][2]),
-                       f"{s['educational']/s['requests']:.2f}".replace(".",",") if s["requests"] and s["labelled"] else "—"])
-    field = "category" if p == "mediastack" else "experiment"
-    by_topic = group(rows,field)
-    topics = []
-    for k,items in sorted(by_topic.items()):
-        ids,done,yes = text_sets(items)
-        publishers = group([r for r in items if r["match_id"] in yes],"publisher")
-        leading = max(publishers, key=lambda pub: len(text_sets(publishers[pub])[0]), default=None)
-        source = f"{safe(leading)} ({len(text_sets(publishers[leading])[0])})" if leading else "—"
-        topics.append([title(k),source,len(publishers),len(ids),len(done),len(yes),pct(len(yes),len(done))])
-    return ["## 6. LLM ile eğitim içeriği uygunluğu",
+    for k, (_, items, s) in parts.items():
+        row = [title(k), s["unique"], f"{fmt(s['labelled'])}/{fmt(s['unlabelled'])}",
+               f"{fmt(s['educational'])}/{fmt(s['negative'])}", pct(s["educational"],s["labelled"]),
+               len(unique[k]&labels[k][2]),
+               f"{s['educational']/s['requests']:.2f}".replace(".",",") if s["requests"] and s["labelled"] else "—"]
+        if by_query:
+            row.extend(suitable_publishers(items, labels[k][2]))
+        values.append(row)
+    result = ["## 6. LLM ile eğitim içeriği uygunluğu",
             "Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, araç veya yöntem çıkarılabiliyorsa 1 verir. "
             "Konu belirsizse veya teknik bilgi yetersizse karar 0 olur. Aynı metnin bütün kopyaları aynı kararı kullanır.",
             "### 6.1. API bazında uygunluk" if p == "general" else "### 6.1. Deney bazında uygunluk",
-            table(["Kapsam", "Benzersiz", "Etiketli", "Bekleyen", "Uygun", "0 kararı", "Uygunluk", "Yalnız burada uygun", "Uygun / istek"],values),
+            table(headers, values),
             f"Birleşimde **{fmt(total['educational'])} uygun**, {fmt(total['negative'])} olumsuz veya yetersiz ve "
-            f"{fmt(total['unlabelled'])} bekleyen metin var.",
-            "### 6.2. Uygun haberlerin kategorileri",
-            "Kategoriler " + ("API yanıtındaki kategori alanını gösterir." if p=="mediastack" else
-                              "deney konusuna göre verildi. Aynı konudaki metinler kendi içinde tekilleştirildi."),
-            table(["Konu", "En çok uygun metin sağlayan yayıncı", "Uygun yayıncı sayısı", "Benzersiz", "Etiketli", "Uygun", "Uygunluk"],topics,2),
-            "### 6.3. Uygun bulunan haber örnekleri",examples(parts)]
+            f"{fmt(total['unlabelled'])} bekleyen metin var."]
+    if not by_query:
+        field = "category" if p == "mediastack" else "experiment"
+        topics = []
+        for k, items in sorted(group(rows, field).items(), key=lambda pair: -len(pair[1])):
+            ids, done, yes = text_sets(items)
+            topics.append([title(k), len(items), len(ids), len(done), len(yes), pct(len(yes),len(done)),
+                           *suitable_publishers(items, yes)])
+        result.extend(["### 6.2. Kategorilere göre haber sayıları ve uygunluk",
+                       "Kategoriler Mediastack’in haberle birlikte döndürdüğü değerlerdir." if p == "mediastack" else
+                       "Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.",
+                       table(["Kategori" if p == "mediastack" else "Konu", "Örnek", "Benzersiz", "Etiketli",
+                              "Uygun", "Uygunluk", *publisher_headers], topics)])
+    result.extend([f"### 6.{2 if by_query else 3}. Uygun bulunan haber örnekleri", examples(parts)])
+    return result
 
 
 

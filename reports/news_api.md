@@ -1,7 +1,7 @@
 # NewsAPI — Veri Toplama Deney Raporu
 
 **İnceleme dönemi** 29.11.2026 – 12.12.2026 (14 gün, UTC)  
-**Veri kesiti** 14.12.2026 12:14:55 UTC · Etiketleme 3.723/3.723
+**Veri kesiti** 14.12.2026 16:09:01 UTC · Etiketleme 3.723/3.723
 
 [Mediastack API](mediastack_api.md) · [GNews API](gnew_api.md) · [Genel rapor](genel.md)
 
@@ -61,8 +61,6 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 
 ## 3. Anahtar kelimeyle haber toplama (`/v2/everything`)
 
-### 3.1. Sorgu parametreleri
-
 | Deney | Arama ifadesi (`q`) | Karakter |
 | :--- | :--- | ---: |
 | Q1 Geliştirme | `"open source" OR "open-source" OR "developer tools" OR SDK OR "programming language" OR compiler OR debugger OR toolchain OR "package manager" OR "code editor" OR "software library" OR "unit testing"` | 199 |
@@ -73,109 +71,47 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 | Q6 Güvenlik | `"application security" OR "secure coding" OR "memory safety" OR cryptography OR "API security" OR passkeys OR OAuth OR "zero trust" OR "static analysis" OR "software supply chain" OR "code signing"` | 197 |
 | Q7 Sistemler | `"embedded systems" OR microcontroller OR firmware OR "operating system" OR kernel OR "device driver" OR RTOS OR "GPU programming" OR "parallel computing" OR robotics OR "digital twin"` | 183 |
 
-### 3.2. Sorgu sonuçları
-
-| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 13/14 | 17 | 956 | 922 | 680 | 663 |
-| Q2 Web / Mobil | 14/14 | 14 | 783 | 783 | 713 | 684 |
-| Q3 Bulut / DevOps | 14/14 | 14 | 133 | 133 | 126 | 119 |
-| Q4 Veri mühendisliği | 14/14 | 17 | 700 | 685 | 635 | 594 |
-| Q5 Yapay zekâ | 10/14 | 27 | 2.017 | 1.228 | 763 | 727 |
-| Q6 Güvenlik | 13/14 | 18 | 765 | 706 | 592 | 573 |
-| Q7 Sistemler | 14/14 | 17 | 875 | 872 | 846 | 806 |
-
 ## 4. Haber hacmi ve dağılımı
 
 ### 4.1. Yaklaşımların karşılaştırılması
 
-| Deney | Yayıncı | Açıklamasız | Örnek alınan gün | Benzersiz / istek |
-| :--- | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 286 | 2 | 13 | 39,00 |
-| Q2 Web / Mobil | 261 | 2 | 14 | 48,86 |
-| Q3 Bulut / DevOps | 54 | 0 | 13 | 8,50 |
-| Q4 Veri mühendisliği | 232 | 0 | 14 | 34,94 |
-| Q5 Yapay zekâ | 269 | 4 | 10 | 26,93 |
-| Q6 Güvenlik | 159 | 10 | 13 | 31,83 |
-| Q7 Sistemler | 218 | 2 | 14 | 47,41 |
+“Haber sayıları” sütununda sırasıyla **API’nin bildirdiği / indirilen / analize giren** kayıt sayıları yer alır.
 
-### 4.2. Günlük haber frekansı — API toplamları
+| Kapsam | Biten / planlanan iş | İstek | Haber sayıları | Benzersiz | Yayıncı | Açıklamasız | Örnek alınan gün | Benzersiz / istek |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Q1 Geliştirme | 13/14 | 17 | 956/922/680 | 663 | 286 | 2 | 13 | 39,00 |
+| Q2 Web / Mobil | 14/14 | 14 | 783/783/713 | 684 | 261 | 2 | 14 | 48,86 |
+| Q3 Bulut / DevOps | 14/14 | 14 | 133/133/126 | 119 | 54 | 0 | 13 | 8,50 |
+| Q4 Veri mühendisliği | 14/14 | 17 | 700/685/635 | 594 | 232 | 0 | 14 | 34,94 |
+| Q5 Yapay zekâ | 10/14 | 27 | 2.017/1.228/763 | 727 | 269 | 4 | 10 | 26,93 |
+| Q6 Güvenlik | 13/14 | 18 | 765/706/592 | 573 | 159 | 10 | 13 | 31,83 |
+| Q7 Sistemler | 14/14 | 17 | 875/872/846 | 806 | 218 | 2 | 14 | 47,41 |
+
+### 4.2. Günlük haber sayıları
+
+Her hücrede sırasıyla **API’nin bildirdiği / indirilen / analize giren** kayıt sayıları gösterilir.
 
 | UTC günü | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Toplam |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 25 | 32 | 8 | 49 | 81 | 16 | 46 | 257 |
-| 2026-11-30 | 104 | 67 | 9 | 50 | 152† | 39 | 73 | 494 |
-| 2026-12-01 | 129† | 87 | 33 | 112 | 271 | 66 | 98 | 796 |
-| 2026-12-02 | 82 | 76 | 17 | 74 | 198 | 33 | 65 | 545 |
-| 2026-12-03 | 57 | 53 | 6 | 51 | 158 | 156† | 65 | 546 |
-| 2026-12-04 | 57 | 67 | 2 | 58 | 125† | 76 | 58 | 443 |
-| 2026-12-05 | 36 | 32 | 1 | 16 | 38 | 48 | 35 | 206 |
-| 2026-12-06 | 46 | 18 | 3 | 18 | 52 | 46 | 34 | 217 |
-| 2026-12-07 | 82 | 70 | 17 | 58 | 194† | 77 | 67 | 565 |
-| 2026-12-08 | 92 | 65 | 9 | 53 | 193 | 81 | 79 | 572 |
-| 2026-12-09 | 84 | 77 | 10 | 50 | 201 | 66 | 82 | 570 |
-| 2026-12-10 | 60 | 61 | 10 | 52 | 171 | 31 | 69 | 454 |
-| 2026-12-11 | 64 | 61 | 6 | 47 | 121† | 18 | 67 | 384 |
-| 2026-12-12 | 38 | 17 | 2 | 12 | 62 | 12 | 37 | 180 |
-| **Toplam** | 956 | 783 | 133 | 700 | 2.017 | 765 | 875 | 6.229 |
+| 2026-11-29 | 25/25/21 | 32/32/32 | 8/8/8 | 49/49/47 | 81/81/74 | 16/16/16 | 46/45/44 | 257/256/242 |
+| 2026-11-30 | 104/100/84 | 67/67/61 | 9/9/9 | 50/50/47 | 152/100/0† | 39/38/38 | 73/73/70 | 494/437/309 |
+| 2026-12-01 | 129/100/0† | 87/87/82 | 33/33/31 | 112/99/96 | 271/99/95 | 66/66/66 | 98/98/97 | 796/582/467 |
+| 2026-12-02 | 82/82/64 | 76/76/66 | 17/17/17 | 74/74/65 | 198/100/91 | 33/33/32 | 65/65/65 | 545/447/400 |
+| 2026-12-03 | 57/57/42 | 53/53/48 | 6/6/5 | 51/51/47 | 158/100/90 | 156/100/0† | 65/65/62 | 546/432/294 |
+| 2026-12-04 | 57/57/48 | 67/67/63 | 2/2/2 | 58/58/56 | 125/100/0† | 76/76/75 | 58/58/56 | 443/418/300 |
+| 2026-12-05 | 36/36/33 | 32/32/29 | 1/1/0 | 16/15/12 | 38/37/35 | 48/48/47 | 35/35/33 | 206/204/189 |
+| 2026-12-06 | 46/46/40 | 18/18/15 | 3/3/3 | 18/18/18 | 52/52/47 | 46/46/46 | 34/34/33 | 217/217/202 |
+| 2026-12-07 | 82/81/71 | 70/70/66 | 17/17/16 | 58/58/54 | 194/100/0† | 77/77/76 | 67/66/63 | 565/469/346 |
+| 2026-12-08 | 92/92/77 | 65/65/56 | 9/9/8 | 53/53/49 | 193/99/91 | 81/79/73 | 79/78/76 | 572/475/430 |
+| 2026-12-09 | 84/84/66 | 77/77/63 | 10/10/10 | 50/49/43 | 201/99/93 | 66/66/64 | 82/82/79 | 570/467/418 |
+| 2026-12-10 | 60/60/52 | 61/61/58 | 10/10/10 | 52/52/48 | 171/99/93 | 31/31/29 | 69/69/68 | 454/382/358 |
+| 2026-12-11 | 64/64/50 | 61/61/58 | 6/6/6 | 47/47/41 | 121/100/0† | 18/18/18 | 67/67/65 | 384/363/238 |
+| 2026-12-12 | 38/38/32 | 17/17/16 | 2/2/1 | 12/12/12 | 62/62/54 | 12/12/12 | 37/37/35 | 180/180/162 |
+| **Toplam** | 956/922/680 | 783/783/713 | 133/133/126 | 700/685/635 | 2.017/1.228/763 | 765/706/592 | 875/872/846 | 6.229/5.329/4.355 |
 
-### 4.3. Günlük indirilen haber frekansı
+† En az bir iş tamamlanamadı. Bilinen eşleşmeler ve indirilen kayıtlar toplama dahil. Erişilemeyen sayfadan analize kayıt eklenmedi.
 
-| UTC günü | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Toplam |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 25 | 32 | 8 | 49 | 81 | 16 | 45 | 256 |
-| 2026-11-30 | 100 | 67 | 9 | 50 | 100† | 38 | 73 | 437 |
-| 2026-12-01 | 100† | 87 | 33 | 99 | 99 | 66 | 98 | 582 |
-| 2026-12-02 | 82 | 76 | 17 | 74 | 100 | 33 | 65 | 447 |
-| 2026-12-03 | 57 | 53 | 6 | 51 | 100 | 100† | 65 | 432 |
-| 2026-12-04 | 57 | 67 | 2 | 58 | 100† | 76 | 58 | 418 |
-| 2026-12-05 | 36 | 32 | 1 | 15 | 37 | 48 | 35 | 204 |
-| 2026-12-06 | 46 | 18 | 3 | 18 | 52 | 46 | 34 | 217 |
-| 2026-12-07 | 81 | 70 | 17 | 58 | 100† | 77 | 66 | 469 |
-| 2026-12-08 | 92 | 65 | 9 | 53 | 99 | 79 | 78 | 475 |
-| 2026-12-09 | 84 | 77 | 10 | 49 | 99 | 66 | 82 | 467 |
-| 2026-12-10 | 60 | 61 | 10 | 52 | 99 | 31 | 69 | 382 |
-| 2026-12-11 | 64 | 61 | 6 | 47 | 100† | 18 | 67 | 363 |
-| 2026-12-12 | 38 | 17 | 2 | 12 | 62 | 12 | 37 | 180 |
-| **Toplam** | 922 | 783 | 133 | 685 | 1.228 | 706 | 872 | 5.329 |
-
-#### Analize giren kayıtlar
-
-| UTC günü | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Toplam |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 21 | 32 | 8 | 47 | 74 | 16 | 44 | 242 |
-| 2026-11-30 | 84 | 61 | 9 | 47 | 0† | 38 | 70 | 309 |
-| 2026-12-01 | 0† | 82 | 31 | 96 | 95 | 66 | 97 | 467 |
-| 2026-12-02 | 64 | 66 | 17 | 65 | 91 | 32 | 65 | 400 |
-| 2026-12-03 | 42 | 48 | 5 | 47 | 90 | 0† | 62 | 294 |
-| 2026-12-04 | 48 | 63 | 2 | 56 | 0† | 75 | 56 | 300 |
-| 2026-12-05 | 33 | 29 | 0 | 12 | 35 | 47 | 33 | 189 |
-| 2026-12-06 | 40 | 15 | 3 | 18 | 47 | 46 | 33 | 202 |
-| 2026-12-07 | 71 | 66 | 16 | 54 | 0† | 76 | 63 | 346 |
-| 2026-12-08 | 77 | 56 | 8 | 49 | 91 | 73 | 76 | 430 |
-| 2026-12-09 | 66 | 63 | 10 | 43 | 93 | 64 | 79 | 418 |
-| 2026-12-10 | 52 | 58 | 10 | 48 | 93 | 29 | 68 | 358 |
-| 2026-12-11 | 50 | 58 | 6 | 41 | 0† | 18 | 65 | 238 |
-| 2026-12-12 | 32 | 16 | 1 | 12 | 54 | 12 | 35 | 162 |
-| **Toplam** | 680 | 713 | 126 | 635 | 763 | 592 | 846 | 4.355 |
-
-† Bu hücrede en az bir eksik iş var. İlk sayfadaki eşleşme sayısı biliniyor. Erişilemeyen seçili sayfadan örneğe kayıt eklenmedi.
-
-### 4.4. Kategorilere göre toplam haber frekansı
-
-Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.
-
-| Deney | Örnek | Benzersiz |
-| :--- | ---: | ---: |
-| Q7 Sistemler | 846 | 806 |
-| Q5 Yapay zekâ | 763 | 727 |
-| Q2 Web / Mobil | 713 | 684 |
-| Q1 Geliştirme | 680 | 663 |
-| Q4 Veri mühendisliği | 635 | 594 |
-| Q6 Güvenlik | 592 | 573 |
-| Q3 Bulut / DevOps | 126 | 119 |
-
-### 4.5. Yayıncı dağılımı
+### 4.3. Yayıncı dağılımı
 
 En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı eksik olan yayıncılar için bağlantının alan adı kullanıldı.
 
@@ -192,22 +128,17 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 | Lockergnome.com | 61 | 54 | 54 | 44 |
 | Wccftech | 55 | 45 | 45 | 23 |
 
-### 4.6. Seçilen sayfalar ve yayın saatleri
+### 4.4. Seçilen sayfalar ve yayın saatleri
 
 İçinde haber bulunan seçili sayfalar, sayfa numarasına göre sayıldı.
 
-| Sayfa | İş |
+| Sayfa | 1 |
 | :--- | ---: |
-| 1 | 91 |
+| İş | 91 |
 
-| UTC yayın saati | Kayıt |
-| :--- | ---: |
-| 00.00–03.59 | 512 |
-| 04.00–07.59 | 347 |
-| 08.00–11.59 | 638 |
-| 12.00–15.59 | 1.038 |
-| 16.00–19.59 | 1.096 |
-| 20.00–23.59 | 724 |
+| Yayın saati (UTC) | 00.00–03.59 | 04.00–07.59 | 08.00–11.59 | 12.00–15.59 | 16.00–19.59 | 20.00–23.59 |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Kayıt | 512 | 347 | 638 | 1.038 | 1.096 | 724 |
 
 ## 5. Tekrar analizi
 
@@ -259,33 +190,19 @@ Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, ara
 
 ### 6.1. Deney bazında uygunluk
 
-| Kapsam | Benzersiz | Etiketli | Bekleyen | Uygun | 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek |
+| Kapsam | Benzersiz | Etiketli / bekleyen | Uygun / 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek | Uygun yayıncı | En çok uygun metin sağlayan yayıncı |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 663 | 663 | 0 | 367 | 296 | %55,35 | 252 | 21,59 |
-| Q2 Web / Mobil | 684 | 684 | 0 | 387 | 297 | %56,58 | 259 | 27,64 |
-| Q3 Bulut / DevOps | 119 | 119 | 0 | 88 | 31 | %73,95 | 41 | 6,29 |
-| Q4 Veri mühendisliği | 594 | 594 | 0 | 244 | 350 | %41,08 | 145 | 14,35 |
-| Q5 Yapay zekâ | 727 | 727 | 0 | 266 | 461 | %36,59 | 192 | 9,85 |
-| Q6 Güvenlik | 573 | 573 | 0 | 164 | 409 | %28,62 | 127 | 9,11 |
-| Q7 Sistemler | 806 | 806 | 0 | 218 | 588 | %27,05 | 156 | 12,82 |
+| Q1 Geliştirme | 663 | 663/0 | 367/296 | %55,35 | 252 | 21,59 | 189 | Lockergnome.com (30) |
+| Q2 Web / Mobil | 684 | 684/0 | 387/297 | %56,58 | 259 | 27,64 | 174 | Amazon.com (50) |
+| Q3 Bulut / DevOps | 119 | 119/0 | 88/31 | %73,95 | 41 | 6,29 | 34 | Amazon.com (42) |
+| Q4 Veri mühendisliği | 594 | 594/0 | 244/350 | %41,08 | 145 | 14,35 | 118 | Amazon.com (38) |
+| Q5 Yapay zekâ | 727 | 727/0 | 266/461 | %36,59 | 192 | 9,85 | 135 | Amazon.com (27) |
+| Q6 Güvenlik | 573 | 573/0 | 164/409 | %28,62 | 127 | 9,11 | 92 | Biztoc.com (17) |
+| Q7 Sistemler | 806 | 806/0 | 218/588 | %27,05 | 156 | 12,82 | 102 | Lockergnome.com (12) |
 
 Birleşimde **1.425 uygun**, 2.298 olumsuz veya yetersiz ve 0 bekleyen metin var.
 
-### 6.2. Uygun haberlerin kategorileri
-
-Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde tekilleştirildi.
-
-| Konu | En çok uygun metin sağlayan yayıncı | Uygun yayıncı sayısı | Benzersiz | Etiketli | Uygun | Uygunluk |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | Lockergnome.com (30) | 189 | 663 | 663 | 367 | %55,35 |
-| Q2 Web / Mobil | Amazon.com (50) | 174 | 684 | 684 | 387 | %56,58 |
-| Q3 Bulut / DevOps | Amazon.com (42) | 34 | 119 | 119 | 88 | %73,95 |
-| Q4 Veri mühendisliği | Amazon.com (38) | 118 | 594 | 594 | 244 | %41,08 |
-| Q5 Yapay zekâ | Amazon.com (27) | 135 | 727 | 727 | 266 | %36,59 |
-| Q6 Güvenlik | Biztoc.com (17) | 92 | 573 | 573 | 164 | %28,62 |
-| Q7 Sistemler | Lockergnome.com (12) | 102 | 806 | 806 | 218 | %27,05 |
-
-### 6.3. Uygun bulunan haber örnekleri
+### 6.2. Uygun bulunan haber örnekleri
 
 | Kapsam | UTC günü | Yayıncı | Haber başlığı |
 | :--- | :--- | :--- | :--- |

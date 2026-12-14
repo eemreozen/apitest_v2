@@ -14,6 +14,8 @@ class ReportTests(unittest.TestCase):
                  "requests": 1, "known_matches": 3, "downloaded": 3}
         parts = {"all": ([], rows, stats)}
         summary = volume(parts) + "\n".join(overlaps(parts, {"all": {"a"}}, {}, stats, False))
+        self.assertIn("API’nin bildirdiği / indirilen / analize giren", summary)
+        self.assertIn("| All | 1/1 | 1 | 3/3/3 | 1 |", summary)
         self.assertIn("| All | 3 | 1 | 1 | 2 | 1 |", summary)
         self.assertNotIn("%", summary)
         for text in (glossary(), glossary(detailed=True), glossary(matches_only=True)):
@@ -22,12 +24,14 @@ class ReportTests(unittest.TestCase):
 
     # Kısıtlı günün bilinen eşleşmesini tutar, boş günle aynı biçimde sunmaz.
     def test_missing_page(self):
-        jobs = [{"day":"2026-12-01", "matches":0, "sampled":0, "status":"done"},
-                {"day":"2026-12-02", "matches":112, "sampled":0, "status":"restricted"}]
-        parts = {"q1_development":(jobs,[],{})}
-        self.assertIn("| 2026-12-01 | 0 | 0 |",daily_table(parts,"matches"))
-        self.assertIn("| 2026-12-02 | 112† | 112 |",daily_table(parts,"matches"))
-        self.assertIn("| 2026-12-02 | 0† | 0 |",daily_table(parts,"sampled"))
+        jobs = [{"day":"2026-12-01", "matches":0, "downloaded":0, "sampled":0, "status":"done"},
+                {"day":"2026-12-02", "matches":112, "downloaded":100, "sampled":0, "status":"restricted"}]
+        other = [{"day":"2026-12-02", "matches":1000, "downloaded":200, "sampled":90, "status":"done"},
+                 {"day":"2026-12-02", "matches":8, "downloaded":8, "sampled":5, "status":"done"}]
+        result = daily_table({"gnews": (jobs, [], {}), "newsapi": (other, [], {})})
+        self.assertIn("| 2026-12-01 | 0/0/0 | — | 0/0/0 |", result)
+        self.assertIn("| 2026-12-02 | 112/100/0† | 1.008/208/95 | 1.120/308/95 |", result)
+        self.assertIn("| **Toplam** | 112/100/0 | 1.008/208/95 | 1.120/308/95 |", result)
 
     # Etiketlenmemiş gruplar ve tablolarda özel anlamı olan karakterler korunur.
     def test_table_formatting(self):

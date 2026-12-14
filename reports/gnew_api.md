@@ -1,7 +1,7 @@
 # GNews API — Veri Toplama Deney Raporu
 
 **İnceleme dönemi** 29.11.2026 – 12.12.2026 (14 gün, UTC)  
-**Veri kesiti** 14.12.2026 12:14:55 UTC · Etiketleme 607/607
+**Veri kesiti** 14.12.2026 16:09:01 UTC · Etiketleme 607/607
 
 [Mediastack API](mediastack_api.md) · [NewsAPI](news_api.md) · [Genel rapor](genel.md)
 
@@ -57,8 +57,6 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 
 ## 3. Anahtar kelimeyle haber toplama (`/api/v4/search`)
 
-### 3.1. Sorgu parametreleri
-
 | Deney | Arama ifadesi (`q`) | Karakter |
 | :--- | :--- | ---: |
 | Q1 Geliştirme | `"open source" OR "open-source" OR "developer tools" OR SDK OR "programming language" OR compiler OR debugger OR toolchain OR "package manager" OR "code editor" OR "software library" OR "unit testing"` | 199 |
@@ -69,107 +67,45 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 | Q6 Güvenlik | `"application security" OR "secure coding" OR "memory safety" OR cryptography OR "API security" OR passkeys OR OAuth OR "zero trust" OR "static analysis" OR "software supply chain" OR "code signing"` | 197 |
 | Q7 Sistemler | `"embedded systems" OR microcontroller OR firmware OR "operating system" OR kernel OR "device driver" OR RTOS OR "GPU programming" OR "parallel computing" OR robotics OR "digital twin"` | 183 |
 
-### 3.2. Sorgu sonuçları
-
-| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 14/14 | 19 | 146 | 143 | 93 | 90 |
-| Q2 Web / Mobil | 14/14 | 23 | 160 | 150 | 60 | 58 |
-| Q3 Bulut / DevOps | 14/14 | 14 | 30 | 30 | 30 | 22 |
-| Q4 Veri mühendisliği | 14/14 | 18 | 206 | 138 | 98 | 97 |
-| Q5 Yapay zekâ | 14/14 | 27 | 1.199 | 264 | 134 | 124 |
-| Q6 Güvenlik | 14/14 | 22 | 583 | 199 | 119 | 113 |
-| Q7 Sistemler | 14/14 | 24 | 443 | 207 | 117 | 109 |
-
 ## 4. Haber hacmi ve dağılımı
 
 ### 4.1. Yaklaşımların karşılaştırılması
 
-| Deney | Yayıncı | Açıklamasız | Örnek alınan gün | Benzersiz / istek |
-| :--- | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 46 | 0 | 14 | 4,74 |
-| Q2 Web / Mobil | 38 | 1 | 14 | 2,52 |
-| Q3 Bulut / DevOps | 19 | 0 | 10 | 1,57 |
-| Q4 Veri mühendisliği | 72 | 0 | 14 | 5,39 |
-| Q5 Yapay zekâ | 78 | 0 | 14 | 4,59 |
-| Q6 Güvenlik | 67 | 3 | 14 | 5,14 |
-| Q7 Sistemler | 65 | 0 | 14 | 4,54 |
+“Haber sayıları” sütununda sırasıyla **API’nin bildirdiği / indirilen / analize giren** kayıt sayıları yer alır.
 
-### 4.2. Günlük haber frekansı — API toplamları
+| Kapsam | Biten / planlanan iş | İstek | Haber sayıları | Benzersiz | Yayıncı | Açıklamasız | Örnek alınan gün | Benzersiz / istek |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Q1 Geliştirme | 14/14 | 19 | 146/143/93 | 90 | 46 | 0 | 14 | 4,74 |
+| Q2 Web / Mobil | 14/14 | 23 | 160/150/60 | 58 | 38 | 1 | 14 | 2,52 |
+| Q3 Bulut / DevOps | 14/14 | 14 | 30/30/30 | 22 | 19 | 0 | 10 | 1,57 |
+| Q4 Veri mühendisliği | 14/14 | 18 | 206/138/98 | 97 | 72 | 0 | 14 | 5,39 |
+| Q5 Yapay zekâ | 14/14 | 27 | 1.199/264/134 | 124 | 78 | 0 | 14 | 4,59 |
+| Q6 Güvenlik | 14/14 | 22 | 583/199/119 | 113 | 67 | 3 | 14 | 5,14 |
+| Q7 Sistemler | 14/14 | 24 | 443/207/117 | 109 | 65 | 0 | 14 | 4,54 |
+
+### 4.2. Günlük haber sayıları
+
+Her hücrede sırasıyla **API’nin bildirdiği / indirilen / analize giren** kayıt sayıları gösterilir.
 
 | UTC günü | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Toplam |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 8 | 4 | 0 | 5 | 22 | 5 | 16 | 60 |
-| 2026-11-30 | 12 | 20 | 2 | 10 | 91 | 25 | 41 | 201 |
-| 2026-12-01 | 21 | 19 | 7 | 32 | 134 | 41 | 58 | 312 |
-| 2026-12-02 | 17 | 22 | 7 | 21 | 120 | 16 | 57 | 260 |
-| 2026-12-03 | 13 | 6 | 2 | 8 | 110 | 139 | 35 | 313 |
-| 2026-12-04 | 9 | 13 | 2 | 23 | 70 | 47 | 23 | 187 |
-| 2026-12-05 | 12 | 13 | 0 | 5 | 28 | 45 | 4 | 107 |
-| 2026-12-06 | 7 | 1 | 4 | 4 | 19 | 38 | 9 | 82 |
-| 2026-12-07 | 11 | 12 | 3 | 14 | 101 | 77 | 59 | 277 |
-| 2026-12-08 | 7 | 13 | 0 | 11 | 122 | 56 | 30 | 239 |
-| 2026-12-09 | 7 | 9 | 1 | 9 | 157 | 50 | 35 | 268 |
-| 2026-12-10 | 10 | 11 | 1 | 22 | 131 | 20 | 37 | 232 |
-| 2026-12-11 | 8 | 12 | 1 | 27 | 58 | 19 | 28 | 153 |
-| 2026-12-12 | 4 | 5 | 0 | 15 | 36 | 5 | 11 | 76 |
-| **Toplam** | 146 | 160 | 30 | 206 | 1.199 | 583 | 443 | 2.767 |
+| 2026-11-29 | 8/8/8 | 4/4/4 | 0/0/0 | 5/5/5 | 22/20/10 | 5/5/5 | 16/16/6 | 60/58/38 |
+| 2026-11-30 | 12/10/10 | 20/20/10 | 2/2/2 | 10/10/10 | 91/20/10 | 25/20/10 | 41/20/10 | 201/102/62 |
+| 2026-12-01 | 21/20/10 | 19/19/9 | 7/7/7 | 32/10/10 | 134/20/10 | 41/10/10 | 58/10/10 | 312/96/66 |
+| 2026-12-02 | 17/17/7 | 22/12/2 | 7/7/7 | 21/11/1 | 120/20/10 | 16/16/6 | 57/20/10 | 260/103/43 |
+| 2026-12-03 | 13/13/3 | 6/6/6 | 2/2/2 | 8/8/8 | 110/20/10 | 139/20/10 | 35/20/10 | 313/89/49 |
+| 2026-12-04 | 9/9/9 | 13/13/3 | 2/2/2 | 23/10/10 | 70/20/10 | 47/10/10 | 23/10/10 | 187/74/54 |
+| 2026-12-05 | 12/12/2 | 13/13/3 | 0/0/0 | 5/5/5 | 28/18/8 | 45/15/5 | 4/4/4 | 107/67/27 |
+| 2026-12-06 | 7/7/7 | 1/1/1 | 4/4/4 | 4/4/4 | 19/10/10 | 38/18/8 | 9/9/9 | 82/53/43 |
+| 2026-12-07 | 11/11/1 | 12/12/2 | 3/3/3 | 14/10/10 | 101/20/10 | 77/20/10 | 59/20/10 | 277/96/46 |
+| 2026-12-08 | 7/7/7 | 13/13/3 | 0/0/0 | 11/11/1 | 122/20/10 | 56/20/10 | 30/10/10 | 239/81/41 |
+| 2026-12-09 | 7/7/7 | 9/9/9 | 1/1/1 | 9/9/9 | 157/20/10 | 50/20/10 | 35/20/10 | 268/86/56 |
+| 2026-12-10 | 10/10/10 | 11/11/1 | 1/1/1 | 22/10/10 | 131/20/10 | 20/10/10 | 37/17/7 | 232/79/49 |
+| 2026-12-11 | 8/8/8 | 12/12/2 | 1/1/1 | 27/20/10 | 58/20/10 | 19/10/10 | 28/20/10 | 153/91/51 |
+| 2026-12-12 | 4/4/4 | 5/5/5 | 0/0/0 | 15/15/5 | 36/16/6 | 5/5/5 | 11/11/1 | 76/56/26 |
+| **Toplam** | 146/143/93 | 160/150/60 | 30/30/30 | 206/138/98 | 1.199/264/134 | 583/199/119 | 443/207/117 | 2.767/1.131/651 |
 
-### 4.3. Günlük indirilen haber frekansı
-
-| UTC günü | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Toplam |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 8 | 4 | 0 | 5 | 20 | 5 | 16 | 58 |
-| 2026-11-30 | 10 | 20 | 2 | 10 | 20 | 20 | 20 | 102 |
-| 2026-12-01 | 20 | 19 | 7 | 10 | 20 | 10 | 10 | 96 |
-| 2026-12-02 | 17 | 12 | 7 | 11 | 20 | 16 | 20 | 103 |
-| 2026-12-03 | 13 | 6 | 2 | 8 | 20 | 20 | 20 | 89 |
-| 2026-12-04 | 9 | 13 | 2 | 10 | 20 | 10 | 10 | 74 |
-| 2026-12-05 | 12 | 13 | 0 | 5 | 18 | 15 | 4 | 67 |
-| 2026-12-06 | 7 | 1 | 4 | 4 | 10 | 18 | 9 | 53 |
-| 2026-12-07 | 11 | 12 | 3 | 10 | 20 | 20 | 20 | 96 |
-| 2026-12-08 | 7 | 13 | 0 | 11 | 20 | 20 | 10 | 81 |
-| 2026-12-09 | 7 | 9 | 1 | 9 | 20 | 20 | 20 | 86 |
-| 2026-12-10 | 10 | 11 | 1 | 10 | 20 | 10 | 17 | 79 |
-| 2026-12-11 | 8 | 12 | 1 | 20 | 20 | 10 | 20 | 91 |
-| 2026-12-12 | 4 | 5 | 0 | 15 | 16 | 5 | 11 | 56 |
-| **Toplam** | 143 | 150 | 30 | 138 | 264 | 199 | 207 | 1.131 |
-
-#### Analize giren kayıtlar
-
-| UTC günü | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Toplam |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 8 | 4 | 0 | 5 | 10 | 5 | 6 | 38 |
-| 2026-11-30 | 10 | 10 | 2 | 10 | 10 | 10 | 10 | 62 |
-| 2026-12-01 | 10 | 9 | 7 | 10 | 10 | 10 | 10 | 66 |
-| 2026-12-02 | 7 | 2 | 7 | 1 | 10 | 6 | 10 | 43 |
-| 2026-12-03 | 3 | 6 | 2 | 8 | 10 | 10 | 10 | 49 |
-| 2026-12-04 | 9 | 3 | 2 | 10 | 10 | 10 | 10 | 54 |
-| 2026-12-05 | 2 | 3 | 0 | 5 | 8 | 5 | 4 | 27 |
-| 2026-12-06 | 7 | 1 | 4 | 4 | 10 | 8 | 9 | 43 |
-| 2026-12-07 | 1 | 2 | 3 | 10 | 10 | 10 | 10 | 46 |
-| 2026-12-08 | 7 | 3 | 0 | 1 | 10 | 10 | 10 | 41 |
-| 2026-12-09 | 7 | 9 | 1 | 9 | 10 | 10 | 10 | 56 |
-| 2026-12-10 | 10 | 1 | 1 | 10 | 10 | 10 | 7 | 49 |
-| 2026-12-11 | 8 | 2 | 1 | 10 | 10 | 10 | 10 | 51 |
-| 2026-12-12 | 4 | 5 | 0 | 5 | 6 | 5 | 1 | 26 |
-| **Toplam** | 93 | 60 | 30 | 98 | 134 | 119 | 117 | 651 |
-
-### 4.4. Kategorilere göre toplam haber frekansı
-
-Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.
-
-| Deney | Örnek | Benzersiz |
-| :--- | ---: | ---: |
-| Q5 Yapay zekâ | 134 | 124 |
-| Q6 Güvenlik | 119 | 113 |
-| Q7 Sistemler | 117 | 109 |
-| Q4 Veri mühendisliği | 98 | 97 |
-| Q1 Geliştirme | 93 | 90 |
-| Q2 Web / Mobil | 60 | 58 |
-| Q3 Bulut / DevOps | 30 | 22 |
-
-### 4.5. Yayıncı dağılımı
+### 4.3. Yayıncı dağılımı
 
 En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı eksik olan yayıncılar için bağlantının alan adı kullanıldı.
 
@@ -186,33 +122,17 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 | The Tribune | 11 | 11 | 11 | 0 |
 | Livemint | 10 | 10 | 10 | 3 |
 
-### 4.6. Seçilen sayfalar ve yayın saatleri
+### 4.4. Seçilen sayfalar ve yayın saatleri
 
 İçinde haber bulunan seçili sayfalar, sayfa numarasına göre sayıldı.
 
-| Sayfa | İş |
-| :--- | ---: |
-| 1 | 46 |
-| 2 | 23 |
-| 3 | 7 |
-| 4 | 6 |
-| 5 | 4 |
-| 6 | 1 |
-| 7 | 1 |
-| 8 | 1 |
-| 9 | 1 |
-| 10 | 2 |
-| 12 | 1 |
-| 13 | 1 |
+| Sayfa | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 12 | 13 |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| İş | 46 | 23 | 7 | 6 | 4 | 1 | 1 | 1 | 1 | 2 | 1 | 1 |
 
-| UTC yayın saati | Kayıt |
-| :--- | ---: |
-| 00.00–03.59 | 114 |
-| 04.00–07.59 | 89 |
-| 08.00–11.59 | 137 |
-| 12.00–15.59 | 143 |
-| 16.00–19.59 | 112 |
-| 20.00–23.59 | 56 |
+| Yayın saati (UTC) | 00.00–03.59 | 04.00–07.59 | 08.00–11.59 | 12.00–15.59 | 16.00–19.59 | 20.00–23.59 |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Kayıt | 114 | 89 | 137 | 143 | 112 | 56 |
 
 ## 5. Tekrar analizi
 
@@ -264,33 +184,19 @@ Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, ara
 
 ### 6.1. Deney bazında uygunluk
 
-| Kapsam | Benzersiz | Etiketli | Bekleyen | Uygun | 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek |
+| Kapsam | Benzersiz | Etiketli / bekleyen | Uygun / 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek | Uygun yayıncı | En çok uygun metin sağlayan yayıncı |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 90 | 90 | 0 | 24 | 66 | %26,67 | 24 | 1,26 |
-| Q2 Web / Mobil | 58 | 58 | 0 | 9 | 49 | %15,52 | 8 | 0,39 |
-| Q3 Bulut / DevOps | 22 | 22 | 0 | 5 | 17 | %22,73 | 3 | 0,36 |
-| Q4 Veri mühendisliği | 97 | 97 | 0 | 9 | 88 | %9,28 | 9 | 0,50 |
-| Q5 Yapay zekâ | 124 | 124 | 0 | 19 | 105 | %15,32 | 18 | 0,70 |
-| Q6 Güvenlik | 113 | 113 | 0 | 21 | 92 | %18,58 | 21 | 0,95 |
-| Q7 Sistemler | 109 | 109 | 0 | 8 | 101 | %7,34 | 8 | 0,33 |
+| Q1 Geliştirme | 90 | 90/0 | 24/66 | %26,67 | 24 | 1,26 | 17 | XDA Developers (4) |
+| Q2 Web / Mobil | 58 | 58/0 | 9/49 | %15,52 | 8 | 0,39 | 6 | TechBullion (3) |
+| Q3 Bulut / DevOps | 22 | 22/0 | 5/17 | %22,73 | 3 | 0,36 | 4 | TechBullion (2) |
+| Q4 Veri mühendisliği | 97 | 97/0 | 9/88 | %9,28 | 9 | 0,50 | 8 | NewsBytes (2) |
+| Q5 Yapay zekâ | 124 | 124/0 | 19/105 | %15,32 | 18 | 0,70 | 15 | Devdiscourse (2) |
+| Q6 Güvenlik | 113 | 113/0 | 21/92 | %18,58 | 21 | 0,95 | 18 | The Economic Times (3) |
+| Q7 Sistemler | 109 | 109/0 | 8/101 | %7,34 | 8 | 0,33 | 6 | Interesting Engineering (2) |
 
 Birleşimde **93 uygun**, 514 olumsuz veya yetersiz ve 0 bekleyen metin var.
 
-### 6.2. Uygun haberlerin kategorileri
-
-Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde tekilleştirildi.
-
-| Konu | En çok uygun metin sağlayan yayıncı | Uygun yayıncı sayısı | Benzersiz | Etiketli | Uygun | Uygunluk |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | XDA Developers (4) | 17 | 90 | 90 | 24 | %26,67 |
-| Q2 Web / Mobil | TechBullion (3) | 6 | 58 | 58 | 9 | %15,52 |
-| Q3 Bulut / DevOps | TechBullion (2) | 4 | 22 | 22 | 5 | %22,73 |
-| Q4 Veri mühendisliği | NewsBytes (2) | 8 | 97 | 97 | 9 | %9,28 |
-| Q5 Yapay zekâ | Devdiscourse (2) | 15 | 124 | 124 | 19 | %15,32 |
-| Q6 Güvenlik | The Economic Times (3) | 18 | 113 | 113 | 21 | %18,58 |
-| Q7 Sistemler | Interesting Engineering (2) | 6 | 109 | 109 | 8 | %7,34 |
-
-### 6.3. Uygun bulunan haber örnekleri
+### 6.2. Uygun bulunan haber örnekleri
 
 | Kapsam | UTC günü | Yayıncı | Haber başlığı |
 | :--- | :--- | :--- | :--- |

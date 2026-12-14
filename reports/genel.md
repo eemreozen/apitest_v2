@@ -1,7 +1,7 @@
 # Üç API’nin karşılaştırması — Veri Toplama Deney Raporu
 
 **İnceleme dönemi** 29.11.2026 – 12.12.2026 (14 gün, UTC)  
-**Veri kesiti** 14.12.2026 12:14:55 UTC · Etiketleme 5.691/5.691
+**Veri kesiti** 14.12.2026 16:09:01 UTC · Etiketleme 5.691/5.691
 
 [Mediastack API](mediastack_api.md) · [GNews API](gnew_api.md) · [NewsAPI](news_api.md)
 
@@ -52,12 +52,14 @@ Başlığı ve açıklamayı ayrı ayrı temizledik. Unicode NFC uyguladık, gö
 
 All bütün kategorileri, Technology teknoloji akışını kapsar. Sources + News aynı yayıncı listesini iki gruba böler.
 
-| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 14/14 | 26 | 7.474 | 2.516 | 1.316 | 1.231 |
-| Technology | 14/14 | 14 | 37 | 37 | 37 | 37 |
-| Sources+News 1 | 14/14 | 14 | 162 | 162 | 162 | 162 |
-| Sources+News 2 | 14/14 | 14 | 4 | 4 | 4 | 4 |
+“Haber sayıları” sütununda sırasıyla **API’nin bildirdiği / indirilen / analize giren** kayıt sayıları yer alır.
+
+| Kapsam | Biten / planlanan iş | İstek | Haber sayıları | Benzersiz |
+| :--- | ---: | ---: | ---: | ---: |
+| All | 14/14 | 26 | 7.474/2.516/1.316 | 1.231 |
+| Technology | 14/14 | 14 | 37/37/37 | 37 |
+| Sources+News 1 | 14/14 | 14 | 162/162/162 | 162 |
+| Sources+News 2 | 14/14 | 14 | 4/4/4 | 4 |
 
 ## 3. Anahtar kelime araması — GNews ve NewsAPI
 
@@ -77,92 +79,39 @@ Her satır aynı konu grubunu iki API’de karşılaştırır. Son sütun yalnı
 
 ### 4.1. Yaklaşımların karşılaştırılması
 
-| Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Mediastack | 56/56 | 68 | 7.677 | 2.719 | 1.519 | 1.394 |
-| GNews | 98/98 | 147 | 2.767 | 1.131 | 651 | 607 |
-| NewsAPI | 92/98 | 124 | 6.229 | 5.329 | 4.355 | 3.723 |
+“Haber sayıları” sütununda sırasıyla **API’nin bildirdiği / indirilen / analize giren** kayıt sayıları yer alır.
 
-### 4.2. Günlük haber frekansı — API toplamları
+| Kapsam | Biten / planlanan iş | İstek | Haber sayıları | Benzersiz |
+| :--- | ---: | ---: | ---: | ---: |
+| Mediastack | 56/56 | 68 | 7.677/2.719/1.519 | 1.394 |
+| GNews | 98/98 | 147 | 2.767/1.131/651 | 607 |
+| NewsAPI | 92/98 | 124 | 6.229/5.329/4.355 | 3.723 |
+
+### 4.2. Günlük haber sayıları
+
+Her hücrede sırasıyla **API’nin bildirdiği / indirilen / analize giren** kayıt sayıları gösterilir.
 
 | UTC günü | Mediastack | GNews | NewsAPI | Toplam |
 | :--- | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 349 | 60 | 257 | 666 |
-| 2026-11-30 | 586 | 201 | 494† | 1.281 |
-| 2026-12-01 | 259 | 312 | 796† | 1.367 |
-| 2026-12-02 | 598 | 260 | 545 | 1.403 |
-| 2026-12-03 | 592 | 313 | 546† | 1.451 |
-| 2026-12-04 | 652 | 187 | 443† | 1.282 |
-| 2026-12-05 | 447 | 107 | 206 | 760 |
-| 2026-12-06 | 467 | 82 | 217 | 766 |
-| 2026-12-07 | 664 | 277 | 565† | 1.506 |
-| 2026-12-08 | 944 | 239 | 572 | 1.755 |
-| 2026-12-09 | 563 | 268 | 570 | 1.401 |
-| 2026-12-10 | 579 | 232 | 454 | 1.265 |
-| 2026-12-11 | 595 | 153 | 384† | 1.132 |
-| 2026-12-12 | 382 | 76 | 180 | 638 |
-| **Toplam** | 7.677 | 2.767 | 6.229 | 16.673 |
+| 2026-11-29 | 349/112/112 | 60/58/38 | 257/256/242 | 666/426/392 |
+| 2026-11-30 | 586/224/124 | 201/102/62 | 494/437/309† | 1.281/763/495 |
+| 2026-12-01 | 259/204/104 | 312/96/66 | 796/582/467† | 1.367/882/637 |
+| 2026-12-02 | 598/220/120 | 260/103/43 | 545/447/400 | 1.403/770/563 |
+| 2026-12-03 | 592/216/116 | 313/89/49 | 546/432/294† | 1.451/737/459 |
+| 2026-12-04 | 652/216/116 | 187/74/54 | 443/418/300† | 1.282/708/470 |
+| 2026-12-05 | 447/113/113 | 107/67/27 | 206/204/189 | 760/384/329 |
+| 2026-12-06 | 467/206/106 | 82/53/43 | 217/217/202 | 766/476/351 |
+| 2026-12-07 | 664/216/116 | 277/96/46 | 565/469/346† | 1.506/781/508 |
+| 2026-12-08 | 944/215/115 | 239/81/41 | 572/475/430 | 1.755/771/586 |
+| 2026-12-09 | 563/163/63 | 268/86/56 | 570/467/418 | 1.401/716/537 |
+| 2026-12-10 | 579/220/120 | 232/79/49 | 454/382/358 | 1.265/681/527 |
+| 2026-12-11 | 595/212/112 | 153/91/51 | 384/363/238† | 1.132/666/401 |
+| 2026-12-12 | 382/182/82 | 76/56/26 | 180/180/162 | 638/418/270 |
+| **Toplam** | 7.677/2.719/1.519 | 2.767/1.131/651 | 6.229/5.329/4.355 | 16.673/9.179/6.525 |
 
-### 4.3. Günlük indirilen haber frekansı
+† En az bir iş tamamlanamadı. Bilinen eşleşmeler ve indirilen kayıtlar toplama dahil. Erişilemeyen sayfadan analize kayıt eklenmedi.
 
-| UTC günü | Mediastack | GNews | NewsAPI | Toplam |
-| :--- | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 112 | 58 | 256 | 426 |
-| 2026-11-30 | 224 | 102 | 437† | 763 |
-| 2026-12-01 | 204 | 96 | 582† | 882 |
-| 2026-12-02 | 220 | 103 | 447 | 770 |
-| 2026-12-03 | 216 | 89 | 432† | 737 |
-| 2026-12-04 | 216 | 74 | 418† | 708 |
-| 2026-12-05 | 113 | 67 | 204 | 384 |
-| 2026-12-06 | 206 | 53 | 217 | 476 |
-| 2026-12-07 | 216 | 96 | 469† | 781 |
-| 2026-12-08 | 215 | 81 | 475 | 771 |
-| 2026-12-09 | 163 | 86 | 467 | 716 |
-| 2026-12-10 | 220 | 79 | 382 | 681 |
-| 2026-12-11 | 212 | 91 | 363† | 666 |
-| 2026-12-12 | 182 | 56 | 180 | 418 |
-| **Toplam** | 2.719 | 1.131 | 5.329 | 9.179 |
-
-#### Analize giren kayıtlar
-
-| UTC günü | Mediastack | GNews | NewsAPI | Toplam |
-| :--- | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 112 | 38 | 242 | 392 |
-| 2026-11-30 | 124 | 62 | 309† | 495 |
-| 2026-12-01 | 104 | 66 | 467† | 637 |
-| 2026-12-02 | 120 | 43 | 400 | 563 |
-| 2026-12-03 | 116 | 49 | 294† | 459 |
-| 2026-12-04 | 116 | 54 | 300† | 470 |
-| 2026-12-05 | 113 | 27 | 189 | 329 |
-| 2026-12-06 | 106 | 43 | 202 | 351 |
-| 2026-12-07 | 116 | 46 | 346† | 508 |
-| 2026-12-08 | 115 | 41 | 430 | 586 |
-| 2026-12-09 | 63 | 56 | 418 | 537 |
-| 2026-12-10 | 120 | 49 | 358 | 527 |
-| 2026-12-11 | 112 | 51 | 238† | 401 |
-| 2026-12-12 | 82 | 26 | 162 | 270 |
-| **Toplam** | 1.519 | 651 | 4.355 | 6.525 |
-
-† Bu hücrede en az bir eksik iş var. İlk sayfadaki eşleşme sayısı biliniyor. Erişilemeyen seçili sayfadan örneğe kayıt eklenmedi.
-
-### 4.4. Kategorilere göre toplam haber frekansı
-
-Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.
-
-| Deney | Örnek | Benzersiz |
-| :--- | ---: | ---: |
-| All | 1.316 | 1.231 |
-| Q7 Sistemler | 963 | 908 |
-| Q5 Yapay zekâ | 897 | 849 |
-| Q1 Geliştirme | 773 | 750 |
-| Q2 Web / Mobil | 773 | 740 |
-| Q4 Veri mühendisliği | 733 | 685 |
-| Q6 Güvenlik | 711 | 675 |
-| Sources + News | 166 | 166 |
-| Q3 Bulut / DevOps | 156 | 140 |
-| Technology | 37 | 37 |
-
-### 4.5. Yayıncı dağılımı
+### 4.3. Yayıncı dağılımı
 
 En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı eksik olan yayıncılar için bağlantının alan adı kullanıldı.
 
@@ -179,33 +128,17 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 | The Times of India | 83 | 83 | 83 | 7 |
 | dailymail | 81 | 78 | 78 | 0 |
 
-### 4.6. Seçilen sayfalar ve yayın saatleri
+### 4.4. Seçilen sayfalar ve yayın saatleri
 
 İçinde haber bulunan seçili sayfalar, sayfa numarasına göre sayıldı.
 
-| Sayfa | İş |
-| :--- | ---: |
-| 1 | 170 |
-| 2 | 27 |
-| 3 | 9 |
-| 4 | 9 |
-| 5 | 5 |
-| 6 | 2 |
-| 7 | 2 |
-| 8 | 1 |
-| 9 | 1 |
-| 10 | 2 |
-| 12 | 1 |
-| 13 | 1 |
+| Sayfa | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 12 | 13 |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| İş | 170 | 27 | 9 | 9 | 5 | 2 | 2 | 1 | 1 | 2 | 1 | 1 |
 
-| UTC yayın saati | Kayıt |
-| :--- | ---: |
-| 00.00–03.59 | 752 |
-| 04.00–07.59 | 520 |
-| 08.00–11.59 | 1.224 |
-| 12.00–15.59 | 1.351 |
-| 16.00–19.59 | 1.749 |
-| 20.00–23.59 | 929 |
+| Yayın saati (UTC) | 00.00–03.59 | 04.00–07.59 | 08.00–11.59 | 12.00–15.59 | 16.00–19.59 | 20.00–23.59 |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Kayıt | 752 | 520 | 1.224 | 1.351 | 1.749 | 929 |
 
 ## 5. Tekrar analizi
 
@@ -237,30 +170,30 @@ Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, ara
 
 ### 6.1. API bazında uygunluk
 
-| Kapsam | Benzersiz | Etiketli | Bekleyen | Uygun | 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Mediastack | 1.394 | 1.394 | 0 | 8 | 1.386 | %0,57 | 8 | 0,12 |
-| GNews | 607 | 607 | 0 | 93 | 514 | %15,32 | 90 | 0,63 |
-| NewsAPI | 3.723 | 3.723 | 0 | 1.425 | 2.298 | %38,28 | 1.422 | 11,49 |
+| Kapsam | Benzersiz | Etiketli / bekleyen | Uygun / 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mediastack | 1.394 | 1.394/0 | 8/1.386 | %0,57 | 8 | 0,12 |
+| GNews | 607 | 607/0 | 93/514 | %15,32 | 90 | 0,63 |
+| NewsAPI | 3.723 | 3.723/0 | 1.425/2.298 | %38,28 | 1.422 | 11,49 |
 
 Birleşimde **1.523 uygun**, 4.168 olumsuz veya yetersiz ve 0 bekleyen metin var.
 
-### 6.2. Uygun haberlerin kategorileri
+### 6.2. Kategorilere göre haber sayıları ve uygunluk
 
-Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde tekilleştirildi.
+Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda bulunabilir.
 
-| Konu | En çok uygun metin sağlayan yayıncı | Uygun yayıncı sayısı | Benzersiz | Etiketli | Uygun | Uygunluk |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| All | itnews (2) | 6 | 1.231 | 1.231 | 8 | %0,65 |
-| Q1 Geliştirme | Lockergnome.com (30) | 202 | 750 | 750 | 391 | %52,13 |
-| Q2 Web / Mobil | Amazon.com (50) | 180 | 740 | 740 | 396 | %53,51 |
-| Q3 Bulut / DevOps | Amazon.com (42) | 37 | 140 | 140 | 93 | %66,43 |
-| Q4 Veri mühendisliği | Amazon.com (38) | 126 | 685 | 685 | 253 | %36,93 |
-| Q5 Yapay zekâ | Amazon.com (27) | 149 | 849 | 849 | 285 | %33,57 |
-| Q6 Güvenlik | Biztoc.com (17) | 107 | 675 | 675 | 183 | %27,11 |
-| Q7 Sistemler | Lockergnome.com (12) | 106 | 908 | 908 | 225 | %24,78 |
-| Sources + News | Phys.org - News And Articles On Science And Technology (1) | 1 | 166 | 166 | 1 | %0,60 |
-| Technology | — | 0 | 37 | 37 | 0 | %0,00 |
+| Konu | Örnek | Benzersiz | Etiketli | Uygun | Uygunluk | Uygun yayıncı | En çok uygun metin sağlayan yayıncı |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| All | 1.316 | 1.231 | 1.231 | 8 | %0,65 | 6 | itnews (2) |
+| Q7 Sistemler | 963 | 908 | 908 | 225 | %24,78 | 106 | Lockergnome.com (12) |
+| Q5 Yapay zekâ | 897 | 849 | 849 | 285 | %33,57 | 149 | Amazon.com (27) |
+| Q1 Geliştirme | 773 | 750 | 750 | 391 | %52,13 | 202 | Lockergnome.com (30) |
+| Q2 Web / Mobil | 773 | 740 | 740 | 396 | %53,51 | 180 | Amazon.com (50) |
+| Q4 Veri mühendisliği | 733 | 685 | 685 | 253 | %36,93 | 126 | Amazon.com (38) |
+| Q6 Güvenlik | 711 | 675 | 675 | 183 | %27,11 | 107 | Biztoc.com (17) |
+| Sources + News | 166 | 166 | 166 | 1 | %0,60 | 1 | Phys.org - News And Articles On Science And Technology (1) |
+| Q3 Bulut / DevOps | 156 | 140 | 140 | 93 | %66,43 | 37 | Amazon.com (42) |
+| Technology | 37 | 37 | 37 | 0 | %0,00 | 0 | — |
 
 ### 6.3. Uygun bulunan haber örnekleri
 
