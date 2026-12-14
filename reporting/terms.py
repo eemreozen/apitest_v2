@@ -13,7 +13,7 @@ COLLECTION = (
     "- **Deney** bir sorgu veya filtre grubudur. **İş** bir UTC günü için tek bir filtrenin çalıştırılmasıdır. "
     "**İstek** API’ye yapılan her çağrıdır. Bir iş birden fazla istek gerektirebilir.",
     "- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, "
-    "**örnek** yalnızca analiz için seçilen sayfalardaki haberleri sayar.",
+    "**örnek** seçilen sayfalarda kaynak filtresinden geçen haberleri sayar.",
 )
 
 LABELS = (

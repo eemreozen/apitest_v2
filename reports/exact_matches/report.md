@@ -11,9 +11,9 @@
 
 ## Özet
 
-6899 kayıt içinde **5999 benzersiz haber**, 900 ek kopya ve 0 kapsam dışı kayıt var.
+6525 kayıt içinde **5691 benzersiz haber**, 834 ek kopya ve 0 kapsam dışı kayıt var.
 
-637 farklı haber birden çok kez görüldü. Ek kopyaların 312 tanesi aynı deney içinde, 555 tanesi aynı API’nin farklı deneylerinde, 33 tanesi farklı API’ler birleştirilirken ortaya çıktı.
+580 farklı haber birden çok kez görüldü. Ek kopyaların 312 tanesi aynı deney içinde, 489 tanesi aynı API’nin farklı deneylerinde, 33 tanesi farklı API’ler birleştirilirken ortaya çıktı.
 
 Başlık ve açıklama ayrı ayrı temizlenir. Unicode NFC, görünmez boşlukların temizlenmesi, uç boşlukların kırpılması ve boşluk dizilerinin tek boşluğa indirilmesi sonrasında iki alan da birebir aynı olmalıdır. Harf büyüklüğü ve noktalama korunur. Boş veya kaldırılmış metinler dışarıda kalır. Yalnızca örneğe giren haberler karşılaştırılır. Kesişimler sağlayıcıların tüm yayın arşivlerine genellenemez.
 
@@ -23,15 +23,15 @@ Başlık ve açıklama ayrı ayrı temizlenir. Unicode NFC, görünmez boşlukla
 |---|---:|---:|---:|---:|
 | GNews | 651 | 607 | 25 | 44 |
 | Mediastack | 1519 | 1394 | 80 | 125 |
-| NewsAPI | 4729 | 4031 | 503 | 698 |
+| NewsAPI | 4355 | 3723 | 446 | 632 |
 
 ## API kesişimleri
 
 | API A | API B | Ortak haber | Yalnız A | Yalnız B | Birleşim |
 |---|---|---:|---:|---:|---:|
 | GNews | Mediastack | 0 | 607 | 1394 | 2001 |
-| GNews | NewsAPI | 32 | 575 | 3999 | 4606 |
-| Mediastack | NewsAPI | 1 | 1393 | 4030 | 5424 |
+| GNews | NewsAPI | 32 | 575 | 3691 | 4298 |
+| Mediastack | NewsAPI | 1 | 1393 | 3722 | 5116 |
 
 En az iki API'de 33, tüm API'lerde 0 ortak haber var.
 
@@ -49,13 +49,13 @@ En az iki API'de 33, tüm API'lerde 0 ortak haber var.
 | Mediastack / All | 1316 | 1231 | 41 | 85 |
 | Mediastack / Sources + News | 166 | 166 | 0 | 0 |
 | Mediastack / Technology | 37 | 37 | 0 | 0 |
-| NewsAPI / Q1  Geliştirme | 822 | 805 | 12 | 17 |
-| NewsAPI / Q2  Web / Mobil | 783 | 754 | 12 | 29 |
-| NewsAPI / Q3  Bulut / DevOps | 133 | 126 | 3 | 7 |
-| NewsAPI / Q4  Veri mühendisliği | 685 | 644 | 11 | 41 |
-| NewsAPI / Q5  Yapay zekâ | 828 | 792 | 27 | 36 |
-| NewsAPI / Q6  Güvenlik | 606 | 587 | 18 | 19 |
-| NewsAPI / Q7  Sistemler | 872 | 832 | 19 | 40 |
+| NewsAPI / Q1  Geliştirme | 680 | 663 | 12 | 17 |
+| NewsAPI / Q2  Web / Mobil | 713 | 684 | 12 | 29 |
+| NewsAPI / Q3  Bulut / DevOps | 126 | 119 | 3 | 7 |
+| NewsAPI / Q4  Veri mühendisliği | 635 | 594 | 11 | 41 |
+| NewsAPI / Q5  Yapay zekâ | 763 | 727 | 27 | 36 |
+| NewsAPI / Q6  Güvenlik | 592 | 573 | 18 | 19 |
+| NewsAPI / Q7  Sistemler | 846 | 806 | 19 | 40 |
 
 ## Aynı API’nin deneyleri
 
@@ -63,24 +63,24 @@ En az iki API'de 33, tüm API'lerde 0 ortak haber var.
 
 | Deney A | Deney B | Ortak haber |
 |---|---|---:|
-| NewsAPI / Q1  Geliştirme | NewsAPI / Q2  Web / Mobil | 82 |
-| NewsAPI / Q2  Web / Mobil | NewsAPI / Q4  Veri mühendisliği | 74 |
-| NewsAPI / Q1  Geliştirme | NewsAPI / Q4  Veri mühendisliği | 51 |
-| NewsAPI / Q2  Web / Mobil | NewsAPI / Q5  Yapay zekâ | 50 |
-| NewsAPI / Q1  Geliştirme | NewsAPI / Q7  Sistemler | 48 |
-| NewsAPI / Q4  Veri mühendisliği | NewsAPI / Q5  Yapay zekâ | 44 |
-| NewsAPI / Q1  Geliştirme | NewsAPI / Q5  Yapay zekâ | 42 |
-| NewsAPI / Q2  Web / Mobil | NewsAPI / Q7  Sistemler | 32 |
-| NewsAPI / Q3  Bulut / DevOps | NewsAPI / Q4  Veri mühendisliği | 27 |
+| NewsAPI / Q1  Geliştirme | NewsAPI / Q2  Web / Mobil | 68 |
+| NewsAPI / Q2  Web / Mobil | NewsAPI / Q4  Veri mühendisliği | 66 |
+| NewsAPI / Q1  Geliştirme | NewsAPI / Q7  Sistemler | 43 |
+| NewsAPI / Q2  Web / Mobil | NewsAPI / Q5  Yapay zekâ | 41 |
+| NewsAPI / Q1  Geliştirme | NewsAPI / Q4  Veri mühendisliği | 40 |
+| NewsAPI / Q4  Veri mühendisliği | NewsAPI / Q5  Yapay zekâ | 40 |
+| NewsAPI / Q1  Geliştirme | NewsAPI / Q5  Yapay zekâ | 32 |
+| NewsAPI / Q2  Web / Mobil | NewsAPI / Q7  Sistemler | 29 |
+| NewsAPI / Q3  Bulut / DevOps | NewsAPI / Q4  Veri mühendisliği | 26 |
 | Mediastack / All | Mediastack / Sources + News | 25 |
-| NewsAPI / Q2  Web / Mobil | NewsAPI / Q6  Güvenlik | 25 |
-| NewsAPI / Q1  Geliştirme | NewsAPI / Q6  Güvenlik | 19 |
+| NewsAPI / Q2  Web / Mobil | NewsAPI / Q6  Güvenlik | 21 |
 | NewsAPI / Q2  Web / Mobil | NewsAPI / Q3  Bulut / DevOps | 19 |
-| NewsAPI / Q5  Yapay zekâ | NewsAPI / Q7  Sistemler | 17 |
-| NewsAPI / Q1  Geliştirme | NewsAPI / Q3  Bulut / DevOps | 16 |
-| NewsAPI / Q4  Veri mühendisliği | NewsAPI / Q7  Sistemler | 15 |
+| NewsAPI / Q1  Geliştirme | NewsAPI / Q6  Güvenlik | 16 |
+| NewsAPI / Q5  Yapay zekâ | NewsAPI / Q7  Sistemler | 16 |
+| NewsAPI / Q1  Geliştirme | NewsAPI / Q3  Bulut / DevOps | 15 |
 | NewsAPI / Q5  Yapay zekâ | NewsAPI / Q6  Güvenlik | 15 |
-| NewsAPI / Q4  Veri mühendisliği | NewsAPI / Q6  Güvenlik | 13 |
+| NewsAPI / Q4  Veri mühendisliği | NewsAPI / Q7  Sistemler | 14 |
+| NewsAPI / Q4  Veri mühendisliği | NewsAPI / Q6  Güvenlik | 12 |
 | NewsAPI / Q3  Bulut / DevOps | NewsAPI / Q7  Sistemler | 11 |
 | NewsAPI / Q6  Güvenlik | NewsAPI / Q7  Sistemler | 11 |
 | NewsAPI / Q3  Bulut / DevOps | NewsAPI / Q5  Yapay zekâ | 10 |

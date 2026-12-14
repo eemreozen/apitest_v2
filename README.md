@@ -34,14 +34,20 @@ Dosya bağlantıları kaynak kodu açar. Komutları deponun kök dizininde çal�
 | --- | ---: | ---: |
 | Mediastack | 1.394 | 8 |
 | GNews | 607 | 93 |
-| NewsAPI | 4.031 | 1.711 |
-| **Toplam** | **5.999** | **1.809** |
+| NewsAPI | 3.723 | 1.425 |
+| **Toplam** | **5.691** | **1.523** |
 
-Aynı haber birden fazla API’de varsa toplamda bir kez sayıldı. **Etiketleme tamamlandı.** Haberlerin %30,16’sı eğitim içeriğine uygun bulundu. GNews ve Mediastack, NewsAPI’de bulunmayan 98 uygun haber sağladı.
+Aynı haber birden fazla API’de varsa toplamda bir kez sayıldı. **Etiketleme tamamlandı.** Haberlerin %26,76’sı eğitim içeriğine uygun bulundu. GNews ve Mediastack, NewsAPI’de bulunmayan 98 uygun haber sağladı.
+
+### GitHub bağlantılarını nasıl filtreledik?
+
+Haberin kendi adresini kontrol ettik. Depo, commit, kod dosyası, Gist, sürüm ve proje tanıtım sayfalarını dışarıda bıraktık. GitHub Blog yazılarını, tekil Discussions gönderilerini ve GitHub Pages üzerinde tarih, blog veya yazı yolu taşıyan içerikleri koruduk. Diğer yayıncıların GitHub hakkında yazdığı haberler bu filtreden etkilenmedi.
+
+NewsAPI örneğinden 374 kayıt çıktı. Bunlar 308 farklı metne karşılık geliyordu. Model bu metinlerin 286’sını eğitim için uygun bulmuştu. Ham API yanıtları ve istek geçmişi korundu. [Kaynak filtresi](core/normalizer.py) dışa aktarma ve analiz sırasında uygulanır.
 
 ## Rastgele seçilen 10 uygun haber
 
-Örnekleri 1.809 uygun haber arasından rastgele seçtik. Bağlantılar haberlerin özgün başlıklarını ve kaynaklarını gösterir.
+Örnekleri 1.523 uygun haber arasından rastgele seçtik. Bağlantılar haberlerin özgün başlıklarını ve kaynaklarını gösterir.
 
 | Tarih (UTC) | Yayıncı | Haber |
 | --- | --- | --- |
@@ -51,10 +57,10 @@ Aynı haber birden fazla API’de varsa toplamda bir kez sayıldı. **Etiketleme
 | 03.12.2026 | BleepingComputer | [Critical 21-year-old Linux flaw lets hackers bypass firewall rules](<https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/>) |
 | 06.12.2026 | XDA Developers | [A Raspberry Pi Pico is a better first microcontroller than an ESP32, and the reasons have nothing to do with price](<https://www.xda-developers.com/raspberry-pi-pico-better-first-microcontroller-than-esp32-nothing-price/>) |
 | 08.12.2026 | Lockergnome.com | [This $20 Kindle Paperwhite From 2012 Took a Firmware Time-Hop to Run KOReader and a Root Linux Shell](<https://lockergnome.com/kindle-paperwhite-firmware-downgrade-koreader-linux/>) |
-| 02.12.2026 | Github.com | [Hypersender Laravel: send WhatsApp, SMS and OTP from Laravel with queued jobs and webhook events](<https://github.com/hypersender/hypersender-laravel>) |
+| 05.12.2026 | Techpowerup.com | [Intel Confirms Hyper-Threading Flaw Across Multiple CPU Generations, No Fix Planned](<https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned>) |
 | 06.12.2026 | Slashdot.org | [Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux](<https://slashdot.org/firehose.pl?op=view&id=186981763>) |
 | 03.12.2026 | Biztoc.com | [Bots vs. Agents: Why You Should Care](<https://biztoc.com/x/0f869bd591658339>) |
-| 02.12.2026 | Github.com | [Changeset \[18fbebc2\]: \[6.1.x\] Fixed #37520 -- Preserved NULL when negating nullable boolean ...](<https://github.com/django/django/commit/18fbebc2bf65822097842443fbb412bf6bbef03d>) |
+| 07.12.2026 | Blendernation.com | [OctoRig Studio: an open-source UniRig + Blender toolkit for body and facial character animation](<https://www.blendernation.com/2026/12/07/octorig-studio-an-open-source-unirig-blender-toolkit-for-body-and-facial-character-animation/>) |
 
 ## Ayrıntılı analizler
 

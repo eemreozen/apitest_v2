@@ -1,14 +1,14 @@
 # Üç API’nin karşılaştırması — Veri Toplama Deney Raporu
 
 **İnceleme dönemi** 29.11.2026 – 12.12.2026 (14 gün, UTC)  
-**Veri kesiti** 14.12.2026 12:03:03 UTC · Etiketleme 5.999/5.999
+**Veri kesiti** 14.12.2026 12:14:55 UTC · Etiketleme 5.691/5.691
 
 [Mediastack API](mediastack_api.md) · [GNews API](gnew_api.md) · [NewsAPI](news_api.md)
 
 ## Terimler ve sayım kuralları
 
 - **Deney** bir sorgu veya filtre grubudur. **İş** bir UTC günü için tek bir filtrenin çalıştırılmasıdır. **İstek** API’ye yapılan her çağrıdır. Bir iş birden fazla istek gerektirebilir.
-- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, **örnek** yalnızca analiz için seçilen sayfalardaki haberleri sayar.
+- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, **örnek** seçilen sayfalarda kaynak filtresinden geçen haberleri sayar.
 - **Kayıt** veri kümesindeki bir satırdır. Başlık ve açıklama temizlendikten sonra iki alan da aynıysa bu satırlar ilgili grupta tek bir **benzersiz metin** sayılır.
 - **Tekrarlanan metin** birden fazla kayıtta görülen haberdir. **Ek kopya** ilk kayıttan sonraki her kayıttır. Aynı haber üç kez gelirse 3 kayıt, 1 benzersiz metin, 1 tekrarlanan metin ve 2 ek kopya olur.
 - **Kesişim** iki API veya deneyde de bulunan ortak metinleri gösterir. **Birleşim** tüm gruplardaki metinleri bir araya getirir ve her metni bir kez sayar.
@@ -32,13 +32,17 @@
 
 ## Özet
 
-**6.899 kayıt içinde 5.999 benzersiz metin** bulundu. En fazla benzersiz metin NewsAPI kapsamında görüldü (4.031). Toplam 252 işin 246 tanesi tamamlandı.
+**6.525 kayıt içinde 5.691 benzersiz metin** bulundu. En fazla benzersiz metin NewsAPI kapsamında görüldü (3.723). Toplam 252 işin 246 tanesi tamamlandı.
 
-Etiketlenen 5.999 metnin **1.809 tanesi (%30,16)** teknik eğitim konusu olarak değerlendirildi. Etiketleme tamamlandı.
+Etiketlenen 5.691 metnin **1.523 tanesi (%26,76)** teknik eğitim konusu olarak değerlendirildi. Etiketleme tamamlandı.
 
 ## 1. Amaç ve deney tasarımı
 
 Amaç, teknik eğitim konusu olabilecek haberleri hangi kaynak ve sorguların sağladığını ölçmek. Her UTC günü ve filtre için önce en yeni sayfa alındı. Erişilebilir sayfalar arasından seçilen sayfa farklıysa ikinci bir istek yapıldı. Yalnız seçilen sayfadaki haberler örneğe girdi.
+
+### GitHub kaynak filtresi
+
+Seçilen sayfalardaki 6.899 kayıttan **374 GitHub proje kaydını** çıkardık. Depo, commit, Gist, sürüm ve proje sayfalarını haber olarak saymadık. GitHub Blog yazılarını, tekil Discussions gönderilerini ve GitHub Pages üzerindeki yazı biçimli bağlantıları koruduk. Başka yayıncıların GitHub hakkında yazdığı haberler de örnekte kaldı. Filtreyi haber adresine göre uyguladık. API eşleşmeleri, ham indirme ve istek sayıları değişmedi.
 
 ### 1.1. Haberleri nasıl karşılaştırdık?
 
@@ -61,13 +65,13 @@ Her satır aynı konu grubunu iki API’de karşılaştırır. Son sütun yalnı
 
 | Konu | GNews benzersiz | NewsAPI benzersiz | Ortak |
 | :--- | ---: | ---: | ---: |
-| Q1 Geliştirme | 90 | 805 | 3 |
-| Q2 Web / Mobil | 58 | 754 | 2 |
-| Q3 Bulut / DevOps | 22 | 126 | 1 |
-| Q4 Veri mühendisliği | 97 | 644 | 6 |
-| Q5 Yapay zekâ | 124 | 792 | 2 |
-| Q6 Güvenlik | 113 | 587 | 11 |
-| Q7 Sistemler | 109 | 832 | 7 |
+| Q1 Geliştirme | 90 | 663 | 3 |
+| Q2 Web / Mobil | 58 | 684 | 2 |
+| Q3 Bulut / DevOps | 22 | 119 | 1 |
+| Q4 Veri mühendisliği | 97 | 594 | 6 |
+| Q5 Yapay zekâ | 124 | 727 | 2 |
+| Q6 Güvenlik | 113 | 573 | 11 |
+| Q7 Sistemler | 109 | 806 | 7 |
 
 ## 4. Haber hacmi ve dağılımı
 
@@ -77,7 +81,7 @@ Her satır aynı konu grubunu iki API’de karşılaştırır. Son sütun yalnı
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Mediastack | 56/56 | 68 | 7.677 | 2.719 | 1.519 | 1.394 |
 | GNews | 98/98 | 147 | 2.767 | 1.131 | 651 | 607 |
-| NewsAPI | 92/98 | 124 | 6.229 | 5.329 | 4.729 | 4.031 |
+| NewsAPI | 92/98 | 124 | 6.229 | 5.329 | 4.355 | 3.723 |
 
 ### 4.2. Günlük haber frekansı — API toplamları
 
@@ -123,21 +127,21 @@ Her satır aynı konu grubunu iki API’de karşılaştırır. Son sütun yalnı
 
 | UTC günü | Mediastack | GNews | NewsAPI | Toplam |
 | :--- | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 112 | 38 | 256 | 406 |
-| 2026-11-30 | 124 | 62 | 337† | 523 |
-| 2026-12-01 | 104 | 66 | 482† | 652 |
-| 2026-12-02 | 120 | 43 | 447 | 610 |
-| 2026-12-03 | 116 | 49 | 332† | 497 |
-| 2026-12-04 | 116 | 54 | 318† | 488 |
-| 2026-12-05 | 113 | 27 | 204 | 344 |
-| 2026-12-06 | 106 | 43 | 217 | 366 |
-| 2026-12-07 | 116 | 46 | 369† | 531 |
-| 2026-12-08 | 115 | 41 | 475 | 631 |
-| 2026-12-09 | 63 | 56 | 467 | 586 |
-| 2026-12-10 | 120 | 49 | 382 | 551 |
-| 2026-12-11 | 112 | 51 | 263† | 426 |
-| 2026-12-12 | 82 | 26 | 180 | 288 |
-| **Toplam** | 1.519 | 651 | 4.729 | 6.899 |
+| 2026-11-29 | 112 | 38 | 242 | 392 |
+| 2026-11-30 | 124 | 62 | 309† | 495 |
+| 2026-12-01 | 104 | 66 | 467† | 637 |
+| 2026-12-02 | 120 | 43 | 400 | 563 |
+| 2026-12-03 | 116 | 49 | 294† | 459 |
+| 2026-12-04 | 116 | 54 | 300† | 470 |
+| 2026-12-05 | 113 | 27 | 189 | 329 |
+| 2026-12-06 | 106 | 43 | 202 | 351 |
+| 2026-12-07 | 116 | 46 | 346† | 508 |
+| 2026-12-08 | 115 | 41 | 430 | 586 |
+| 2026-12-09 | 63 | 56 | 418 | 537 |
+| 2026-12-10 | 120 | 49 | 358 | 527 |
+| 2026-12-11 | 112 | 51 | 238† | 401 |
+| 2026-12-12 | 82 | 26 | 162 | 270 |
+| **Toplam** | 1.519 | 651 | 4.355 | 6.525 |
 
 † Bu hücrede en az bir eksik iş var. İlk sayfadaki eşleşme sayısı biliniyor. Erişilemeyen seçili sayfadan örneğe kayıt eklenmedi.
 
@@ -148,14 +152,14 @@ Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda b
 | Deney | Örnek | Benzersiz |
 | :--- | ---: | ---: |
 | All | 1.316 | 1.231 |
-| Q7 Sistemler | 989 | 934 |
-| Q5 Yapay zekâ | 962 | 914 |
-| Q1 Geliştirme | 915 | 892 |
-| Q2 Web / Mobil | 843 | 810 |
-| Q4 Veri mühendisliği | 783 | 735 |
-| Q6 Güvenlik | 725 | 689 |
+| Q7 Sistemler | 963 | 908 |
+| Q5 Yapay zekâ | 897 | 849 |
+| Q1 Geliştirme | 773 | 750 |
+| Q2 Web / Mobil | 773 | 740 |
+| Q4 Veri mühendisliği | 733 | 685 |
+| Q6 Güvenlik | 711 | 675 |
 | Sources + News | 166 | 166 |
-| Q3 Bulut / DevOps | 163 | 147 |
+| Q3 Bulut / DevOps | 156 | 140 |
 | Technology | 37 | 37 |
 
 ### 4.5. Yayıncı dağılımı
@@ -165,7 +169,6 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 | Yayıncı | Örnek | Benzersiz | Etiketli | Uygun |
 | :--- | ---: | ---: | ---: | ---: |
 | Biztoc.com | 474 | 464 | 464 | 43 |
-| Github.com | 360 | 294 | 294 | 276 |
 | Amazon.com | 191 | 133 | 133 | 123 |
 | americanbankingnews | 145 | 145 | 145 | 0 |
 | Slashdot.org | 138 | 121 | 121 | 31 |
@@ -174,6 +177,7 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 | Kernel.org | 94 | 92 | 92 | 5 |
 | SiliconANGLE News | 88 | 74 | 74 | 31 |
 | The Times of India | 83 | 83 | 83 | 7 |
+| dailymail | 81 | 78 | 78 | 0 |
 
 ### 4.6. Seçilen sayfalar ve yayın saatleri
 
@@ -181,7 +185,7 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 
 | Sayfa | İş |
 | :--- | ---: |
-| 1 | 171 |
+| 1 | 170 |
 | 2 | 27 |
 | 3 | 9 |
 | 4 | 9 |
@@ -196,12 +200,12 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 
 | UTC yayın saati | Kayıt |
 | :--- | ---: |
-| 00.00–03.59 | 770 |
-| 04.00–07.59 | 543 |
-| 08.00–11.59 | 1.261 |
-| 12.00–15.59 | 1.483 |
-| 16.00–19.59 | 1.835 |
-| 20.00–23.59 | 1.007 |
+| 00.00–03.59 | 752 |
+| 04.00–07.59 | 520 |
+| 08.00–11.59 | 1.224 |
+| 12.00–15.59 | 1.351 |
+| 16.00–19.59 | 1.749 |
+| 20.00–23.59 | 929 |
 
 ## 5. Tekrar analizi
 
@@ -211,9 +215,9 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | Mediastack | 1.519 | 1.394 | 80 | 125 | 1.393 |
 | GNews | 651 | 607 | 25 | 44 | 575 |
-| NewsAPI | 4.729 | 4.031 | 503 | 698 | 3.998 |
+| NewsAPI | 4.355 | 3.723 | 446 | 632 | 3.690 |
 
-**900 ek kopyanın** 867 tanesi API içinde, 33 tanesi API kapsamları birleştirilirken ortaya çıktı.
+**834 ek kopyanın** 801 tanesi API içinde, 33 tanesi API kapsamları birleştirilirken ortaya çıktı.
 
 ### 5.2. API’ler arası kesişim
 
@@ -237,9 +241,9 @@ Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, ara
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Mediastack | 1.394 | 1.394 | 0 | 8 | 1.386 | %0,57 | 8 | 0,12 |
 | GNews | 607 | 607 | 0 | 93 | 514 | %15,32 | 90 | 0,63 |
-| NewsAPI | 4.031 | 4.031 | 0 | 1.711 | 2.320 | %42,45 | 1.708 | 13,80 |
+| NewsAPI | 3.723 | 3.723 | 0 | 1.425 | 2.298 | %38,28 | 1.422 | 11,49 |
 
-Birleşimde **1.809 uygun**, 4.190 olumsuz veya yetersiz ve 0 bekleyen metin var.
+Birleşimde **1.523 uygun**, 4.168 olumsuz veya yetersiz ve 0 bekleyen metin var.
 
 ### 6.2. Uygun haberlerin kategorileri
 
@@ -248,13 +252,13 @@ Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde 
 | Konu | En çok uygun metin sağlayan yayıncı | Uygun yayıncı sayısı | Benzersiz | Etiketli | Uygun | Uygunluk |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
 | All | itnews (2) | 6 | 1.231 | 1.231 | 8 | %0,65 |
-| Q1 Geliştirme | Github.com (118) | 202 | 892 | 892 | 513 | %57,51 |
-| Q2 Web / Mobil | Github.com (69) | 180 | 810 | 810 | 464 | %57,28 |
-| Q3 Bulut / DevOps | Amazon.com (42) | 38 | 147 | 147 | 100 | %68,03 |
-| Q4 Veri mühendisliği | Github.com (47) | 127 | 735 | 735 | 302 | %41,09 |
-| Q5 Yapay zekâ | Github.com (61) | 151 | 914 | 914 | 350 | %38,29 |
-| Q6 Güvenlik | Biztoc.com (17) | 108 | 689 | 689 | 197 | %28,59 |
-| Q7 Sistemler | Github.com (25) | 108 | 934 | 934 | 251 | %26,87 |
+| Q1 Geliştirme | Lockergnome.com (30) | 202 | 750 | 750 | 391 | %52,13 |
+| Q2 Web / Mobil | Amazon.com (50) | 180 | 740 | 740 | 396 | %53,51 |
+| Q3 Bulut / DevOps | Amazon.com (42) | 37 | 140 | 140 | 93 | %66,43 |
+| Q4 Veri mühendisliği | Amazon.com (38) | 126 | 685 | 685 | 253 | %36,93 |
+| Q5 Yapay zekâ | Amazon.com (27) | 149 | 849 | 849 | 285 | %33,57 |
+| Q6 Güvenlik | Biztoc.com (17) | 107 | 675 | 675 | 183 | %27,11 |
+| Q7 Sistemler | Lockergnome.com (12) | 106 | 908 | 908 | 225 | %24,78 |
 | Sources + News | Phys.org - News And Articles On Science And Technology (1) | 1 | 166 | 166 | 1 | %0,60 |
 | Technology | — | 0 | 37 | 37 | 0 | %0,00 |
 
@@ -270,9 +274,9 @@ Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde 
 
 ### 7.1. Temel bulgular
 
-NewsAPI grubunda diğer gruplarda bulunmayan **3.998 metin** var. Örnek genelinde 1.258 yayıncı adı görüldü. 38 kayıtta açıklama eksik.
+NewsAPI grubunda diğer gruplarda bulunmayan **3.690 metin** var. Örnek genelinde 1.258 yayıncı adı görüldü. 38 kayıtta açıklama eksik.
 
-En büyük kesişim GNews ve NewsAPI arasında görüldü (**32 ortak metin**). Bu kesitte en fazla uygun metni **NewsAPI** sağladı. Etiketlenen 4.031 metnin 1.711 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 17.00–17.59 UTC idi (496 kayıt).
+En büyük kesişim GNews ve NewsAPI arasında görüldü (**32 ortak metin**). Bu kesitte en fazla uygun metni **NewsAPI** sağladı. Etiketlenen 3.723 metnin 1.425 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 17.00–17.59 UTC idi (480 kayıt).
 
 ### 7.2. Sınırlılıklar
 

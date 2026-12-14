@@ -1,4 +1,4 @@
-﻿scope,jobs,completed,matches,known_matches,downloaded,sampled,skipped,unique,duplicates,labelled,unlabelled,educational,negative,publishers,without_description,requests,full_requests,sample_30d,first_page_30d,full_30d,exclusive,exclusive_educational
-gnews,98,98,2767,2767,1131,651,0,607,44,607,0,93,514,192,4,147,326,315,210,699,575,90
-mediastack,56,56,7677,7677,2719,1519,0,1394,125,1394,0,8,1386,293,14,68,123,146,120,264,1393,8
-newsapi,98,92,,6229,5329,4729,0,4031,698,4031,0,1711,2320,811,20,124,,,,,3998,1708
+﻿scope,jobs,completed,matches,known_matches,downloaded,sampled,github_excluded,skipped,unique,duplicates,labelled,unlabelled,educational,negative,publishers,without_description,requests,full_requests,sample_30d,first_page_30d,full_30d,exclusive,exclusive_educational
+gnews,98,98,2767,2767,1131,651,0,0,607,44,607,0,93,514,192,4,147,326,315,210,699,575,90
+mediastack,56,56,7677,7677,2719,1519,0,0,1394,125,1394,0,8,1386,293,14,68,123,146,120,264,1393,8
+newsapi,98,92,,6229,5329,4355,374,0,3723,632,3723,0,1425,2298,811,20,124,,,,,3690,1422

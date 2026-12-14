@@ -1,14 +1,14 @@
 # NewsAPI — Veri Toplama Deney Raporu
 
 **İnceleme dönemi** 29.11.2026 – 12.12.2026 (14 gün, UTC)  
-**Veri kesiti** 14.12.2026 12:03:03 UTC · Etiketleme 4.031/4.031
+**Veri kesiti** 14.12.2026 12:14:55 UTC · Etiketleme 3.723/3.723
 
 [Mediastack API](mediastack_api.md) · [GNews API](gnew_api.md) · [Genel rapor](genel.md)
 
 ## Terimler ve sayım kuralları
 
 - **Deney** bir sorgu veya filtre grubudur. **İş** bir UTC günü için tek bir filtrenin çalıştırılmasıdır. **İstek** API’ye yapılan her çağrıdır. Bir iş birden fazla istek gerektirebilir.
-- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, **örnek** yalnızca analiz için seçilen sayfalardaki haberleri sayar.
+- **Eşleşme** API’nin bildirdiği sonuç sayısıdır. **Ham kayıt** indirilen sayfalardaki tüm haberleri, **örnek** seçilen sayfalarda kaynak filtresinden geçen haberleri sayar.
 - **Kayıt** veri kümesindeki bir satırdır. Başlık ve açıklama temizlendikten sonra iki alan da aynıysa bu satırlar ilgili grupta tek bir **benzersiz metin** sayılır.
 - **Tekrarlanan metin** birden fazla kayıtta görülen haberdir. **Ek kopya** ilk kayıttan sonraki her kayıttır. Aynı haber üç kez gelirse 3 kayıt, 1 benzersiz metin, 1 tekrarlanan metin ve 2 ek kopya olur.
 - **Kesişim** iki API veya deneyde de bulunan ortak metinleri gösterir. **Birleşim** tüm gruplardaki metinleri bir araya getirir ve her metni bir kez sayar.
@@ -24,13 +24,17 @@
 
 ## Özet
 
-**4.729 kayıt içinde 4.031 benzersiz metin** bulundu. En fazla benzersiz metin Q7 Sistemler kapsamında görüldü (832). Toplam 98 işin 92 tanesi tamamlandı.
+**4.355 kayıt içinde 3.723 benzersiz metin** bulundu. En fazla benzersiz metin Q7 Sistemler kapsamında görüldü (806). Toplam 98 işin 92 tanesi tamamlandı.
 
-Etiketlenen 4.031 metnin **1.711 tanesi (%42,45)** teknik eğitim konusu olarak değerlendirildi. Etiketleme tamamlandı.
+Etiketlenen 3.723 metnin **1.425 tanesi (%38,28)** teknik eğitim konusu olarak değerlendirildi. Etiketleme tamamlandı.
 
 ## 1. Amaç ve deney tasarımı
 
 Amaç, teknik eğitim konusu olabilecek haberleri hangi kaynak ve sorguların sağladığını ölçmek. Her UTC günü ve filtre için önce en yeni sayfa alındı. Erişilebilir sayfalar arasından seçilen sayfa farklıysa ikinci bir istek yapıldı. Yalnız seçilen sayfadaki haberler örneğe girdi.
+
+### GitHub kaynak filtresi
+
+Seçilen sayfalardaki 4.729 kayıttan **374 GitHub proje kaydını** çıkardık. Depo, commit, Gist, sürüm ve proje sayfalarını haber olarak saymadık. GitHub Blog yazılarını, tekil Discussions gönderilerini ve GitHub Pages üzerindeki yazı biçimli bağlantıları koruduk. Başka yayıncıların GitHub hakkında yazdığı haberler de örnekte kaldı. Filtreyi haber adresine göre uyguladık. API eşleşmeleri, ham indirme ve istek sayıları değişmedi.
 
 ### 1.1. Haberleri nasıl karşılaştırdık?
 
@@ -50,9 +54,9 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 
 | Sonuç | İş sayısı |
 | :--- | ---: |
-| İlk sayfadan örnek alındı | 92 |
+| İlk sayfadan örnek alındı | 91 |
 | Sonraki sayfalardan örnek alındı | 0 |
-| Tamamlandı, örnek boş | 0 |
+| Tamamlandı, örnek boş | 1 |
 | Tamamlanamadı | 6 |
 
 ## 3. Anahtar kelimeyle haber toplama (`/v2/everything`)
@@ -73,13 +77,13 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 
 | Kapsam | Biten / planlanan iş | İstek | Eşleşme | Ham kayıt | Örnek | Benzersiz |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 13/14 | 17 | 956 | 922 | 822 | 805 |
-| Q2 Web / Mobil | 14/14 | 14 | 783 | 783 | 783 | 754 |
-| Q3 Bulut / DevOps | 14/14 | 14 | 133 | 133 | 133 | 126 |
-| Q4 Veri mühendisliği | 14/14 | 17 | 700 | 685 | 685 | 644 |
-| Q5 Yapay zekâ | 10/14 | 27 | 2.017 | 1.228 | 828 | 792 |
-| Q6 Güvenlik | 13/14 | 18 | 765 | 706 | 606 | 587 |
-| Q7 Sistemler | 14/14 | 17 | 875 | 872 | 872 | 832 |
+| Q1 Geliştirme | 13/14 | 17 | 956 | 922 | 680 | 663 |
+| Q2 Web / Mobil | 14/14 | 14 | 783 | 783 | 713 | 684 |
+| Q3 Bulut / DevOps | 14/14 | 14 | 133 | 133 | 126 | 119 |
+| Q4 Veri mühendisliği | 14/14 | 17 | 700 | 685 | 635 | 594 |
+| Q5 Yapay zekâ | 10/14 | 27 | 2.017 | 1.228 | 763 | 727 |
+| Q6 Güvenlik | 13/14 | 18 | 765 | 706 | 592 | 573 |
+| Q7 Sistemler | 14/14 | 17 | 875 | 872 | 846 | 806 |
 
 ## 4. Haber hacmi ve dağılımı
 
@@ -87,13 +91,13 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 
 | Deney | Yayıncı | Açıklamasız | Örnek alınan gün | Benzersiz / istek |
 | :--- | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 286 | 2 | 13 | 47,35 |
-| Q2 Web / Mobil | 261 | 2 | 14 | 53,86 |
-| Q3 Bulut / DevOps | 55 | 0 | 14 | 9,00 |
-| Q4 Veri mühendisliği | 233 | 0 | 14 | 37,88 |
-| Q5 Yapay zekâ | 271 | 4 | 10 | 29,33 |
-| Q6 Güvenlik | 160 | 10 | 13 | 32,61 |
-| Q7 Sistemler | 219 | 2 | 14 | 48,94 |
+| Q1 Geliştirme | 286 | 2 | 13 | 39,00 |
+| Q2 Web / Mobil | 261 | 2 | 14 | 48,86 |
+| Q3 Bulut / DevOps | 54 | 0 | 13 | 8,50 |
+| Q4 Veri mühendisliği | 232 | 0 | 14 | 34,94 |
+| Q5 Yapay zekâ | 269 | 4 | 10 | 26,93 |
+| Q6 Güvenlik | 159 | 10 | 13 | 31,83 |
+| Q7 Sistemler | 218 | 2 | 14 | 47,41 |
 
 ### 4.2. Günlük haber frekansı — API toplamları
 
@@ -139,21 +143,21 @@ Bu çalışma geçmiş haberlerin günlük aramasını kapsıyor. Manşet ve yay
 
 | UTC günü | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Toplam |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-29 | 25 | 32 | 8 | 49 | 81 | 16 | 45 | 256 |
-| 2026-11-30 | 100 | 67 | 9 | 50 | 0† | 38 | 73 | 337 |
-| 2026-12-01 | 0† | 87 | 33 | 99 | 99 | 66 | 98 | 482 |
-| 2026-12-02 | 82 | 76 | 17 | 74 | 100 | 33 | 65 | 447 |
-| 2026-12-03 | 57 | 53 | 6 | 51 | 100 | 0† | 65 | 332 |
-| 2026-12-04 | 57 | 67 | 2 | 58 | 0† | 76 | 58 | 318 |
-| 2026-12-05 | 36 | 32 | 1 | 15 | 37 | 48 | 35 | 204 |
-| 2026-12-06 | 46 | 18 | 3 | 18 | 52 | 46 | 34 | 217 |
-| 2026-12-07 | 81 | 70 | 17 | 58 | 0† | 77 | 66 | 369 |
-| 2026-12-08 | 92 | 65 | 9 | 53 | 99 | 79 | 78 | 475 |
-| 2026-12-09 | 84 | 77 | 10 | 49 | 99 | 66 | 82 | 467 |
-| 2026-12-10 | 60 | 61 | 10 | 52 | 99 | 31 | 69 | 382 |
-| 2026-12-11 | 64 | 61 | 6 | 47 | 0† | 18 | 67 | 263 |
-| 2026-12-12 | 38 | 17 | 2 | 12 | 62 | 12 | 37 | 180 |
-| **Toplam** | 822 | 783 | 133 | 685 | 828 | 606 | 872 | 4.729 |
+| 2026-11-29 | 21 | 32 | 8 | 47 | 74 | 16 | 44 | 242 |
+| 2026-11-30 | 84 | 61 | 9 | 47 | 0† | 38 | 70 | 309 |
+| 2026-12-01 | 0† | 82 | 31 | 96 | 95 | 66 | 97 | 467 |
+| 2026-12-02 | 64 | 66 | 17 | 65 | 91 | 32 | 65 | 400 |
+| 2026-12-03 | 42 | 48 | 5 | 47 | 90 | 0† | 62 | 294 |
+| 2026-12-04 | 48 | 63 | 2 | 56 | 0† | 75 | 56 | 300 |
+| 2026-12-05 | 33 | 29 | 0 | 12 | 35 | 47 | 33 | 189 |
+| 2026-12-06 | 40 | 15 | 3 | 18 | 47 | 46 | 33 | 202 |
+| 2026-12-07 | 71 | 66 | 16 | 54 | 0† | 76 | 63 | 346 |
+| 2026-12-08 | 77 | 56 | 8 | 49 | 91 | 73 | 76 | 430 |
+| 2026-12-09 | 66 | 63 | 10 | 43 | 93 | 64 | 79 | 418 |
+| 2026-12-10 | 52 | 58 | 10 | 48 | 93 | 29 | 68 | 358 |
+| 2026-12-11 | 50 | 58 | 6 | 41 | 0† | 18 | 65 | 238 |
+| 2026-12-12 | 32 | 16 | 1 | 12 | 54 | 12 | 35 | 162 |
+| **Toplam** | 680 | 713 | 126 | 635 | 763 | 592 | 846 | 4.355 |
 
 † Bu hücrede en az bir eksik iş var. İlk sayfadaki eşleşme sayısı biliniyor. Erişilemeyen seçili sayfadan örneğe kayıt eklenmedi.
 
@@ -163,13 +167,13 @@ Konu, haberin toplandığı deneyi gösterir. Aynı haber birden fazla sorguda b
 
 | Deney | Örnek | Benzersiz |
 | :--- | ---: | ---: |
-| Q7 Sistemler | 872 | 832 |
-| Q5 Yapay zekâ | 828 | 792 |
-| Q1 Geliştirme | 822 | 805 |
-| Q2 Web / Mobil | 783 | 754 |
-| Q4 Veri mühendisliği | 685 | 644 |
-| Q6 Güvenlik | 606 | 587 |
-| Q3 Bulut / DevOps | 133 | 126 |
+| Q7 Sistemler | 846 | 806 |
+| Q5 Yapay zekâ | 763 | 727 |
+| Q2 Web / Mobil | 713 | 684 |
+| Q1 Geliştirme | 680 | 663 |
+| Q4 Veri mühendisliği | 635 | 594 |
+| Q6 Güvenlik | 592 | 573 |
+| Q3 Bulut / DevOps | 126 | 119 |
 
 ### 4.5. Yayıncı dağılımı
 
@@ -178,7 +182,6 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 | Yayıncı | Örnek | Benzersiz | Etiketli | Uygun |
 | :--- | ---: | ---: | ---: | ---: |
 | Biztoc.com | 474 | 464 | 464 | 43 |
-| Github.com | 360 | 294 | 294 | 276 |
 | Amazon.com | 191 | 133 | 133 | 123 |
 | Slashdot.org | 138 | 121 | 121 | 31 |
 | Unity.com | 94 | 84 | 84 | 47 |
@@ -187,6 +190,7 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 | SiliconANGLE News | 83 | 70 | 70 | 30 |
 | Google News | 74 | 72 | 72 | 14 |
 | Lockergnome.com | 61 | 54 | 54 | 44 |
+| Wccftech | 55 | 45 | 45 | 23 |
 
 ### 4.6. Seçilen sayfalar ve yayın saatleri
 
@@ -194,16 +198,16 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 
 | Sayfa | İş |
 | :--- | ---: |
-| 1 | 92 |
+| 1 | 91 |
 
 | UTC yayın saati | Kayıt |
 | :--- | ---: |
-| 00.00–03.59 | 530 |
-| 04.00–07.59 | 370 |
-| 08.00–11.59 | 675 |
-| 12.00–15.59 | 1.170 |
-| 16.00–19.59 | 1.182 |
-| 20.00–23.59 | 802 |
+| 00.00–03.59 | 512 |
+| 04.00–07.59 | 347 |
+| 08.00–11.59 | 638 |
+| 12.00–15.59 | 1.038 |
+| 16.00–19.59 | 1.096 |
+| 20.00–23.59 | 724 |
 
 ## 5. Tekrar analizi
 
@@ -211,40 +215,40 @@ En çok kayıt sağlayan 10 yayıncı, kayıtlardaki adlarıyla sayıldı. Adı 
 
 | Kapsam | Örnek | Benzersiz | Tekrarlanan metin | Ek kopya | Yalnız burada |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 822 | 805 | 12 | 17 | 606 |
-| Q2 Web / Mobil | 783 | 754 | 12 | 29 | 547 |
-| Q3 Bulut / DevOps | 133 | 126 | 3 | 7 | 68 |
-| Q4 Veri mühendisliği | 685 | 644 | 11 | 41 | 481 |
-| Q5 Yapay zekâ | 828 | 792 | 27 | 36 | 655 |
-| Q6 Güvenlik | 606 | 587 | 18 | 19 | 522 |
-| Q7 Sistemler | 872 | 832 | 19 | 40 | 732 |
+| Q1 Geliştirme | 680 | 663 | 12 | 17 | 501 |
+| Q2 Web / Mobil | 713 | 684 | 12 | 29 | 507 |
+| Q3 Bulut / DevOps | 126 | 119 | 3 | 7 | 62 |
+| Q4 Veri mühendisliği | 635 | 594 | 11 | 41 | 452 |
+| Q5 Yapay zekâ | 763 | 727 | 27 | 36 | 609 |
+| Q6 Güvenlik | 592 | 573 | 18 | 19 | 515 |
+| Q7 Sistemler | 846 | 806 | 19 | 40 | 714 |
 
-**698 ek kopyanın** 189 tanesi deney içinde, 509 tanesi deney kapsamları birleştirilirken ortaya çıktı.
+**632 ek kopyanın** 189 tanesi deney içinde, 443 tanesi deney kapsamları birleştirilirken ortaya çıktı.
 
 ### 5.2. Deneyler arası kesişim
 
 | A | B | Ortak | Ortak etiketli | Ortak uygun |
 | :--- | :--- | ---: | ---: | ---: |
-| Q1 | Q2 | 82 | 82 | 60 |
-| Q1 | Q3 | 16 | 16 | 12 |
-| Q1 | Q4 | 51 | 51 | 41 |
-| Q1 | Q5 | 42 | 42 | 32 |
-| Q1 | Q6 | 19 | 19 | 14 |
-| Q1 | Q7 | 48 | 48 | 37 |
+| Q1 | Q2 | 68 | 68 | 47 |
+| Q1 | Q3 | 15 | 15 | 11 |
+| Q1 | Q4 | 40 | 40 | 30 |
+| Q1 | Q5 | 32 | 32 | 22 |
+| Q1 | Q6 | 16 | 16 | 11 |
+| Q1 | Q7 | 43 | 43 | 32 |
 | Q2 | Q3 | 19 | 19 | 16 |
-| Q2 | Q4 | 74 | 74 | 54 |
-| Q2 | Q5 | 50 | 50 | 34 |
-| Q2 | Q6 | 25 | 25 | 18 |
-| Q2 | Q7 | 32 | 32 | 26 |
-| Q3 | Q4 | 27 | 27 | 22 |
+| Q2 | Q4 | 66 | 66 | 46 |
+| Q2 | Q5 | 41 | 41 | 25 |
+| Q2 | Q6 | 21 | 21 | 14 |
+| Q2 | Q7 | 29 | 29 | 23 |
+| Q3 | Q4 | 26 | 26 | 21 |
 | Q3 | Q5 | 10 | 10 | 10 |
 | Q3 | Q6 | 8 | 8 | 8 |
 | Q3 | Q7 | 11 | 11 | 7 |
-| Q4 | Q5 | 44 | 44 | 27 |
-| Q4 | Q6 | 13 | 13 | 9 |
-| Q4 | Q7 | 15 | 15 | 9 |
+| Q4 | Q5 | 40 | 40 | 23 |
+| Q4 | Q6 | 12 | 12 | 8 |
+| Q4 | Q7 | 14 | 14 | 8 |
 | Q5 | Q6 | 15 | 15 | 6 |
-| Q5 | Q7 | 17 | 17 | 12 |
+| Q5 | Q7 | 16 | 16 | 11 |
 | Q6 | Q7 | 11 | 11 | 5 |
 
 Bir haber üç grupta görünürse üç ikili kesişime de girer.
@@ -257,15 +261,15 @@ Gemini 4 Hydrogen Medium, başlık ve açıklamadan somut bir teknik beceri, ara
 
 | Kapsam | Benzersiz | Etiketli | Bekleyen | Uygun | 0 kararı | Uygunluk | Yalnız burada uygun | Uygun / istek |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | 805 | 805 | 0 | 489 | 316 | %60,75 | 338 | 28,76 |
-| Q2 Web / Mobil | 754 | 754 | 0 | 455 | 299 | %60,34 | 298 | 32,50 |
-| Q3 Bulut / DevOps | 126 | 126 | 0 | 95 | 31 | %75,40 | 47 | 6,79 |
-| Q4 Veri mühendisliği | 644 | 644 | 0 | 293 | 351 | %45,50 | 173 | 17,24 |
-| Q5 Yapay zekâ | 792 | 792 | 0 | 331 | 461 | %41,79 | 238 | 12,26 |
-| Q6 Güvenlik | 587 | 587 | 0 | 178 | 409 | %30,32 | 134 | 9,89 |
-| Q7 Sistemler | 832 | 832 | 0 | 244 | 588 | %29,33 | 174 | 14,35 |
+| Q1 Geliştirme | 663 | 663 | 0 | 367 | 296 | %55,35 | 252 | 21,59 |
+| Q2 Web / Mobil | 684 | 684 | 0 | 387 | 297 | %56,58 | 259 | 27,64 |
+| Q3 Bulut / DevOps | 119 | 119 | 0 | 88 | 31 | %73,95 | 41 | 6,29 |
+| Q4 Veri mühendisliği | 594 | 594 | 0 | 244 | 350 | %41,08 | 145 | 14,35 |
+| Q5 Yapay zekâ | 727 | 727 | 0 | 266 | 461 | %36,59 | 192 | 9,85 |
+| Q6 Güvenlik | 573 | 573 | 0 | 164 | 409 | %28,62 | 127 | 9,11 |
+| Q7 Sistemler | 806 | 806 | 0 | 218 | 588 | %27,05 | 156 | 12,82 |
 
-Birleşimde **1.711 uygun**, 2.320 olumsuz veya yetersiz ve 0 bekleyen metin var.
+Birleşimde **1.425 uygun**, 2.298 olumsuz veya yetersiz ve 0 bekleyen metin var.
 
 ### 6.2. Uygun haberlerin kategorileri
 
@@ -273,23 +277,23 @@ Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde 
 
 | Konu | En çok uygun metin sağlayan yayıncı | Uygun yayıncı sayısı | Benzersiz | Etiketli | Uygun | Uygunluk |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| Q1 Geliştirme | Github.com (118) | 189 | 805 | 805 | 489 | %60,75 |
-| Q2 Web / Mobil | Github.com (69) | 174 | 754 | 754 | 455 | %60,34 |
-| Q3 Bulut / DevOps | Amazon.com (42) | 35 | 126 | 126 | 95 | %75,40 |
-| Q4 Veri mühendisliği | Github.com (47) | 119 | 644 | 644 | 293 | %45,50 |
-| Q5 Yapay zekâ | Github.com (61) | 137 | 792 | 792 | 331 | %41,79 |
-| Q6 Güvenlik | Biztoc.com (17) | 93 | 587 | 587 | 178 | %30,32 |
-| Q7 Sistemler | Github.com (25) | 104 | 832 | 832 | 244 | %29,33 |
+| Q1 Geliştirme | Lockergnome.com (30) | 189 | 663 | 663 | 367 | %55,35 |
+| Q2 Web / Mobil | Amazon.com (50) | 174 | 684 | 684 | 387 | %56,58 |
+| Q3 Bulut / DevOps | Amazon.com (42) | 34 | 119 | 119 | 88 | %73,95 |
+| Q4 Veri mühendisliği | Amazon.com (38) | 118 | 594 | 594 | 244 | %41,08 |
+| Q5 Yapay zekâ | Amazon.com (27) | 135 | 727 | 727 | 266 | %36,59 |
+| Q6 Güvenlik | Biztoc.com (17) | 92 | 573 | 573 | 164 | %28,62 |
+| Q7 Sistemler | Lockergnome.com (12) | 102 | 806 | 806 | 218 | %27,05 |
 
 ### 6.3. Uygun bulunan haber örnekleri
 
 | Kapsam | UTC günü | Yayıncı | Haber başlığı |
 | :--- | :--- | :--- | :--- |
 | Q1 Geliştirme | 2026-11-30 | Ubergizmo | [Android Apps Are Back On Windows 11 26H2 Thanks To This Simple Free Tool](<https://www.ubergizmo.com/2026/11/android-apps-windows-11/>) |
-| Q2 Web / Mobil | 2026-12-01 | Github.com | [Show HN: Ask Claude about your Garmin data via the official Personal API](<https://github.com/yershalom/claude-garmin-mcp>) |
-| Q3 Bulut / DevOps | 2026-12-08 | Github.com | [Show HN: Dewil – Serverless Illustration SNS Built on Veilid and JPEG XL](<https://github.com/moli-green/moli-sns>) |
+| Q2 Web / Mobil | 2026-12-07 | Help Net Security | [Anthropic tests digital tripwires for AI agents escaping their sandboxes](<https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/>) |
+| Q3 Bulut / DevOps | 2026-12-01 | Amazon.com | [Amazon Redshift extension for DuckDB brings warehouse scale to local SQL](<https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/>) |
 | Q4 Veri mühendisliği | 2026-12-11 | Amazon.com | [Performant, low-cost trillion-vector search on Amazon OpenSearch Service](<https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/>) |
-| Q5 Yapay zekâ | 2026-12-06 | Github.com | [Show HN: A standalone, zero-dependency, lossless MIME processing library](<https://github.com/libpanto/libpanto>) |
+| Q5 Yapay zekâ | 2026-12-01 | Seeingml.com | [Show HN: SeeingML – 38 interactive visual guides to ML, from OLS to LLMs](<https://seeingml.com/>) |
 | Q6 Güvenlik | 2026-12-07 | CryptoSlate | [The race to break Bitcoin’s cryptography now has a real time leaderboard](<https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/>) |
 | Q7 Sistemler | 2026-12-02 | Richyen.com | [Richard Yen: PostgreSQL 19 GIN VACUUM: When the Index Outgrows the Cache](<http://richyen.com/postgres/2026/12/02/postgresql_gin_vacuum.html>) |
 
@@ -297,9 +301,9 @@ Kategoriler deney konusuna göre verildi. Aynı konudaki metinler kendi içinde 
 
 ### 7.1. Temel bulgular
 
-Q7 Sistemler grubunda diğer gruplarda bulunmayan **732 metin** var. Örnek genelinde 811 yayıncı adı görüldü. 20 kayıtta açıklama eksik.
+Q7 Sistemler grubunda diğer gruplarda bulunmayan **714 metin** var. Örnek genelinde 811 yayıncı adı görüldü. 20 kayıtta açıklama eksik.
 
-En büyük kesişim Q1 Geliştirme ve Q2 Web / Mobil arasında görüldü (**82 ortak metin**). Bu kesitte en fazla uygun metni **Q1 Geliştirme** sağladı. Etiketlenen 805 metnin 489 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 14.00–14.59 UTC idi (369 kayıt).
+En büyük kesişim Q1 Geliştirme ve Q2 Web / Mobil arasında görüldü (**68 ortak metin**). Bu kesitte en fazla uygun metni **Q2 Web / Mobil** sağladı. Etiketlenen 684 metnin 387 tanesi uygun bulundu. Yayınların en yoğun olduğu saat 14.00–14.59 UTC idi (341 kayıt).
 
 ### 7.2. Sınırlılıklar
 
@@ -337,8 +341,8 @@ Rastgele sayfa seçimi günün bütün saatlerine eşit ağırlık vermez. Aynı
 
 ## 9. Genel değerlendirme ve sonuç
 
-Q7 Sistemler sorgusunda 832 benzersiz metin bulundu. Bunların 732 tanesi yalnız bu sorguda görüldü. İkinci sayfaya erişim kısıtları özellikle yüksek hacimli sorguların temsilini azaltıyor.
+Q7 Sistemler sorgusunda 806 benzersiz metin bulundu. Bunların 714 tanesi yalnız bu sorguda görüldü. İkinci sayfaya erişim kısıtları özellikle yüksek hacimli sorguların temsilini azaltıyor.
 
-Yalnız **Q1 Geliştirme** kullanılsaydı 1.711 uygun metnin 489 tanesine ulaşılacaktı. Diğer gruplar 1.222 ek uygun metin sağladı.
+Yalnız **Q2 Web / Mobil** kullanılsaydı 1.425 uygun metnin 387 tanesine ulaşılacaktı. Diğer gruplar 1.038 ek uygun metin sağladı.
 
 [Birleşik veri](../data/all_articles.csv) · [İstek günlüğü](../data/requests.jsonl)

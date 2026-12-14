@@ -8,7 +8,7 @@ from contextlib import contextmanager
 from pathlib import Path
 from typing import Callable
 
-from core.normalizer import clean_pair, digest, pair, usable
+from core.normalizer import clean_pair, digest, github_project, pair, usable
 from core.storage import ROOT, read_json, save
 
 INPUT_FILE = "data/all_articles.csv"
@@ -58,6 +58,8 @@ def combined_groups(path: Path) -> tuple[dict, dict]:
         if not {"provider", "text_id", "title", "description"}.issubset(reader.fieldnames or []):
             raise ValueError("Birleşik CSV'de gerekli haber sütunları eksik.")
         for row in reader:
+            if github_project(row.get("url")):
+                continue
             provider = row["provider"]
             if provider not in previous or digest(pair(row)) != row["text_id"]:
                 raise ValueError(f"CSV satırı {reader.line_num}: sağlayıcı veya metin kimliği hatalı.")
@@ -83,7 +85,7 @@ def experiment_groups(path: Path) -> dict:
     for row in read_json(path):
         if row["provider"] != provider or digest(pair(row)) != row["text_id"]:
             raise ValueError("Sağlayıcı veya metin kimliği uyuşmuyor.")
-        if usable(row):
+        if usable(row) and not github_project(row.get("url")):
             groups[row["text_id"]] = pair(row)
     return groups
 

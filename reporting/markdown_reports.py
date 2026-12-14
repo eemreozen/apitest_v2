@@ -340,6 +340,17 @@ def render(p, jobs, rows, plans, costs, stamp):
     largest = max(parts,key=lambda k:len(sets[k][0]))
     extra = max(parts,key=lambda k:len(unique[k]))
     missing = [j for j in jobs if j["status"]!="done"]
+    excluded = s["github_excluded"]
+    filter_note = []
+    if excluded:
+        filter_note = [
+            "### GitHub kaynak filtresi",
+            f"Seçilen sayfalardaki {fmt(s['sampled'] + excluded)} kayıttan **{fmt(excluded)} GitHub proje kaydını** "
+            "çıkardık. Depo, commit, Gist, sürüm ve proje sayfalarını haber olarak saymadık. "
+            "GitHub Blog yazılarını, tekil Discussions gönderilerini ve GitHub Pages üzerindeki "
+            "yazı biçimli bağlantıları koruduk. Başka yayıncıların GitHub hakkında yazdığı haberler de örnekte kaldı. "
+            "Filtreyi haber adresine göre uyguladık. API eşleşmeleri, ham indirme ve istek sayıları değişmedi."
+        ]
     text = [headline, f"**İnceleme dönemi** {start} – {end} ({len(dates)} gün, UTC)  \n"
             f"**Veri kesiti** {stamp} UTC · Etiketleme {fmt(s['labelled'])}/{fmt(s['unique'])}",
             " · ".join(f"[{TITLES[k] if k!='general' else 'Genel rapor'}]({file})" for k,file in FILES.items() if k!=p),
@@ -357,6 +368,7 @@ def render(p, jobs, rows, plans, costs, stamp):
             "Amaç, teknik eğitim konusu olabilecek haberleri hangi kaynak ve sorguların sağladığını ölçmek. "
             "Her UTC günü ve filtre için önce en yeni sayfa alındı. Erişilebilir sayfalar arasından seçilen sayfa farklıysa ikinci bir istek yapıldı. "
             "Yalnız seçilen sayfadaki haberler örneğe girdi.",
+            *filter_note,
             "### 1.1. Haberleri nasıl karşılaştırdık?",
             "Başlığı ve açıklamayı ayrı ayrı temizledik. Unicode NFC uyguladık, görünmez ayraçları kaldırdık "
             "ve art arda gelen boşlukları tek boşluğa indirdik. Harf büyüklüğünü ve noktalama işaretlerini koruduk. "

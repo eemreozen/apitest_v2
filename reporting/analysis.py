@@ -70,6 +70,9 @@ def observations(data: Path, provider: str | None, run_id: str | None) -> tuple[
                           "selected_page": state.get("selected_page"),
                           # Ham indirme sayısına seçilmeyen ilk sayfa da dahildir. Örnek sayısı yalnızca seçili haberleri kapsar.
                           "downloaded": sum(p["count"] for p in state.get("pages", {}).values()),
+                          # Filtreyi yalnızca kurayla seçilmiş sayfaya uygula. İstek ve indirme geçmişi değişmez.
+                          "github_excluded": state.get("sampled", len(subset)) - len(subset)
+                          if state.get("status") == "done" else 0,
                           "sampled": len(subset), "requests": calls[job["run_id"], job["job_id"]]})
     return daily, rows, dict(costs)
 
@@ -103,6 +106,7 @@ def metrics(jobs: list, rows: list) -> dict:
         "matches": sum(j["matches"] for j in jobs) if done else None,
         "known_matches": sum(j["matches"] or 0 for j in jobs),
         "downloaded": sum(j["downloaded"] for j in jobs), "sampled": len(rows),
+        "github_excluded": sum(j.get("github_excluded", 0) for j in jobs),
         "skipped": len(rows) - valid, "unique": len(ids), "duplicates": valid - len(ids),
         "labelled": len(labelled), "unlabelled": len(ids - labelled),
         "educational": len(positive), "negative": len(labelled - positive),
@@ -312,10 +316,13 @@ def charts(folder: Path, stats: dict, daily: list, rows: list, extra: dict) -> N
 
 # Özet tabloları, dağılımları ve örneklemenin sınırlarını Markdown raporunda bir araya getirir.
 def report(stats: dict, daily: list) -> str:
+    excluded = stats["combined"]["github_excluded"]
+    note = (f" Seçilen sayfalardaki {excluded} GitHub proje kaydı analizden çıkarıldı. "
+            "API’nin bildirdiği eşleşmeler, indirme ve istek sayıları filtre öncesine aittir.") if excluded else ""
     lines = ["# Trend Gap Finder", "",
              f"UTC dönemi {min(j['day'] for j in daily)} – {max(j['day'] for j in daily)}. "
              f"Çalışma sayısı {len(stats['runs'])}.",
-             "", glossary(), "", "## Örnekleme", "", METHOD, "", "## Sonuçlar", "",
+             "", glossary(), "", "## Örnekleme", "", METHOD + note, "", "## Sonuçlar", "",
              "| Kapsam | Eşleşme | Ham kayıt | Örnek | Benzersiz | Ek kopya | Etiketli | Uygun | Bekleyen etiket | İstek |",
              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for item in [*stats["comparison"], dict(scope="Birleşik", **stats["combined"])]:

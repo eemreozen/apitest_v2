@@ -1,4 +1,4 @@
 ﻿left,right,left_unique,right_unique,shared,left_only,right_only,union
 gnews,mediastack,607,1394,0,607,1394,2001
-gnews,newsapi,607,4031,32,575,3999,4606
-mediastack,newsapi,1394,4031,1,1393,4030,5424
+gnews,newsapi,607,3723,32,575,3691,4298
+mediastack,newsapi,1394,3723,1,1393,3722,5116

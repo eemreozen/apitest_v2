@@ -1,6 +1,5 @@
 ﻿scope,publisher,records,unique,labelled,educational
 newsapi,Biztoc.com,474,464,464,43
-newsapi,Github.com,360,294,294,276
 newsapi,Amazon.com,191,133,133,123
 mediastack,americanbankingnews,145,145,145,0
 newsapi,Slashdot.org,138,121,121,31
@@ -41,7 +40,6 @@ newsapi,Hacker News,27,20,20,11
 newsapi,pymnts.com,27,26,26,1
 newsapi,Crypto Briefing,26,26,26,5
 mediastack,BBC,25,21,21,0
-newsapi,Github.io,25,21,21,15
 newsapi,Postgresql.org,25,15,15,11
 newsapi,Theregister.com,25,24,24,4
 newsapi,Redhat.com,24,21,21,12
@@ -150,6 +148,7 @@ newsapi,hackernoon.com,9,8,8,6
 newsapi,Wordpress.com,9,6,6,6
 newsapi,GSMArena.com,9,9,9,0
 newsapi,Bitcoinfoundation.org,9,9,9,2
+newsapi,Github.io,9,5,5,3
 mediastack,FOX News - Video,8,8,8,0
 mediastack,BBC News - UK,8,7,7,0
 mediastack,thisdaylive,8,8,8,0
@@ -513,6 +512,7 @@ newsapi,Lukew.com,2,1,1,0
 newsapi,Calyban.com,2,1,1,1
 newsapi,Freethoughtblogs.com,2,2,2,0
 newsapi,Photorumors.com,2,2,2,0
+newsapi,Github.com,2,2,2,2
 newsapi,Windows Central,2,2,2,2
 newsapi,Grandtheorem.com,2,1,1,1
 newsapi,Machinelearningmastery.com,2,2,2,2

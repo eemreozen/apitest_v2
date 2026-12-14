@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 from itertools import combinations
 from pathlib import Path
 
-from core.normalizer import clean_text, match_id, pair
+from core.normalizer import clean_text, github_project, match_id, pair
 from core.storage import DATA, ROOT, atomic, save, write_csv
 from reporting.terms import glossary
 from core.terminal_ui import name
@@ -70,6 +70,8 @@ def matched_records(copies: dict[str, list[dict]]) -> list[dict]:
 
 # Tek geçişte sağlayıcı, deney ve haberin özgün kategorisi için ayrı sayaçlar kurar.
 def calculate(rows: list[dict]) -> tuple[dict, dict, dict]:
+    # Önceden oluşturulmuş bir CSV ile çalışırken de aynı kaynak kuralını uygula.
+    rows = [row for row in rows if not github_project(row.get("url"))]
     groups = {level: defaultdict(Counter) for level in ("provider", "experiment", "category")}
     totals = {level: Counter() for level in groups}
     copies = defaultdict(list)

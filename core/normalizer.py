@@ -1,13 +1,34 @@
 """Kayıt ve metin kimlikleri ayrı tutulur."""
 import hashlib
 import json
+import re
 import unicodedata
 from datetime import datetime, timezone
+from urllib.parse import urlsplit
 
 FIELDS = ("run_id provider endpoint experiment filter query_id query query_category source_group "
           "day job_id request_id record_id text_id selected_page raw_file raw_index article_id "
           "title description content url image author published_at language country category "
           "source source_id source_url").split()
+
+
+# Yalnızca haberin kendi adresine bakar. Metinde veya görselde geçen GitHub bağlantıları haberin kaynağını değiştirmez.
+def github_project(url: str | None) -> bool:
+    try:
+        address = urlsplit(url or "")
+        host = (address.hostname or "").lower().rstrip(".")
+    except ValueError:
+        return False
+    path = address.path.strip("/")
+    if host == "blog.github.com":
+        return not path
+    if host in ("github.com", "www.github.com"):
+        # Yalnızca tekil tartışmalar kabul edilir. Depo, commit, dosya ve sürüm sayfaları dışarıda kalır.
+        return not re.fullmatch(r"[^/]+/[^/]+/discussions/[0-9]+", path, re.IGNORECASE)
+    if host == "github.io" or host.endswith(".github.io"):
+        # GitHub Pages üzerinde tarihli yazılar ile açık blog ve makale yollarını proje sitelerinden ayırır.
+        return not re.search(r"(?:^|/)(?:blog|posts?|articles?|\d{4}/\d{2})/[^/]", path, re.IGNORECASE)
+    return host.endswith((".github.com", ".githubusercontent.com")) or host == "githubusercontent.com"
 
 
 # Aynı JSON verisi farklı alan sıralarıyla geldiğinde de aynı SHA-256 özetini üretir.

@@ -8,7 +8,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 from typing import Iterator, TextIO
 
-from core.normalizer import FIELDS, digest, normalize
+from core.normalizer import FIELDS, digest, github_project, normalize
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -93,7 +93,9 @@ def selected(data: Path, job: dict, state: dict) -> list[dict]:
     if digest(body) != state["pages"][str(page)]["sha256"]:
         raise ValueError("Ham sayfa değişmiş. Çalışmayı kontrol edin.")
     rows = body["data" if job["provider"] == "mediastack" else "articles"]
-    return [normalize(row, job, state, i) for i, row in enumerate(rows[:state["sampled"]])]
+    # Sayfa ve erişim sınırı seçimden önce belirlenmiştir. Kalan haberlerin özgün ham sıra numarası korunur.
+    return [normalize(row, job, state, i) for i, row in enumerate(rows[:state["sampled"]])
+            if not github_project(row.get("url"))]
 
 
 # Tüm çalışmaların seçili kayıtlarından deney JSON dosyalarını ve ortak CSV’yi yeniden oluşturur.

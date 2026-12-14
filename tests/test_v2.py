@@ -21,7 +21,7 @@ import main
 from api import request_calculator as calc
 from core import storage
 from core import terminal_ui as ui
-from core.normalizer import digest
+from core.normalizer import digest, github_project
 
 DAY = date(2026, 12, 12)
 NOW = datetime(2026, 12, 14, 12, tzinfo=timezone.utc)
@@ -100,6 +100,38 @@ class OfflineTests(unittest.TestCase):
     def state(self, index=0):
         job = self.plan_data["jobs"][index]
         return storage.read_json(self.folder / "state.json")[job["job_id"]]
+
+    # GitHub dışındaki yayınlarda geçen adları ve GitHub üzerindeki yazı ve tartışmaları korur.
+    def test_github_links(self):
+        for url in ("https://github.com/a/b", "https://github.com/a/b/commit/123?x=1",
+                    "https://GITHUB.COM./a/b/releases", "https://gist.github.com/a/123",
+                    "https://a.github.io/demo/", "https://raw.githubusercontent.com/a/b/file"):
+            self.assertTrue(github_project(url), url)
+        for url in ("https://github.com/a/b/discussions/5#answer", "https://blog.github.com/news/test",
+                    "https://a.github.io/2026/12/02/post/", "https://a.github.io/posts/demo",
+                    "https://github.blog/news/test", "https://notgithub.com/a/b",
+                    "https://example.org/story?ref=https://github.com/a/b", None):
+            self.assertFalse(github_project(url), url)
+
+    # Dışa aktarımı tekrarlamak proje satırını geri getirmez. Arşiv, sıra ve haber kimliği sabit kalır.
+    def test_github_export_and_analysis(self):
+        p = "newsapi"
+        self.plan(p)
+        response = reply(p, 3)
+        items = response.json()["articles"]
+        items[0]["url"] = "https://github.com/user/repo"
+        items[1]["url"] = "https://github.com/user/repo/discussions/42"
+        items[2]["title"] = "GitHub hakkında haber"
+        self.execute(response)
+        archive = next((self.data / "raw").rglob("page_1.json"))
+        before = archive.read_bytes()
+        self.assertEqual(len(storage.read_json(archive)["articles"]), 3)
+        rows = storage.export(self.data)
+        self.assertEqual([r["raw_index"] for r in rows], [1, 2])
+        self.assertEqual(storage.export(self.data), rows)
+        stats = analysis.analyze(p, data=self.data)["combined"]
+        self.assertEqual((stats["downloaded"], stats["github_excluded"], stats["sampled"]), (3, 1, 2))
+        self.assertEqual(before, archive.read_bytes())
 
     # Kayıtlı 18 filtrenin beklenen bütçeyi verdiğini ve çevrimdışı işlemin dosyaları değiştirmediğini doğrular.
     def test_saved_counts_no_writes(self):
